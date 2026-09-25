@@ -84,5 +84,47 @@ router.delete('/blocks/:blockerId/:blockedId', async (req, res) => {
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
+// ── Reported conversations/users ──
+router.get('/reports', async (req, res) => {
+  try {
+    const { status = 'open' } = req.query;
+    const db = require('../config/database');
+    const params = [];
+    let where = '';
+    if (status !== 'all') {
+      where = 'WHERE r.status = ?';
+      params.push(status);
+    }
+    const [rows] = await db.query(
+      `SELECT r.id, r.conversation_id, r.reason, r.status, r.created_at,
+              r.reporter_id, ru.username AS reporter_username, ru.email AS reporter_email,
+              r.reported_user_id, tu.username AS reported_username, tu.email AS reported_email,
+              c.type AS conversation_type, c.title AS conversation_title
+         FROM chat_reports r
+         JOIN users ru ON ru.id = r.reporter_id
+         LEFT JOIN users tu ON tu.id = r.reported_user_id
+         JOIN conversations c ON c.id = r.conversation_id
+         ${where}
+         ORDER BY r.created_at DESC
+         LIMIT 500`,
+      params
+    );
+    res.json(rows);
+  } catch (e) { res.status(500).json({ error: e.message }); }
+});
+
+// ── Resolve a report (mark reviewed or dismissed) ──
+router.patch('/reports/:id', async (req, res) => {
+  try {
+    const { status } = req.body;
+    if (!['open', 'reviewed', 'dismissed'].includes(status)) {
+      return res.status(400).json({ error: "status must be 'open', 'reviewed', or 'dismissed'" });
+    }
+    const db = require('../config/database');
+    await db.query('UPDATE chat_reports SET status = ? WHERE id = ?', [status, req.params.id]);
+    res.json({ success: true });
+  } catch (e) { res.status(500).json({ error: e.message }); }
+});
+
 
 module.exports = router;
