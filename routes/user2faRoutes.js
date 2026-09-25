@@ -1,0 +1,46 @@
+/**
+ * user2faRoutes.js
+ * ----------------
+ * User-facing 2FA endpoints. Mounted at /api/2fa
+ */
+
+const express = require('express');
+const router = express.Router();
+const auth = require('../middleware/auth');
+const Svc = require('../services/user2faService');
+const User = require('../services/userService');
+
+router.use(auth);
+
+router.get('/status', async (req, res) => {
+  try {
+    res.json(await Svc.status(req.user.userId));
+  } catch (e) { res.status(500).json({ error: e.message }); }
+});
+
+router.post('/setup', async (req, res) => {
+  try {
+    const [rows] = await require('../config/database').query(
+      'SELECT username FROM users WHERE id = ?', [req.user.userId]
+    );
+    const username = rows[0]?.username || 'user';
+    res.json(await Svc.setup(req.user.userId, username));
+  } catch (e) { res.status(400).json({ error: e.message }); }
+});
+
+router.post('/enable', async (req, res) => {
+  try {
+    const { code } = req.body || {};
+    if (!code) return res.status(400).json({ error: 'code required' });
+    res.json(await Svc.enable(req.user.userId, code));
+  } catch (e) { res.status(400).json({ error: e.message }); }
+});
+
+router.post('/disable', async (req, res) => {
+  try {
+    await Svc.disable(req.user.userId);
+    res.json({ success: true });
+  } catch (e) { res.status(400).json({ error: e.message }); }
+});
+
+module.exports = router;

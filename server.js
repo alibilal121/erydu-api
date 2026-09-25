@@ -1,0 +1,91 @@
+const express = require('express');
+const http = require('http');
+const cors = require('cors');
+const helmet = require('helmet');
+const morgan = require('morgan');
+const rateLimit = require('express-rate-limit');
+const { Server } = require('socket.io');
+require('dotenv').config();
+
+const errorHandler = require('./middleware/errorHandler');
+const routes = require('./routes');
+const attachChatSocket = require('./sockets/chatSocket');
+
+const app = express();
+
+app.set('trust proxy', 1);
+
+app.use(helmet({ crossOriginResourcePolicy: false }));
+app.use(cors());
+app.use(morgan('combined'));
+
+// Stripe webhook needs raw body — register BEFORE express.json
+app.use('/api/payments/webhook/stripe', express.raw({ type: 'application/json' }));
+app.use('/api/payments/webhook/connect', express.raw({ type: 'application/json' }));
+
+// JSON for everything else
+app.use(express.json({ limit: '2mb' }));
+app.use('/docs', require('express').static(require('path').join(__dirname, 'docs')));
+
+// Static files (uploads)
+app.use('/api/uploads', express.static(require('path').join(__dirname, 'public', 'uploads')));
+
+// Global rate limiter
+const limiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: 3000,
+  message: { error: 'Too many requests, please try again later.' },
+});
+app.use('/api/', limiter);
+
+app.use('/api/legal', require('./routes/legalRoutes'));
+app.use('/api/admin/legal', require('./routes/adminLegalRoutes'));
+app.use('/api', routes);
+
+app.get('/health', (req, res) => {
+  res.json({ status: 'ok', timestamp: new Date().toISOString() });
+});
+
+app.use((req, res) => {
+  res.status(404).json({ error: `Endpoint not found: ${req.method} ${req.url}` });
+});
+
+app.use(errorHandler);
+
+const PORT = process.env.PORT || 8080;
+const server = http.createServer(app);
+
+// ── Socket.IO ──
+const io = new Server(server, {
+  path: '/api/chat/socket',
+  cors: {
+    origin: '*',
+    methods: ['GET', 'POST'],
+  },
+  // A2 Apache proxy doesn't support WS upgrade → use polling first
+  transports: ['polling', 'websocket'],
+});
+app.set('io', io);
+
+// ── Start the notification scheduler (streak reminders, re-engagement, cleanup) ──
+try {
+  require('./services/notificationScheduler').start();
+} catch (e) {
+  console.error('notificationScheduler start failed:', e.message);
+}
+
+// Hand the same io instance to the notification service so it can
+// emit `notifications:new` events when writing to the inbox.
+try {
+  require('./services/notificationService').setIo(io);
+} catch (e) {
+  console.error('notificationService.setIo failed:', e.message);
+}
+
+attachChatSocket(io);
+
+server.listen(PORT, () => {
+  console.log(`✅ Daybook backend + chat running on port ${PORT}`);
+  console.log(`   REST API:   http://localhost:${PORT}/api`);
+  console.log(`   Socket.IO:  ws://localhost:${PORT}/api/chat/socket`);
+});

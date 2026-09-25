@@ -1,0 +1,35 @@
+{
+  "code": "drag_match",
+  "name_ar": "سحب ومطابقة",
+  "name_en": "Drag and match",
+  "genre": "puzzle",
+  "renderer_key": "DragMatchRenderer",
+  "description": "Match left items to right items",
+  "i18n_paths": ["left_items.*", "right_items.*", "explanation", "hint"],
+  "schema": {
+    "type": "object",
+    "properties": {
+      "left_items":  { "type": "array", "minItems": 2, "maxItems": 8, "items": { "type": "string" } },
+      "right_items": { "type": "array", "minItems": 2, "maxItems": 8, "items": { "type": "string" } },
+      "correct_pairs": {
+        "type": "array",
+        "minItems": 2,
+        "items": {
+          "type": "array",
+          "items": { "type": "integer" },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "explanation": { "type": "string" },
+      "hint": { "type": "string" }
+    },
+    "required": ["left_items", "right_items", "correct_pairs"]
+  },
+  "scoring": {
+    "type": "partial",
+    "correct_points": 1,
+    "partial_points": 0.5,
+    "wrong_points": 0
+  }
+}

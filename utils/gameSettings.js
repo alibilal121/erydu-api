@@ -1,0 +1,72 @@
+// ═══════════════════════════════════════════════════════════
+//  Game settings (hearts economy) — single source of truth.
+//
+//  Every consumer (admin settings page, the learner app, the
+//  gem shop) must read hearts limits through here so that a
+//  value saved in /admin/#/settings/game is the value the
+//  React app actually sees.
+//
+//  The old code coerced with `Number(v) || fallback`, which
+//  silently rewrites a legitimate 0 into the default — saving
+//  "0" in the admin UI and reading back "30" was exactly that
+//  bug. `num()` below only falls back when the value is
+//  genuinely missing or unparseable.
+// ═══════════════════════════════════════════════════════════
+
+const db = require('../config/database');
+
+// Bounds mirror the min/max on the admin GameSettings form.
+const FIELDS = {
+  hearts_max:            { def: 5,  min: 1, max: 99 },
+  hearts_refill_minutes: { def: 30, min: 0, max: 1440 },
+  hearts_refill_amount:  { def: 1,  min: 1, max: 10 },
+  hearts_refill_cost_xp: { def: 0,  min: 0, max: 10000 },
+  // After every N gates passed in one subject, the next gate stays locked
+  // until the student passes N gates in another subject. 0 disables.
+  adventure_cross_book_wave: { def: 5, min: 0, max: 20 },
+};
+
+const KEYS = Object.keys(FIELDS);
+
+function num(value, { def, min, max }) {
+  if (value === null || value === undefined || value === '') return def;
+  const n = Number(value);
+  if (!Number.isFinite(n)) return def;
+  return Math.min(max, Math.max(min, Math.round(n)));
+}
+
+function defaults() {
+  const out = {};
+  for (const k of KEYS) out[k] = FIELDS[k].def;
+  return out;
+}
+
+// Normalise a raw {key: value} bag into a clean, fully-populated object.
+function normalize(raw = {}) {
+  const out = {};
+  for (const k of KEYS) out[k] = num(raw[k], FIELDS[k]);
+  return out;
+}
+
+async function getGameSettings() {
+  try {
+    const [rows] = await db.query(
+      'SELECT setting_key, setting_value FROM game_settings'
+    );
+    const raw = {};
+    for (const r of rows) raw[r.setting_key] = r.setting_value;
+    return normalize(raw);
+  } catch (e) {
+    console.error('gameSettings read:', e.message);
+    return defaults();
+  }
+}
+
+// Max hearts only — the common case for the many endpoints that
+// used to hardcode `?? 5`.
+async function getMaxHearts() {
+  const s = await getGameSettings();
+  return s.hearts_max;
+}
+
+module.exports = { getGameSettings, getMaxHearts, normalize, defaults, FIELDS, KEYS };

@@ -1,0 +1,1165 @@
+const express = require('express');
+const router = express.Router();
+const db = require('../config/database');
+const hearts = require('../services/heartsService');
+const Economy = require('../services/economy/economyService');
+const RewardsConfig = require('../services/economy/rewardsConfig');
+const { getMaxHearts } = require('../utils/gameSettings');
+const auth = require('../middleware/auth');
+const LeagueService = require('../services/leagueService');
+const { localizeRows, localizeRow, getLang } = require('../helpers/i18nContent');
+// Social activity is optional — safe to skip if missing
+let socialRecord = null;
+try { socialRecord = require('./socialRoutes').recordActivity; } catch (_) {}
+
+// ==================== COURSES ====================
+
+router.get('/courses', async (req, res) => {
+  try {
+    const [rows] = await db.query('SELECT * FROM courses ORDER BY language');
+    res.json(localizeRows(rows, ['name', 'description', 'language', 'level'], getLang(req)));
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+router.get('/courses/:id', async (req, res) => {
+  try {
+    const [rows] = await db.query('SELECT * FROM courses WHERE id = ?', [req.params.id]);
+    if (rows.length === 0) {
+      return res.status(404).json({ error: 'Course not found' });
+    }
+    res.json(localizeRow(rows[0], ['name', 'description', 'language', 'level'], getLang(req)));
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// ==================== UNITS ====================
+
+router.get('/courses/:courseId/units', async (req, res) => {
+  try {
+    const [rows] = await db.query(
+      'SELECT * FROM units WHERE course_id = ? ORDER BY order_number',
+      [req.params.courseId]
+    );
+    res.json(localizeRows(rows, ['title', 'description'], getLang(req)));
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+router.get('/units/:id', async (req, res) => {
+  try {
+    const [rows] = await db.query('SELECT * FROM units WHERE id = ?', [req.params.id]);
+    if (rows.length === 0) {
+      return res.status(404).json({ error: 'Unit not found' });
+    }
+    res.json(localizeRow(rows[0], ['title', 'description'], getLang(req)));
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// ==================== LESSONS ====================
+
+router.get('/units/:unitId/lessons', async (req, res) => {
+  try {
+    // Soft auth — attach user_id if a valid token is present
+    let userId = null;
+    const authHeader = req.headers.authorization;
+    if (authHeader && authHeader.startsWith('Bearer ')) {
+      try {
+        const jwt = require('jsonwebtoken');
+        const token = authHeader.slice(7);
+        const secret =
+          process.env.JWT_SECRET ||
+          process.env.JWT_SECRET_KEY ||
+          process.env.JWT_KEY ||
+          'dev-secret';
+        const decoded = jwt.verify(token, secret);
+        userId = decoded.userId || decoded.id || decoded.user_id || null;
+      } catch (e) {
+        // invalid token → treat as anonymous
+      }
+    }
+
+    const [lessons] = await db.query(
+      'SELECT * FROM lessons WHERE unit_id = ? ORDER BY order_number',
+      [req.params.unitId]
+    );
+
+    // Pull completed lessons for this user (if signed in)
+    let completed = [];
+    if (userId) {
+      const [prog] = await db.query(
+        'SELECT completed_lessons FROM learning_progress WHERE user_id = ?',
+        [userId]
+      );
+      if (prog.length > 0) {
+        try {
+          completed = JSON.parse(prog[0].completed_lessons || '[]');
+        } catch {
+          completed = [];
+        }
+      }
+    }
+
+    // Attach completed flag to each lesson
+    const enriched = lessons.map((l) => ({
+      ...l,
+      completed: completed.includes(l.id),
+    }));
+
+    res.json(localizeRows(enriched, ['title', 'description'], getLang(req)));
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+router.get('/lessons/:id', async (req, res) => {
+  try {
+    const [rows] = await db.query('SELECT * FROM lessons WHERE id = ?', [req.params.id]);
+    if (rows.length === 0) {
+      return res.status(404).json({ error: 'Lesson not found' });
+    }
+    res.json(localizeRow(rows[0], ['title', 'description'], getLang(req)));
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// ==================== EXERCISES ====================
+
+router.get('/lessons/:lessonId/exercises', async (req, res) => {
+  try {
+    const [rows] = await db.query(
+      'SELECT * FROM exercises WHERE lesson_id = ? ORDER BY difficulty',
+      [req.params.lessonId]
+    );
+    res.json(rows);
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+router.get('/exercises/:id', async (req, res) => {
+  try {
+    const [rows] = await db.query('SELECT * FROM exercises WHERE id = ?', [req.params.id]);
+    if (rows.length === 0) {
+      return res.status(404).json({ error: 'Exercise not found' });
+    }
+    res.json(rows[0]);
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+router.post('/exercises/:id/submit', auth, async (req, res) => {
+  try {
+    const { answer } = req.body;
+    const [rows] = await db.query('SELECT * FROM exercises WHERE id = ?', [req.params.id]);
+    if (rows.length === 0) {
+      return res.status(404).json({ error: 'Exercise not found' });
+    }
+    const exercise = rows[0];
+    const isCorrect = exercise.correct_answer === answer;
+    
+    res.json({
+      correct: isCorrect,
+      correctAnswer: exercise.correct_answer,
+      xpReward: isCorrect ? exercise.xp_reward : 0
+    });
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// ==================== USER PROGRESS ====================
+
+router.get('/progress', auth, async (req, res) => {
+  try {
+    const [rows] = await db.query(
+      'SELECT * FROM learning_progress WHERE user_id = ?',
+      [req.user.userId]
+    );
+    // Hearts come from the service so pending regen is applied and the
+    // admin-configured maximum is respected (never a hardcoded 5).
+    const heartState = await hearts.getHearts(req.user.userId);
+    if (rows.length === 0) {
+      return res.json({
+        user_id: req.user.userId,
+        course_id: null,
+        completed_lessons: [],
+        completed_units: [],
+        total_xp: 0,
+        streak: 0,
+        longest_streak: 0,
+        hearts: heartState.hearts,
+        hearts_max: heartState.hearts_max
+      });
+    }
+    res.json({ ...rows[0], hearts: heartState.hearts, hearts_max: heartState.hearts_max });
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// ── Helpers ────────────────────────────────────
+function computeLevel(xp) {
+  const XP_PER_LEVEL = 100;
+  return Math.floor((xp || 0) / XP_PER_LEVEL) + 1;
+}
+
+async function checkAchievements(conn, userId) {
+  const [progressRows] = await conn.query(
+    'SELECT total_xp, streak, longest_streak, completed_lessons, completed_units FROM learning_progress WHERE user_id = ?',
+    [userId]
+  );
+  const progress = progressRows[0] || {};
+  const totalXp = Number(progress.total_xp) || 0;
+  const streak = Number(progress.streak) || 0;
+  const longestStreak = Number(progress.longest_streak) || 0;
+
+  let lessonsCompleted = 0;
+  let unitsCompleted = 0;
+  try {
+    lessonsCompleted = JSON.parse(progress.completed_lessons || '[]').length;
+  } catch {}
+  try {
+    unitsCompleted = JSON.parse(progress.completed_units || '[]').length;
+  } catch {}
+
+  const [achievements] = await conn.query(
+    `SELECT a.* FROM achievements a
+     WHERE a.id NOT IN (
+       SELECT achievement_id FROM user_achievements WHERE user_id = ?
+     )`,
+    [userId]
+  );
+
+  const newlyUnlocked = [];
+  for (const a of achievements) {
+    let qualifies = false;
+    switch (a.criteria_type) {
+      case 'lessons_completed': qualifies = lessonsCompleted >= a.criteria_value; break;
+      case 'days_streak': qualifies = Math.max(streak, longestStreak) >= a.criteria_value; break;
+      case 'xp_earned': qualifies = totalXp >= a.criteria_value; break;
+      case 'units_completed': qualifies = unitsCompleted >= a.criteria_value; break;
+    }
+    if (qualifies) newlyUnlocked.push(a);
+  }
+
+  for (const a of newlyUnlocked) {
+    await conn.query(
+      'INSERT IGNORE INTO user_achievements (user_id, achievement_id) VALUES (?, ?)',
+      [userId, a.id]
+    );
+    if (a.xp_reward > 0) {
+      await Economy.awardXP(userId, a.xp_reward, 'learning.achievement.reward', {
+        source: 'learning.achievement', ref_id: a.id,
+      }, conn);
+    }
+  }
+
+  return newlyUnlocked.map(a => ({
+    id: a.id,
+    name: a.name,
+    description: a.description,
+    icon: a.icon,
+    xpReward: a.xp_reward,
+  }));
+}
+
+// ── Save partial lesson progress (called after each answer) ──
+router.post('/progress/attempt/:lessonId', auth, async (req, res) => {
+  try {
+    const { lessonId } = req.params;
+    const {
+      current_exercise = 0,
+      correct_count = 0,
+      xp_earned = 0,
+      completed = false,
+    } = req.body;
+    const userId = req.user.userId;
+
+    await db.query(
+      `INSERT INTO lesson_attempts
+         (user_id, lesson_id, current_exercise, correct_count, xp_earned, completed)
+       VALUES (?, ?, ?, ?, ?, ?)
+       ON DUPLICATE KEY UPDATE
+         current_exercise = VALUES(current_exercise),
+         correct_count = VALUES(correct_count),
+         xp_earned = VALUES(xp_earned),
+         completed = VALUES(completed),
+         updated_at = NOW()`,
+      [userId, lessonId, current_exercise, correct_count, xp_earned, completed ? 1 : 0]
+    );
+
+    res.json({ ok: true });
+  } catch (e) {
+    console.error('attempt save:', e);
+    res.status(500).json({ error: e.message });
+  }
+});
+
+// ── Get partial attempt (called on lesson load) ──
+router.get('/progress/attempt/:lessonId', auth, async (req, res) => {
+  try {
+    const [rows] = await db.query(
+      'SELECT * FROM lesson_attempts WHERE user_id = ? AND lesson_id = ?',
+      [req.user.userId, req.params.lessonId]
+    );
+    if (rows.length === 0) {
+      return res.json({
+        current_exercise: 0,
+        correct_count: 0,
+        xp_earned: 0,
+        exists: false,
+      });
+    }
+    res.json({ ...rows[0], exists: true });
+  } catch (e) {
+    console.error('attempt load:', e);
+    res.status(500).json({ error: e.message });
+  }
+});
+
+// ── Reset attempt (start over) ──
+router.delete('/progress/attempt/:lessonId', auth, async (req, res) => {
+  try {
+    await db.query(
+      'DELETE FROM lesson_attempts WHERE user_id = ? AND lesson_id = ?',
+      [req.user.userId, req.params.lessonId]
+    );
+    res.json({ ok: true });
+  } catch (e) {
+    res.status(500).json({ error: e.message });
+  }
+});
+
+// ── Hearts ────────────────────────────────────
+// Hearts are server-owned so that the admin's Game settings
+// (max / refill interval / refill amount / instant-refill cost)
+// actually govern the learner app instead of being decorative.
+
+// GET /progress/hearts — current hearts + live regen countdown
+router.get('/progress/hearts', auth, async (req, res) => {
+  try {
+    res.json(await hearts.getHearts(req.user.userId));
+  } catch (e) {
+    console.error('hearts get:', e);
+    res.status(500).json({ error: e.message });
+  }
+});
+
+// POST /progress/hearts/lose — spend a heart on a wrong answer
+router.post('/progress/hearts/lose', auth, async (req, res) => {
+  try {
+    res.json(await hearts.loseHeart(req.user.userId, req.body?.amount));
+  } catch (e) {
+    console.error('hearts lose:', e);
+    res.status(500).json({ error: e.message });
+  }
+});
+
+// POST /progress/hearts/refill — instant refill (disabled when cost is 0)
+// Returns 200 with { disabled: true } when instant refill is off,
+// so the client can show a countdown instead of logging a 400.
+router.post('/progress/hearts/refill', auth, async (req, res) => {
+  try {
+    res.json(await hearts.refillHearts(req.user.userId));
+  } catch (e) {
+    console.error('hearts refill:', e);
+    res.status(500).json({ error: e.message });
+  }
+});
+
+// ── POST /progress/lesson/:lessonId (enhanced) ────
+router.post('/progress/lesson/:lessonId', auth, async (req, res) => {
+  const conn = await db.getConnection();
+  try {
+    await conn.beginTransaction();
+
+    const { lessonId } = req.params;
+    const userId = req.user.userId;
+
+    // Load lesson + course
+    const [lessonRows] = await conn.query(
+      `SELECT l.*, u.course_id
+       FROM lessons l
+       JOIN units u ON l.unit_id = u.id
+       WHERE l.id = ?`,
+      [lessonId]
+    );
+    if (lessonRows.length === 0) {
+      await conn.rollback();
+      return res.status(404).json({ error: 'Lesson not found' });
+    }
+    const lesson = lessonRows[0];
+
+    // Get or create progress
+    let [progressRows] = await conn.query(
+      'SELECT * FROM learning_progress WHERE user_id = ? FOR UPDATE',
+      [userId]
+    );
+    let progress = progressRows[0];
+
+    if (!progress) {
+      await conn.query(
+        `INSERT INTO learning_progress
+         (user_id, course_id, completed_lessons, completed_units, total_xp, hearts)
+         VALUES (?, ?, '[]', '[]', 0, 5)`,
+        [userId, lesson.course_id]
+      );
+      [progressRows] = await conn.query(
+        'SELECT * FROM learning_progress WHERE user_id = ?',
+        [userId]
+      );
+      progress = progressRows[0];
+    }
+
+    const levelBefore = computeLevel(progress.total_xp);
+
+    // Parse completed lessons safely
+    let completedLessons = [];
+    try { completedLessons = JSON.parse(progress.completed_lessons || '[]'); }
+    catch { completedLessons = []; }
+
+    const alreadyDone = completedLessons.includes(lessonId);
+    if (!alreadyDone) completedLessons.push(lessonId);
+
+    // XP gain
+    // Master wins: use the global config. Fall back to per-lesson value only if config is disabled.
+    const __masterLessonXp = await RewardsConfig.get('lesson_complete', lesson.xp_reward || 10);
+    let xpGain = alreadyDone ? 0 : __masterLessonXp;
+
+    // Unit completion bonus
+    const [unitLessons] = await conn.query(
+      'SELECT id FROM lessons WHERE unit_id = ?',
+      [lesson.unit_id]
+    );
+    const allDone = unitLessons.every(l => completedLessons.includes(l.id));
+
+    let completedUnits = [];
+    try { completedUnits = JSON.parse(progress.completed_units || '[]'); }
+    catch { completedUnits = []; }
+
+    let unitCompleted = false;
+    if (allDone && !completedUnits.includes(lesson.unit_id)) {
+      completedUnits.push(lesson.unit_id);
+      xpGain += await RewardsConfig.get('unit_complete', 25);
+      unitCompleted = true;
+    }
+
+    // Fire unit-complete notification (non-blocking)
+    if (unitCompleted) {
+      setImmediate(async () => {
+        const { notify } = require('../services/notificationService');
+        try {
+          await notify(userId, {
+            type: 'unit_completed',
+            category: 'learning',
+            templateKey: 'unit_completed',
+            data: { unit: lesson.unit_id },
+          });
+        } catch (e) {
+          console.error('notify unit:', e.message);
+        }
+      });
+    }
+
+    // ── Compute new streak ─────────────────────────
+    let newStreak = Number(progress.streak) || 0;
+    let newLongest = Number(progress.longest_streak) || 0;
+    const lastAct = progress.last_activity ? new Date(progress.last_activity) : null;
+    const today = new Date();
+    const startOfDay = (d) => { const x = new Date(d); x.setHours(0,0,0,0); return x; };
+    const daysBetween = lastAct
+      ? Math.round((startOfDay(today) - startOfDay(lastAct)) / 86400000)
+      : null;
+
+    if (daysBetween === null || daysBetween > 1) {
+      newStreak = 1;
+    } else if (daysBetween === 1) {
+      newStreak = newStreak + 1;
+    } else if (daysBetween === 0) {
+      newStreak = newStreak || 1;
+    }
+    if (newStreak > newLongest) newLongest = newStreak;
+
+    // Save
+    await conn.query(
+      `UPDATE learning_progress
+       SET completed_lessons = ?, completed_units = ?,
+           last_activity = NOW(), current_unit_id = ?, current_lesson_id = ?,
+           streak = ?, longest_streak = ?
+       WHERE user_id = ?`,
+      [JSON.stringify(completedLessons), JSON.stringify(completedUnits),
+       lesson.unit_id, lessonId, newStreak, newLongest, userId]
+    );
+
+    // Award XP via Economy — inside the same transaction (pass conn).
+    if (xpGain > 0) {
+      await Economy.awardXP(userId, xpGain, 'learning.lesson.complete', {
+        source: 'learning', ref_id: lessonId,
+      }, conn);
+    }
+
+    // Fire streak-milestone notification if we crossed one
+    const MILESTONES = [7, 30, 100, 365];
+    const hit = MILESTONES.find(m => (Number(progress.streak) || 0) < m && newStreak >= m);
+    if (hit) {
+      setImmediate(async () => {
+        const { notify } = require('../services/notificationService');
+        try {
+          await notify(userId, {
+            type: 'streak_milestone',
+            category: 'learning',
+            templateKey: 'streak_milestone',
+            data: { days: hit },
+          });
+        } catch (e) {
+          console.error('notify streak_milestone:', e.message);
+        }
+      });
+    }
+
+    // Achievements
+    const newAchievements = await checkAchievements(conn, userId);
+
+    // Fire achievement notifications (non-blocking, uses pool not transaction)
+    if (newAchievements.length > 0) {
+      setImmediate(async () => {
+        const { notify } = require('../services/notificationService');
+        for (const a of newAchievements) {
+          try {
+            await notify(userId, {
+              type: 'achievement_unlocked',
+              category: 'learning',
+              templateKey: 'achievement_unlocked',
+              data: { name: a.name },
+            });
+          } catch (e) {
+            console.error('notify achievement:', e.message);
+          }
+        }
+      });
+    }
+
+    // Final state
+    const [finalRows] = await conn.query(
+      'SELECT total_xp FROM learning_progress WHERE user_id = ?',
+      [userId]
+    );
+    const finalXp = Number(finalRows[0]?.total_xp) || 0;
+    const levelAfter = computeLevel(finalXp);
+
+    // ── Auto-settle today's streak wager ──
+    setImmediate(async () => {
+      try {
+        const today = new Date().toISOString().slice(0, 10);
+        const [wagers] = await db.query(
+          'SELECT * FROM streak_wagers WHERE user_id = ? AND goal_date = ? AND status = ?',
+          [userId, today, 'active']
+        );
+        if (wagers.length === 0) return;
+        const w = wagers[0];
+
+        const [evs] = await db.query(
+          `SELECT COUNT(*) AS c FROM learning_events
+           WHERE user_id = ? AND event_type = 'lesson_complete'
+             AND DATE(created_at) = ?`,
+          [userId, today]
+        );
+        const done = evs[0]?.c || 0;
+
+        await db.query(
+          'UPDATE streak_wagers SET lessons_done = ? WHERE id = ?',
+          [done, w.id]
+        );
+
+        if (done >= w.goal_lessons) {
+          // WON → payout 2× the bet
+          await db.query(
+            'UPDATE streak_wagers SET status = ?, settled_at = NOW() WHERE id = ?',
+            ['won', w.id]
+          );
+          await Economy.awardGems(userId, w.bet_gems * 2, 'learning.streak.wager', {
+            source: 'learning.wager', ref_id: w.id,
+          });
+          // Optional: notify
+          const { notify } = require('../services/notificationService');
+          await notify(userId, {
+            type: 'wager_won',
+            category: 'learning',
+            override: {
+              title: 'Streak wager won! 🎉',
+              body: `You earned ${w.bet_gems * 2} gems`,
+              icon: '💎',
+              action_url: '/app',
+            },
+          }).catch(() => {});
+        }
+      } catch (e) {
+        console.error('wager settle:', e.message);
+      }
+    });
+
+    // Fire level-up notification (non-blocking)
+    if (levelAfter > levelBefore) {
+      setImmediate(async () => {
+        const { notify } = require('../services/notificationService');
+        try {
+          await notify(userId, {
+            type: 'level_up',
+            category: 'learning',
+            templateKey: 'level_up',
+            data: { level: levelAfter },
+          });
+        } catch (e) {
+          console.error('notify level_up:', e.message);
+        }
+      });
+    }
+
+    // Log
+    await conn.query(
+      `INSERT INTO learning_events (user_id, event_type, lesson_id, metadata, created_at)
+       VALUES (?, 'lesson_complete', ?, ?, NOW())`,
+      [userId, lessonId, JSON.stringify({ xpGain, alreadyDone, unitCompleted })]
+    );
+
+    // Record social activity (fire and forget)
+    if (socialRecord && !alreadyDone) {
+      try {
+        const [lessonInfo] = await conn.query(
+          'SELECT title FROM lessons WHERE id = ?',
+          [lessonId]
+        );
+        const lessonTitle = lessonInfo[0]?.title || 'a lesson';
+        await socialRecord(
+          userId,
+          'lesson_complete',
+          `Completed "${lessonTitle}"`,
+          `Earned ${xpGain} XP`,
+          '🎓',
+          { lessonId, xpGain }
+        );
+      } catch (_) {}
+    }
+
+    await conn.commit();
+
+    // Add XP to weekly league
+    try {
+      if (xpGain > 0) {
+        await LeagueService.addXp(userId, xpGain);
+      }
+    } catch (leagueErr) {
+      console.warn('league xp:', leagueErr.message);
+    }
+
+    res.json({
+      success: true,
+      xpGain,
+      totalXp: finalXp,
+      alreadyDone,
+      unitCompleted,
+      leveledUp: levelAfter > levelBefore,
+      levelBefore,
+      levelAfter,
+      newAchievements,
+    });
+  } catch (err) {
+    await conn.rollback();
+    console.error('Error completing lesson:', err);
+    res.status(500).json({ error: err.message });
+  } finally {
+    conn.release();
+  }
+});
+
+// ==================== ACHIEVEMENTS ====================
+
+router.get('/achievements', async (req, res) => {
+  try {
+    const [rows] = await db.query('SELECT * FROM achievements ORDER BY criteria_value');
+    res.json(rows);
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+router.get('/achievements/user', auth, async (req, res) => {
+  try {
+    const [rows] = await db.query(
+      `SELECT a.*, ua.unlocked_at 
+       FROM achievements a 
+       LEFT JOIN user_achievements ua ON a.id = ua.achievement_id AND ua.user_id = ? 
+       ORDER BY ua.unlocked_at DESC`,
+      [req.user.userId]
+    );
+    res.json(rows);
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+
+// ==================== DAILY GOAL ====================
+
+// Get today's daily goal progress
+router.get('/daily-goal', auth, async (req, res) => {
+  try {
+    const userId = req.user.userId;
+    const today = new Date().toISOString().split('T')[0];
+
+    // Sum today's XP from learning_events
+    const [xpRows] = await db.query(
+      `SELECT COALESCE(SUM(JSON_EXTRACT(metadata, '$.xp')), 0) AS xp_today
+       FROM learning_events
+       WHERE user_id = ?
+         AND event_type = 'xp_awarded'
+         AND DATE(created_at) = ?`,
+      [userId, today]
+    );
+
+    // Count today's completed lessons
+    const [lessonRows] = await db.query(
+      `SELECT COUNT(DISTINCT lesson_id) AS lessons_today
+       FROM learning_events
+       WHERE user_id = ?
+         AND event_type = 'lesson_complete'
+         AND DATE(created_at) = ?`,
+      [userId, today]
+    );
+
+    const currentXp = Number(xpRows[0]?.xp_today || 0);
+    const currentLessons = Number(lessonRows[0]?.lessons_today || 0);
+
+    // Default targets
+    const targetXp = 50;
+    const targetLessons = 3;
+
+    res.json({
+      targetXp,
+      targetLessons,
+      currentXp,
+      currentLessons,
+      isComplete: currentXp >= targetXp && currentLessons >= targetLessons,
+    });
+  } catch (err) {
+    console.error('daily-goal error:', err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// ==================== LEADERBOARD ====================
+
+// Get leaderboard (top 20 by XP + your rank)
+router.get('/leaderboard', auth, async (req, res) => {
+  try {
+    const userId = req.user.userId;
+
+    // Top 20 users by total XP
+    const [top] = await db.query(
+      `SELECT
+         u.id,
+         u.username,
+         COALESCE(lp.total_xp, 0) AS total_xp,
+         COALESCE(lp.streak, 0) AS streak
+       FROM users u
+       LEFT JOIN learning_progress lp ON lp.user_id = u.id
+       ORDER BY total_xp DESC, u.id ASC
+       LIMIT 20`
+    );
+
+    // Find current user's rank
+    const [myRank] = await db.query(
+      `SELECT COUNT(*) + 1 AS rank
+       FROM learning_progress
+       WHERE total_xp > COALESCE(
+         (SELECT total_xp FROM learning_progress WHERE user_id = ?),
+         0
+       )`,
+      [userId]
+    );
+
+    // Format entries
+    const entries = top.map((u, i) => ({
+      rank: i + 1,
+      username: u.username,
+      totalXp: Number(u.total_xp),
+      streak: Number(u.streak),
+    }));
+
+    res.json({
+      id: 'global',
+      title: 'Global Leaderboard',
+      entries,
+      userRank: Number(myRank[0]?.rank || 0),
+    });
+  } catch (err) {
+    console.error('leaderboard error:', err);
+    res.status(500).json({ error: err.message });
+  }
+});
+
+
+// ═══════════════════════════════════════════════════════
+//  MISSING ENDPOINTS — all return safe defaults
+// ═══════════════════════════════════════════════════════
+
+// Helper — wrap a query in try/catch
+async function _safe(fn, fallback) {
+  try { return await fn(); }
+  catch (err) {
+    console.warn('[safe] query failed:', err.message);
+    return fallback;
+  }
+}
+
+// ── Profile ──
+router.get('/profile/stats', auth, async (req, res) => {
+  const userId = req.user.userId;
+  const progress = await _safe(async () => {
+    const [rows] = await db.query('SELECT * FROM learning_progress WHERE user_id = ? LIMIT 1', [userId]);
+    return rows[0] || {};
+  }, {});
+  const user = await _safe(async () => {
+    const [rows] = await db.query('SELECT id, username, email, created_at FROM users WHERE id = ? LIMIT 1', [userId]);
+    return rows[0] || {};
+  }, {});
+  const achievements = await _safe(async () => {
+    const [rows] = await db.query('SELECT COUNT(*) AS c FROM user_achievements WHERE user_id = ?', [userId]);
+    return Number(rows[0]?.c || 0);
+  }, 0);
+  const activeDays = await _safe(async () => {
+    const [rows] = await db.query('SELECT COUNT(DISTINCT DATE(created_at)) AS c FROM learning_events WHERE user_id = ?', [userId]);
+    return Number(rows[0]?.c || 0);
+  }, 0);
+  const arrLen = (v) => {
+    if (Array.isArray(v)) return v.length;
+    if (typeof v === 'string') { try { const p = JSON.parse(v); return Array.isArray(p) ? p.length : 0; } catch { return 0; } }
+    return 0;
+  };
+  res.json({
+    username: user.username || '',
+    email: user.email || '',
+    joinedAt: user.created_at || null,
+    totalXp: progress.total_xp || progress.totalXp || 0,
+    streak: progress.streak || 0,
+    longestStreak: progress.longest_streak || 0,
+    gems: progress.gems || 0,
+    hearts: progress.hearts ?? (await getMaxHearts()),
+    lessonsCompleted: arrLen(progress.completed_lessons),
+    unitsCompleted: arrLen(progress.completed_units),
+    wordsLearned: 0,
+    achievementsUnlocked: achievements,
+    activeDays,
+    league: null,
+  });
+});
+
+router.get('/profile/streak-calendar', auth, async (req, res) => {
+  const userId = req.user.userId;
+  const days = Math.min(90, Math.max(1, parseInt(req.query.days) || 30));
+  try {
+    const [rows] = await db.query(
+      `SELECT DATE(created_at) AS date,
+              COUNT(*)         AS events,
+              COALESCE(SUM(
+                CASE WHEN action = 'lesson_complete' THEN 10 ELSE 0 END
+              ), 0)            AS xp
+       FROM activity_logs
+       WHERE user_id = ?
+         AND created_at >= DATE_SUB(CURDATE(), INTERVAL ? DAY)
+       GROUP BY DATE(created_at)
+       ORDER BY date ASC`,
+      [userId, days]
+    );
+
+    const byDate = new Map(rows.map(r => {
+      const key = (r.date instanceof Date
+        ? r.date.toISOString().slice(0, 10)
+        : String(r.date)).slice(0, 10);
+      return [key, { xp: Number(r.xp) || 0, events: Number(r.events) || 0 }];
+    }));
+
+    const out = [];
+    const today = new Date();
+    for (let i = days - 1; i >= 0; i--) {
+      const d = new Date(today);
+      d.setDate(today.getDate() - i);
+      const key = d.toISOString().slice(0, 10);
+      const found = byDate.get(key) || { xp: 0, events: 0 };
+      out.push({
+        date: key,
+        xp: found.xp,
+        events: found.events,
+        active: found.events > 0,
+      });
+    }
+    res.json(out);
+  } catch (e) {
+    console.error('[streak-calendar]', e.message);
+    res.status(500).json({ error: 'Could not load streak calendar' });
+  }
+});
+
+router.get('/profile/activity', auth, async (req, res) => {
+  const userId = req.user.userId;
+  const limit = Math.min(parseInt(req.query.limit) || 10, 50);
+  const rows = await _safe(async () => {
+    const [r] = await db.query(
+      `SELECT le.id, le.event_type AS type, le.lesson_id, le.created_at, l.title AS lesson_title
+       FROM learning_events le
+       LEFT JOIN lessons l ON l.id = le.lesson_id
+       WHERE le.user_id = ?
+       ORDER BY le.created_at DESC LIMIT ?`,
+      [userId, limit]
+    );
+    return r;
+  }, []);
+  res.json(rows);
+});
+
+// ── Gamification ──
+router.get('/gamification/summary', auth, async (req, res) => {
+  const userId = req.user.userId;
+  // Aggregate across every course the user has touched so level / totalXp
+  // are global. Per-course XP stays in learning_progress; this is the roll-up.
+  const progress = await _safe(async () => {
+    const [rows] = await db.query(
+      `SELECT
+         COALESCE(SUM(total_xp), 0)        AS total_xp,
+         MAX(streak)                        AS streak,
+         MAX(longest_streak)                AS longest_streak,
+         MAX(last_activity)                 AS last_activity,
+         COUNT(DISTINCT course_id)          AS course_count
+       FROM learning_progress
+       WHERE user_id = ?`,
+      [userId]
+    );
+    const row = rows[0] || {};
+    // Gems live on users, not learning_progress. Pull them here so the
+    // summary can return a real number instead of hardcoded 0.
+    const [u] = await db.query('SELECT gems FROM users WHERE id = ?', [userId]);
+    row.gems = u[0]?.gems ?? 0;
+    return row;
+  }, {});
+
+  // Same source of truth as /learning/progress/hearts and /home-summary —
+  // reads live game_settings (admin rules) and applies lazy regen.
+  const heartState = await _safe(() => hearts.getHearts(userId), {
+    hearts: progress.hearts ?? 5,
+    hearts_max: 5,
+    hearts_refill_minutes: 30,
+    hearts_refill_amount: 1,
+    hearts_refill_cost_xp: 0,
+    nextRefillAt: null,
+    full: false,
+  });
+
+  res.json({
+    streak: progress.streak || 0,
+    longestStreak: progress.longest_streak || 0,
+    totalXp: progress.total_xp || 0,
+    gems: progress.gems || 0,
+    ...heartState,
+    maxHearts: heartState.hearts_max,
+    level: Math.floor((progress.total_xp || 0) / 100) + 1,
+    combo: 0,
+  });
+});
+
+router.get('/gamification/quests', auth, async (req, res) => {
+  const userId = req.user.userId;
+  const quests = await _safe(async () => {
+    const [rows] = await db.query(
+      `SELECT q.id, q.title, q.description, q.target, q.reward_gems, q.icon,
+              COALESCE(uq.progress, 0) AS progress,
+              (SELECT COUNT(*) FROM user_quests WHERE user_id = ? AND quest_id = q.id AND completed = 1) AS completed
+       FROM daily_quests q
+       LEFT JOIN user_quests uq ON uq.quest_id = q.id AND uq.user_id = ?
+       WHERE q.active = 1
+       LIMIT 10`,
+      [userId, userId]
+    );
+    return rows;
+  }, []);
+  res.json({ quests });
+});
+
+router.get('/league', auth, async (req, res) => {
+  const userId = req.user.userId;
+  const entries = await _safe(async () => {
+    const [rows] = await db.query(
+      `SELECT lp.user_id, u.username, lp.total_xp AS xp, lp.streak
+       FROM learning_progress lp
+       JOIN users u ON u.id = lp.user_id
+       ORDER BY lp.total_xp DESC LIMIT 30`
+    );
+    return rows;
+  }, []);
+  res.json({
+    league: { name: 'Bronze' },
+    daysLeft: 5,
+    leaderboard: entries,
+  });
+});
+
+router.get('/league/history', auth, async (req, res) => {
+  res.json([]);
+});
+
+// ── Practice ──
+router.get('/practice/summary', auth, async (req, res) => {
+  const userId = req.user.userId;
+  const mistakes = await _safe(async () => {
+    const [rows] = await db.query('SELECT COUNT(*) AS c FROM practice_mistakes WHERE user_id = ?', [userId]);
+    return Number(rows[0]?.c || 0);
+  }, 0);
+  res.json({ mistakesCount: mistakes });
+});
+
+router.get('/practice/mistakes', auth, async (req, res) => {
+  const userId = req.user.userId;
+  const rows = await _safe(async () => {
+    const [r] = await db.query(
+      `SELECT pm.id, pm.exercise_id, pm.user_answer, pm.correct_answer, pm.created_at,
+              e.question, e.type AS exercise_type
+       FROM practice_mistakes pm
+       LEFT JOIN exercises e ON e.id = pm.exercise_id
+       WHERE pm.user_id = ?
+       ORDER BY pm.created_at DESC LIMIT 30`,
+      [userId]
+    );
+    return r;
+  }, []);
+  res.json(rows);
+});
+
+router.get('/match-madness/pairs', auth, async (req, res) => {
+  const userId = req.user.userId;
+  const pairs = await _safe(async () => {
+    const [rows] = await db.query(
+      `SELECT id, word AS \`left\`, translation AS \`right\`
+       FROM vocabulary LIMIT 8`
+    );
+    return rows;
+  }, []);
+  res.json(pairs);
+});
+
+router.get('/match-madness/leaderboard', auth, async (req, res) => {
+  const rows = await _safe(async () => {
+    const [r] = await db.query(
+      `SELECT u.username, MAX(ms.score) AS score, MIN(ms.time_seconds) AS best_time
+       FROM match_madness_scores ms
+       JOIN users u ON u.id = ms.user_id
+       GROUP BY ms.user_id
+       ORDER BY score DESC LIMIT 20`
+    );
+    return r;
+  }, []);
+  res.json(rows);
+});
+
+router.get('/side-quests', auth, async (req, res) => {
+  const rows = await _safe(async () => {
+    const [r] = await db.query('SELECT * FROM side_quests LIMIT 20');
+    return r;
+  }, []);
+  res.json(rows);
+});
+
+router.get('/radio/episodes', auth, async (req, res) => {
+  const rows = await _safe(async () => {
+    const [r] = await db.query(
+      `SELECT e.*, (SELECT COUNT(*) FROM radio_lines WHERE episode_id = e.id) AS lines_count
+       FROM radio_episodes e ORDER BY e.order_number LIMIT 20`
+    );
+    return r;
+  }, []);
+  res.json(rows);
+});
+
+// ── Speaking ──
+router.get('/speaking/prompts', auth, async (req, res) => {
+  const rows = await _safe(async () => {
+    const [r] = await db.query('SELECT * FROM speaking_prompts LIMIT 20');
+    return r;
+  }, []);
+  res.json(rows);
+});
+
+router.get('/speaking/submissions', auth, async (req, res) => {
+  const userId = req.user.userId;
+  const rows = await _safe(async () => {
+    const [r] = await db.query(
+      `SELECT * FROM speaking_submissions WHERE user_id = ? ORDER BY created_at DESC LIMIT 20`,
+      [userId]
+    );
+    return r;
+  }, []);
+  res.json(rows);
+});
+
+// ── Roleplay ──
+router.get('/roleplay/scenarios', auth, async (req, res) => {
+  const rows = await _safe(async () => {
+    const [r] = await db.query('SELECT * FROM roleplay_scenarios LIMIT 20');
+    return r;
+  }, []);
+  res.json(rows);
+});
+
+// ── Vocabulary ──
+router.get('/vocabulary', auth, async (req, res) => {
+  const userId = req.user.userId;
+  const rows = await _safe(async () => {
+    const [r] = await db.query(
+      `SELECT v.id, v.word, v.translation, v.pronunciation
+       FROM vocabulary v
+       JOIN courses c ON c.id = v.course_id
+       WHERE c.id IN (
+         SELECT course_id FROM user_courses WHERE user_id = ?
+       )
+       LIMIT 100`,
+      [userId]
+    );
+    return r;
+  }, []);
+  res.json(rows);
+});
+
+// ── Stories ──
+router.get('/stories', auth, async (req, res) => {
+  const rows = await _safe(async () => {
+    const [r] = await db.query(
+      `SELECT id, title, title_ar, description, description_ar, difficulty, xp_reward
+       FROM stories WHERE is_published = 1 ORDER BY created_at DESC LIMIT 30`
+    );
+    return r;
+  }, []);
+  res.json(rows);
+});
+
+// ═══════════════════════════════════════════════════════
+//  All new endpoints above require auth
+// ═══════════════════════════════════════════════════════
+module.exports = router;

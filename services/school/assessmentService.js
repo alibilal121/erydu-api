@@ -1,0 +1,454 @@
+const db = require('../../config/database');
+const crypto = require('crypto');
+const itemSvc = require('./itemService');
+const uuid = () => crypto.randomUUID();
+
+// ── i18n helper — writes to the shared `translations` table ──
+async function upsertAssessmentTranslations(code, translations) {
+  if (!translations || typeof translations !== 'object') return;
+  for (const [field, langs] of Object.entries(translations)) {
+    if (!langs || typeof langs !== 'object') continue;
+    const key = `school.assessment.${code}.${field}`;
+    for (const [lang, value] of Object.entries(langs)) {
+      if (value === undefined || value === null) continue;
+      await db.query(
+        `INSERT INTO translations (lang_code, trans_key, trans_value, context)
+         VALUES (?, ?, ?, 'school.assessment')
+         ON DUPLICATE KEY UPDATE trans_value = VALUES(trans_value)`,
+        [lang, key, String(value)]
+      );
+    }
+  }
+}
+
+// ── i18n lookup — joins translations for the title ──
+// Falls back to school_assessments.title_en if no translation row exists.
+function localizedSelect() {
+  return `
+    SELECT a.*,
+           COALESCE(tt.trans_value, te.trans_value, a.title_en, a.code) AS title,
+           (SELECT COUNT(*) FROM school_assessment_blueprints b WHERE b.assessment_id = a.id) AS blueprint_count,
+           (SELECT COUNT(*) FROM school_assessment_attempts at WHERE at.assessment_id = a.id) AS attempt_count,
+           (SELECT COUNT(*) FROM school_assessment_attempts at WHERE at.assessment_id = a.id AND at.submitted_at IS NOT NULL) AS completed_count
+    FROM school_assessments a
+    LEFT JOIN translations tt
+      ON tt.trans_key = CONCAT('school.assessment.', a.code, '.title')
+     AND tt.lang_code = ?
+    LEFT JOIN translations te
+      ON te.trans_key = CONCAT('school.assessment.', a.code, '.title')
+     AND te.lang_code = 'en'
+  `;
+}
+
+// ─────────────────────────────────────────────────────────────
+//  CRUD
+// ─────────────────────────────────────────────────────────────
+async function list(f = {}, lang = 'en') {
+  const conds = [], params = [lang];
+  if (f.gradeId)   { conds.push('a.grade_id = ?');   params.push(f.gradeId); }
+  if (f.subjectId) { conds.push('a.subject_id = ?'); params.push(f.subjectId); }
+  if (f.status)    { conds.push('a.status = ?');     params.push(f.status); }
+  const where = conds.length ? 'WHERE ' + conds.join(' AND ') : '';
+
+  const [rows] = await db.query(`
+    ${localizedSelect()}
+    ${where}
+    ORDER BY a.created_at DESC
+  `, params);
+  return rows;
+}
+
+async function getById(id, lang = 'en') {
+  const [rows] = await db.query(
+    `${localizedSelect()} WHERE a.id = ? LIMIT 1`,
+    [lang, id]
+  );
+  if (!rows.length) return null;
+
+  const [blueprints] = await db.query(
+    `SELECT b.*, COALESCE(tt.trans_value, te.trans_value, s.code) AS skill_title, s.code AS skill_code
+     FROM school_assessment_blueprints b
+     LEFT JOIN school_skills s ON s.id = b.skill_id
+     LEFT JOIN translations tt ON tt.trans_key = CONCAT('school.skill.', s.code, '.title') AND tt.lang_code = 'en'
+     LEFT JOIN translations te ON te.trans_key = CONCAT('school.skill.', s.code, '.title') AND te.lang_code = 'en'
+     WHERE b.assessment_id = ?`,
+    [id]
+  );
+
+  return { ...rows[0], blueprints };
+}
+
+async function create(d) {
+  const id = d.id || uuid();
+  await db.query(`
+    INSERT INTO school_assessments
+      (id, grade_id, subject_id, code, title_ar, title_en, kind, duration_minutes, status)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `, [
+    id, d.grade_id || null, d.subject_id || null,
+    d.code, d.title_ar || d.code, d.title_en || d.code,
+    d.kind || 'mock_exam', d.duration_minutes ?? 60,
+    d.status || 'draft',
+  ]);
+  // If caller passed translations: { title: { en, ar, ku } } → write to translations table
+  if (d.translations) {
+    await upsertAssessmentTranslations(d.code, d.translations);
+  }
+  return getById(id);
+}
+
+async function update(id, d) {
+  const cols = Object.keys(d).filter(k => !['id', 'blueprints', 'translations'].includes(k));
+  if (cols.length) {
+    const sets = cols.map(c => `${c} = ?`).join(', ');
+    const vals = cols.map(c => d[c]);
+    await db.query(`UPDATE school_assessments SET ${sets} WHERE id = ?`, [...vals, id]);
+  }
+  const existing = await getById(id);
+  if (existing && d.translations) {
+    await upsertAssessmentTranslations(existing.code, d.translations);
+  }
+  return getById(id);
+}
+
+async function remove(id) {
+  const [r] = await db.query(`DELETE FROM school_assessments WHERE id = ?`, [id]);
+  return r.affectedRows > 0;
+}
+
+// ─────────────────────────────────────────────────────────────
+//  Blueprints
+// ─────────────────────────────────────────────────────────────
+async function addBlueprint(assessmentId, d) {
+  const id = d.id || uuid();
+  await db.query(`
+    INSERT INTO school_assessment_blueprints
+      (id, assessment_id, skill_id, item_count, weight, difficulty_min, difficulty_max)
+    VALUES (?, ?, ?, ?, ?, ?, ?)
+  `, [
+    id, assessmentId, d.skill_id || null,
+    d.item_count ?? 1, d.weight ?? 1.0,
+    d.difficulty_min ?? 1.00, d.difficulty_max ?? 5.00,
+  ]);
+  return (await getById(assessmentId)).blueprints.find(b => b.id === id);
+}
+
+async function updateBlueprint(blueprintId, d) {
+  const cols = Object.keys(d).filter(k => k !== 'id' && k !== 'assessment_id');
+  if (!cols.length) return null;
+  const sets = cols.map(c => `${c} = ?`).join(', ');
+  const vals = cols.map(c => d[c]);
+  await db.query(`UPDATE school_assessment_blueprints SET ${sets} WHERE id = ?`, [...vals, blueprintId]);
+  const [rows] = await db.query(`SELECT * FROM school_assessment_blueprints WHERE id = ?`, [blueprintId]);
+  return rows[0];
+}
+
+async function removeBlueprint(blueprintId) {
+  const [r] = await db.query(`DELETE FROM school_assessment_blueprints WHERE id = ?`, [blueprintId]);
+  return r.affectedRows > 0;
+}
+
+// ─────────────────────────────────────────────────────────────
+//  Auto-select items matching the blueprint
+// ─────────────────────────────────────────────────────────────
+async function autoSelectItems(assessmentId) {
+  const assessment = await getById(assessmentId);
+  if (!assessment) throw new Error('Assessment not found');
+  if (!assessment.blueprints || assessment.blueprints.length === 0) {
+    return { items: [], warnings: ['No blueprints defined'] };
+  }
+
+  const picked = [];
+  const warnings = [];
+
+  for (const bp of assessment.blueprints) {
+    const target = Number(bp.item_count || 1);
+    const conds = ['i.status = "published"'];
+    const params = [];
+
+    if (bp.skill_id) {
+      conds.push('EXISTS (SELECT 1 FROM school_item_skills is_ WHERE is_.item_id = i.id AND is_.skill_id = ?)');
+      params.push(bp.skill_id);
+    }
+    if (bp.difficulty_min != null) { conds.push('i.difficulty >= ?'); params.push(bp.difficulty_min); }
+    if (bp.difficulty_max != null) { conds.push('i.difficulty <= ?'); params.push(bp.difficulty_max); }
+
+    const [candidates] = await db.query(`
+      SELECT i.id, i.code, i.difficulty, i.payload_json, i.template_id,
+             t.code AS template_code
+      FROM school_items i
+      JOIN school_template_schemas t ON t.id = i.template_id
+      WHERE ${conds.join(' AND ')}
+      ORDER BY RAND()
+      LIMIT ?
+    `, [...params, target]);
+
+    if (candidates.length < target) {
+      const skillLabel = bp.skill_title || bp.skill_code || '(any skill)';
+      warnings.push(`Only ${candidates.length}/${target} items available for "${skillLabel}"`);
+    }
+
+    for (const c of candidates) {
+      picked.push({
+        item_id: c.id,
+        template_id: c.template_id,
+        template_code: c.template_code,
+        code: c.code,
+        difficulty: c.difficulty,
+        bp_id: bp.id,
+        bp_skill_id: bp.skill_id,
+        bp_weight: bp.weight,
+      });
+    }
+  }
+
+  // Dedupe if the same item matched two blueprints
+  const seen = new Set();
+  const unique = picked.filter(p => {
+    if (seen.has(p.item_id)) return false;
+    seen.add(p.item_id);
+    return true;
+  });
+
+  return { items: unique, warnings, total: unique.length };
+}
+
+// ─────────────────────────────────────────────────────────────
+//  Build manifest — stores the selected items on the assessment
+// ─────────────────────────────────────────────────────────────
+async function buildManifest(assessmentId) {
+  const selection = await autoSelectItems(assessmentId);
+  const assessment = await getById(assessmentId);
+
+  // Store picked item ids inside the JSON column on blueprints? No —
+  // we store in a dedicated spot: use the code field of the assessment
+  // as a manifest cache? Simpler: store manifest as JSON in a synthetic field.
+  // Since school_assessments has no manifest column, we persist item ids
+  // by writing them into school_bundle_items (reused as "assessment items").
+  //
+  // Actually cleaner: reuse school_assessment_blueprints by adding a
+  // "picked_item_ids" text column? That requires a schema change we shouldn't do.
+  //
+  // Best available: store the picked items in activity via answer_json when
+  // the attempt is created. For now we return the selection to the client,
+  // and the assessment attempt creation will call autoSelectItems fresh.
+
+  return { assessment, selection };
+}
+
+// ─────────────────────────────────────────────────────────────
+//  Attempt runner
+// ─────────────────────────────────────────────────────────────
+async function startAttempt(userId, assessmentId) {
+  const assessment = await getById(assessmentId);
+  if (!assessment) throw new Error('Assessment not found');
+  if (assessment.status !== 'published') throw new Error('Assessment not published');
+
+  // Look for an existing unfinished attempt
+  const [existing] = await db.query(`
+    SELECT id, started_at, answers_json
+    FROM school_assessment_attempts
+    WHERE user_id = ? AND assessment_id = ? AND submitted_at IS NULL
+    ORDER BY started_at DESC LIMIT 1
+  `, [userId, assessmentId]);
+
+  if (existing.length) {
+    const attempt = existing[0];
+    let answers = [];
+    try { answers = typeof attempt.answers_json === 'string'
+            ? JSON.parse(attempt.answers_json) : (attempt.answers_json || []); }
+    catch { answers = []; }
+    return { attempt_id: attempt.id, resumed: true, answers, started_at: attempt.started_at };
+  }
+
+  // Fresh attempt: pick items
+  const { items, warnings } = await autoSelectItems(assessmentId);
+  const id = uuid();
+  await db.query(`
+    INSERT INTO school_assessment_attempts
+      (id, assessment_id, user_id, started_at, answers_json)
+    VALUES (?, ?, ?, NOW(), ?)
+  `, [id, assessmentId, userId, JSON.stringify({ item_ids: items.map(i => i.item_id), answers: [] })]);
+
+  return {
+    attempt_id: id,
+    resumed: false,
+    started_at: new Date(),
+    warnings,
+    total_items: items.length,
+  };
+}
+
+async function getAttempt(attemptId, lang = 'en') {
+  const [rows] = await db.query(`
+    SELECT * FROM school_assessment_attempts WHERE id = ? LIMIT 1
+  `, [attemptId]);
+  if (!rows.length) return null;
+  const attempt = rows[0];
+
+  let stored = {};
+  try { stored = typeof attempt.answers_json === 'string'
+          ? JSON.parse(attempt.answers_json) : (attempt.answers_json || {}); }
+  catch { stored = {}; }
+
+  const itemIds = stored.item_ids || [];
+
+  // Load item payloads (projected to lang)
+  const items = [];
+  for (const id of itemIds) {
+    const item = await itemSvc.getById(id, lang);
+    if (!item) continue;
+    items.push({
+      id: item.id,
+      code: item.code,
+      template_code: item.template_code,
+      payload: item.payload_projected,
+      difficulty: item.difficulty,
+    });
+  }
+
+  return {
+    attempt_id: attemptId,
+    assessment_id: attempt.assessment_id,
+    user_id: attempt.user_id,
+    started_at: attempt.started_at,
+    submitted_at: attempt.submitted_at,
+    score: attempt.score,
+    max_score: attempt.max_score,
+    items,
+    answers: stored.answers || [],
+  };
+}
+
+async function submitAttempt(attemptId, answers) {
+  const [rows] = await db.query(`SELECT * FROM school_assessment_attempts WHERE id = ? LIMIT 1`, [attemptId]);
+  if (!rows.length) throw new Error('Attempt not found');
+  const attempt = rows[0];
+
+  let stored = {};
+  try { stored = typeof attempt.answers_json === 'string'
+          ? JSON.parse(attempt.answers_json) : (attempt.answers_json || {}); }
+  catch { stored = {}; }
+
+  const itemIds = stored.item_ids || [];
+  const items = [];
+  for (const id of itemIds) {
+    const item = await itemSvc.getById(id, 'en');
+    if (item) items.push(item);
+  }
+
+  // Score each answer
+  let score = 0;
+  const maxScore = items.length;
+  const perItem = [];
+  const answerMap = {};
+  for (const a of answers || []) answerMap[a.item_id] = a;
+
+  for (const item of items) {
+    const a = answerMap[item.id] || {};
+    const correct = computeCorrect(item, a);
+    const pts = correct ? 1 : 0;
+    score += pts;
+    perItem.push({
+      item_id: item.id,
+      code: item.code,
+      template_code: item.template_code,
+      user_answer: a.answer_json || null,
+      correct,
+      points: pts,
+    });
+  }
+
+  // Skill breakdown from linked skills
+  const skillBreakdown = {};
+  for (const item of items) {
+    const [links] = await db.query(
+      `SELECT skill_id FROM school_item_skills WHERE item_id = ?`, [item.id]
+    );
+    for (const l of links) {
+      const sk = skillBreakdown[l.skill_id] ||= { correct: 0, total: 0 };
+      const p = perItem.find(p => p.item_id === item.id);
+      sk.total += 1;
+      if (p?.correct) sk.correct += 1;
+    }
+  }
+
+  await db.query(`
+    UPDATE school_assessment_attempts
+    SET submitted_at = NOW(), score = ?, max_score = ?, answers_json = ?, report_json = ?
+    WHERE id = ?
+  `, [
+    score, maxScore,
+    JSON.stringify({ item_ids: itemIds, answers }),
+    JSON.stringify({ per_item: perItem, skills: skillBreakdown }),
+    attemptId,
+  ]);
+
+  return {
+    attempt_id: attemptId,
+    score, max_score: maxScore,
+    percent: maxScore > 0 ? Math.round((score / maxScore) * 100) : 0,
+    report: { per_item: perItem, skills: skillBreakdown },
+  };
+}
+
+function computeCorrect(item, answer) {
+  const payload = item.payload_projected || item.payload_json || {};
+  const ans = answer.answer_json || {};
+
+  switch (item.template_code) {
+    case 'mcq':
+      return Number(ans.selected_index) === Number(payload.correct_index);
+
+    case 'fill_blank': {
+      const blanks = payload.blanks || [];
+      const vals = ans.values || [];
+      return blanks.every((b, i) => {
+        const accepted = (b.accepted_answers || []).map(String);
+        const cs = !!b.case_sensitive;
+        const v = cs ? String(vals[i] || '').trim() : String(vals[i] || '').trim().toLowerCase();
+        return accepted.some(a => (cs ? a : a.toLowerCase()) === v);
+      });
+    }
+
+    case 'drag_match': {
+      const pairs = payload.correct_pairs || [];
+      const m = ans.matches || {};
+      // All pairs must be present and correct
+      if (Object.keys(m).length !== pairs.length) return false;
+      return pairs.every(([l, r]) => Number(m[String(l)]) === Number(r));
+    }
+
+    case 'sorting': {
+      const items = payload.items || [];
+      const a = ans.assignments || {};
+      // Every item assigned to the correct category
+      return items.every((it, i) => Number(a[String(i)]) === Number(it.category_index));
+    }
+
+    case 'step_solver': {
+      const steps = payload.steps || [];
+      const vals = ans.values || [];
+      const norm = (s) => String(s || '').trim().toLowerCase().replace(/\s+/g, ' ');
+      return steps.every((s, i) => {
+        const accepted = (s.accepted_answers || []).map(norm);
+        return accepted.includes(norm(vals[i]));
+      });
+    }
+
+    case 'timed_mock':
+      // Container item — treated as auto-correct when acknowledged
+      return !!ans.acknowledged || !!ans.is_correct;
+
+    default:
+      // Fallback: trust client-side is_correct if provided
+      return !!ans.is_correct;
+  }
+}
+
+module.exports = {
+  list, getById, create, update, remove,
+  addBlueprint, updateBlueprint, removeBlueprint,
+  autoSelectItems, buildManifest,
+  startAttempt, getAttempt, submitAttempt,
+};

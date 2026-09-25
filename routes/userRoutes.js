@@ -1,0 +1,188 @@
+const express = require('express');
+const router = express.Router();
+const MailService = require('../services/mailService');
+const { authLimiter, passwordResetLimiter } = require('../middleware/rateLimiter');
+const userController = require('../controllers/userController');
+const auth = require('../middleware/auth');
+const recaptcha = require('../middleware/recaptcha');
+const db = require('../config/database');
+
+// Columns returned to the client for "the signed-in user". Keep this in sync with
+// the shape the web app caches in localStorage — anything missing here silently
+// disappears from the UI after a reload (avatar / cover_url used to do exactly that).
+const PUBLIC_USER_SELECT =
+  'SELECT id, username, email, avatar, cover_url, role, phone, phone_verified, created_at ' +
+  'FROM users WHERE id = ? LIMIT 1';
+
+router.post('/register', authLimiter, recaptcha({ protect: 'register' }), userController.register);
+router.post('/login', authLimiter, recaptcha({ protect: 'login' }), userController.login);
+router.post('/login/verify-2fa', authLimiter, userController.verify2FA);
+router.get('/profile', auth, userController.getProfile);
+
+// ── GET /users/me ──
+router.get('/me', auth, async (req, res) => {
+  try {
+    const [rows] = await db.query(
+      PUBLIC_USER_SELECT,
+      [req.user.userId]
+    );
+    if (rows.length === 0) return res.status(404).json({ error: 'User not found' });
+    res.json(rows[0]);
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// ── PUT /users/me ──
+router.put('/me', auth, async (req, res) => {
+  try {
+    const { username, avatar, cover_url } = req.body || {};
+    const fields = [];
+    const params = [];
+
+    if (username !== undefined) {
+      const name = String(username).trim();
+      if (name.length < 3 || name.length > 50) {
+        return res.status(400).json({ error: 'Username must be 3–50 characters' });
+      }
+      fields.push('username = ?');
+      params.push(name);
+    }
+
+    if (avatar !== undefined) {
+      if (avatar === null || avatar === '') {
+        fields.push('avatar = NULL');
+      } else {
+        if (typeof avatar !== 'string' || avatar.length > 500) {
+          return res.status(400).json({ error: 'Invalid avatar URL' });
+        }
+        fields.push('avatar = ?');
+        params.push(avatar);
+      }
+    }
+
+    if (cover_url !== undefined) {
+      if (cover_url === null || cover_url === '') {
+        fields.push('cover_url = NULL');
+      } else {
+        if (typeof cover_url !== 'string' || cover_url.length > 500) {
+          return res.status(400).json({ error: 'Invalid cover URL' });
+        }
+        fields.push('cover_url = ?');
+        params.push(cover_url);
+      }
+    }
+
+    if (fields.length === 0) {
+      return res.status(400).json({ error: 'Nothing to update' });
+    }
+
+    params.push(req.user.userId);
+    await db.query(`UPDATE users SET ${fields.join(', ')} WHERE id = ?`, params);
+
+    const [rows] = await db.query(
+      PUBLIC_USER_SELECT,
+      [req.user.userId]
+    );
+    res.json(rows[0]);
+  } catch (err) {
+    if (err.code === 'ER_DUP_ENTRY') {
+      return res.status(400).json({ error: 'Username already taken' });
+    }
+    res.status(500).json({ error: err.message });
+  }
+});
+
+
+
+// ═══════════════════════════════════════════════════════════════════════
+//  SELF-DELETE ACCOUNT — Facebook-style 30-day grace
+// ═══════════════════════════════════════════════════════════════════════
+const bcrypt = require('bcryptjs');
+
+// ── POST /users/me/delete — schedule deletion in 30 days ──────────────
+router.post('/me/delete', auth, async (req, res) => {
+  try {
+    const { password, confirm } = req.body || {};
+    if (confirm !== 'DELETE') {
+      return res.status(400).json({ error: 'Type DELETE to confirm' });
+    }
+    if (!password) {
+      return res.status(400).json({ error: 'Password is required' });
+    }
+
+    const [[user]] = await db.query(
+      'SELECT id, password_hash, deletion_scheduled_at FROM users WHERE id = ?',
+      [req.user.userId]
+    );
+    if (!user) return res.status(404).json({ error: 'User not found' });
+
+    const ok = await bcrypt.compare(password, user.password_hash);
+    if (!ok) return res.status(401).json({ error: 'Wrong password' });
+
+    // Already scheduled — idempotent
+    if (user.deletion_scheduled_at) {
+      return res.json({
+        already_scheduled: true,
+        scheduled_at: user.deletion_scheduled_at,
+      });
+    }
+
+    const [[row]] = await db.query(
+      `UPDATE users
+       SET deletion_requested_at = NOW(),
+           deletion_scheduled_at = DATE_ADD(NOW(), INTERVAL 30 DAY)
+       WHERE id = ?`,
+      [req.user.userId]
+    );
+
+    const [[updated]] = await db.query(
+      'SELECT deletion_scheduled_at FROM users WHERE id = ?',
+      [req.user.userId]
+    );
+
+    res.json({
+      ok: true,
+      scheduled_at: updated.deletion_scheduled_at,
+      message: 'Account will be permanently deleted in 30 days.',
+    });
+  } catch (e) {
+    console.error('[me/delete]', e);
+    res.status(500).json({ error: e.message });
+  }
+});
+
+// ── POST /users/me/cancel-delete — cancel pending deletion ────────────
+router.post('/me/cancel-delete', auth, async (req, res) => {
+  try {
+    await db.query(
+      `UPDATE users
+       SET deletion_requested_at = NULL,
+           deletion_scheduled_at = NULL
+       WHERE id = ?`,
+      [req.user.userId]
+    );
+    res.json({ ok: true, message: 'Account deletion cancelled.' });
+  } catch (e) {
+    res.status(500).json({ error: e.message });
+  }
+});
+
+// ── GET /users/me/deletion-status — check if a deletion is pending ────
+router.get('/me/deletion-status', auth, async (req, res) => {
+  try {
+    const [[row]] = await db.query(
+      'SELECT deletion_requested_at, deletion_scheduled_at FROM users WHERE id = ?',
+      [req.user.userId]
+    );
+    res.json({
+      pending: !!row?.deletion_scheduled_at,
+      requested_at: row?.deletion_requested_at || null,
+      scheduled_at: row?.deletion_scheduled_at || null,
+    });
+  } catch (e) {
+    res.status(500).json({ error: e.message });
+  }
+});
+
+module.exports = router;
