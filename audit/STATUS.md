@@ -4,7 +4,7 @@
 |---|---|
 | 0 Inventory | done, approved; fixes in 4 PRs |
 | 1 Backend | done; fixes in 7 erydu-api PRs (#13–#19) + 3 client PRs; #9 (DB baseline) and P1-18 (timezone) wait on owner input |
-| 2 Flutter | not started |
+| 2 Flutter | done, waiting for OK: 2 🟠 (PRs #10, #11), 4 🟡; tests 0 fail with PRs #5+#12; device checks on HUMAN_CHECKLIST |
 | 3 Web | not started |
 | 4 Admin | not started |
 | 5 System tests | not started |
