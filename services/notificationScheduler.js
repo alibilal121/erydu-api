@@ -39,6 +39,41 @@ function start() {
  * Send streak reminders to users who haven't practiced today.
  * Respects user's streak_reminder_hour setting.
  */
+// Tables that reference users without a foreign key, so deleting the user
+// row would leave their rows behind. Cleared explicitly, in one transaction
+// with the user row. (Tables with FKs cascade or set NULL on their own.)
+const USER_ROWS_WITHOUT_FK = [
+  ['DELETE FROM school_lesson_completions WHERE user_id = ?'],
+  ['DELETE FROM vocab_review_schedules WHERE user_id = ?'],
+  ['DELETE FROM content_assignments WHERE user_id = ?'],
+  ['UPDATE content_assignments SET assigned_by = NULL WHERE assigned_by = ?'],
+  ['DELETE FROM message_stars WHERE user_id = ?'],
+  ['DELETE FROM chat_reports WHERE reporter_id = ?'],
+  ['UPDATE chat_reports SET reported_user_id = NULL WHERE reported_user_id = ?'],
+];
+
+async function purgeUser(userId) {
+  const conn = await db.getConnection();
+  try {
+    await conn.beginTransaction();
+    for (const [sql] of USER_ROWS_WITHOUT_FK) {
+      try {
+        await conn.query(sql, [userId]);
+      } catch (e) {
+        // A table that doesn't exist on this install is fine.
+        if (e.code !== 'ER_NO_SUCH_TABLE') throw e;
+      }
+    }
+    await conn.query('DELETE FROM users WHERE id = ?', [userId]);
+    await conn.commit();
+  } catch (e) {
+    await conn.rollback().catch(() => {});
+    throw e;
+  } finally {
+    conn.release();
+  }
+}
+
 async function runStreakReminders() {
   try {
     const [[settings]] = await db.query(
@@ -178,21 +213,14 @@ async function purgeDeletedUsers() {
 
     for (const user of eligible) {
       try {
-        // Soft markers in activity log before the FK wipe
+        await purgeUser(user.id);
+        // Audit marker without personal data (the account is gone).
         await db.query(
           `INSERT INTO activity_logs (user_id, action, details, created_at)
            VALUES (NULL, 'ACCOUNT_PURGED', ?, NOW())`,
-          [JSON.stringify({
-            purged_user_id: user.id,
-            email: user.email,
-            username: user.username,
-            scheduled_at: user.deletion_scheduled_at,
-          })]
+          [JSON.stringify({ purged_user_id: user.id, scheduled_at: user.deletion_scheduled_at })]
         ).catch(() => {});
-
-        // Hard delete — FKs cascade or set null
-        await db.query('DELETE FROM users WHERE id = ?', [user.id]);
-        console.log(`[purge] deleted user ${user.id} (${user.email})`);
+        console.log(`[purge] deleted user ${user.id}`);
       } catch (e) {
         console.error(`[purge] failed for user ${user.id}:`, e.message);
       }
@@ -202,5 +230,5 @@ async function purgeDeletedUsers() {
   }
 }
 
-module.exports = { start };
+module.exports = { start, purgeUser };
 
