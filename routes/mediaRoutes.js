@@ -114,6 +114,11 @@ const upload = multer({
       const byExt = DOC_BY_EXT[path.extname(file.originalname).toLowerCase()];
       if (byExt) file.mimetype = byExt;
     }
+    // SVG can carry script that runs when the file is opened directly,
+    // so only staff who already administer the site may upload it.
+    if (file.mimetype === 'image/svg+xml' && !['admin', 'developer'].includes(req.user && req.user.role)) {
+      return cb(new Error('Unsupported file type: ' + file.mimetype));
+    }
     if (ALLOWED[file.mimetype]) cb(null, true);
     else cb(new Error('Unsupported file type: ' + file.mimetype));
   },
