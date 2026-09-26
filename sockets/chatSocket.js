@@ -16,6 +16,25 @@ const onlineUsers = new Map();
 const offlineTimers = new Map();
 const OFFLINE_GRACE_MS = 8000;
 
+// Per-user fixed-window rate limits for the two socket events that write
+// to the database and fan out to other users -- unlike REST routes,
+// socket events never pass through Express's rate-limit middleware, so
+// without this a compromised/malicious client could flood messages or
+// reactions at whatever rate the network allows.
+const rateLimitState = new Map(); // `${event}:${userId}` -> { count, windowStart }
+function withinRateLimit(event, userId, max, windowMs) {
+  const key = `${event}:${userId}`;
+  const now = Date.now();
+  const entry = rateLimitState.get(key);
+  if (!entry || now - entry.windowStart > windowMs) {
+    rateLimitState.set(key, { count: 1, windowStart: now });
+    return true;
+  }
+  if (entry.count >= max) return false;
+  entry.count += 1;
+  return true;
+}
+
 const fs = require('fs');
 function presenceDbg(msg) {
   try { fs.appendFileSync('/tmp/presence_debug_capture.log', new Date().toISOString() + ' ' + msg + '\n'); } catch (_) {}
@@ -28,7 +47,11 @@ module.exports = function attachChatSocket(io) {
       const token = socket.handshake.auth?.token
                  || socket.handshake.headers?.authorization?.replace('Bearer ', '');
       if (!token) return next(new Error('No token'));
-      const decoded = jwt.verify(token, process.env.JWT_SECRET || 'change_me');
+      // No fallback secret: falling back to a well-known default like
+      // 'change_me' would let anyone forge a valid token if the env var
+      // were ever missing -- better to fail closed (jwt.verify throws on
+      // an undefined secret) than silently accept forged connections.
+      const decoded = jwt.verify(token, process.env.JWT_SECRET);
       socket.userId = decoded.userId || decoded.id;
       if (!socket.userId) return next(new Error('Invalid token payload'));
       next();
@@ -153,6 +176,9 @@ module.exports = function attachChatSocket(io) {
     // ── Send message ──
     socket.on('chat:message', async (payload, cb) => {
       try {
+        if (!withinRateLimit('chat:message', userId, 20, 10000)) {
+          return cb?.({ error: 'Sending too fast -- please slow down.' });
+        }
         const {
           conversationId, body = '', replyToId = null,
           attachmentUrl = null, attachmentType = null, metadata = null,
@@ -218,6 +244,9 @@ module.exports = function attachChatSocket(io) {
       const messageId = Number(raw?.messageId);
       const emoji = raw?.emoji;
       try {
+        if (!withinRateLimit('chat:reaction', userId, 30, 10000)) {
+          return cb?.({ error: 'Too many reactions -- please slow down.' });
+        }
         const result = await ChatService.addReaction(messageId, userId, emoji);
         // Fetch fresh reaction state and broadcast to the whole room
         const reactions = await ChatService.getMessageReactions(messageId);

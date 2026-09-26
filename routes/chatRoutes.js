@@ -243,14 +243,50 @@ router.post('/conversations/:id/add', async (req, res) => {
     const results = await ChatService.addParticipants(convId, req.user.userId, list);
 
     const io = req.app.get('io');
-    if (io) {
-      for (const r of results) {
-        if (r.ok) io.to(`user:${r.userId}`).emit('chat:conversation-added', { conversationId: convId });
+    const added = results.filter(r => r.ok).map(r => r.userId);
+
+    if (added.length > 0) {
+      // Best-effort: a group add shouldn't fail because the system message
+      // or a push notification hit an error -- same "leave" pattern above.
+      try {
+        const db = require('../config/database');
+        const [actorRows] = await db.query('SELECT username FROM users WHERE id = ?', [req.user.userId]);
+        const actorName = actorRows[0]?.username || 'Someone';
+        const [addedRows] = await db.query(
+          `SELECT id, username FROM users WHERE id IN (?)`, [added]
+        );
+        const addedNames = addedRows.map(u => u.username);
+        const namesText = addedNames.length === 1
+          ? addedNames[0]
+          : addedNames.length === 2
+            ? `${addedNames[0]} and ${addedNames[1]}`
+            : `${addedNames.slice(0, -1).join(', ')}, and ${addedNames[addedNames.length - 1]}`;
+        const sysMsg = await ChatService.systemMessage(convId, `${actorName} added ${namesText}`);
+        if (sysMsg && io) io.to(`conv:${convId}`).emit('chat:message', sysMsg);
+
+        const [[conv]] = await db.query('SELECT title FROM conversations WHERE id = ?', [convId]);
+        const NotificationService = require('../services/notificationService');
+        for (const uid of added) {
+          NotificationService.notify(uid, {
+            type: 'chat',
+            category: 'chat',
+            channels: ['push'],
+            override: {
+              title: conv?.title || 'New group',
+              body: `${actorName} added you to the group`,
+              action_url: `/chat/${convId}`,
+            },
+            data: { conversationId: convId, type: 'chat' },
+          }).catch(() => {});
+        }
+      } catch (e) {
+        console.error('add-participant system message/notify error:', e.message);
       }
-      const added = results.filter(r => r.ok).map(r => r.userId);
-      if (added.length > 0) {
-        io.to(`conv:${convId}`).emit('chat:conversation-updated', { conversationId: convId, added });
+
+      for (const uid of added) {
+        io?.to(`user:${uid}`).emit('chat:conversation-added', { conversationId: convId });
       }
+      io?.to(`conv:${convId}`).emit('chat:conversation-updated', { conversationId: convId, added });
     }
 
     res.json({ success: true, results });

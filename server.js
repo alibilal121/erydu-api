@@ -16,7 +16,19 @@ const app = express();
 app.set('trust proxy', 1);
 
 app.use(helmet({ crossOriginResourcePolicy: false }));
-app.use(cors());
+// Restricted to the actual frontend origins -- an unrestricted cors()
+// meant any website could make authenticated requests against this API
+// from a victim's browser using a token it had somehow gotten hold of.
+// No Origin header (native apps, curl, server-to-server) is left
+// unrestricted since CORS is a browser-only enforcement mechanism.
+const ALLOWED_ORIGINS = ['https://erydu.com', 'https://www.erydu.com'];
+app.use(cors({
+  origin: (origin, callback) => {
+    if (!origin || ALLOWED_ORIGINS.includes(origin)) return callback(null, true);
+    callback(new Error('Not allowed by CORS'));
+  },
+  credentials: true,
+}));
 app.use(morgan('combined'));
 
 // Stripe webhook needs raw body — register BEFORE express.json
@@ -59,7 +71,7 @@ const server = http.createServer(app);
 const io = new Server(server, {
   path: '/api/chat/socket',
   cors: {
-    origin: '*',
+    origin: ALLOWED_ORIGINS,
     methods: ['GET', 'POST'],
   },
   // A2 Apache proxy doesn't support WS upgrade → use polling first

@@ -230,7 +230,7 @@ class ChatService {
     const c = cRows[0];
 
     const [parts] = await db.query(
-      `SELECT p.role, p.joined_at, u.id, u.username, u.last_seen
+      `SELECT p.role, p.joined_at, u.id, u.username, u.avatar, u.last_seen
        FROM conversation_participants p
        JOIN users u ON u.id = p.user_id
        WHERE p.conversation_id = ? AND p.left_at IS NULL AND p.deleted_at IS NULL`,
@@ -260,6 +260,7 @@ class ChatService {
       participants: await Promise.all(parts.map(async (p) => ({
         id: p.id,
         username: p.username,
+        avatar: p.avatar,
         role: p.role,
         lastSeen: p.id === userId || await ChatService.canShowOnlineStatus(p.id)
           ? p.last_seen
@@ -442,7 +443,7 @@ class ChatService {
     const [rows] = await db.query(
       `SELECT m.*, u.username AS sender_username
        FROM messages m
-       JOIN users u ON u.id = m.sender_id
+       LEFT JOIN users u ON u.id = m.sender_id
        WHERE m.id = ?`,
       [messageId]
     );
@@ -503,7 +504,7 @@ class ChatService {
     const [rows] = await db.query(
       `SELECT m.id, m.body, m.sender_id, m.attachment_type, m.pinned_at,
               u.username AS sender_username
-       FROM messages m JOIN users u ON u.id = m.sender_id
+       FROM messages m LEFT JOIN users u ON u.id = m.sender_id
        WHERE m.conversation_id = ? AND m.pinned_at IS NOT NULL AND m.deleted_at IS NULL
        ORDER BY m.pinned_at DESC LIMIT 20`,
       [convId]
@@ -540,7 +541,7 @@ class ChatService {
               c.type AS conv_type, c.title AS conv_title
        FROM message_stars ms
        JOIN messages m ON m.id = ms.message_id
-       JOIN users u ON u.id = m.sender_id
+       LEFT JOIN users u ON u.id = m.sender_id
        JOIN conversations c ON c.id = m.conversation_id
        JOIN conversation_participants p ON p.conversation_id = c.id AND p.user_id = ms.user_id
        WHERE ms.user_id = ?
@@ -578,7 +579,7 @@ class ChatService {
            WHERE p2.conversation_id = c.id AND p2.user_id != ?
            LIMIT 1) AS other_username
        FROM messages m
-       JOIN users u ON u.id = m.sender_id
+       LEFT JOIN users u ON u.id = m.sender_id
        JOIN conversations c ON c.id = m.conversation_id
        JOIN conversation_participants p
          ON p.conversation_id = c.id AND p.user_id = ?
@@ -639,7 +640,7 @@ class ChatService {
                     parent.sender_id AS parent_sender_id,
                     pu.username AS parent_sender_username
              FROM messages m
-             JOIN users u ON u.id = m.sender_id
+             LEFT JOIN users u ON u.id = m.sender_id
              LEFT JOIN messages parent ON parent.id = m.reply_to_id
              LEFT JOIN users pu ON pu.id = parent.sender_id
              WHERE m.conversation_id = ?`;
@@ -801,6 +802,7 @@ class ChatService {
 
   static async setParticipantRole(convId, requesterId, targetId, role) {
     if (!['admin', 'member'].includes(role)) throw new Error('Role must be admin or member');
+    if (Number(requesterId) === Number(targetId)) throw new Error('Cannot change your own role');
 
     const [myRole] = await db.query(
       `SELECT role FROM conversation_participants
@@ -911,8 +913,22 @@ class ChatService {
       [convId, requesterId]
     );
     if (myRole.length === 0) throw new Error('Not a participant');
-    if (!['owner', 'admin'].includes(myRole[0].role) && requesterId !== targetId) {
+    const isSelf = Number(requesterId) === Number(targetId);
+    if (!['owner', 'admin'].includes(myRole[0].role) && !isSelf) {
       throw new Error('Not allowed');
+    }
+    // An admin can remove a plain member, but not the owner or another
+    // admin -- without this, any admin could kick the group's owner,
+    // which is a privilege-escalation path, not a moderation action.
+    if (!isSelf && myRole[0].role !== 'owner') {
+      const [targetRole] = await db.query(
+        `SELECT role FROM conversation_participants
+         WHERE conversation_id = ? AND user_id = ? AND left_at IS NULL AND deleted_at IS NULL`,
+        [convId, targetId]
+      );
+      if (targetRole.length > 0 && ['owner', 'admin'].includes(targetRole[0].role)) {
+        throw new Error('Only the owner can remove an owner or admin');
+      }
     }
     await db.query(
       `UPDATE conversation_participants SET left_at = NOW()
@@ -1008,7 +1024,7 @@ class ChatService {
   static async adminSearchMessages({ search = '', conversationId = null, limit = 100 }) {
     let q = `SELECT m.*, u.username AS sender_username, c.type AS conv_type, c.title AS conv_title
              FROM messages m
-             JOIN users u ON u.id = m.sender_id
+             LEFT JOIN users u ON u.id = m.sender_id
              JOIN conversations c ON c.id = m.conversation_id
              WHERE m.deleted_at IS NULL`;
     const params = [];
