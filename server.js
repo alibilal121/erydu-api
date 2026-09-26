@@ -21,7 +21,14 @@ app.use(helmet({ crossOriginResourcePolicy: false }));
 // from a victim's browser using a token it had somehow gotten hold of.
 // No Origin header (native apps, curl, server-to-server) is left
 // unrestricted since CORS is a browser-only enforcement mechanism.
-const ALLOWED_ORIGINS = ['https://erydu.com', 'https://www.erydu.com'];
+// realtime.erydu.com hosts both this API and the admin panel's static
+// files (see docs/deployment.md) -- its own admin UI calling back into
+// this same API needs to be allowed too, not just the learner-facing site.
+const ALLOWED_ORIGINS = [
+  'https://erydu.com',
+  'https://www.erydu.com',
+  'https://realtime.erydu.com',
+];
 app.use(cors({
   origin: (origin, callback) => {
     if (!origin || ALLOWED_ORIGINS.includes(origin)) return callback(null, true);
