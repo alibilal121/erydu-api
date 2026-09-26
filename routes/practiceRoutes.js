@@ -111,6 +111,11 @@ router.post('/practice/mistakes', async (req, res) => {
       [userId, exerciseId, lessonId, courseId || '', userAnswer || '', correctAnswer || '']
     );
 
+    // Pull the exercise's words forward in the review queue (non-blocking).
+    require('../services/vocabReviewService')
+      .markExerciseVocabDue(userId, exerciseId)
+      .catch((e) => console.warn('review mark due:', e.message));
+
     res.json({ success: true });
   } catch (e) {
     console.error('record mistake:', e);
