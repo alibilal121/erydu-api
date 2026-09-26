@@ -1,4 +1,5 @@
 const db = require('../../config/database');
+const { pickColumns, setClause } = require('../../utils/safeColumns');
 const crypto = require('crypto');
 const uuid = () => crypto.randomUUID();
 
@@ -158,9 +159,9 @@ async function create(d) {
 }
 
 async function update(id, d) {
-  const cols = Object.keys(d).filter(k => !['id', 'translations'].includes(k));
+  const cols = await pickColumns('school_skills', d, ['translations']);
   if (cols.length) {
-    const sets = cols.map(c => `${c} = ?`).join(', ');
+    const sets = setClause(cols);
     const vals = cols.map(c => d[c]);
     await db.query(`UPDATE school_skills SET ${sets} WHERE id = ?`, [...vals, id]);
   }
