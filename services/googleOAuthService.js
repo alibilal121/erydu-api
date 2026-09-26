@@ -80,7 +80,8 @@ class GoogleOAuthService {
     const s = await this.get();
     const { sub: googleId, email, name, picture, email_verified } = payload;
     if (!email) throw new Error('Google account has no email');
-    if (email_verified === false) throw new Error('Google email not verified');
+    // Only a Google-verified email may claim (or link to) an account with that email.
+    if (!(email_verified === true || email_verified === 'true')) throw new Error('Google email not verified');
 
     // Already linked?
     const [linked] = await db.query('SELECT * FROM users WHERE google_id = ? LIMIT 1', [googleId]);

@@ -110,7 +110,9 @@ class AppleOAuthService {
     const [linked] = await db.query('SELECT * FROM users WHERE apple_id = ? LIMIT 1', [appleId]);
     if (linked.length > 0) return linked[0];
 
-    if (email) {
+    // Link to an existing password account only when Apple says the email is verified.
+    const emailVerified = payload.email_verified === true || payload.email_verified === 'true';
+    if (email && emailVerified) {
       const [byEmail] = await db.query('SELECT * FROM users WHERE email = ? LIMIT 1', [email]);
       if (byEmail.length > 0) {
         await db.query('UPDATE users SET apple_id = ? WHERE id = ?', [appleId, byEmail[0].id]);
