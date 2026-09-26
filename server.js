@@ -40,7 +40,14 @@ app.use(express.json({ limit: '2mb' }));
 app.use('/docs', require('express').static(require('path').join(__dirname, 'docs')));
 
 // Static files (uploads)
-app.use('/api/uploads', express.static(require('path').join(__dirname, 'public', 'uploads')));
+// Uploaded files: never let the browser guess a type (e.g. treat a .png that
+// contains HTML as a page), and never run them as documents on this origin.
+app.use('/api/uploads', express.static(require('path').join(__dirname, 'public', 'uploads'), {
+  setHeaders: (res) => {
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Content-Security-Policy', "default-src 'none'; img-src 'self'; media-src 'self'; sandbox");
+  },
+}));
 
 // Global rate limiter
 const limiter = rateLimit({
