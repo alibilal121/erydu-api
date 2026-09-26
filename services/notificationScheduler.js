@@ -39,15 +39,30 @@ function start() {
  * Send streak reminders to users who haven't practiced today.
  * Respects user's streak_reminder_hour setting.
  */
-// Tables that reference users without a foreign key, so deleting the user
-// row would leave their rows behind. Cleared explicitly, in one transaction
-// with the user row. (Tables with FKs cascade or set NULL on their own.)
+// Tables that reference users without a foreign key (checked against the
+// production schema, docs/database-schema.sql), so deleting the user row
+// would leave their rows behind. Cleared explicitly, in one transaction with
+// the user row. Tables with FKs cascade or set NULL on their own.
+//
+// Deliberately kept: purchases, refunds, coupon redemptions and creator
+// earnings (financial records), and content other people use (marketplace
+// books/bundles/coupons, school items/classes/content versions).
 const USER_ROWS_WITHOUT_FK = [
-  ['DELETE FROM school_lesson_completions WHERE user_id = ?'],
-  ['DELETE FROM vocab_review_schedules WHERE user_id = ?'],
-  ['DELETE FROM content_assignments WHERE user_id = ?'],
+  // children first (linked by id, not by user)
+  ['DELETE rm FROM roleplay_messages rm JOIN roleplay_sessions rs ON rs.id = rm.session_id WHERE rs.user_id = ?'],
+  ['DELETE v FROM marketplace_review_votes v JOIN marketplace_reviews r ON r.id = v.review_id WHERE r.user_id = ?'],
+  // the user's own activity and personal data
+  ...[
+    'ai_usage_log', 'email_log', 'push_log', 'learning_events', 'league_history',
+    'legendary_progress', 'lesson_attempts', 'lesson_block_answers',
+    'marketplace_book_progress', 'marketplace_book_views', 'marketplace_reviews',
+    'marketplace_review_votes', 'marketplace_wishlist', 'message_reactions',
+    'message_stars', 'notifications', 'notification_preferences',
+    'practice_mistakes', 'roleplay_sessions', 'speaking_submissions',
+    'streak_wagers', 'teacher_applications', 'school_lesson_completions',
+    'vocab_review_schedules', 'content_assignments', 'creator_profiles',
+  ].map((t) => [`DELETE FROM ${t} WHERE user_id = ?`]),
   ['UPDATE content_assignments SET assigned_by = NULL WHERE assigned_by = ?'],
-  ['DELETE FROM message_stars WHERE user_id = ?'],
   ['DELETE FROM chat_reports WHERE reporter_id = ?'],
   ['UPDATE chat_reports SET reported_user_id = NULL WHERE reported_user_id = ?'],
 ];
