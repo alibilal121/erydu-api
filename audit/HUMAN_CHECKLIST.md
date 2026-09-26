@@ -66,3 +66,9 @@ Tick each item when done. Anything I could not verify from here is listed here w
 ## Phase 5: migrations (after merging erydu-api PR "Database baseline")
 - [ ] **Once, on the production server:** `cd /home/eryducom/realtime.erydu.com/api && npm run migrate -- --baseline` (creates `schema_migrations` and marks the baseline as applied; changes nothing else). Then run `npm run migrate` on every deploy. The first one applies the token-revocation column from the 2FA PR.
 - [ ] Before any migration on production: take a dump (`mysqldump -u eryducom_daily -p eryducom_daily > backup-$(date +%F).sql`).
+
+## Phase 7 (ops recommendations from the docs)
+- [ ] **Process manager:** run the API under pm2 or a cPanel Node.js app, so it survives crashes and reboots (docs/deployment.md).
+- [ ] **Daily DB backup cron plus an off-server copy;** test-restore once a month (docs/backup-restore.md).
+- [ ] **Uptime monitor** on a DB-backed URL, e.g. `/api/i18n/languages` (`/health` says ok even with the DB down).
+- [ ] **Read the Arabic learner guide and FAQ** (docs/*.ar.md) for tone before publishing them to learners.
