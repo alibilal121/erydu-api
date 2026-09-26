@@ -320,10 +320,15 @@ async function getAttempt(attemptId, lang = 'en') {
   };
 }
 
-async function submitAttempt(attemptId, answers) {
-  const [rows] = await db.query(`SELECT * FROM school_assessment_attempts WHERE id = ? LIMIT 1`, [attemptId]);
-  if (!rows.length) throw new Error('Attempt not found');
+// Only the attempt's owner can submit it, and only once.
+async function submitAttempt(attemptId, answers, userId) {
+  const [rows] = await db.query(
+    `SELECT * FROM school_assessment_attempts WHERE id = ? AND user_id = ? LIMIT 1`,
+    [attemptId, userId]
+  );
+  if (!rows.length) throw Object.assign(new Error('Attempt not found'), { status: 404 });
   const attempt = rows[0];
+  if (attempt.submitted_at) throw Object.assign(new Error('Attempt already submitted'), { status: 409 });
 
   let stored = {};
   try { stored = typeof attempt.answers_json === 'string'
@@ -373,16 +378,18 @@ async function submitAttempt(attemptId, answers) {
     }
   }
 
-  await db.query(`
+  const [upd] = await db.query(`
     UPDATE school_assessment_attempts
     SET submitted_at = NOW(), score = ?, max_score = ?, answers_json = ?, report_json = ?
-    WHERE id = ?
+    WHERE id = ? AND user_id = ? AND submitted_at IS NULL
   `, [
     score, maxScore,
     JSON.stringify({ item_ids: itemIds, answers }),
     JSON.stringify({ per_item: perItem, skills: skillBreakdown }),
-    attemptId,
+    attemptId, userId,
   ]);
+  // A parallel submit got there first.
+  if (!upd.affectedRows) throw Object.assign(new Error('Attempt already submitted'), { status: 409 });
 
   return {
     attempt_id: attemptId,
