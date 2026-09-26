@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * Translation keys introduced by the HSK1 pilot + navigation cleanup
- * (daybook-web and daybook-app feat/hsk1-pilot, feat/nav-cleanup).
+ * Translation keys introduced by the HSK1 pilot, navigation cleanup and
+ * Hear it (daybook-web / daybook-app / daybook-admin feature branches).
  * Both apps fall back to English in code, so this is cosmetic, not blocking.
  *
  *   node scripts/add-i18n-platform-refactor.js           dry run (default): lists what is missing
@@ -34,6 +34,28 @@ const KEYS = {
   'lesson.speakUnsupported': ["Speaking exercises aren't supported on this device.", 'تمارين التحدث غير مدعومة على هذا الجهاز.'],
   'lesson.speakNoMic':   ['Microphone access is blocked.', 'الوصول إلى الميكروفون محظور.'],
   'lesson.speakFailed':  ["Couldn't hear you just now.", 'لم نتمكن من سماعك الآن.'],
+  // Hear it (real-speech clips)
+  'nav.hearIt':          ['Hear it', 'اسمعها'],
+  'hearIt.title':        ['Hear it', 'اسمعها'],
+  'hearIt.intro':        ['Hear how real people say any word or phrase — in real sentences, at natural speed.',
+                          'اسمع كيف يقول أشخاص حقيقيون أي كلمة أو عبارة — في جمل حقيقية وبسرعة طبيعية.'],
+  'hearIt.placeholder':  ['Type a word or phrase…', 'اكتب كلمة أو عبارة…'],
+  'hearIt.searchLabel':  ['Word or phrase', 'كلمة أو عبارة'],
+  'hearIt.search':       ['Search', 'بحث'],
+  'hearIt.language':     ['Language', 'اللغة'],
+  'hearIt.replay':       ['Replay', 'إعادة'],
+  'hearIt.previous':     ['Previous clip', 'المقطع السابق'],
+  'hearIt.next':         ['Next clip', 'المقطع التالي'],
+  'hearIt.translation':  ['Translation', 'الترجمة'],
+  'hearIt.romanization': ['Pinyin / reading', 'النطق بالحروف اللاتينية'],
+  'hearIt.context':      ['More context', 'سياق أكثر'],
+  'hearIt.noResults':    ['No clips yet for', 'لا توجد مقاطع بعد لـ'],
+  'hearIt.noResultsHint': ['We add new videos regularly — try another word.', 'نضيف مقاطع جديدة باستمرار — جرّب كلمة أخرى.'],
+  'hearIt.error':        ['Could not load clips. Try again.', 'تعذّر تحميل المقاطع. حاول مرة أخرى.'],
+  'hearIt.slowDown':     ['Too many searches — wait a moment.', 'عمليات بحث كثيرة — انتظر قليلًا.'],
+  'hearIt.shortcuts':    ['Tip: Space = replay · ← → = previous / next · S = slow',
+                          'تلميح: المسافة = إعادة · ← → = السابق / التالي · S = أبطأ'],
+  'admin.nav.hearItClips': ['Hear it clips', 'مقاطع اسمعها'],
 };
 
 async function main() {
