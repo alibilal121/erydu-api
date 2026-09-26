@@ -3,7 +3,7 @@
 | Phase | Status |
 |---|---|
 | 0 Inventory | done, approved; fixes in 4 PRs |
-| 1 Backend | done, waiting for OK: 5 🔴, 15 🟠, 16 🟡/🟢 (PHASE-1.md) |
+| 1 Backend | done; fixes in 7 erydu-api PRs (#13–#19) + 3 client PRs; #9 (DB baseline) and P1-18 (timezone) wait on owner input |
 | 2 Flutter | not started |
 | 3 Web | not started |
 | 4 Admin | not started |
