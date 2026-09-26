@@ -10,14 +10,34 @@ exports.getAllUsers = async (req, res, next) => {
   }
 };
 
+const ROLES = ['user', 'teacher', 'developer', 'admin'];
+const CONTENT_ROLES = ['none', 'author', 'reviewer', 'publisher'];
+
 exports.updateUserRole = async (req, res, next) => {
   try {
-    const { userId, role, content_role, feature_access } = req.body;
+    const { userId, role, content_role, feature_access } = req.body || {};
+    if (!userId || !ROLES.includes(role)) {
+      return res.status(400).json({ error: 'userId and a valid role (' + ROLES.join(', ') + ') are required' });
+    }
+    if (content_role && !CONTENT_ROLES.includes(content_role)) {
+      return res.status(400).json({ error: 'invalid content_role' });
+    }
+    if (Number(userId) === Number(req.user.userId)) {
+      return res.status(403).json({ error: 'You cannot change your own role' });
+    }
+    // Only a master admin can create or remove admins/developers.
+    const [[target]] = await require('../config/database').query('SELECT role FROM users WHERE id = ?', [userId]);
+    if (!target) return res.status(404).json({ error: 'User not found' });
+    const privileged = (r) => r === 'admin' || r === 'developer';
+    if ((privileged(role) || privileged(target.role)) && req.user.role !== 'admin') {
+      return res.status(403).json({ error: 'Only master admins can change admin or developer roles' });
+    }
     if (content_role || feature_access !== undefined) {
       await AdminService.updateUserRoleAndContent(userId, role, content_role, feature_access);
     } else {
       await AdminService.updateUserRole(userId, role);
     }
+    require('../middleware/admin').forget(userId);
     res.json({ message: 'User role updated' });
   } catch (err) {
     next(err);
@@ -55,6 +75,9 @@ exports.createUser = async (req, res, next) => {
     const { username, email, password, role, content_role } = req.body || {};
     if (!username || !email || !password) {
       return res.status(400).json({ error: 'username, email, and password are required' });
+    }
+    if ((role && !ROLES.includes(role)) || (content_role && !CONTENT_ROLES.includes(content_role))) {
+      return res.status(400).json({ error: 'invalid role or content_role' });
     }
     if (password.length < 6) {
       return res.status(400).json({ error: 'password must be at least 6 characters' });
