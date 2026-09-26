@@ -91,6 +91,7 @@ router.use('/media', mediaRoutes);
 
 // Learning — user
 router.use('/learning/gem-store', require('./gemStoreRoutes'));
+router.use('/learning/review', require('./vocabReviewRoutes'));
 router.use('/learning', learningRoutes);
 router.use('/learning', pushRoutes);
 router.use('/learning', require('./learning-aliases'));
