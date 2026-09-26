@@ -10,7 +10,7 @@ const srs = require('../../services/school/srsService');
 router.use(auth);
 const wrap = (fn) => (req, res) => fn(req, res).catch((e) => {
   console.error('[school/student]', e.message);
-  res.status(400).json({ error: e.message });
+  res.status(e.status || 400).json({ error: e.message });
 });
 
 // ── Browse ──
@@ -664,7 +664,7 @@ router.get('/assessment-attempts/:id', wrap(async (req, res) => {
 }));
 
 router.post('/assessment-attempts/:id/submit', wrap(async (req, res) => {
-  const result = await assessmentSvc.submitAttempt(req.params.id, req.body.answers || []);
+  const result = await assessmentSvc.submitAttempt(req.params.id, req.body.answers || [], req.user.userId);
   res.json(result);
 }));
 

@@ -178,9 +178,26 @@ router.get('/inventory', wrap(async (req, res) => {
     res.json(data);
   }));
 
-router.post('/finish-session', wrap(async (req, res) => {
+// The client reports what it earned; the server bounds it so a crafted
+// request can't mint currency. (School lessons call finishSession on the
+// server with xp 0 and aren't affected.)
+const MAX_SESSION_XP = 50;
+const MAX_SESSION_GEMS = 10;
+const bounded = (v, max) => Math.max(0, Math.min(max, Math.floor(Number(v) || 0)));
+const finishLimiter = require('express-rate-limit')({
+  windowMs: 60 * 60 * 1000,
+  max: 120,
+  keyGenerator: (req) => 'u' + uid(req),
+  message: { error: 'Too many sessions — slow down' },
+});
+router.post('/finish-session', finishLimiter, wrap(async (req, res) => {
   const { xp = 0, gems = 0, source = 'unknown', lesson_id } = req.body || {};
-  res.json(await svc.finishSession(uid(req), { xp, gems, source, lessonId: lesson_id || null }));
+  res.json(await svc.finishSession(uid(req), {
+    xp: bounded(xp, MAX_SESSION_XP),
+    gems: bounded(gems, MAX_SESSION_GEMS),
+    source: String(source).slice(0, 40),
+    lessonId: lesson_id || null,
+  }));
 }));
 
 
