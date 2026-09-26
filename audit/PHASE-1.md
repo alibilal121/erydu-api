@@ -100,3 +100,20 @@ Whether Apache on the server executes PHP or `.html` from /media; `trust proxy` 
 | fix/deps-audit | P1-13 |
 | fix/perf-chat-n1 | P1-20 |
 | (inside each batch) | P1-14 tests for each fix |
+
+## 7. Fixes (after the OK on 2026-09-26)
+Issues are grouped one per fix branch (erydu-api #5 to #12). Each PR re-ran the Phase 1 attacks on a local MariaDB. All 8 branches merge together cleanly: **98/98 tests** pass, and every attack is blocked on the combined code.
+
+| Issue | Branch / PRs | Covers | Status |
+|---|---|---|---|
+| #5 🔴 | fix/auth-2fa-bypass: erydu-api#13, daybook-web#1, daybook-admin#1, daybook-app#7 | P1-1, P1-11, P1-12, plus the admin 2FA secret leak found while fixing | PR open. Needs migration `2026-09-26-users-tokens-valid-after.sql`; deploy the clients with it |
+| #6 🔴 | fix/roles-admin-only: erydu-api#14 | P1-2, P1-3, P1-8 (plus the same bug in 7 more update helpers), P1-10 | PR open. Teacher behavior changes are listed in the PR |
+| #7 🔴 | fix/uploads-whitelist: erydu-api#15 | P1-4 | PR open. `/media` .htaccess on the HUMAN_CHECKLIST |
+| #9 🔴 | fix/db-baseline-migrations | P1-5, P1-15, P1-19 | **Waiting for the owner's schema export** |
+| #8 🟠 | fix/data-idor-rewards: erydu-api#16 | P1-6, P1-7 (auth only; server-side grading proposed), P1-9 | PR open. The points_ledger overwrite needs the schema (#9) |
+| #10 🟠 | fix/account-delete-utc: erydu-api#17 | P1-16, P1-17 | PR open, "Part of #10". **P1-18 timezone waits for the server timezone output** |
+| #11 🟠 | fix/deps-audit: erydu-api#18 | P1-13 | PR open (npm audit 0). Needs Node ≥ 18 on the server |
+| #12 🟠 | fix/perf-chat-n1: erydu-api#19 | P1-20 | PR open (output identical, 59 → 4 queries) |
+| — | tests (P1-14) | 78 new tests across the PRs (20 → 98) | done inside each PR |
+
+New findings while fixing (not fixed): the Flutter app's speaking submit sends no `prompt_id`, so it always gets a 400 (for Phase 2). Lesson answers remain visible to signed-in users because the apps grade on the device (server-side grading is proposed).

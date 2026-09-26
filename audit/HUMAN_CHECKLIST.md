@@ -32,3 +32,21 @@ Tick each item when done. Anything I could not verify from here is listed here w
 - [ ] **Check whether the web server runs files uploaded to /media.** On the server: `echo '<?php echo 1+1;' > /home/eryducom/realtime.erydu.com/media/t.php`, then open `https://realtime.erydu.com/media/t.php`. If it shows `2`, PHP runs there (critical). Delete the file afterwards. Then list suspicious uploads: `find /home/eryducom/realtime.erydu.com/media /home/eryducom/realtime.erydu.com/api/public/uploads -type f \( -name '*.php*' -o -name '*.html' -o -name '*.htm' -o -name '*.svg' -o -name '*.js' \) | head -50` and send me the output.
 - [ ] **Check who has teacher/developer/admin roles now**, since teachers currently have full admin power: `mysql -u eryducom_daily -p eryducom_daily -e "SELECT id,username,email,role,created_at FROM users WHERE role IN ('admin','developer','teacher') ORDER BY role"`. Confirm every account is expected. Also check impersonation history: `SELECT * FROM activity_logs WHERE action LIKE '%imperson%' ORDER BY created_at DESC LIMIT 50;`
 - [ ] **Server timezone:** run `date` and `mysql -e "SELECT @@global.time_zone, @@system_time_zone, NOW(), UTC_TIMESTAMP()"` on the server and send me the output (for P1-18).
+
+## Phase 1 fixes: deploy notes and manual checks
+- [ ] **Before deploying the API PR "Close 2FA bypasses" (erydu-api fix/auth-2fa-bypass):** run `migrations/2026-09-26-users-tokens-valid-after.sql` on the production DB (it adds one column with a default). Deploy the web, admin and app PRs of the same name together with it: old clients' "turn off 2FA" buttons don't send the now-required code.
+- [ ] **Google/Apple sign-in with 2FA** (ENV LIMIT, can't test here): on the web and on a phone, sign in with Google on an account that has 2FA on. You should get the code prompt, and after entering the code you're signed in. Repeat on an account without 2FA: it should sign in directly.
+- [ ] **Teacher accounts after the "Teachers no longer have admin power" PR:** log into the admin panel as a teacher. Learning, Curriculum, AI content and Translations should work. Users, Payments, Chat, Integrations, Push notifications and Schools should show errors (by design). Tell me if a teacher needs one of those back.
+- [ ] **Stop /media from running uploaded files.** Create `/home/eryducom/realtime.erydu.com/media/.htaccess` containing:
+  ```
+  Options -ExecCGI -Indexes
+  RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .phps .cgi .pl .py .sh
+  <FilesMatch "\.(php|phtml|php\d|phps|cgi|pl|py|sh|html?|js)$">
+    Require all denied
+  </FilesMatch>
+  <FilesMatch "\.svg$">
+    Header set Content-Security-Policy "script-src 'none'"
+  </FilesMatch>
+  Header set X-Content-Type-Options "nosniff"
+  ```
+  Then open any existing image under `https://realtime.erydu.com/media/images/…` to check it still loads. Also run the `find` command from the Phase 1 section above and delete any `.html`/`.svg`/`.php` files that nobody on your team uploaded on purpose.
