@@ -2,7 +2,7 @@
 
 | Phase | Status |
 |---|---|
-| 0 Inventory | in progress (waiting for build/test counts) |
+| 0 Inventory | done — waiting for your OK |
 | 1 Backend | not started |
 | 2 Flutter | not started |
 | 3 Web | not started |
