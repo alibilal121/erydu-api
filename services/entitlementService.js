@@ -62,18 +62,7 @@ async function hasCourseAccess(user, courseId) {
 
 // Pull the user from a Bearer token without rejecting anonymous
 // requests — several content routes are public for free courses.
-function optionalUser(req) {
-  if (req.user) return req.user;
-  const token = (req.headers.authorization || '').split(' ')[1];
-  if (!token) return null;
-  try {
-    const jwt = require('jsonwebtoken');
-    const { normaliseIdentity } = require('../middleware/auth');
-    return normaliseIdentity(jwt.verify(token, process.env.JWT_SECRET));
-  } catch {
-    return null;
-  }
-}
+const { optionalUser } = require('./tokenGuard');
 
 /**
  * Express middleware. `resolveCourseId(req)` returns the course the
@@ -85,7 +74,7 @@ function requireCourseAccess(resolveCourseId) {
       if (!(await isEnforced())) return next();
       const courseId = await resolveCourseId(req);
       if (!courseId) return next();
-      const user = optionalUser(req);
+      const user = await optionalUser(req);
       if (await hasCourseAccess(user, courseId)) return next();
       return res.status(403).json({
         error: 'You need to purchase this course first',

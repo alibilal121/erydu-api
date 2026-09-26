@@ -1,4 +1,5 @@
 const jwt = require('jsonwebtoken');
+const tokenGuard = require('../services/tokenGuard');
 
 /**
  * Normalise the JWT payload so that `req.user.userId` is THE canonical
@@ -26,7 +27,7 @@ function normaliseIdentity(decoded) {
   return { ...decoded, userId, id: userId };
 }
 
-module.exports = function (req, res, next) {
+module.exports = async function (req, res, next) {
   const authHeader = req.headers.authorization;
   if (!authHeader) {
     return res.status(401).json({ error: 'Authorization header missing' });
@@ -35,17 +36,21 @@ module.exports = function (req, res, next) {
   if (!token) {
     return res.status(401).json({ error: 'Authorization header malformed' });
   }
+  let user;
   try {
-    const decoded = jwt.verify(token, process.env.JWT_SECRET);
-    const user = normaliseIdentity(decoded);
-    if (!user) {
-      return res.status(401).json({ error: 'Token carries no user identity' });
-    }
-    req.user = user;
-    next();
+    user = normaliseIdentity(jwt.verify(token, process.env.JWT_SECRET));
   } catch (err) {
     return res.status(401).json({ error: 'Invalid token' });
   }
+  if (!user) {
+    return res.status(401).json({ error: 'Token carries no user identity' });
+  }
+  try {
+    req.user = await tokenGuard.check(user);
+  } catch (err) {
+    return res.status(err.status || 401).json({ error: err.message });
+  }
+  next();
 };
 
 module.exports.normaliseIdentity = normaliseIdentity;
