@@ -42,21 +42,20 @@ function presenceDbg(msg) {
 
 module.exports = function attachChatSocket(io) {
   // Auth middleware — verify JWT on connect
-  io.use((socket, next) => {
+  io.use(async (socket, next) => {
     try {
       const token = socket.handshake.auth?.token
                  || socket.handshake.headers?.authorization?.replace('Bearer ', '');
       if (!token) return next(new Error('No token'));
-      // No fallback secret: falling back to a well-known default like
-      // 'change_me' would let anyone forge a valid token if the env var
-      // were ever missing -- better to fail closed (jwt.verify throws on
-      // an undefined secret) than silently accept forged connections.
-      const decoded = jwt.verify(token, process.env.JWT_SECRET);
-      socket.userId = decoded.userId || decoded.id;
-      if (!socket.userId) return next(new Error('Invalid token payload'));
+      // No fallback secret: jwt.verify throws on an undefined secret, so a
+      // missing env var fails closed. tokenGuard also rejects pending-2FA
+      // and revoked tokens.
+      const user = await require('../services/tokenGuard').userFromToken(token);
+      socket.userId = user && user.userId;
+      if (!socket.userId) return next(new Error('Auth failed'));
       next();
     } catch (err) {
-      next(new Error('Auth failed: ' + err.message));
+      next(new Error('Auth failed'));
     }
   });
 

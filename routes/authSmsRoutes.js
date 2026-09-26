@@ -66,16 +66,14 @@ router.post('/verify-otp', verifyLimiter, async (req, res) => {
     let linked = false;
     const hdr = req.headers.authorization;
     if (hdr) {
-      try {
-        const jwt = require('jsonwebtoken');
-        const token = hdr.split(' ')[1];
-        const decoded = jwt.verify(token, process.env.JWT_SECRET);
+      const viewer = await require('../services/tokenGuard').optionalUser(req);
+      if (viewer) {
         await db.query(
           'UPDATE users SET phone = ?, phone_verified = 1 WHERE id = ?',
-          [r.phone, decoded.userId]
+          [r.phone, viewer.userId]
         );
         linked = true;
-      } catch { /* anonymous verify — just return ok */ }
+      } /* else anonymous verify — just return ok */
     }
 
     res.json({ ok: true, phone: r.phone, linked });

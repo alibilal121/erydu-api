@@ -36,8 +36,16 @@ router.post('/enable', async (req, res) => {
   } catch (e) { res.status(400).json({ error: e.message }); }
 });
 
+// Turning 2FA off needs a current TOTP (or backup) code, so a stolen
+// password alone can't remove the second factor.
 router.post('/disable', async (req, res) => {
   try {
+    const body = req.body || {};
+    const code = String(body.code ?? body.token ?? '').trim(); // the Flutter app sends `token`
+    if (!code) return res.status(400).json({ error: 'code required' });
+    // 6 digits = authenticator code; anything else is treated as a backup code.
+    if (/^\d{6}$/.test(code) && !body.useBackup) await Svc.verify(req.user.userId, code);
+    else await Svc.verifyBackup(req.user.userId, code);
     await Svc.disable(req.user.userId);
     res.json({ success: true });
   } catch (e) { res.status(400).json({ error: e.message }); }
