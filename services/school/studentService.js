@@ -36,8 +36,7 @@ async function listSubjectsForGrade(gradeId, lang = 'en', userId = null) {
     SELECT DISTINCT s.id, s.code, s.color,
            COALESCE(tt.trans_value, te.trans_value, s.code) AS name,
            (SELECT COUNT(*) FROM school_lessons l
-              JOIN school_units u ON u.id = l.unit_id
-              JOIN school_terms t ON t.id = u.term_id
+              JOIN school_terms t ON t.id = l.term_id
              WHERE t.grade_id = ? AND t.subject_id = s.id
                AND l.status = 'published') AS lesson_count
     FROM school_subjects s
