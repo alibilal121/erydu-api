@@ -5,23 +5,27 @@
  * Tests: presence (online/offline/last_seen), read receipts,
  *        reactions (add/replace/toggle), real-time sockets.
  *
- * Run: node scripts/test-chat-features.js
+ * Run against a LOCAL/staging API only (never production):
+ *   API_URL=http://localhost:8080 DB_USER=… DB_PASSWORD=… DB_NAME=… \
+ *   TEST_USER_A_EMAIL=… TEST_USER_A_PASSWORD=… TEST_USER_B_EMAIL=… TEST_USER_B_PASSWORD=… \
+ *   node scripts/test-chat-features.js
  */
 
 const { io } = require('socket.io-client');
+require('dotenv').config();
 const mysql = require('mysql2/promise');
 
-const BASE = process.env.API_URL || 'https://realtime.erydu.com';
+const BASE = process.env.API_URL || 'http://localhost:8080';
 const API = BASE + '/api';
 
 // ── DB (for verifying last_seen) ──
 let db = null;
 async function connectDb() {
   db = await mysql.createConnection({
-    host: 'localhost',
-    user: 'eryducom_daily',
-    password: 'Ali12857781$',
-    database: 'eryducom_daily',
+    host: process.env.DB_HOST || 'localhost',
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
+    database: process.env.DB_NAME,
   });
 }
 
@@ -101,8 +105,8 @@ function waitFor(socket, event, predicate = null, timeoutMs = 4000) {
 
 // ── Test state ──
 const users = {
-  a: { email: 'admin@yourdomain.com', password: 'admin123', token: null, id: null, socket: null },
-  b: { email: 'test@example.com',      password: 'testuser123', token: null, id: null, socket: null },
+  a: { email: process.env.TEST_USER_A_EMAIL, password: process.env.TEST_USER_A_PASSWORD, token: null, id: null, socket: null },
+  b: { email: process.env.TEST_USER_B_EMAIL, password: process.env.TEST_USER_B_PASSWORD, token: null, id: null, socket: null },
 };
 let convId = null;
 
