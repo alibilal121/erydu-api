@@ -8,6 +8,6 @@
 | 3 Web | done, waiting for OK: 1 🟠 (web PR #3), 5 🟡; web lesson flow verified in Phase 5 |
 | 4 Admin | done, waiting for OK: 1 🟠 (web#4, app#13), 3 🟡; admin content create verified in Phase 5 (course → exercises) |
 | 5 System tests | done, waiting for OK: 4 🟠 found on the real schema (all fixed), #9 🔴 fixed (PR #20); web lesson + chat + outage pass |
-| 6 Design system | not started |
-| 7 Docs | not started |
+| 6 Design system | done: tokens applied (web #5, admin #3); app already matched |
+| 7 Docs | done: PR erydu-api#23 (14 docs, learner guide + FAQ also in Arabic) |
 | 8 Go/No-Go | not started |
