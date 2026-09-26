@@ -4,10 +4,12 @@
  * Tests: conversations, messages, read receipts, presence, permissions,
  *        group ops, delete, reply, attachments, edge cases.
  *
- * Run: node scripts/test-chat.js
+ * Run against a LOCAL/staging API only (never production):
+ *   API_URL=http://localhost:8080/api TEST_USER_A_EMAIL=… TEST_USER_A_PASSWORD=… \
+ *   TEST_USER_B_EMAIL=… TEST_USER_B_PASSWORD=… node scripts/test-chat.js
  */
 
-const BASE = process.env.API_URL || 'https://realtime.erydu.com/api';
+const BASE = process.env.API_URL || 'http://localhost:8080/api';
 
 let passed = 0, failed = 0, skipped = 0;
 const results = [];
@@ -16,8 +18,8 @@ const results = [];
 const tok = { a: null, b: null };
 const uid = { a: null, b: null };
 // Known users in DB — pick two that exist
-let userA = { email: 'admin@yourdomain.com', password: 'admin123' };
-let userB = { email: 'test@example.com', password: 'testuser123' };
+let userA = { email: process.env.TEST_USER_A_EMAIL, password: process.env.TEST_USER_A_PASSWORD };
+let userB = { email: process.env.TEST_USER_B_EMAIL, password: process.env.TEST_USER_B_PASSWORD };
 
 // ── HTTP helper ────────────────────────────────────────
 async function req(method, path, body, token) {
@@ -66,8 +68,6 @@ async function setup() {
   // Try testuser
   let rB = await req('POST', '/users/login', userB);
   if (rB.status !== 200 || !rB.data?.token) {
-    // Try alternate password
-    rB = await req('POST', '/users/login', { email: 'testuser@example.com', password: 'password123' });
   }
   if (rB.status === 200 && rB.data?.token) {
     tok.b = rB.data.token; uid.b = rB.data.user?.id;
