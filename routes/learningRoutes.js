@@ -997,22 +997,50 @@ router.get('/gamification/summary', auth, async (req, res) => {
   });
 });
 
+// Daily quests with today's progress. Reads the real tables (daily_quests +
+// quest_progress); it used to query a non-existent user_quests table and
+// columns, so the error was swallowed and the list was always empty.
+// Returns an array carrying both the web's field names (target, progress,
+// reward) and the app's (targetValue, currentValue, xpReward).
 router.get('/gamification/quests', auth, async (req, res) => {
   const userId = req.user.userId;
-  const quests = await _safe(async () => {
+  const today = new Date().toISOString().slice(0, 10);
+  try {
     const [rows] = await db.query(
-      `SELECT q.id, q.title, q.description, q.target, q.reward_gems, q.icon,
-              COALESCE(uq.progress, 0) AS progress,
-              (SELECT COUNT(*) FROM user_quests WHERE user_id = ? AND quest_id = q.id AND completed = 1) AS completed
+      `SELECT q.id, q.title, q.title_ar, q.description, q.description_ar, q.icon,
+              q.quest_type, q.target_value, q.xp_reward,
+              COALESCE(p.current_value, 0) AS current_value,
+              COALESCE(p.completed, 0) AS completed,
+              COALESCE(p.reward_claimed, 0) AS reward_claimed
        FROM daily_quests q
-       LEFT JOIN user_quests uq ON uq.quest_id = q.id AND uq.user_id = ?
-       WHERE q.active = 1
+       LEFT JOIN quest_progress p
+         ON p.quest_id = q.id AND p.user_id = ? AND p.quest_date = ?
+       WHERE q.is_active = 1
+       ORDER BY q.order_number
        LIMIT 10`,
-      [userId, userId]
+      [userId, today]
     );
-    return rows;
-  }, []);
-  res.json({ quests });
+    res.json(rows.map((q) => ({
+      id: q.id,
+      title: q.title,
+      title_ar: q.title_ar,
+      description: q.description,
+      description_ar: q.description_ar,
+      icon: q.icon || '🎯',
+      questType: q.quest_type,
+      target: q.target_value,
+      targetValue: q.target_value,
+      progress: Number(q.current_value) || 0,
+      currentValue: Number(q.current_value) || 0,
+      reward: q.xp_reward,
+      xpReward: q.xp_reward,
+      completed: !!q.completed,
+      rewardClaimed: !!q.reward_claimed,
+    })));
+  } catch (e) {
+    console.error('[quests]', e.message);
+    res.status(500).json({ error: 'Could not load quests' });
+  }
 });
 
 router.get('/league', auth, async (req, res) => {
