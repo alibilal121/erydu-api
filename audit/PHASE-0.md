@@ -60,3 +60,12 @@ The 7 failing Flutter tests: 3 are live-API register tests. They fail here becau
 | DB | MariaDB 10.11.14 | — | **unknown (MySQL or MariaDB?)** |
 | Flutter / Dart | 3.44.9 / 3.12.2 | pubspec.lock: Flutter ≥ 3.44, Dart ≥ 3.12 | n/a (you build releases) |
 | Android | targetSdk = Flutter default 36, applicationId com.erydu.daybook | | |
+
+## 5. Fixes (after owner OK)
+
+| Finding | PR | Status |
+|---|---|---|
+| P0-1/2, P0-4, P0-7 | erydu-api [#4](https://github.com/alibilal121/erydu-api/pull/4) `fix/secrets-remove-credentials` | open; the DB and account password rotation is still HUMAN (issue #1 stays open) |
+| P0-3 | daybook-app [#4](https://github.com/alibilal121/daybook-app/pull/4) `fix/android-release-signing` | open; Android build NOT VERIFIED (ENV LIMIT: Android SDK host blocked) → HUMAN_CHECKLIST |
+| P0-5 | daybook-app [#5](https://github.com/alibilal121/daybook-app/pull/5) `fix/tests-no-live-api` | open; the suite goes from 7 to 4 failures |
+| P0-6 | daybook-app [#6](https://github.com/alibilal121/daybook-app/pull/6) `fix/lesson-double-mistake` | open; regression test added |

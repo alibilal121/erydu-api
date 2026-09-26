@@ -2,8 +2,8 @@
 
 | Phase | Status |
 |---|---|
-| 0 Inventory | done — waiting for your OK |
-| 1 Backend | not started |
+| 0 Inventory | done, approved; fixes in 4 PRs |
+| 1 Backend | done, waiting for OK: 5 🔴, 15 🟠, 16 🟡/🟢 (PHASE-1.md) |
 | 2 Flutter | not started |
 | 3 Web | not started |
 | 4 Admin | not started |
