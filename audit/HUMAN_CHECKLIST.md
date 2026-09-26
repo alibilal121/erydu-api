@@ -62,3 +62,7 @@ Tick each item when done. Anything I could not verify from here is listed here w
 ## Phase 3 (web)
 - [ ] **Which domain serves the web and admin apps?** The API only allows the browser origins `https://erydu.com` and `https://www.erydu.com`. If the web app runs at `https://realtime.erydu.com/app` (as in docs/SESSION-2026-09-12.md), browser POSTs would be refused with a 500. Tell me the real URL(s) and I'll check the list (or confirm that login works there today).
 - [ ] **Dark mode and the lesson flow on the real site:** open a lesson on a phone in dark mode; check contrast and that nothing is cut off. I couldn't run lessons here without the production content tables.
+
+## Phase 5: migrations (after merging erydu-api PR "Database baseline")
+- [ ] **Once, on the production server:** `cd /home/eryducom/realtime.erydu.com/api && npm run migrate -- --baseline` (creates `schema_migrations` and marks the baseline as applied; changes nothing else). Then run `npm run migrate` on every deploy. The first one applies the token-revocation column from the 2FA PR.
+- [ ] Before any migration on production: take a dump (`mysqldump -u eryducom_daily -p eryducom_daily > backup-$(date +%F).sql`).
