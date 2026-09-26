@@ -24,6 +24,9 @@ const FIELDS = {
   // After every N gates passed in one subject, the next gate stays locked
   // until the student passes N gates in another subject. 0 disables.
   adventure_cross_book_wave: { def: 5, min: 0, max: 20 },
+  // 1 = paid language courses require a course_access row server-side
+  // (services/entitlementService.js). 0 = not enforced (legacy behaviour).
+  enforce_paid_courses: { def: 0, min: 0, max: 1 },
 };
 
 const KEYS = Object.keys(FIELDS);
