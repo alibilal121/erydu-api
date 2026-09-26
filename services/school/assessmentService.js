@@ -1,4 +1,5 @@
 const db = require('../../config/database');
+const { pickColumns, setClause } = require('../../utils/safeColumns');
 const crypto = require('crypto');
 const itemSvc = require('./itemService');
 const uuid = () => crypto.randomUUID();
@@ -98,9 +99,9 @@ async function create(d) {
 }
 
 async function update(id, d) {
-  const cols = Object.keys(d).filter(k => !['id', 'blueprints', 'translations'].includes(k));
+  const cols = await pickColumns('school_assessments', d, ['blueprints', 'translations']);
   if (cols.length) {
-    const sets = cols.map(c => `${c} = ?`).join(', ');
+    const sets = setClause(cols);
     const vals = cols.map(c => d[c]);
     await db.query(`UPDATE school_assessments SET ${sets} WHERE id = ?`, [...vals, id]);
   }
@@ -134,9 +135,9 @@ async function addBlueprint(assessmentId, d) {
 }
 
 async function updateBlueprint(blueprintId, d) {
-  const cols = Object.keys(d).filter(k => k !== 'id' && k !== 'assessment_id');
+  const cols = await pickColumns('school_assessment_blueprints', d, ['assessment_id']);
   if (!cols.length) return null;
-  const sets = cols.map(c => `${c} = ?`).join(', ');
+  const sets = setClause(cols);
   const vals = cols.map(c => d[c]);
   await db.query(`UPDATE school_assessment_blueprints SET ${sets} WHERE id = ?`, [...vals, blueprintId]);
   const [rows] = await db.query(`SELECT * FROM school_assessment_blueprints WHERE id = ?`, [blueprintId]);

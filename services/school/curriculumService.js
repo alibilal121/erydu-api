@@ -1,4 +1,5 @@
 const db = require('../../config/database');
+const { pickColumns, setClause } = require('../../utils/safeColumns');
 const crypto = require('crypto');
 
 // ── Compute cached flags from content JSON ──
@@ -254,9 +255,10 @@ async function getById(t, id) {
   return rows[0] || null;
 }
 async function updateRow(t, id, data) {
-  const cols = Object.keys(data).filter(k => k !== 'id' && k !== 'translations');
+  // Only real, writable columns of the table (request keys are not trusted).
+  const cols = await pickColumns(t, data, ['translations']);
   if (!cols.length) return getById(t, id);
-  const sets = cols.map(c => `${c} = ?`).join(', ');
+  const sets = setClause(cols);
   const vals = cols.map(c => data[c]);
   await db.query(`UPDATE ${t} SET ${sets} WHERE id = ?`, [...vals, id]);
   return getById(t, id);
