@@ -99,9 +99,11 @@ class Admin2FAService {
     }
 
     // Try backup code
-    const backup = rows[0].backup_codes
-      ? JSON.parse(rows[0].backup_codes)
-      : [];
+    // backup_codes is a JSON column in production; the driver may hand it
+    // back already parsed (an array) or as text.
+    const raw = rows[0].backup_codes;
+    let backup = [];
+    try { backup = Array.isArray(raw) ? raw : (raw ? JSON.parse(raw) : []); } catch { backup = []; }
     const idx = backup.indexOf(String(code).toUpperCase());
     if (idx >= 0) {
       backup.splice(idx, 1);

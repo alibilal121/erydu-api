@@ -80,3 +80,15 @@ describe('admin 2FA', () => {
     expect(JSON.stringify(r.body)).not.toContain('JBSWY3DPEHPK3PXP');
   });
 });
+
+describe('admin 2FA backup codes (JSON column comes back parsed)', () => {
+  const app = () => mount('/admin/2fa', require('../routes/admin2faRoutes'));
+  test('disable with a backup code works when backup_codes is already an array', async () => {
+    db.query
+      .mockResolvedValueOnce([[{ enabled: 1 }]]) // status
+      .mockResolvedValueOnce([[{ secret: 'JBSWY3DPEHPK3PXP', enabled: 1, backup_codes: ['123456ABCD'] }]]) // verify
+      .mockResolvedValue([{}]); // backup update + delete
+    const r = await request(app()).post('/admin/2fa/disable').send({ code: '123456abcd' });
+    expect(r.status).toBe(200);
+  });
+});
