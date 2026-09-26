@@ -33,7 +33,11 @@ class Admin2FAService {
         [userId, secret]
       );
     } else {
-      secret = rows[0].secret;
+      // Never hand out the secret of an active 2FA: anyone holding only the
+      // password could then generate valid codes. Disable (with a code) first.
+      const err = new Error('2FA already enabled');
+      err.status = 409;
+      throw err;
     }
 
     const otpauth = speakeasy.otpauthURL({
