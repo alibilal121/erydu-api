@@ -1,6 +1,9 @@
 # WS3 — Consumer Navigation Cleanup: Audit + Proposal
 
-**Status:** Proposal only. Nothing changed.
+**Status:** Approved (full proposal) and built on `feat/nav-cleanup` in daybook-web and daybook-app. Changes from this draft:
+- Group titles still only expand and collapse, so each group keeps its landing page as an item with its own label and icon ("All practice", "Community") instead of a clickable title.
+- Exam history is reachable from the Mock exams page rather than as a tab.
+- Also fixed: on the web, `/lesson/` is now fullscreen. At phone width the tab bar was covering the lesson's Check button.
 **Sources of truth:**
 - React: `daybook-web/src/components/dashboard/navModel.js` (`NAV_SECTIONS`, `MOBILE_TABS`), used by `Sidebar.jsx`, `MobileDrawer.jsx` and `MobileNav.jsx`.
 - Flutter: `daybook-app/lib/screens/dashboard/dashboard_screen.dart` (`_navGroups`, `_standaloneLinks`, `_mobileTabs`, `_legalLinks`).
