@@ -58,3 +58,7 @@ Tick each item when done. Anything I could not verify from here is listed here w
 - [ ] **RTL and accessibility:** switch the app to Arabic, and set the phone's text size to the largest. Check the login, dashboard and lesson screens for clipped or overlapping text.
 - [ ] **Play Console:** READ_MEDIA_IMAGES/VIDEO/AUDIO need the "photo and video permissions" declaration, or should be removed if the system photo picker is enough.
 - [ ] **Secure token storage** (issue daybook-app #9): decide whether to move the token to flutter_secure_storage (about half a day, plus device testing).
+
+## Phase 3 (web)
+- [ ] **Which domain serves the web and admin apps?** The API only allows the browser origins `https://erydu.com` and `https://www.erydu.com`. If the web app runs at `https://realtime.erydu.com/app` (as in docs/SESSION-2026-09-12.md), browser POSTs would be refused with a 500. Tell me the real URL(s) and I'll check the list (or confirm that login works there today).
+- [ ] **Dark mode and the lesson flow on the real site:** open a lesson on a phone in dark mode; check contrast and that nothing is cut off. I couldn't run lessons here without the production content tables.
