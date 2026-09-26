@@ -167,7 +167,12 @@ function finish(lid, list) {
       id: `${lid}-e${pad(i + 1)}`, lesson_id: lid, order_number: i + 1,
       ...row,
       audio_url: _zh ? audioFor(_zh) : null,
-      metadata: { vocab_ids: [...new Set(_words.filter((w) => W[w]).map(vocabId))], ..._meta },
+      metadata: {
+        vocab_ids: [...new Set(_words.filter((w) => W[w]).map(vocabId))],
+        // Shown as "Hear it" chips after answering (real-speech clips).
+        words: [...new Set(_words.filter((w) => W[w]))],
+        ..._meta,
+      },
     };
   });
 }
