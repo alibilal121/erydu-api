@@ -1,4 +1,5 @@
 const db = require('../../config/database');
+const { pickColumns, setClause } = require('../../utils/safeColumns');
 const crypto = require('crypto');
 const uuid = () => crypto.randomUUID();
 
@@ -37,9 +38,9 @@ async function createSchool(d) {
 }
 
 async function updateSchool(id, d) {
-  const cols = Object.keys(d).filter(k => !['id','classes'].includes(k));
+  const cols = await pickColumns('school_schools', d, ['classes']);
   if (cols.length) {
-    const sets = cols.map(c => c + ' = ?').join(', ');
+    const sets = setClause(cols);
     const vals = cols.map(c => c === 'settings_json' && d[c] != null ? JSON.stringify(d[c]) : d[c]);
     await db.query('UPDATE school_schools SET ' + sets + ' WHERE id = ?', [...vals, id]);
   }
@@ -90,9 +91,9 @@ async function createClass(d) {
 }
 
 async function updateClass(id, d) {
-  const cols = Object.keys(d).filter(k => !['id','students'].includes(k));
+  const cols = await pickColumns('school_classes', d, ['students']);
   if (cols.length) {
-    const sets = cols.map(c => c + ' = ?').join(', ');
+    const sets = setClause(cols);
     const vals = cols.map(c => d[c]);
     await db.query('UPDATE school_classes SET ' + sets + ' WHERE id = ?', [...vals, id]);
   }
