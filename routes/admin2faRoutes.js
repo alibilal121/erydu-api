@@ -18,7 +18,7 @@ router.post('/setup', async (req, res) => {
       'SELECT username FROM users WHERE id = ?', [req.user.userId]
     );
     res.json(await Svc.setup(req.user.userId, rows[0].username));
-  } catch (e) { res.status(500).json({ error: e.message }); }
+  } catch (e) { res.status(e.status || 500).json({ error: e.message }); }
 });
 
 router.post('/enable', async (req, res) => {
@@ -29,11 +29,22 @@ router.post('/enable', async (req, res) => {
   } catch (e) { res.status(400).json({ error: e.message }); }
 });
 
+// Turning 2FA off needs a current code (TOTP or backup), so a stolen
+// password alone can't remove the second factor.
 router.post('/disable', async (req, res) => {
   try {
+    const { code } = req.body || {};
+    if (!code) return res.status(400).json({ error: 'code required' });
+    const status = await Svc.status(req.user.userId);
+    if (!status.enabled) return res.status(400).json({ error: '2FA not enabled' });
+    const ok = await Svc.verify(req.user.userId, String(code).trim());
+    if (!ok) return res.status(400).json({ error: 'Invalid code' });
     await Svc.disable(req.user.userId);
     res.json({ success: true });
-  } catch (e) { res.status(500).json({ error: e.message }); }
+  } catch (e) {
+    console.error('admin 2fa disable:', e.message);
+    res.status(500).json({ error: 'Could not disable 2FA' });
+  }
 });
 
 router.post('/verify', async (req, res) => {
