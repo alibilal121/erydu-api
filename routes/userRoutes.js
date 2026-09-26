@@ -139,7 +139,7 @@ router.post('/me/delete', auth, async (req, res) => {
       });
     }
 
-    const [[row]] = await db.query(
+    await db.query(
       `UPDATE users
        SET deletion_requested_at = NOW(),
            deletion_scheduled_at = DATE_ADD(NOW(), INTERVAL 30 DAY)
@@ -159,7 +159,7 @@ router.post('/me/delete', auth, async (req, res) => {
     });
   } catch (e) {
     console.error('[me/delete]', e);
-    res.status(500).json({ error: e.message });
+    res.status(500).json({ error: 'Could not schedule account deletion' });
   }
 });
 

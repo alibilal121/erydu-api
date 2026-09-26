@@ -39,6 +39,56 @@ function start() {
  * Send streak reminders to users who haven't practiced today.
  * Respects user's streak_reminder_hour setting.
  */
+// Tables that reference users without a foreign key (checked against the
+// production schema, docs/database-schema.sql), so deleting the user row
+// would leave their rows behind. Cleared explicitly, in one transaction with
+// the user row. Tables with FKs cascade or set NULL on their own.
+//
+// Deliberately kept: purchases, refunds, coupon redemptions and creator
+// earnings (financial records), and content other people use (marketplace
+// books/bundles/coupons, school items/classes/content versions).
+const USER_ROWS_WITHOUT_FK = [
+  // children first (linked by id, not by user)
+  ['DELETE rm FROM roleplay_messages rm JOIN roleplay_sessions rs ON rs.id = rm.session_id WHERE rs.user_id = ?'],
+  ['DELETE v FROM marketplace_review_votes v JOIN marketplace_reviews r ON r.id = v.review_id WHERE r.user_id = ?'],
+  // the user's own activity and personal data
+  ...[
+    'ai_usage_log', 'email_log', 'push_log', 'learning_events', 'league_history',
+    'legendary_progress', 'lesson_attempts', 'lesson_block_answers',
+    'marketplace_book_progress', 'marketplace_book_views', 'marketplace_reviews',
+    'marketplace_review_votes', 'marketplace_wishlist', 'message_reactions',
+    'message_stars', 'notifications', 'notification_preferences',
+    'practice_mistakes', 'roleplay_sessions', 'speaking_submissions',
+    'streak_wagers', 'teacher_applications', 'school_lesson_completions',
+    'vocab_review_schedules', 'content_assignments', 'creator_profiles',
+  ].map((t) => [`DELETE FROM ${t} WHERE user_id = ?`]),
+  ['UPDATE content_assignments SET assigned_by = NULL WHERE assigned_by = ?'],
+  ['DELETE FROM chat_reports WHERE reporter_id = ?'],
+  ['UPDATE chat_reports SET reported_user_id = NULL WHERE reported_user_id = ?'],
+];
+
+async function purgeUser(userId) {
+  const conn = await db.getConnection();
+  try {
+    await conn.beginTransaction();
+    for (const [sql] of USER_ROWS_WITHOUT_FK) {
+      try {
+        await conn.query(sql, [userId]);
+      } catch (e) {
+        // A table that doesn't exist on this install is fine.
+        if (e.code !== 'ER_NO_SUCH_TABLE') throw e;
+      }
+    }
+    await conn.query('DELETE FROM users WHERE id = ?', [userId]);
+    await conn.commit();
+  } catch (e) {
+    await conn.rollback().catch(() => {});
+    throw e;
+  } finally {
+    conn.release();
+  }
+}
+
 async function runStreakReminders() {
   try {
     const [[settings]] = await db.query(
@@ -178,21 +228,14 @@ async function purgeDeletedUsers() {
 
     for (const user of eligible) {
       try {
-        // Soft markers in activity log before the FK wipe
+        await purgeUser(user.id);
+        // Audit marker without personal data (the account is gone).
         await db.query(
           `INSERT INTO activity_logs (user_id, action, details, created_at)
            VALUES (NULL, 'ACCOUNT_PURGED', ?, NOW())`,
-          [JSON.stringify({
-            purged_user_id: user.id,
-            email: user.email,
-            username: user.username,
-            scheduled_at: user.deletion_scheduled_at,
-          })]
+          [JSON.stringify({ purged_user_id: user.id, scheduled_at: user.deletion_scheduled_at })]
         ).catch(() => {});
-
-        // Hard delete — FKs cascade or set null
-        await db.query('DELETE FROM users WHERE id = ?', [user.id]);
-        console.log(`[purge] deleted user ${user.id} (${user.email})`);
+        console.log(`[purge] deleted user ${user.id}`);
       } catch (e) {
         console.error(`[purge] failed for user ${user.id}:`, e.message);
       }
@@ -202,5 +245,5 @@ async function purgeDeletedUsers() {
   }
 }
 
-module.exports = { start };
+module.exports = { start, purgeUser };
 
