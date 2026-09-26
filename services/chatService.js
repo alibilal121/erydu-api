@@ -117,16 +117,42 @@ class ChatService {
       [userId, userId]
     );
 
-    // For each conversation, load participants (for showing name/avatar in direct)
-    const conversations = [];
-    for (const r of rows) {
-      const [parts] = await db.query(
-        `SELECT u.id, u.username, u.last_seen
+    // Participants of all listed conversations in one query (was one query
+    // per conversation), grouped by conversation.
+    const convIds = rows.map(r => r.id);
+    const partsByConv = new Map(convIds.map(id => [id, []]));
+    if (convIds.length) {
+      const [allParts] = await db.query(
+        `SELECT p.conversation_id, u.id, u.username, u.last_seen
          FROM conversation_participants p
          JOIN users u ON u.id = p.user_id
-         WHERE p.conversation_id = ? AND p.left_at IS NULL AND p.deleted_at IS NULL`,
-        [r.id]
+         WHERE p.conversation_id IN (?) AND p.left_at IS NULL AND p.deleted_at IS NULL`,
+        [convIds]
       );
+      for (const { conversation_id, ...u } of allParts) {
+        if (partsByConv.has(conversation_id)) partsByConv.get(conversation_id).push(u);
+      }
+    }
+
+    // Readers of my own last messages, one query for all conversations
+    // (was one per conversation). Excludes my own message_reads row.
+    const myLastIds = rows
+      .filter(r => r.last_message_sender_id === userId && r.last_msg_id)
+      .map(r => r.last_msg_id);
+    const readersByMsg = new Map();
+    if (myLastIds.length) {
+      const [readRows] = await db.query(
+        `SELECT message_id, COUNT(DISTINCT user_id) AS readers
+         FROM message_reads WHERE message_id IN (?) AND user_id != ?
+         GROUP BY message_id`,
+        [myLastIds, userId]
+      );
+      for (const rr of readRows) readersByMsg.set(Number(rr.message_id), Number(rr.readers));
+    }
+
+    const conversations = [];
+    for (const r of rows) {
+      const parts = partsByConv.get(r.id) || [];
 
       const otherParticipants = parts.filter(p => p.id !== userId);
 
@@ -153,11 +179,8 @@ class ChatService {
         // never look "unread" to them elsewhere), and counting that
         // toward "read by others" made the list preview show blue ticks
         // the instant a message was sent, before the recipient ever saw it.
-        const [[{ readers }]] = await db.query(
-          `SELECT COUNT(DISTINCT user_id) AS readers FROM message_reads WHERE message_id = ? AND user_id != ?`,
-          [r.last_msg_id, userId]
-        );
-        lastMessageRead = Number(readers) >= otherParticipants.length;
+        const readers = readersByMsg.get(Number(r.last_msg_id)) || 0;
+        lastMessageRead = readers >= otherParticipants.length;
       }
 
       conversations.push({
