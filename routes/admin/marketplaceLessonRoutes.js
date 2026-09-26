@@ -39,6 +39,11 @@ async function ownsLesson(req) {
   const [[l]] = await db.query('SELECT book_id FROM marketplace_book_lessons WHERE id = ?', [req.params.id]);
   return l ? assertOwnsBook(req, l.book_id) : false;
 }
+async function ownsUnitId(req, unitId) {
+  const [[u]] = await db.query('SELECT book_id FROM marketplace_book_units WHERE id = ?', [unitId]);
+  return u ? assertOwnsBook(req, u.book_id) : false;
+}
+const NOT_YOURS = { error: 'Not your book' };
 
 // ── Book CRUD (creator scope) ──────────────────────────────────────
 
@@ -101,6 +106,7 @@ router.post('/books/:id/submit', wrap(async (req, res) => {
 }));
 
 router.get('/books/:bookId/units', wrap(async (req, res) => {
+  if (!await assertOwnsBook(req, req.params.bookId)) return res.status(403).json(NOT_YOURS);
   const [rows] = await db.query('SELECT * FROM marketplace_book_units WHERE book_id = ? ORDER BY rank_order', [req.params.bookId]);
   res.json(rows);
 }));
@@ -131,6 +137,7 @@ router.delete('/units/:id', wrap(async (req, res) => {
 }));
 
 router.get('/units/:unitId/lessons', wrap(async (req, res) => {
+  if (!await ownsUnitId(req, req.params.unitId)) return res.status(403).json(NOT_YOURS);
   const [rows] = await db.query(
     'SELECT id, unit_id, book_id, code, title_ar, title_en, title_ku, summary_ar, estimated_minutes, game_type, rank_order, status, exercise_block_count, ' +
     'LENGTH(content_json) AS draft_size, LENGTH(content_json_published) AS pub_size ' +
@@ -139,6 +146,7 @@ router.get('/units/:unitId/lessons', wrap(async (req, res) => {
 }));
 
 router.get('/books/:bookId/lessons', wrap(async (req, res) => {
+  if (!await assertOwnsBook(req, req.params.bookId)) return res.status(403).json(NOT_YOURS);
   const [rows] = await db.query(
     'SELECT id, unit_id, book_id, code, title_ar, title_en, title_ku, summary_ar, estimated_minutes, game_type, rank_order, status, exercise_block_count, ' +
     'LENGTH(content_json) AS draft_size, LENGTH(content_json_published) AS pub_size ' +
@@ -147,6 +155,7 @@ router.get('/books/:bookId/lessons', wrap(async (req, res) => {
 }));
 
 router.get('/lessons/:id', wrap(async (req, res) => {
+  if (!await ownsLesson(req)) return res.status(403).json(NOT_YOURS);
   const [[row]] = await db.query('SELECT * FROM marketplace_book_lessons WHERE id = ?', [req.params.id]);
   if (!row) return res.status(404).json({ error: 'Lesson not found' });
   res.json(row);
@@ -154,6 +163,7 @@ router.get('/lessons/:id', wrap(async (req, res) => {
 
 router.post('/lessons', wrap(async (req, res) => {
   if (!await assertOwnsBook(req, req.body.book_id)) return res.status(403).json({ error: 'Not your book' });
+  if (req.body.unit_id && !await ownsUnitId(req, req.body.unit_id)) return res.status(403).json(NOT_YOURS);
   const id = rid('ml_');
   const { unit_id, book_id, title_ar, title_en, title_ku, code, game_type, rank_order, estimated_minutes, summary_ar } = req.body;
   await db.query('INSERT INTO marketplace_book_lessons (id, unit_id, book_id, code, title_ar, title_en, title_ku, summary_ar, game_type, rank_order, estimated_minutes, status) ' +
@@ -164,6 +174,7 @@ router.post('/lessons', wrap(async (req, res) => {
 
 router.put('/lessons/:id', wrap(async (req, res) => {
   if (!await ownsLesson(req)) return res.status(403).json({ error: 'Not your book' });
+  if (req.body.unit_id && !await ownsUnitId(req, req.body.unit_id)) return res.status(403).json(NOT_YOURS);
   const fields = []; const params = [];
   for (const k of ['title_ar','title_en','title_ku','code','game_type','rank_order','estimated_minutes','summary_ar','unit_id','content_json','has_custom_layout','exercise_block_count'])
     if (req.body[k] !== undefined) {
@@ -178,6 +189,7 @@ router.put('/lessons/:id', wrap(async (req, res) => {
 
 // ── Content (studio) ─────────────────────────────────────────────────
 router.get('/lessons/:id/content', wrap(async (req, res) => {
+  if (!await ownsLesson(req)) return res.status(403).json(NOT_YOURS);
   const [[row]] = await db.query(
     'SELECT id, content_json, content_json_published, status, exercise_block_count, has_custom_layout FROM marketplace_book_lessons WHERE id = ?',
     [req.params.id]
@@ -215,6 +227,7 @@ router.put('/lessons/:id/content', wrap(async (req, res) => {
 }));
 
 router.get('/lessons/:id/path', wrap(async (req, res) => {
+  if (!await ownsLesson(req)) return res.status(403).json(NOT_YOURS);
   const [[self]] = await db.query('SELECT id, unit_id, book_id, rank_order FROM marketplace_book_lessons WHERE id = ?', [req.params.id]);
   if (!self) return res.status(404).json({ error: 'Lesson not found' });
   const [[book]] = await db.query('SELECT id, title_ar, title_en FROM marketplace_books WHERE id = ?', [self.book_id]);

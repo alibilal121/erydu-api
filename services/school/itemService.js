@@ -1,4 +1,5 @@
 const db = require('../../config/database');
+const { pickColumns, setClause } = require('../../utils/safeColumns');
 const crypto = require('crypto');
 const Ajv = require('ajv');
 const templateSvc = require('./templateService');
@@ -204,9 +205,9 @@ async function update(id, d) {
     throw new Error('Payload invalid: ' + msg);
   }
 
-  const cols = Object.keys(d).filter(k => !['id', 'skill_ids', 'distractors'].includes(k));
+  const cols = await pickColumns('school_items', d, ['skill_ids', 'distractors']);
   if (cols.length) {
-    const sets = cols.map(c => `${c} = ?`).join(', ');
+    const sets = setClause(cols);
     const vals = cols.map(c => c === 'payload_json' ? JSON.stringify(d[c]) : d[c]);
     await db.query(`UPDATE school_items SET ${sets} WHERE id = ?`, [...vals, id]);
   }

@@ -52,7 +52,10 @@ router.get('/backup', async (req, res) => {
     const backup = {};
     for (const table of tables) {
       const [rows] = await db.query(`SELECT * FROM ${table}`);
-      backup[table] = rows;
+      // Never export credentials: a backup file is easy to leak.
+      backup[table] = table === 'users'
+        ? rows.map(({ password_hash, ...safe }) => safe)
+        : rows;
     }
     backup._meta = {
       exportedAt: new Date().toISOString(),
@@ -68,44 +71,12 @@ router.get('/backup', async (req, res) => {
   }
 });
 
-router.post('/backup/restore', async (req, res) => {
-  try {
-    const { data } = req.body;
-    if (!data || typeof data !== 'object') {
-      return res.status(400).json({ error: 'Invalid backup data' });
-    }
-    const required = ['users', 'widgets', 'widget_submissions'];
-    for (const table of required) {
-      if (!data[table]) {
-        return res.status(400).json({ error: `Missing table: ${table}` });
-      }
-    }
-    await db.query('START TRANSACTION');
-    try {
-      await db.query('SET FOREIGN_KEY_CHECKS = 0');
-      const tables = ['activity_logs', 'user_settings', 'user_widget_installs', 'points_ledger', 'widget_submissions', 'widgets', 'users'];
-      for (const table of tables) {
-        await db.query(`DELETE FROM ${table}`);
-      }
-      await db.query('SET FOREIGN_KEY_CHECKS = 1');
-      for (const table of tables) {
-        if (data[table] && data[table].length > 0) {
-          const columns = Object.keys(data[table][0]).join(', ');
-          const placeholders = data[table].map(() => `(${Object.keys(data[table][0]).map(() => '?').join(', ')})`).join(', ');
-          const values = data[table].flatMap(row => Object.values(row));
-          await db.query(`INSERT INTO ${table} (${columns}) VALUES ${placeholders}`, values);
-        }
-      }
-      await db.query('COMMIT');
-      res.json({ message: 'Backup restored successfully' });
-    } catch (err) {
-      await db.query('ROLLBACK');
-      throw err;
-    }
-  } catch (err) {
-    console.error(err);
-    res.status(500).json({ error: err.message });
-  }
+// Restoring from an uploaded JSON file is disabled: it wiped the users table
+// (cascading into related tables), took column names from the request body
+// and was not atomic. Restore from a mysqldump instead
+// (see docs/backup-restore.md).
+router.post('/backup/restore', (req, res) => {
+  res.status(410).json({ error: 'Restore from the admin panel is disabled. Restore from a database dump.' });
 });
 
 // ====== Impersonation ======
@@ -117,6 +88,10 @@ router.post('/impersonate/:userId', async (req, res) => {
       return res.status(404).json({ error: 'User not found' });
     }
     const user = users[0];
+    // Impersonating staff would hand out their privileges.
+    if (['admin', 'developer'].includes(user.role)) {
+      return res.status(403).json({ error: 'Admin and developer accounts cannot be impersonated' });
+    }
     const token = jwt.sign(
       { userId: user.id, username: user.username, role: user.role, impersonated: true, adminId: req.user.userId },
       process.env.JWT_SECRET,
