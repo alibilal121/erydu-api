@@ -50,3 +50,11 @@ Tick each item when done. Anything I could not verify from here is listed here w
   Header set X-Content-Type-Options "nosniff"
   ```
   Then open any existing image under `https://realtime.erydu.com/media/images/…` to check it still loads. Also run the `find` command from the Phase 1 section above and delete any `.html`/`.svg`/`.php` files that nobody on your team uploaded on purpose.
+
+## Phase 2 (Flutter): device checks (can't run here)
+- [ ] **Release build smoke test** (Android and iOS, release mode): first launch → register → pick a language → finish one lesson → review → Hear it (a clip plays) → log out and back in. Note anything broken.
+- [ ] **Speaking** (after PR "Speaking submissions" and the API upload PR): record one speaking answer. It should show "submitted", and the admin speaking queue should list it.
+- [ ] **Offline:** download a school lesson, switch on airplane mode, open it, answer, then go back online. Progress should sync. Also: the chat shows an offline state, not an endless spinner.
+- [ ] **RTL and accessibility:** switch the app to Arabic, and set the phone's text size to the largest. Check the login, dashboard and lesson screens for clipped or overlapping text.
+- [ ] **Play Console:** READ_MEDIA_IMAGES/VIDEO/AUDIO need the "photo and video permissions" declaration, or should be removed if the system photo picker is enough.
+- [ ] **Secure token storage** (issue daybook-app #9): decide whether to move the token to flutter_secure_storage (about half a day, plus device testing).
