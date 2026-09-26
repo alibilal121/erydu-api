@@ -8,12 +8,12 @@
  * Optional env vars:
  *   API_URL=https://realtime.erydu.com/api
  *   TEST_EMAIL=admin@yourdomain.com
- *   TEST_PASSWORD=admin123
+ *   TEST_PASSWORD=<password>
  */
 
 const BASE = process.env.API_URL || 'https://realtime.erydu.com/api';
-const EMAIL = process.env.TEST_EMAIL || 'admin@yourdomain.com';
-const PASSWORD = process.env.TEST_PASSWORD || 'admin123';
+const EMAIL = process.env.TEST_EMAIL;
+const PASSWORD = process.env.TEST_PASSWORD;
 
 let token = '';
 let userId = null;
