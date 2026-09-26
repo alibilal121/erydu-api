@@ -1,6 +1,6 @@
 # WS2 — HSK1 Pilot (Chinese): Audit + Sub-plan
 
-**Status:** Proposal only. Nothing implemented; no data touched.
+**Status:** Decided and built — see `docs/ws2-hsk1-report.md`. Decisions: D1 → **restructure `chinese-basics`** (not a new course); D2 HSK 2.0 L1; D3 on-device speech grading; D4/D5 out of scope. The §3 table below was the draft; the final word assignment is in the report.
 **Audited:** `erydu-api` `e2e1873`, `daybook-web` `0c04b76`, `daybook-app` `72d4b20` (2026-09-26).
 **Caveat:** live data (`GET /api/learning/...`) was **not** re-checked, because this session's network policy blocks `realtime.erydu.com`. The current Chinese content below comes from the seed scripts (`scripts/seed-chinese-unit-1.js`, `seed-unit-2..4.js`). It should be confirmed against live data before the seed is run.
 
