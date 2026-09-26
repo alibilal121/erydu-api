@@ -138,7 +138,9 @@ router.get('/lessons/:id', async (req, res) => {
 
 // ==================== EXERCISES ====================
 
-router.get('/lessons/:lessonId/exercises', requireCourseAccess(fromLessonParam()), async (req, res) => {
+// Exercises carry correct_answer (the apps grade on the device), so they are
+// only served to signed-in users.
+router.get('/lessons/:lessonId/exercises', auth, requireCourseAccess(fromLessonParam()), async (req, res) => {
   try {
     const [rows] = await db.query(
       'SELECT * FROM exercises WHERE lesson_id = ? ORDER BY difficulty',
@@ -151,7 +153,7 @@ router.get('/lessons/:lessonId/exercises', requireCourseAccess(fromLessonParam()
   }
 });
 
-router.get('/exercises/:id', requireCourseAccess(fromExerciseParam()), async (req, res) => {
+router.get('/exercises/:id', auth, requireCourseAccess(fromExerciseParam()), async (req, res) => {
   try {
     const [rows] = await db.query('SELECT * FROM exercises WHERE id = ?', [req.params.id]);
     if (rows.length === 0) {
