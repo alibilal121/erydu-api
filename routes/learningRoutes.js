@@ -7,6 +7,7 @@ const RewardsConfig = require('../services/economy/rewardsConfig');
 const { getMaxHearts } = require('../utils/gameSettings');
 const auth = require('../middleware/auth');
 const LeagueService = require('../services/leagueService');
+const { requireCourseAccess, fromLessonParam, fromExerciseParam } = require('../services/entitlementService');
 const { localizeRows, localizeRow, getLang } = require('../helpers/i18nContent');
 // Social activity is optional — safe to skip if missing
 let socialRecord = null;
@@ -137,7 +138,7 @@ router.get('/lessons/:id', async (req, res) => {
 
 // ==================== EXERCISES ====================
 
-router.get('/lessons/:lessonId/exercises', async (req, res) => {
+router.get('/lessons/:lessonId/exercises', requireCourseAccess(fromLessonParam()), async (req, res) => {
   try {
     const [rows] = await db.query(
       'SELECT * FROM exercises WHERE lesson_id = ? ORDER BY difficulty',
@@ -150,7 +151,7 @@ router.get('/lessons/:lessonId/exercises', async (req, res) => {
   }
 });
 
-router.get('/exercises/:id', async (req, res) => {
+router.get('/exercises/:id', requireCourseAccess(fromExerciseParam()), async (req, res) => {
   try {
     const [rows] = await db.query('SELECT * FROM exercises WHERE id = ?', [req.params.id]);
     if (rows.length === 0) {
@@ -163,7 +164,7 @@ router.get('/exercises/:id', async (req, res) => {
   }
 });
 
-router.post('/exercises/:id/submit', auth, async (req, res) => {
+router.post('/exercises/:id/submit', auth, requireCourseAccess(fromExerciseParam()), async (req, res) => {
   try {
     const { answer } = req.body;
     const [rows] = await db.query('SELECT * FROM exercises WHERE id = ?', [req.params.id]);
@@ -282,7 +283,7 @@ async function checkAchievements(conn, userId) {
 }
 
 // ── Save partial lesson progress (called after each answer) ──
-router.post('/progress/attempt/:lessonId', auth, async (req, res) => {
+router.post('/progress/attempt/:lessonId', auth, requireCourseAccess(fromLessonParam()), async (req, res) => {
   try {
     const { lessonId } = req.params;
     const {
@@ -386,7 +387,7 @@ router.post('/progress/hearts/refill', auth, async (req, res) => {
 });
 
 // ── POST /progress/lesson/:lessonId (enhanced) ────
-router.post('/progress/lesson/:lessonId', auth, async (req, res) => {
+router.post('/progress/lesson/:lessonId', auth, requireCourseAccess(fromLessonParam()), async (req, res) => {
   const conn = await db.getConnection();
   try {
     await conn.beginTransaction();
