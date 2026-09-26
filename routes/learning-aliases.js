@@ -166,31 +166,68 @@ router.get('/speaking/prompts/:id', auth, async (req, res) => {
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
-const SPEAKING_DIR = '/home/eryducom/realtime.erydu.com/media/audio/speaking';
+const SPEAKING_DIR = path.join(process.env.MEDIA_ROOT || '/home/eryducom/realtime.erydu.com/media', 'audio', 'speaking');
 fs.mkdirSync(SPEAKING_DIR, { recursive: true });
 
+// Audio only. The stored extension comes from the (whitelisted) MIME type,
+// never from the uploaded file name: /media is served by the web server,
+// which picks handlers by extension.
+const SPEAKING_AUDIO = {
+  'audio/webm': '.webm',
+  'audio/ogg': '.ogg',
+  'audio/opus': '.opus',
+  'audio/mpeg': '.mp3',
+  'audio/mp3': '.mp3',
+  'audio/wav': '.wav',
+  'audio/x-wav': '.wav',
+  'audio/mp4': '.m4a',
+  'audio/m4a': '.m4a',
+  'audio/x-m4a': '.m4a',
+  'audio/aac': '.aac',
+  'video/webm': '.webm', // some browsers label MediaRecorder audio as video/webm
+};
 const upload = multer({
   storage: multer.diskStorage({
     destination: (req, file, cb) => cb(null, SPEAKING_DIR),
     filename: (req, file, cb) => {
-      const ext = path.extname(file.originalname || '') || '.webm';
-      cb(null, 'sp_' + req.user.userId + '_' + Date.now() + ext);
+      cb(null, 'sp_' + req.user.userId + '_' + Date.now() + SPEAKING_AUDIO[file.mimetype]);
     },
   }),
   limits: { fileSize: 20 * 1024 * 1024 },
+  fileFilter: (req, file, cb) => {
+    const mime = String(file.mimetype || '').split(';')[0].trim().toLowerCase();
+    file.mimetype = mime;
+    if (SPEAKING_AUDIO[mime]) cb(null, true);
+    else cb(Object.assign(new Error('Unsupported audio type: ' + (mime || 'unknown')), { status: 400 }));
+  },
 });
+// Multer errors (wrong type, too big) → 400 instead of an unhandled 500.
+function speakingUpload(req, res, next) {
+  upload.single('audio')(req, res, (err) => {
+    if (!err) return next();
+    const status = err.status || (err instanceof multer.MulterError ? 400 : 500);
+    res.status(status).json({ error: status === 400 ? err.message : 'Upload failed' });
+  });
+}
 
-router.post('/speaking/submissions', auth, upload.single('audio'), async (req, res) => {
+router.post('/speaking/submissions', auth, speakingUpload, async (req, res) => {
+  // Don't leave an orphan file on disk when the request fails.
+  const discard = () => { if (req.file) fs.unlink(req.file.path, () => {}); };
   try {
     const userId = req.user.userId;
     const promptId = (req.body && req.body.prompt_id) || req.query.prompt_id;
-    if (!promptId) return res.status(400).json({ error: 'prompt_id required' });
+    if (!promptId) { discard(); return res.status(400).json({ error: 'prompt_id required' }); }
 
     let audioUrl = null;
     if (req.file) {
       audioUrl = '/media/audio/speaking/' + req.file.filename;
     } else if (req.body && req.body.audio_url) {
-      audioUrl = req.body.audio_url;
+      // Already-uploaded file: our own media path or an https URL only.
+      const u = String(req.body.audio_url);
+      if (u.includes('..') || !/^\/media\/[\w\-./]+$/.test(u) && !/^https:\/\/[^\s"'<>]+$/.test(u)) {
+        return res.status(400).json({ error: 'invalid audio_url' });
+      }
+      audioUrl = u;
     } else {
       return res.status(400).json({ error: 'audio file required' });
     }
@@ -206,6 +243,7 @@ router.post('/speaking/submissions', auth, upload.single('audio'), async (req, r
 
     res.status(201).json({ id: r.insertId, status: 'pending', audio_url: audioUrl });
   } catch (e) {
+    discard();
     console.error('speaking submission:', e);
     res.status(500).json({ error: e.message });
   }
