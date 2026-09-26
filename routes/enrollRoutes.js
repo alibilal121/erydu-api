@@ -3,6 +3,7 @@ const router = express.Router();
 const db = require('../config/database');
 const { getMaxHearts } = require('../utils/gameSettings');
 const auth = require('../middleware/auth');
+const { requireCourseAccess } = require('../services/entitlementService');
 
 router.use(auth);
 
@@ -27,7 +28,7 @@ router.get('/enrolled', async (req, res) => {
 });
 
 // Enroll in a course (and make it active)
-router.post('/enroll', async (req, res) => {
+router.post('/enroll', requireCourseAccess((req) => req.body?.courseId || null), async (req, res) => {
   const userId = req.user.userId;
   const { courseId } = req.body || {};
   if (!courseId) return res.status(400).json({ error: 'courseId required' });
