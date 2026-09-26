@@ -101,6 +101,17 @@ router.put('/me', auth, async (req, res) => {
 const bcrypt = require('bcryptjs');
 
 // ── POST /users/me/delete — schedule deletion in 30 days ──────────────
+// "Log out everywhere": every token issued so far stops working.
+router.post('/me/logout-all', auth, async (req, res) => {
+  try {
+    await require('../services/tokenGuard').revokeAll(req.user.userId);
+    res.json({ success: true });
+  } catch (e) {
+    console.error('logout-all:', e.message);
+    res.status(500).json({ error: 'Could not log out other sessions' });
+  }
+});
+
 router.post('/me/delete', auth, async (req, res) => {
   try {
     const { password, confirm } = req.body || {};

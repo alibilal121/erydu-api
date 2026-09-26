@@ -5,6 +5,20 @@ const bcrypt = require('bcryptjs');
 const db = require('../config/database');
 const Mail = require('../services/mailService');
 const { passwordResetLimiter } = require('../middleware/rateLimiter');
+const tokenGuard = require('../services/tokenGuard');
+const rateLimit = require('express-rate-limit');
+
+// Guessing reset tokens: its own budget, separate from /forgot's 3 per hour.
+const resetSubmitLimiter = rateLimit({
+  windowMs: 60 * 60 * 1000,
+  max: 10,
+  message: { error: 'Too many password reset attempts. Try again later.' },
+});
+
+// Only a SHA-256 of each reset token is stored, so a leaked DB or backup
+// can't be used to reset passwords. (Tokens issued before this change stop
+// working; they expire within an hour anyway.)
+const hashToken = (t) => crypto.createHash('sha256').update(String(t)).digest('hex');
 
 // Request reset
 router.post('/forgot', passwordResetLimiter, async (req, res) => {
@@ -23,10 +37,12 @@ router.post('/forgot', passwordResetLimiter, async (req, res) => {
     const token = crypto.randomBytes(32).toString('hex');
     const expiresAt = new Date(Date.now() + 60 * 60 * 1000);
 
+    // One live token per user: older unused ones stop working.
+    await db.query('UPDATE password_resets SET used = TRUE WHERE user_id = ? AND used = FALSE', [u.id]);
     await db.query(
       `INSERT INTO password_resets (user_id, token, expires_at)
        VALUES (?, ?, ?)`,
-      [u.id, token, expiresAt]
+      [u.id, hashToken(token), expiresAt]
     );
 
     await Mail.sendPasswordReset(email, u.username, token, u.id);
@@ -43,14 +59,14 @@ router.get('/verify/:token', async (req, res) => {
     const [rows] = await db.query(
       `SELECT id FROM password_resets
        WHERE token = ? AND expires_at > NOW() AND used = FALSE`,
-      [req.params.token]
+      [hashToken(req.params.token)]
     );
     res.json({ valid: rows.length > 0 });
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
 // Reset password
-router.post('/reset', async (req, res) => {
+router.post('/reset', resetSubmitLimiter, async (req, res) => {
   try {
     const { token, password } = req.body;
     if (!token || !password || password.length < 6) {
@@ -60,14 +76,21 @@ router.post('/reset', async (req, res) => {
     const [rows] = await db.query(
       `SELECT id, user_id FROM password_resets
        WHERE token = ? AND expires_at > NOW() AND used = FALSE`,
-      [token]
+      [hashToken(token)]
     );
     if (rows.length === 0) return res.status(400).json({ error: 'Invalid or expired token' });
 
     const r = rows[0];
+    // Claim the token first so two parallel requests can't both use it.
+    const [claim] = await db.query(
+      'UPDATE password_resets SET used = TRUE WHERE id = ? AND used = FALSE', [r.id]
+    );
+    if (!claim.affectedRows) return res.status(400).json({ error: 'Invalid or expired token' });
+
     const hash = await bcrypt.hash(password, 10);
     await db.query('UPDATE users SET password_hash = ? WHERE id = ?', [hash, r.user_id]);
-    await db.query('UPDATE password_resets SET used = TRUE WHERE id = ?', [r.id]);
+    // Sign out every existing session (whoever had the old password).
+    await tokenGuard.revokeAll(r.user_id);
 
     // Send password-changed notification email
     try {

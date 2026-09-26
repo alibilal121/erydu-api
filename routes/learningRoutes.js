@@ -71,23 +71,9 @@ router.get('/units/:id', async (req, res) => {
 router.get('/units/:unitId/lessons', async (req, res) => {
   try {
     // Soft auth — attach user_id if a valid token is present
-    let userId = null;
-    const authHeader = req.headers.authorization;
-    if (authHeader && authHeader.startsWith('Bearer ')) {
-      try {
-        const jwt = require('jsonwebtoken');
-        const token = authHeader.slice(7);
-        const secret =
-          process.env.JWT_SECRET ||
-          process.env.JWT_SECRET_KEY ||
-          process.env.JWT_KEY ||
-          'dev-secret';
-        const decoded = jwt.verify(token, secret);
-        userId = decoded.userId || decoded.id || decoded.user_id || null;
-      } catch (e) {
-        // invalid token → treat as anonymous
-      }
-    }
+    // Invalid, revoked or pending-2FA token → treat as anonymous.
+    const viewer = await require('../services/tokenGuard').optionalUser(req);
+    const userId = viewer ? viewer.userId : null;
 
     const [lessons] = await db.query(
       'SELECT * FROM lessons WHERE unit_id = ? ORDER BY order_number',

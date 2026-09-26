@@ -22,6 +22,21 @@ const oauthLimiter = rateLimit({
   message: { error: 'Too many attempts. Try again in a few minutes.' },
 });
 
+// Same response as password login when 2FA is on (see userController.login):
+// the client finishes via POST /users/login/verify-2fa.
+async function twoFactorChallenge(user) {
+  const User2FA = require('../services/user2faService');
+  const { enabled } = await User2FA.status(user.id);
+  if (!enabled) return null;
+  const jwt = require('jsonwebtoken');
+  const tempToken = jwt.sign(
+    { userId: user.id, pending2FA: true },
+    process.env.JWT_SECRET,
+    { expiresIn: '10m' }
+  );
+  return { requires2FA: true, tempToken, username: user.username };
+}
+
 // ── Google: verify ID token ──────────────────────
 router.post('/google', oauthLimiter, async (req, res) => {
   try {
@@ -30,6 +45,9 @@ router.post('/google', oauthLimiter, async (req, res) => {
 
     const payload = await Google.verifyIdToken(idToken);
     const user = await Google.upsertUser(payload);
+    // Accounts with 2FA still need the second factor after Google/Apple.
+    const challenge = await twoFactorChallenge(user);
+    if (challenge) return res.status(202).json(challenge);
     const token = Google.issueToken(user);
 
     // Welcome notification + email for brand-new signups
@@ -65,6 +83,9 @@ router.post('/apple', oauthLimiter, async (req, res) => {
 
     const payload = await Apple.verifyIdentityToken(identityToken);
     const user = await Apple.upsertUser(payload, firstName, lastName);
+    // Accounts with 2FA still need the second factor after Google/Apple.
+    const challenge = await twoFactorChallenge(user);
+    if (challenge) return res.status(202).json(challenge);
     const token = Apple.issueToken(user);
 
     setImmediate(async () => {
