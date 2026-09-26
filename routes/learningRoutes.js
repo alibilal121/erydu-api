@@ -661,6 +661,16 @@ router.post('/progress/lesson/:lessonId', auth, async (req, res) => {
 
     await conn.commit();
 
+    // Queue this lesson's vocabulary for spaced-repetition review
+    // (first completion only; non-blocking).
+    if (!alreadyDone) {
+      setImmediate(() => {
+        require('../services/vocabReviewService')
+          .scheduleLessonVocab(userId, lessonId)
+          .catch((e) => console.warn('review schedule:', e.message));
+      });
+    }
+
     // Add XP to weekly league
     try {
       if (xpGain > 0) {

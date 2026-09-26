@@ -4,11 +4,8 @@
 
 const db = require('../../config/database');
 
-// Scheduling knobs (tune later per skill via decay_days)
-const INITIAL_INTERVAL = 1;       // days
-const EASE_DEFAULT      = 2.5;
-const EASE_MIN          = 1.3;
-const EASE_MAX          = 3.0;
+// Interval/ease maths is shared with the language vocabulary queue.
+const { firstSchedule, nextSchedule } = require('../srs/scheduler');
 const MASTERY_THRESHOLD = 0.85;   // must be at/above to enter SRS
 
 // ─────────────────────────────────────────────────────────────
@@ -43,36 +40,20 @@ async function scheduleNextReview(userId, skillId, wasCorrect) {
 
   if (!existing.length) {
     // First time entering SRS
-    const interval = wasCorrect ? INITIAL_INTERVAL : 1;
-    const dueAt = new Date(Date.now() + interval * 86400000);
+    const first = firstSchedule(wasCorrect);
     await db.query(`
       INSERT INTO school_review_schedules
         (user_id, skill_id, due_at, interval_days, ease_factor, repetitions, last_review_at)
       VALUES (?, ?, ?, ?, ?, ?, NOW())
-    `, [userId, skillId, dueAt, interval, EASE_DEFAULT, wasCorrect ? 1 : 0]);
-    return { interval, dueAt };
+    `, [userId, skillId, first.dueAt, first.interval, first.ease, first.repetitions]);
+    return { interval: first.interval, dueAt: first.dueAt };
   }
 
-  const prev = existing[0];
-  const ease = Number(prev.ease_factor) || EASE_DEFAULT;
-
-  let newEase, newInterval, newReps;
-
-  if (wasCorrect) {
-    // Success: grow interval
-    newEase = Math.min(EASE_MAX, ease + 0.05);
-    newReps = (prev.repetitions || 0) + 1;
-    newInterval = Math.max(1, Math.round((prev.interval_days || 1) * newEase));
-  } else {
-    // Failure: reset
-    newEase = Math.max(EASE_MIN, ease - 0.20);
-    newReps = 0;
-    newInterval = 1;
-  }
-
-  // Cap at 180 days
-  newInterval = Math.min(180, newInterval);
-  const dueAt = new Date(Date.now() + newInterval * 86400000);
+  const next = nextSchedule(existing[0], wasCorrect);
+  const { dueAt } = next;
+  const newInterval = next.interval;
+  const newEase = next.ease;
+  const newReps = next.repetitions;
 
   await db.query(`
     UPDATE school_review_schedules
