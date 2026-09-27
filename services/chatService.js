@@ -69,15 +69,29 @@ class ChatService {
 
   static async _findDirectConversation(userA, userB) {
     const [rows] = await db.query(
-      `SELECT c.id
+      `SELECT c.id, p1.left_at, p1.deleted_at
        FROM conversations c
        JOIN conversation_participants p1 ON p1.conversation_id = c.id AND p1.user_id = ?
        JOIN conversation_participants p2 ON p2.conversation_id = c.id AND p2.user_id = ?
+         AND p2.left_at IS NULL AND p2.deleted_at IS NULL
        WHERE c.type = 'direct'
        LIMIT 1`,
       [userA, userB]
     );
     if (rows.length === 0) return null;
+    // Deleting a direct chat only hides it for that user (like WhatsApp/
+    // Telegram) — it must not permanently orphan the pair. Without this,
+    // re-finding the same still-existing row and handing it to
+    // getConversation(), which requires an active (non-deleted) row,
+    // threw "Not a participant" forever: no way to message this contact
+    // again through the normal new-chat flow.
+    if (rows[0].left_at || rows[0].deleted_at) {
+      await db.query(
+        `UPDATE conversation_participants SET left_at = NULL, deleted_at = NULL
+         WHERE conversation_id = ? AND user_id = ?`,
+        [rows[0].id, userA]
+      );
+    }
     return await ChatService.getConversation(rows[0].id, userA);
   }
 
