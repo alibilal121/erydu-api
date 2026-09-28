@@ -30,6 +30,8 @@ function start() {
 
   // Once a day at 3 AM — cleanup old tokens
   scheduleDaily(3, runCleanup);
+  // Agent Office events are kept 30 days
+  scheduleDaily(3, () => require('./agentOfficeService').purgeOld());
 
   // Run once at start
   setTimeout(runStreakReminders, 30 * 1000);

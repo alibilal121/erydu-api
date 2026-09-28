@@ -52,6 +52,7 @@ module.exports = function attachChatSocket(io) {
       // and revoked tokens.
       const user = await require('../services/tokenGuard').userFromToken(token);
       socket.userId = user && user.userId;
+      socket.userRole = user && user.role;
       if (!socket.userId) return next(new Error('Auth failed'));
       next();
     } catch (err) {
@@ -272,6 +273,8 @@ module.exports = function attachChatSocket(io) {
 
     // ── Personal channel (for notifications) ──
     socket.join(`user:${userId}`);
+    // Admins get the live Agent Office feed.
+    if (socket.userRole === 'admin' || socket.userRole === 'developer') socket.join('admin:agent-office');
 
     // ── Disconnect ──
     socket.on('disconnect', (reason) => {
