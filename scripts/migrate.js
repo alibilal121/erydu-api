@@ -5,9 +5,9 @@
  *
  *   npm run migrate                 apply pending files
  *   npm run migrate -- --status     list applied / pending, change nothing
- *   npm run migrate -- --baseline   mark every current file as applied without
- *                                   running it (once, on a database that
- *                                   already has this schema, e.g. production)
+ *   npm run migrate -- --baseline   mark ONLY 000_baseline_schema.sql as applied
+ *                                   (once, on a database that already has the
+ *                                   production schema); then run npm run migrate
  *
  * Connection: DB_HOST, DB_PORT, DB_USER, DB_PASSWORD, DB_NAME (.env).
  * New migration: add migrations/YYYY-MM-DD-short-name.sql. Files sort after
@@ -19,6 +19,7 @@ const path = require('path');
 const mysql = require('mysql2/promise');
 
 const DIR = path.join(__dirname, '..', 'migrations');
+const BASELINE = '000_baseline_schema.sql';
 const args = new Set(process.argv.slice(2));
 
 async function main() {
@@ -48,11 +49,14 @@ async function main() {
     }
 
     if (args.has('--baseline')) {
-      if (!pending.length) return console.log('Nothing to mark.');
-      for (const f of pending) {
-        await conn.query('INSERT INTO schema_migrations (filename) VALUES (?)', [f]);
-        console.log(`marked as applied (not run): ${f}`);
-      }
+      // Only the baseline itself describes a database that already exists.
+      // Files added after it (new tables/columns) must still RUN, so they
+      // are never marked here.
+      if (!pending.includes(BASELINE)) return console.log('Baseline already recorded.');
+      await conn.query('INSERT INTO schema_migrations (filename) VALUES (?)', [BASELINE]);
+      console.log(`marked as applied (not run): ${BASELINE}`);
+      const rest = pending.filter((f) => f !== BASELINE);
+      if (rest.length) console.log(`still pending (run "npm run migrate"): ${rest.join(', ')}`);
       return;
     }
 
