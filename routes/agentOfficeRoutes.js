@@ -1,7 +1,7 @@
 /**
  * Agent Office routes.
  *  internal (machine → API):  /api/internal/agent-office/{events,github,health}
- *  admin (read):              /api/admin/agent-office/{state,events}
+ *  admin:                     /api/admin/agent-office/{state,events,registry,tasks,settings}
  */
 const express = require('express');
 const crypto = require('crypto');
@@ -59,6 +59,7 @@ internal.post('/github', ingestLimiter, async (req, res) => {
   const expected = 'sha256=' + crypto.createHmac('sha256', secret).update(req.rawBody || Buffer.alloc(0)).digest('hex');
   if (!safeEqual(sig, expected)) return res.status(401).json({ error: 'bad signature' });
   try {
+    await svc.ensureLoginMap();
     const e = svc.fromGithub(req.headers['x-github-event'], req.body);
     if (e) await svc.record(e, req.app.get('io'));
     res.status(202).json({ saved: e ? 1 : 0 });
@@ -80,6 +81,53 @@ admin.get('/state', async (req, res) => {
 admin.get('/events', async (req, res) => {
   try { res.json({ events: await svc.events(req.query) }); }
   catch (e) { console.error('[agent-office] events:', e.message); res.status(500).json({ error: 'could not load events' }); }
+});
+
+// Registry of all agents: who they are, their GitHub account, setup progress.
+admin.get('/registry', async (req, res) => {
+  try { res.json({ agents: await svc.registry() }); }
+  catch (e) { console.error('[agent-office] registry:', e.message); res.status(500).json({ error: 'could not load registry' }); }
+});
+
+admin.patch('/registry/:agent', async (req, res) => {
+  try {
+    const r = await svc.updateAgent(String(req.params.agent).slice(0, 64), req.body);
+    if (r.error) return res.status(r.status).json({ error: r.error });
+    res.json({ ok: true });
+  } catch (e) { console.error('[agent-office] update:', e.message); res.status(500).json({ error: 'could not save' }); }
+});
+
+// Task board.
+admin.get('/tasks', async (req, res) => {
+  try { res.json({ tasks: await svc.listTasks(req.query) }); }
+  catch (e) { console.error('[agent-office] tasks:', e.message); res.status(500).json({ error: 'could not load tasks' }); }
+});
+
+admin.post('/tasks', async (req, res) => {
+  try {
+    const r = await svc.createTask(req.body, req.user && req.user.userId);
+    if (r.error) return res.status(r.status).json({ error: r.error });
+    res.status(201).json(r);
+  } catch (e) { console.error('[agent-office] create task:', e.message); res.status(500).json({ error: 'could not save' }); }
+});
+
+admin.patch('/tasks/:id', async (req, res) => {
+  try {
+    const r = await svc.updateTask(req.params.id, req.body);
+    if (r.error) return res.status(r.status).json({ error: r.error });
+    res.json({ ok: true });
+  } catch (e) { console.error('[agent-office] update task:', e.message); res.status(500).json({ error: 'could not save' }); }
+});
+
+// Settings (the freeze note shown in the Office; the real stop is the GitHub "freeze" label).
+admin.get('/settings', async (req, res) => {
+  try { res.json(await svc.getSettings()); }
+  catch (e) { console.error('[agent-office] settings:', e.message); res.status(500).json({ error: 'could not load settings' }); }
+});
+
+admin.put('/settings/freeze', async (req, res) => {
+  try { await svc.setFreeze(!!(req.body && req.body.value)); res.json({ ok: true }); }
+  catch (e) { console.error('[agent-office] freeze:', e.message); res.status(500).json({ error: 'could not save' }); }
 });
 
 module.exports = { internal, admin };

@@ -13,7 +13,16 @@ const KINDS = new Set([
   'session_start', 'session_end', 'pre_tool', 'post_tool', 'notification', 'stop',
   'subagent_start', 'subagent_stop', 'blocked',
   'pr_opened', 'pr_merged', 'pr_closed', 'issue_opened', 'issue_closed',
+  'review_posted', 'comment_posted', 'issue_labeled',
 ]);
+// What counts as one "task" against an agent's daily budget of 5.
+const TASK_KINDS = ['pr_opened', 'review_posted', 'issue_opened', 'issue_labeled'];
+const RECENT_MS = 15 * 60 * 1000;
+const STEPS = ['account', 'invited', 'connector', 'identity', 'prompted', 'scheduled', 'verified'];
+const REPO_NAMES = ['erydu-api', 'daybook-web', 'daybook-admin', 'daybook-app'];
+const SIZES = [1, 2, 3, 5, 8];
+const TASK_STATUSES = ['draft', 'issue_created', 'done', 'cancelled'];
+const POINTS_BY_CLASS = { A: 6, B: 8, C: 10 };
 const READ_TOOLS = new Set(['Read', 'Grep', 'Glob', 'LS', 'NotebookRead', 'WebFetch', 'WebSearch']);
 const EDIT_TOOLS = new Set(['Edit', 'Write', 'MultiEdit', 'NotebookEdit']);
 const IDLE_MS = 2 * 60 * 1000;
@@ -62,6 +71,8 @@ function stateFrom(last, now = Date.now()) {
     case 'notification': return 'waiting';
     case 'blocked': return 'blocked';
     case 'subagent_start': return 'helper';
+    case 'review_posted': case 'comment_posted': case 'issue_labeled': case 'issue_opened':
+      return age < RECENT_MS ? 'typing' : (age > 8 * 60 * 60 * 1000 ? 'offline' : 'idle');
     default: break;
   }
   if (age > 8 * 60 * 60 * 1000) return 'offline';
@@ -72,7 +83,26 @@ function stateFrom(last, now = Date.now()) {
   return 'idle';
 }
 
+const parse = (v, fallback) => { if (v == null) return fallback; try { return JSON.parse(v); } catch { return fallback; } };
+
+async function registry() {
+  try {
+    const [rows] = await db.query(
+      'SELECT agent, name, tier, class, room, emoji, color, repos, github_login, setup, paused, notes, sort FROM agent_office_registry ORDER BY sort'
+    );
+    if (!Array.isArray(rows)) return [];
+    return rows.map((r) => ({
+      agent: r.agent, title: r.name, tier: r.tier, klass: r.class, room: r.room, emoji: r.emoji, color: r.color,
+      repos: parse(r.repos, []), github_login: r.github_login || null,
+      setup: { ...Object.fromEntries(STEPS.map((k) => [k, false])), ...parse(r.setup, {}) },
+      paused: !!r.paused, notes: r.notes || '', sort: r.sort,
+    }));
+  } catch (e) { if (e.code !== 'ER_NO_SUCH_TABLE') throw e; return []; }
+}
+
 async function agents() {
+  const reg = await registry();
+  if (reg.length) return reg;
   try {
     const [rows] = await db.query('SELECT agent, title, emoji, room, color, repo, sort FROM agent_office_agents ORDER BY sort');
     if (rows.length) return rows;
@@ -98,6 +128,11 @@ async function state() {
        FROM agent_office_events WHERE created_at >= CURDATE() GROUP BY agent`
   );
   const todayBy = new Map(today.map((r) => [r.agent, r]));
+  const [taskRows] = await db.query(
+    `SELECT agent, COUNT(*) AS n FROM agent_office_events
+      WHERE created_at >= CURDATE() AND kind IN (${TASK_KINDS.map(() => '?').join(',')}) GROUP BY agent`, TASK_KINDS
+  );
+  const tasksBy = new Map((Array.isArray(taskRows) ? taskRows : []).map((r) => [r.agent, Number(r.n) || 0]));
   let health = [];
   try { [health] = await db.query('SELECT feature, red, orange, yellow, updated_at FROM agent_office_health'); }
   catch (e) { if (e.code !== 'ER_NO_SUCH_TABLE') throw e; }
@@ -114,6 +149,7 @@ async function state() {
         state: stateFrom(l, now),
         last_event: l,
         today: { events: Number(t.events) || 0, shipped: Number(t.shipped) || 0, prs: Number(t.prs) || 0 },
+        budget: { tasks_used: tasksBy.get(a.agent) || 0, tasks_cap: 5, points_cap: POINTS_BY_CLASS[a.klass] || 8 },
         health: healthBy.get(featureOf[a.agent]) || null,
       };
     }),
@@ -145,25 +181,47 @@ async function setHealth(rows) {
   }
 }
 
-/** Map a GitHub webhook to an event for the feature agent named by its area:F# label. */
+// GitHub login (lower-case) -> agent id. Filled from the registry; refreshed at most once a minute.
+let loginMap = new Map();
+let loginMapAt = 0;
+async function ensureLoginMap(force = false) {
+  if (!force && Date.now() - loginMapAt < 60 * 1000) return;
+  loginMapAt = Date.now();
+  try {
+    const [rows] = await db.query('SELECT agent, github_login FROM agent_office_registry WHERE github_login IS NOT NULL');
+    if (Array.isArray(rows)) loginMap = new Map(rows.filter((r) => r.github_login).map((r) => [String(r.github_login).toLowerCase(), r.agent]));
+  } catch (e) { if (e.code !== 'ER_NO_SUCH_TABLE') console.error('[agent-office] login map:', e.message); }
+}
+const setLoginMap = (m) => { loginMap = new Map(m); loginMapAt = Date.now(); };
+
+/**
+ * Map a GitHub webhook to an event. The agent is the registered account that did
+ * it (sender login); for PR/issue events without a known sender it falls back to
+ * the feature agent named by an area:F# label.
+ */
 function fromGithub(eventName, body) {
   const item = body && (body.pull_request || body.issue);
   if (!item) return null;
+  const login = body.sender && body.sender.login ? String(body.sender.login).toLowerCase() : '';
+  const bySender = loginMap.get(login) || null;
   const labels = (item.labels || []).map((l) => l.name);
   const area = labels.map((n) => (/^area:(F\d{1,2})$/.exec(n) || [])[1]).find(Boolean);
   const fa = area && ROSTER.feature_agents.find((a) => a.id === area);
-  if (!fa) return null;
+  const agent = bySender || (fa && fa.agent);
+  if (!agent) return null;
   let kind = null;
   if (eventName === 'pull_request') {
     if (body.action === 'opened' || body.action === 'reopened' || body.action === 'ready_for_review') kind = 'pr_opened';
     else if (body.action === 'closed') kind = item.merged ? 'pr_merged' : 'pr_closed';
   } else if (eventName === 'issues') {
-    if (body.action === 'opened' || body.action === 'labeled') kind = 'issue_opened';
+    if (body.action === 'opened') kind = 'issue_opened';
+    else if (body.action === 'labeled') kind = bySender ? 'issue_labeled' : 'issue_opened';
     else if (body.action === 'closed') kind = 'issue_closed';
-  }
+  } else if (eventName === 'pull_request_review' && bySender && body.action === 'submitted') kind = 'review_posted';
+  else if (eventName === 'issue_comment' && bySender && body.action === 'created') kind = 'comment_posted';
   if (!kind) return null;
   return normalise({
-    agent: fa.agent,
+    agent,
     kind,
     repo: body.repository && body.repository.name,
     branch: item.head && item.head.ref,
@@ -172,9 +230,118 @@ function fromGithub(eventName, body) {
   });
 }
 
+// ── Registry, tasks and settings (owner controls) ────────────────────────
+const clean = (v, n) => String(v == null ? '' : v).replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, n);
+
+/** Validate a registry patch. Returns { value } or { error }. */
+function validateRegistryPatch(p) {
+  if (!p || typeof p !== 'object') return { error: 'body must be an object' };
+  const value = {};
+  if ('github_login' in p) {
+    if (p.github_login === null || p.github_login === '') value.github_login = null;
+    else if (/^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}$/.test(String(p.github_login))) value.github_login = String(p.github_login);
+    else return { error: 'github_login is not a valid GitHub username' };
+  }
+  if ('setup' in p) {
+    if (!p.setup || typeof p.setup !== 'object') return { error: 'setup must be an object' };
+    value.setup = {};
+    for (const k of STEPS) if (k in p.setup) value.setup[k] = !!p.setup[k];
+  }
+  if ('paused' in p) value.paused = !!p.paused;
+  if ('notes' in p) value.notes = clean(p.notes, 1000);
+  if (!Object.keys(value).length) return { error: 'nothing to update' };
+  return { value };
+}
+
+async function updateAgent(agent, patch) {
+  const v = validateRegistryPatch(patch);
+  if (v.error) return { error: v.error, status: 400 };
+  const reg = await registry();
+  const cur = reg.find((r) => r.agent === agent);
+  if (!cur) return { error: 'unknown agent', status: 404 };
+  const sets = []; const params = [];
+  if ('github_login' in v.value) { sets.push('github_login = ?'); params.push(v.value.github_login); }
+  if ('setup' in v.value) { sets.push('setup = ?'); params.push(JSON.stringify({ ...cur.setup, ...v.value.setup })); }
+  if ('paused' in v.value) { sets.push('paused = ?'); params.push(v.value.paused ? 1 : 0); }
+  if ('notes' in v.value) { sets.push('notes = ?'); params.push(v.value.notes); }
+  await db.query(`UPDATE agent_office_registry SET ${sets.join(', ')} WHERE agent = ?`, [...params, agent]);
+  await ensureLoginMap(true);
+  return { ok: true };
+}
+
+/** Validate a new task. Returns { value } or { error }. */
+function validateTask(t, knownAgents) {
+  if (!t || typeof t !== 'object') return { error: 'body must be an object' };
+  const agent = String(t.agent || '');
+  if (knownAgents && !knownAgents.includes(agent)) return { error: 'unknown agent' };
+  if (!REPO_NAMES.includes(t.repo)) return { error: 'repo must be one of ' + REPO_NAMES.join(', ') };
+  const title = clean(t.title, 200);
+  if (title.length < 5) return { error: 'title must be at least 5 characters' };
+  const size = Number(t.size);
+  if (!SIZES.includes(size)) return { error: 'size must be one of ' + SIZES.join(', ') };
+  return { value: { agent, repo: t.repo, title, body: clean(t.body, 4000), size } };
+}
+
+async function listTasks({ agent, status } = {}) {
+  const where = []; const params = [];
+  if (agent) { where.push('agent = ?'); params.push(String(agent).slice(0, 64)); }
+  if (status && TASK_STATUSES.includes(status)) { where.push('status = ?'); params.push(status); }
+  try {
+    const [rows] = await db.query(
+      `SELECT id, agent, repo, title, body, size, status, issue_url, created_at, updated_at FROM agent_office_tasks
+        ${where.length ? 'WHERE ' + where.join(' AND ') : ''} ORDER BY id DESC LIMIT 300`, params
+    );
+    return Array.isArray(rows) ? rows : [];
+  } catch (e) { if (e.code !== 'ER_NO_SUCH_TABLE') throw e; return []; }
+}
+
+async function createTask(t, userId) {
+  const known = (await registry()).map((r) => r.agent);
+  const v = validateTask(t, known.length ? known : null);
+  if (v.error) return { error: v.error, status: 400 };
+  const [r] = await db.query(
+    'INSERT INTO agent_office_tasks (agent, repo, title, body, size, created_by) VALUES (?, ?, ?, ?, ?, ?)',
+    [v.value.agent, v.value.repo, v.value.title, v.value.body, v.value.size, userId || null]
+  );
+  return { id: r.insertId, ...v.value, status: 'draft' };
+}
+
+async function updateTask(id, patch) {
+  const sets = []; const params = [];
+  if (patch && 'status' in patch) {
+    if (!TASK_STATUSES.includes(patch.status)) return { error: 'bad status', status: 400 };
+    sets.push('status = ?'); params.push(patch.status);
+  }
+  if (patch && 'issue_url' in patch) {
+    const u = String(patch.issue_url || '');
+    if (u && !/^https:\/\/github\.com\/alibilal121\/[A-Za-z0-9._-]+\/(issues|pull)\/\d+$/.test(u)) return { error: 'issue_url must be a github.com/alibilal121 issue or PR link', status: 400 };
+    sets.push('issue_url = ?'); params.push(u || null);
+  }
+  if (!sets.length) return { error: 'nothing to update', status: 400 };
+  const [r] = await db.query(`UPDATE agent_office_tasks SET ${sets.join(', ')} WHERE id = ?`, [...params, Number(id)]);
+  if (r && r.affectedRows === 0) return { error: 'task not found', status: 404 };
+  return { ok: true };
+}
+
+async function getSettings() {
+  try {
+    const [rows] = await db.query('SELECT k, v FROM agent_office_settings');
+    return Object.fromEntries((Array.isArray(rows) ? rows : []).map((r) => [r.k, r.v]));
+  } catch (e) { if (e.code !== 'ER_NO_SUCH_TABLE') throw e; return {}; }
+}
+async function setFreeze(on) {
+  await db.query(
+    "INSERT INTO agent_office_settings (k, v) VALUES ('freeze', ?) ON DUPLICATE KEY UPDATE v = VALUES(v)", [on ? '1' : '0']
+  );
+}
+
 async function purgeOld() {
   try { await db.query('DELETE FROM agent_office_events WHERE created_at < NOW() - INTERVAL 30 DAY'); }
   catch (e) { if (e.code !== 'ER_NO_SUCH_TABLE') console.error('[agent-office] purge:', e.message); }
 }
 
-module.exports = { normalise, record, state, stateFrom, events, setHealth, fromGithub, purgeOld, ROSTER };
+module.exports = {
+  normalise, record, state, stateFrom, events, setHealth, fromGithub, purgeOld, ROSTER,
+  registry, updateAgent, validateRegistryPatch, validateTask, listTasks, createTask, updateTask,
+  getSettings, setFreeze, ensureLoginMap, setLoginMap, STEPS, TASK_KINDS,
+};

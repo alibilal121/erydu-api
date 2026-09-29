@@ -1268,3 +1268,18 @@ Audited read-only from a detached worktree of `origin/main`. Line numbers are fr
 | GET | `/api/admin/agent-office/events?agent=&since=&limit=` | admin/developer | → `{events:[…]}` (oldest first; default the last 24 h, max 2000) |
 
 Socket.IO: admins/developers auto-join room `admin:agent-office`; event `agent-office:event` carries each saved event.
+
+### Agent Office control (admin only)
+
+`/api/admin/agent-office/…` (auth + adminOnly). Added in `2026-09-30-agent-office-registry.sql`.
+
+| Method | Path | What |
+|---|---|---|
+| GET | `/registry` | All 63 agents: tier, class, room, repos, GitHub login, setup steps, paused, notes |
+| PATCH | `/registry/:agent` | Body any of `github_login`, `setup` (account, invited, connector, identity, prompted, scheduled, verified), `paused`, `notes` |
+| GET | `/tasks?agent=&status=` | Task board (latest 300) |
+| POST | `/tasks` | `{agent, repo, title, body?, size: 1\|2\|3\|5\|8}` → 201 |
+| PATCH | `/tasks/:id` | `{status: draft\|issue_created\|done\|cancelled, issue_url?}` (issue_url must be a github.com/alibilal121 link) |
+| GET / PUT | `/settings`, `/settings/freeze` | Freeze note shown in the Office (`{value: bool}`). The real stop is the GitHub `freeze` label |
+
+`GET /state` now includes `budget: {tasks_used, tasks_cap: 5, points_cap}` per agent. The GitHub webhook also records `review_posted`, `comment_posted` and `issue_labeled` for accounts registered in `github_login`.
