@@ -1,4 +1,4 @@
-jest.mock('../config/database', () => ({ query: jest.fn() }));
+jest.mock('../config/database', () => ({ query: jest.fn(), getConnection: jest.fn() }));
 jest.mock('../middleware/auth', () => (req, res, next) => { req.user = { userId: 9, role: 'admin' }; next(); });
 jest.mock('../middleware/adminOnly', () => (req, res, next) => next());
 const express = require('express');
@@ -67,10 +67,15 @@ test('PATCH /registry rejects bad input and saves good input', async () => {
   let r = await request(app()).patch('/admin/registry/review-qa').send({ github_login: 'no spaces' });
   expect(r.status).toBe(400);
   db.query.mockResolvedValueOnce([[REG_ROW]]).mockResolvedValue([{ affectedRows: 1 }]);
+  const conn = { beginTransaction: jest.fn(), commit: jest.fn(), rollback: jest.fn(), release: jest.fn(), query: jest.fn() };
+  conn.query.mockResolvedValueOnce([[{ setup: '{"account":true}' }]]).mockResolvedValue([{ affectedRows: 1 }]);
+  db.getConnection.mockResolvedValue(conn);
   r = await request(app()).patch('/admin/registry/review-qa').send({ setup: { scheduled: true } });
   expect(r.status).toBe(200);
-  const upd = db.query.mock.calls.find((c) => /UPDATE agent_office_registry/.test(c[0]));
+  const upd = conn.query.mock.calls.find((c) => /UPDATE agent_office_registry/.test(c[0]));
   expect(JSON.parse(upd[1][0])).toMatchObject({ account: true, scheduled: true });
+  expect(conn.commit).toHaveBeenCalled();
+  expect(conn.release).toHaveBeenCalled();
   db.query.mockReset(); db.query.mockResolvedValueOnce([[]]);
   r = await request(app()).patch('/admin/registry/nobody').send({ paused: true });
   expect(r.status).toBe(404);

@@ -77,3 +77,85 @@ The admin section **Agents → Office** (`/admin/#/agents/office`), in the style
 2. **Admin PR:** the office page (demo data first, live once the API is up).
 3. **Hooks PR** in each repo: `scripts/office-report.sh` + `.claude/settings.json`.
 4. **GitHub webhooks** (owner): each repo → Settings → Webhooks → `https://realtime.erydu.com/api/internal/agent-office/github`, content type JSON, secret = `OFFICE_GITHUB_SECRET`, events: Issues + Pull requests.
+
+## 7. Agent Hub (owner guide)
+**Agents → Office** is now a hub of 6 tabs over the 63 agents. It is a control panel and record book. It does not run agents and cannot start or stop them. The hub shows "Saved in this browser" when the API is not deployed yet, or deployed but not migrated; edits then live only in that browser.
+
+### The 6 tabs
+| Tab | What it is for |
+|---|---|
+| Office | The pixel office (sections 1-4): who is working now. |
+| Roster | All agents in one table: state, class, tasks today, GitHub account (type it in), setup progress, Pause/Resume, notes, mission, and links to prompt and new task. |
+| Setup | A checklist grid of the 7 setup steps for each agent, with the next step written out. |
+| Tasks | Write a task for an agent and turn it into a GitHub issue; a board of saved tasks. |
+| Prompts | Copy-ready text per agent: prompt, daily routine, setup message, 15-minute schedule test, identity test. |
+| Control | Freeze reminder, totals, pause a whole group, reload from server, export JSON. |
+
+### The 7 setup steps
+You tick each box yourself; the server does not check them. Tick only when the proof exists.
+| Step | What proves it |
+|---|---|
+| GitHub account | The account exists, with two-factor and its own email. |
+| Invited | It is a collaborator on its repos and accepted; repos added to the connector. |
+| Connected | Its ChatGPT login is connected to GitHub as this account. |
+| Identity proven | A test comment or review on GitHub shows this account as the author (Prompts tab, identity test). |
+| Prompt pasted | Its prompt is in the agent's instructions. |
+| Daily task | Its recurring scheduled task exists (Prompts tab, setup message). |
+| First real run | A run happened by itself and left the expected mark on GitHub. |
+
+### Task budget
+- At most **5 tasks a day** per agent, and a **points** limit by class: **A = 6, B = 8, C = 10**. A class is set per agent in the registry.
+- Task sizes are **1, 2, 3, 5, 8** (Trivial, Small, Medium, Hard, Critical). A day's points are the sizes added up.
+- The Tasks tab warns "Over budget" when a new task passes either limit. It is a warning only; it does not block saving.
+- "Tasks today" counts what GitHub reports today for that agent: PR opened, review posted, issue opened, issue labelled.
+- Agents follow the same limits in their daily routine text, and end each run with "Tasks today: N, points: P".
+
+### From task to GitHub issue
+1. Choose agent, repo, title (5+ characters), details, size. Press **Save and open the GitHub issue**.
+2. The task is saved as a **draft** (the API checks agent, repo, title and size). Then GitHub opens in a new tab with the issue already filled in and labels `agent:<agent>` and `size:<n>`.
+3. **Nothing exists on GitHub until you press "Submit new issue" there.** The server never creates issues. Labels that do not exist in a repo may need creating.
+4. Paste the new issue link into the task and press **Link it** (status `issue_created`; the link must be a github.com/alibilal121 issue or PR). Then **Mark done** or **Cancel**.
+
+### Pause and Freeze
+Both only **mark**; neither stops anything.
+- **Pause** sets a flag: the agent is dimmed and shows "Paused" here. To really stop an agent, **delete its scheduled task** in ChatGPT.
+- **Freeze** stores a reminder and shows a red "Frozen" badge. The real stop is **an open GitHub issue labelled `freeze`** (Control tab -> "Open freeze issue" prefills one in `erydu-api`). Each agent's daily routine says to reply "Frozen" and stop when one is open. Close the issue to resume.
+
+### How GitHub events map to agents
+The webhook (section 6) is turned into an event like this:
+1. **Registered bot login first.** If the sender's GitHub login matches an agent's account in the Roster, the event is that agent's.
+2. **Otherwise the `area:F#` label** (e.g. `area:F6`) on the PR or issue picks that feature agent.
+3. If neither matches, the event is ignored.
+- PR opened / reopened / ready for review = PR opened; PR closed = merged or closed. Issue opened, labelled or closed are recorded. A label added by a non-registered sender counts as "issue opened".
+- Reviews and comments are recorded **only** when written by a registered account.
+- Logins are re-read once a minute, and immediately after you change one.
+
+### API endpoints
+All under `https://realtime.erydu.com/api`. "Admin" = signed-in admin (`auth` + `adminOnly`).
+| Method | Path | Who can call |
+|---|---|---|
+| POST | `/internal/agent-office/events` | Hook scripts with `x-office-token` |
+| POST | `/internal/agent-office/health` | Same token |
+| POST | `/internal/agent-office/github` | GitHub, signed with `OFFICE_GITHUB_SECRET` |
+| GET | `/admin/agent-office/state` | Admin |
+| GET | `/admin/agent-office/events` | Admin |
+| GET | `/admin/agent-office/registry` | Admin |
+| PATCH | `/admin/agent-office/registry/:agent` | Admin (account, setup, paused, notes) |
+| GET / POST | `/admin/agent-office/tasks` | Admin |
+| PATCH | `/admin/agent-office/tasks/:id` | Admin (status, issue link) |
+| GET | `/admin/agent-office/settings` | Admin |
+| PUT | `/admin/agent-office/settings/freeze` | Admin |
+
+### Applying the migration (nothing is applied automatically)
+`migrations/2026-09-30-agent-office-registry.sql` adds three tables (`agent_office_registry` with the 63 agents, `agent_office_tasks`, `agent_office_settings`). Merging the PR or deploying code does **not** run it; you run it yourself. It is safe to run twice: a re-run refreshes names, rooms and colours but keeps your accounts, ticks, pauses and notes. Until it is applied, the hub shows its built-in agent list and the "Saved in this browser" badge; edits and tasks are kept in that browser only (nothing is sent to the server, and nothing is lost).
+1. **Back up the database first** (`mysqldump`) and note where the file is.
+2. Apply **only this new file**, not older ones. (`2026-09-28-agent-office.sql` must already be applied for the live Office.)
+3. **Restart the Node app** in cPanel -> Setup Node.js App.
+4. **Then deploy the admin build** (`daybook-admin`, steps in AGENTS.md section 6) so the new tabs use the server.
+
+### Rules the server enforces on edits
+- `github_login` must be a valid GitHub username, is stored lower-case, and cannot belong to two agents (the second attempt is refused with 409).
+- `paused` and setup ticks must be true/false; text where a number is expected (and the reverse) is refused.
+- Two people ticking different setup steps at the same moment both keep their tick (the row is locked while merging).
+- Notes and task details keep line breaks; titles are one line. Task ids and issue links are checked before the database is touched.
+- GitHub webhooks: a closed or merged PR/issue is credited to its author when that account is a registered agent; a repeated delivery (same `X-GitHub-Delivery`) is ignored; the same label applied twice to the same issue counts once a day.
