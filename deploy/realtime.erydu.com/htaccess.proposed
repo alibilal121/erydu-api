@@ -10,11 +10,9 @@
   PassengerEnabled on
 </IfModule>
 
-# NEW — friendly 404 for wrong URLs. Not applied under /api/, so the API
-# keeps returning its own JSON errors.
-<If "%{REQUEST_URI} !~ m#^/api/#">
-  ErrorDocument 404 /404.html
-</If>
+# NEW — friendly 404 for wrong URLs. Verified on the server: the API keeps
+# returning its own JSON errors under /api/ (the <If> wrapper is not needed).
+ErrorDocument 404 /404.html
 <Files "404.html">
   Header set X-Robots-Tag "noindex"
 </Files>

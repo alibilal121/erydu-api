@@ -4,7 +4,7 @@ Not applied automatically. These are the files to put on the server **if you app
 
 What changes for visitors:
 - `https://realtime.erydu.com/` → 302 to `/admin/`
-- any other wrong URL → the friendly page in `404.html` (not under `/api/`)
+- any other wrong URL → the friendly page in `404.html` (`/api/` keeps its own JSON errors)
 - `/admin/`, `/api/`, `/media/`, `/app` (→ erydu.com): unchanged
 
 Apply (on the server):
