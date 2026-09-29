@@ -424,7 +424,9 @@
    "allow": []
   },
   "school-lesson-author": {
-   "allow": []
+   "allow": [
+    "content/school/*/lessons/**"
+   ]
   },
   "school-arabic-localizer": {
    "allow": []
@@ -463,7 +465,10 @@
    "allow": []
   },
   "book-intake": {
-   "allow": []
+   "allow": [
+    "content/school/*/book.json",
+    "content/school/*/STATUS.md"
+   ]
   },
   "book-pdf-extractor": {
    "allow": []

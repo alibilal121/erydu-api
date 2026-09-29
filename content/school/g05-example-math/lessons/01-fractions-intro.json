@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "blocks": [
+    { "id": "b_title", "type": "heading", "props": { "level": 1 }, "content": [{ "type": "text", "text": "What is a fraction?" }] },
+    { "id": "b_intro", "type": "paragraph", "content": [{ "type": "text", "text": "A fraction shows a part of a whole. If a pizza is cut into 4 equal slices and you eat 1, you ate 1/4 of the pizza." }] },
+    { "id": "b_tip", "type": "custom.callout", "props": { "kind": "tip", "text": "The bottom number tells how many equal parts. The top number tells how many parts you take." } },
+    { "id": "b_quiz", "type": "custom.quiz", "props": { "question": "A cake is cut into 8 equal pieces. You eat 3. Which fraction did you eat?", "options": ["3/8", "8/3", "5/8", "3/5"], "answerIndex": 0 } },
+    { "id": "b_tf", "type": "custom.trueFalse", "props": { "question": "1/2 is bigger than 1/4.", "answer": true, "explanation": "Halves are bigger pieces than quarters." } }
+  ],
+  "layout": {
+    "html": "<section class=\"fr-lesson\"><header class=\"fr-head\"><div data-block=\"b_title\"></div></header><div class=\"fr-body\"><div data-block=\"b_intro\"></div><aside class=\"fr-tip\"><div data-block=\"b_tip\"></div></aside></div><div class=\"fr-practice\"><div data-block=\"b_quiz\"></div><div data-block=\"b_tf\"></div></div></section>",
+    "css": ".fr-lesson{max-width:44rem;margin-inline:auto;padding:1rem;display:grid;gap:1rem}.fr-head{padding-block-end:.5rem;border-block-end:2px solid #2B6E63}.fr-tip{padding-inline-start:1rem;border-inline-start:4px solid #2B6E63}.fr-practice{display:grid;gap:1rem}"
+  }
+}

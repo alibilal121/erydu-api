@@ -1,0 +1,19 @@
+name: content-validate
+on:
+  pull_request:
+    paths:
+      - 'content/**'
+      - 'scripts/validate-content.cjs'
+      - 'services/school/curriculumService.js'
+permissions:
+  contents: read
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate school content drafts
+        run: node scripts/validate-content.cjs
