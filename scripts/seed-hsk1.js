@@ -113,7 +113,17 @@ function listening(zh, pool, rand) {
 // The exercises.type column only accepts the names in its ENUM ('match', 'speaking', …);
 // the web and Flutter apps translate them to their 'matching' / 'speak' screens.
 function matching(words, by, rand) {
-  const pick = shuffle(words, rand).slice(0, 5);
+  // Up to 5 words whose answer is different: two words with the same pinyin or meaning (他 / 她 are both
+  // "tā") would put two identical cards in the answer column and make the pairing ambiguous.
+  const pick = [];
+  const used = new Set();
+  for (const w of shuffle(words, rand)) {
+    const right = by === 'pinyin' ? W[w][0] : W[w][1];
+    if (used.has(right)) continue;
+    used.add(right);
+    pick.push(w);
+    if (pick.length === 5) break;
+  }
   const flat = [];
   for (const w of pick) flat.push(w, by === 'pinyin' ? W[w][0] : W[w][1]);
   return { type: 'match', _words: pick,

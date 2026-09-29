@@ -62,3 +62,15 @@ test('every exercise type the seed writes exists in the exercises.type ENUM', ()
   const bad = [...new Set(exercises.map((e) => e.type))].filter((t) => !allowed.has(t));
   expect(bad).toEqual([]);
 });
+
+test('every matching set has 3-5 pairs and no two identical cards on either side', () => {
+  const sets = buildContent().exercises.filter((e) => e.type === 'match');
+  expect(sets.length).toBeGreaterThan(0);
+  for (const e of sets) {
+    const left = e.options.filter((_, i) => i % 2 === 0);
+    const right = e.options.filter((_, i) => i % 2 === 1);
+    expect({ id: e.id, pairs: left.length >= 3 && left.length <= 5 }).toEqual({ id: e.id, pairs: true });
+    expect({ id: e.id, distinctLeft: new Set(left).size === left.length }).toEqual({ id: e.id, distinctLeft: true });
+    expect({ id: e.id, distinctRight: new Set(right).size === right.length }).toEqual({ id: e.id, distinctRight: true });
+  }
+});
