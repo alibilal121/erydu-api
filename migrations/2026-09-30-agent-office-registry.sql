@@ -1,6 +1,8 @@
 -- Agent Office control hub: registry of all 63 agents, task board, settings.
 -- Idempotent. Re-running refreshes descriptive columns only and never overwrites
 -- github_login, setup, paused or notes that the owner edited.
+SET NAMES utf8mb4;
+
 CREATE TABLE IF NOT EXISTS agent_office_registry (
   agent VARCHAR(64) NOT NULL PRIMARY KEY,
   name VARCHAR(120) NOT NULL,
