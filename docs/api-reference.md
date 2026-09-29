@@ -1257,3 +1257,14 @@ Audited read-only from a detached worktree of `origin/main`. Line numbers are fr
 | GET | `/health` | server.js:57 | none | none | none | none | |
 | USE (static) | `/api/uploads/*` | server.js:43 | none | none | n/a | global | Serves every uploaded file publicly |
 | USE (static) | `/docs/*` | server.js:40 | none | none | n/a | none | Serves the repo `docs/` folder publicly. Check its contents for internal material. |
+
+## Agent Office (`routes/agentOfficeRoutes.js`)
+| Method | Path | Auth | Body / query → response |
+|---|---|---|---|
+| POST | `/api/internal/agent-office/events` | header `x-office-token` = `OFFICE_INGEST_TOKEN` (write-only), 600/min | `{agent, kind, tool?, target?, repo?, branch?, pr_number?}` or an array (≤50) → `202 {saved}`. `kind` ∈ session_start, session_end, pre_tool, post_tool, notification, stop, subagent_start, subagent_stop, blocked, pr_opened, pr_merged, pr_closed, issue_opened, issue_closed. `target` is reduced to a base name |
+| POST | `/api/internal/agent-office/health` | same token | `[{feature:"F6", red, orange, yellow}]` → `{ok:true}` |
+| POST | `/api/internal/agent-office/github` | `x-hub-signature-256` (HMAC with `OFFICE_GITHUB_SECRET`) | GitHub `pull_request` / `issues` webhook; items labelled `area:F#` become events → `202 {saved}` |
+| GET | `/api/admin/agent-office/state` | admin/developer | → `{agents:[{agent, title, emoji, room, color, repo, feature, state, last_event, today:{events, shipped, prs}, health}], generated_at}`. `state` ∈ offline, idle, reading, typing, running, waiting, blocked, helper, review, shipped |
+| GET | `/api/admin/agent-office/events?agent=&since=&limit=` | admin/developer | → `{events:[…]}` (oldest first; default the last 24 h, max 2000) |
+
+Socket.IO: admins/developers auto-join room `admin:agent-office`; event `agent-office:event` carries each saved event.
