@@ -178,6 +178,10 @@ router.use('/admin/roleplay', require('./adminRoleplayRoutes'));
 router.use('/admin/guidebooks', require('./adminGuidebookRoutes'));
 router.use('/admin/legal', require('./adminLegalRoutes'));
 router.use('/admin/ai', require('./aiSettingsRoutes'));
+// Agent Office (mounted before /admin so adminRoutes' gate doesn't run first)
+const agentOffice = require('./agentOfficeRoutes');
+router.use('/internal/agent-office', agentOffice.internal);
+router.use('/admin/agent-office', agentOffice.admin);
 router.use('/admin', adminRoutes);
 router.use('/', require('./practiceRoutes'));
 router.use('/', require('./matchMadnessRoutes'));

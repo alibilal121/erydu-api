@@ -43,7 +43,8 @@ app.use('/api/payments/webhook/stripe', express.raw({ type: 'application/json' }
 app.use('/api/payments/webhook/connect', express.raw({ type: 'application/json' }));
 
 // JSON for everything else
-app.use(express.json({ limit: '2mb' }));
+// rawBody is kept for webhook signature checks (Agent Office GitHub webhook).
+app.use(express.json({ limit: '2mb', verify: (req, res, buf) => { req.rawBody = buf; } }));
 app.use('/docs', require('express').static(require('path').join(__dirname, 'docs')));
 
 // Static files (uploads)
