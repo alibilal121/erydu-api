@@ -1,6 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const db = require('../config/database');
+const { jsonArrayColumn } = require('../utils/jsonColumn');
 const hearts = require('../services/heartsService');
 const Economy = require('../services/economy/economyService');
 const RewardsConfig = require('../services/economy/rewardsConfig');
@@ -88,11 +89,7 @@ router.get('/units/:unitId/lessons', async (req, res) => {
         [userId]
       );
       if (prog.length > 0) {
-        try {
-          completed = JSON.parse(prog[0].completed_lessons || '[]');
-        } catch {
-          completed = [];
-        }
+        completed = jsonArrayColumn(prog[0].completed_lessons);
       }
     }
 
@@ -223,10 +220,10 @@ async function checkAchievements(conn, userId) {
   let lessonsCompleted = 0;
   let unitsCompleted = 0;
   try {
-    lessonsCompleted = JSON.parse(progress.completed_lessons || '[]').length;
+    lessonsCompleted = jsonArrayColumn(progress.completed_lessons).length;
   } catch {}
   try {
-    unitsCompleted = JSON.parse(progress.completed_units || '[]').length;
+    unitsCompleted = jsonArrayColumn(progress.completed_units).length;
   } catch {}
 
   const [achievements] = await conn.query(
@@ -422,8 +419,7 @@ router.post('/progress/lesson/:lessonId', auth, requireCourseAccess(fromLessonPa
 
     // Parse completed lessons safely
     let completedLessons = [];
-    try { completedLessons = JSON.parse(progress.completed_lessons || '[]'); }
-    catch { completedLessons = []; }
+    completedLessons = jsonArrayColumn(progress.completed_lessons);
 
     const alreadyDone = completedLessons.includes(lessonId);
     if (!alreadyDone) completedLessons.push(lessonId);
@@ -441,8 +437,7 @@ router.post('/progress/lesson/:lessonId', auth, requireCourseAccess(fromLessonPa
     const allDone = unitLessons.every(l => completedLessons.includes(l.id));
 
     let completedUnits = [];
-    try { completedUnits = JSON.parse(progress.completed_units || '[]'); }
-    catch { completedUnits = []; }
+    completedUnits = jsonArrayColumn(progress.completed_units);
 
     let unitCompleted = false;
     if (allDone && !completedUnits.includes(lesson.unit_id)) {
