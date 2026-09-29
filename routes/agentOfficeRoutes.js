@@ -52,18 +52,31 @@ internal.post('/health', ingestLimiter, requireToken, async (req, res) => {
   }
 });
 
+// Replay protection: remember recent X-GitHub-Delivery ids (oldest evicted first).
+const DELIVERY_MAX = 1000;
+const seenDeliveries = new Set();
+function rememberDelivery(id) {
+  seenDeliveries.add(id);
+  while (seenDeliveries.size > DELIVERY_MAX) seenDeliveries.delete(seenDeliveries.values().next().value);
+}
+
 internal.post('/github', ingestLimiter, async (req, res) => {
   const secret = process.env.OFFICE_GITHUB_SECRET;
   if (!secret) return res.status(503).json({ error: 'GitHub webhook is not configured' });
   const sig = req.headers['x-hub-signature-256'];
   const expected = 'sha256=' + crypto.createHmac('sha256', secret).update(req.rawBody || Buffer.alloc(0)).digest('hex');
   if (!safeEqual(sig, expected)) return res.status(401).json({ error: 'bad signature' });
+  const deliveryId = String(req.headers['x-github-delivery'] || '').slice(0, 100);
+  if (deliveryId && seenDeliveries.has(deliveryId)) return res.status(200).json({ ok: true, duplicate: true });
+  if (deliveryId) rememberDelivery(deliveryId);
   try {
     await svc.ensureLoginMap();
     const e = svc.fromGithub(req.headers['x-github-event'], req.body);
-    if (e) await svc.record(e, req.app.get('io'));
-    res.status(202).json({ saved: e ? 1 : 0 });
+    let saved = 0;
+    if (e && !(await svc.labelAlreadyCounted(e))) { await svc.record(e, req.app.get('io')); saved = 1; }
+    res.status(202).json({ saved });
   } catch (e) {
+    if (deliveryId) seenDeliveries.delete(deliveryId); // let GitHub's retry of a failed delivery through
     console.error('[agent-office] github:', e.message);
     res.status(500).json({ error: 'could not save' });
   }

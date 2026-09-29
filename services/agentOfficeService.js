@@ -184,15 +184,42 @@ async function setHealth(rows) {
 // GitHub login (lower-case) -> agent id. Filled from the registry; refreshed at most once a minute.
 let loginMap = new Map();
 let loginMapAt = 0;
+// Generation counter: every refresh takes a ticket when it starts, and only applies its
+// result if no newer refresh (or setLoginMap) has already applied. An older in-flight
+// query can therefore never overwrite a newer forced refresh.
+let loginMapGen = 0;
+let loginMapApplied = 0;
+const LOGIN_MAP_TTL_MS = 15 * 1000;
 async function ensureLoginMap(force = false) {
-  if (!force && Date.now() - loginMapAt < 60 * 1000) return;
+  if (!force && Date.now() - loginMapAt < LOGIN_MAP_TTL_MS) return;
   loginMapAt = Date.now();
+  const gen = ++loginMapGen;
   try {
     const [rows] = await db.query('SELECT agent, github_login FROM agent_office_registry WHERE github_login IS NOT NULL');
-    if (Array.isArray(rows)) loginMap = new Map(rows.filter((r) => r.github_login).map((r) => [String(r.github_login).toLowerCase(), r.agent]));
+    if (Array.isArray(rows) && gen > loginMapApplied) {
+      loginMapApplied = gen;
+      loginMap = new Map(rows.filter((r) => r.github_login).map((r) => [String(r.github_login).toLowerCase(), r.agent]));
+    }
   } catch (e) { if (e.code !== 'ER_NO_SUCH_TABLE') console.error('[agent-office] login map:', e.message); }
 }
-const setLoginMap = (m) => { loginMap = new Map(m); loginMapAt = Date.now(); };
+const setLoginMap = (m) => { loginMap = new Map(m); loginMapAt = Date.now(); loginMapApplied = ++loginMapGen; };
+
+/** Label name -> the short token stored in `tool` so (issue, label) can be de-duplicated. */
+const labelToken = (name) => String(name == null ? '' : name).toLowerCase().replace(/[^a-z0-9_:.-]+/g, '-').slice(0, 40) || 'label';
+
+/**
+ * True when this agent already has an issue_labeled event today for the same
+ * repo + issue + label, so a re-applied label does not eat the daily task budget.
+ */
+async function labelAlreadyCounted(e) {
+  if (!e || e.kind !== 'issue_labeled') return false;
+  const [rows] = await db.query(
+    `SELECT id FROM agent_office_events
+      WHERE created_at >= CURDATE() AND kind = 'issue_labeled' AND agent = ? AND repo <=> ? AND pr_number <=> ? AND tool <=> ? LIMIT 1`,
+    [e.agent, e.repo, e.pr_number, e.tool]
+  );
+  return Array.isArray(rows) && rows.length > 0;
+}
 
 /**
  * Map a GitHub webhook to an event. The agent is the registered account that did
@@ -207,7 +234,12 @@ function fromGithub(eventName, body) {
   const labels = (item.labels || []).map((l) => l.name);
   const area = labels.map((n) => (/^area:(F\d{1,2})$/.exec(n) || [])[1]).find(Boolean);
   const fa = area && ROSTER.feature_agents.find((a) => a.id === area);
-  const agent = bySender || (fa && fa.agent);
+  // A PR/issue being closed or merged is credited to its AUTHOR when that is a registered
+  // agent (a human clicking merge must not steal the credit); otherwise the sender / area label.
+  const closing = (eventName === 'pull_request' || eventName === 'issues') && body.action === 'closed';
+  const authorLogin = item.user && item.user.login ? String(item.user.login).toLowerCase() : '';
+  const byAuthor = closing ? (loginMap.get(authorLogin) || null) : null;
+  const agent = byAuthor || bySender || (fa && fa.agent);
   if (!agent) return null;
   let kind = null;
   if (eventName === 'pull_request') {
@@ -227,11 +259,15 @@ function fromGithub(eventName, body) {
     branch: item.head && item.head.ref,
     pr_number: item.number,
     target: clip(item.title, 160),
+    tool: kind === 'issue_labeled' ? labelToken(body.label && body.label.name) : null,
   });
 }
 
 // ── Registry, tasks and settings (owner controls) ────────────────────────
-const clean = (v, n) => String(v == null ? '' : v).replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, n);
+// Single-line text by default; `multiline` keeps \n and \t (owner notes, task details).
+const clean = (v, n, multiline = false) => String(v == null ? '' : v)
+  .replace(multiline ? /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g : /[\u0000-\u001f]/g, ' ').trim().slice(0, n);
+const isFlag = (v) => typeof v === 'boolean' || v === 0 || v === 1;
 
 /** Validate a registry patch. Returns { value } or { error }. */
 function validateRegistryPatch(p) {
@@ -239,16 +275,26 @@ function validateRegistryPatch(p) {
   const value = {};
   if ('github_login' in p) {
     if (p.github_login === null || p.github_login === '') value.github_login = null;
-    else if (/^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}$/.test(String(p.github_login))) value.github_login = String(p.github_login);
+    else if (typeof p.github_login === 'string' && /^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}$/.test(p.github_login)) value.github_login = p.github_login.toLowerCase();
     else return { error: 'github_login is not a valid GitHub username' };
   }
   if ('setup' in p) {
-    if (!p.setup || typeof p.setup !== 'object') return { error: 'setup must be an object' };
+    if (!p.setup || typeof p.setup !== 'object' || Array.isArray(p.setup)) return { error: 'setup must be an object' };
     value.setup = {};
-    for (const k of STEPS) if (k in p.setup) value.setup[k] = !!p.setup[k];
+    for (const k of STEPS) {
+      if (!Object.prototype.hasOwnProperty.call(p.setup, k)) continue;
+      if (!isFlag(p.setup[k])) return { error: `setup.${k} must be true or false` };
+      value.setup[k] = !!p.setup[k];
+    }
   }
-  if ('paused' in p) value.paused = !!p.paused;
-  if ('notes' in p) value.notes = clean(p.notes, 1000);
+  if ('paused' in p) {
+    if (!isFlag(p.paused)) return { error: 'paused must be true or false' };
+    value.paused = !!p.paused;
+  }
+  if ('notes' in p) {
+    if (p.notes != null && typeof p.notes !== 'string') return { error: 'notes must be text' };
+    value.notes = clean(p.notes, 1000, true);
+  }
   if (!Object.keys(value).length) return { error: 'nothing to update' };
   return { value };
 }
@@ -259,12 +305,33 @@ async function updateAgent(agent, patch) {
   const reg = await registry();
   const cur = reg.find((r) => r.agent === agent);
   if (!cur) return { error: 'unknown agent', status: 404 };
+  if (v.value.github_login) {
+    const taken = reg.find((r) => r.agent !== agent && r.github_login && r.github_login.toLowerCase() === v.value.github_login);
+    if (taken) return { error: `github_login is already used by ${taken.agent}`, status: 409 };
+  }
   const sets = []; const params = [];
   if ('github_login' in v.value) { sets.push('github_login = ?'); params.push(v.value.github_login); }
-  if ('setup' in v.value) { sets.push('setup = ?'); params.push(JSON.stringify({ ...cur.setup, ...v.value.setup })); }
   if ('paused' in v.value) { sets.push('paused = ?'); params.push(v.value.paused ? 1 : 0); }
   if ('notes' in v.value) { sets.push('notes = ?'); params.push(v.value.notes); }
-  await db.query(`UPDATE agent_office_registry SET ${sets.join(', ')} WHERE agent = ?`, [...params, agent]);
+  const stepKeys = 'setup' in v.value ? Object.keys(v.value.setup) : [];
+  if (stepKeys.length) {
+    // Merge the ticks inside a transaction with the row locked, so two people ticking different
+    // steps at the same moment cannot overwrite each other.
+    const conn = await db.getConnection();
+    try {
+      await conn.beginTransaction();
+      const [rows] = await conn.query('SELECT setup FROM agent_office_registry WHERE agent = ? FOR UPDATE', [agent]);
+      const stored = parse(rows && rows[0] && rows[0].setup, {});
+      const merged = { ...(stored && typeof stored === 'object' ? stored : {}), ...v.value.setup };
+      await conn.query(`UPDATE agent_office_registry SET ${[...sets, 'setup = ?'].join(', ')} WHERE agent = ?`, [...params, JSON.stringify(merged), agent]);
+      await conn.commit();
+    } catch (e) {
+      try { await conn.rollback(); } catch { /* connection already gone */ }
+      throw e;
+    } finally { conn.release(); }
+  } else if (sets.length) {
+    await db.query(`UPDATE agent_office_registry SET ${sets.join(', ')} WHERE agent = ?`, [...params, agent]);
+  }
   await ensureLoginMap(true);
   return { ok: true };
 }
@@ -272,14 +339,16 @@ async function updateAgent(agent, patch) {
 /** Validate a new task. Returns { value } or { error }. */
 function validateTask(t, knownAgents) {
   if (!t || typeof t !== 'object') return { error: 'body must be an object' };
-  const agent = String(t.agent || '');
+  if (typeof t.agent !== 'string' || !/^[a-z0-9-]{1,64}$/.test(t.agent)) return { error: 'unknown agent' };
+  const agent = t.agent;
   if (knownAgents && !knownAgents.includes(agent)) return { error: 'unknown agent' };
   if (!REPO_NAMES.includes(t.repo)) return { error: 'repo must be one of ' + REPO_NAMES.join(', ') };
+  if (typeof t.title !== 'string') return { error: 'title must be text' };
+  if (t.body != null && typeof t.body !== 'string') return { error: 'body must be text' };
   const title = clean(t.title, 200);
   if (title.length < 5) return { error: 'title must be at least 5 characters' };
-  const size = Number(t.size);
-  if (!SIZES.includes(size)) return { error: 'size must be one of ' + SIZES.join(', ') };
-  return { value: { agent, repo: t.repo, title, body: clean(t.body, 4000), size } };
+  if (typeof t.size !== 'number' || !SIZES.includes(t.size)) return { error: 'size must be one of ' + SIZES.join(', ') };
+  return { value: { agent, repo: t.repo, title, body: clean(t.body, 4000, true), size: t.size } };
 }
 
 async function listTasks({ agent, status } = {}) {
@@ -307,13 +376,16 @@ async function createTask(t, userId) {
 }
 
 async function updateTask(id, patch) {
+  if (!/^\d{1,10}$/.test(String(id))) return { error: 'bad task id', status: 400 };
   const sets = []; const params = [];
   if (patch && 'status' in patch) {
     if (!TASK_STATUSES.includes(patch.status)) return { error: 'bad status', status: 400 };
     sets.push('status = ?'); params.push(patch.status);
   }
   if (patch && 'issue_url' in patch) {
+    if (patch.issue_url != null && typeof patch.issue_url !== 'string') return { error: 'issue_url must be text', status: 400 };
     const u = String(patch.issue_url || '');
+    if (u.length > 300) return { error: 'issue_url is too long', status: 400 };
     if (u && !/^https:\/\/github\.com\/alibilal121\/[A-Za-z0-9._-]+\/(issues|pull)\/\d+$/.test(u)) return { error: 'issue_url must be a github.com/alibilal121 issue or PR link', status: 400 };
     sets.push('issue_url = ?'); params.push(u || null);
   }
@@ -343,5 +415,5 @@ async function purgeOld() {
 module.exports = {
   normalise, record, state, stateFrom, events, setHealth, fromGithub, purgeOld, ROSTER,
   registry, updateAgent, validateRegistryPatch, validateTask, listTasks, createTask, updateTask,
-  getSettings, setFreeze, ensureLoginMap, setLoginMap, STEPS, TASK_KINDS,
+  getSettings, setFreeze, ensureLoginMap, setLoginMap, labelAlreadyCounted, STEPS, TASK_KINDS,
 };
