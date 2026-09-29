@@ -13,7 +13,7 @@ test('every exercise is tagged with vocab it practises and ids are unique', () =
   expect(new Set(lessons.map((l) => l.id)).size).toBe(lessons.length);
   for (const e of exercises) expect(e.metadata.vocab_ids.length).toBeGreaterThan(0);
   // matching uses the flat [left, right, ...] format
-  for (const e of exercises.filter((x) => x.type === 'matching')) expect(e.options.length % 2).toBe(0);
+  for (const e of exercises.filter((x) => x.type === 'match')) expect(e.options.length % 2).toBe(0);
 });
 
 test('content is deterministic between dry run and apply', () => {
@@ -45,4 +45,20 @@ describe('mapProgressRow', () => {
     }, oldLessons, oldUnits);
     expect(r.changed).toBe(false);
   });
+});
+
+// exercises.type is an ENUM. A value outside it is stored as '' (non-strict MySQL) and the app then
+// shows the question as a plain multiple-choice list. Every type the seed writes must be in the ENUM.
+test('every exercise type the seed writes exists in the exercises.type ENUM', () => {
+  const fs = require('fs');
+  const path = require('path');
+  const sql = fs.readFileSync(path.join(__dirname, '..', 'migrations', '000_baseline_schema.sql'), 'utf8');
+  const table = /CREATE TABLE `exercises` \(([\s\S]*?)\n\) ENGINE/.exec(sql);
+  expect(table).toBeTruthy();
+  const enumLine = /`type` enum\(([^)]*)\)/.exec(table[1]);
+  expect(enumLine).toBeTruthy();
+  const allowed = new Set([...enumLine[1].matchAll(/'([^']+)'/g)].map((m) => m[1]));
+  const { exercises } = buildContent();
+  const bad = [...new Set(exercises.map((e) => e.type))].filter((t) => !allowed.has(t));
+  expect(bad).toEqual([]);
 });

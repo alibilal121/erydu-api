@@ -110,11 +110,13 @@ function listening(zh, pool, rand) {
 }
 
 // Flat [left, right, left, right…] — the format Flutter's MatchingExercise reads.
+// The exercises.type column only accepts the names in its ENUM ('match', 'speaking', …);
+// the web and Flutter apps translate them to their 'matching' / 'speak' screens.
 function matching(words, by, rand) {
   const pick = shuffle(words, rand).slice(0, 5);
   const flat = [];
   for (const w of pick) flat.push(w, by === 'pinyin' ? W[w][0] : W[w][1]);
-  return { type: 'matching', _words: pick,
+  return { type: 'match', _words: pick,
     question: by === 'pinyin' ? 'Match each character to its pinyin' : 'Match each character to its meaning',
     options: flat, correct_answer: 'all-pairs', difficulty: 2, xp_reward: 8 };
 }
@@ -129,14 +131,14 @@ function trueFalse(zh, pool, rand) {
 
 function speak(zh) {
   const [py, en] = W[zh];
-  return { type: 'speak', _words: [zh], _zh: zh, question: `Say "${en}" in Chinese`, options: null,
+  return { type: 'speaking', _words: [zh], _zh: zh, question: `Say "${en}" in Chinese`, options: null,
     correct_answer: zh, hint: `Pinyin: ${py}`, difficulty: 3, xp_reward: 8, _meta: { pinyin: py, lang: 'zh-CN' } };
 }
 
 function speakSentence(sentence) {
   const tokens = sentence.zh.split(' ');
   const py = tokens.map((t) => W[t][0]).join(' ');
-  return { type: 'speak', _words: tokens, _zh: tokens.join(''), question: `Say "${sentence.en}" in Chinese`,
+  return { type: 'speaking', _words: tokens, _zh: tokens.join(''), question: `Say "${sentence.en}" in Chinese`,
     options: null, correct_answer: tokens.join(''), hint: `Pinyin: ${py}`, difficulty: 3, xp_reward: 10,
     _meta: { pinyin: py, lang: 'zh-CN' } };
 }
