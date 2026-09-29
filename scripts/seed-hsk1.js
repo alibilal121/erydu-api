@@ -33,8 +33,8 @@ const lessonId = (n, i) => `${unitId(n)}-l${i}`;
 const checkpointId = (n) => `${unitId(n)}-cp`;
 
 // One place to change when native recordings replace TTS (P4).
-const audioFor = (zh) =>
-  `https://api.streamelements.com/kappa/v2/speech?voice=Zhiyu&text=${encodeURIComponent(zh)}`;
+const { clipUrl } = require('./hsk1-audio');
+const audioFor = (zh) => clipUrl(zh); // erydu.com/audio/hsk1/<hash>.mp3, made by scripts/hsk1-audio.js + the generator
 
 // Deterministic shuffle so a dry run and the real run produce identical rows.
 function rng(seedStr) {
@@ -169,6 +169,7 @@ function finish(lid, list) {
       id: `${lid}-e${pad(i + 1)}`, lesson_id: lid, order_number: i + 1,
       ...row,
       audio_url: _zh ? audioFor(_zh) : null,
+      audio_text: _zh || null,
       metadata: {
         vocab_ids: [...new Set(_words.filter((w) => W[w]).map(vocabId))],
         // Shown as "Hear it" chips after answering (real-speech clips).
@@ -182,7 +183,7 @@ function finish(lid, list) {
 function buildContent() {
   const vocabulary = CANONICAL.map((zh, i) => ({
     id: vocabId(zh), course_id: COURSE_ID, word: zh, translation: W[zh][1], pronunciation: W[zh][0],
-    audio_url: audioFor(zh), order_number: i + 1,
+    audio_url: audioFor(zh), audio_text: zh, order_number: i + 1,
   }));
   const units = [], lessons = [], exercises = [];
   const known = [];
