@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found · Daybook</title>
+<style>
+  :root{--bg:#f6f7f5;--card:#fff;--ink:#16221f;--muted:#5d6b67;--brand:#2b6e63;--brand-ink:#fff;--line:#dfe5e2;--accent:#e0a63b}
+  @media (prefers-color-scheme:dark){:root{--bg:#0f1715;--card:#16211e;--ink:#e8efec;--muted:#9fb0aa;--brand:#4aa596;--brand-ink:#08130f;--line:#26362f;--accent:#e0a63b}}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;padding:16px;background:var(--bg);color:var(--ink);
+       font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{width:100%;max-width:460px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px 24px;text-align:center}
+  svg{width:180px;height:auto;margin:0 auto 8px;display:block}
+  .code{font-size:13px;letter-spacing:.14em;color:var(--muted);font-weight:600}
+  h1{margin:6px 0 8px;font-size:24px;line-height:1.25}
+  p{margin:0 0 20px;color:var(--muted)}
+  .actions{display:flex;flex-direction:column;gap:10px}
+  a{display:block;padding:12px 16px;border-radius:12px;text-decoration:none;font-weight:600;border:1px solid var(--line);color:var(--ink)}
+  a.primary{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+  a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  small{display:block;margin-top:18px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 200 130" role="img" aria-label="A signpost pointing nowhere">
+    <ellipse cx="100" cy="118" rx="70" ry="7" fill="currentColor" opacity=".08"/>
+    <rect x="96" y="22" width="8" height="94" rx="3" fill="#8a6a45"/>
+    <path d="M104 30h50l14 12-14 12h-50z" fill="#2b6e63"/>
+    <path d="M96 66H48L34 78l14 12h48z" fill="#e0a63b"/>
+    <text x="129" y="47" font-size="15" font-weight="700" fill="#fff" text-anchor="middle" font-family="system-ui,sans-serif">?</text>
+    <text x="65" y="83" font-size="15" font-weight="700" fill="#3b2a08" text-anchor="middle" font-family="system-ui,sans-serif">?</text>
+    <circle cx="100" cy="20" r="6" fill="#8a6a45"/>
+  </svg>
+  <div class="code">ERROR 404</div>
+  <h1>We couldn’t find that page</h1>
+  <p>The link may be old or mistyped. Check the address, or pick where you want to go.</p>
+  <div class="actions">
+    <a class="primary" href="https://erydu.com/">Go to Daybook (erydu.com)</a>
+    <a href="/admin/">Admin sign-in</a>
+  </div>
+  <small>Students and learners: use erydu.com.</small>
+</main>
+</body>
+</html>
