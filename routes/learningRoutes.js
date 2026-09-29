@@ -129,7 +129,7 @@ router.get('/lessons/:id', async (req, res) => {
 router.get('/lessons/:lessonId/exercises', auth, requireCourseAccess(fromLessonParam()), async (req, res) => {
   try {
     const [rows] = await db.query(
-      'SELECT * FROM exercises WHERE lesson_id = ? ORDER BY difficulty',
+      'SELECT * FROM exercises WHERE lesson_id = ? ORDER BY difficulty, order_number, id',
       [req.params.lessonId]
     );
     res.json(rows);
