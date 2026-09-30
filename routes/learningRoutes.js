@@ -924,7 +924,8 @@ router.get('/profile/activity', auth, async (req, res) => {
   const limit = Math.min(parseInt(req.query.limit) || 10, 50);
   const rows = await _safe(async () => {
     const [r] = await db.query(
-      `SELECT le.id, le.event_type AS type, le.lesson_id, le.created_at, l.title AS lesson_title
+      `SELECT le.id, le.event_type AS type, le.lesson_id, le.created_at,
+              l.title AS lesson_title, l.title_ar AS lesson_title_ar
        FROM learning_events le
        LEFT JOIN lessons l ON l.id = le.lesson_id
        WHERE le.user_id = ?
@@ -933,7 +934,14 @@ router.get('/profile/activity', auth, async (req, res) => {
     );
     return r;
   }, []);
-  res.json(rows);
+  // Arabic title when the app asks for it, and camelCase aliases so this route
+  // answers the same shape as /profile/activity in profileRoutes.js.
+  res.json(localizeRows(rows, ['lesson_title'], getLang(req)).map((r) => ({
+    ...r,
+    lessonId: r.lesson_id,
+    lessonTitle: r.lesson_title,
+    createdAt: r.created_at,
+  })));
 });
 
 // ── Gamification ──
