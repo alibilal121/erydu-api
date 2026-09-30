@@ -158,8 +158,16 @@ function shuffle(arr, rand) {
 }
 const synOf = (en) => { const g = SYNONYMS.find((x) => x.includes(en.toLowerCase())); return g || [en.toLowerCase()]; };
 
-// One place to change when recorded audio replaces the text-to-speech link.
-const audioFor = (text) => `https://api.streamelements.com/kappa/v2/speech?voice=Brian&text=${encodeURIComponent(text)}`;
+// One place for every audio link. With ENGLISH_AUDIO_BASE set (e.g. https://realtime.erydu.com/media/english-a1) the
+// exercises point at recorded MP3 files named by a hash of the text; without it they use the old text-to-speech link
+// (the web app then speaks it with the browser voice). See scripts/english-audio.js.
+const crypto = require('crypto');
+const audioFileFor = (text) => `en-${crypto.createHash('sha1').update(String(text).trim()).digest('hex').slice(0, 16)}.mp3`;
+const audioFor = (text) => {
+  const base = process.env.ENGLISH_AUDIO_BASE;
+  if (base) return `${base.replace(/\/$/, '')}/${audioFileFor(text)}`;
+  return `https://api.streamelements.com/kappa/v2/speech?voice=Brian&text=${encodeURIComponent(text)}`;
+};
 
 // `pool.near` = how many leading items belong to the current lesson: they are preferred as distractors
 // (numbers next to numbers, greetings next to greetings), the rest of what was taught fills the gap.
@@ -432,4 +440,4 @@ function finish(lid, list, wordId) {
   });
 }
 
-module.exports = { COURSE_ID, load, validate, build, tokenize, cleanSentence, audioFor, NAMES };
+module.exports = { COURSE_ID, load, validate, build, tokenize, cleanSentence, audioFor, audioFileFor, NAMES };

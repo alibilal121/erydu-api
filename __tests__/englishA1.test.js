@@ -160,3 +160,17 @@ describe('the validator really rejects bad data', () => {
     expect(E.validate(E.load(bad)).some((m) => m.includes('objective must read'))).toBe(true);
   });
 });
+
+describe('English A1 audio manifest', () => {
+  const { manifest } = require('../scripts/english-audio');
+  test('every clip has a unique file name and text, and every audio_text is covered', () => {
+    const m = manifest();
+    expect(new Set(m.map((x) => x.file)).size).toBe(m.length);
+    expect(new Set(m.map((x) => x.text)).size).toBe(m.length);
+    const files = new Set(m.map((x) => x.file));
+    for (const e of c.exercises.filter((x) => x.audio_text)) {
+      expect(files.has(E.audioFileFor(e.audio_text.trim()))).toBe(true);
+    }
+    for (const v of c.vocabulary) expect(files.has(E.audioFileFor(v.word.trim()))).toBe(true);
+  });
+});
