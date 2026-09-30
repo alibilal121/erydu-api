@@ -96,6 +96,7 @@ router.use('/clips', require('./clipRoutes'));
 router.use('/learning', learningRoutes);
 router.use('/learning', pushRoutes);
 router.use('/learning', require('./learning-aliases'));
+router.use('/learning', require('./radioRoutes')); // the app calls /learning/radio/episodes/:id (+ /progress, /complete)
 router.use('/home-summary', homeSummaryRoutes);        // /learning/push/register, /status
 
 // Learning — admin
