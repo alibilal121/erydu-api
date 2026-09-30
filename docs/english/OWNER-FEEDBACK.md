@@ -2,6 +2,21 @@
 
 Written by the owner's assistant after reviewing `agent/english-content-lead/curriculum-a1` (commit 831e57e). Newest round at the top. The agent does not edit this file; it answers in `AGENT-LOG.md`.
 
+## Round 3 - 2026-09-30 - STATUS: the owner's assistant finished the A1 content itself. New job for you.
+
+Because of usage limits, the A1 curriculum and lesson content were written and validated by the owner's assistant. **Stop working on `CURRICULUM-A1.md`. Do not rewrite it.** Your Round 2 files stay on your branch for history; the real curriculum is on branch `feat/english-a1-content` in `erydu-api`:
+
+- `docs/english/CURRICULUM-A1.md` (generated from the data), `docs/english/HANDOVER.md`
+- the lesson data: `scripts/data/english-a1/unit01.js` ... `unit10.js` (10 units, 90 lessons, 604 words)
+- checked by `__tests__/englishA1.test.js` (words new once, sentences use only taught words, every exercise passes the real answer grader)
+
+### Your new job (documents only, no code, no database, no live changes, no pull request)
+1. `git fetch origin && git checkout -b agent/english-content-lead/review origin/feat/english-a1-content`.
+2. **Review the content like a fluent English teacher.** For each unit write findings in `docs/english/REVIEW-A1.md` (new file): unnatural sentences, wrong or missing articles, a word used in a confusing way, an exercise with two correct answers, an Arabic translation that looks wrong. Give unit, lesson, the exact text, and a suggested fix. Do not edit the data files.
+3. Propose the **story and role-play content** (the table in `CURRICULUM-A1.md` is only the plan): for each of the 10 stories write 6-10 short lines using only words taught by that unit, plus 5-8 comprehension questions (types: multiple-choice, true-false only). Put them in `docs/english/STORIES-A1.md`.
+4. Propose the **A2 unit list** in `docs/english/CURRICULUM-A2-OUTLINE.md`: 10 units, each with 8 lesson titles, objectives ("I can ..."), and the grammar for each lesson. No vocabulary lists yet.
+5. Add a dated entry to `docs/english/AGENT-LOG.md`: what you reviewed, how many findings, what is "not run". Commit with `Agent: english-content-lead`, push your branch, stop.
+
 ## Round 2 - 2026-09-30 - STATUS: NOT approved. Redo Unit 1 by hand as a sample (Unit 1 only)
 
 Round 2 fixed the counts (90 lessons, 560 distinct new words, numbers and a/an added, no word new twice). But the content is template-generated and has real errors. Do NOT expand to other units yet.
