@@ -174,3 +174,16 @@ describe('English A1 audio manifest', () => {
     for (const v of c.vocabulary) expect(files.has(E.audioFileFor(v.word.trim()))).toBe(true);
   });
 });
+
+describe('Arabic lesson texts', () => {
+  test('every teaching lesson and unit has Arabic title and description', () => {
+    for (const u of c.units) {
+      expect(/[؀-ۿ]/.test(u.title_ar)).toBe(true);
+      expect(/[؀-ۿ]/.test(u.description_ar)).toBe(true);
+    }
+    for (const l of c.lessons) {
+      expect(/[؀-ۿ]/.test(l.title_ar)).toBe(true);
+      expect(/[؀-ۿ]/.test(l.description_ar)).toBe(true);
+    }
+  });
+});

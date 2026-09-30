@@ -23,6 +23,7 @@ const NAMES = new Set(['sam', 'sara', 'ali', 'omar', 'emma', 'tom', 'laila', 'ah
 // Words with (almost) the same meaning: never offered together in one question.
 const SYNONYMS = require('./synonyms');
 
+const OBJECTIVES_AR = require('./objectives-ar');
 const pad = (n, w = 2) => String(n).padStart(w, '0');
 
 // ── parsing ──────────────────────────────────────────────
@@ -80,6 +81,7 @@ function validate(units) {
     const unitWords = new Set();
     for (const l of u.lessons) {
       if (!l.title || !l.title_ar || !l.objective || !l.grammar) err(`${l.where}: title, title_ar, objective, grammar are required`);
+      if (!OBJECTIVES_AR[l.no] && !l.objective_ar) err(`${l.where}: needs an Arabic objective (objectives-ar.js)`);
       if (!/^I can [a-z]/.test(l.objective || '')) err(`${l.where}: objective must read "I can <verb> ..." (got "${l.objective}")`);
       if (!PROFILES[l.profile]) err(`${l.where}: unknown profile "${l.profile}"`);
       if (l.words.length < 4 || l.words.length > 12) err(`${l.where}: ${l.words.length} new words (need 4-12)`);
@@ -224,7 +226,7 @@ function build(units) {
       const list = finish(lid, raw, wordId);
       byLesson[lid] = list;
       lessons.push({ id: lid, unit_id: uid, title: l.title, title_ar: l.title_ar,
-        description: l.objective, description_ar: l.objective_ar || null,
+        description: l.objective, description_ar: l.objective_ar || OBJECTIVES_AR[l.no] || null,
         order_number: li + 1, type: 'regular', xp_reward: 10, estimated_time: Math.max(4, Math.ceil(list.length / 2)) });
       exercises.push(...list);
     });
