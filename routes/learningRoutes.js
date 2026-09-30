@@ -1008,11 +1008,14 @@ router.get('/gamification/quests', auth, async (req, res) => {
        LIMIT 10`,
       [userId, today]
     );
+    // The app asks in its own language (x-lang / ?lang): send that text as title/description.
+    // title_ar / description_ar stay in the payload for the web app.
+    const ar = getLang(req) === 'ar';
     res.json(rows.map((q) => ({
       id: q.id,
-      title: q.title,
+      title: (ar && q.title_ar) || q.title,
       title_ar: q.title_ar,
-      description: q.description,
+      description: (ar && q.description_ar) || q.description,
       description_ar: q.description_ar,
       icon: q.icon || '🎯',
       questType: q.quest_type,
