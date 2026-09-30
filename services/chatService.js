@@ -1052,7 +1052,50 @@ class ChatService {
     q += ' ORDER BY c.last_message_at DESC, c.created_at DESC LIMIT ?';
     params.push(Math.min(limit, 500));
     const [rows] = await db.query(q, params);
+    if (rows.length) {
+      // Who is in each conversation: one extra query for the whole page, not one per row.
+      const [people] = await db.query(
+        `SELECT cp.conversation_id, u.id, u.username
+           FROM conversation_participants cp
+           JOIN users u ON u.id = cp.user_id
+          WHERE cp.conversation_id IN (?) AND cp.left_at IS NULL
+          ORDER BY cp.joined_at ASC`,
+        [rows.map((r) => r.id)]
+      );
+      const byConv = new Map();
+      for (const p of people) {
+        if (!byConv.has(p.conversation_id)) byConv.set(p.conversation_id, []);
+        byConv.get(p.conversation_id).push({ id: p.id, username: p.username });
+      }
+      for (const r of rows) r.members = byConv.get(r.id) || [];
+    }
     return rows;
+  }
+
+  // ═══════════════════════════════════════════════════════
+  // ADMIN — ONE CONVERSATION (members + the whole thread)
+  // ═══════════════════════════════════════════════════════
+  static async adminGetConversation(id, { limit = 300 } = {}) {
+    const [convs] = await db.query('SELECT * FROM conversations WHERE id = ?', [id]);
+    if (!convs.length) return null;
+    const [members] = await db.query(
+      `SELECT u.id, u.username, u.email, cp.role, cp.joined_at, cp.left_at
+         FROM conversation_participants cp
+         JOIN users u ON u.id = cp.user_id
+        WHERE cp.conversation_id = ?
+        ORDER BY cp.joined_at ASC`,
+      [id]
+    );
+    const [newest] = await db.query(
+      `SELECT m.id, m.sender_id, u.username AS sender_username, m.body, m.attachment_url,
+              m.attachment_type, m.reply_to_id, m.created_at
+         FROM messages m
+         LEFT JOIN users u ON u.id = m.sender_id
+        WHERE m.conversation_id = ? AND m.deleted_at IS NULL
+        ORDER BY m.id DESC LIMIT ?`,
+      [id, Math.min(limit, 500)]
+    );
+    return { conversation: convs[0], members, messages: newest.reverse() };
   }
 
   // ═══════════════════════════════════════════════════════

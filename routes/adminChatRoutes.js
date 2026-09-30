@@ -18,6 +18,14 @@ router.get('/conversations', async (req, res) => {
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
+router.get('/conversations/:id', async (req, res) => {
+  try {
+    const out = await ChatService.adminGetConversation(req.params.id, { limit: parseInt(req.query.limit) || 300 });
+    if (!out) return res.status(404).json({ error: 'Conversation not found' });
+    res.json(out);
+  } catch (e) { res.status(500).json({ error: e.message }); }
+});
+
 router.get('/messages', async (req, res) => {
   try {
     const { search = '', conversationId = null, limit = 100 } = req.query;
