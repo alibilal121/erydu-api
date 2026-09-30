@@ -1,6 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const db = require('../config/database');
+const { resolveExerciseType } = require('../utils/exerciseTypes');
 const auth = require('../middleware/auth');
 const admin = require('../middleware/admin');
 
@@ -460,6 +461,9 @@ router.post('/exercises', async (req, res) => {
       return res.status(400).json({ error: 'id, lesson_id, type, question, correct_answer are required' });
     }
 
+    const exType = resolveExerciseType(type);
+    if (!exType) return res.status(400).json({ error: `Unknown exercise type "${type}"` });
+
     const optionsJson = options != null ? JSON.stringify(options) : null;
     const metadataJson = metadata != null ? JSON.stringify(metadata) : null;
 
@@ -468,7 +472,7 @@ router.post('/exercises', async (req, res) => {
        (id, lesson_id, type, question, options, correct_answer,
         audio_url, video_url, image_url, hint, difficulty, xp_reward, metadata, created_at)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
-      [id, lesson_id, type, question, optionsJson, correct_answer,
+      [id, lesson_id, exType, question, optionsJson, correct_answer,
        audio_url || null, video_url || null, image_url || null,
        hint || null, difficulty || 1, xp_reward || 5, metadataJson]
     );
@@ -490,6 +494,12 @@ router.put('/exercises/:id', async (req, res) => {
       audio_url, video_url, image_url, hint, difficulty, xp_reward, metadata,
     } = req.body;
 
+    let exType = null;
+    if (type != null) {
+      exType = resolveExerciseType(type);
+      if (!exType) return res.status(400).json({ error: `Unknown exercise type "${type}"` });
+    }
+
     const optionsJson = options != null ? JSON.stringify(options) : null;
     const metadataJson = metadata != null ? JSON.stringify(metadata) : null;
 
@@ -507,7 +517,7 @@ router.put('/exercises/:id', async (req, res) => {
        xp_reward = COALESCE(?, xp_reward),
        metadata = ?
        WHERE id = ?`,
-      [type, question, optionsJson, correct_answer,
+      [exType, question, optionsJson, correct_answer,
        audio_url || null, video_url || null, image_url || null,
        hint || null, difficulty, xp_reward, metadataJson, req.params.id]
     );
@@ -581,6 +591,13 @@ router.post('/lessons/:lessonId/exercises/bulk', async (req, res) => {
   const { exercises } = req.body || {};
   if (!Array.isArray(exercises)) {
     return res.status(400).json({ error: 'exercises must be an array' });
+  }
+  for (let i = 0; i < exercises.length; i++) {
+    const resolved = resolveExerciseType(exercises[i] && exercises[i].type);
+    if (!resolved) {
+      return res.status(400).json({ error: `Exercise ${i + 1}: unknown type "${exercises[i] && exercises[i].type}"` });
+    }
+    exercises[i].type = resolved;
   }
   const conn = await db.getConnection();
   try {

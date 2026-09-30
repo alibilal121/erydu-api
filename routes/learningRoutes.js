@@ -1,6 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const db = require('../config/database');
+const { isCorrectAnswer } = require('../services/answerGrader');
 const hearts = require('../services/heartsService');
 const Economy = require('../services/economy/economyService');
 const RewardsConfig = require('../services/economy/rewardsConfig');
@@ -160,7 +161,7 @@ router.post('/exercises/:id/submit', auth, requireCourseAccess(fromExerciseParam
       return res.status(404).json({ error: 'Exercise not found' });
     }
     const exercise = rows[0];
-    const isCorrect = exercise.correct_answer === answer;
+    const isCorrect = isCorrectAnswer(exercise, answer);
     
     res.json({
       correct: isCorrect,
