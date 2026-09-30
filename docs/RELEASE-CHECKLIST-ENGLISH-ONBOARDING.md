@@ -65,3 +65,26 @@ Texts for the mobile app (optional, after a native speaker reads them): `node sc
 - English meanings are Arabic only. A native English speaker and an Arabic speaker should read the content once.
 - The app shows the raw key for any missing translation; the 35 known ones are covered by `add-i18n-app-missing.js`.
 - Local test only so far: all 90 English lessons were played through the real web app against the real API code and a copy of the schema, never against production.
+
+## 8. What was actually deployed on 2026-09-30 (record for the owner)
+
+The live API in `~/apps/erydu-api` is on `main`, 16 commits behind GitHub, with these local changes. **Before the next `git pull`, save or revert them** (see section 3).
+
+| Change on the server | Why | Comes from |
+|---|---|---|
+| new file `services/answerGrader.js` | tolerant answer checking (case, spaces, quotes; word order ignores spaces) | `fix/answer-grading` |
+| `routes/learningRoutes.js`: 1 `require` + the line `const isCorrect = isCorrectAnswer(exercise, answer)` (plus the earlier progress hotfix) | use the grader | `fix/answer-grading`, `fix/progress-json-columns` |
+| `routes/index.js`: one line `router.use('/learning', require('./radioRoutes'))` after the learning-aliases line | the app calls `/learning/radio/episodes/:id`; it was a 404 | `fix/radio-episode-route` |
+| earlier hand edits (`mediaRoutes.js`, `uploadRoutes.js`, untracked `adminClipPipelineRoutes.js`) | not made by these changes | unknown |
+
+Web (`~/daybook-web`, branch `fix/lesson-audio-fallback` at `dcd46a6`) was built and copied to `~/public_html` (old assets kept).
+
+Database (all inserts or updates of rows with ids `eng-a1-*`, or new text rows; nothing else touched):
+- English Essentials: 604 words, 10 units, 90 lessons, 1,711 exercises (`scripts/seed-english-a1.js`, run with `ENGLISH_AUDIO_BASE=https://realtime.erydu.com/media/audio/english-a1`, so audio points at recorded files and lessons have Arabic descriptions).
+- Translations: 68 rows (`scripts/add-i18n-app-missing.js`) + 46 rows (`scripts/add-i18n-lesson-ui.js`), INSERT IGNORE. The Arabic wording of the first script was written from the key names and should be read by a native speaker.
+
+Files: 784 MP3 clips in `~/realtime.erydu.com/media/audio/english-a1/` (about 11 MB), generated with the free Edge voice `en-US-AriaNeural`. To regenerate: `node scripts/english-audio.js --manifest`, then `scripts/generate-english-audio.py`.
+
+Backups made that day: database `~/db-backups/pre-english-2026-09-30-1546.sql` (before English) and `pre-english-audio-2026-09-30-1609.sql` (before the audio/Arabic update); web files `~/public_html-backup-2026-09-30-1548`; API files `~/api-backup-english-2026-09-30/`.
+
+Not deployed: the Flutter app (needs a build on the Mac), and the other API branches.
