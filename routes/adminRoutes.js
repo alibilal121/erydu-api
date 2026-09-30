@@ -38,6 +38,7 @@ router.get('/health', async (req, res) => {
 // ====== Existing Routes ======
 router.get('/users', adminController.getAllUsers);
 router.post('/users', adminController.createUser);
+router.get('/users/:userId(\\d+)', adminController.getUser);
 router.put('/users/role', adminController.updateUserRole);
 router.put('/users/:userId/features', adminController.setFeatureAccess);
 router.get('/me/features', adminController.getMyFeatureAccess);

@@ -10,6 +10,21 @@ exports.getAllUsers = async (req, res, next) => {
   }
 };
 
+// One user for the admin "User detail" page. Only safe columns - never the password hash or tokens.
+exports.getUser = async (req, res, next) => {
+  try {
+    const [rows] = await require('../config/database').query(
+      `SELECT id, username, email, role, content_role, feature_access, created_at
+         FROM users WHERE id = ? LIMIT 1`,
+      [req.params.userId]
+    );
+    if (!rows.length) return res.status(404).json({ error: 'User not found' });
+    res.json(rows[0]);
+  } catch (err) {
+    next(err);
+  }
+};
+
 const ROLES = ['user', 'teacher', 'developer', 'admin'];
 const CONTENT_ROLES = ['none', 'author', 'reviewer', 'publisher'];
 
