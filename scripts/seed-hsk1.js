@@ -34,7 +34,7 @@ const checkpointId = (n) => `${unitId(n)}-cp`;
 
 // One place to change when native recordings replace TTS (P4).
 const { clipUrl } = require('./hsk1-audio');
-const audioFor = (zh) => clipUrl(zh); // erydu.com/audio/hsk1/<hash>.mp3, made by scripts/hsk1-audio.js + the generator
+const audioFor = (zh) => clipUrl(zh); // realtime.erydu.com/media/audio/hsk1/<hash>.mp3, made by scripts/hsk1-audio.js + the generator
 
 // Deterministic shuffle so a dry run and the real run produce identical rows.
 function rng(seedStr) {

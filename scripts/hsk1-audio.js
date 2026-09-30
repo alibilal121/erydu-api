@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * HSK1 audio clips: one MP3 per unique Chinese text, served from erydu.com/audio/hsk1/.
+ * HSK1 audio clips: one MP3 per unique Chinese text, served from realtime.erydu.com/media/audio/hsk1/.
  *
  * The first HSK1 seed pointed every exercise at api.streamelements.com, which now answers 401.
  * These clips replace it. File names come from the text itself, so the same text always maps to the
@@ -18,7 +18,7 @@ const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 
-const BASE_URL = 'https://erydu.com/audio/hsk1/';
+const BASE_URL = 'https://realtime.erydu.com/media/audio/hsk1/';
 const OLD_TTS = /^https:\/\/api\.streamelements\.com\/kappa\/v2\/speech\b/i;
 const MIN_BYTES = 1000; // a real spoken clip is always bigger than this
 
