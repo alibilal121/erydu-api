@@ -1,13 +1,11 @@
 # English A1 Curriculum
 
-| Field | Decision |
-|---|---|
-| Level | A1 |
-| Course | English Essentials |
-| Units | 10 |
-| Lessons | 80 (8 per unit) |
-| Content status | Curriculum only; no lesson records or imports |
-| Exercise types | multiple-choice, true-false, fill-blank, match, listening, speaking, word-order |
+**Level:** A1  
+**Course:** English Essentials  
+**Units:** 10  
+**Lessons:** 80 (8 per unit)  
+**Status:** Curriculum-only planning deliverable; no lesson records or imports.  
+**Exercise types:** multiple-choice, true-false, fill-blank, match, listening, speaking, word-order.
 
 ## Detailed curriculum
 
