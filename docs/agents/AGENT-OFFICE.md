@@ -43,11 +43,13 @@ The admin section **Agents → Office** (`/admin/#/agents/office`), in the style
 **Top bar:** a "Today" feed (all events), a room filter, sound on/off, and a **Replay** slider to watch the day again. **End-of-day card:** what shipped, and what is waiting for you.
 
 ## 2. Where the data comes from
-1. **Live activity: Claude Code hooks.**
+> **The 63 ChatGPT agents do not run Claude Code, so they send no hook events.** Their whole life in the Office comes from the GitHub webhook (item 2 below): commits, branches, PRs, issues, labels, reviews and their `WORKLOG: <agent>` comments. Hooks only matter for Claude Code sessions (the owner's own).
+
+1. **Live activity: Claude Code hooks** (Claude Code sessions only).
    - Each repo's `.claude/settings.json` runs `scripts/office-report.sh` on SessionStart, PreToolUse, PostToolUse, Notification, Stop, SubagentStart, SubagentStop and SessionEnd.
    - The hook gets JSON on stdin. The script sends **only metadata** (agent, event, tool name, file name, repo, branch, time) to the API. Never prompts, code, file contents, commands with arguments, or secrets.
    - The agent name comes from the session (`OFFICE_AGENT=f06-economy-gamification`) or from the subagent name in SubagentStart.
-2. **Work state: GitHub webhook** (issues, pull_request, labels `area:F1…F15`) from the four repos → the API, signed with a webhook secret.
+2. **Work state: GitHub webhook** (events: Issues, Pull requests, Issue comments, Pull request reviews, Pushes, Branch or tag creation; labels `area:F1…F15`) from the four repos → the API, signed with a webhook secret.
 3. **Health:** FEATURES.md status counts, synced by `scripts/office-sync-health.js` when FEATURES.md changes.
 
 ## 3. API (built)
@@ -76,7 +78,7 @@ The admin section **Agents → Office** (`/admin/#/agents/office`), in the style
 1. **API PR:** migration, endpoints, contract. The owner reviews, dumps, migrates and deploys.
 2. **Admin PR:** the office page (demo data first, live once the API is up).
 3. **Hooks PR** in each repo: `scripts/office-report.sh` + `.claude/settings.json`.
-4. **GitHub webhooks** (owner): each repo → Settings → Webhooks → `https://realtime.erydu.com/api/internal/agent-office/github`, content type JSON, secret = `OFFICE_GITHUB_SECRET`, events: Issues + Pull requests.
+4. **GitHub webhooks** (owner): each repo → Settings → Webhooks → `https://realtime.erydu.com/api/internal/agent-office/github`, content type JSON, secret = `OFFICE_GITHUB_SECRET`, events: Issues, Pull requests, Issue comments, Pull request reviews, Pushes, Branch or tag creation. Do this on all four repos.
 
 ## 7. Agent Hub (owner guide)
 **Agents → Office** is now a hub of 6 tabs over the 63 agents. It is a control panel and record book. It does not run agents and cannot start or stop them. The hub shows "Saved in this browser" when the API is not deployed yet, or deployed but not migrated; edits then live only in that browser.
@@ -124,9 +126,12 @@ Both only **mark**; neither stops anything.
 ### How GitHub events map to agents
 The webhook (section 6) is turned into an event like this:
 1. **Registered bot login first.** If the sender's GitHub login matches an agent's account in the Roster, the event is that agent's.
-2. **Otherwise the `area:F#` label** (e.g. `area:F6`) on the PR or issue picks that feature agent.
-3. If neither matches, the event is ignored.
+2. **Otherwise the branch name.** Agents work on `agent/<id>/<topic>`, so a PR, push or new branch there is that agent's, even if a connector wrote it under another account.
+3. **Otherwise the `area:F#` label** (e.g. `area:F6`) on the PR or issue picks that feature agent.
+4. If none matches, the event is ignored.
 - PR opened / reopened / ready for review = PR opened; PR closed = merged or closed. Issue opened, labelled or closed are recorded. A label added by a non-registered sender counts as "issue opened".
+- Pushes to a branch (not `main`) with commits are recorded as "commit pushed"; a new branch as "branch created". Neither counts against the daily task budget.
+- A comment on a `WORKLOG: <agent>` issue by the agent's account is its run heartbeat.
 - Reviews and comments are recorded **only** when written by a registered account.
 - Logins are re-read once a minute, and immediately after you change one.
 
@@ -145,6 +150,9 @@ All under `https://realtime.erydu.com/api`. "Admin" = signed-in admin (`auth` + 
 | PATCH | `/admin/agent-office/tasks/:id` | Admin (status, issue link) |
 | GET | `/admin/agent-office/settings` | Admin |
 | PUT | `/admin/agent-office/settings/freeze` | Admin |
+
+### Linking the real accounts
+`migrations/2026-10-01-agent-office-logins.sql` fills in the real GitHub login for the agents that already have an account (41 on 2026-10-01) and fixes the three stale seed logins. It only touches rows whose login is still empty or stale, so it never overwrites an owner edit and is safe to run twice. Apply it after `2026-09-30-agent-office-registry.sql`. Agents created later: set the login in the admin hub.
 
 ### Applying the migration (nothing is applied automatically)
 `migrations/2026-09-30-agent-office-registry.sql` adds three tables (`agent_office_registry` with the 63 agents, `agent_office_tasks`, `agent_office_settings`). Merging the PR or deploying code does **not** run it; you run it yourself. It is safe to run twice: a re-run refreshes names, rooms and colours but keeps your accounts, ticks, pauses and notes. Until it is applied, the hub shows its built-in agent list and the "Saved in this browser" badge; edits and tasks are kept in that browser only (nothing is sent to the server, and nothing is lost).

@@ -104,3 +104,31 @@ describe('webhook route', () => {
     expect(r.status).toBe(401);
   });
 });
+
+describe('push and branch events', () => {
+  const push = (over = {}) => ({
+    ref: 'refs/heads/agent/owner-web/fix-x', sender: { login: 'alibilal121' }, repository: { name: 'daybook-web' },
+    commits: [{ id: 'a' }], head_commit: { message: 'Fix x\n\nAgent: owner-web' }, ...over,
+  });
+  test('a push to an agent branch is credited by branch name, even under another account', () => {
+    expect(svc.fromGithub('push', push())).toMatchObject({ agent: 'owner-web', kind: 'commit_pushed', repo: 'daybook-web', target: 'Fix x' });
+  });
+  test('a push by a registered login on a non-agent branch is credited to that login', () => {
+    expect(svc.fromGithub('push', push({ ref: 'refs/heads/docs/x', sender: { login: 'builder-bot' } }))).toMatchObject({ agent: 'owner-web', kind: 'commit_pushed' });
+  });
+  test('pushes to main, deletions, empty pushes and unknown pushers are ignored', () => {
+    expect(svc.fromGithub('push', push({ ref: 'refs/heads/main' }))).toBeNull();
+    expect(svc.fromGithub('push', push({ deleted: true }))).toBeNull();
+    expect(svc.fromGithub('push', push({ commits: [] }))).toBeNull();
+    expect(svc.fromGithub('push', push({ ref: 'refs/heads/docs/x' }))).toBeNull();
+  });
+  test('creating an agent branch is recorded; tags are not', () => {
+    const c = { ref: 'agent/review-qa/t', ref_type: 'branch', sender: { login: 'alibilal121' }, repository: { name: 'erydu-api' } };
+    expect(svc.fromGithub('create', c)).toMatchObject({ agent: 'review-qa', kind: 'branch_created' });
+    expect(svc.fromGithub('create', { ...c, ref_type: 'tag' })).toBeNull();
+  });
+  test('a PR opened from an agent branch by a connector account is still credited to the agent', () => {
+    const e = svc.fromGithub('pull_request', pr({ action: 'opened', pull_request: { number: 9, title: 't', user: { login: 'alibilal121' }, head: { ref: 'agent/owner-web/y' }, labels: [] } }));
+    expect(e).toMatchObject({ agent: 'owner-web', kind: 'pr_opened' });
+  });
+});
