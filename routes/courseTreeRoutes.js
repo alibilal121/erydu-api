@@ -5,6 +5,7 @@
 const express = require('express');
 const router = express.Router();
 const db = require('../config/database');
+const { jsonArrayColumn } = require('../utils/jsonColumn');
 const { getMaxHearts } = require('../utils/gameSettings');
 const auth = require('../middleware/auth');
 
@@ -80,14 +81,8 @@ router.get('/:courseId/tree', async (req, res) => {
       hearts: maxHearts,
     };
     if (progressRows[0]) {
-      try {
-        progress.completedLessons =
-          JSON.parse(progressRows[0].completed_lessons || '[]');
-      } catch {}
-      try {
-        progress.completedUnits =
-          JSON.parse(progressRows[0].completed_units || '[]');
-      } catch {}
+      progress.completedLessons = jsonArrayColumn(progressRows[0].completed_lessons);
+      progress.completedUnits = jsonArrayColumn(progressRows[0].completed_units);
       progress.totalXp = Number(progressRows[0].total_xp) || 0;
       progress.streak = Number(progressRows[0].streak) || 0;
       progress.hearts = Math.min(maxHearts, Number(progressRows[0].hearts) || 0);
