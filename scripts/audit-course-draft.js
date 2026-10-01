@@ -13,6 +13,8 @@
  *   R5 listening has an audio_url; speaking has an answer to say
  *   R6 the hint does not contain the answer (except speaking)
  *   R7 10-12 exercises per lesson, ids unique
+ *   R9 true-false answers are balanced (not almost all true)
+ *   R10 hints are not the same sentence repeated 10+ times
  *   R8 only types the app can play (APP_TYPES); other types are reported as WARN
  */
 const fs = require('fs');
@@ -76,6 +78,13 @@ function main() {
     console.log(`\n${b.f ? 'FAIL' : 'WARN'}  ${b.lesson}  [${b.f} fail, ${b.w} warn]`);
     b.issues.filter((i) => i[0] === 'FAIL').slice(0, 6).forEach((i) => console.log(`   ${i[1]} ${i[2]}`));
   }
+  // Course-level checks (R9, R10)
+  const all = units.flatMap((u) => (u.lessons || []).flatMap((l) => l.exercises || []));
+  const tf = all.filter((e) => e.type === 'true-false');
+  const tfTrue = tf.filter((e) => norm(e.correct_answer) === 'true').length;
+  if (tf.length >= 6 && (tfTrue / tf.length > 0.7 || tfTrue / tf.length < 0.3)) { warns++; console.log(`\nWARN  R9 true-false answers are unbalanced: ${tfTrue} true of ${tf.length}`); }
+  const hints = {}; all.forEach((e) => { if (e.hint) hints[e.hint] = (hints[e.hint] || 0) + 1; });
+  Object.entries(hints).filter(([, n]) => n >= 10).forEach(([h, n]) => { warns++; console.log(`WARN  R10 the same hint is used ${n} times: "${h}"`); });
   const cleanLessons = lessons - bad.filter((b) => b.f).length;
   console.log(`\nSUMMARY: ${fails} failures, ${warns} warnings. Lessons with no failure: ${cleanLessons}/${lessons}.`);
   process.exit(fails ? 1 : 0);

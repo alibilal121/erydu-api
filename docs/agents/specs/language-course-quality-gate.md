@@ -16,6 +16,7 @@ Rule from the owner (2026-10-01): **no new language course data is made until th
 - R2 no duplicate options. R3 word-order and sentence-builder tiles are exactly the words of the answer.
 - R4 match has pairs. R5 listening has audio, speaking has a target sentence.
 - R6 the hint never contains the answer. R7 10-12 exercises per lesson, unique ids.
+- R9 true-false answers are balanced (not almost all true). R10 hints are real hints, not one sentence repeated.
 - R8 only exercise types the Flutter app plays: multiple-choice, listening, fill-blank, true-false, word-order, match, speaking, clip. Other types (sentence-builder, unscramble, word-guess, word-search, crossword, spin-wheel) are web-only today and are warned about.
 
 ## Fixing a bad lesson
