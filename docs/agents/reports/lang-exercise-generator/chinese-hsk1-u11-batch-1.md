@@ -136,7 +136,7 @@
     },
     {
       "id": "hsk1-u11-draft-e08",
-      "lesson_id": "hsk1-u11-draft-l2",
+      "lesson_id": "hsk1-u11-l2",
       "type": "speak",
       "question": "Say “I can write characters” in Chinese.",
       "options": null,
