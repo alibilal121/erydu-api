@@ -76,7 +76,7 @@ async function transcodeAudioToM4a(inputPath) {
   return outputPath;
 }
 
-const MAX_UPLOAD_BYTES = 50 * 1024 * 1024;   // images / audio / video
+const MAX_UPLOAD_BYTES = 150 * 1024 * 1024;  // images / audio / video
 const MAX_DOCUMENT_BYTES = 20 * 1024 * 1024; // documents (matches the chat UI limit)
 
 function folderFor(mime) {

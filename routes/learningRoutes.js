@@ -1,6 +1,8 @@
 const express = require('express');
 const router = express.Router();
 const db = require('../config/database');
+const { isCorrectAnswer } = require('../services/answerGrader');
+const { jsonArrayColumn } = require('../utils/jsonColumn');
 const hearts = require('../services/heartsService');
 const Economy = require('../services/economy/economyService');
 const RewardsConfig = require('../services/economy/rewardsConfig');
@@ -88,11 +90,7 @@ router.get('/units/:unitId/lessons', async (req, res) => {
         [userId]
       );
       if (prog.length > 0) {
-        try {
-          completed = JSON.parse(prog[0].completed_lessons || '[]');
-        } catch {
-          completed = [];
-        }
+        completed = jsonArrayColumn(prog[0].completed_lessons);
       }
     }
 
@@ -160,7 +158,7 @@ router.post('/exercises/:id/submit', auth, requireCourseAccess(fromExerciseParam
       return res.status(404).json({ error: 'Exercise not found' });
     }
     const exercise = rows[0];
-    const isCorrect = exercise.correct_answer === answer;
+    const isCorrect = isCorrectAnswer(exercise, answer);
     
     res.json({
       correct: isCorrect,
@@ -223,10 +221,10 @@ async function checkAchievements(conn, userId) {
   let lessonsCompleted = 0;
   let unitsCompleted = 0;
   try {
-    lessonsCompleted = JSON.parse(progress.completed_lessons || '[]').length;
+    lessonsCompleted = jsonArrayColumn(progress.completed_lessons).length;
   } catch {}
   try {
-    unitsCompleted = JSON.parse(progress.completed_units || '[]').length;
+    unitsCompleted = jsonArrayColumn(progress.completed_units).length;
   } catch {}
 
   const [achievements] = await conn.query(
@@ -422,8 +420,7 @@ router.post('/progress/lesson/:lessonId', auth, requireCourseAccess(fromLessonPa
 
     // Parse completed lessons safely
     let completedLessons = [];
-    try { completedLessons = JSON.parse(progress.completed_lessons || '[]'); }
-    catch { completedLessons = []; }
+    completedLessons = jsonArrayColumn(progress.completed_lessons);
 
     const alreadyDone = completedLessons.includes(lessonId);
     if (!alreadyDone) completedLessons.push(lessonId);
@@ -441,8 +438,7 @@ router.post('/progress/lesson/:lessonId', auth, requireCourseAccess(fromLessonPa
     const allDone = unitLessons.every(l => completedLessons.includes(l.id));
 
     let completedUnits = [];
-    try { completedUnits = JSON.parse(progress.completed_units || '[]'); }
-    catch { completedUnits = []; }
+    completedUnits = jsonArrayColumn(progress.completed_units);
 
     let unitCompleted = false;
     if (allDone && !completedUnits.includes(lesson.unit_id)) {
@@ -924,7 +920,8 @@ router.get('/profile/activity', auth, async (req, res) => {
   const limit = Math.min(parseInt(req.query.limit) || 10, 50);
   const rows = await _safe(async () => {
     const [r] = await db.query(
-      `SELECT le.id, le.event_type AS type, le.lesson_id, le.created_at, l.title AS lesson_title
+      `SELECT le.id, le.event_type AS type, le.lesson_id, le.created_at,
+              l.title AS lesson_title, l.title_ar AS lesson_title_ar
        FROM learning_events le
        LEFT JOIN lessons l ON l.id = le.lesson_id
        WHERE le.user_id = ?
@@ -933,7 +930,14 @@ router.get('/profile/activity', auth, async (req, res) => {
     );
     return r;
   }, []);
-  res.json(rows);
+  // Arabic title when the app asks for it, and camelCase aliases so this route
+  // answers the same shape as /profile/activity in profileRoutes.js.
+  res.json(localizeRows(rows, ['lesson_title'], getLang(req)).map((r) => ({
+    ...r,
+    lessonId: r.lesson_id,
+    lessonTitle: r.lesson_title,
+    createdAt: r.created_at,
+  })));
 });
 
 // ── Gamification ──
@@ -1008,11 +1012,14 @@ router.get('/gamification/quests', auth, async (req, res) => {
        LIMIT 10`,
       [userId, today]
     );
+    // The app asks in its own language (x-lang / ?lang): send that text as title/description.
+    // title_ar / description_ar stay in the payload for the web app.
+    const ar = getLang(req) === 'ar';
     res.json(rows.map((q) => ({
       id: q.id,
-      title: q.title,
+      title: (ar && q.title_ar) || q.title,
       title_ar: q.title_ar,
-      description: q.description,
+      description: (ar && q.description_ar) || q.description,
       description_ar: q.description_ar,
       icon: q.icon || '🎯',
       questType: q.quest_type,

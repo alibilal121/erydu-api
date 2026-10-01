@@ -3,6 +3,7 @@
  * User-facing gamification. Auth: JWT (regular user).
  */
 const express = require('express');
+const { getLang } = require('../helpers/i18nContent');
 const Economy = require('../services/economy/economyService');
 const router = express.Router();
 const db = require('../config/database');
@@ -82,8 +83,8 @@ router.get('/quests', async (req, res) => {
       const prog = rows[0] || {};
       result.push({
         id: q.id,
-        title: q.title,
-        description: q.description,
+        title: (getLang(req) === 'ar' && q.title_ar) || q.title,
+        description: (getLang(req) === 'ar' && q.description_ar) || q.description,
         icon: q.icon || '🎯',
         questType: q.quest_type,
         targetValue: q.target_value,
