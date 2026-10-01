@@ -100,3 +100,4 @@ Lesson shape, in this order:
 2. Arabic-Indic or Western digits in Arabic lessons.
 3. Whether a small shared stylesheet may be added to the platform itself, so lessons do not each carry their own CSS.
 4. Whether LaTeX-style formula rendering may be added to the web, admin and app renderers (today formulas are plain text).
+5. **Mobile app (not verified):** the web renderer draws `layout.html` + `layout.css`. The Flutter app stores a `has_custom_layout` flag, but a search of `lib/` and `pubspec.yaml` found no HTML renderer package, so it may show the plain block list instead of the custom layout. Check this before relying on the layout for app users; the blocks themselves must therefore make sense without the layout.
