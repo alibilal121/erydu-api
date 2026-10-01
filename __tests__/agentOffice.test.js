@@ -53,5 +53,6 @@ test('github webhook needs a valid signature and maps area labels', async () => 
   r = await request(app()).post('/internal/github').set('x-github-event', 'pull_request').set('x-hub-signature-256', sig).set('Content-Type', 'application/json').send(raw);
   expect(r.status).toBe(202);
   expect(r.body.saved).toBe(1);
-  expect(db.query.mock.calls[0][1].slice(0, 2)).toEqual(['f06-economy-gamification', 'pr_merged']);
+  const insert = db.query.mock.calls.find((c) => /INSERT INTO agent_office_events/.test(c[0]));
+  expect(insert[1].slice(0, 2)).toEqual(['f06-economy-gamification', 'pr_merged']);
 });
