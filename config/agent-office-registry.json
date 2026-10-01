@@ -1,0 +1,1570 @@
+{
+ "version": 1,
+ "agents": [
+  {
+   "agent": "supervisor",
+   "name": "Supervisor",
+   "tier": "governance",
+   "klass": "C",
+   "points": 10,
+   "room": "Command Center",
+   "emoji": "🎯",
+   "color": "#2f6f5e",
+   "schedule": "On demand: the owner or the Supervisor starts it",
+   "routine": "triage",
+   "repos": [
+    "daybook-web",
+    "daybook-admin",
+    "erydu-api",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "pilot": true,
+   "needs_server": false,
+   "github_login": "supervisor-63",
+   "setup_known": [
+    "account",
+    "invited",
+    "prompted"
+   ],
+   "sort": 1
+  },
+  {
+   "agent": "review-qa",
+   "name": "Review / QA",
+   "tier": "governance",
+   "klass": "C",
+   "points": 10,
+   "room": "Command Center",
+   "emoji": "🔎",
+   "color": "#2f6f5e",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "reviewer",
+   "repos": [
+    "daybook-web",
+    "daybook-admin",
+    "erydu-api",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "pilot": true,
+   "needs_server": false,
+   "github_login": "daybook-review-bot",
+   "setup_known": [
+    "account",
+    "invited",
+    "connector",
+    "identity",
+    "prompted"
+   ],
+   "sort": 2
+  },
+  {
+   "agent": "security-auditor",
+   "name": "Security Auditor",
+   "tier": "governance",
+   "klass": "C",
+   "points": 10,
+   "room": "Command Center",
+   "emoji": "🛡️",
+   "color": "#2f6f5e",
+   "schedule": "Weekly, one fixed weekday (see rotation in SCHEDULE.md)",
+   "routine": "reviewer",
+   "repos": [
+    "daybook-web",
+    "daybook-admin",
+    "erydu-api",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "pilot": true,
+   "needs_server": false,
+   "github_login": "security-auditor1",
+   "setup_known": [
+    "account",
+    "invited",
+    "connector",
+    "identity",
+    "prompted"
+   ],
+   "sort": 3
+  },
+  {
+   "agent": "release-manager",
+   "name": "Release Manager",
+   "tier": "governance",
+   "klass": "A",
+   "points": 6,
+   "room": "Command Center",
+   "emoji": "🚀",
+   "color": "#2f6f5e",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 4
+  },
+  {
+   "agent": "daily-reporter",
+   "name": "Daily Reporter",
+   "tier": "governance",
+   "klass": "C",
+   "points": 10,
+   "room": "Command Center",
+   "emoji": "📰",
+   "color": "#2f6f5e",
+   "schedule": "Daily run window 21:00–23:00 (Asia/Baghdad), exact minute not guaranteed",
+   "routine": "reporter",
+   "repos": [
+    "daybook-web",
+    "daybook-admin",
+    "erydu-api",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "pilot": true,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 5
+  },
+  {
+   "agent": "scheduler-keeper",
+   "name": "Scheduler Keeper",
+   "tier": "governance",
+   "klass": "C",
+   "points": 10,
+   "room": "Command Center",
+   "emoji": "⏱️",
+   "color": "#2f6f5e",
+   "schedule": "Monthly review",
+   "routine": "builder",
+   "repos": [
+    "daybook-web",
+    "daybook-admin",
+    "erydu-api",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "daybook-web",
+    "daybook-admin",
+    "erydu-api",
+    "daybook-app"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 6
+  },
+  {
+   "agent": "owner-api",
+   "name": "API owner",
+   "tier": "platform",
+   "klass": "A",
+   "points": 6,
+   "room": "Engine Room",
+   "emoji": "⚙️",
+   "color": "#2B6E63",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 7
+  },
+  {
+   "agent": "owner-web",
+   "name": "Web owner",
+   "tier": "platform",
+   "klass": "B",
+   "points": 8,
+   "room": "Engine Room",
+   "emoji": "🖥️",
+   "color": "#2B6E63",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "builder",
+   "repos": [
+    "daybook-web"
+   ],
+   "repos_now": [
+    "daybook-web"
+   ],
+   "pilot": true,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 8
+  },
+  {
+   "agent": "owner-admin",
+   "name": "Admin owner",
+   "tier": "platform",
+   "klass": "B",
+   "points": 8,
+   "room": "Engine Room",
+   "emoji": "🧭",
+   "color": "#2B6E63",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "builder",
+   "repos": [
+    "daybook-admin"
+   ],
+   "repos_now": [
+    "daybook-admin"
+   ],
+   "pilot": true,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 9
+  },
+  {
+   "agent": "owner-app",
+   "name": "App owner",
+   "tier": "platform",
+   "klass": "B",
+   "points": 8,
+   "room": "Engine Room",
+   "emoji": "📱",
+   "color": "#2B6E63",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "builder",
+   "repos": [
+    "daybook-app"
+   ],
+   "repos_now": [
+    "daybook-app"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 10
+  },
+  {
+   "agent": "owner-pipeline",
+   "name": "Pipeline owner",
+   "tier": "platform",
+   "klass": "B",
+   "points": 8,
+   "room": "Engine Room",
+   "emoji": "🎞️",
+   "color": "#2B6E63",
+   "schedule": "Nightly batch window 23:00–05:00 (low traffic), capped (see SCHEDULE.md)",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 11
+  },
+  {
+   "agent": "db-migrations",
+   "name": "DB & Migrations",
+   "tier": "platform",
+   "klass": "A",
+   "points": 6,
+   "room": "Platform Lab",
+   "emoji": "🗄️",
+   "color": "#4a4a6b",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 12
+  },
+  {
+   "agent": "ci-builder",
+   "name": "CI Builder",
+   "tier": "platform",
+   "klass": "B",
+   "points": 8,
+   "room": "Platform Lab",
+   "emoji": "🏗️",
+   "color": "#4a4a6b",
+   "schedule": "On demand: the owner or the Supervisor starts it",
+   "routine": "builder",
+   "repos": [
+    "daybook-web",
+    "daybook-admin",
+    "erydu-api",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "pilot": true,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 13
+  },
+  {
+   "agent": "server-ops",
+   "name": "Server Ops",
+   "tier": "platform",
+   "klass": "A",
+   "points": 6,
+   "room": "Platform Lab",
+   "emoji": "🛰️",
+   "color": "#4a4a6b",
+   "schedule": "Weekly, one fixed weekday (see rotation in SCHEDULE.md)",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 14
+  },
+  {
+   "agent": "performance-watch",
+   "name": "Performance Watch",
+   "tier": "platform",
+   "klass": "C",
+   "points": 10,
+   "room": "Platform Lab",
+   "emoji": "⚡",
+   "color": "#4a4a6b",
+   "schedule": "Weekly, one fixed weekday (see rotation in SCHEDULE.md)",
+   "routine": "reviewer",
+   "repos": [
+    "daybook-web",
+    "daybook-admin",
+    "erydu-api",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "pilot": true,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 15
+  },
+  {
+   "agent": "test-automation",
+   "name": "Test Automation",
+   "tier": "platform",
+   "klass": "B",
+   "points": 8,
+   "room": "Platform Lab",
+   "emoji": "🧪",
+   "color": "#4a4a6b",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "builder",
+   "repos": [
+    "daybook-web",
+    "daybook-admin",
+    "erydu-api",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "pilot": true,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 16
+  },
+  {
+   "agent": "f01-accounts-security",
+   "name": "F1 Accounts & Security",
+   "tier": "feature",
+   "klass": "A",
+   "points": 6,
+   "room": "Security Office",
+   "emoji": "🔐",
+   "color": "#2f6f5e",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-app"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 17
+  },
+  {
+   "agent": "f02-language-learning",
+   "name": "F2 Language Learning",
+   "tier": "feature",
+   "klass": "B",
+   "points": 8,
+   "room": "Learning Floor",
+   "emoji": "📘",
+   "color": "#3f8f6b",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-app"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 18
+  },
+  {
+   "agent": "f03-content-studio",
+   "name": "F3 Content Studio",
+   "tier": "feature",
+   "klass": "B",
+   "points": 8,
+   "room": "Studio",
+   "emoji": "🎨",
+   "color": "#b0763a",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-admin"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-admin"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 19
+  },
+  {
+   "agent": "f04-review-srs",
+   "name": "F4 Review & SRS",
+   "tier": "feature",
+   "klass": "B",
+   "points": 8,
+   "room": "Learning Floor",
+   "emoji": "🔁",
+   "color": "#4a9a8a",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-app"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 20
+  },
+  {
+   "agent": "f05-practice",
+   "name": "F5 Practice",
+   "tier": "feature",
+   "klass": "B",
+   "points": 8,
+   "room": "Practice Room",
+   "emoji": "🎤",
+   "color": "#5b7fb0",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin",
+    "daybook-app"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 21
+  },
+  {
+   "agent": "f06-economy-gamification",
+   "name": "F6 Economy & Gamification",
+   "tier": "feature",
+   "klass": "A",
+   "points": 6,
+   "room": "Game Room",
+   "emoji": "💎",
+   "color": "#8a5bb0",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin",
+    "daybook-app"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 22
+  },
+  {
+   "agent": "f07-school-curriculum",
+   "name": "F7 School Curriculum",
+   "tier": "feature",
+   "klass": "B",
+   "points": 8,
+   "room": "School Wing",
+   "emoji": "🏫",
+   "color": "#2f7fa0",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "repos_now": [
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 23
+  },
+  {
+   "agent": "f08-adventure",
+   "name": "F8 Adventure",
+   "tier": "feature",
+   "klass": "B",
+   "points": 8,
+   "room": "Game Room",
+   "emoji": "🗺️",
+   "color": "#a0662f",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-app"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 24
+  },
+  {
+   "agent": "f09-marketplace-payments",
+   "name": "F9 Marketplace & Payments",
+   "tier": "feature",
+   "klass": "A",
+   "points": 6,
+   "room": "Shop",
+   "emoji": "🛒",
+   "color": "#b04a4a",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin",
+    "daybook-app"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 25
+  },
+  {
+   "agent": "f10-chat-social",
+   "name": "F10 Chat & Social",
+   "tier": "feature",
+   "klass": "B",
+   "points": 8,
+   "room": "Comms Hub",
+   "emoji": "💬",
+   "color": "#3a8fb0",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin",
+    "daybook-app"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 26
+  },
+  {
+   "agent": "f11-notifications",
+   "name": "F11 Notifications",
+   "tier": "feature",
+   "klass": "B",
+   "points": 8,
+   "room": "Comms Hub",
+   "emoji": "🔔",
+   "color": "#c0902f",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin",
+    "daybook-app"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 27
+  },
+  {
+   "agent": "f12-i18n-design",
+   "name": "F12 i18n, Content Pages & Design",
+   "tier": "feature",
+   "klass": "B",
+   "points": 8,
+   "room": "Design Corner",
+   "emoji": "🌍",
+   "color": "#2f8f8f",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 28
+  },
+  {
+   "agent": "f13-hear-it",
+   "name": "F13 Hear it (clips)",
+   "tier": "feature",
+   "klass": "B",
+   "points": 8,
+   "room": "Media Lab",
+   "emoji": "🎬",
+   "color": "#6b5bb0",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 29
+  },
+  {
+   "agent": "f14-daybook-life",
+   "name": "F14 Daybook Life",
+   "tier": "feature",
+   "klass": "B",
+   "points": 8,
+   "room": "Life Corner",
+   "emoji": "🌱",
+   "color": "#6b8f3a",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 30
+  },
+  {
+   "agent": "f15-admin-ops",
+   "name": "F15 Admin Platform & Ops",
+   "tier": "feature",
+   "klass": "B",
+   "points": 8,
+   "room": "Control Room",
+   "emoji": "🛠️",
+   "color": "#4a4a6b",
+   "schedule": "Health pass on its rotation day plus event-driven",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-admin"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-admin"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 31
+  },
+  {
+   "agent": "school-curriculum-architect",
+   "name": "School Curriculum Architect",
+   "tier": "school",
+   "klass": "A",
+   "points": 6,
+   "room": "School Studio",
+   "emoji": "🏛️",
+   "color": "#2f7fa0",
+   "schedule": "On demand: the owner or the Supervisor starts it",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 32
+  },
+  {
+   "agent": "school-lesson-author",
+   "name": "School Lesson Author",
+   "tier": "school",
+   "klass": "B",
+   "points": 8,
+   "room": "School Studio",
+   "emoji": "✍️",
+   "color": "#2f7fa0",
+   "schedule": "On demand: the owner or the Supervisor starts it",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 33
+  },
+  {
+   "agent": "school-assessment-designer",
+   "name": "School Assessment Designer",
+   "tier": "school",
+   "klass": "A",
+   "points": 6,
+   "room": "School Studio",
+   "emoji": "📝",
+   "color": "#2f7fa0",
+   "schedule": "On demand: the owner or the Supervisor starts it",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 34
+  },
+  {
+   "agent": "school-skill-graph",
+   "name": "School Skill Graph",
+   "tier": "school",
+   "klass": "B",
+   "points": 8,
+   "room": "School Studio",
+   "emoji": "🕸️",
+   "color": "#2f7fa0",
+   "schedule": "Weekly, one fixed weekday (see rotation in SCHEDULE.md)",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 35
+  },
+  {
+   "agent": "school-workflow-publisher",
+   "name": "School Workflow & Publisher",
+   "tier": "school",
+   "klass": "A",
+   "points": 6,
+   "room": "School Office",
+   "emoji": "📦",
+   "color": "#2f7fa0",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 36
+  },
+  {
+   "agent": "school-teacher-tools",
+   "name": "School Teacher Tools",
+   "tier": "school",
+   "klass": "B",
+   "points": 8,
+   "room": "School Office",
+   "emoji": "🍎",
+   "color": "#2f7fa0",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "builder",
+   "repos": [
+    "erydu-api",
+    "daybook-admin"
+   ],
+   "repos_now": [
+    "erydu-api",
+    "daybook-admin"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 37
+  },
+  {
+   "agent": "school-classes-enrollment",
+   "name": "School Classes & Enrollment",
+   "tier": "school",
+   "klass": "A",
+   "points": 6,
+   "room": "School Office",
+   "emoji": "👥",
+   "color": "#2f7fa0",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 38
+  },
+  {
+   "agent": "school-mastery-analytics",
+   "name": "School Mastery Analytics",
+   "tier": "school",
+   "klass": "C",
+   "points": 10,
+   "room": "School Office",
+   "emoji": "📊",
+   "color": "#2f7fa0",
+   "schedule": "Weekly, one fixed weekday (see rotation in SCHEDULE.md)",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 39
+  },
+  {
+   "agent": "school-arabic-localizer",
+   "name": "School Arabic Localizer",
+   "tier": "school",
+   "klass": "B",
+   "points": 8,
+   "room": "School Studio",
+   "emoji": "🔤",
+   "color": "#2f7fa0",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 40
+  },
+  {
+   "agent": "school-qa",
+   "name": "School QA",
+   "tier": "school",
+   "klass": "C",
+   "points": 10,
+   "room": "School Office",
+   "emoji": "✅",
+   "color": "#2f7fa0",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "reviewer",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 41
+  },
+  {
+   "agent": "lang-level-mapper",
+   "name": "Language Level Mapper",
+   "tier": "language",
+   "klass": "B",
+   "points": 8,
+   "room": "Language Lab",
+   "emoji": "🪜",
+   "color": "#3f8f6b",
+   "schedule": "Weekly, one fixed weekday (see rotation in SCHEDULE.md)",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 42
+  },
+  {
+   "agent": "lang-vocab-curator",
+   "name": "Language Vocabulary Curator",
+   "tier": "language",
+   "klass": "B",
+   "points": 8,
+   "room": "Language Lab",
+   "emoji": "📚",
+   "color": "#3f8f6b",
+   "schedule": "On demand: the owner or the Supervisor starts it",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 43
+  },
+  {
+   "agent": "lang-exercise-generator",
+   "name": "Language Exercise Generator",
+   "tier": "language",
+   "klass": "B",
+   "points": 8,
+   "room": "Language Lab",
+   "emoji": "🧩",
+   "color": "#3f8f6b",
+   "schedule": "On demand: the owner or the Supervisor starts it",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 44
+  },
+  {
+   "agent": "lang-grammar-notes",
+   "name": "Language Grammar Notes",
+   "tier": "language",
+   "klass": "B",
+   "points": 8,
+   "room": "Language Lab",
+   "emoji": "📖",
+   "color": "#3f8f6b",
+   "schedule": "On demand: the owner or the Supervisor starts it",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 45
+  },
+  {
+   "agent": "lang-audio-pronunciation",
+   "name": "Language Audio & Pronunciation",
+   "tier": "language",
+   "klass": "B",
+   "points": 8,
+   "room": "Speech Studio",
+   "emoji": "🔊",
+   "color": "#3f8f6b",
+   "schedule": "Weekly, one fixed weekday (see rotation in SCHEDULE.md)",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 46
+  },
+  {
+   "agent": "lang-speaking-coach",
+   "name": "Language Speaking Coach",
+   "tier": "language",
+   "klass": "B",
+   "points": 8,
+   "room": "Speech Studio",
+   "emoji": "🗣️",
+   "color": "#3f8f6b",
+   "schedule": "On demand: the owner or the Supervisor starts it",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 47
+  },
+  {
+   "agent": "lang-culture-stories",
+   "name": "Language Culture & Stories",
+   "tier": "language",
+   "klass": "B",
+   "points": 8,
+   "room": "Speech Studio",
+   "emoji": "🎎",
+   "color": "#3f8f6b",
+   "schedule": "On demand: the owner or the Supervisor starts it",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 48
+  },
+  {
+   "agent": "lang-translation-i18n",
+   "name": "Language Translation & i18n",
+   "tier": "language",
+   "klass": "B",
+   "points": 8,
+   "room": "Speech Studio",
+   "emoji": "🌐",
+   "color": "#3f8f6b",
+   "schedule": "Weekly, one fixed weekday (see rotation in SCHEDULE.md)",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 49
+  },
+  {
+   "agent": "lang-accuracy-reviewer",
+   "name": "Language Accuracy Reviewer",
+   "tier": "language",
+   "klass": "C",
+   "points": 10,
+   "room": "Speech Studio",
+   "emoji": "🧐",
+   "color": "#3f8f6b",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "reviewer",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 50
+  },
+  {
+   "agent": "lang-onboarding",
+   "name": "New Language Onboarding",
+   "tier": "language",
+   "klass": "B",
+   "points": 8,
+   "room": "Language Lab",
+   "emoji": "🌱",
+   "color": "#3f8f6b",
+   "schedule": "On demand: the owner or the Supervisor starts it",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 51
+  },
+  {
+   "agent": "book-intake",
+   "name": "Book Intake",
+   "tier": "books",
+   "klass": "B",
+   "points": 8,
+   "room": "Book Room",
+   "emoji": "📥",
+   "color": "#8a5bb0",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "pipeline",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": true,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 52
+  },
+  {
+   "agent": "book-pdf-extractor",
+   "name": "Book PDF Extractor",
+   "tier": "books",
+   "klass": "B",
+   "points": 8,
+   "room": "Book Room",
+   "emoji": "📄",
+   "color": "#8a5bb0",
+   "schedule": "Nightly batch window 23:00–05:00 (low traffic), capped (see SCHEDULE.md)",
+   "routine": "pipeline",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": true,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 53
+  },
+  {
+   "agent": "book-structure-analyzer",
+   "name": "Book Structure Analyzer",
+   "tier": "books",
+   "klass": "B",
+   "points": 8,
+   "room": "Book Room",
+   "emoji": "🌳",
+   "color": "#8a5bb0",
+   "schedule": "Nightly batch window 23:00–05:00 (low traffic), capped (see SCHEDULE.md)",
+   "routine": "pipeline",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": true,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 54
+  },
+  {
+   "agent": "book-grade-aligner",
+   "name": "Book Grade Aligner",
+   "tier": "books",
+   "klass": "B",
+   "points": 8,
+   "room": "Book Room",
+   "emoji": "🎚️",
+   "color": "#8a5bb0",
+   "schedule": "Nightly batch window 23:00–05:00 (low traffic), capped (see SCHEDULE.md)",
+   "routine": "pipeline",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": true,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 55
+  },
+  {
+   "agent": "book-content-transformer",
+   "name": "Book Content Transformer",
+   "tier": "books",
+   "klass": "A",
+   "points": 6,
+   "room": "Book Press",
+   "emoji": "🔁",
+   "color": "#8a5bb0",
+   "schedule": "Nightly batch window 23:00–05:00 (low traffic), capped (see SCHEDULE.md)",
+   "routine": "pipeline",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": true,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 56
+  },
+  {
+   "agent": "book-figure-handler",
+   "name": "Book Figure Handler",
+   "tier": "books",
+   "klass": "B",
+   "points": 8,
+   "room": "Book Press",
+   "emoji": "🖼️",
+   "color": "#8a5bb0",
+   "schedule": "Nightly batch window 23:00–05:00 (low traffic), capped (see SCHEDULE.md)",
+   "routine": "pipeline",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": true,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 57
+  },
+  {
+   "agent": "book-rights-safety",
+   "name": "Book Rights & Safety",
+   "tier": "books",
+   "klass": "C",
+   "points": 10,
+   "room": "Book Press",
+   "emoji": "⚖️",
+   "color": "#8a5bb0",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "reviewer",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 58
+  },
+  {
+   "agent": "book-ingest-qa",
+   "name": "Book Ingest QA",
+   "tier": "books",
+   "klass": "C",
+   "points": 10,
+   "room": "Book Press",
+   "emoji": "🔬",
+   "color": "#8a5bb0",
+   "schedule": "Event-driven only: runs when its trigger appears (issue label, PR, file in inbox). Never on a timer",
+   "routine": "reviewer",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 59
+  },
+  {
+   "agent": "comms-dispatcher",
+   "name": "Comms Dispatcher",
+   "tier": "comms",
+   "klass": "C",
+   "points": 10,
+   "room": "Coordination",
+   "emoji": "📡",
+   "color": "#c0902f",
+   "schedule": "Daily run window 21:00–23:00 (Asia/Baghdad), exact minute not guaranteed",
+   "routine": "triage",
+   "repos": [
+    "daybook-web",
+    "daybook-admin",
+    "erydu-api",
+    "daybook-app"
+   ],
+   "repos_now": [
+    "daybook-web",
+    "daybook-admin"
+   ],
+   "pilot": true,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 60
+  },
+  {
+   "agent": "bridge-school-language",
+   "name": "School ↔ Language Bridge",
+   "tier": "comms",
+   "klass": "C",
+   "points": 10,
+   "room": "Coordination",
+   "emoji": "🌉",
+   "color": "#c0902f",
+   "schedule": "Weekly, one fixed weekday (see rotation in SCHEDULE.md)",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 61
+  },
+  {
+   "agent": "language-upgrade-lead",
+   "name": "Language Upgrade Lead",
+   "tier": "comms",
+   "klass": "C",
+   "points": 10,
+   "room": "Coordination",
+   "emoji": "📈",
+   "color": "#c0902f",
+   "schedule": "Weekly, one fixed weekday (see rotation in SCHEDULE.md)",
+   "routine": "builder",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": false,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 62
+  },
+  {
+   "agent": "book-ingestion-lead",
+   "name": "Book Ingestion Lead",
+   "tier": "comms",
+   "klass": "C",
+   "points": 10,
+   "room": "Coordination",
+   "emoji": "🏁",
+   "color": "#c0902f",
+   "schedule": "On demand: the owner or the Supervisor starts it",
+   "routine": "pipeline",
+   "repos": [
+    "erydu-api"
+   ],
+   "repos_now": [
+    "erydu-api"
+   ],
+   "pilot": false,
+   "needs_server": true,
+   "github_login": null,
+   "setup_known": [],
+   "sort": 63
+  }
+ ]
+}
