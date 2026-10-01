@@ -3,6 +3,7 @@ const router = express.Router();
 const db = require('../config/database');
 const { getHearts } = require('../services/heartsService');
 const auth = require('../middleware/auth');
+const { localizeRow, getLang } = require('../helpers/i18nContent');
 
 router.use(auth);
 
@@ -70,8 +71,9 @@ router.get('/', async (req, res) => {
   const continueLesson = await safe(async () => {
     const [rows] = await db.query(
       `SELECT le.lesson_id, le.created_at,
-              l.title AS lesson_title, l.unit_id,
-              u.title AS unit_title, c.id AS course_id, c.name AS course_name
+              l.title AS lesson_title, l.title_ar AS lesson_title_ar, l.unit_id,
+              u.title AS unit_title, u.title_ar AS unit_title_ar,
+              c.id AS course_id, c.name AS course_name, c.name_ar AS course_name_ar
        FROM learning_events le
        JOIN lessons l ON l.id = le.lesson_id
        JOIN units u ON u.id = l.unit_id
@@ -82,7 +84,9 @@ router.get('/', async (req, res) => {
        LIMIT 1`,
       [userId]
     );
-    return rows[0] || null;
+    return rows[0]
+      ? localizeRow(rows[0], ['lesson_title', 'unit_title', 'course_name'], getLang(req))
+      : null;
   }, null);
 
   // ── 5. Recent chats ──
