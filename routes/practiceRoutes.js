@@ -2,6 +2,7 @@ const express = require('express');
 const router = express.Router();
 const db = require('../config/database');
 const auth = require('../middleware/auth');
+const { localizeRows, getLang } = require('../helpers/i18nContent');
 const { requireCourseAccess, fromLessonParam } = require('../services/entitlementService');
 
 router.use(auth);
@@ -60,8 +61,8 @@ router.get('/practice/mistakes', async (req, res) => {
               e.type AS exercise_type, e.question,
               e.options, e.hint, e.image_url, e.audio_url,
               e.correct_answer AS exercise_correct_answer,
-              l.title AS lesson_title,
-              u.title AS unit_title
+              l.title AS lesson_title, l.title_ar AS lesson_title_ar,
+              u.title AS unit_title, u.title_ar AS unit_title_ar
        FROM practice_mistakes pm
        JOIN exercises e ON e.id = pm.exercise_id
        JOIN lessons l ON l.id = pm.lesson_id
@@ -79,7 +80,7 @@ router.get('/practice/mistakes', async (req, res) => {
       }
     }
 
-    res.json(rows);
+    res.json(localizeRows(rows, ['lesson_title', 'unit_title'], getLang(req)));
   } catch (e) {
     console.error('mistakes:', e);
     res.status(500).json({ error: e.message });

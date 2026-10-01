@@ -96,10 +96,12 @@ router.use('/clips', require('./clipRoutes'));
 router.use('/learning', learningRoutes);
 router.use('/learning', pushRoutes);
 router.use('/learning', require('./learning-aliases'));
+router.use('/learning', require('./radioRoutes')); // /learning/radio/episodes/:id, :id/progress, :id/complete
 router.use('/home-summary', homeSummaryRoutes);        // /learning/push/register, /status
 
 // Learning — admin
 router.use('/admin/clips', require('./adminClipRoutes'));
+router.use('/admin/clips/pipeline', require('./adminClipPipelineRoutes'));
 router.use('/admin/learning/questions', questionBankRoutes);
 router.use('/admin/learning/vocabulary', vocabularyRoutes);
 router.use('/admin/learning/stories', storyRoutes);
