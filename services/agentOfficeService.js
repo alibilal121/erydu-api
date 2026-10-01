@@ -14,6 +14,7 @@ const KINDS = new Set([
   'subagent_start', 'subagent_stop', 'blocked',
   'pr_opened', 'pr_merged', 'pr_closed', 'issue_opened', 'issue_closed',
   'review_posted', 'comment_posted', 'issue_labeled',
+  'commit_pushed', 'branch_created',
 ]);
 // What counts as one "task" against an agent's daily budget of 5.
 const TASK_KINDS = ['pr_opened', 'review_posted', 'issue_opened', 'issue_labeled'];
@@ -71,7 +72,7 @@ function stateFrom(last, now = Date.now()) {
     case 'notification': return 'waiting';
     case 'blocked': return 'blocked';
     case 'subagent_start': return 'helper';
-    case 'review_posted': case 'comment_posted': case 'issue_labeled': case 'issue_opened':
+    case 'review_posted': case 'comment_posted': case 'issue_labeled': case 'issue_opened': case 'commit_pushed': case 'branch_created':
       return age < RECENT_MS ? 'typing' : (age > 8 * 60 * 60 * 1000 ? 'offline' : 'idle');
     default: break;
   }
@@ -183,6 +184,7 @@ async function setHealth(rows) {
 
 // GitHub login (lower-case) -> agent id. Filled from the registry; refreshed at most once a minute.
 let loginMap = new Map();
+let registryIds = new Set();
 let loginMapAt = 0;
 // Generation counter: every refresh takes a ticket when it starts, and only applies its
 // result if no newer refresh (or setLoginMap) has already applied. An older in-flight
@@ -195,14 +197,15 @@ async function ensureLoginMap(force = false) {
   loginMapAt = Date.now();
   const gen = ++loginMapGen;
   try {
-    const [rows] = await db.query('SELECT agent, github_login FROM agent_office_registry WHERE github_login IS NOT NULL');
+    const [rows] = await db.query('SELECT agent, github_login FROM agent_office_registry');
     if (Array.isArray(rows) && gen > loginMapApplied) {
       loginMapApplied = gen;
+      registryIds = new Set(rows.map((r) => r.agent));
       loginMap = new Map(rows.filter((r) => r.github_login).map((r) => [String(r.github_login).toLowerCase(), r.agent]));
     }
   } catch (e) { if (e.code !== 'ER_NO_SUCH_TABLE') console.error('[agent-office] login map:', e.message); }
 }
-const setLoginMap = (m) => { loginMap = new Map(m); loginMapAt = Date.now(); loginMapApplied = ++loginMapGen; };
+const setLoginMap = (m) => { loginMap = new Map(m); registryIds = new Set(loginMap.values()); loginMapAt = Date.now(); loginMapApplied = ++loginMapGen; };
 
 /** Label name -> the short token stored in `tool` so (issue, label) can be de-duplicated. */
 const labelToken = (name) => String(name == null ? '' : name).toLowerCase().replace(/[^a-z0-9_:.-]+/g, '-').slice(0, 40) || 'label';
@@ -226,7 +229,34 @@ async function labelAlreadyCounted(e) {
  * it (sender login); for PR/issue events without a known sender it falls back to
  * the feature agent named by an area:F# label.
  */
+// Agents work on branches named agent/<id>/<topic> (enforced by the agent-scope workflow), so the
+// branch name identifies the agent even when a connector commits under another account.
+const branchAgent = (ref) => {
+  const m = /^(?:refs\/heads\/)?agent\/([a-z0-9-]{1,64})\//.exec(String(ref || ''));
+  return m && (registryIds.has(m[1]) || ROSTER.feature_agents.some((a) => a.agent === m[1])) ? m[1] : null;
+};
+
+/** push / create(branch) events: commits and new branches show up in the Office. */
+function fromGitRef(eventName, body) {
+  const ref = String(eventName === 'push' ? body.ref || '' : (body.ref_type === 'branch' ? body.ref : '') || '');
+  const branch = ref.replace(/^refs\/heads\//, '');
+  if (!branch || ['main', 'master'].includes(branch)) return null;
+  if (eventName === 'push' && (body.deleted || !(body.commits || []).length)) return null;
+  const login = body.sender && body.sender.login ? String(body.sender.login).toLowerCase() : '';
+  const agent = branchAgent(branch) || loginMap.get(login) || null;
+  if (!agent) return null;
+  const head = eventName === 'push' ? ((body.head_commit && body.head_commit.message) || '').split('\n')[0] : branch;
+  return normalise({
+    agent,
+    kind: eventName === 'push' ? 'commit_pushed' : 'branch_created',
+    repo: body.repository && body.repository.name,
+    branch,
+    target: clip(head, 160),
+  });
+}
+
 function fromGithub(eventName, body) {
+  if (eventName === 'push' || eventName === 'create') return fromGitRef(eventName, body || {});
   const item = body && (body.pull_request || body.issue);
   if (!item) return null;
   const login = body.sender && body.sender.login ? String(body.sender.login).toLowerCase() : '';
@@ -239,7 +269,7 @@ function fromGithub(eventName, body) {
   const closing = (eventName === 'pull_request' || eventName === 'issues') && body.action === 'closed';
   const authorLogin = item.user && item.user.login ? String(item.user.login).toLowerCase() : '';
   const byAuthor = closing ? (loginMap.get(authorLogin) || null) : null;
-  const agent = byAuthor || bySender || (fa && fa.agent);
+  const agent = byAuthor || bySender || branchAgent(item.head && item.head.ref) || (fa && fa.agent);
   if (!agent) return null;
   let kind = null;
   if (eventName === 'pull_request') {
