@@ -5,6 +5,8 @@ For the Physics agent (and its reviewers). Status: spec, written 2026-10-01. Eve
 **Important:** this file defines the *shape* of the book and of each lesson. It does **not** contain the real chapter list. The chapters and their order must come from the actual book's table of contents (via `book-structure-analyzer`), never from memory. If the table of contents is missing, the agent opens an issue and stops.
 
 ## 0. Quality bar: the Chemistry gold lesson (owner decision, 2026-10-02)
+The general rules for every book are in `docs/agents/specs/school-lesson-style-standard.md`; the book's own chapter structure comes from its table of contents, but the lesson style is the same for all books.
+
 The owner reviewed the first Physics pilot lesson (9 blocks, 3 kinds of exercise, a 500-character layout) and rejected it as far below the platform's existing Grade 12 Chemistry lessons. **Every Physics lesson must reach the standard of the Chemistry lesson in `examples/chemistry-g12-gold-lesson-1-1-04.json`** (read it fully before writing; it is valid JSON and passes the platform validator).
 
 What the gold lesson has, and what is now required:
