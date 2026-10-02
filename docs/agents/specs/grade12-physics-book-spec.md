@@ -4,6 +4,20 @@ For the Physics agent (and its reviewers). Status: spec, written 2026-10-01. Eve
 
 **Important:** this file defines the *shape* of the book and of each lesson. It does **not** contain the real chapter list. The chapters and their order must come from the actual book's table of contents (via `book-structure-analyzer`), never from memory. If the table of contents is missing, the agent opens an issue and stops.
 
+## 0. Quality bar: the Chemistry gold lesson (owner decision, 2026-10-02)
+The owner reviewed the first Physics pilot lesson (9 blocks, 3 kinds of exercise, a 500-character layout) and rejected it as far below the platform's existing Grade 12 Chemistry lessons. **Every Physics lesson must reach the standard of the Chemistry lesson in `examples/chemistry-g12-gold-lesson-1-1-04.json`** (read it fully before writing; it is valid JSON and passes the platform validator).
+
+What the gold lesson has, and what is now required:
+- **19 blocks, 16 different interactive types** (mystery boxes, flashcards, drag words, fill blanks, matching, categorize, hotspot, estimate, type answer, sort order, true/false, quiz, memory, balloon pop, speed quiz, writing). Minimum: 12 blocks and 6 different interactive types; aim for the gold lesson's range.
+- **A hook** (a real-life question in a callout) at the start, and a **closing question that returns to the hook**.
+- **A hero header** (chapter and lesson badge, title, one-line subtitle, minutes, book pages, number of activities), then **objectives** ("by the end you can ...").
+- **Teaching sections** with section headings, **formulas** in their own styled element, and **a data table**.
+- **Its own scoped CSS** (every rule starts with `.lesson-custom-scope`), with a mobile `@media` rule, about 4 KB of HTML and 4 KB of CSS.
+- **Valid JSON.** The check: `node scripts/audit-school-lesson.js <lesson.json>` must print `RESULT: PASS`. Run it (or check each rule by hand and say so) before opening the PR; a lesson that fails is not sent for review.
+- Physics content must still follow section 6 below (SI units, redrawn figures, quiz options built from real misconceptions, no copied text).
+
+The plan and the one-lesson pilot are re-done to this bar before any other lesson is written.
+
 ## 1. Where the book sits in the platform
 `stage -> grade -> branch -> subject -> term -> unit -> lesson` (tables `school_stages`, `school_grades`, `school_branches`, `school_subjects`, `school_terms`, `school_units`, `school_lessons`).
 
