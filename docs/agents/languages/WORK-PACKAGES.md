@@ -61,6 +61,7 @@ This file is the **register** of work packages (WPs). It is edited only by the o
 | ENG-12 | RTL/bidi fixes on course screens: punctuation, unit counter order, XP label (the Arabic-interface prompt) | web; app | S | |
 | ENG-13 | Platform readiness for new languages: language rows, fonts (CJK, Hangul), speech locales, TTS voices, keyboards | all four repos | L | D11 |
 | ENG-14 | Audio manifest validator | `scripts/` | S | |
+| ENG-16 | **Run the audit automatically.** The agents' GitHub connector cannot run scripts, so gate G1 needs a GitHub Action that runs `scripts/audit-course-draft.js` (and the ENG-03 checks) on every draft file in a pull request and posts the result. Until it exists, Claude or the owner runs the script and pastes the output into the PR. | `.github` (owner or `ci-builder` only); `scripts/` | S | |
 | ENG-15 | Already done: canvas bulk-save bug, duplicate/import metadata loss (PR #151) | erydu-api | done | |
 
 ## 5. Starting work packages, ready to create
@@ -125,3 +126,32 @@ Do not: (the Never list in AGENT-PROTOCOL.md section 10)
 | German | no course | `WP-DE-A1-SYL` | D11, ENG-13 |
 | Japanese | no course | `WP-JA-N5-SYL` | D11, ENG-13 |
 | Korean | no course | `WP-KO-T1-SYL` | D11, ENG-13 |
+
+## 9. Staffing: who does the work (checked against branches on GitHub, 2026-10-02)
+
+**Roles in the chain and the existing agent for each.** No new agent is required to start.
+
+| Role | Agent | Activity seen on GitHub |
+|---|---|---|
+| Project manager (October 2026) | `school-lesson-author` | active |
+| Coordination after October | `language-upgrade-lead` | **no branch seen: check its setup** |
+| Syllabus, level review (G3) | `lang-level-mapper` | active |
+| Vocabulary | `lang-vocab-curator` | **no branch seen: not set up yet** |
+| Guidebooks, grammar | `lang-grammar-notes` | active |
+| Unit exercises | `lang-exercise-generator` | active |
+| Speaking prompts | `lang-speaking-coach` | active |
+| Culture notes, stories | `lang-culture-stories` | active |
+| Audio | `lang-audio-pronunciation` | active (permission check only) |
+| Translation, Arabic support | `lang-translation-i18n`, `school-arabic-localizer` | active |
+| Language review (G2) | `lang-accuracy-reviewer` | **no branch seen: the most important reviewer; check its setup first** |
+| New-language onboarding | `lang-onboarding` | active |
+| Platform check (G5) | `owner-web`, `owner-app` | **no branch seen; agents cannot play the apps, so G5 is a human walkthrough** |
+| Engineering | `owner-api` (API), `owner-admin`, `f02-language-learning`, `f05-practice`, `f04-review-srs`, `f13-hear-it`, `db-migrations`, `ci-builder`, or Claude/the super-agent | `owner-api` active |
+
+**What agents cannot do:** run scripts, play the app, listen to audio, or judge pronunciation. Those need CI (ENG-16), the owner, or people.
+
+**People needed (not agents):** one native or fluent reviewer for each language that goes live: Spanish, Arabic and Turkish first, then Chinese; French, German, Japanese, Korean only when started (decision D10).
+
+**Throughput limit:** each agent runs three times a day and may hold two work packages. One unit-content package is about one run, so one `lang-exercise-generator` drafts a 12-unit level in roughly four days, and reviewers need similar time. That is why at most two languages are in production at once. If a level is too slow, add a second drafting agent (`lang-exercise-generator-2`) rather than relaxing a quality rule.
+
+**Added agents, only if needed:** a second exercise generator; later one lead per new language (French, German, Japanese, Korean) once the owner approves D11. Create them with the usual one-prompt setup and register them in `scopes.json` (owner-only change).

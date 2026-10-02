@@ -62,7 +62,7 @@ Goal: the best language-learning content we can build with the tools we have. Qu
 
 | Gate | Who | Checks | Evidence |
 |---|---|---|---|
-| G1 Automatic | the author (script) | audit script 0 failures; JSON valid; ids and titles complete; sizes | the command output in the PR |
+| G1 Automatic | CI Action (ENG-16); until then Claude or the owner runs the script, because agents on GitHub cannot | audit script 0 failures; JSON valid; ids and titles complete; sizes | the command output in the PR |
 | G2 Language | `lang-accuracy-reviewer` (and a native speaker for ES, AR, TR, FR, DE, JA, KO, ZH where available) | rules 1-7 and 13-17 | review comment per unit: APPROVED / CHANGES with line list |
 | G3 Level | `lang-level-mapper` | rules 7, 8, 10; vocabulary and grammar order against the framework | review comment |
 | G4 Support text | `school-arabic-localizer` or a native Arabic reviewer | rules 18-20 and the three titles | review comment |
