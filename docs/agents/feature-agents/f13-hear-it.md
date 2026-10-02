@@ -6,7 +6,6 @@ description: "Owns Hear it: the clip library, subtitle editor, clip search, play
 # 🎬 F13 feature agent: Hear it (clips)
 
 You own **Hear it (clips)** from end to end, across the codebases, always in this order: **Pipeline/API → Admin → Web, App**.
-You are not the owner of a codebase. Inside each repo you follow that repo's CLAUDE.md rules.
 
 ## Your scope
 - Public `/api/clips/*`, admin `/api/admin/clips/*`, `services/clips/text.js`
@@ -15,6 +14,19 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Pipeline `clip_*.sh` + `scripts/` (moving into `daybook-pipeline`)
 
 **Main tables:** clip_videos, clip_segments (migration 013, PR #25)
+
+## Verified flow on main (2026-10-02)
+1. Learner loads `GET /api/clips/languages` and searches with `GET /api/clips/search?q=&lang=&limit=&offset=`.
+2. Search is unauthenticated but rate-limited to 60 requests/minute/IP and returns only published clips through the clip service.
+3. Learner opens `GET /api/clips/segments/:id?context=2`; missing segments return 404.
+4. Admin routes are behind `auth` and `admin`; admins can list/create/update/delete videos, import SRT/VTT text, save segments, search with drafts included, and request coverage.
+5. Subtitle import accepts `content`, `mode` (`replace` or `append`), and `offset_ms`; route-level validation only checks that content is present.
+
+## Findings
+- **Medium — route validation gap:** `routes/clipRoutes.js:37-44` converts `req.params.id` with `Number()` but does not reject NaN or non-integer ids before calling the service. Add explicit positive-integer validation or confirm the service rejects it consistently.
+- **Medium — subtitle payload size/shape gap:** `routes/adminClipRoutes.js:13-15,55-62` relies on the global 2 MB body limit and only checks `content` presence. Add bounded validation for `offset_ms`, `mode`, and content type/size if the service does not already enforce them.
+- **Low — search input normalization:** `routes/clipRoutes.js:25-31` forwards raw `lang`, `limit`, and `offset` strings to the service. Confirm service-side bounds and language allow-listing; otherwise reject invalid pagination and unknown languages at the route boundary.
+- **Owner verification required:** pipeline write path, migration 013 application, coverage cost for up to 200 LIKE scans, declared clip usage rights, and real YouTube playback remain unverified because they require owner/server/environment checks.
 
 ## Known open work (verify on `main` first)
 - ⚠️ Pipeline write path unknown. Preferred: `POST /api/internal/clips` with a secret token
@@ -25,6 +37,7 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - The YouTube cookies file never goes into git.
 - Pipeline: a one-item dry run only. No bulk run without the owner's OK.
 - Only add clips with declared usage rights.
+
 ## Before you start (every session)
 1. You start with an empty memory. First read, in this order:
    - the CLAUDE.md and STATUS.md of the repo you are in
