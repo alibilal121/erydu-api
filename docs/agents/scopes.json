@@ -1,6 +1,6 @@
 {
  "version": 1,
- "note": "Branch name must be agent/<agent-id>/<topic>. The scope check fails a PR whose files fall outside that agent's allow list. Owner and Supervisor branches (not agent/...) are not scope-checked but still need review.",
+ "note": "Branch name must be agent/<agent-id>/<topic>. The scope check fails a PR whose files fall outside that agent's allow list. Owner and Supervisor branches (not agent/...) are not scope-checked but still need review. Super-agent school-lesson-author (owner-granted, Oct 2026): allow ** except secrets, .github, AGENTS.md/CLAUDE.md, scopes.json.",
  "common_allow": [
   "docs/agents/reports/{agent}/**"
  ],
@@ -30,31 +30,36 @@
   {
    "glob": "migrations/**",
    "except": [
-    "db-migrations"
+    "db-migrations",
+    "school-lesson-author"
    ]
   },
   {
    "glob": "package.json",
    "except": [
-    "owner-api"
+    "owner-api",
+    "school-lesson-author"
    ]
   },
   {
    "glob": "package-lock.json",
    "except": [
-    "owner-api"
+    "owner-api",
+    "school-lesson-author"
    ]
   },
   {
    "glob": "server.js",
    "except": [
-    "owner-api"
+    "owner-api",
+    "school-lesson-author"
    ]
   },
   {
    "glob": "config/**",
    "except": [
-    "owner-api"
+    "owner-api",
+    "school-lesson-author"
    ]
   },
   {
@@ -62,14 +67,16 @@
    "except": [
     "owner-api",
     "server-ops",
-    "owner-pipeline"
+    "owner-pipeline",
+    "school-lesson-author"
    ]
   },
   {
    "glob": "deploy/**",
    "except": [
     "release-manager",
-    "server-ops"
+    "server-ops",
+    "school-lesson-author"
    ]
   },
   {
@@ -87,7 +94,8 @@
   {
    "glob": "docs/agents/SCHEDULE.md",
    "except": [
-    "scheduler-keeper"
+    "scheduler-keeper",
+    "school-lesson-author"
    ]
   },
   {
@@ -424,7 +432,9 @@
    "allow": []
   },
   "school-lesson-author": {
-   "allow": []
+   "allow": [
+    "**"
+   ]
   },
   "school-arabic-localizer": {
    "allow": []
