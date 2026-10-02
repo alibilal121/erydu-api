@@ -18,7 +18,7 @@
 
 - Alphabet and sounds: five pure vowels, rolled r (rr), b/v same sound, ñ, ll/y (variety-dependent), c/z/s (variety-dependent), stress and written accents.
 - Punctuation: inverted ¿ and ¡. Accents and ñ required in written answers; see `ARCHITECTURE.md` section 11 on grading.
-- Register: tú / usted from unit 1; vosotros and voseo only after D3.
+- Register: tú / usted from unit 1; vosotros taught from A1 (Spain variety, D3) with ustedes as the polite plural; voseo is not taught.
 - Speech locale: `es-ES` (D3).
 
 ## 3. Common difficulties
