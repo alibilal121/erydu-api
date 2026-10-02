@@ -50,3 +50,41 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F7`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+## Plain-language curriculum model
+
+The school curriculum is a tree:
+
+```text
+Stage
+└── Grade
+    └── Branch (optional track)
+        └── Subject
+            └── Term
+                └── Unit
+                    └── Lesson
+```
+
+- Stage groups broad school bands.
+- Grade is the learner's year level.
+- Branch is an optional grade-specific track.
+- Subject is a teachable area.
+- Term is an ordered teaching period for a grade and subject.
+- Unit groups related lessons.
+- Lesson is the learner-facing item. Admin edits draft block JSON; learners render the published snapshot.
+
+The school tree remains the source of truth for grade, subject, term, unit and lesson structure. The seeded `courses.id = 'school'` track links school progress to shared progress tables that require a course id.
+
+### What admin can do
+
+Admin routes provide CRUD for stages, grades, branches, subjects, terms, units and lessons. Admin can inspect a lesson path, edit draft metadata and block JSON, schedule or trigger publish, unpublish, and browse a grade tree. Publishing copies draft content into the published snapshot; learner routes use that snapshot.
+
+### What students see
+
+Authenticated learners can browse grades, subjects and subject trees, enroll in a grade/branch, open published lessons, answer interactive blocks, finish lessons, and view mastery and review data. Draft lessons stay out of the learner lesson view.
+
+### Three unclear or inconsistent parts
+
+1. The legacy schema stores `name_ar/name_en` and `title_ar/title_en`, while current service queries also prefer shared `translations` rows. It is unclear which source wins when values disagree.
+2. Branches belong to grades, but terms are keyed by grade and subject rather than branch. It is unclear how two branches of one grade should have different term/unit/lesson trees.
+3. The schedule route and due-publish job are not obviously equivalent: the due-publish path changes status and clears the schedule, but does not visibly copy draft JSON into `content_json_published` or recalculate lesson flags. The intended scheduled-publish behavior should be aligned before relying on cron.
