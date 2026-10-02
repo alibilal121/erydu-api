@@ -46,3 +46,15 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Translation-key audit — 2026-10-02
+
+Tracked by issue #101. The audit was attempted against the four repositories on `main`.
+
+- API documentation and scope files were readable.
+- The GitHub code-search connector returned no indexed matches for the expected Web/Admin/App i18n paths or `LocaleProvider`, so exact locale-file paths and key sets could not be verified from this run.
+- Missing-key counts per language: **not verified**.
+- Untranslated-value counts per language: **not verified**.
+- RTL findings visible in the feature documentation: Web currently enables RTL only for `ar`; the feature note explicitly calls out missing RTL coverage for `fa`, `ur`, `he`, and `ku`.
+- Next required step: inspect the repositories with a file-tree-capable checkout or restored code-search indexing, then record exact language/key counts here.
