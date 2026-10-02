@@ -31,7 +31,7 @@
 ## 3. Rights and licences (record before any list is stored)
 
 - Store **only what we need**: the word, its level, our own translation and example. Do not store textbook sentences.
-- HSK lists are published by the official test body: pin the source URL and version in the seed script (as `scripts/data/hsk1.js` does). Licence terms **not verified**.
+- HSK lists are published by the official test body (Chinese Testing International). **Correction (found in the studio audit):** `scripts/data/hsk1.js` points to a third-party GitHub copy of the old HSK list, not the official page, with no pinned version; its equality with the official list and its licence are **not verified**. Before HSK2 or any re-seed: pin the official source and version, and record the licence.
 - EVP is a Cambridge resource: use it to **assign levels**, do not copy the database. Ask Cambridge for permission if we want to bundle it. **Not verified.**
 - PCIC is free to read online; we map our units to its inventories and write our own content.
 - Yedi İklim and Arabic textbooks are copyrighted books: **use their table of contents (topic and grammar order) as a guide only.**
@@ -62,7 +62,7 @@
 | Phase | Work | Done when | Owner of the work |
 |---|---|---|---|
 | 0 | Owner answers decisions D1-D10; one folder of truth (this folder) | decisions recorded | owner + Claude |
-| 1 | **Spanish A1 repair**: fix the 26 duplicate-option exercises and 44 missing-answer fill-blanks (IDs in PR #148), add `vocab_ids`, speech locale, Arabic/English support, guidebooks; re-run audit | audit = 0 failures; reviewer sign-off | school-lesson-author + lang-accuracy-reviewer |
+| 1 | **Spanish A1 repair**: fix the 26 duplicate-option exercises and 44 missing-answer fill-blanks (26 duplicate-option IDs are listed in PR #148; the 44 fill-blank IDs are listed in `docs/agents/reports/school-lesson-author/language-studio/language-task-drafts.md`), add `vocab_ids`, speech locale, Arabic/English support, guidebooks; re-run audit | audit = 0 failures; reviewer sign-off | school-lesson-author + lang-accuracy-reviewer |
 | 2 | Live check (read-only) of what is published for each language; decide unpublish of empty/failed courses | owner list of what is live | Claude + owner "go" |
 | 3 | Audio source chosen, cost estimate per level, provenance manifest | owner approves provider | owner |
 | 4 | Normalize English A1 and Chinese HSK1 to the shared form | audit passes, no user progress lost | language agents, owner migrates |
@@ -92,6 +92,7 @@ A syllabus file per language must contain, for every lesson: objective, grammar 
 
 ## 9. Verified / not verified
 
+**Studio audit (merged, PR #150) adds:** `docs/agents/reports/school-lesson-author/language-studio/` (studio inventory, rules, books register, future additions, task drafts). Studio bugs it found are fixed in PR #151.
 **Verified (read in this session):** the repo documents named in the header; the PR #148 report; the audit script header; the HSK1 pilot report stating HSK 2.0 Level 1, 150 words.
 **Not verified:** live course contents and counts (API not reachable here); official page text behind every web source above; licence terms of every word list; Arabic textbook-to-level claims; Turkish exam names; whether Spanish A1 is currently published with the defects.
 **Not run:** audit script, tests, any playtest.
