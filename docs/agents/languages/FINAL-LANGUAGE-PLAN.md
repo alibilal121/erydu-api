@@ -1,5 +1,7 @@
 # Final language plan (Daybook / Erydu)
 
+> **Superseded in part (2026-10-02):** the nine-language structure, quality rules, agent protocol and work packages are now in the other files of this folder (start at `README.md`). This file stays as the five-language background and its owner decisions D1-D10 are carried into `WORK-PACKAGES.md` (D1-D12).
+
 **Status:** proposal for owner approval. Nothing here changes data, the live server or the database.
 **Date:** 2026-10-02. **Replaces as "current plan":** PR #131 (600-note Spanish plan, template text). **Builds on:** master method (PR #123), Spanish A1 draft and plan (PR #121), gap report (PR #148), quality gate (`docs/agents/specs/language-course-quality-gate.md`), audit script (`scripts/audit-course-draft.js`), HSK1 pilot (`docs/ws2-hsk1-report.md`).
 
