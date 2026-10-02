@@ -3,7 +3,7 @@
 **Status:** proposal. Read `ARCHITECTURE.md`, `QUALITY.md`, `AGENT-PROTOCOL.md` first.
 **Standard:** CEFR A1-C1 (C2 later). Level words come from the Cambridge **English Vocabulary Profile** (EVP) and CEFR descriptors. **IELTS is not the course spine**: it has no A1 or A2 and is an exam. It becomes an optional exam-prep track after B2 (section 6). Corrected in the register.
 **Live course:** `english-essentials`, published, 10 units / 90 lessons (level label "Beginner"). Prefix `eng-<level>`. The English A1 content, seed and curriculum doc from earlier work exist in the repo; the mapping WP (`WP-EN-A1-MAP`) reads them first.
-**Variety:** owner decision (British or American; also drives spelling and speech locale `en-GB` / `en-US`).
+**Variety (recorded 2026-10-03):** British English (`en-GB`) for consistency with Cambridge/EVP; spelling follows British norms. Reversible before audio is ordered.
 
 ## 1. Levels
 

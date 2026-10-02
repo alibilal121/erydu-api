@@ -2,7 +2,7 @@
 
 **Status:** proposal. Read `ARCHITECTURE.md`, `QUALITY.md`, `AGENT-PROTOCOL.md` first.
 **Standard:** CEFR A1-C2; exam DELE (Instituto Cervantes); content inventories: PCIC (*Plan curricular del Instituto Cervantes*). Prefix `spa-<level>`; live A1 course id `spanish-explorer`.
-**Variety:** owner decision D3 (Spain or Latin America). PCIC describes a centre-north Spanish prestige variety, so choosing Latin America means documenting the differences (seseo, vosotros, vocabulary). Until D3, drafts avoid vosotros forms and region-marked vocabulary, and flag them.
+**Variety (D3, recorded 2026-10-03):** standard Spain (Castilian), speech locale `es-ES`. Latin American differences (ustedes instead of vosotros, seseo, vocabulary) appear as notes in the guidebooks; a Latin American variant can become a separate course later. Reversible only before audio is ordered.
 
 ## 1. Levels
 
@@ -18,8 +18,8 @@
 
 - Alphabet and sounds: five pure vowels, rolled r (rr), b/v same sound, ñ, ll/y (variety-dependent), c/z/s (variety-dependent), stress and written accents.
 - Punctuation: inverted ¿ and ¡. Accents and ñ required in written answers; see `ARCHITECTURE.md` section 11 on grading.
-- Register: tú / usted from unit 1; vosotros and voseo only after D3.
-- Speech locale: `es-ES` or `es-MX` / `es-419` per D3.
+- Register: tú / usted from unit 1; vosotros taught from A1 (Spain variety, D3) with ustedes as the polite plural; voseo is not taught.
+- Speech locale: `es-ES` (D3).
 
 ## 3. Common difficulties
 
@@ -76,9 +76,9 @@ PCIC (Instituto Cervantes); DELE level descriptions; ELE coursebook series named
 
 ## 8. Speech locale and audio
 
-- `metadata.lang`: `es-ES` or `es-MX` per D3; never the default.
+- `metadata.lang`: `es-ES` (D3); never the default.
 - Two voices per level; slow and normal at A1-A2; no unofficial text-to-speech endpoint (owner decision D9).
 
 ## 9. Open decisions
 
-D3 (variety); D9 (audio); D10 (named native reviewers); whether the existing Spanish title stays as `title_target` once ENG-01 lands (recommended: yes).
+D9 (audio, owner); D10 (named native reviewers); whether the existing Spanish title stays as `title_target` once ENG-01 lands (recommended: yes).
