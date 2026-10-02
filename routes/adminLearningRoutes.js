@@ -586,6 +586,7 @@ router.post('/lessons/:lessonId/exercises/bulk', async (req, res) => {
   try {
     await conn.beginTransaction();
     let created = 0, updated = 0;
+    const keptIds = [];
     for (let i = 0; i < exercises.length; i++) {
       const e = exercises[i];
       const payload = [
@@ -603,9 +604,12 @@ router.post('/lessons/:lessonId/exercises/bulk', async (req, res) => {
         i,
         req.params.lessonId,
       ];
-      // Existing → update; new (id starts with 'tmp-') → insert
-      if (e.id && !String(e.id).startsWith('tmp-')) {
-        await conn.query(
+      // Existing → update; new (id starts with 'tmp-') or an id that is not in
+      // this lesson yet → insert. Every row written here is kept by the cleanup below.
+      const isTmp = !e.id || String(e.id).startsWith('tmp-');
+      let wasUpdated = false;
+      if (!isTmp) {
+        const [upd] = await conn.query(
           `UPDATE exercises SET
              type = ?, question = ?, options = ?, correct_answer = ?,
              audio_url = ?, video_url = ?, metadata = ?, image_url = ?,
@@ -615,11 +619,14 @@ router.post('/lessons/:lessonId/exercises/bulk', async (req, res) => {
            payload[6], payload[7], payload[8], payload[9], payload[10], payload[11],
            e.id, req.params.lessonId]
         );
+        wasUpdated = !!(upd && upd.affectedRows > 0);
+      }
+      if (wasUpdated) {
+        keptIds.push(e.id);
         updated++;
       } else {
-        const newId = e.id && !String(e.id).startsWith('tmp-')
-          ? e.id
-          : `${req.params.lessonId}_ex_${Date.now()}_${i}`;
+        const newId = !isTmp ? e.id : `${req.params.lessonId}_ex_${Date.now()}_${i}`;
+        keptIds.push(newId);
         await conn.query(
           `INSERT INTO exercises
              (id, lesson_id, type, question, options, correct_answer,
@@ -633,8 +640,7 @@ router.post('/lessons/:lessonId/exercises/bulk', async (req, res) => {
         created++;
       }
     }
-    // Delete any exercises that were removed from the canvas
-    const keptIds = exercises.filter(e => e.id && !String(e.id).startsWith('tmp-')).map(e => e.id);
+    // Delete any exercises that were removed from the canvas (never the ones just written)
     if (keptIds.length > 0) {
       const placeholders = keptIds.map(() => '?').join(',');
       await conn.query(

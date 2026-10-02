@@ -179,10 +179,11 @@ router.post('/courses/:id/duplicate', async (req, res) => {
           await conn.query(
             `INSERT INTO exercises 
              (id, lesson_id, type, question, options, correct_answer, hint, difficulty, xp_reward,
-              image_url, audio_url, video_url, created_at)
-             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
+              image_url, audio_url, video_url, metadata, order_number, created_at)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
             [newExId, newLessonId, ex.type, ex.question, ex.options, ex.correct_answer,
-             ex.hint, ex.difficulty, ex.xp_reward, ex.image_url, ex.audio_url, ex.video_url]
+             ex.hint, ex.difficulty, ex.xp_reward, ex.image_url, ex.audio_url, ex.video_url,
+             ex.metadata, ex.order_number]
           );
         }
       }
@@ -219,7 +220,7 @@ router.post('/import/course', async (req, res) => {
       `INSERT INTO courses (id, language, name, description, icon, level, is_published, created_at)
        VALUES (?, ?, ?, ?, ?, ?, ?, NOW())`,
       [course.id, course.language, course.name, course.description || '',
-       course.icon || '📚', course.level || 'Beginner', course.is_published !== false]
+       course.icon || '📚', course.level || 'Beginner', course.is_published === true]
     );
 
     // Insert units, lessons, exercises
@@ -246,12 +247,14 @@ router.post('/import/course', async (req, res) => {
           await conn.query(
             `INSERT INTO exercises 
              (id, lesson_id, type, question, options, correct_answer, hint, difficulty, xp_reward,
-              image_url, audio_url, video_url, created_at)
-             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
+              image_url, audio_url, video_url, metadata, order_number, created_at)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
             [exId, l.id, ex.type, ex.question,
              ex.options ? JSON.stringify(ex.options) : null,
              ex.correct_answer, ex.hint || null, ex.difficulty || 1, ex.xp_reward || 5,
-             ex.image_url || null, ex.audio_url || null, ex.video_url || null]
+             ex.image_url || null, ex.audio_url || null, ex.video_url || null,
+             ex.metadata ? (typeof ex.metadata === 'string' ? ex.metadata : JSON.stringify(ex.metadata)) : null,
+             ex.order_number || 0]
           );
           exerciseCount++;
         }
