@@ -9,39 +9,39 @@
 ## Notes per level
 | Level | Notes |
 |---|---:|
-| all levels | 0 |
-| A1 | 0 |
-| A2 | 0 |
-| B1 | 0 |
-| B2 | 0 |
-| C1 | 0 |
-| C2 | 0 |
+| all levels | 100 |
+| A1 | 100 |
+| A2 | 80 |
+| B1 | 80 |
+| B2 | 80 |
+| C1 | 80 |
+| C2 | 80 |
 
 ## Notes per type
 | Type | Notes |
 |---|---:|
-| structure | 0 |
-| content | 0 |
-| exercise type | 0 |
-| audio | 0 |
-| review | 0 |
-| platform | 0 |
-| quality rule | 0 |
+| structure | 60 |
+| content | 140 |
+| exercise type | 50 |
+| audio | 60 |
+| review | 120 |
+| platform | 70 |
+| quality rule | 100 |
 
 ## Notes per rule
 | Rule | Notes |
 |---|---:|
-| R1 | 0 |
-| R2 | 0 |
-| R3 | 0 |
-| R4 | 0 |
-| R5 | 0 |
+| R1 | 15 |
+| R2 | 45 |
+| R3 | 15 |
+| R4 | 55 |
+| R5 | 65 |
 | R6 | 0 |
-| R7 | 0 |
+| R7 | 100 |
 | R8 | 0 |
-| R9 | 0 |
-| R10 | 0 |
-| other | 0 |
+| R9 | 115 |
+| R10 | 10 |
+| other | 180 |
 
 ## Order of work
 1. Validate the method and quality gate.
@@ -64,13 +64,13 @@
 ## Part files
 | Part file | Level | Note ID range | Number of notes | Size |
 |---|---|---|---:|---:|
-| 01-all-levels.md | all levels | undefined–undefined | 0 | 40679 chars |
-| 02-a1.md | a1 | undefined–undefined | 0 | 36353 chars |
-| 03-a2.md | a2 | undefined–undefined | 0 | 39507 chars |
-| 04-b1.md | b1 | undefined–undefined | 0 | 39963 chars |
-| 05-b2.md | b2 | undefined–undefined | 0 | 40613 chars |
-| 06-c1.md | c1 | undefined–undefined | 0 | 40213 chars |
-| 07-c2.md | c2 | undefined–undefined | 0 | 39571 chars |
+| 01-all-levels.md | all levels | N001–N100 | 100 | 40679 chars |
+| 02-a1.md | a1 | N101–N200 | 100 | 36353 chars |
+| 03-a2.md | a2 | N201–N280 | 80 | 39507 chars |
+| 04-b1.md | b1 | N281–N360 | 80 | 39963 chars |
+| 05-b2.md | b2 | N361–N440 | 80 | 40613 chars |
+| 06-c1.md | c1 | N441–N520 | 80 | 40213 chars |
+| 07-c2.md | c2 | N521–N600 | 80 | 39571 chars |
 
 ## R1–R10 mapping
 R1 answer-in-options; R2 duplicate-option prevention; R3 hint leakage; R4 one defensible answer; R5 audio licensing; R6 English/Arabic support; R7 stable IDs; R8 script-aware grading; R9 renderer support; R10 deterministic self-graded-game QA. Requirements outside these ten are marked **other**.
