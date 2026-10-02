@@ -1,0 +1,1122 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "id": "hook",
+      "type": "custom.callout",
+      "props": {
+        "kind": "info",
+        "text": "نفس الشمس، نفس الوقت... لماذا تحرق رمال الشاطئ قدميك بينما يبقى ماء البحر \nالمجاور باردًا منعشًا؟ الجواب مخبأ في هذا الدرس — وسنعود لcdهذا السؤال في النهاية."
+      }
+    },
+    {
+      "id": "boxes",
+      "type": "custom.mysteryBoxes",
+      "props": {
+        "title": "حقائق سريعة عن الحرارة",
+        "boxes": [
+          {
+            "id": "b1",
+            "label": "دقة قلب واحدة",
+            "reveal": "تستهلك جسمك طاقة تُقاس بحوالي 1 جول (J) فقط — نفس وحدة قياس الحرارة!"
+          },
+          {
+            "id": "b2",
+            "label": "الثلج الذائب",
+            "reveal": "أثناء ذوبان الثلج، يمتص حرارة كبيرة لكن درجة حرارته تبقى ثابتة عند 0°C \nطوال فترة الذوبان."
+          },
+          {
+            "id": "b3",
+            "label": "الصحراء ليلًا",
+            "reveal": "قد تتجاوز درجة الحرارة 45°C نهارًا وتهبط قرب الصفر ليلًا — لأن الرمل يفقد \nحرارته المكتسبة بسرعة كبيرة."
+          }
+        ]
+      }
+    },
+    {
+      "id": "flash",
+      "type": "custom.flashcards",
+      "props": {
+        "title": "المصطلحات الأساسية",
+        "cards": [
+          {
+            "front": "الحرارة (q)",
+            "back": "انتقال الطاقة الحرارية بين جسمين مختلفين في درجة الحرارة."
+          },
+          {
+            "front": "درجة الحرارة",
+            "back": "مقياس لمقدار الطاقة الحرارية في الجسم — وليست الحرارة نفسها."
+          },
+          {
+            "front": "ΔT",
+            "back": "التغير في درجة الحرارة = درجة الحرارة النهائية − درجة الحرارة الابتدائية."
+          },
+          {
+            "front": "السعة الحرارية (C)",
+            "back": "كمية الحرارة اللازمة لرفع درجة حرارة كتلة كاملة من مادة معينة درجة سيليزية \nواحدة. وحدتها J/°C."
+          },
+          {
+            "front": "الحرارة النوعية (ς)",
+            "back": "كمية الحرارة اللازمة لرفع درجة حرارة غرام واحد من مادة معينة درجة سيليزية \nواحدة. وحدتها J/g·°C."
+          }
+        ]
+      }
+    },
+    {
+      "id": "dragT",
+      "type": "custom.dragWords",
+      "props": {
+        "title": "ابنِ معادلة التغير في درجة الحرارة",
+        "text": "ΔT = *Tf* − *Ti*",
+        "extraWords": [
+          "Tavg",
+          "2Ti"
+        ]
+      }
+    },
+    {
+      "id": "fillC",
+      "type": "custom.fillBlanks",
+      "props": {
+        "title": "أكمل الجملة",
+        "text": "تُعرَّف *الحرارة النوعية* بأنها كمية الحرارة اللازمة لرفع درجة حرارة *غرام واحد* من \nأي مادة درجة سيليزية واحدة، ووحدتها *J/g·°C*.",
+        "caseSensitive": false
+      }
+    },
+    {
+      "id": "match1",
+      "type": "custom.matching",
+      "props": {
+        "title": "طابق المادة بحرارتها النوعية",
+        "pairs": [
+          {
+            "left": "الماء (سائل)",
+            "right": "4.18 J/g·°C"
+          },
+          {
+            "left": "الألمنيوم",
+            "right": "0.90 J/g·°C"
+          },
+          {
+            "left": "الحديد",
+            "right": "0.45 J/g·°C"
+          },
+          {
+            "left": "الفضة",
+            "right": "0.24 J/g·°C"
+          },
+          {
+            "left": "الرصاص",
+            "right": "0.13 J/g·°C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat1",
+      "type": "custom.categorize",
+      "props": {
+        "title": "صنّف حسب السعة الحرارية",
+        "groups": [
+          {
+            "name": "تسخن وتبرد بسرعة (حرارة نوعية منخفضة)",
+            "items": [
+              "الحديد",
+              "الفضة",
+              "الرصاص",
+              "الرمل"
+            ]
+          },
+          {
+            "name": "تقاوم تغيّر درجة الحرارة (حرارة نوعية عالية)",
+            "items": [
+              "الماء",
+              "كحول الإثيل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "diagram",
+      "type": "custom.hotspot",
+      "props": {
+        "title": "اتجاه انتقال الحرارة",
+        "imageUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%0A%3Crect%20width%3D%22100%22%20height%3D%22100%22%20fill%3D%22%23FBF9F6%22/%3E%0A%3Ccircle%20cx%3D%2222%22%20cy%3D%2255%22%20r%3D%2217%22%20fill%3D%22%23E8622C%22/%3E%0A%3Ccircle%20cx%3D%2222%22%20cy%3D%2255%22%20r%3D%2217%22%20fill%3D%22none%22%20stroke%3D%22%23C4451A%22%20stroke-width%3D%221.5%22/%3E%0A%3Ccircle%20cx%3D%2278%22%20cy%3D%2255%22%20r%3D%2217%22%20fill%3D%22%232C7DA0%22/%3E%0A%3Ccircle%20cx%3D%2278%22%20cy%3D%2255%22%20r%3D%2217%22%20fill%3D%22none%22%20stroke%3D%22%231B5876%22%20stroke-width%3D%221.5%22/%3E%0A%3Cpath%20d%3D%22M42%2030%20L58%2030%22%20stroke%3D%22%231F2933%22%20stroke-width%3D%222.2%22%20fill%3D%22none%22%20marker-end%3D%22url%28%23arrowhead%29%22/%3E%0A%3Cdefs%3E%0A%20%20%3Cmarker%20id%3D%22arrowhead%22%20markerWidth%3D%229%22%20markerHeight%3D%229%22%20refX%3D%227%22%20refY%3D%224.5%22%20orient%3D%22auto%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M0%2C0%20L9%2C4.5%20L0%2C9%20Z%22%20fill%3D%22%231F2933%22/%3E%0A%20%20%3C/marker%3E%0A%3C/defs%3E%0A%3C/svg%3E",
+        "targets": [
+          {
+            "label": "الجسم الأسخن — الحرارة تنتقل من هنا",
+            "x": 22,
+            "y": 50,
+            "r": 14
+          },
+          {
+            "label": "الجسم الأبرد — الحرارة تنتقل إلى هنا",
+            "x": 78,
+            "y": 50,
+            "r": 14
+          },
+          {
+            "label": "اتجاه انتقال الحرارة دائمًا: من الأسخن إلى الأبرد",
+            "x": 50,
+            "y": 28,
+            "r": 12
+          }
+        ]
+      }
+    },
+    {
+      "id": "est1",
+      "type": "custom.estimate",
+      "props": {
+        "question": "وعاء فيه 500 g من الماء ارتفعت درجة حرارته 20°C. الحرارة النوعية للماء 4.18 \nJ/g·°C. قدّر كمية الحرارة الممتصة (q) بالكيلوجول تقريبًا.",
+        "unit": "kJ",
+        "min": 0,
+        "max": 60,
+        "step": 1,
+        "answer": 41.8,
+        "tolerance": 5
+      }
+    },
+    {
+      "id": "type1",
+      "type": "custom.typeAnswer",
+      "props": {
+        "question": "قطعة ألمنيوم كتلتها 250 g سُخّنت من 20°C إلى 70°C. الحرارة النوعية للألمنيوم \n0.90 J/g·°C. احسب q بوحدة الجول (J).",
+        "answers": [
+          "11250",
+          "11250 J",
+          "11250J"
+        ],
+        "hint": "استخدم q = ς × m × ΔT، ولا تنسَ حساب ΔT أولًا.",
+        "caseSensitive": false
+      }
+    },
+    {
+      "id": "sort1",
+      "type": "custom.sortOrder",
+      "props": {
+        "title": "رتّب خطوات الحل",
+        "instruction": "ضع خطوات حل أي مسألة حرارة بالترتيب الصحيح",
+        "items": [
+          "أوجد التغير في درجة الحرارة: ΔT = Tf − Ti",
+          "حدد الحرارة النوعية (ς) للمادة من الجدول",
+          "عوّض في المعادلة: q = ς × m × ΔT"
+        ]
+      }
+    },
+    {
+      "id": "tf1",
+      "type": "custom.trueFalse",
+      "props": {
+        "question": "الماء له حرارة نوعية أعلى من الحديد.",
+        "answer": true
+      }
+    },
+    {
+      "id": "tf2",
+      "type": "custom.trueFalse",
+      "props": {
+        "question": "المادة ذات الحرارة النوعية المنخفضة تسخن ببطء شديد.",
+        "answer": false
+      }
+    },
+    {
+      "id": "quiz1",
+      "type": "custom.quiz",
+      "props": {
+        "question": "لماذا تصبح رمال الشاطئ أسخن بكثير من ماء البحر تحت نفس أشعة الشمس؟",
+        "options": [
+          "لأن الرمل لونه أغمق فقط",
+          "لأن الحرارة النوعية للرمل أقل بكثير، فترتفع درجة حرارته بسرعة أكبر لنفس كمية الحرارة",
+          "لأن الماء يعكس أشعة الشمس بالكامل",
+          "لا يوجد فرق حقيقي في درجة الحرارة"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "id": "quiz2",
+      "type": "custom.quiz",
+      "props": {
+        "question": "ما وحدة قياس الحرارة النوعية (ς) الصحيحة؟",
+        "options": [
+          "J/°C",
+          "J/g·°C",
+          "g/J·°C",
+          "°C/J"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "id": "mem1",
+      "type": "custom.memory",
+      "props": {
+        "title": "طابق المصطلح بترجمته",
+        "pairs": [
+          {
+            "a": "الحرارة",
+            "b": "Heat"
+          },
+          {
+            "a": "درجة الحرارة",
+            "b": "Temperature"
+          },
+          {
+            "a": "السعة الحرارية",
+            "b": "Heat Capacity"
+          },
+          {
+            "a": "الحرارة النوعية",
+            "b": "Specific Heat"
+          }
+        ]
+      }
+    },
+    {
+      "id": "balloon1",
+      "type": "custom.balloonPop",
+      "props": {
+        "title": "فرقّع الفقاعات الصحيحة فقط",
+        "prompt": "الحرارة تنتقل دائمًا من الجسم الأسخن إلى الأبرد. اختر العبارات الصحيحة:",
+        "seconds": 25,
+        "correct": [
+          "قهوة ساخنة تُبرَّد بجوار هواء الغرفة",
+          "مكعب معدن حار يوضع في ماء بارد فيسخن الماء",
+          "يدك الدافئة تُذيب مكعب ثلج"
+        ],
+        "wrong": [
+          "مكعب ثلج يُسخّن الهواء المحيط به",
+          "كوب ماء بارد يُسخّن يدك",
+          "الحرارة تنتقل من البارد إلى الساخن تلقائيًا"
+        ]
+      }
+    },
+    {
+      "id": "speed1",
+      "type": "custom.speedQuiz",
+      "props": {
+        "title": "مراجعة سريعة",
+        "seconds": 45,
+        "lives": 3,
+        "questions": [
+          {
+            "q": "رمز الحرارة هو:",
+            "options": [
+              "T",
+              "q",
+              "H",
+              "C"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "q": "ΔT تساوي:",
+            "options": [
+              "Ti − Tf",
+              "Tf − Ti",
+              "Tf + Ti",
+              "Tf × Ti"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "q": "معادلة الحرارة الصحيحة:",
+            "options": [
+              "q = C + ΔT",
+              "q = ς × m × ΔT",
+              "q = m ÷ ΔT",
+              "q = ς − m"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "q": "أعلى حرارة نوعية بين هذه المواد:",
+            "options": [
+              "الحديد",
+              "الفضة",
+              "الماء",
+              "الرصاص"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "q": "وحدة السعة الحرارية (C):",
+            "options": [
+              "J/g·°C",
+              "J/°C",
+              "g/°C",
+              "°C"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "write1",
+      "type": "custom.writing",
+      "props": {
+        "prompt": "بالاعتماد على ما تعلمته عن الحرارة النوعية، اشرح بأسلوبك الخاص: لماذا يبقى ماء \nالبحر باردًا بينما تحرق رمال الشاطئ قدميك تحت نفس الشمس؟",
+        "hint": "فكّر بقيمة الحرارة النوعية للماء مقارنة بالرمل، وماذا تعني هذه القيمة عمليًا.",
+        "sample": "الماء له حرارة نوعية عالية جدًا (4.18 J/g·°C) مقارنة بالرمل، أي أنه يحتاج كمية \nحرارة أكبر بكثير لكي ترتفع درجة حرارته درجة واحدة فقط. لذلك تحت نفس أشعة الشمس، تمتص كل من الرمل والماء \nكمية حرارة متقاربة تقريبًا، لكن درجة حرارة الرمل ترتفع بشكل كبير وسريع بينما ترتفع درجة حرارة الماء بشكل \nطفيف جدًا، فيبقى باردًا نسبيًا.",
+        "minLength": 40,
+        "maxLength": 600,
+        "rows": 5
+      }
+    }
+  ],
+  "layout": {
+    "html": "<div class=\"heat-lesson\" dir=\"rtl\">\n  <header class=\"hero\">\n    <div \nclass=\"hero-badge\">الفصل الأول &middot; الدرس 4</div>\n    <h1 class=\"hero-title\">الحرارة</h1>\n    \n<p class=\"hero-sub\">كيف تنتقل الطاقة الحرارية، ولماذا تسخن بعض المواد أسرع من غيرها</p>\n    <div \nclass=\"hero-gauge\" aria-hidden=\"true\">\n      <span class=\"gauge-label\">بارد</span>\n      <div \nclass=\"gauge-track\"><div class=\"gauge-fill\"></div></div>\n      <span \nclass=\"gauge-label\">ساخن</span>\n    </div>\n    <div class=\"hero-meta\">\n      <span>&#9201; 45 \nدقيقة</span>\n      <span>&#128214; ص 12&ndash;14</span>\n      <span>&#127918; 19 نشاطًا</span>\n    \n</div>\n  </header>\n\n  <section class=\"slot hook-slot\"><div \ndata-block=\"hook\"></div></section>\n\n  <section class=\"objectives\">\n    <h2 \nclass=\"eyebrow\">بنهاية هذا الدرس ستكون قادرًا على</h2>\n    <ul class=\"obj-row\">\n      <li>تمييز \nالحرارة عن درجة الحرارة</li>\n      <li>حساب q باستخدام q = ς &times; m &times; &Delta;T</li>\n      \n<li>تفسير اختلاف سرعة تسخّن المواد</li>\n    </ul>\n  </section>\n\n  <section class=\"slot\"><div \ndata-block=\"boxes\"></div></section>\n\n  <section class=\"teach\">\n    <h2 \nclass=\"section-title\">ما هي الحرارة؟</h2>\n    <p>عندما يتلامس جسمان مختلفان في درجة الحرارة، تنتقل \nالطاقة من الأسخن إلى الأبرد، وهذه الطاقة المنتقلة هي ما نسميه الحرارة ونرمز لها بالحرف q. أما درجة \nالحرارة فهي مجرد مقياس لهذه الطاقة، وليست الحرارة نفسها.</p>\n  </section>\n  <section \nclass=\"slot\"><div data-block=\"flash\"></div></section>\n\n  <section class=\"teach\">\n    <h2 \nclass=\"section-title\">قياس التغيّر في درجة الحرارة</h2>\n    <p>لحساب الحرارة المكتسبة أو المفقودة، \nنحتاج أولًا معرفة مقدار تغيّر درجة الحرارة، ويُرمز له بـ &Delta;T.</p>\n  </section>\n  <section \nclass=\"slot\"><div data-block=\"dragT\"></div></section>\n\n  <section class=\"teach\">\n    <h2 \nclass=\"section-title\">معادلة الحرارة</h2>\n    <p>تتناسب الحرارة طرديًا مع &Delta;T، وثابت هذا التناسب \nلكل غرام من مادة معينة يسمى الحرارة النوعية (ς):</p>\n    <p \nclass=\"formula\">q&nbsp;=&nbsp;ς&nbsp;&times;&nbsp;m&nbsp;&times;&nbsp;&Delta;T</p>\n  </section>\n  \n<section class=\"slot\"><div data-block=\"fillC\"></div></section>\n\n  <section class=\"teach\">\n    \n<h2 class=\"section-title\">جدول الحرارة النوعية (عند 25°C)</h2>\n    <table class=\"data-table\">\n      \n<thead><tr><th>المادة</th><th>ς (J/g&middot;°C)</th></tr></thead>\n      <tbody>\n        <tr><td>الماء \n(سائل)</td><td>4.18</td></tr>\n        <tr><td>كحول الإثيل</td><td>2.44</td></tr>\n        \n<tr><td>الألمنيوم</td><td>0.90</td></tr>\n        <tr><td>الحديد</td><td>0.45</td></tr>\n        \n<tr><td>الفضة</td><td>0.24</td></tr>\n        <tr><td>الرصاص</td><td>0.13</td></tr>\n      </tbody>\n    \n</table>\n  </section>\n  <section class=\"slot\"><div data-block=\"match1\"></div></section>\n  \n<section class=\"slot\"><div data-block=\"cat1\"></div></section>\n\n  <section class=\"teach\">\n    \n<h2 class=\"section-title\">اتجاه انتقال الحرارة</h2>\n    <p>الحرارة تنتقل دائمًا باتجاه واحد فقط: من \nالجسم الأسخن إلى الجسم الأبرد، وليس العكس أبدًا.</p>\n  </section>\n  <section class=\"slot\"><div \ndata-block=\"diagram\"></div></section>\n\n  <section class=\"teach\"><h2 class=\"section-title\">جرّب \nالحساب بنفسك</h2></section>\n  <section class=\"slot\"><div data-block=\"est1\"></div></section>\n  \n<section class=\"slot\"><div data-block=\"type1\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"sort1\"></div></section>\n\n  <section class=\"teach\"><h2 class=\"section-title\">تحقّق \nسريع</h2></section>\n  <section class=\"slot\"><div data-block=\"tf1\"></div></section>\n  <section \nclass=\"slot\"><div data-block=\"tf2\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"quiz1\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"quiz2\"></div></section>\n\n  <section class=\"slot\"><div \ndata-block=\"mem1\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"balloon1\"></div></section>\n\n  <section class=\"teach\"><h2 \nclass=\"section-title\">المراجعة النهائية</h2></section>\n  <section class=\"slot\"><div \ndata-block=\"speed1\"></div></section>\n\n  <section class=\"teach closing-question\">\n    <h2 \nclass=\"section-title\">&#127754; والآن... لماذا يبقى البحر باردًا؟</h2>\n  </section>\n  <section \nclass=\"slot\"><div data-block=\"write1\"></div></section>\n\n  <footer class=\"closing\">\n    <div \nclass=\"closing-title\">أحسنت! أنهيت درس الحرارة</div>\n    <div class=\"closing-sub\">الدرس التالي: \nحرارة التفاعل (الانثالبي)</div>\n  </footer>\n</div>",
+    "css": "\n.lesson-custom-scope .heat-lesson{\n  --hot:#E8622C; --hot-deep:#C4451A;\n  \n--cold:#2C7DA0; --cold-deep:#1B5876;\n  --ink:#1F2933; --muted:#6B7280;\n  --paper:#FBF9F6; \n--card:#FFFFFF; --line:#E7E2D9;\n  max-width:44rem; margin:0 auto; padding:0 1rem 3rem;\n  \nfont-family:\"IBM Plex Sans Arabic\",\"IBM Plex Sans\",system-ui,sans-serif;\n  color:var(--ink); \nline-height:1.8; background:var(--paper);\n}\n.lesson-custom-scope .hero{\n  text-align:center; \npadding:2.4rem 1.25rem 2rem; border-radius:1.5rem;\n  margin:1rem 0 1.75rem; color:#fff;\n  \nbackground:linear-gradient(120deg,var(--cold-deep) 0%,var(--cold) 32%,var(--hot) 68%,var(--hot-deep) \n100%);\n}\n.lesson-custom-scope .hero-badge{\n  display:inline-block; font-size:.75rem; \nletter-spacing:.02em;\n  background:rgba(255,255,255,.22); padding:.3rem .8rem; border-radius:999px; \nmargin-bottom:.8rem;\n}\n.lesson-custom-scope .hero-title{ font-size:2.6rem; font-weight:700; margin:0 \n0 .4rem; }\n.lesson-custom-scope .hero-sub{ font-size:.95rem; opacity:.92; max-width:32rem; margin:0 \nauto 1.4rem; }\n.lesson-custom-scope .hero-gauge{ display:flex; align-items:center; gap:.6rem; \njustify-content:center; margin-bottom:1.2rem; }\n.lesson-custom-scope .gauge-track{ width:9rem; \nheight:.5rem; border-radius:999px; background:rgba(255,255,255,.28); overflow:hidden; \n}\n.lesson-custom-scope .gauge-fill{ width:100%; height:100%; \nbackground:linear-gradient(90deg,var(--cold),var(--hot)); }\n.lesson-custom-scope .gauge-label{ \nfont-size:.72rem; opacity:.9; }\n.lesson-custom-scope .hero-meta{ display:flex; gap:1.1rem; \njustify-content:center; font-size:.82rem; opacity:.95; flex-wrap:wrap; }\n\n.lesson-custom-scope \n.objectives{ background:var(--card); border:1px solid var(--line); border-radius:1.1rem; padding:1.1rem \n1.3rem; margin:1.5rem 0; }\n.lesson-custom-scope .eyebrow{ font-size:.78rem; text-transform:uppercase; \nletter-spacing:.06em; color:var(--muted); margin:0 0 .6rem; font-weight:600; }\n.lesson-custom-scope \n.obj-row{ list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:.45rem; \nfont-size:.94rem; }\n.lesson-custom-scope .obj-row li{ padding-inline-start:1.3rem; position:relative; \n}\n.lesson-custom-scope .obj-row li::before{ content:\"—\"; position:absolute; inset-inline-start:0; \ncolor:var(--hot); }\n\n.lesson-custom-scope .slot{ margin:1.4rem 0; }\n.lesson-custom-scope .teach{ \nmargin:2rem 0 1rem; }\n.lesson-custom-scope .section-title{ font-size:1.2rem; font-weight:700; margin:0 \n0 .6rem; color:var(--ink); }\n.lesson-custom-scope .teach p{ margin:0 0 .5rem; font-size:.96rem; \n}\n.lesson-custom-scope .formula{\n  text-align:center; font-size:1.4rem; font-weight:700; \nletter-spacing:.02em;\n  background:var(--card); border:1px dashed var(--hot); border-radius:.8rem; \npadding:.9rem; color:var(--hot-deep);\n}\n\n.lesson-custom-scope .data-table{ width:100%; \nborder-collapse:collapse; background:var(--card); border-radius:.8rem; overflow:hidden; \nfont-size:.9rem; }\n.lesson-custom-scope .data-table th{ background:var(--ink); color:#fff; \npadding:.6rem .8rem; text-align:start; }\n.lesson-custom-scope .data-table td{ padding:.55rem .8rem; \nborder-bottom:1px solid var(--line); }\n.lesson-custom-scope .data-table tr:last-child td{ \nborder-bottom:none; }\n.lesson-custom-scope .data-table tr:nth-child(even) td{ \nbackground:rgba(232,98,44,.045); }\n\n.lesson-custom-scope .closing-question{ text-align:center; \n}\n.lesson-custom-scope .closing{\n  text-align:center; margin-top:2.4rem; padding:1.8rem 1.2rem; \nborder-radius:1.2rem; color:#fff;\n  \nbackground:linear-gradient(120deg,var(--hot-deep),var(--cold-deep));\n}\n.lesson-custom-scope \n.closing-title{ font-size:1.15rem; font-weight:700; margin-bottom:.3rem; }\n.lesson-custom-scope \n.closing-sub{ font-size:.85rem; opacity:.9; }\n\n@media (max-width:640px){\n  .lesson-custom-scope \n.hero-title{ font-size:2rem; }\n  .lesson-custom-scope .hero-meta{ gap:.7rem; font-size:.76rem; }\n}\n"
+  },
+  "i18n": {
+    "ar": {
+      "blocks": [
+        {
+          "id": "hook",
+          "type": "custom.callout",
+          "props": {
+            "kind": "info",
+            "text": "نفس الشمس، نفس الوقت... لماذا تحرق رمال الشاطئ قدميك بينما يبقى ماء البحر \nالمجاور باردًا منعشًا؟ الجواب مخبأ في هذا الدرس — وسنعود لcdهذا السؤال في النهاية."
+          }
+        },
+        {
+          "id": "boxes",
+          "type": "custom.mysteryBoxes",
+          "props": {
+            "title": "حقائق سريعة عن الحرارة",
+            "boxes": [
+              {
+                "id": "b1",
+                "label": "دقة قلب واحدة",
+                "reveal": "تستهلك جسمك طاقة تُقاس بحوالي 1 جول (J) فقط — نفس وحدة قياس الحرارة!"
+              },
+              {
+                "id": "b2",
+                "label": "الثلج الذائب",
+                "reveal": "أثناء ذوبان الثلج، يمتص حرارة كبيرة لكن درجة حرارته تبقى ثابتة عند 0°C \nطوال فترة الذوبان."
+              },
+              {
+                "id": "b3",
+                "label": "الصحراء ليلًا",
+                "reveal": "قد تتجاوز درجة الحرارة 45°C نهارًا وتهبط قرب الصفر ليلًا — لأن الرمل يفقد \nحرارته المكتسبة بسرعة كبيرة."
+              }
+            ]
+          }
+        },
+        {
+          "id": "flash",
+          "type": "custom.flashcards",
+          "props": {
+            "title": "المصطلحات الأساسية",
+            "cards": [
+              {
+                "front": "الحرارة (q)",
+                "back": "انتقال الطاقة الحرارية بين جسمين مختلفين في درجة الحرارة."
+              },
+              {
+                "front": "درجة الحرارة",
+                "back": "مقياس لمقدار الطاقة الحرارية في الجسم — وليست الحرارة نفسها."
+              },
+              {
+                "front": "ΔT",
+                "back": "التغير في درجة الحرارة = درجة الحرارة النهائية − درجة الحرارة الابتدائية."
+              },
+              {
+                "front": "السعة الحرارية (C)",
+                "back": "كمية الحرارة اللازمة لرفع درجة حرارة كتلة كاملة من مادة معينة درجة سيليزية \nواحدة. وحدتها J/°C."
+              },
+              {
+                "front": "الحرارة النوعية (ς)",
+                "back": "كمية الحرارة اللازمة لرفع درجة حرارة غرام واحد من مادة معينة درجة سيليزية \nواحدة. وحدتها J/g·°C."
+              }
+            ]
+          }
+        },
+        {
+          "id": "dragT",
+          "type": "custom.dragWords",
+          "props": {
+            "title": "ابنِ معادلة التغير في درجة الحرارة",
+            "text": "ΔT = *Tf* − *Ti*",
+            "extraWords": [
+              "Tavg",
+              "2Ti"
+            ]
+          }
+        },
+        {
+          "id": "fillC",
+          "type": "custom.fillBlanks",
+          "props": {
+            "title": "أكمل الجملة",
+            "text": "تُعرَّف *الحرارة النوعية* بأنها كمية الحرارة اللازمة لرفع درجة حرارة *غرام واحد* من \nأي مادة درجة سيليزية واحدة، ووحدتها *J/g·°C*.",
+            "caseSensitive": false
+          }
+        },
+        {
+          "id": "match1",
+          "type": "custom.matching",
+          "props": {
+            "title": "طابق المادة بحرارتها النوعية",
+            "pairs": [
+              {
+                "left": "الماء (سائل)",
+                "right": "4.18 J/g·°C"
+              },
+              {
+                "left": "الألمنيوم",
+                "right": "0.90 J/g·°C"
+              },
+              {
+                "left": "الحديد",
+                "right": "0.45 J/g·°C"
+              },
+              {
+                "left": "الفضة",
+                "right": "0.24 J/g·°C"
+              },
+              {
+                "left": "الرصاص",
+                "right": "0.13 J/g·°C"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cat1",
+          "type": "custom.categorize",
+          "props": {
+            "title": "صنّف حسب السعة الحرارية",
+            "groups": [
+              {
+                "name": "تسخن وتبرد بسرعة (حرارة نوعية منخفضة)",
+                "items": [
+                  "الحديد",
+                  "الفضة",
+                  "الرصاص",
+                  "الرمل"
+                ]
+              },
+              {
+                "name": "تقاوم تغيّر درجة الحرارة (حرارة نوعية عالية)",
+                "items": [
+                  "الماء",
+                  "كحول الإثيل"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "diagram",
+          "type": "custom.hotspot",
+          "props": {
+            "title": "اتجاه انتقال الحرارة",
+            "imageUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%0A%3Crect%20width%3D%22100%22%20height%3D%22100%22%20fill%3D%22%23FBF9F6%22/%3E%0A%3Ccircle%20cx%3D%2222%22%20cy%3D%2255%22%20r%3D%2217%22%20fill%3D%22%23E8622C%22/%3E%0A%3Ccircle%20cx%3D%2222%22%20cy%3D%2255%22%20r%3D%2217%22%20fill%3D%22none%22%20stroke%3D%22%23C4451A%22%20stroke-width%3D%221.5%22/%3E%0A%3Ccircle%20cx%3D%2278%22%20cy%3D%2255%22%20r%3D%2217%22%20fill%3D%22%232C7DA0%22/%3E%0A%3Ccircle%20cx%3D%2278%22%20cy%3D%2255%22%20r%3D%2217%22%20fill%3D%22none%22%20stroke%3D%22%231B5876%22%20stroke-width%3D%221.5%22/%3E%0A%3Cpath%20d%3D%22M42%2030%20L58%2030%22%20stroke%3D%22%231F2933%22%20stroke-width%3D%222.2%22%20fill%3D%22none%22%20marker-end%3D%22url%28%23arrowhead%29%22/%3E%0A%3Cdefs%3E%0A%20%20%3Cmarker%20id%3D%22arrowhead%22%20markerWidth%3D%229%22%20markerHeight%3D%229%22%20refX%3D%227%22%20refY%3D%224.5%22%20orient%3D%22auto%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M0%2C0%20L9%2C4.5%20L0%2C9%20Z%22%20fill%3D%22%231F2933%22/%3E%0A%20%20%3C/marker%3E%0A%3C/defs%3E%0A%3C/svg%3E",
+            "targets": [
+              {
+                "label": "الجسم الأسخن — الحرارة تنتقل من هنا",
+                "x": 22,
+                "y": 50,
+                "r": 14
+              },
+              {
+                "label": "الجسم الأبرد — الحرارة تنتقل إلى هنا",
+                "x": 78,
+                "y": 50,
+                "r": 14
+              },
+              {
+                "label": "اتجاه انتقال الحرارة دائمًا: من الأسخن إلى الأبرد",
+                "x": 50,
+                "y": 28,
+                "r": 12
+              }
+            ]
+          }
+        },
+        {
+          "id": "est1",
+          "type": "custom.estimate",
+          "props": {
+            "question": "وعاء فيه 500 g من الماء ارتفعت درجة حرارته 20°C. الحرارة النوعية للماء 4.18 \nJ/g·°C. قدّر كمية الحرارة الممتصة (q) بالكيلوجول تقريبًا.",
+            "unit": "kJ",
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "answer": 41.8,
+            "tolerance": 5
+          }
+        },
+        {
+          "id": "type1",
+          "type": "custom.typeAnswer",
+          "props": {
+            "question": "قطعة ألمنيوم كتلتها 250 g سُخّنت من 20°C إلى 70°C. الحرارة النوعية للألمنيوم \n0.90 J/g·°C. احسب q بوحدة الجول (J).",
+            "answers": [
+              "11250",
+              "11250 J",
+              "11250J"
+            ],
+            "hint": "استخدم q = ς × m × ΔT، ولا تنسَ حساب ΔT أولًا.",
+            "caseSensitive": false
+          }
+        },
+        {
+          "id": "sort1",
+          "type": "custom.sortOrder",
+          "props": {
+            "title": "رتّب خطوات الحل",
+            "instruction": "ضع خطوات حل أي مسألة حرارة بالترتيب الصحيح",
+            "items": [
+              "أوجد التغير في درجة الحرارة: ΔT = Tf − Ti",
+              "حدد الحرارة النوعية (ς) للمادة من الجدول",
+              "عوّض في المعادلة: q = ς × m × ΔT"
+            ]
+          }
+        },
+        {
+          "id": "tf1",
+          "type": "custom.trueFalse",
+          "props": {
+            "question": "الماء له حرارة نوعية أعلى من الحديد.",
+            "answer": true
+          }
+        },
+        {
+          "id": "tf2",
+          "type": "custom.trueFalse",
+          "props": {
+            "question": "المادة ذات الحرارة النوعية المنخفضة تسخن ببطء شديد.",
+            "answer": false
+          }
+        },
+        {
+          "id": "quiz1",
+          "type": "custom.quiz",
+          "props": {
+            "question": "لماذا تصبح رمال الشاطئ أسخن بكثير من ماء البحر تحت نفس أشعة الشمس؟",
+            "options": [
+              "لأن الرمل لونه أغمق فقط",
+              "لأن الحرارة النوعية للرمل أقل بكثير، فترتفع درجة حرارته بسرعة أكبر لنفس كمية الحرارة",
+              "لأن الماء يعكس أشعة الشمس بالكامل",
+              "لا يوجد فرق حقيقي في درجة الحرارة"
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "quiz2",
+          "type": "custom.quiz",
+          "props": {
+            "question": "ما وحدة قياس الحرارة النوعية (ς) الصحيحة؟",
+            "options": [
+              "J/°C",
+              "J/g·°C",
+              "g/J·°C",
+              "°C/J"
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "mem1",
+          "type": "custom.memory",
+          "props": {
+            "title": "طابق المصطلح بترجمته",
+            "pairs": [
+              {
+                "a": "الحرارة",
+                "b": "Heat"
+              },
+              {
+                "a": "درجة الحرارة",
+                "b": "Temperature"
+              },
+              {
+                "a": "السعة الحرارية",
+                "b": "Heat Capacity"
+              },
+              {
+                "a": "الحرارة النوعية",
+                "b": "Specific Heat"
+              }
+            ]
+          }
+        },
+        {
+          "id": "balloon1",
+          "type": "custom.balloonPop",
+          "props": {
+            "title": "فرقّع الفقاعات الصحيحة فقط",
+            "prompt": "الحرارة تنتقل دائمًا من الجسم الأسخن إلى الأبرد. اختر العبارات الصحيحة:",
+            "seconds": 25,
+            "correct": [
+              "قهوة ساخنة تُبرَّد بجوار هواء الغرفة",
+              "مكعب معدن حار يوضع في ماء بارد فيسخن الماء",
+              "يدك الدافئة تُذيب مكعب ثلج"
+            ],
+            "wrong": [
+              "مكعب ثلج يُسخّن الهواء المحيط به",
+              "كوب ماء بارد يُسخّن يدك",
+              "الحرارة تنتقل من البارد إلى الساخن تلقائيًا"
+            ]
+          }
+        },
+        {
+          "id": "speed1",
+          "type": "custom.speedQuiz",
+          "props": {
+            "title": "مراجعة سريعة",
+            "seconds": 45,
+            "lives": 3,
+            "questions": [
+              {
+                "q": "رمز الحرارة هو:",
+                "options": [
+                  "T",
+                  "q",
+                  "H",
+                  "C"
+                ],
+                "answerIndex": 1
+              },
+              {
+                "q": "ΔT تساوي:",
+                "options": [
+                  "Ti − Tf",
+                  "Tf − Ti",
+                  "Tf + Ti",
+                  "Tf × Ti"
+                ],
+                "answerIndex": 1
+              },
+              {
+                "q": "معادلة الحرارة الصحيحة:",
+                "options": [
+                  "q = C + ΔT",
+                  "q = ς × m × ΔT",
+                  "q = m ÷ ΔT",
+                  "q = ς − m"
+                ],
+                "answerIndex": 1
+              },
+              {
+                "q": "أعلى حرارة نوعية بين هذه المواد:",
+                "options": [
+                  "الحديد",
+                  "الفضة",
+                  "الماء",
+                  "الرصاص"
+                ],
+                "answerIndex": 2
+              },
+              {
+                "q": "وحدة السعة الحرارية (C):",
+                "options": [
+                  "J/g·°C",
+                  "J/°C",
+                  "g/°C",
+                  "°C"
+                ],
+                "answerIndex": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "write1",
+          "type": "custom.writing",
+          "props": {
+            "prompt": "بالاعتماد على ما تعلمته عن الحرارة النوعية، اشرح بأسلوبك الخاص: لماذا يبقى ماء \nالبحر باردًا بينما تحرق رمال الشاطئ قدميك تحت نفس الشمس؟",
+            "hint": "فكّر بقيمة الحرارة النوعية للماء مقارنة بالرمل، وماذا تعني هذه القيمة عمليًا.",
+            "sample": "الماء له حرارة نوعية عالية جدًا (4.18 J/g·°C) مقارنة بالرمل، أي أنه يحتاج كمية \nحرارة أكبر بكثير لكي ترتفع درجة حرارته درجة واحدة فقط. لذلك تحت نفس أشعة الشمس، تمتص كل من الرمل والماء \nكمية حرارة متقاربة تقريبًا، لكن درجة حرارة الرمل ترتفع بشكل كبير وسريع بينما ترتفع درجة حرارة الماء بشكل \nطفيف جدًا، فيبقى باردًا نسبيًا.",
+            "minLength": 40,
+            "maxLength": 600,
+            "rows": 5
+          }
+        }
+      ],
+      "layout": {
+        "html": "<div class=\"heat-lesson\" dir=\"rtl\">\n  <header class=\"hero\">\n    <div \nclass=\"hero-badge\">الفصل الأول &middot; الدرس 4</div>\n    <h1 class=\"hero-title\">الحرارة</h1>\n    \n<p class=\"hero-sub\">كيف تنتقل الطاقة الحرارية، ولماذا تسخن بعض المواد أسرع من غيرها</p>\n    <div \nclass=\"hero-gauge\" aria-hidden=\"true\">\n      <span class=\"gauge-label\">بارد</span>\n      <div \nclass=\"gauge-track\"><div class=\"gauge-fill\"></div></div>\n      <span \nclass=\"gauge-label\">ساخن</span>\n    </div>\n    <div class=\"hero-meta\">\n      <span>&#9201; 45 \nدقيقة</span>\n      <span>&#128214; ص 12&ndash;14</span>\n      <span>&#127918; 19 نشاطًا</span>\n    \n</div>\n  </header>\n\n  <section class=\"slot hook-slot\"><div \ndata-block=\"hook\"></div></section>\n\n  <section class=\"objectives\">\n    <h2 \nclass=\"eyebrow\">بنهاية هذا الدرس ستكون قادرًا على</h2>\n    <ul class=\"obj-row\">\n      <li>تمييز \nالحرارة عن درجة الحرارة</li>\n      <li>حساب q باستخدام q = ς &times; m &times; &Delta;T</li>\n      \n<li>تفسير اختلاف سرعة تسخّن المواد</li>\n    </ul>\n  </section>\n\n  <section class=\"slot\"><div \ndata-block=\"boxes\"></div></section>\n\n  <section class=\"teach\">\n    <h2 \nclass=\"section-title\">ما هي الحرارة؟</h2>\n    <p>عندما يتلامس جسمان مختلفان في درجة الحرارة، تنتقل \nالطاقة من الأسخن إلى الأبرد، وهذه الطاقة المنتقلة هي ما نسميه الحرارة ونرمز لها بالحرف q. أما درجة \nالحرارة فهي مجرد مقياس لهذه الطاقة، وليست الحرارة نفسها.</p>\n  </section>\n  <section \nclass=\"slot\"><div data-block=\"flash\"></div></section>\n\n  <section class=\"teach\">\n    <h2 \nclass=\"section-title\">قياس التغيّر في درجة الحرارة</h2>\n    <p>لحساب الحرارة المكتسبة أو المفقودة، \nنحتاج أولًا معرفة مقدار تغيّر درجة الحرارة، ويُرمز له بـ &Delta;T.</p>\n  </section>\n  <section \nclass=\"slot\"><div data-block=\"dragT\"></div></section>\n\n  <section class=\"teach\">\n    <h2 \nclass=\"section-title\">معادلة الحرارة</h2>\n    <p>تتناسب الحرارة طرديًا مع &Delta;T، وثابت هذا التناسب \nلكل غرام من مادة معينة يسمى الحرارة النوعية (ς):</p>\n    <p \nclass=\"formula\">q&nbsp;=&nbsp;ς&nbsp;&times;&nbsp;m&nbsp;&times;&nbsp;&Delta;T</p>\n  </section>\n  \n<section class=\"slot\"><div data-block=\"fillC\"></div></section>\n\n  <section class=\"teach\">\n    \n<h2 class=\"section-title\">جدول الحرارة النوعية (عند 25°C)</h2>\n    <table class=\"data-table\">\n      \n<thead><tr><th>المادة</th><th>ς (J/g&middot;°C)</th></tr></thead>\n      <tbody>\n        <tr><td>الماء \n(سائل)</td><td>4.18</td></tr>\n        <tr><td>كحول الإثيل</td><td>2.44</td></tr>\n        \n<tr><td>الألمنيوم</td><td>0.90</td></tr>\n        <tr><td>الحديد</td><td>0.45</td></tr>\n        \n<tr><td>الفضة</td><td>0.24</td></tr>\n        <tr><td>الرصاص</td><td>0.13</td></tr>\n      </tbody>\n    \n</table>\n  </section>\n  <section class=\"slot\"><div data-block=\"match1\"></div></section>\n  \n<section class=\"slot\"><div data-block=\"cat1\"></div></section>\n\n  <section class=\"teach\">\n    \n<h2 class=\"section-title\">اتجاه انتقال الحرارة</h2>\n    <p>الحرارة تنتقل دائمًا باتجاه واحد فقط: من \nالجسم الأسخن إلى الجسم الأبرد، وليس العكس أبدًا.</p>\n  </section>\n  <section class=\"slot\"><div \ndata-block=\"diagram\"></div></section>\n\n  <section class=\"teach\"><h2 class=\"section-title\">جرّب \nالحساب بنفسك</h2></section>\n  <section class=\"slot\"><div data-block=\"est1\"></div></section>\n  \n<section class=\"slot\"><div data-block=\"type1\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"sort1\"></div></section>\n\n  <section class=\"teach\"><h2 class=\"section-title\">تحقّق \nسريع</h2></section>\n  <section class=\"slot\"><div data-block=\"tf1\"></div></section>\n  <section \nclass=\"slot\"><div data-block=\"tf2\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"quiz1\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"quiz2\"></div></section>\n\n  <section class=\"slot\"><div \ndata-block=\"mem1\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"balloon1\"></div></section>\n\n  <section class=\"teach\"><h2 \nclass=\"section-title\">المراجعة النهائية</h2></section>\n  <section class=\"slot\"><div \ndata-block=\"speed1\"></div></section>\n\n  <section class=\"teach closing-question\">\n    <h2 \nclass=\"section-title\">&#127754; والآن... لماذا يبقى البحر باردًا؟</h2>\n  </section>\n  <section \nclass=\"slot\"><div data-block=\"write1\"></div></section>\n\n  <footer class=\"closing\">\n    <div \nclass=\"closing-title\">أحسنت! أنهيت درس الحرارة</div>\n    <div class=\"closing-sub\">الدرس التالي: \nحرارة التفاعل (الانثالبي)</div>\n  </footer>\n</div>",
+        "css": "\n.lesson-custom-scope .heat-lesson{\n  --hot:#E8622C; --hot-deep:#C4451A;\n  \n--cold:#2C7DA0; --cold-deep:#1B5876;\n  --ink:#1F2933; --muted:#6B7280;\n  --paper:#FBF9F6; \n--card:#FFFFFF; --line:#E7E2D9;\n  max-width:44rem; margin:0 auto; padding:0 1rem 3rem;\n  \nfont-family:\"IBM Plex Sans Arabic\",\"IBM Plex Sans\",system-ui,sans-serif;\n  color:var(--ink); \nline-height:1.8; background:var(--paper);\n}\n.lesson-custom-scope .hero{\n  text-align:center; \npadding:2.4rem 1.25rem 2rem; border-radius:1.5rem;\n  margin:1rem 0 1.75rem; color:#fff;\n  \nbackground:linear-gradient(120deg,var(--cold-deep) 0%,var(--cold) 32%,var(--hot) 68%,var(--hot-deep) \n100%);\n}\n.lesson-custom-scope .hero-badge{\n  display:inline-block; font-size:.75rem; \nletter-spacing:.02em;\n  background:rgba(255,255,255,.22); padding:.3rem .8rem; border-radius:999px; \nmargin-bottom:.8rem;\n}\n.lesson-custom-scope .hero-title{ font-size:2.6rem; font-weight:700; margin:0 \n0 .4rem; }\n.lesson-custom-scope .hero-sub{ font-size:.95rem; opacity:.92; max-width:32rem; margin:0 \nauto 1.4rem; }\n.lesson-custom-scope .hero-gauge{ display:flex; align-items:center; gap:.6rem; \njustify-content:center; margin-bottom:1.2rem; }\n.lesson-custom-scope .gauge-track{ width:9rem; \nheight:.5rem; border-radius:999px; background:rgba(255,255,255,.28); overflow:hidden; \n}\n.lesson-custom-scope .gauge-fill{ width:100%; height:100%; \nbackground:linear-gradient(90deg,var(--cold),var(--hot)); }\n.lesson-custom-scope .gauge-label{ \nfont-size:.72rem; opacity:.9; }\n.lesson-custom-scope .hero-meta{ display:flex; gap:1.1rem; \njustify-content:center; font-size:.82rem; opacity:.95; flex-wrap:wrap; }\n\n.lesson-custom-scope \n.objectives{ background:var(--card); border:1px solid var(--line); border-radius:1.1rem; padding:1.1rem \n1.3rem; margin:1.5rem 0; }\n.lesson-custom-scope .eyebrow{ font-size:.78rem; text-transform:uppercase; \nletter-spacing:.06em; color:var(--muted); margin:0 0 .6rem; font-weight:600; }\n.lesson-custom-scope \n.obj-row{ list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:.45rem; \nfont-size:.94rem; }\n.lesson-custom-scope .obj-row li{ padding-inline-start:1.3rem; position:relative; \n}\n.lesson-custom-scope .obj-row li::before{ content:\"—\"; position:absolute; inset-inline-start:0; \ncolor:var(--hot); }\n\n.lesson-custom-scope .slot{ margin:1.4rem 0; }\n.lesson-custom-scope .teach{ \nmargin:2rem 0 1rem; }\n.lesson-custom-scope .section-title{ font-size:1.2rem; font-weight:700; margin:0 \n0 .6rem; color:var(--ink); }\n.lesson-custom-scope .teach p{ margin:0 0 .5rem; font-size:.96rem; \n}\n.lesson-custom-scope .formula{\n  text-align:center; font-size:1.4rem; font-weight:700; \nletter-spacing:.02em;\n  background:var(--card); border:1px dashed var(--hot); border-radius:.8rem; \npadding:.9rem; color:var(--hot-deep);\n}\n\n.lesson-custom-scope .data-table{ width:100%; \nborder-collapse:collapse; background:var(--card); border-radius:.8rem; overflow:hidden; \nfont-size:.9rem; }\n.lesson-custom-scope .data-table th{ background:var(--ink); color:#fff; \npadding:.6rem .8rem; text-align:start; }\n.lesson-custom-scope .data-table td{ padding:.55rem .8rem; \nborder-bottom:1px solid var(--line); }\n.lesson-custom-scope .data-table tr:last-child td{ \nborder-bottom:none; }\n.lesson-custom-scope .data-table tr:nth-child(even) td{ \nbackground:rgba(232,98,44,.045); }\n\n.lesson-custom-scope .closing-question{ text-align:center; \n}\n.lesson-custom-scope .closing{\n  text-align:center; margin-top:2.4rem; padding:1.8rem 1.2rem; \nborder-radius:1.2rem; color:#fff;\n  \nbackground:linear-gradient(120deg,var(--hot-deep),var(--cold-deep));\n}\n.lesson-custom-scope \n.closing-title{ font-size:1.15rem; font-weight:700; margin-bottom:.3rem; }\n.lesson-custom-scope \n.closing-sub{ font-size:.85rem; opacity:.9; }\n\n@media (max-width:640px){\n  .lesson-custom-scope \n.hero-title{ font-size:2rem; }\n  .lesson-custom-scope .hero-meta{ gap:.7rem; font-size:.76rem; }\n}\n"
+      }
+    },
+    "en": {
+      "blocks": [
+        {
+          "id": "hook",
+          "type": "custom.callout",
+          "props": {
+            "kind": "info",
+            "text": "Same sun, same afternoon — why does beach sand burn your feet while the ocean \nright next to it stays cool? The answer is hiding in this lesson. We'll come back to this question at \nthe end."
+          }
+        },
+        {
+          "id": "boxes",
+          "type": "custom.mysteryBoxes",
+          "props": {
+            "title": "Quick heat facts",
+            "boxes": [
+              {
+                "id": "b1",
+                "label": "One heartbeat",
+                "reveal": "Your body uses roughly 1 joule (J) of energy per heartbeat — the same unit \nwe use to measure heat!"
+              },
+              {
+                "id": "b2",
+                "label": "Melting ice",
+                "reveal": "While ice melts, it absorbs a lot of heat, but its temperature stays fixed \nat 0°C the whole time."
+              },
+              {
+                "id": "b3",
+                "label": "Desert nights",
+                "reveal": "Daytime can pass 45°C while nighttime drops near freezing — because sand \nloses its heat very quickly."
+              }
+            ]
+          }
+        },
+        {
+          "id": "flash",
+          "type": "custom.flashcards",
+          "props": {
+            "title": "Key terms",
+            "cards": [
+              {
+                "front": "Heat (q)",
+                "back": "The transfer of thermal energy between two objects at different \ntemperatures."
+              },
+              {
+                "front": "Temperature",
+                "back": "A measure of thermal energy in a body — not the same thing as heat itself."
+              },
+              {
+                "front": "ΔT",
+                "back": "Change in temperature = final temperature − initial temperature."
+              },
+              {
+                "front": "Heat capacity (C)",
+                "back": "The heat needed to raise the temperature of an entire sample of a substance \nby 1°C. Units: J/°C."
+              },
+              {
+                "front": "Specific heat (ς)",
+                "back": "The heat needed to raise the temperature of one gram of a substance by 1°C. \nUnits: J/g·°C."
+              }
+            ]
+          }
+        },
+        {
+          "id": "dragT",
+          "type": "custom.dragWords",
+          "props": {
+            "title": "Build the temperature-change formula",
+            "text": "ΔT = *Tf* − *Ti*",
+            "extraWords": [
+              "Tavg",
+              "2Ti"
+            ]
+          }
+        },
+        {
+          "id": "fillC",
+          "type": "custom.fillBlanks",
+          "props": {
+            "title": "Complete the definition",
+            "text": "*Specific heat* is defined as the amount of heat needed to raise the temperature \nof *one gram* of any substance by one degree Celsius, and its unit is *J/g·°C*.",
+            "caseSensitive": false
+          }
+        },
+        {
+          "id": "match1",
+          "type": "custom.matching",
+          "props": {
+            "title": "Match the substance to its specific heat",
+            "pairs": [
+              {
+                "left": "Water (liquid)",
+                "right": "4.18 J/g·°C"
+              },
+              {
+                "left": "Aluminum",
+                "right": "0.90 J/g·°C"
+              },
+              {
+                "left": "Iron",
+                "right": "0.45 J/g·°C"
+              },
+              {
+                "left": "Silver",
+                "right": "0.24 J/g·°C"
+              },
+              {
+                "left": "Lead",
+                "right": "0.13 J/g·°C"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cat1",
+          "type": "custom.categorize",
+          "props": {
+            "title": "Sort by specific heat",
+            "groups": [
+              {
+                "name": "Heats up & cools down fast (low specific heat)",
+                "items": [
+                  "Iron",
+                  "Silver",
+                  "Lead",
+                  "Sand"
+                ]
+              },
+              {
+                "name": "Resists temperature change (high specific heat)",
+                "items": [
+                  "Water",
+                  "Ethyl alcohol"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "diagram",
+          "type": "custom.hotspot",
+          "props": {
+            "title": "Direction of heat transfer",
+            "imageUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%0A%3Crect%20width%3D%22100%22%20height%3D%22100%22%20fill%3D%22%23FBF9F6%22/%3E%0A%3Ccircle%20cx%3D%2222%22%20cy%3D%2255%22%20r%3D%2217%22%20fill%3D%22%23E8622C%22/%3E%0A%3Ccircle%20cx%3D%2222%22%20cy%3D%2255%22%20r%3D%2217%22%20fill%3D%22none%22%20stroke%3D%22%23C4451A%22%20stroke-width%3D%221.5%22/%3E%0A%3Ccircle%20cx%3D%2278%22%20cy%3D%2255%22%20r%3D%2217%22%20fill%3D%22%232C7DA0%22/%3E%0A%3Ccircle%20cx%3D%2278%22%20cy%3D%2255%22%20r%3D%2217%22%20fill%3D%22none%22%20stroke%3D%22%231B5876%22%20stroke-width%3D%221.5%22/%3E%0A%3Cpath%20d%3D%22M42%2030%20L58%2030%22%20stroke%3D%22%231F2933%22%20stroke-width%3D%222.2%22%20fill%3D%22none%22%20marker-end%3D%22url%28%23arrowhead%29%22/%3E%0A%3Cdefs%3E%0A%20%20%3Cmarker%20id%3D%22arrowhead%22%20markerWidth%3D%229%22%20markerHeight%3D%229%22%20refX%3D%227%22%20refY%3D%224.5%22%20orient%3D%22auto%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M0%2C0%20L9%2C4.5%20L0%2C9%20Z%22%20fill%3D%22%231F2933%22/%3E%0A%20%20%3C/marker%3E%0A%3C/defs%3E%0A%3C/svg%3E",
+            "targets": [
+              {
+                "label": "The hotter object — heat flows FROM here",
+                "x": 22,
+                "y": 50,
+                "r": 14
+              },
+              {
+                "label": "The colder object — heat flows TO here",
+                "x": 78,
+                "y": 50,
+                "r": 14
+              },
+              {
+                "label": "Heat always flows: hot → cold",
+                "x": 50,
+                "y": 28,
+                "r": 12
+              }
+            ]
+          }
+        },
+        {
+          "id": "est1",
+          "type": "custom.estimate",
+          "props": {
+            "question": "A pot holds 500 g of water and its temperature rises by 20°C. Water's \nspecific heat is 4.18 J/g·°C. Estimate the heat absorbed (q) in kJ.",
+            "unit": "kJ",
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "answer": 41.8,
+            "tolerance": 5
+          }
+        },
+        {
+          "id": "type1",
+          "type": "custom.typeAnswer",
+          "props": {
+            "question": "A 250 g aluminum block is heated from 20°C to 70°C. Aluminum's specific heat \nis 0.90 J/g·°C. Calculate q in joules (J).",
+            "answers": [
+              "11250",
+              "11250 J",
+              "11250J"
+            ],
+            "hint": "Use q = ς × m × ΔT — find ΔT first.",
+            "caseSensitive": false
+          }
+        },
+        {
+          "id": "sort1",
+          "type": "custom.sortOrder",
+          "props": {
+            "title": "Order the solving steps",
+            "instruction": "Put the steps for solving any heat problem in the right order",
+            "items": [
+              "Find the temperature change: ΔT = Tf − Ti",
+              "Look up the substance's specific heat (ς)",
+              "Substitute into: q = ς × m × ΔT"
+            ]
+          }
+        },
+        {
+          "id": "tf1",
+          "type": "custom.trueFalse",
+          "props": {
+            "question": "Water has a higher specific heat than iron.",
+            "answer": true
+          }
+        },
+        {
+          "id": "tf2",
+          "type": "custom.trueFalse",
+          "props": {
+            "question": "A substance with low specific heat heats up very slowly.",
+            "answer": false
+          }
+        },
+        {
+          "id": "quiz1",
+          "type": "custom.quiz",
+          "props": {
+            "question": "Why does beach sand get so much hotter than seawater under the same \nsunlight?",
+            "options": [
+              "Sand is just darker in color",
+              "Sand's specific heat is much lower, so the same amount of heat raises its temperature \nmuch more",
+              "Water reflects all sunlight completely",
+              "There's no real temperature difference"
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "quiz2",
+          "type": "custom.quiz",
+          "props": {
+            "question": "What are the correct units for specific heat (ς)?",
+            "options": [
+              "J/°C",
+              "J/g·°C",
+              "g/J·°C",
+              "°C/J"
+            ],
+            "answerIndex": 1
+          }
+        },
+        {
+          "id": "mem1",
+          "type": "custom.memory",
+          "props": {
+            "title": "Match the term to its translation",
+            "pairs": [
+              {
+                "a": "Heat",
+                "b": "الحرارة"
+              },
+              {
+                "a": "Temperature",
+                "b": "درجة الحرارة"
+              },
+              {
+                "a": "Heat Capacity",
+                "b": "السعة الحرارية"
+              },
+              {
+                "a": "Specific Heat",
+                "b": "الحرارة النوعية"
+              }
+            ]
+          }
+        },
+        {
+          "id": "balloon1",
+          "type": "custom.balloonPop",
+          "props": {
+            "title": "Pop only the correct balloons",
+            "prompt": "Heat always flows from hotter to colder. Pick the true statements:",
+            "seconds": 25,
+            "correct": [
+              "Hot coffee cools next to room air",
+              "A hot metal block warms up cold water it's placed in",
+              "Your warm hand melts an ice cube"
+            ],
+            "wrong": [
+              "An ice cube heats up the air around it",
+              "A cup of cold water warms your hand",
+              "Heat spontaneously flows from cold to hot"
+            ]
+          }
+        },
+        {
+          "id": "speed1",
+          "type": "custom.speedQuiz",
+          "props": {
+            "title": "Speed review",
+            "seconds": 45,
+            "lives": 3,
+            "questions": [
+              {
+                "q": "The symbol for heat is:",
+                "options": [
+                  "T",
+                  "q",
+                  "H",
+                  "C"
+                ],
+                "answerIndex": 1
+              },
+              {
+                "q": "ΔT equals:",
+                "options": [
+                  "Ti − Tf",
+                  "Tf − Ti",
+                  "Tf + Ti",
+                  "Tf × Ti"
+                ],
+                "answerIndex": 1
+              },
+              {
+                "q": "The correct heat equation:",
+                "options": [
+                  "q = C + ΔT",
+                  "q = ς × m × ΔT",
+                  "q = m ÷ ΔT",
+                  "q = ς − m"
+                ],
+                "answerIndex": 1
+              },
+              {
+                "q": "Highest specific heat among these:",
+                "options": [
+                  "Iron",
+                  "Silver",
+                  "Water",
+                  "Lead"
+                ],
+                "answerIndex": 2
+              },
+              {
+                "q": "Unit of heat capacity (C):",
+                "options": [
+                  "J/g·°C",
+                  "J/°C",
+                  "g/°C",
+                  "°C"
+                ],
+                "answerIndex": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "write1",
+          "type": "custom.writing",
+          "props": {
+            "prompt": "Using what you learned about specific heat, explain in your own words: why \ndoes the ocean stay cool while beach sand burns your feet under the same sun?",
+            "hint": "Think about water's specific heat value compared to sand's, and what that number \nactually means.",
+            "sample": "Water has a very high specific heat (4.18 J/g·°C) compared to sand. That means \nit needs far more heat energy to raise its temperature by even one degree. Under the same sunlight, \nsand and water absorb roughly similar amounts of heat, but sand's temperature shoots up quickly while \nwater's temperature barely changes, so it stays relatively cool.",
+            "minLength": 40,
+            "maxLength": 600,
+            "rows": 5
+          }
+        }
+      ],
+      "layout": {
+        "html": "<div class=\"heat-lesson\" dir=\"ltr\">\n  <header class=\"hero\">\n    <div \nclass=\"hero-badge\">Chapter 1 &middot; Lesson 4</div>\n    <h1 class=\"hero-title\">Heat</h1>\n    <p \nclass=\"hero-sub\">How thermal energy moves, and why some materials heat up faster than others</p>\n    \n<div class=\"hero-gauge\" aria-hidden=\"true\">\n      <span class=\"gauge-label\">Cold</span>\n      \n<div class=\"gauge-track\"><div class=\"gauge-fill\"></div></div>\n      <span \nclass=\"gauge-label\">Hot</span>\n    </div>\n    <div class=\"hero-meta\">\n      <span>&#9201; 45 \nmin</span>\n      <span>&#128214; p. 12&ndash;14</span>\n      <span>&#127918; 19 activities</span>\n    \n</div>\n  </header>\n\n  <section class=\"slot hook-slot\"><div \ndata-block=\"hook\"></div></section>\n\n  <section class=\"objectives\">\n    <h2 class=\"eyebrow\">By \nthe end of this lesson you will be able to</h2>\n    <ul class=\"obj-row\">\n      <li>Tell heat and \ntemperature apart</li>\n      <li>Calculate q using q = ς &times; m &times; &Delta;T</li>\n      \n<li>Explain why materials heat up at different rates</li>\n    </ul>\n  </section>\n\n  <section \nclass=\"slot\"><div data-block=\"boxes\"></div></section>\n\n  <section class=\"teach\">\n    <h2 \nclass=\"section-title\">What is heat?</h2>\n    <p>When two objects at different temperatures touch, \nenergy moves from the hotter one to the colder one. That transferred energy is what we call heat, \nsymbol q. Temperature is just a measure of that energy &mdash; not the same thing as heat itself.</p>\n  \n</section>\n  <section class=\"slot\"><div data-block=\"flash\"></div></section>\n\n  <section \nclass=\"teach\">\n    <h2 class=\"section-title\">Measuring temperature change</h2>\n    <p>To \ncalculate heat gained or lost, we first need to know how much the temperature changed &mdash; that's \n&Delta;T.</p>\n  </section>\n  <section class=\"slot\"><div data-block=\"dragT\"></div></section>\n\n  \n<section class=\"teach\">\n    <h2 class=\"section-title\">The heat equation</h2>\n    <p>Heat is \ndirectly proportional to &Delta;T. The proportionality constant, per gram of a given substance, is \ncalled specific heat (ς):</p>\n    <p \nclass=\"formula\">q&nbsp;=&nbsp;ς&nbsp;&times;&nbsp;m&nbsp;&times;&nbsp;&Delta;T</p>\n  </section>\n  \n<section class=\"slot\"><div data-block=\"fillC\"></div></section>\n\n  <section class=\"teach\">\n    \n<h2 class=\"section-title\">Specific heat of common substances (at 25°C)</h2>\n    <table \nclass=\"data-table\">\n      <thead><tr><th>Substance</th><th>ς (J/g&middot;°C)</th></tr></thead>\n      \n<tbody>\n        <tr><td>Water (liquid)</td><td>4.18</td></tr>\n        <tr><td>Ethyl \nalcohol</td><td>2.44</td></tr>\n        <tr><td>Aluminum</td><td>0.90</td></tr>\n        \n<tr><td>Iron</td><td>0.45</td></tr>\n        <tr><td>Silver</td><td>0.24</td></tr>\n        \n<tr><td>Lead</td><td>0.13</td></tr>\n      </tbody>\n    </table>\n  </section>\n  <section \nclass=\"slot\"><div data-block=\"match1\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"cat1\"></div></section>\n\n  <section class=\"teach\">\n    <h2 \nclass=\"section-title\">Direction of heat transfer</h2>\n    <p>Heat always flows one way only: from \nthe hotter object to the colder one, never the reverse.</p>\n  </section>\n  <section \nclass=\"slot\"><div data-block=\"diagram\"></div></section>\n\n  <section class=\"teach\"><h2 \nclass=\"section-title\">Try the calculation yourself</h2></section>\n  <section class=\"slot\"><div \ndata-block=\"est1\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"type1\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"sort1\"></div></section>\n\n  <section class=\"teach\"><h2 class=\"section-title\">Quick \ncheck</h2></section>\n  <section class=\"slot\"><div data-block=\"tf1\"></div></section>\n  <section \nclass=\"slot\"><div data-block=\"tf2\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"quiz1\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"quiz2\"></div></section>\n\n  <section class=\"slot\"><div \ndata-block=\"mem1\"></div></section>\n  <section class=\"slot\"><div \ndata-block=\"balloon1\"></div></section>\n\n  <section class=\"teach\"><h2 \nclass=\"section-title\">Final review</h2></section>\n  <section class=\"slot\"><div \ndata-block=\"speed1\"></div></section>\n\n  <section class=\"teach closing-question\">\n    <h2 \nclass=\"section-title\">&#127754; So... why does the sea stay cool?</h2>\n  </section>\n  <section \nclass=\"slot\"><div data-block=\"write1\"></div></section>\n\n  <footer class=\"closing\">\n    <div \nclass=\"closing-title\">Well done! You finished the Heat lesson</div>\n    <div \nclass=\"closing-sub\">Next lesson: Enthalpy (Heat of Reaction)</div>\n  </footer>\n</div>",
+        "css": "\n.lesson-custom-scope .heat-lesson{\n  --hot:#E8622C; --hot-deep:#C4451A;\n  \n--cold:#2C7DA0; --cold-deep:#1B5876;\n  --ink:#1F2933; --muted:#6B7280;\n  --paper:#FBF9F6; \n--card:#FFFFFF; --line:#E7E2D9;\n  max-width:44rem; margin:0 auto; padding:0 1rem 3rem;\n  \nfont-family:\"IBM Plex Sans Arabic\",\"IBM Plex Sans\",system-ui,sans-serif;\n  color:var(--ink); \nline-height:1.8; background:var(--paper);\n}\n.lesson-custom-scope .hero{\n  text-align:center; \npadding:2.4rem 1.25rem 2rem; border-radius:1.5rem;\n  margin:1rem 0 1.75rem; color:#fff;\n  \nbackground:linear-gradient(120deg,var(--cold-deep) 0%,var(--cold) 32%,var(--hot) 68%,var(--hot-deep) \n100%);\n}\n.lesson-custom-scope .hero-badge{\n  display:inline-block; font-size:.75rem; \nletter-spacing:.02em;\n  background:rgba(255,255,255,.22); padding:.3rem .8rem; border-radius:999px; \nmargin-bottom:.8rem;\n}\n.lesson-custom-scope .hero-title{ font-size:2.6rem; font-weight:700; margin:0 \n0 .4rem; }\n.lesson-custom-scope .hero-sub{ font-size:.95rem; opacity:.92; max-width:32rem; margin:0 \nauto 1.4rem; }\n.lesson-custom-scope .hero-gauge{ display:flex; align-items:center; gap:.6rem; \njustify-content:center; margin-bottom:1.2rem; }\n.lesson-custom-scope .gauge-track{ width:9rem; \nheight:.5rem; border-radius:999px; background:rgba(255,255,255,.28); overflow:hidden; \n}\n.lesson-custom-scope .gauge-fill{ width:100%; height:100%; \nbackground:linear-gradient(90deg,var(--cold),var(--hot)); }\n.lesson-custom-scope .gauge-label{ \nfont-size:.72rem; opacity:.9; }\n.lesson-custom-scope .hero-meta{ display:flex; gap:1.1rem; \njustify-content:center; font-size:.82rem; opacity:.95; flex-wrap:wrap; }\n\n.lesson-custom-scope \n.objectives{ background:var(--card); border:1px solid var(--line); border-radius:1.1rem; padding:1.1rem \n1.3rem; margin:1.5rem 0; }\n.lesson-custom-scope .eyebrow{ font-size:.78rem; text-transform:uppercase; \nletter-spacing:.06em; color:var(--muted); margin:0 0 .6rem; font-weight:600; }\n.lesson-custom-scope \n.obj-row{ list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:.45rem; \nfont-size:.94rem; }\n.lesson-custom-scope .obj-row li{ padding-inline-start:1.3rem; position:relative; \n}\n.lesson-custom-scope .obj-row li::before{ content:\"—\"; position:absolute; inset-inline-start:0; \ncolor:var(--hot); }\n\n.lesson-custom-scope .slot{ margin:1.4rem 0; }\n.lesson-custom-scope .teach{ \nmargin:2rem 0 1rem; }\n.lesson-custom-scope .section-title{ font-size:1.2rem; font-weight:700; margin:0 \n0 .6rem; color:var(--ink); }\n.lesson-custom-scope .teach p{ margin:0 0 .5rem; font-size:.96rem; \n}\n.lesson-custom-scope .formula{\n  text-align:center; font-size:1.4rem; font-weight:700; \nletter-spacing:.02em;\n  background:var(--card); border:1px dashed var(--hot); border-radius:.8rem; \npadding:.9rem; color:var(--hot-deep);\n}\n\n.lesson-custom-scope .data-table{ width:100%; \nborder-collapse:collapse; background:var(--card); border-radius:.8rem; overflow:hidden; \nfont-size:.9rem; }\n.lesson-custom-scope .data-table th{ background:var(--ink); color:#fff; \npadding:.6rem .8rem; text-align:start; }\n.lesson-custom-scope .data-table td{ padding:.55rem .8rem; \nborder-bottom:1px solid var(--line); }\n.lesson-custom-scope .data-table tr:last-child td{ \nborder-bottom:none; }\n.lesson-custom-scope .data-table tr:nth-child(even) td{ \nbackground:rgba(232,98,44,.045); }\n\n.lesson-custom-scope .closing-question{ text-align:center; \n}\n.lesson-custom-scope .closing{\n  text-align:center; margin-top:2.4rem; padding:1.8rem 1.2rem; \nborder-radius:1.2rem; color:#fff;\n  \nbackground:linear-gradient(120deg,var(--hot-deep),var(--cold-deep));\n}\n.lesson-custom-scope \n.closing-title{ font-size:1.15rem; font-weight:700; margin-bottom:.3rem; }\n.lesson-custom-scope \n.closing-sub{ font-size:.85rem; opacity:.9; }\n\n@media (max-width:640px){\n  .lesson-custom-scope \n.hero-title{ font-size:2rem; }\n  .lesson-custom-scope .hero-meta{ gap:.7rem; font-size:.76rem; }\n}\n"
+      }
+    }
+  }
+}
