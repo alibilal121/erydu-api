@@ -78,11 +78,16 @@ This file is the **register** of work packages (WPs). It is edited only by the o
 | `WP-ES-A1-REP-06` | G2, G3, G4, G5 reviews | reviewers as in section 2 |
 | `WP-ES-A1-LOAD` / `-PUB` | owner loads (database backup first) and publishes | owner |
 
+**Phase 2 support packages:** `WP-ZH-ALL-STD-00` (fetch the official HSK syllabus from chinesetest.cn; record version, URL, licence; lead `lang-level-mapper`, reviewer `language-upgrade-lead`) and `WP-ALL-AUD-00` (audio provider comparison with 10 sample sentences per language and the licence text of each provider; lead `lang-audio-pronunciation`, decision by the owner).
+
 **Phase 3:** `WP-EN-A1-MAP` (map the 10 units / 90 lessons to the contract: titles, Arabic, vocab links) and `WP-ZH-H1-MAP` (HSK1: confirm the official list source, add Arabic and titles, keep 11 units).
 
 **Phase 4:** `WP-AR-A1-SYL`, `WP-TR-A1-SYL` and the chain in section 2.
 
-## 6. Owner decisions (answer before the phase that needs them)
+## 6. Owner decisions
+
+**Recorded on 2026-10-03 in `DECISIONS.md`** (best-practice choices for D1-D8, D11, D12; D9 and D10 stay with the owner). The table below is the original proposal, kept for reference; `DECISIONS.md` wins.
+
 
 | ID | Decision | Recommendation | Needed by |
 |---|---|---|---|
@@ -134,7 +139,7 @@ Do not: (the Never list in AGENT-PROTOCOL.md section 10)
 | Role | Agent | Activity seen on GitHub |
 |---|---|---|
 | Project manager (October 2026) | `school-lesson-author` | active |
-| Coordination after October | `language-upgrade-lead` | **no branch seen: check its setup** |
+| Coordination after October | `language-upgrade-lead` | set up on 2026-10-03; three daily tasks; diary on issue #66 |
 | Syllabus, level review (G3) | `lang-level-mapper` | active |
 | Vocabulary | `lang-vocab-curator` | **no branch seen: not set up yet** |
 | Guidebooks, grammar | `lang-grammar-notes` | active |
@@ -143,7 +148,7 @@ Do not: (the Never list in AGENT-PROTOCOL.md section 10)
 | Culture notes, stories | `lang-culture-stories` | active |
 | Audio | `lang-audio-pronunciation` | active (permission check only) |
 | Translation, Arabic support | `lang-translation-i18n`, `school-arabic-localizer` | active |
-| Language review (G2) | `lang-accuracy-reviewer` | **no branch seen: the most important reviewer; check its setup first** |
+| Language review (G2) | `lang-accuracy-reviewer` | works through issue comments, not branches; ran once on 2026-10-01 (issue #39); **check that its scheduled tasks keep running** |
 | New-language onboarding | `lang-onboarding` | active |
 | Platform check (G5) | `owner-web`, `owner-app` | **no branch seen; agents cannot play the apps, so G5 is a human walkthrough** |
 | Engineering | `owner-api` (API), `owner-admin`, `f02-language-learning`, `f05-practice`, `f04-review-srs`, `f13-hear-it`, `db-migrations`, `ci-builder`, or Claude/the super-agent | `owner-api` active |

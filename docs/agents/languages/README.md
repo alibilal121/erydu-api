@@ -1,10 +1,11 @@
 # Languages: start here
 
 **Current plan:** this folder. If another document disagrees, the files below win, in this order of authority: `STANDARDS-REGISTER.md` (which standard, checked), `ARCHITECTURE.md` (structure), `QUALITY.md` (rules), `AGENT-PROTOCOL.md` (how agents work together), `WORK-PACKAGES.md` (what to do and in what order), `lang/<CODE>.md` (one language).
-Status of all of it: **proposal awaiting owner approval** (decisions D1-D12 in `WORK-PACKAGES.md`).
+Status: **approved by delegation on 2026-10-03.** Decisions are recorded in `DECISIONS.md` (D9 audio budget and D10 named reviewers remain with the owner).
 
 ## Reading order for any agent
 
+0. `DECISIONS.md`: what the owner has decided (read first).
 1. `STANDARDS-REGISTER.md` and `standards.json`: the nine languages, their frameworks and exams, what was verified and what was corrected.
 2. `ARCHITECTURE.md`: levels, units, lessons, titles in English, Arabic and the target language, exercise mix, audio, data format, theme spine.
 3. `QUALITY.md`: teaching principles, 25 pass/fail rules, the five review gates.
