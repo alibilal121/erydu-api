@@ -46,3 +46,30 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## 2026-10-02 audit note (issue #101)
+
+### Freeze / scope
+- Freeze check: not frozen (no open issue labelled `freeze` found in erydu-api, daybook-admin, daybook-web, or daybook-app).
+- This run was read-only against the four repository default branches except for this feature note update on the agent branch.
+- No legal text, API route, translation source, client code, build, test, deploy, migration, or live system was changed or run.
+
+### Translation-key audit status
+The requested cross-repository key comparison could not be completed from the available GitHub connector surface in this run. The connector can fetch known file paths but did not expose repository directory listings, and code search returned no indexed matches for the expected locale entry points (`LocaleContext`, `LocaleProvider`, or `i18n`). The following file guesses were verified as absent on the default branches: `daybook-web/src/i18n/index.js`, `src/i18n/en.js`, `src/i18n/ar.js`; `daybook-admin/src/i18n/index.js`, `src/i18n/en.js`, `src/i18n/ar.js`; `daybook-app/lib/i18n/en.dart`, `lib/i18n/ar.dart`.
+
+| Repository | English keys | Arabic keys | Missing / untranslated | Examples | Status |
+|---|---:|---:|---:|---|---|
+| daybook-web | not measured | not measured | not measured | Locale file path not discoverable via connector | blocked |
+| daybook-admin | not measured | not measured | not measured | Locale file path not discoverable via connector | blocked |
+| daybook-app | not measured | not measured | not measured | Locale file path not discoverable via connector | blocked |
+| erydu-api | not measured | not measured | not measured | API locale directory not discoverable via connector | blocked |
+
+### RTL findings
+- The feature note still identifies RTL support as incomplete beyond Arabic (fa/ur/he/ku); this run did not change that code.
+- No new RTL defect was verified because the relevant client locale/provider files were not discoverable through the connector.
+
+### Next run
+1. Use a repository tree or local checkout to locate the real locale files in web, admin, app, and API.
+2. Compare English keys against every supported language and record counts plus concrete examples.
+3. If a fix is selected, keep it within the allowed scope or open an owner issue for the owning agent.
