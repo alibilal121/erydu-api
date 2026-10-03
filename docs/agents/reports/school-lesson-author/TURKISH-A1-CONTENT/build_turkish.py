@@ -223,9 +223,8 @@ def build():
                 if norm(p['word'])==norm(p['translation']) or norm(p['word']) in used or norm(p['translation']) in used: continue
                 pair_items.append(p); used.update([norm(p['word']),norm(p['translation'])])
                 if len(pair_items)==3: break
-            add('match','Match each Turkish item to its English meaning.','اربط كل عبارة تركية بمعناها الإنجليزي.', 'all-pairs',[label for p in pair_items for label in [p['word'],p['translation']]],pair_items,'vocabulary-matching')
+            add('match','Match each Turkish item to its English meaning.','اربط كل عبارة تركية بمعناها العربي.', 'all-pairs',[label for p in pair_items for label in [p['word'],p['translation']]],pair_items,'vocabulary-matching')
             ex[-1]['metadata']['ar']['options']=[label for p in pair_items for label in [p['word'],p['translation_ar']]]
-            ex[-1]['metadata']['ar']['options_status']='READER DOES NOT LOCALIZE MATCH OPTIONS — platform gap'
             p=known[-1]; truth=li%2==0
             meaning=p['translation'] if truth else known[0]['translation']
             arabic_meaning=p['translation_ar'] if truth else known[0]['translation_ar']
