@@ -48,3 +48,27 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F13`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Run review — 2026-10-03
+
+Verified on `main` against the current Hear it API implementation.
+
+### Findings
+
+- `routes/clipRoutes.js:38` — `GET /segments/:id` converts the path parameter with `Number()` but does not explicitly require a positive integer before calling `Clips.getSegment`. Malformed/negative IDs should be rejected at the route boundary rather than passed downstream.
+- `routes/adminClipRoutes.js:47-53` — subtitle import accepts any `mode` other than the exact string `append` as `replace`. This is safe as a default but should be made explicit if the API contract is intended to reject unknown modes.
+- `routes/adminClipRoutes.js:47-53` — `offset_ms` is passed through without numeric/range validation. The downstream service currently coerces invalid values with `Number(offset_ms) || 0`, so malformed offsets silently become zero instead of producing a 400 response.
+- `routes/adminClipRoutes.js:66-70` — admin search checks `q` for truthiness but does not trim it, unlike the public search route. Whitespace-only admin queries can therefore reach the service.
+- `services/clips/text.js:77-93` — word matching uses `Intl.Segmenter` and punctuation stripping; this was reviewed for apostrophes, hyphens, and continuous scripts. No additional confirmed defect was established from static inspection.
+- Coverage documentation is stale: the feature note says up to 200 LIKE scans, while the current clip service implementation was not changed in this run and the route/service behavior must be confirmed against the current `main` implementation before changing the note.
+
+### Not verified
+
+- Live database state / whether migration 013 is applied.
+- Production pipeline write path.
+- Declared usage rights for stored clips.
+- Real YouTube playback.
+- Runtime performance of coverage/search.
+- npm/Jest/build/Flutter checks (not run per unattended-agent constraints).
+
