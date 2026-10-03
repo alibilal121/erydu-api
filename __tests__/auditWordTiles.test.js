@@ -17,3 +17,5 @@ test('legacy spaced and Chinese character tile checks retain their contract',()=
  expect(validWordTiles({correct_answer:'I like tea'},['tea','I','like','like'])).toBe(false);
  expect(validWordTiles({correct_answer:'我 是 学生'},['学生','我','是'])).toBe(true);
 });
+
+test("null database metadata keeps legacy punctuation and spacing checks",()=>{expect(validWordTiles({correct_answer:"Hola, buenos días.",metadata:null},["buenos","días","Hola"])).toBe(true);expect(validWordTiles({correct_answer:"Hola, buenos días.",metadata:"null"},["buenos","días","Hola"])).toBe(true);});
