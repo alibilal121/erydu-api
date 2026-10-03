@@ -4,8 +4,9 @@ Queue: {"items":[{"id":"...", "text":"...", "locale":"es-ES", "voice":"...Aoede"
 Default is a dry run. --execute requires an already configured API key and an explicit character cap.
 """
 import argparse, base64, hashlib, json, os, pathlib, subprocess, time, urllib.error, urllib.request, wave
-LOCALES = {"ar-XA","cmn-CN","en-GB","es-ES","tr-TR","fr-FR","de-DE","ja-JP","ko-KR"}
+LOCALES = {"ar-XA","cmn-CN","en-GB","en-US","es-ES","tr-TR","fr-FR","de-DE","ja-JP","ko-KR"}
 BASE = "https://texttospeech.googleapis.com/v1/"
+BILLABLE_SYNTHESIS_ALLOWED = False  # Owner instruction, 2026-10-03: no further billing.
 def payload(item):
     locale = item["locale"]
     if locale not in LOCALES:
@@ -46,10 +47,15 @@ def run(args):
     source = json.loads(pathlib.Path(args.queue).read_text())
     planned = [payload(item) for item in source["items"]]
     unique = {fingerprint(p):p for p in planned}
+    references = {}
+    for item,request in zip(source["items"],planned):
+        references.setdefault(fingerprint(request),[]).append(item.get("id",item.get("exercise_id","unspecified")))
     total = sum(len(p["input"]["text"]) for p in unique.values())
-    print(json.dumps({"items":len(planned),"unique_recordings":len(unique),"characters":total,"mode":"execute" if args.execute else "dry_run","approximate_list_cost_usd":round(total*30/1000000,4),"free_tier_assumed":False}))
+    print(json.dumps({"items":len(planned),"unique_recordings":len(unique),"characters":total,"mode":"blocked_by_owner_policy" if args.execute else "dry_run","approximate_list_cost_usd":round(total*30/1000000,4),"free_tier_assumed":False}))
     if not args.execute:
         return
+    if not BILLABLE_SYNTHESIS_ALLOWED:
+        raise ValueError("Billable synthesis disabled by owner instruction: no further billing; no API requests made")
     if args.max_characters is None or total > args.max_characters:
         raise ValueError("An explicit sufficient --max-characters cap is required")
     key = os.environ.get("GOOGLE_TTS_API_KEY") or os.environ.get("GOOGLE_CLOUD_API_KEY")
@@ -82,7 +88,7 @@ def run(args):
         delivery_temp = mp3.with_suffix(".mp3.partial")
         subprocess.run([args.ffmpeg,"-v","error","-i",str(wav),"-codec:a","libmp3lame","-b:a","192k","-f","mp3","-y",str(delivery_temp)],check=True)
         delivery_temp.replace(mp3)
-        manifest["items"][digest] = {"request":p,**technical,"wav_sha256":hashlib.sha256(wav.read_bytes()).hexdigest(),"mp3_sha256":hashlib.sha256(mp3.read_bytes()).hexdigest(),"pronunciation":"not_verified","license_source":"https://cloud.google.com/terms/service-terms"}
+        manifest["items"][digest] = {"request":p,"source_ids":references[digest],**technical,"wav_sha256":hashlib.sha256(wav.read_bytes()).hexdigest(),"mp3_sha256":hashlib.sha256(mp3.read_bytes()).hexdigest(),"pronunciation":"not_verified","license_source":"https://cloud.google.com/terms/service-terms"}
         temporary = out / "manifest.partial"
         temporary.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n")
         temporary.replace(out / "manifest.json")

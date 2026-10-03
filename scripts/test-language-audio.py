@@ -4,6 +4,8 @@ spec = importlib.util.spec_from_file_location("audio",pathlib.Path(__file__).par
 audio = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(audio)
 class AudioSafetyTests(unittest.TestCase):
+    def test_existing_american_english_locale_is_preserved(self):
+        self.assertEqual(audio.payload({"locale":"en-US","text":"Hello"})["voice"]["languageCode"],"en-US")
     def test_unsupported_locale(self):
         with self.assertRaises(ValueError): audio.payload({"locale":"xx","text":"Hola"})
     def test_empty_transcript(self):
@@ -20,7 +22,7 @@ class AudioSafetyTests(unittest.TestCase):
         p = audio.payload({"locale":"es-ES","text":"Hola"})
         q = audio.payload({"locale":"es-ES","text":"Hola","rate":0.8})
         self.assertNotEqual(audio.fingerprint(p),audio.fingerprint(q))
-    def test_missing_credential_makes_no_api_call(self):
+    def test_owner_no_billing_blocks_api_even_with_credentials(self):
         with tempfile.TemporaryDirectory() as folder:
             path = pathlib.Path(folder) / "queue.json"
             path.write_text(json.dumps({"items":[{"locale":"es-ES","text":"Hola"}]}))
@@ -29,7 +31,7 @@ class AudioSafetyTests(unittest.TestCase):
                 output = folder
                 execute = True
                 max_characters = 100
-            with patch.dict(audio.os.environ,{},clear=True),patch.object(audio,"call_api") as call:
+            with patch.dict(audio.os.environ,{"GOOGLE_TTS_API_KEY":"test-not-a-real-key"},clear=True),patch.object(audio,"call_api") as call:
                 with self.assertRaises(ValueError): audio.run(Args())
                 call.assert_not_called()
     def test_corrupt_wav_rejected(self):

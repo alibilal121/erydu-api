@@ -62,3 +62,7 @@ Production requires normal and slower learner recordings, exact target-language 
 - Python compilation: passed.
 - API regression suites on this branch: 21 suites, 173 tests passed, using the server's Node 22 runtime.
 - Live Google API call, native listening review, full-course synthesis, learner playback, mobile playback and course deployment: NOT RUN / NOT VERIFIED.
+
+## Owner update and visible deployment
+The owner subsequently instructed: no further billing. Billable synthesis is now blocked before any API request, even with credentials. The previous Google account/billing setup request is withdrawn. No further credits were spent in this continuation.
+Live preview: https://realtime.erydu.com/media/language-audio-preview/ . See preview-deployment.md for the backup, ten public-file hash checks and the 247-exercise normal/slow production queue. Eleven Python safety tests passed, including the no-billing guard with a configured test credential.
