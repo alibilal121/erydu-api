@@ -39,7 +39,7 @@ const opts = (e) => {
 function validWordTiles(e, options) {
   let metadata = e.metadata;
   if (typeof metadata === 'string') { try { metadata = JSON.parse(metadata); } catch { metadata = null; } }
-  const tokens = metadata && metadata.word_order_tokens;
+  const tokens = metadata?.word_order_tokens;
   if (tokens !== undefined) {
     if (!Array.isArray(tokens) || tokens.length < 2 || !tokens.every(t => typeof t === 'string' && t.trim()) ||
         !options.every(t => typeof t === 'string' && t.trim())) return false;
