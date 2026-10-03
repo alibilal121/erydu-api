@@ -7,7 +7,7 @@ Owner request: continue the lysosome lesson's visual quality from **هيكل ا�
 | هيكل الخلية | 20 and the opening paragraph of 21 | 19 | 14 | `lesson-g12-bio-1-1-11` |
 | الجسيم الحركي | 21, section 7 and figure 1-14 | 16 | 12 | `lesson-g12-bio-1-1-12` |
 
-The 12th ID is a reference ID, not a claim about the live database. The importer resolves each actual target by its unique Arabic title in `unit-g12-bio-1-1`, then checks Grade 12 and Biology. It refuses ambiguous, missing, or archived targets. It does not create a lesson or modify the curriculum structure. Vacuoles and all later sections are excluded; the second lesson's footer simply names the next topic.
+The 12th ID is a reference ID, not a claim about the live database. The importer resolves each actual target by its unique Arabic title in `unit-g12-bio-1-1`, then checks Grade 12 and Biology. It uses the lesson row's `title_ar`, matching the server's lesson-path display, and falls back to the translations table when the direct title is empty. It refuses ambiguous, missing, or archived targets. It does not create a lesson or modify the curriculum structure. Vacuoles and all later sections are excluded; the second lesson's footer simply names the next topic.
 
 ## Deliverables
 
@@ -69,6 +69,6 @@ node "$bundle/import-lessons.cjs" --publish
 - Real renderer browser checks at 360, 390, 768 and 1280 px: no horizontal page overflow, empty blocks, or browser exceptions.
 - Native visual controls, quiz/explanation feedback, fill-in blanks, and typed-answer interactions exercised successfully. Visual screenshots inspected for hero, network, cilia, triplet cross-section and spindle views.
 - `npm test -- --runInBand`: 21 suites and 173 tests pass.
-- `node --test .../source/import-validation.test.cjs`: 5 tests pass, including rollback on failure of the second lesson.
+- `node --test .../source/import-validation.test.cjs`: 6 tests pass, including actual SQL preflight with direct lesson titles and an empty translations table, legacy-title fallback, and rollback on failure of the second lesson. The SQL regression test requires Node's optional `node:sqlite` module; older Node versions skip that one test.
 - Generator Python and importer JavaScript syntax checked; manifests and uploaded hashes verified.
 - Live server/database execution, all activity permutations, dedicated school-qa approval and teacher spot-check: not performed. This PR is ready for owner/content review; automated success does not substitute for teacher review.

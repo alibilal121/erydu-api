@@ -59,7 +59,7 @@ async function runImport({ db, entries, validate, flags, mode = 'check', backupR
   }
   const [locations] = await db.query(`
     SELECT l.id, l.unit_id, l.status, t.grade_id, t.subject_id,
-           tr.trans_value AS title_ar
+           COALESCE(NULLIF(TRIM(l.title_ar), ''), tr.trans_value) AS title_ar
     FROM school_lessons l
     JOIN school_units u ON u.id = l.unit_id
     JOIN school_terms t ON t.id = u.term_id

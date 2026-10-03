@@ -9,6 +9,8 @@ const validators = currentValidators(path.resolve(__dirname,'../../../../../../'
 const clone = x => JSON.parse(JSON.stringify(x));
 const sorted = x => Array.isArray(x) ? x.map(sorted) : x && typeof x === 'object'
   ? Object.fromEntries(Object.keys(x).sort().map(k => [k,sorted(x[k])])) : x;
+let DatabaseSync;
+try { ({DatabaseSync} = require('node:sqlite')); } catch {}
 
 function fixture(failSecond = false) {
   const rows = entries.map((e,i) => ({id:e.id,unit_id:e.unit_id,title_ar:e.title_ar,grade_id:'grade-12',subject_id:'sub-biology',status:'published',content_json:{version:1,blocks:[]},content_json_published:{version:1,blocks:[{id:'old'}]},exercise_block_count:0,has_custom_layout:0}));
@@ -48,6 +50,33 @@ test('read-only preflight validates the bundle without starting a transaction',a
   const f=fixture();await runImport({db:f.db,entries,...validators,mode:'check',log:()=>{}});
   assert.equal(f.state.begin,0);assert.equal(f.state.updates,0);
   assert.deepEqual(f.state.rows,f.original);
+});
+
+test('SQL preflight resolves direct Arabic titles when translations are empty', {skip:!DatabaseSync}, async()=>{
+  const sql = new DatabaseSync(':memory:');
+  try {
+    sql.exec(`CREATE TABLE school_lessons (id TEXT, unit_id TEXT, status TEXT, title_ar TEXT, rank_order INTEGER);
+      CREATE TABLE school_units (id TEXT, term_id TEXT);
+      CREATE TABLE school_terms (id TEXT, grade_id TEXT, subject_id TEXT);
+      CREATE TABLE translations (trans_key TEXT, lang_code TEXT, trans_value TEXT);`);
+    sql.prepare('INSERT INTO school_units VALUES (?, ?)').run('unit-g12-bio-1-1','term-biology');
+    sql.prepare('INSERT INTO school_terms VALUES (?, ?, ?)').run('term-biology','grade-12','sub-biology');
+    for(let i=0;i<entries.length;i++)sql.prepare('INSERT INTO school_lessons VALUES (?, ?, ?, ?, ?)')
+      .run(entries[i].id,entries[i].unit_id,'published',entries[i].title_ar,i);
+    const db={async query(query,args){return [sql.prepare(query).all(...args)];},
+      async getConnection(){throw new Error('Read-only check attempted a write');}};
+    const result=await runImport({db,entries,...validators,mode:'check',log:()=>{}});
+    assert.deepEqual(result.targets.map(t=>t.target_id),entries.map(e=>e.id));
+    // A populated direct lesson title is authoritative over an unrelated legacy translation.
+    sql.prepare('INSERT INTO translations VALUES (?, ?, ?)').run('school.lesson.'+entries[0].id+'.title','ar','الفجوات');
+    const direct=await runImport({db,entries,...validators,mode:'check',log:()=>{}});
+    assert.equal(direct.targets[0].target_id,entries[0].id);
+    // The legacy translations path remains available for an empty direct title.
+    sql.prepare('UPDATE school_lessons SET title_ar = ? WHERE id = ?').run('',entries[0].id);
+    sql.prepare('UPDATE translations SET trans_value = ?').run(entries[0].title_ar);
+    const fallback=await runImport({db,entries,...validators,mode:'check',log:()=>{}});
+    assert.equal(fallback.targets[0].target_id,entries[0].id);
+  } finally { sql.close(); }
 });
 
 test('publishing backs up both rows and updates both snapshots and cached flags',async()=>{
