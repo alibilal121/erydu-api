@@ -38,3 +38,11 @@ test('matching allows equal labels across columns but rejects ambiguous labels w
  expect(auditExercise(e).some(x=>x[1]==='R2')).toBe(false);
  expect(auditExercise({...e,options:['他','tā','她','tā']}).some(x=>x[1]==='R2')).toBe(true);
 });
+
+test('Arabic support hints are checked for target answer leakage',()=>{
+ const e={type:'fill-blank',correct_answer:'학생이에요.',options:['학생이에요.','민아예요.'],metadata:{ar:{hint:'استخدم 학생이에요 وليس 학생예요.'}}};
+ expect(auditExercise(e).some(x=>x[1]==='R6'&&x[2].includes('Arabic'))).toBe(true);
+ expect(auditExercise({...e,metadata:JSON.stringify(e.metadata)}).some(x=>x[1]==='R6')).toBe(true);
+ expect(auditExercise({...e,metadata:{ar:{hint:'راجع النهاية المهذبة بحسب آخر صوت في الاسم.'}}}).some(x=>x[1]==='R6')).toBe(false);
+ expect(auditExercise({...e,type:'speaking'}).some(x=>x[1]==='R6')).toBe(false);
+});
