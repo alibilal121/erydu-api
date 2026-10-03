@@ -29,4 +29,17 @@ function getLang(req) {
   return l === 'ar' ? 'ar' : 'en';
 }
 
-module.exports = { pickLang, localizeRow, localizeRows, getLang };
+// Learning titles have an independent target-language value; never localize it.
+function localizeLearningRow(row, fields, lang) {
+  const out = localizeRow(row, fields, lang);
+  if (!out) return out;
+  for (const field of ['name', 'title']) {
+    if (fields.includes(field)) out[`${field}_target`] = row[`${field}_target`] || null;
+  }
+  return out;
+}
+function localizeLearningRows(rows, fields, lang) {
+  return rows.map(row => localizeLearningRow(row, fields, lang));
+}
+
+module.exports = { pickLang, localizeRow, localizeRows, getLang, localizeLearningRow, localizeLearningRows };

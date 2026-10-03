@@ -10,7 +10,7 @@ const { getMaxHearts } = require('../utils/gameSettings');
 const auth = require('../middleware/auth');
 const LeagueService = require('../services/leagueService');
 const { requireCourseAccess, fromLessonParam, fromExerciseParam } = require('../services/entitlementService');
-const { localizeRows, localizeRow, getLang } = require('../helpers/i18nContent');
+const { localizeRows, localizeLearningRow, localizeLearningRows, getLang } = require('../helpers/i18nContent');
 // Social activity is optional — safe to skip if missing
 let socialRecord = null;
 try { socialRecord = require('./socialRoutes').recordActivity; } catch (_) {}
@@ -20,7 +20,7 @@ try { socialRecord = require('./socialRoutes').recordActivity; } catch (_) {}
 router.get('/courses', async (req, res) => {
   try {
     const [rows] = await db.query('SELECT * FROM courses ORDER BY language');
-    res.json(localizeRows(rows, ['name', 'description', 'language', 'level'], getLang(req)));
+    res.json(localizeLearningRows(rows, ['name', 'description', 'language', 'level'], getLang(req)));
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: err.message });
@@ -33,7 +33,7 @@ router.get('/courses/:id', async (req, res) => {
     if (rows.length === 0) {
       return res.status(404).json({ error: 'Course not found' });
     }
-    res.json(localizeRow(rows[0], ['name', 'description', 'language', 'level'], getLang(req)));
+    res.json(localizeLearningRow(rows[0], ['name', 'description', 'language', 'level'], getLang(req)));
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: err.message });
@@ -48,7 +48,7 @@ router.get('/courses/:courseId/units', async (req, res) => {
       'SELECT * FROM units WHERE course_id = ? ORDER BY order_number',
       [req.params.courseId]
     );
-    res.json(localizeRows(rows, ['title', 'description'], getLang(req)));
+    res.json(localizeLearningRows(rows, ['title', 'description'], getLang(req)));
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: err.message });
@@ -61,7 +61,7 @@ router.get('/units/:id', async (req, res) => {
     if (rows.length === 0) {
       return res.status(404).json({ error: 'Unit not found' });
     }
-    res.json(localizeRow(rows[0], ['title', 'description'], getLang(req)));
+    res.json(localizeLearningRow(rows[0], ['title', 'description'], getLang(req)));
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: err.message });
@@ -100,7 +100,7 @@ router.get('/units/:unitId/lessons', async (req, res) => {
       completed: completed.includes(l.id),
     }));
 
-    res.json(localizeRows(enriched, ['title', 'description'], getLang(req)));
+    res.json(localizeLearningRows(enriched, ['title', 'description'], getLang(req)));
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: err.message });
@@ -113,7 +113,7 @@ router.get('/lessons/:id', async (req, res) => {
     if (rows.length === 0) {
       return res.status(404).json({ error: 'Lesson not found' });
     }
-    res.json(localizeRow(rows[0], ['title', 'description'], getLang(req)));
+    res.json(localizeLearningRow(rows[0], ['title', 'description'], getLang(req)));
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: err.message });
