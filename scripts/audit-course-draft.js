@@ -77,7 +77,12 @@ function auditExercise(e) {
     else if (!o.map(norm).includes(norm(a))) out.push(['FAIL', 'R1', `answer "${a}" is not among the options`]);
   }
   if (t === 'true-false' && !['true', 'false', 'verdadero', 'falso'].includes(norm(a)) && !(o && o.map(norm).includes(norm(a)))) out.push(['FAIL', 'R1', `true-false answer "${a}" not true/false`]);
-  if (o && !['word-order','sentence-builder'].includes(t) && new Set(o.map(norm)).size !== o.length) out.push(['FAIL', 'R2', 'duplicate options']);
+  if (o && ['match','matching'].includes(t)) {
+    const left = o.filter((_,i) => i%2===0), right = o.filter((_,i) => i%2===1);
+    if (new Set(left.map(norm)).size !== left.length || new Set(right.map(norm)).size !== right.length)
+      out.push(['FAIL','R2','duplicate labels within a matching column']);
+  } else if (o && !['word-order','sentence-builder'].includes(t) && new Set(o.map(norm)).size !== o.length)
+    out.push(['FAIL', 'R2', 'duplicate options']);
   if (['word-order', 'sentence-builder'].includes(t) && o && !validWordTiles(e, o)) out.push(['FAIL', 'R3', 'tiles are not exactly the words of the answer']);
   if (['match', 'matching'].includes(t) && (!o || o.length % 2 || o.length < 4)) out.push(['FAIL', 'R4', 'match needs an even number of options (at least 2 pairs)']);
   if (t === 'listening' && !e.audio_url) out.push(['FAIL', 'R5', 'listening without audio_url']);
