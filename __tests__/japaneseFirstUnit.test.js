@@ -18,3 +18,10 @@ test('Japanese word-bank canonical segments reconstruct unspaced target text',()
  for(const e of ex){expect(e.metadata.word_order_tokens.length).toBeGreaterThan(1);expect(e.metadata.word_order_tokens.join('')).toBe(e.correct_answer);
   expect([...e.options].sort()).toEqual([...e.metadata.word_order_tokens].sort());}
 });
+
+test('Arabic hints do not reveal non-speaking phrase answers',()=>{
+ for(const e of d.units[0].lessons.flatMap(l=>l.exercises).filter(e=>!['speaking','match'].includes(e.type))){
+ const norm=s=>s.toLowerCase().normalize('NFC').replace(/[。.!?،؟]/g,' ').trim();
+ if(norm(e.correct_answer).length>=4)expect(norm(e.metadata.ar.hint)).not.toContain(norm(e.correct_answer));
+ }
+});
