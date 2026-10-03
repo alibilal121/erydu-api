@@ -1,0 +1,19 @@
+const {auditExercise,validWordTiles}=require('../scripts/audit-course-draft');
+const ja={type:'word-order',correct_answer:'わたしはゆいです。',options:['です。','ゆい','は','わたし'],metadata:{lang:'ja-JP',word_order_tokens:['わたし','は','ゆい','です。']}};
+test('explicit Japanese segmentation matches the complete target with shuffled tiles',()=>{
+ expect(validWordTiles(ja,ja.options)).toBe(true);
+ expect(auditExercise(ja).filter(x=>x[1]==='R3')).toEqual([]);
+ expect(validWordTiles({...ja,metadata:JSON.stringify(ja.metadata)},ja.options)).toBe(true);
+});
+test('missing, extra, duplicated and wrong tiles are rejected',()=>{
+ for(const options of [ja.options.slice(1),[...ja.options,'か'],['です。','ゆい','は','は'],['です。','はる','は','わたし']])expect(validWordTiles(ja,options)).toBe(false);
+ expect(validWordTiles({...ja,correct_answer:'わたしははるです。'},ja.options)).toBe(false);
+});
+test('malformed canonical tokens do not silently fall back',()=>{
+ for(const tokens of [[],['わたしはゆいです。'],['わたし',''],['わたし',3],'invalid'])expect(validWordTiles({...ja,metadata:{word_order_tokens:tokens}},ja.options)).toBe(false);
+});
+test('legacy spaced and Chinese character tile checks retain their contract',()=>{
+ expect(validWordTiles({correct_answer:'I like tea'},['tea','I','like'])).toBe(true);
+ expect(validWordTiles({correct_answer:'I like tea'},['tea','I','like','like'])).toBe(false);
+ expect(validWordTiles({correct_answer:'我 是 学生'},['学生','我','是'])).toBe(true);
+});
