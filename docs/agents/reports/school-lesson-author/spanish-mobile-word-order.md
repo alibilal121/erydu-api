@@ -48,3 +48,18 @@ audit and replay result in #193. Run server source tests before application.
 - Local full API suite attempted but stopped on sandbox EPERM while binding a
   test HTTP server. Server suite, live apply and Flutter interaction are pending.
 - Does not certify native accuracy, CEFR coverage, audio or mobile layout.
+
+## Live result — 2026-10-03T23:51Z
+
+Server branch suite: 23 suites, 192 tests passed. Applied code commit
+16cb8f9574ae4030f5608b107ede2c7bc8bff3a3. Exact backup directory:
+`/home/eryducom/backups/spanish-mobile-20261003T235116Z`.
+Before exercise audit: 504 rows, 0 failures / 48 R8 unsupported-type warnings.
+Applied exactly 48 rows. After: 0 failures / 0 warnings; replay zero.
+Hash comparison preserved IDs, lesson links, questions, answers, hints, metadata,
+media, difficulty, XP and order. No learner-table writes or API restart.
+The first isolated read-only DB check lacked the app working directory and
+returned ER_ACCESS_DENIED_ERROR; running from the app directory through its
+existing DB module succeeded without reading or copying credentials.
+Flutter device interaction and full-course/native certification remain
+not verified. The owner alone merges.
