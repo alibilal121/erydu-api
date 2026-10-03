@@ -1,5 +1,6 @@
 """Original Turkish beginner content draft. No network, database, or fake audio URLs."""
 import copy
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -233,6 +234,9 @@ def build():
             if li==3:
                 for p in [known[-3],known[-4]]:
                     add('multiple-choice','Choose the Turkish expression for: '+p['translation'],'اختر العبارة التركية التي تعني: '+p['translation_ar'],p['word'],choices(p,known),[p],'checkpoint-recognition')
+            for item in ex:
+                if item['type'] in ['multiple-choice','listening','fill-blank']:
+                    item['options']=sorted(item['options'],key=lambda option:hashlib.sha256((item['id']+'|'+option).encode('utf-8')).hexdigest())
             lesson['exercises']=ex
             for e in ex:
                 assert e['id'] not in source_ids
