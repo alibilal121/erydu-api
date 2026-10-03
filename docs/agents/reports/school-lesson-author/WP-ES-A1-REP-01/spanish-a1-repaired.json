@@ -1859,7 +1859,8 @@
             "a1",
             "spa-a1-u02"
           ],
-          "order_number": 201
+          "order_number": 201,
+          "translation_ar": "يكون"
         },
         {
           "id": "spa-a1-v0202",
@@ -1876,7 +1877,8 @@
             "a1",
             "spa-a1-u02"
           ],
-          "order_number": 202
+          "order_number": 202,
+          "translation_ar": "يملك؛ لديه"
         },
         {
           "id": "spa-a1-v0203",
@@ -1893,7 +1895,8 @@
             "a1",
             "spa-a1-u02"
           ],
-          "order_number": 203
+          "order_number": 203,
+          "translation_ar": "العمر"
         },
         {
           "id": "spa-a1-v0204",
@@ -1910,7 +1913,8 @@
             "a1",
             "spa-a1-u02"
           ],
-          "order_number": 204
+          "order_number": 204,
+          "translation_ar": "سنوات"
         },
         {
           "id": "spa-a1-v0205",
@@ -1927,7 +1931,8 @@
             "a1",
             "spa-a1-u02"
           ],
-          "order_number": 205
+          "order_number": 205,
+          "translation_ar": "رقم"
         },
         {
           "id": "spa-a1-v0206",
@@ -1944,7 +1949,8 @@
             "a1",
             "spa-a1-u02"
           ],
-          "order_number": 206
+          "order_number": 206,
+          "translation_ar": "هاتف"
         },
         {
           "id": "spa-a1-v0207",
@@ -1961,7 +1967,8 @@
             "a1",
             "spa-a1-u02"
           ],
-          "order_number": 207
+          "order_number": 207,
+          "translation_ar": "بريد إلكتروني؛ بريد"
         },
         {
           "id": "spa-a1-v0208",
@@ -1978,7 +1985,8 @@
             "a1",
             "spa-a1-u02"
           ],
-          "order_number": 208
+          "order_number": 208,
+          "translation_ar": "بلد"
         },
         {
           "id": "spa-a1-v0209",
@@ -1995,7 +2003,8 @@
             "a1",
             "spa-a1-u02"
           ],
-          "order_number": 209
+          "order_number": 209,
+          "translation_ar": "مدينة"
         },
         {
           "id": "spa-a1-v0210",
@@ -2012,7 +2021,8 @@
             "a1",
             "spa-a1-u02"
           ],
-          "order_number": 210
+          "order_number": 210,
+          "translation_ar": "الإسبانية؛ إسباني"
         },
         {
           "id": "spa-a1-v0211",
@@ -2029,7 +2039,8 @@
             "a1",
             "spa-a1-u02"
           ],
-          "order_number": 211
+          "order_number": 211,
+          "translation_ar": "الإنجليزية؛ إنجليزي"
         },
         {
           "id": "spa-a1-v0212",
@@ -2046,7 +2057,8 @@
             "a1",
             "spa-a1-u02"
           ],
-          "order_number": 212
+          "order_number": 212,
+          "translation_ar": "طالب"
         }
       ],
       "lessons": [
@@ -2079,7 +2091,12 @@
                   "spa-a1-v0201"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "I am twenty years old."
+                "can_do": "I am twenty years old.",
+                "ar": {
+                  "question": "ما معنى ⁨ser⁩؟",
+                  "hint": "العمر: ابحث عن المعنى المناسب، ولا تعتمد على تشابه شكل الكلمات.",
+                  "feedback": "الإجابة المطلوبة: ⁨يكون⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving your age: Identify the meaning, rather than a word with a similar spelling.",
@@ -2109,7 +2126,12 @@
                   "spa-a1-v0204"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "I am twenty years old."
+                "can_do": "I am twenty years old.",
+                "ar": {
+                  "question": "كيف تقول «يكون» بالإسبانية؟",
+                  "hint": "العمر: اختر التعبير الإسباني الذي يؤدي المعنى المطلوب.",
+                  "feedback": "الإجابة المطلوبة: ⁨ser⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving your age: Choose the Spanish expression that matches the requested meaning.",
@@ -2139,7 +2161,12 @@
                   "spa-a1-v0205"
                 ],
                 "skill": "controlled-production",
-                "can_do": "I am twenty years old."
+                "can_do": "I am twenty years old.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨___ veinte años.⁩ (عمري عشرون عاماً.)",
+                  "hint": "العمر: اقرأ الجملة المحيطة بالفراغ قبل الاختيار.",
+                  "feedback": "الإجابة المطلوبة: ⁨tengo⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving your age: Use the surrounding sentence to choose the missing expression.",
@@ -2165,7 +2192,12 @@
                   "spa-a1-v0204"
                 ],
                 "skill": "sentence-order",
-                "can_do": "I am twenty years old."
+                "can_do": "I am twenty years old.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «عمري عشرون عاماً.»",
+                  "hint": "العمر: رتّب مجموعات الكلمات مع مراعاة موضع الفعل وبقية الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Tengo veinte años.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving your age: Check the subject and verb position, then place the remaining groups.",
@@ -2195,7 +2227,12 @@
                   "spa-a1-v0207"
                 ],
                 "skill": "listening",
-                "can_do": "I am twenty years old."
+                "can_do": "I am twenty years old.",
+                "ar": {
+                  "question": "استمع واختر الجملة الإسبانية التي تسمعها.",
+                  "hint": "العمر: استمع إلى التسجيل كاملًا قبل مقارنة الخيارات.",
+                  "feedback": "الإجابة المطلوبة: ⁨Tengo veinte años.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving your age: Listen to the whole recording before comparing the choices.",
@@ -2217,7 +2254,12 @@
                   "spa-a1-v0204"
                 ],
                 "skill": "speaking",
-                "can_do": "I am twenty years old."
+                "can_do": "I am twenty years old.",
+                "ar": {
+                  "question": "قل بالإسبانية: «عمري عشرون عاماً.»",
+                  "hint": "العمر: انطق العبارة كاملة، وتوقف عند علامات الترقيم.",
+                  "feedback": "الإجابة المطلوبة: ⁨Tengo veinte años.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving your age: Say the whole phrase aloud with pauses at its punctuation.",
@@ -2242,7 +2284,12 @@
                   "spa-a1-v0202"
                 ],
                 "skill": "meaning-discrimination",
-                "can_do": "I am twenty years old."
+                "can_do": "I am twenty years old.",
+                "ar": {
+                  "question": "هل ⁨tener⁩ تعني «يملك؛ لديه»؟",
+                  "hint": "العمر: تحقق من مطابقة المعنى المقترح للتعبير الإسباني.",
+                  "feedback": "الترجمة المقترحة مطابقة لمعنى التعبير الإسباني."
+                }
               },
               "image_url": null,
               "hint": "When giving your age: Check whether the proposed translation matches the quoted expression.",
@@ -2273,7 +2320,12 @@
                   "spa-a1-v0203"
                 ],
                 "skill": "vocabulary-matching",
-                "can_do": "I am twenty years old."
+                "can_do": "I am twenty years old.",
+                "ar": {
+                  "question": "اربط كل كلمة إسبانية بمعناها.",
+                  "hint": "العمر: اربط كل تعبير بمعناه، واستخدم كل زوج مرة واحدة.",
+                  "feedback": "راجع معنى كل تعبير، ثم قارنه بشريكه في القائمة."
+                }
               },
               "image_url": null,
               "hint": "When giving your age: Match by meaning; each expression should have one partner.",
@@ -2299,7 +2351,12 @@
                   "spa-a1-v0204"
                 ],
                 "skill": "sentence-order",
-                "can_do": "I am twenty years old."
+                "can_do": "I am twenty years old.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «عمري عشرون عاماً.»",
+                  "hint": "العمر: استخدم جميع البطاقات مرة واحدة مع الحفاظ على معنى الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Tengo veinte años.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving your age: Use every tile once and preserve the sentence meaning.",
@@ -2329,7 +2386,12 @@
                   "spa-a1-v0204"
                 ],
                 "skill": "controlled-production",
-                "can_do": "I am twenty years old."
+                "can_do": "I am twenty years old.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Tengo ___ años.⁩ (عمري عشرون عاماً.)",
+                  "hint": "العمر: انتبه إلى الكلمات قبل الفراغ وبعده.",
+                  "feedback": "الإجابة المطلوبة: ⁨veinte⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving your age: Check the words on both sides of the gap before choosing.",
@@ -2368,7 +2430,12 @@
                   "spa-a1-v0204"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "My phone number is 555 123 456."
+                "can_do": "My phone number is 555 123 456.",
+                "ar": {
+                  "question": "ما معنى ⁨años⁩؟",
+                  "hint": "رقم الهاتف: ابحث عن المعنى المناسب، ولا تعتمد على تشابه شكل الكلمات.",
+                  "feedback": "الإجابة المطلوبة: ⁨سنوات⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing a telephone number: Identify the meaning, rather than a word with a similar spelling.",
@@ -2398,7 +2465,12 @@
                   "spa-a1-v0207"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "My phone number is 555 123 456."
+                "can_do": "My phone number is 555 123 456.",
+                "ar": {
+                  "question": "كيف تقول «سنوات» بالإسبانية؟",
+                  "hint": "رقم الهاتف: اختر التعبير الإسباني الذي يؤدي المعنى المطلوب.",
+                  "feedback": "الإجابة المطلوبة: ⁨años⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing a telephone number: Choose the Spanish expression that matches the requested meaning.",
@@ -2428,7 +2500,12 @@
                   "spa-a1-v0208"
                 ],
                 "skill": "controlled-production",
-                "can_do": "My phone number is 555 123 456."
+                "can_do": "My phone number is 555 123 456.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Mi ___ de teléfono es 555 123 456.⁩ (رقم هاتفي هو 555 123 456.)",
+                  "hint": "رقم الهاتف: اقرأ الجملة المحيطة بالفراغ قبل الاختيار.",
+                  "feedback": "الإجابة المطلوبة: ⁨número⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing a telephone number: Use the surrounding sentence to choose the missing expression.",
@@ -2460,7 +2537,12 @@
                   "spa-a1-v0206"
                 ],
                 "skill": "sentence-order",
-                "can_do": "My phone number is 555 123 456."
+                "can_do": "My phone number is 555 123 456.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «رقم هاتفي هو 555 123 456.»",
+                  "hint": "رقم الهاتف: رتّب مجموعات الكلمات مع مراعاة موضع الفعل وبقية الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Mi número de teléfono es 555 123 456.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing a telephone number: Check the subject and verb position, then place the remaining groups.",
@@ -2490,7 +2572,12 @@
                   "spa-a1-v0207"
                 ],
                 "skill": "listening",
-                "can_do": "My phone number is 555 123 456."
+                "can_do": "My phone number is 555 123 456.",
+                "ar": {
+                  "question": "استمع واختر الجملة الإسبانية التي تسمعها.",
+                  "hint": "رقم الهاتف: استمع إلى التسجيل كاملًا قبل مقارنة الخيارات.",
+                  "feedback": "الإجابة المطلوبة: ⁨Mi número de teléfono es 555 123 456.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing a telephone number: Listen to the whole recording before comparing the choices.",
@@ -2513,7 +2600,12 @@
                   "spa-a1-v0206"
                 ],
                 "skill": "speaking",
-                "can_do": "My phone number is 555 123 456."
+                "can_do": "My phone number is 555 123 456.",
+                "ar": {
+                  "question": "قل بالإسبانية: «رقم هاتفي هو 555 123 456.»",
+                  "hint": "رقم الهاتف: انطق العبارة كاملة، وتوقف عند علامات الترقيم.",
+                  "feedback": "الإجابة المطلوبة: ⁨Mi número de teléfono es 555 123 456.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing a telephone number: Say the whole phrase aloud with pauses at its punctuation.",
@@ -2538,7 +2630,12 @@
                   "spa-a1-v0205"
                 ],
                 "skill": "meaning-discrimination",
-                "can_do": "My phone number is 555 123 456."
+                "can_do": "My phone number is 555 123 456.",
+                "ar": {
+                  "question": "هل ⁨número⁩ تعني «يكون»؟",
+                  "hint": "رقم الهاتف: تحقق من مطابقة المعنى المقترح للتعبير الإسباني.",
+                  "feedback": "الترجمة المقترحة غير مطابقة لمعنى التعبير الإسباني."
+                }
               },
               "image_url": null,
               "hint": "When sharing a telephone number: Check whether the proposed translation matches the quoted expression.",
@@ -2569,7 +2666,12 @@
                   "spa-a1-v0206"
                 ],
                 "skill": "vocabulary-matching",
-                "can_do": "My phone number is 555 123 456."
+                "can_do": "My phone number is 555 123 456.",
+                "ar": {
+                  "question": "اربط كل كلمة إسبانية بمعناها.",
+                  "hint": "رقم الهاتف: اربط كل تعبير بمعناه، واستخدم كل زوج مرة واحدة.",
+                  "feedback": "راجع معنى كل تعبير، ثم قارنه بشريكه في القائمة."
+                }
               },
               "image_url": null,
               "hint": "When sharing a telephone number: Match by meaning; each expression should have one partner.",
@@ -2601,7 +2703,12 @@
                   "spa-a1-v0206"
                 ],
                 "skill": "sentence-order",
-                "can_do": "My phone number is 555 123 456."
+                "can_do": "My phone number is 555 123 456.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «رقم هاتفي هو 555 123 456.»",
+                  "hint": "رقم الهاتف: استخدم جميع البطاقات مرة واحدة مع الحفاظ على معنى الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Mi número de teléfono es 555 123 456.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing a telephone number: Use every tile once and preserve the sentence meaning.",
@@ -2631,7 +2738,12 @@
                   "spa-a1-v0210"
                 ],
                 "skill": "controlled-production",
-                "can_do": "My phone number is 555 123 456."
+                "can_do": "My phone number is 555 123 456.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Mi número de ___ es 555 123 456.⁩ (رقم هاتفي هو 555 123 456.)",
+                  "hint": "رقم الهاتف: انتبه إلى الكلمات قبل الفراغ وبعده.",
+                  "feedback": "الإجابة المطلوبة: ⁨teléfono⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing a telephone number: Check the words on both sides of the gap before choosing.",
@@ -2670,7 +2782,12 @@
                   "spa-a1-v0207"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "I am from Mexico and I live in Madrid."
+                "can_do": "I am from Mexico and I live in Madrid.",
+                "ar": {
+                  "question": "ما معنى ⁨correo⁩؟",
+                  "hint": "البلد والمدينة: ابحث عن المعنى المناسب، ولا تعتمد على تشابه شكل الكلمات.",
+                  "feedback": "الإجابة المطلوبة: ⁨بريد إلكتروني؛ بريد⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When identifying your country and city: Identify the meaning, rather than a word with a similar spelling.",
@@ -2700,7 +2817,12 @@
                   "spa-a1-v0210"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "I am from Mexico and I live in Madrid."
+                "can_do": "I am from Mexico and I live in Madrid.",
+                "ar": {
+                  "question": "كيف تقول «بريد إلكتروني؛ بريد» بالإسبانية؟",
+                  "hint": "البلد والمدينة: اختر التعبير الإسباني الذي يؤدي المعنى المطلوب.",
+                  "feedback": "الإجابة المطلوبة: ⁨correo⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When identifying your country and city: Choose the Spanish expression that matches the requested meaning.",
@@ -2729,7 +2851,12 @@
                   "spa-a1-v0211"
                 ],
                 "skill": "controlled-production",
-                "can_do": "I am from Mexico and I live in Madrid."
+                "can_do": "I am from Mexico and I live in Madrid.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨___ de México y vivo en Madrid.⁩ (أنا من المكسيك وأعيش في مدريد.)",
+                  "hint": "البلد والمدينة: اقرأ الجملة المحيطة بالفراغ قبل الاختيار.",
+                  "feedback": "الإجابة المطلوبة: ⁨soy⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When identifying your country and city: Use the surrounding sentence to choose the missing expression.",
@@ -2757,7 +2884,12 @@
                 "lang": "es-ES",
                 "vocab_ids": [],
                 "skill": "sentence-order",
-                "can_do": "I am from Mexico and I live in Madrid."
+                "can_do": "I am from Mexico and I live in Madrid.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «أنا من المكسيك وأعيش في مدريد.»",
+                  "hint": "البلد والمدينة: رتّب مجموعات الكلمات مع مراعاة موضع الفعل وبقية الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Soy de México y vivo en Madrid.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When identifying your country and city: Check the subject and verb position, then place the remaining groups.",
@@ -2787,7 +2919,12 @@
                   "spa-a1-v0207"
                 ],
                 "skill": "listening",
-                "can_do": "I am from Mexico and I live in Madrid."
+                "can_do": "I am from Mexico and I live in Madrid.",
+                "ar": {
+                  "question": "استمع واختر الجملة الإسبانية التي تسمعها.",
+                  "hint": "البلد والمدينة: استمع إلى التسجيل كاملًا قبل مقارنة الخيارات.",
+                  "feedback": "الإجابة المطلوبة: ⁨Soy de México y vivo en Madrid.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When identifying your country and city: Listen to the whole recording before comparing the choices.",
@@ -2807,7 +2944,12 @@
                 "lang": "es-ES",
                 "vocab_ids": [],
                 "skill": "speaking",
-                "can_do": "I am from Mexico and I live in Madrid."
+                "can_do": "I am from Mexico and I live in Madrid.",
+                "ar": {
+                  "question": "قل بالإسبانية: «أنا من المكسيك وأعيش في مدريد.»",
+                  "hint": "البلد والمدينة: انطق العبارة كاملة، وتوقف عند علامات الترقيم.",
+                  "feedback": "الإجابة المطلوبة: ⁨Soy de México y vivo en Madrid.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When identifying your country and city: Say the whole phrase aloud with pauses at its punctuation.",
@@ -2832,7 +2974,12 @@
                   "spa-a1-v0208"
                 ],
                 "skill": "meaning-discrimination",
-                "can_do": "I am from Mexico and I live in Madrid."
+                "can_do": "I am from Mexico and I live in Madrid.",
+                "ar": {
+                  "question": "هل ⁨país⁩ تعني «بلد»؟",
+                  "hint": "البلد والمدينة: تحقق من مطابقة المعنى المقترح للتعبير الإسباني.",
+                  "feedback": "الترجمة المقترحة مطابقة لمعنى التعبير الإسباني."
+                }
               },
               "image_url": null,
               "hint": "When identifying your country and city: Check whether the proposed translation matches the quoted expression.",
@@ -2863,7 +3010,12 @@
                   "spa-a1-v0209"
                 ],
                 "skill": "vocabulary-matching",
-                "can_do": "I am from Mexico and I live in Madrid."
+                "can_do": "I am from Mexico and I live in Madrid.",
+                "ar": {
+                  "question": "اربط كل كلمة إسبانية بمعناها.",
+                  "hint": "البلد والمدينة: اربط كل تعبير بمعناه، واستخدم كل زوج مرة واحدة.",
+                  "feedback": "راجع معنى كل تعبير، ثم قارنه بشريكه في القائمة."
+                }
               },
               "image_url": null,
               "hint": "When identifying your country and city: Match by meaning; each expression should have one partner.",
@@ -2891,7 +3043,12 @@
                 "lang": "es-ES",
                 "vocab_ids": [],
                 "skill": "sentence-order",
-                "can_do": "I am from Mexico and I live in Madrid."
+                "can_do": "I am from Mexico and I live in Madrid.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «أنا من المكسيك وأعيش في مدريد.»",
+                  "hint": "البلد والمدينة: استخدم جميع البطاقات مرة واحدة مع الحفاظ على معنى الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Soy de México y vivo en Madrid.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When identifying your country and city: Use every tile once and preserve the sentence meaning.",
@@ -2920,7 +3077,12 @@
                   "spa-a1-v0209"
                 ],
                 "skill": "controlled-production",
-                "can_do": "I am from Mexico and I live in Madrid."
+                "can_do": "I am from Mexico and I live in Madrid.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Soy de ___ y vivo en Madrid.⁩ (أنا من المكسيك وأعيش في مدريد.)",
+                  "hint": "البلد والمدينة: انتبه إلى الكلمات قبل الفراغ وبعده.",
+                  "feedback": "الإجابة المطلوبة: ⁨México⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When identifying your country and city: Check the words on both sides of the gap before choosing.",
@@ -2959,7 +3121,12 @@
                   "spa-a1-v0210"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "My email is ana@example.com."
+                "can_do": "My email is ana@example.com.",
+                "ar": {
+                  "question": "ما معنى ⁨español⁩؟",
+                  "hint": "البريد الإلكتروني: ابحث عن المعنى المناسب، ولا تعتمد على تشابه شكل الكلمات.",
+                  "feedback": "الإجابة المطلوبة: ⁨الإسبانية؛ إسباني⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing an email address: Identify the meaning, rather than a word with a similar spelling.",
@@ -2989,7 +3156,12 @@
                   "spa-a1-v0212"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "My email is ana@example.com."
+                "can_do": "My email is ana@example.com.",
+                "ar": {
+                  "question": "كيف تقول «الإسبانية؛ إسباني» بالإسبانية؟",
+                  "hint": "البريد الإلكتروني: اختر التعبير الإسباني الذي يؤدي المعنى المطلوب.",
+                  "feedback": "الإجابة المطلوبة: ⁨español⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing an email address: Choose the Spanish expression that matches the requested meaning.",
@@ -3019,7 +3191,12 @@
                   "spa-a1-v0212"
                 ],
                 "skill": "controlled-production",
-                "can_do": "My email is ana@example.com."
+                "can_do": "My email is ana@example.com.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Mi ___ es ana@example.com.⁩ (بريدي الإلكتروني هو ana@example.com.)",
+                  "hint": "البريد الإلكتروني: اقرأ الجملة المحيطة بالفراغ قبل الاختيار.",
+                  "feedback": "الإجابة المطلوبة: ⁨correo⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing an email address: Use the surrounding sentence to choose the missing expression.",
@@ -3046,7 +3223,12 @@
                   "spa-a1-v0207"
                 ],
                 "skill": "sentence-order",
-                "can_do": "My email is ana@example.com."
+                "can_do": "My email is ana@example.com.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «بريدي الإلكتروني هو ana@example.com.»",
+                  "hint": "البريد الإلكتروني: رتّب مجموعات الكلمات مع مراعاة موضع الفعل وبقية الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Mi correo es ana@example.com.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing an email address: Check the subject and verb position, then place the remaining groups.",
@@ -3076,7 +3258,12 @@
                   "spa-a1-v0207"
                 ],
                 "skill": "listening",
-                "can_do": "My email is ana@example.com."
+                "can_do": "My email is ana@example.com.",
+                "ar": {
+                  "question": "استمع واختر الجملة الإسبانية التي تسمعها.",
+                  "hint": "البريد الإلكتروني: استمع إلى التسجيل كاملًا قبل مقارنة الخيارات.",
+                  "feedback": "الإجابة المطلوبة: ⁨Mi correo es ana@example.com.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing an email address: Listen to the whole recording before comparing the choices.",
@@ -3098,7 +3285,12 @@
                   "spa-a1-v0207"
                 ],
                 "skill": "speaking",
-                "can_do": "My email is ana@example.com."
+                "can_do": "My email is ana@example.com.",
+                "ar": {
+                  "question": "قل بالإسبانية: «بريدي الإلكتروني هو ana@example.com.»",
+                  "hint": "البريد الإلكتروني: انطق العبارة كاملة، وتوقف عند علامات الترقيم.",
+                  "feedback": "الإجابة المطلوبة: ⁨Mi correo es ana@example.com.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing an email address: Say the whole phrase aloud with pauses at its punctuation.",
@@ -3123,7 +3315,12 @@
                   "spa-a1-v0211"
                 ],
                 "skill": "meaning-discrimination",
-                "can_do": "My email is ana@example.com."
+                "can_do": "My email is ana@example.com.",
+                "ar": {
+                  "question": "هل ⁨inglés⁩ تعني «يكون»؟",
+                  "hint": "البريد الإلكتروني: تحقق من مطابقة المعنى المقترح للتعبير الإسباني.",
+                  "feedback": "الترجمة المقترحة غير مطابقة لمعنى التعبير الإسباني."
+                }
               },
               "image_url": null,
               "hint": "When sharing an email address: Check whether the proposed translation matches the quoted expression.",
@@ -3154,7 +3351,12 @@
                   "spa-a1-v0212"
                 ],
                 "skill": "vocabulary-matching",
-                "can_do": "My email is ana@example.com."
+                "can_do": "My email is ana@example.com.",
+                "ar": {
+                  "question": "اربط كل كلمة إسبانية بمعناها.",
+                  "hint": "البريد الإلكتروني: اربط كل تعبير بمعناه، واستخدم كل زوج مرة واحدة.",
+                  "feedback": "راجع معنى كل تعبير، ثم قارنه بشريكه في القائمة."
+                }
               },
               "image_url": null,
               "hint": "When sharing an email address: Match by meaning; each expression should have one partner.",
@@ -3181,7 +3383,12 @@
                   "spa-a1-v0207"
                 ],
                 "skill": "sentence-order",
-                "can_do": "My email is ana@example.com."
+                "can_do": "My email is ana@example.com.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «بريدي الإلكتروني هو ana@example.com.»",
+                  "hint": "البريد الإلكتروني: استخدم جميع البطاقات مرة واحدة مع الحفاظ على معنى الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Mi correo es ana@example.com.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing an email address: Use every tile once and preserve the sentence meaning.",
@@ -3211,7 +3418,12 @@
                   "spa-a1-v0212"
                 ],
                 "skill": "controlled-production",
-                "can_do": "My email is ana@example.com."
+                "can_do": "My email is ana@example.com.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Mi correo es ___.⁩ (بريدي الإلكتروني هو ana@example.com.)",
+                  "hint": "البريد الإلكتروني: انتبه إلى الكلمات قبل الفراغ وبعده.",
+                  "feedback": "الإجابة المطلوبة: ⁨ana@example.com⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing an email address: Check the words on both sides of the gap before choosing.",
@@ -3241,7 +3453,12 @@
                   "spa-a1-v0207"
                 ],
                 "skill": "listening",
-                "can_do": "My email is ana@example.com."
+                "can_do": "My email is ana@example.com.",
+                "ar": {
+                  "question": "استمع مرة أخرى واختر الجملة الإسبانية التي تسمعها.",
+                  "hint": "البريد الإلكتروني: قارن التسجيل كاملًا بكل جملة معروضة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Mi correo es ana@example.com.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing an email address: Compare the entire recording with each complete sentence.",
@@ -3263,7 +3480,12 @@
                   "spa-a1-v0207"
                 ],
                 "skill": "speaking",
-                "can_do": "My email is ana@example.com."
+                "can_do": "My email is ana@example.com.",
+                "ar": {
+                  "question": "قل بالإسبانية: «بريدي الإلكتروني هو ana@example.com.»",
+                  "hint": "البريد الإلكتروني: اقرأ العبارة أولًا، ثم انطقها بإيقاع واضح.",
+                  "feedback": "الإجابة المطلوبة: ⁨Mi correo es ana@example.com.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When sharing an email address: Read once silently, then say the complete checkpoint phrase.",
@@ -3272,6 +3494,212 @@
               "order_number": 12
             }
           ]
+        }
+      ],
+      "guidebooks": [
+        {
+          "id": "spa-a1-u02-gb",
+          "unit_id": "spa-a1-u02",
+          "title": "Personal Information",
+          "title_ar": "المعلومات الشخصية",
+          "grammar_notes": [
+            {
+              "rule": "Express age with tener, not ser.",
+              "examples": [
+                {
+                  "target": "Tengo veinte años.",
+                  "en": "I am twenty years old.",
+                  "ar": "عمري عشرون عاماً."
+                },
+                {
+                  "target": "Mi número de teléfono es 555 123 456.",
+                  "en": "My phone number is 555 123 456.",
+                  "ar": "رقم هاتفي هو 555 123 456."
+                }
+              ],
+              "common_mistake": "Compare the verb form and required preposition; do not translate Arabic or English word order directly."
+            },
+            {
+              "rule": "Use ser de for origin and vivir en for where someone lives.",
+              "examples": [
+                {
+                  "target": "Soy de México y vivo en Madrid.",
+                  "en": "I am from Mexico and I live in Madrid.",
+                  "ar": "أنا من المكسيك وأعيش في مدريد."
+                },
+                {
+                  "target": "Mi correo es ana@example.com.",
+                  "en": "My email is ana@example.com.",
+                  "ar": "بريدي الإلكتروني هو ana@example.com."
+                }
+              ],
+              "common_mistake": "Compare the verb form and required preposition; do not translate Arabic or English word order directly."
+            }
+          ],
+          "grammar_notes_ar": [
+            {
+              "rule": "عبّر عن العمر بالفعل tener، وليس ser.",
+              "examples": [
+                {
+                  "target": "Tengo veinte años.",
+                  "translation": "عمري عشرون عاماً."
+                },
+                {
+                  "target": "Mi número de teléfono es 555 123 456.",
+                  "translation": "رقم هاتفي هو 555 123 456."
+                }
+              ],
+              "common_mistake": "انتبه إلى صيغة الفعل وحرف الجر، ولا تنقل ترتيب الكلمات من العربية أو الإنجليزية حرفيًا."
+            },
+            {
+              "rule": "استخدم ser de للأصل وvivir en لمكان الإقامة.",
+              "examples": [
+                {
+                  "target": "Soy de México y vivo en Madrid.",
+                  "translation": "أنا من المكسيك وأعيش في مدريد."
+                },
+                {
+                  "target": "Mi correo es ana@example.com.",
+                  "translation": "بريدي الإلكتروني هو ana@example.com."
+                }
+              ],
+              "common_mistake": "انتبه إلى صيغة الفعل وحرف الجر، ولا تنقل ترتيب الكلمات من العربية أو الإنجليزية حرفيًا."
+            }
+          ],
+          "key_phrases": [
+            {
+              "phrase": "Tengo veinte años.",
+              "translation": "I am twenty years old.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u02-01.mp3"
+            },
+            {
+              "phrase": "Mi número de teléfono es 555 123 456.",
+              "translation": "My phone number is 555 123 456.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u02-02.mp3"
+            },
+            {
+              "phrase": "Soy de México y vivo en Madrid.",
+              "translation": "I am from Mexico and I live in Madrid.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u02-03.mp3"
+            },
+            {
+              "phrase": "Mi correo es ana@example.com.",
+              "translation": "My email is ana@example.com.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u02-04.mp3"
+            },
+            {
+              "phrase": "ser",
+              "translation": "to be",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-01.mp3"
+            },
+            {
+              "phrase": "tener",
+              "translation": "to have",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-02.mp3"
+            },
+            {
+              "phrase": "edad",
+              "translation": "age",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-03.mp3"
+            },
+            {
+              "phrase": "años",
+              "translation": "years",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-04.mp3"
+            },
+            {
+              "phrase": "número",
+              "translation": "number",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-05.mp3"
+            },
+            {
+              "phrase": "teléfono",
+              "translation": "phone",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-06.mp3"
+            },
+            {
+              "phrase": "correo",
+              "translation": "email; mail",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-07.mp3"
+            },
+            {
+              "phrase": "país",
+              "translation": "country",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-08.mp3"
+            }
+          ],
+          "key_phrases_ar": [
+            {
+              "phrase": "Tengo veinte años.",
+              "translation": "عمري عشرون عاماً.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u02-01.mp3"
+            },
+            {
+              "phrase": "Mi número de teléfono es 555 123 456.",
+              "translation": "رقم هاتفي هو 555 123 456.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u02-02.mp3"
+            },
+            {
+              "phrase": "Soy de México y vivo en Madrid.",
+              "translation": "أنا من المكسيك وأعيش في مدريد.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u02-03.mp3"
+            },
+            {
+              "phrase": "Mi correo es ana@example.com.",
+              "translation": "بريدي الإلكتروني هو ana@example.com.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u02-04.mp3"
+            },
+            {
+              "phrase": "ser",
+              "translation": "يكون",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-01.mp3"
+            },
+            {
+              "phrase": "tener",
+              "translation": "يملك؛ لديه",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-02.mp3"
+            },
+            {
+              "phrase": "edad",
+              "translation": "العمر",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-03.mp3"
+            },
+            {
+              "phrase": "años",
+              "translation": "سنوات",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-04.mp3"
+            },
+            {
+              "phrase": "número",
+              "translation": "رقم",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-05.mp3"
+            },
+            {
+              "phrase": "teléfono",
+              "translation": "هاتف",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-06.mp3"
+            },
+            {
+              "phrase": "correo",
+              "translation": "بريد إلكتروني؛ بريد",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-07.mp3"
+            },
+            {
+              "phrase": "país",
+              "translation": "بلد",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u02-08.mp3"
+            }
+          ],
+          "tips": [
+            "Keep ñ and accent marks in Spanish. In Spain, familiar and formal address depend on the relationship and situation.",
+            "Contrast: Spanish states the present-tense verb explicitly in these examples; do not omit it as Arabic sometimes allows."
+          ],
+          "tips_ar": [
+            "حافظ على ñ وعلامات النبر في الإسبانية. في إسبانيا، تتحدد المخاطبة المألوفة أو الرسمية بحسب العلاقة والموقف.",
+            "مقارنة: تحتاج الأمثلة هنا إلى الفعل الإسباني، فلا تحذفه قياسًا على الجملة الاسمية العربية."
+          ],
+          "review_status": "needs native review",
+          "audio_status": "URLs inherited from unverified draft; licence/availability not verified"
         }
       ]
     },
