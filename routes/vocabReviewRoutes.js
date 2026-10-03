@@ -4,6 +4,7 @@ const express = require('express');
 const router = express.Router();
 const auth = require('../middleware/auth');
 const Review = require('../services/vocabReviewService');
+const { getLang } = require('../helpers/i18nContent');
 
 router.use(auth);
 
@@ -24,6 +25,7 @@ router.get('/due', async (req, res) => {
     const cards = await Review.getDue(req.user.userId, {
       courseId: req.query.courseId || null,
       limit: req.query.limit,
+      lang: getLang(req),
     });
     res.json({ cards, due: cards.length });
   } catch (e) {
