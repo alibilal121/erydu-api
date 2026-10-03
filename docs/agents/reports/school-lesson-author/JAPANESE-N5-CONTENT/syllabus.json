@@ -1,0 +1,2096 @@
+{
+  "kind": "syllabus-only",
+  "status": "DRAFT — requires G3 and fluent review",
+  "course": {
+    "id": "japanese-n5",
+    "language": "Japanese",
+    "level": "N5",
+    "locale": "ja-JP",
+    "is_published": 0
+  },
+  "source_plan": "docs/agents/languages/lang/JA.md",
+  "units": [
+    {
+      "id": "jpn-n5-u01",
+      "title": "Hello and Nice to Meet You",
+      "title_ar": "مرحبًا وتشرفنا",
+      "title_target": "はじめまして",
+      "order_number": 1,
+      "grammar_and_function": [
+        "greetings",
+        "AはBです",
+        "か questions",
+        "わたしは...です"
+      ],
+      "sound_or_script": "hiragana set 1 (あ-そ)",
+      "guidebook_id": "jpn-n5-u01-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "jpn-n5-u01-l01",
+          "title": "Greeting and leaving",
+          "title_ar": "التحية والوداع",
+          "title_target": "あいさつと別れ",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "greetings",
+            "AはBです"
+          ],
+          "sound_or_script": "hiragana set 1 (あ-そ)",
+          "can_do": "Complete the task “Greeting and leaving” using greetings; AはBです.",
+          "can_do_ar": "إنجاز مهمة «التحية والوداع» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [],
+          "retrieval_minimum": 0,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u01-l02",
+          "title": "Introducing yourself",
+          "title_ar": "التعريف بالنفس",
+          "title_target": "自己紹介",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "か questions",
+            "わたしは...です"
+          ],
+          "sound_or_script": "hiragana set 1 (あ-そ)",
+          "can_do": "Complete the task “Introducing yourself” using か questions; わたしは...です.",
+          "can_do_ar": "إنجاز مهمة «التعريف بالنفس» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u01-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u01-l03",
+          "title": "Polite conversation",
+          "title_ar": "محادثة مهذبة",
+          "title_target": "ていねいな会話",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "greetings",
+            "AはBです",
+            "か questions",
+            "わたしは...です"
+          ],
+          "sound_or_script": "hiragana set 1 (あ-そ)",
+          "can_do": "Complete the task “Polite conversation” using greetings; AはBです; か questions; わたしは...です.",
+          "can_do_ar": "إنجاز مهمة «محادثة مهذبة» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u01-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u01-l04",
+          "title": "Unit 1 checkpoint",
+          "title_ar": "مراجعة الوحدة 1",
+          "title_target": "まとめ 1",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "greetings",
+            "AはBです",
+            "か questions",
+            "わたしは...です"
+          ],
+          "sound_or_script": "hiragana set 1 (あ-そ)",
+          "can_do": "Complete the task “Unit 1 checkpoint” using greetings; AはBです; か questions; わたしは...です.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 1» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u01-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "jpn-n5-u02",
+      "title": "Personal Information",
+      "title_ar": "المعلومات الشخصية",
+      "title_target": "名前・年齢・国",
+      "order_number": 2,
+      "grammar_and_function": [
+        "numbers",
+        "～さい",
+        "～じん",
+        "の"
+      ],
+      "sound_or_script": "hiragana set 2 (た-ほ); katakana for country names",
+      "guidebook_id": "jpn-n5-u02-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "jpn-n5-u02-l01",
+          "title": "Names and countries",
+          "title_ar": "الأسماء والبلدان",
+          "title_target": "名前と国",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "numbers",
+            "～さい"
+          ],
+          "sound_or_script": "hiragana set 2 (た-ほ); katakana for country names",
+          "can_do": "Complete the task “Names and countries” using numbers; ～さい.",
+          "can_do_ar": "إنجاز مهمة «الأسماء والبلدان» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u01-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u02-l02",
+          "title": "Age and numbers",
+          "title_ar": "العمر والأعداد",
+          "title_target": "年齢と数字",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "～じん",
+            "の"
+          ],
+          "sound_or_script": "hiragana set 2 (た-ほ); katakana for country names",
+          "can_do": "Complete the task “Age and numbers” using ～じん; の.",
+          "can_do_ar": "إنجاز مهمة «العمر والأعداد» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u02-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u02-l03",
+          "title": "Contact details",
+          "title_ar": "معلومات التواصل",
+          "title_target": "連絡先",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "numbers",
+            "～さい",
+            "～じん",
+            "の"
+          ],
+          "sound_or_script": "hiragana set 2 (た-ほ); katakana for country names",
+          "can_do": "Complete the task “Contact details” using numbers; ～さい; ～じん; の.",
+          "can_do_ar": "إنجاز مهمة «معلومات التواصل» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u02-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u02-l04",
+          "title": "Unit 2 checkpoint",
+          "title_ar": "مراجعة الوحدة 2",
+          "title_target": "まとめ 2",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "numbers",
+            "～さい",
+            "～じん",
+            "の"
+          ],
+          "sound_or_script": "hiragana set 2 (た-ほ); katakana for country names",
+          "can_do": "Complete the task “Unit 2 checkpoint” using numbers; ～さい; ～じん; の.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 2» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u02-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "jpn-n5-u03",
+      "title": "Family and People",
+      "title_ar": "العائلة والأشخاص",
+      "title_target": "家族と友だち",
+      "order_number": 3,
+      "grammar_and_function": [
+        "の possession",
+        "family terms (own and others')",
+        "います / あります",
+        "～と"
+      ],
+      "sound_or_script": "hiragana set 3 (ま-ん); voiced marks",
+      "guidebook_id": "jpn-n5-u03-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "jpn-n5-u03-l01",
+          "title": "Family members",
+          "title_ar": "أفراد العائلة",
+          "title_target": "家族のことば",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "の possession",
+            "family terms (own and others')"
+          ],
+          "sound_or_script": "hiragana set 3 (ま-ん); voiced marks",
+          "can_do": "Complete the task “Family members” using の possession; family terms (own and others').",
+          "can_do_ar": "إنجاز مهمة «أفراد العائلة» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u02-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u03-l02",
+          "title": "Describing people",
+          "title_ar": "وصف الأشخاص",
+          "title_target": "人を紹介する",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "います / あります",
+            "～と"
+          ],
+          "sound_or_script": "hiragana set 3 (ま-ん); voiced marks",
+          "can_do": "Complete the task “Describing people” using います / あります; ～と.",
+          "can_do_ar": "إنجاز مهمة «وصف الأشخاص» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u03-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u03-l03",
+          "title": "Introducing your family",
+          "title_ar": "التعريف بعائلتك",
+          "title_target": "自分の家族を紹介する",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "の possession",
+            "family terms (own and others')",
+            "います / あります",
+            "～と"
+          ],
+          "sound_or_script": "hiragana set 3 (ま-ん); voiced marks",
+          "can_do": "Complete the task “Introducing your family” using の possession; family terms (own and others'); います / あります; ～と.",
+          "can_do_ar": "إنجاز مهمة «التعريف بعائلتك» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u03-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u03-l04",
+          "title": "Unit 3 checkpoint",
+          "title_ar": "مراجعة الوحدة 3",
+          "title_target": "まとめ 3",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "の possession",
+            "family terms (own and others')",
+            "います / あります",
+            "～と"
+          ],
+          "sound_or_script": "hiragana set 3 (ま-ん); voiced marks",
+          "can_do": "Complete the task “Unit 3 checkpoint” using の possession; family terms (own and others'); います / あります; ～と.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 3» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u03-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "jpn-n5-u04",
+      "title": "Daily Life",
+      "title_ar": "الحياة اليومية",
+      "title_target": "毎日の生活",
+      "order_number": 4,
+      "grammar_and_function": [
+        "ます form",
+        "time ～じ ～ふん",
+        "days",
+        "particles を, に, で",
+        "～から～まで"
+      ],
+      "sound_or_script": "first kanji (日 月 火 水 木 金 土)",
+      "guidebook_id": "jpn-n5-u04-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "jpn-n5-u04-l01",
+          "title": "Everyday actions",
+          "title_ar": "الأعمال اليومية",
+          "title_target": "毎日の行動",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "ます form",
+            "time ～じ ～ふん"
+          ],
+          "sound_or_script": "first kanji (日 月 火 水 木 金 土)",
+          "can_do": "Complete the task “Everyday actions” using ます form; time ～じ ～ふん.",
+          "can_do_ar": "إنجاز مهمة «الأعمال اليومية» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u03-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u04-l02",
+          "title": "Time and days",
+          "title_ar": "الوقت وأيام الأسبوع",
+          "title_target": "時間と曜日",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "days",
+            "particles を, に, で"
+          ],
+          "sound_or_script": "first kanji (日 月 火 水 木 金 土)",
+          "can_do": "Complete the task “Time and days” using days; particles を, に, で.",
+          "can_do_ar": "إنجاز مهمة «الوقت وأيام الأسبوع» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u04-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u04-l03",
+          "title": "Describing your routine",
+          "title_ar": "وصف يومك",
+          "title_target": "一日の生活を話す",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "～から～まで"
+          ],
+          "sound_or_script": "first kanji (日 月 火 水 木 金 土)",
+          "can_do": "Complete the task “Describing your routine” using ～から～まで.",
+          "can_do_ar": "إنجاز مهمة «وصف يومك» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u04-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u04-l04",
+          "title": "Unit 4 checkpoint",
+          "title_ar": "مراجعة الوحدة 4",
+          "title_target": "まとめ 4",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "ます form",
+            "time ～じ ～ふん",
+            "days",
+            "particles を, に, で",
+            "～から～まで"
+          ],
+          "sound_or_script": "first kanji (日 月 火 水 木 金 土)",
+          "can_do": "Complete the task “Unit 4 checkpoint” using ます form; time ～じ ～ふん; days; particles を, に, で; ～から～まで.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 4» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u04-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "jpn-n5-u05",
+      "title": "My Home",
+      "title_ar": "بيتي",
+      "title_target": "わたしの家",
+      "order_number": 5,
+      "grammar_and_function": [
+        "あります / います",
+        "に, が",
+        "うえ, した",
+        "これ, それ, あれ",
+        "ここ, そこ, あそこ"
+      ],
+      "sound_or_script": "kanji: 一 二 三",
+      "guidebook_id": "jpn-n5-u05-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "jpn-n5-u05-l01",
+          "title": "Rooms and objects",
+          "title_ar": "الغرف والأشياء",
+          "title_target": "部屋と物",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "あります / います",
+            "に, が"
+          ],
+          "sound_or_script": "kanji: 一 二 三",
+          "can_do": "Complete the task “Rooms and objects” using あります / います; に, が.",
+          "can_do_ar": "إنجاز مهمة «الغرف والأشياء» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u04-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u05-l02",
+          "title": "Location and position",
+          "title_ar": "المكان والموقع",
+          "title_target": "場所と位置",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "うえ, した",
+            "これ, それ, あれ"
+          ],
+          "sound_or_script": "kanji: 一 二 三",
+          "can_do": "Complete the task “Location and position” using うえ, した; これ, それ, あれ.",
+          "can_do_ar": "إنجاز مهمة «المكان والموقع» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u05-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u05-l03",
+          "title": "Describing your home",
+          "title_ar": "وصف بيتك",
+          "title_target": "家を紹介する",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "ここ, そこ, あそこ"
+          ],
+          "sound_or_script": "kanji: 一 二 三",
+          "can_do": "Complete the task “Describing your home” using ここ, そこ, あそこ.",
+          "can_do_ar": "إنجاز مهمة «وصف بيتك» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u05-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u05-l04",
+          "title": "Unit 5 checkpoint",
+          "title_ar": "مراجعة الوحدة 5",
+          "title_target": "まとめ 5",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "あります / います",
+            "に, が",
+            "うえ, した",
+            "これ, それ, あれ",
+            "ここ, そこ, あそこ"
+          ],
+          "sound_or_script": "kanji: 一 二 三",
+          "can_do": "Complete the task “Unit 5 checkpoint” using あります / います; に, が; うえ, した; これ, それ, あれ; ここ, そこ, あそこ.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 5» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u05-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "jpn-n5-u06",
+      "title": "Food and Café",
+      "title_ar": "الطعام والمقهى",
+      "title_target": "食べ物とカフェ",
+      "order_number": 6,
+      "grammar_and_function": [
+        "を",
+        "ください",
+        "～がほしい",
+        "すき / きらい",
+        "counters"
+      ],
+      "sound_or_script": "katakana for food words",
+      "guidebook_id": "jpn-n5-u06-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "jpn-n5-u06-l01",
+          "title": "Food and drinks",
+          "title_ar": "الطعام والمشروبات",
+          "title_target": "食べ物と飲み物",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "を",
+            "ください"
+          ],
+          "sound_or_script": "katakana for food words",
+          "can_do": "Complete the task “Food and drinks” using を; ください.",
+          "can_do_ar": "إنجاز مهمة «الطعام والمشروبات» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u05-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u06-l02",
+          "title": "Preferences and quantities",
+          "title_ar": "التفضيلات والكميات",
+          "title_target": "好きな物と数",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "～がほしい",
+            "すき / きらい"
+          ],
+          "sound_or_script": "katakana for food words",
+          "can_do": "Complete the task “Preferences and quantities” using ～がほしい; すき / きらい.",
+          "can_do_ar": "إنجاز مهمة «التفضيلات والكميات» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u06-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u06-l03",
+          "title": "Ordering at a café",
+          "title_ar": "الطلب في المقهى",
+          "title_target": "カフェで注文する",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "counters"
+          ],
+          "sound_or_script": "katakana for food words",
+          "can_do": "Complete the task “Ordering at a café” using counters.",
+          "can_do_ar": "إنجاز مهمة «الطلب في المقهى» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u06-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u06-l04",
+          "title": "Unit 6 checkpoint",
+          "title_ar": "مراجعة الوحدة 6",
+          "title_target": "まとめ 6",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "を",
+            "ください",
+            "～がほしい",
+            "すき / きらい",
+            "counters"
+          ],
+          "sound_or_script": "katakana for food words",
+          "can_do": "Complete the task “Unit 6 checkpoint” using を; ください; ～がほしい; すき / きらい; counters.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 6» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u06-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "jpn-n5-u07",
+      "title": "The City and Directions",
+      "title_ar": "المدينة والاتجاهات",
+      "title_target": "町と道あんない",
+      "order_number": 7,
+      "grammar_and_function": [
+        "どこ",
+        "へ",
+        "で",
+        "みぎ, ひだり",
+        "～てください (intro)"
+      ],
+      "sound_or_script": "kanji: 上 下 右 左",
+      "guidebook_id": "jpn-n5-u07-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "jpn-n5-u07-l01",
+          "title": "Places in town",
+          "title_ar": "أماكن المدينة",
+          "title_target": "町の場所",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "どこ",
+            "へ"
+          ],
+          "sound_or_script": "kanji: 上 下 右 左",
+          "can_do": "Complete the task “Places in town” using どこ; へ.",
+          "can_do_ar": "إنجاز مهمة «أماكن المدينة» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u06-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u07-l02",
+          "title": "Asking the way",
+          "title_ar": "السؤال عن الطريق",
+          "title_target": "道をたずねる",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "で",
+            "みぎ, ひだり"
+          ],
+          "sound_or_script": "kanji: 上 下 右 左",
+          "can_do": "Complete the task “Asking the way” using で; みぎ, ひだり.",
+          "can_do_ar": "إنجاز مهمة «السؤال عن الطريق» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u07-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u07-l03",
+          "title": "Following directions",
+          "title_ar": "اتباع الإرشادات",
+          "title_target": "道案内を聞く",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "～てください (intro)"
+          ],
+          "sound_or_script": "kanji: 上 下 右 左",
+          "can_do": "Complete the task “Following directions” using ～てください (intro).",
+          "can_do_ar": "إنجاز مهمة «اتباع الإرشادات» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u07-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u07-l04",
+          "title": "Unit 7 checkpoint",
+          "title_ar": "مراجعة الوحدة 7",
+          "title_target": "まとめ 7",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "どこ",
+            "へ",
+            "で",
+            "みぎ, ひだり",
+            "～てください (intro)"
+          ],
+          "sound_or_script": "kanji: 上 下 右 左",
+          "can_do": "Complete the task “Unit 7 checkpoint” using どこ; へ; で; みぎ, ひだり; ～てください (intro).",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 7» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u07-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "jpn-n5-u08",
+      "title": "Shopping and Clothes",
+      "title_ar": "التسوق والملابس",
+      "title_target": "買い物と服",
+      "order_number": 8,
+      "grammar_and_function": [
+        "いくら",
+        "i-adjectives and na-adjectives",
+        "この, その, あの",
+        "colours"
+      ],
+      "sound_or_script": "numbers in kanji",
+      "guidebook_id": "jpn-n5-u08-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "jpn-n5-u08-l01",
+          "title": "Clothes and colours",
+          "title_ar": "الملابس والألوان",
+          "title_target": "服と色",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "いくら",
+            "i-adjectives and na-adjectives"
+          ],
+          "sound_or_script": "numbers in kanji",
+          "can_do": "Complete the task “Clothes and colours” using いくら; i-adjectives and na-adjectives.",
+          "can_do_ar": "إنجاز مهمة «الملابس والألوان» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u07-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u08-l02",
+          "title": "Sizes and prices",
+          "title_ar": "المقاسات والأسعار",
+          "title_target": "サイズと値段",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "この, その, あの",
+            "colours"
+          ],
+          "sound_or_script": "numbers in kanji",
+          "can_do": "Complete the task “Sizes and prices” using この, その, あの; colours.",
+          "can_do_ar": "إنجاز مهمة «المقاسات والأسعار» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u08-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u08-l03",
+          "title": "Buying an item",
+          "title_ar": "شراء غرض",
+          "title_target": "買い物をする",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "いくら",
+            "i-adjectives and na-adjectives",
+            "この, その, あの",
+            "colours"
+          ],
+          "sound_or_script": "numbers in kanji",
+          "can_do": "Complete the task “Buying an item” using いくら; i-adjectives and na-adjectives; この, その, あの; colours.",
+          "can_do_ar": "إنجاز مهمة «شراء غرض» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u08-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u08-l04",
+          "title": "Unit 8 checkpoint",
+          "title_ar": "مراجعة الوحدة 8",
+          "title_target": "まとめ 8",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "いくら",
+            "i-adjectives and na-adjectives",
+            "この, その, あの",
+            "colours"
+          ],
+          "sound_or_script": "numbers in kanji",
+          "can_do": "Complete the task “Unit 8 checkpoint” using いくら; i-adjectives and na-adjectives; この, その, あの; colours.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 8» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u08-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "jpn-n5-u09",
+      "title": "Free Time and Plans",
+      "title_ar": "وقت الفراغ والخطط",
+      "title_target": "休みの日と予定",
+      "order_number": 9,
+      "grammar_and_function": [
+        "～ませんか",
+        "～ましょう",
+        "～たい",
+        "～に行きます"
+      ],
+      "sound_or_script": "kanji: 休 行",
+      "guidebook_id": "jpn-n5-u09-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "jpn-n5-u09-l01",
+          "title": "Hobbies and abilities",
+          "title_ar": "الهوايات والقدرات",
+          "title_target": "趣味とできること",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "～ませんか",
+            "～ましょう"
+          ],
+          "sound_or_script": "kanji: 休 行",
+          "can_do": "Complete the task “Hobbies and abilities” using ～ませんか; ～ましょう.",
+          "can_do_ar": "إنجاز مهمة «الهوايات والقدرات» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u08-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u09-l02",
+          "title": "Making plans",
+          "title_ar": "وضع الخطط",
+          "title_target": "予定を立てる",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "～たい",
+            "～に行きます"
+          ],
+          "sound_or_script": "kanji: 休 行",
+          "can_do": "Complete the task “Making plans” using ～たい; ～に行きます.",
+          "can_do_ar": "إنجاز مهمة «وضع الخطط» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u09-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u09-l03",
+          "title": "Inviting someone",
+          "title_ar": "دعوة شخص",
+          "title_target": "人をさそう",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "～ませんか",
+            "～ましょう",
+            "～たい",
+            "～に行きます"
+          ],
+          "sound_or_script": "kanji: 休 行",
+          "can_do": "Complete the task “Inviting someone” using ～ませんか; ～ましょう; ～たい; ～に行きます.",
+          "can_do_ar": "إنجاز مهمة «دعوة شخص» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u09-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u09-l04",
+          "title": "Unit 9 checkpoint",
+          "title_ar": "مراجعة الوحدة 9",
+          "title_target": "まとめ 9",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "～ませんか",
+            "～ましょう",
+            "～たい",
+            "～に行きます"
+          ],
+          "sound_or_script": "kanji: 休 行",
+          "can_do": "Complete the task “Unit 9 checkpoint” using ～ませんか; ～ましょう; ～たい; ～に行きます.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 9» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u09-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "jpn-n5-u10",
+      "title": "Health and Needs",
+      "title_ar": "الصحة والاحتياجات",
+      "title_target": "体と必要なもの",
+      "order_number": 10,
+      "grammar_and_function": [
+        "いたい",
+        "～てください",
+        "～がひつよう"
+      ],
+      "sound_or_script": "kanji: 体",
+      "guidebook_id": "jpn-n5-u10-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "jpn-n5-u10-l01",
+          "title": "Body and symptoms",
+          "title_ar": "الجسم والأعراض",
+          "title_target": "体と症状",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "いたい",
+            "～てください"
+          ],
+          "sound_or_script": "kanji: 体",
+          "can_do": "Complete the task “Body and symptoms” using いたい; ～てください.",
+          "can_do_ar": "إنجاز مهمة «الجسم والأعراض» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u09-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u10-l02",
+          "title": "Needs and advice",
+          "title_ar": "الاحتياجات والنصائح",
+          "title_target": "必要な物と助言",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "～がひつよう"
+          ],
+          "sound_or_script": "kanji: 体",
+          "can_do": "Complete the task “Needs and advice” using ～がひつよう.",
+          "can_do_ar": "إنجاز مهمة «الاحتياجات والنصائح» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u10-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u10-l03",
+          "title": "Asking for help",
+          "title_ar": "طلب المساعدة",
+          "title_target": "助けを求める",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "いたい",
+            "～てください",
+            "～がひつよう"
+          ],
+          "sound_or_script": "kanji: 体",
+          "can_do": "Complete the task “Asking for help” using いたい; ～てください; ～がひつよう.",
+          "can_do_ar": "إنجاز مهمة «طلب المساعدة» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u10-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u10-l04",
+          "title": "Unit 10 checkpoint",
+          "title_ar": "مراجعة الوحدة 10",
+          "title_target": "まとめ 10",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "いたい",
+            "～てください",
+            "～がひつよう"
+          ],
+          "sound_or_script": "kanji: 体",
+          "can_do": "Complete the task “Unit 10 checkpoint” using いたい; ～てください; ～がひつよう.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 10» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u10-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "jpn-n5-u11",
+      "title": "Travel and Real Situations",
+      "title_ar": "السفر والمواقف الحقيقية",
+      "title_target": "旅行といろいろな場面",
+      "order_number": 11,
+      "grammar_and_function": [
+        "past ～ました / ～でした",
+        "tickets, hotel"
+      ],
+      "sound_or_script": "kanji review",
+      "guidebook_id": "jpn-n5-u11-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "jpn-n5-u11-l01",
+          "title": "Tickets and accommodation",
+          "title_ar": "التذاكر والإقامة",
+          "title_target": "切符と宿泊",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "past ～ました / ～でした",
+            "tickets, hotel"
+          ],
+          "sound_or_script": "kanji review",
+          "can_do": "Complete the task “Tickets and accommodation” using past ～ました / ～でした; tickets, hotel.",
+          "can_do_ar": "إنجاز مهمة «التذاكر والإقامة» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u10-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u11-l02",
+          "title": "A completed journey",
+          "title_ar": "رحلة انتهت",
+          "title_target": "旅行の思い出",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "past ～ました / ～でした",
+            "tickets, hotel"
+          ],
+          "sound_or_script": "kanji review",
+          "can_do": "Complete the task “A completed journey” using past ～ました / ～でした; tickets, hotel.",
+          "can_do_ar": "إنجاز مهمة «رحلة انتهت» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u11-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u11-l03",
+          "title": "Solving a travel problem",
+          "title_ar": "حل مشكلة في السفر",
+          "title_target": "旅行中の問題に対応する",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "past ～ました / ～でした",
+            "tickets, hotel"
+          ],
+          "sound_or_script": "kanji review",
+          "can_do": "Complete the task “Solving a travel problem” using past ～ました / ～でした; tickets, hotel.",
+          "can_do_ar": "إنجاز مهمة «حل مشكلة في السفر» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u11-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u11-l04",
+          "title": "Unit 11 checkpoint",
+          "title_ar": "مراجعة الوحدة 11",
+          "title_target": "まとめ 11",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "past ～ました / ～でした",
+            "tickets, hotel"
+          ],
+          "sound_or_script": "kanji review",
+          "can_do": "Complete the task “Unit 11 checkpoint” using past ～ました / ～でした; tickets, hotel.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 11» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u11-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "jpn-n5-u12",
+      "title": "N5 Review and Real-Life Tasks",
+      "title_ar": "مراجعة N5 والمهام الحياتية",
+      "title_target": "N5 ふくしゅうと実践",
+      "order_number": 12,
+      "grammar_and_function": [
+        "integration"
+      ],
+      "sound_or_script": "review",
+      "guidebook_id": "jpn-n5-u12-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "jpn-n5-u12-l01",
+          "title": "Meet a new person",
+          "title_ar": "التعرف على شخص جديد",
+          "title_target": "初めての人と会う",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "integration"
+          ],
+          "sound_or_script": "review",
+          "can_do": "Complete the task “Meet a new person” using integration.",
+          "can_do_ar": "إنجاز مهمة «التعرف على شخص جديد» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u11-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u12-l02",
+          "title": "Plan an everyday outing",
+          "title_ar": "التخطيط لخروج يومي",
+          "title_target": "出かける計画を立てる",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "integration"
+          ],
+          "sound_or_script": "review",
+          "can_do": "Complete the task “Plan an everyday outing” using integration.",
+          "can_do_ar": "إنجاز مهمة «التخطيط لخروج يومي» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u12-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u12-l03",
+          "title": "Handle an unexpected need",
+          "title_ar": "التعامل مع حاجة غير متوقعة",
+          "title_target": "困ったときに相談する",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "integration"
+          ],
+          "sound_or_script": "review",
+          "can_do": "Complete the task “Handle an unexpected need” using integration.",
+          "can_do_ar": "إنجاز مهمة «التعامل مع حاجة غير متوقعة» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u12-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "jpn-n5-u12-l04",
+          "title": "Unit 12 checkpoint",
+          "title_ar": "مراجعة الوحدة 12",
+          "title_target": "まとめ 12",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "integration"
+          ],
+          "sound_or_script": "review",
+          "can_do": "Complete the task “Unit 12 checkpoint” using integration.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 12» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u12-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    }
+  ],
+  "publication_blockers": [
+    "Vocabulary and exercises not authored",
+    "Guidebooks not authored",
+    "Licensed audio provider/budget not chosen",
+    "G2/G3/G4/G5 not passed",
+    "Named fluent reviewer not assigned",
+    "ENG-13 platform readiness not verified",
+    "Kana-first learner text and furigana rendering need authoring/verification; syllabus headings may use teacher-facing kanji"
+  ]
+}
