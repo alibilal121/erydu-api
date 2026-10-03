@@ -48,6 +48,24 @@ function validWordTiles(e, options) {
     return JSON.stringify(multiset(options)) === JSON.stringify(multiset(tokens)) &&
       compact(tokens.join('')) === compact(e.correct_answer);
   }
+  // Chinese has no word spaces. Validate a complete arrangement of the supplied tiles,
+  // rather than pretending every sentence is a single word.
+  if (/\p{Script=Han}/u.test(String(e.correct_answer)) && !/\s/.test(String(e.correct_answer))) {
+    if (options.length > 20 || !options.every(t => typeof t === 'string' && t.trim())) return false;
+    const compact = value => norm(value).replace(/\s+/g, '');
+    const target = compact(e.correct_answer), tiles = options.map(compact);
+    if (tiles.some(t => !t) || tiles.reduce((n,t) => n+t.length,0) !== target.length) return false;
+    const failed = new Set();
+    function visit(position, used) {
+      if (position === target.length) return used === (1 << tiles.length) - 1;
+      const key = position + ':' + used;
+      if (failed.has(key)) return false;
+      for (let i=0;i<tiles.length;i++) if (!(used & (1 << i)) && target.startsWith(tiles[i],position) &&
+          visit(position+tiles[i].length,used | (1 << i))) return true;
+      failed.add(key); return false;
+    }
+    return visit(0,0);
+  }
   return words(options.join(' ')) === words(e.correct_answer);
 }
 
@@ -59,7 +77,7 @@ function auditExercise(e) {
     else if (!o.map(norm).includes(norm(a))) out.push(['FAIL', 'R1', `answer "${a}" is not among the options`]);
   }
   if (t === 'true-false' && !['true', 'false', 'verdadero', 'falso'].includes(norm(a)) && !(o && o.map(norm).includes(norm(a)))) out.push(['FAIL', 'R1', `true-false answer "${a}" not true/false`]);
-  if (o && new Set(o.map(norm)).size !== o.length) out.push(['FAIL', 'R2', 'duplicate options']);
+  if (o && !['word-order','sentence-builder'].includes(t) && new Set(o.map(norm)).size !== o.length) out.push(['FAIL', 'R2', 'duplicate options']);
   if (['word-order', 'sentence-builder'].includes(t) && o && !validWordTiles(e, o)) out.push(['FAIL', 'R3', 'tiles are not exactly the words of the answer']);
   if (['match', 'matching'].includes(t) && (!o || o.length % 2 || o.length < 4)) out.push(['FAIL', 'R4', 'match needs an even number of options (at least 2 pairs)']);
   if (t === 'listening' && !e.audio_url) out.push(['FAIL', 'R5', 'listening without audio_url']);

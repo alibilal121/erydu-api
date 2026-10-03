@@ -19,3 +19,16 @@ test('legacy spaced and Chinese character tile checks retain their contract',()=
 });
 
 test("null database metadata keeps legacy punctuation and spacing checks",()=>{expect(validWordTiles({correct_answer:"Hola, buenos días.",metadata:null},["buenos","días","Hola"])).toBe(true);expect(validWordTiles({correct_answer:"Hola, buenos días.",metadata:"null"},["buenos","días","Hola"])).toBe(true);});
+
+test('unspaced Chinese consumes every supplied tile exactly once',()=>{
+ expect(validWordTiles({correct_answer:'谢谢你',metadata:{vocab_ids:[]}},['你','谢谢'])).toBe(true);
+ expect(validWordTiles({correct_answer:'你好吗'},['吗','你','好'])).toBe(true);
+ expect(validWordTiles({correct_answer:'你好吗'},['吗','你','好','好'])).toBe(false);
+ expect(validWordTiles({correct_answer:'你好吗'},['吗','你'])).toBe(false);
+});
+test('repeated construction tiles are allowed only when they match the complete answer',()=>{
+ const e={type:'word-order',correct_answer:'Five and five is ten',options:['five','is','ten','Five','and'],metadata:null};
+ expect(auditExercise(e).filter(x=>['R2','R3'].includes(x[1]))).toEqual([]);
+ expect(auditExercise({...e,options:[...e.options,'five']}).some(x=>x[1]==='R3')).toBe(true);
+ expect(auditExercise({...e,type:'multiple-choice'}).some(x=>x[1]==='R2')).toBe(true);
+});
