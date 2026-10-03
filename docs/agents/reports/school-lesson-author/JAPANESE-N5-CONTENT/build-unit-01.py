@@ -1,5 +1,5 @@
 """Offline authored first-unit builder. Never imports or publishes a partial course."""
-import copy, hashlib, json
+import copy, hashlib, json, re, unicodedata
 from pathlib import Path
 ROOT=Path(__file__).parent
 
@@ -27,7 +27,12 @@ def build():
   lesson['review_vocabulary_ids']=[v['id'] for v in earlier[-2:]];lesson['review_status']='NOT REVIEWED';lesson['audio_status']='EMPTY BY OWNER REQUEST'
   lesson['exercise_content_status']='AUTHORED DRAFT';ex=[]
   def add(typ,q,qar,answer,options,items,skill,extra=None):
-   n=len(ex)+1;meta={'lang':a['locale'],'ar':{'question':qar,'hint':rule['common_mistake_ar']},'skill':skill,'vocab_ids':[v['id'] for v in items],
+   n=len(ex)+1
+   hint=rule['common_mistake_ar']
+   normalize=lambda value:re.sub(r'[^\w]+',' ',unicodedata.normalize('NFC',str(value)).lower()).strip()
+   if len(normalize(answer))>=4 and normalize(answer) in normalize(hint):
+    hint='راجع صيغة العبارة التي تعلمتها في درس «'+lesson['title_ar']+'» دون النظر إلى الإجابة.'
+   meta={'lang':a['locale'],'ar':{'question':qar,'hint':hint},'skill':skill,'vocab_ids':[v['id'] for v in items],
     'retrieval':bool(earlier) and all(v in earlier for v in items),'source':'daybook-original','review':'NOT REVIEWED'}
    if extra:meta.update(extra)
    e={'id':lesson['id']+'-ex'+str(n).zfill(2),'type':typ,'question':q,'options':options,'correct_answer':answer,'hint':lesson['title']+': '+skill,
