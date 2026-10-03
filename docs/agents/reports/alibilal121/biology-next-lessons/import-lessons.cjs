@@ -12,6 +12,8 @@ const norm = value => String(value || '').normalize('NFKC')
 
 function loadBundle(root = __dirname) {
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'manifest.json'), 'utf8'));
+  if (manifest.lessons.length !== 1 || manifest.lessons[0].id !== 'lesson-g12-bio-1-1-11' || manifest.lessons[0].title_ar !== 'هيكل الخلية')
+    throw new Error('Expected only the combined cytoskeleton lesson; vacuoles must not be imported.');
   return manifest.lessons.map(entry => {
     if (path.basename(entry.filename) !== entry.filename) throw new Error('Invalid manifest filename');
     const bytes = fs.readFileSync(path.join(root, entry.filename));
@@ -23,7 +25,7 @@ function loadBundle(root = __dirname) {
 
 function resolveTargets(entries, rows) {
   return entries.map(entry => {
-    const aliases = entry.id.endsWith('-12') ? [entry.title_ar, 'الجسم الحركي'] : [entry.title_ar];
+    const aliases = [entry.title_ar];
     const candidates = rows.filter(row => aliases.some(title => norm(row.title_ar) === norm(title)));
     if (candidates.length !== 1)
       throw new Error(`Expected exactly one lesson titled "${entry.title_ar}" in ${entry.unit_id}; found ${candidates.length}. No changes made.`);
@@ -115,7 +117,7 @@ async function runImport({ db, entries, validate, flags, mode = 'check', backupR
         throw new Error('Published readback mismatch: ' + t.target_id);
     }
     await connection.commit(); transaction = false;
-    log(`SUCCESS: both lessons ${mode === 'publish' ? 'published' : 'saved as drafts'}.`);
+    log(`SUCCESS: ${targets.length} lesson ${mode === 'publish' ? 'published' : 'saved as draft'}.`);
     targets.forEach(t => log(`${t.target_id}: ${t.blocks} ${mode === 'publish' ? 'published' : 'draft'} blocks`));
     return { mode, targets, backup };
   } catch (e) {

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate original Grade 12 biology lessons from the owner's pp.20-21 scope."""
-import json, math, hashlib
+import json, math, hashlib, re
 from pathlib import Path
 from urllib.parse import quote
 
@@ -274,8 +274,40 @@ def build_kinetosome():
 
 def main():
     OUT.mkdir(parents=True,exist_ok=True)
-    lessons=[build_cytoskeleton(),build_kinetosome()]
-    manifest=dict(version=1,scope='Printed pages 20-21; stop before vacuoles on page 22',lessons=lessons)
+    # Live server inventory: lesson 11 is cytoskeleton; lesson 12 is vacuoles.
+    # Keep the two standalone design references, but import a combined lesson into 11 only.
+    build_cytoskeleton(); build_kinetosome()
+    cy=json.loads((OUT/'lesson-g12-bio-1-1-11.json').read_text())
+    ki=json.loads((OUT/'lesson-g12-bio-1-1-12.json').read_text())
+    blocks=[b for b in cy['blocks'] if b['id']!='reflection']
+    for b in ki['blocks']:
+        b['id']='ki-'+b['id']
+        blocks.append(b)
+    blocks[-1]['props']=dict(prompt='عد إلى مدينة الخلية والهدب المتحرك: كيف يحافظ هيكل الخلية على الشكل ويساعد على النقل، وأين يوجد الجسيم الحركي وما دوره؟',hint='اربط الدعامة والنقل بهيكل الخلية، ثم اذكر قاعدة الهدب أو السوط ودور الجسيم الحركي في الحركة.',sample='يدعم هيكل الخلية شكلها ويسهم في الحركة وانتقال العضيات داخلها. والنبيبات الدقيقة تشارك في النقل وحركة الكروموسومات. يوجد الجسيم الحركي عند قاعدة الهدب أو السوط، ويشابه المريكز في التركيب وله دور مهم في حركة الأهداب والأسواط.',minLength=60,maxLength=850,rows=6)
+    html=cy['layout']['html']
+    html=re.sub(r'<h2 class="closing-question">.*?</h2>','',html,flags=re.S)
+    html=html.replace('<div class="slot"><div data-block="reflection"></div></div>','')
+    html=re.sub(r'<footer class="closing">.*?</footer></div>$','',html,flags=re.S)
+    html=html.replace(cy['blocks'][0]['props']['text'],cy['blocks'][0]['props']['text'])
+    html=html.replace('شبكة تمنح الخلية دعامة وتفتح داخلها طرقًا للحركة','دعامة ونقل داخل الخلية، وقواعد لحركة الأهداب والأسواط')
+    html=html.replace('35 دقيقة','50 دقيقة').replace('18 نشاطًا','32 نشاطًا')
+    goals='<section class="objectives"><h2>بنهاية هذا الدرس ستكون قادرًا على أن</h2><ul><li>تربط هيكل الخلية بالدعامة والحركة ونقل العضيات.</li><li>تميّز الخيوط الدقيقة والنبيبات الدقيقة وترتيب المريكزات.</li><li>تفسّر دور الجسيم المركزي في الانقسام وموقع الجسيم الحركي ودوره.</li></ul></section>'
+    html=re.sub(r'<section class="objectives">.*?</section>',goals,html,count=1,flags=re.S)
+    extra=ki['layout']['html']
+    extra=re.sub(r'^<div class="bio-lesson"[^>]*><header class="hero">.*?</header>','',extra,count=1,flags=re.S)
+    extra=re.sub(r'<section class="objectives">.*?</section>','',extra,count=1,flags=re.S)
+    for b in ki['blocks']:
+        old=b['id'][3:]
+        extra=extra.replace(f'data-block="{old}"',f'data-block="{b["id"]}"')
+    for n in range(1,4):extra=extra.replace(f'<span class="section-num">{n:02d}</span>',f'<span class="section-num">{n+5:02d}</span>')
+    extra=extra.replace('إذا تتبعت الهدب إلى قاعدته، فما الذي تجده ولماذا يرتبط بالحركة؟','كيف تجتمع دعامة الخلية ونقل المواد فيها مع حركة الهدب عند قاعدته؟')
+    extra=extra.replace('أحسنت! أنهيت درس الجسيم الحركي','أحسنت! أنهيت هيكل الخلية والجسيم الحركي')
+    html+='<div class="section-top"><span class="section-num">✦</span><h2>من هيكل الخلية إلى الجسيم الحركي</h2><span class="page-note">ص 21</span></div>'+extra
+    content=dict(version=1,blocks=blocks,layout=dict(html=html,css=cy['layout']['css']))
+    filename='lesson-g12-bio-1-1-11-complete.json'
+    dest=OUT/filename;dest.write_text(json.dumps(content,ensure_ascii=False,indent=2)+'\n')
+    lessons=[dict(id='lesson-g12-bio-1-1-11',title_ar='هيكل الخلية',unit_id='unit-g12-bio-1-1',filename=filename,pages='20–21',blocks=len(blocks),interactive_types=len({b['type'] for b in blocks if b['type']!='custom.callout'}),sha256=hashlib.sha256(dest.read_bytes()).hexdigest())]
+    manifest=dict(version=2,scope='Combined pages 20-21 in existing cytoskeleton lesson 11; lesson 12 is vacuoles and is excluded',lessons=lessons)
     (OUT/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
     for item in lessons:print(item['id'],item['blocks'],'blocks',item['interactive_types'],'types')
 

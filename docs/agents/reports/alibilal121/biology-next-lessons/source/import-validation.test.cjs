@@ -12,16 +12,19 @@ const sorted = x => Array.isArray(x) ? x.map(sorted) : x && typeof x === 'object
 let DatabaseSync;
 try { ({DatabaseSync} = require('node:sqlite')); } catch {}
 
-function fixture(failSecond = false) {
+function fixture(failReadback = false) {
   const rows = entries.map((e,i) => ({id:e.id,unit_id:e.unit_id,title_ar:e.title_ar,grade_id:'grade-12',subject_id:'sub-biology',status:'published',content_json:{version:1,blocks:[]},content_json_published:{version:1,blocks:[{id:'old'}]},exercise_block_count:0,has_custom_layout:0}));
+  rows.push({...clone(rows[0]),id:'lesson-g12-bio-1-1-12',title_ar:'الفجوات'});
   const state={rows:clone(rows),begin:0,commits:0,rollbacks:0,updates:0,released:0};
   let snapshot;
   const connection={
     async beginTransaction(){snapshot=clone(state.rows);state.begin++;},
     async query(sql,args){
-      if(sql.startsWith('SELECT'))return [sorted(clone(state.rows))];
+      if(sql.startsWith('SELECT')){
+        if(failReadback&&state.updates)throw new Error('simulated readback failure');
+        return [sorted(clone(state.rows.filter(r=>args[0].includes(r.id))))];
+      }
       state.updates++;
-      if(failSecond&&state.updates===2)throw new Error('simulated second update failure');
       const row=state.rows.find(r=>r.id===args.at(-1));
       row.content_json=JSON.parse(args[0]);
       if(sql.includes('content_json_published = ?')){
@@ -79,17 +82,18 @@ test('SQL preflight resolves direct Arabic titles when translations are empty', 
   } finally { sql.close(); }
 });
 
-test('publishing backs up both rows and updates both snapshots and cached flags',async()=>{
+test('publishing backs up the target, updates snapshots and flags, and preserves vacuoles',async()=>{
   const f=fixture();const dir=fs.mkdtempSync(path.join(os.tmpdir(),'bio-import-test-'));
   try{
     const result=await runImport({db:f.db,entries,...validators,mode:'publish',backupRoot:dir,log:()=>{}});
-    assert.deepEqual(JSON.parse(fs.readFileSync(result.backup)).rows,f.original);
+    assert.deepEqual(JSON.parse(fs.readFileSync(result.backup)).rows,f.original.slice(0,1));
     assert.equal(fs.statSync(result.backup).mode&0o777,0o600);
+    assert.deepEqual(f.state.rows.at(-1),f.original.at(-1));
     assert.equal(f.state.commits,1);assert.equal(f.state.released,1);
     for(let i=0;i<entries.length;i++){
       assert.deepEqual(f.state.rows[i].content_json_published,entries[i].content);
       assert.equal(f.state.rows[i].has_custom_layout,1);
-      assert.equal(f.state.rows[i].exercise_block_count,6);
+      assert.equal(f.state.rows[i].exercise_block_count,12);
     }
   }finally{fs.rmSync(dir,{recursive:true,force:true});}
 });
@@ -106,10 +110,10 @@ test('draft mode preserves published snapshots and status',async()=>{
   }finally{fs.rmSync(dir,{recursive:true,force:true});}
 });
 
-test('failure on second lesson rolls back the first and preserves the backup',async()=>{
+test('readback failure rolls back the target and preserves the backup',async()=>{
   const f=fixture(true);const dir=fs.mkdtempSync(path.join(os.tmpdir(),'bio-import-test-'));
   try{
-    await assert.rejects(runImport({db:f.db,entries,...validators,mode:'publish',backupRoot:dir,log:()=>{}}),/second update failure/);
+    await assert.rejects(runImport({db:f.db,entries,...validators,mode:'publish',backupRoot:dir,log:()=>{}}),/readback failure/);
     assert.equal(f.state.commits,0);assert.equal(f.state.rollbacks,1);assert.equal(f.state.released,1);
     assert.deepEqual(f.state.rows,f.original);assert.equal(fs.readdirSync(dir).length,1);
   }finally{fs.rmSync(dir,{recursive:true,force:true});}
