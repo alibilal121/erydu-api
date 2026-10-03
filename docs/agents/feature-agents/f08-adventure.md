@@ -40,6 +40,21 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Never commit secrets: `.env`, keys, cookies, Firebase JSON, keystores.
 - Something outside your feature? Don't do it. Open a GitHub Issue on erydu-api labelled `from:adventure` and name the feature agent who owns it.
 
+## Verified review: side-quest flow on `main`
+Source reviewed: `routes/sideQuestRoutes.js` (read-only review; no API code changed).
+
+### Flow
+1. `GET /side-quests` resolves the user's active course, then lists published quests with progress.
+2. `POST /side-quests/:id/start` selects random exercises from the quest course and returns the exercise payload.
+3. `POST /side-quests/:id/submit` calculates score/XP, upserts progress, awards XP through Economy, and adds league XP.
+
+### Findings
+- **High — client-controlled completion and score** (`routes/sideQuestRoutes.js:123-144`). The server trusts `correctCount`, `totalCount`, and `timeLeftMs` from the request body. Reproduction: submit any numeric values (for example `correctCount=5,totalCount=5`) without proving the answers. Suggested fix: persist a server-side attempt/challenge from `start`, then validate submitted answers against that attempt; do not accept a client score as authoritative.
+- **High — repeatable rewards** (`routes/sideQuestRoutes.js:146-188`). Every submission computes `xpEarned` and calls `Economy.awardXP`, even when `side_quest_progress.completed` is already true. Reproduction: repeat the same perfect submit for the same quest; each request can award XP again. Suggested fix: make completion reward issuance idempotent (for example, a unique reward key per user/quest/completion) and award only on the first accepted completion.
+- **High — divide-by-zero / invalid ranges** (`routes/sideQuestRoutes.js:123-145`). The route only checks that counts are numbers. `totalCount=0` produces an invalid ratio; negative or oversized counts can distort XP and completion. Reproduction: submit `totalCount=0` or negative values. Suggested fix: require finite integers with `0 <= correctCount <= totalCount`, and require `totalCount > 0`.
+- **Medium — answer key disclosure** (`routes/sideQuestRoutes.js:89-106`). `start` returns `correctAnswer` to the learner client. Reproduction: inspect the JSON response before answering. Suggested fix: return only question/options to the client and validate answers server-side, or explicitly document the trusted-client tradeoff if parity requires device grading.
+- **Medium — short exercise set accepted** (`routes/sideQuestRoutes.js:66-83`). `start` can return fewer exercises than `quest.exercise_count` while still allowing submission. Reproduction: publish a quest whose course has fewer matching exercises. Suggested fix: fail the start request when the returned set is shorter than the requested count, or persist the actual attempt size and grade against that size.
+
 ## Before you finish
 - Run the done check for every repo you touched (PLAN section 9).
 - Update STATUS.md in every repo you touched: what changed, what is broken, what is next.
