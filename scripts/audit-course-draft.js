@@ -88,6 +88,11 @@ function auditExercise(e) {
   if (t === 'listening' && !e.audio_url) out.push(['FAIL', 'R5', 'listening without audio_url']);
   if (['speaking', 'speak'].includes(t) && !String(a || '').trim()) out.push(['FAIL', 'R5', 'speaking without a target sentence']);
   if (!['speaking', 'speak'].includes(t) && e.hint && norm(a).length >= 4 && norm(e.hint).includes(norm(a)) && t !== 'match') out.push(['WARN', 'R6', 'hint contains the answer']);
+  let metadata = e.metadata;
+  if (typeof metadata === 'string') { try { metadata = JSON.parse(metadata); } catch { metadata = null; } }
+  const arabicHint = metadata?.ar?.hint;
+  if (!['speaking','speak','match','matching'].includes(t) && typeof arabicHint === 'string' &&
+      norm(a).length >= 4 && norm(arabicHint).includes(norm(a))) out.push(['WARN','R6','Arabic hint contains the answer']);
   if (WEB_ONLY.has(t)) out.push(['WARN', 'R8', `type "${t}" is not played by the Flutter app (falls back to a multiple-choice view)`]);
   else if (!APP_TYPES.has(t)) out.push(['WARN', 'R8', `unknown type "${t}"`]);
   return out;
