@@ -32,3 +32,9 @@ test('repeated construction tiles are allowed only when they match the complete 
  expect(auditExercise({...e,options:[...e.options,'five']}).some(x=>x[1]==='R3')).toBe(true);
  expect(auditExercise({...e,type:'multiple-choice'}).some(x=>x[1]==='R2')).toBe(true);
 });
+
+test('matching allows equal labels across columns but rejects ambiguous labels within a column',()=>{
+ const e={type:'match',correct_answer:'all-pairs',options:['hotel','hotel','habitación','room']};
+ expect(auditExercise(e).some(x=>x[1]==='R2')).toBe(false);
+ expect(auditExercise({...e,options:['他','tā','她','tā']}).some(x=>x[1]==='R2')).toBe(true);
+});
