@@ -5637,7 +5637,8 @@
             "a1",
             "spa-a1-u04"
           ],
-          "order_number": 401
+          "order_number": 401,
+          "translation_ar": "يستيقظ"
         },
         {
           "id": "spa-a1-v0402",
@@ -5654,7 +5655,8 @@
             "a1",
             "spa-a1-u04"
           ],
-          "order_number": 402
+          "order_number": 402,
+          "translation_ar": "ينهض"
         },
         {
           "id": "spa-a1-v0403",
@@ -5671,7 +5673,8 @@
             "a1",
             "spa-a1-u04"
           ],
-          "order_number": 403
+          "order_number": 403,
+          "translation_ar": "يعمل"
         },
         {
           "id": "spa-a1-v0404",
@@ -5688,7 +5691,8 @@
             "a1",
             "spa-a1-u04"
           ],
-          "order_number": 404
+          "order_number": 404,
+          "translation_ar": "يدرس"
         },
         {
           "id": "spa-a1-v0405",
@@ -5705,7 +5709,8 @@
             "a1",
             "spa-a1-u04"
           ],
-          "order_number": 405
+          "order_number": 405,
+          "translation_ar": "يأكل"
         },
         {
           "id": "spa-a1-v0406",
@@ -5722,7 +5727,8 @@
             "a1",
             "spa-a1-u04"
           ],
-          "order_number": 406
+          "order_number": 406,
+          "translation_ar": "يشرب"
         },
         {
           "id": "spa-a1-v0407",
@@ -5739,7 +5745,8 @@
             "a1",
             "spa-a1-u04"
           ],
-          "order_number": 407
+          "order_number": 407,
+          "translation_ar": "يذهب"
         },
         {
           "id": "spa-a1-v0408",
@@ -5756,7 +5763,8 @@
             "a1",
             "spa-a1-u04"
           ],
-          "order_number": 408
+          "order_number": 408,
+          "translation_ar": "اليوم"
         },
         {
           "id": "spa-a1-v0409",
@@ -5773,7 +5781,8 @@
             "a1",
             "spa-a1-u04"
           ],
-          "order_number": 409
+          "order_number": 409,
+          "translation_ar": "غدًا"
         },
         {
           "id": "spa-a1-v0410",
@@ -5790,7 +5799,8 @@
             "a1",
             "spa-a1-u04"
           ],
-          "order_number": 410
+          "order_number": 410,
+          "translation_ar": "دائمًا"
         },
         {
           "id": "spa-a1-v0411",
@@ -5807,7 +5817,8 @@
             "a1",
             "spa-a1-u04"
           ],
-          "order_number": 411
+          "order_number": 411,
+          "translation_ar": "أحيانًا"
         },
         {
           "id": "spa-a1-v0412",
@@ -5824,7 +5835,8 @@
             "a1",
             "spa-a1-u04"
           ],
-          "order_number": 412
+          "order_number": 412,
+          "translation_ar": "في الصباح"
         }
       ],
       "lessons": [
@@ -5857,7 +5869,12 @@
                   "spa-a1-v0401"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "I wake up at seven."
+                "can_do": "I wake up at seven.",
+                "ar": {
+                  "question": "ما معنى ⁨despertarse⁩؟",
+                  "hint": "في الصباح: ابحث عن المعنى المناسب، ولا تعتمد على تشابه شكل الكلمات.",
+                  "feedback": "الإجابة المطلوبة: ⁨يستيقظ⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving a morning routine: Identify the meaning, rather than a word with a similar spelling.",
@@ -5887,7 +5904,12 @@
                   "spa-a1-v0404"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "I wake up at seven."
+                "can_do": "I wake up at seven.",
+                "ar": {
+                  "question": "كيف تقول «يستيقظ» بالإسبانية؟",
+                  "hint": "في الصباح: اختر التعبير الإسباني الذي يؤدي المعنى المطلوب.",
+                  "feedback": "الإجابة المطلوبة: ⁨despertarse⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving a morning routine: Choose the Spanish expression that matches the requested meaning.",
@@ -5916,7 +5938,12 @@
                   "spa-a1-v0405"
                 ],
                 "skill": "controlled-production",
-                "can_do": "I wake up at seven."
+                "can_do": "I wake up at seven.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Me ___ a las siete.⁩ (أستيقظ في السابعة.)",
+                  "hint": "في الصباح: اقرأ الجملة المحيطة بالفراغ قبل الاختيار.",
+                  "feedback": "الإجابة المطلوبة: ⁨despierto⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving a morning routine: Use the surrounding sentence to choose the missing expression.",
@@ -5942,7 +5969,12 @@
                 "lang": "es-ES",
                 "vocab_ids": [],
                 "skill": "sentence-order",
-                "can_do": "I wake up at seven."
+                "can_do": "I wake up at seven.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «أستيقظ في السابعة.»",
+                  "hint": "في الصباح: رتّب مجموعات الكلمات مع مراعاة موضع الفعل وبقية الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Me despierto a las siete.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving a morning routine: Check the subject and verb position, then place the remaining groups.",
@@ -5972,7 +6004,12 @@
                   "spa-a1-v0412"
                 ],
                 "skill": "listening",
-                "can_do": "I wake up at seven."
+                "can_do": "I wake up at seven.",
+                "ar": {
+                  "question": "استمع واختر الجملة الإسبانية التي تسمعها.",
+                  "hint": "في الصباح: استمع إلى التسجيل كاملًا قبل مقارنة الخيارات.",
+                  "feedback": "الإجابة المطلوبة: ⁨Me despierto a las siete.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving a morning routine: Listen to the whole recording before comparing the choices.",
@@ -5992,7 +6029,12 @@
                 "lang": "es-ES",
                 "vocab_ids": [],
                 "skill": "speaking",
-                "can_do": "I wake up at seven."
+                "can_do": "I wake up at seven.",
+                "ar": {
+                  "question": "قل بالإسبانية: «أستيقظ في السابعة.»",
+                  "hint": "في الصباح: انطق العبارة كاملة، وتوقف عند علامات الترقيم.",
+                  "feedback": "الإجابة المطلوبة: ⁨Me despierto a las siete.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving a morning routine: Say the whole phrase aloud with pauses at its punctuation.",
@@ -6017,7 +6059,12 @@
                   "spa-a1-v0402"
                 ],
                 "skill": "meaning-discrimination",
-                "can_do": "I wake up at seven."
+                "can_do": "I wake up at seven.",
+                "ar": {
+                  "question": "هل ⁨levantarse⁩ تعني «ينهض»؟",
+                  "hint": "في الصباح: تحقق من مطابقة المعنى المقترح للتعبير الإسباني.",
+                  "feedback": "الترجمة المقترحة مطابقة لمعنى التعبير الإسباني."
+                }
               },
               "image_url": null,
               "hint": "When giving a morning routine: Check whether the proposed translation matches the quoted expression.",
@@ -6048,7 +6095,12 @@
                   "spa-a1-v0403"
                 ],
                 "skill": "vocabulary-matching",
-                "can_do": "I wake up at seven."
+                "can_do": "I wake up at seven.",
+                "ar": {
+                  "question": "اربط كل كلمة إسبانية بمعناها.",
+                  "hint": "في الصباح: اربط كل تعبير بمعناه، واستخدم كل زوج مرة واحدة.",
+                  "feedback": "راجع معنى كل تعبير، ثم قارنه بشريكه في القائمة."
+                }
               },
               "image_url": null,
               "hint": "When giving a morning routine: Match by meaning; each expression should have one partner.",
@@ -6074,7 +6126,12 @@
                 "lang": "es-ES",
                 "vocab_ids": [],
                 "skill": "sentence-order",
-                "can_do": "I wake up at seven."
+                "can_do": "I wake up at seven.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «أستيقظ في السابعة.»",
+                  "hint": "في الصباح: استخدم جميع البطاقات مرة واحدة مع الحفاظ على معنى الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Me despierto a las siete.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving a morning routine: Use every tile once and preserve the sentence meaning.",
@@ -6103,7 +6160,12 @@
                   "spa-a1-v0403"
                 ],
                 "skill": "controlled-production",
-                "can_do": "I wake up at seven."
+                "can_do": "I wake up at seven.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Me despierto a las ___.⁩ (أستيقظ في السابعة.)",
+                  "hint": "في الصباح: انتبه إلى الكلمات قبل الفراغ وبعده.",
+                  "feedback": "الإجابة المطلوبة: ⁨siete⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When giving a morning routine: Check the words on both sides of the gap before choosing.",
@@ -6142,7 +6204,12 @@
                   "spa-a1-v0404"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "I work in the morning and study in the afternoon."
+                "can_do": "I work in the morning and study in the afternoon.",
+                "ar": {
+                  "question": "ما معنى ⁨estudiar⁩؟",
+                  "hint": "العمل والدراسة: ابحث عن المعنى المناسب، ولا تعتمد على تشابه شكل الكلمات.",
+                  "feedback": "الإجابة المطلوبة: ⁨يدرس⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting work and study: Identify the meaning, rather than a word with a similar spelling.",
@@ -6172,7 +6239,12 @@
                   "spa-a1-v0407"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "I work in the morning and study in the afternoon."
+                "can_do": "I work in the morning and study in the afternoon.",
+                "ar": {
+                  "question": "كيف تقول «يدرس» بالإسبانية؟",
+                  "hint": "العمل والدراسة: اختر التعبير الإسباني الذي يؤدي المعنى المطلوب.",
+                  "feedback": "الإجابة المطلوبة: ⁨estudiar⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting work and study: Choose the Spanish expression that matches the requested meaning.",
@@ -6203,7 +6275,12 @@
                   "spa-a1-v0412"
                 ],
                 "skill": "controlled-production",
-                "can_do": "I work in the morning and study in the afternoon."
+                "can_do": "I work in the morning and study in the afternoon.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨___ por la mañana y estudio por la tarde.⁩ (أعمل في الصباح وأدرس بعد الظهر.)",
+                  "hint": "العمل والدراسة: اقرأ الجملة المحيطة بالفراغ قبل الاختيار.",
+                  "feedback": "الإجابة المطلوبة: ⁨trabajo⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting work and study: Use the surrounding sentence to choose the missing expression.",
@@ -6235,7 +6312,12 @@
                   "spa-a1-v0412"
                 ],
                 "skill": "sentence-order",
-                "can_do": "I work in the morning and study in the afternoon."
+                "can_do": "I work in the morning and study in the afternoon.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «أعمل في الصباح وأدرس بعد الظهر.»",
+                  "hint": "العمل والدراسة: رتّب مجموعات الكلمات مع مراعاة موضع الفعل وبقية الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Trabajo por la mañana y estudio por la tarde.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting work and study: Check the subject and verb position, then place the remaining groups.",
@@ -6265,7 +6347,12 @@
                   "spa-a1-v0412"
                 ],
                 "skill": "listening",
-                "can_do": "I work in the morning and study in the afternoon."
+                "can_do": "I work in the morning and study in the afternoon.",
+                "ar": {
+                  "question": "استمع واختر الجملة الإسبانية التي تسمعها.",
+                  "hint": "العمل والدراسة: استمع إلى التسجيل كاملًا قبل مقارنة الخيارات.",
+                  "feedback": "الإجابة المطلوبة: ⁨Trabajo por la mañana y estudio por la tarde.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting work and study: Listen to the whole recording before comparing the choices.",
@@ -6288,7 +6375,12 @@
                   "spa-a1-v0412"
                 ],
                 "skill": "speaking",
-                "can_do": "I work in the morning and study in the afternoon."
+                "can_do": "I work in the morning and study in the afternoon.",
+                "ar": {
+                  "question": "قل بالإسبانية: «أعمل في الصباح وأدرس بعد الظهر.»",
+                  "hint": "العمل والدراسة: انطق العبارة كاملة، وتوقف عند علامات الترقيم.",
+                  "feedback": "الإجابة المطلوبة: ⁨Trabajo por la mañana y estudio por la tarde.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting work and study: Say the whole phrase aloud with pauses at its punctuation.",
@@ -6313,7 +6405,12 @@
                   "spa-a1-v0405"
                 ],
                 "skill": "meaning-discrimination",
-                "can_do": "I work in the morning and study in the afternoon."
+                "can_do": "I work in the morning and study in the afternoon.",
+                "ar": {
+                  "question": "هل ⁨comer⁩ تعني «يستيقظ»؟",
+                  "hint": "العمل والدراسة: تحقق من مطابقة المعنى المقترح للتعبير الإسباني.",
+                  "feedback": "الترجمة المقترحة غير مطابقة لمعنى التعبير الإسباني."
+                }
               },
               "image_url": null,
               "hint": "When contrasting work and study: Check whether the proposed translation matches the quoted expression.",
@@ -6344,7 +6441,12 @@
                   "spa-a1-v0406"
                 ],
                 "skill": "vocabulary-matching",
-                "can_do": "I work in the morning and study in the afternoon."
+                "can_do": "I work in the morning and study in the afternoon.",
+                "ar": {
+                  "question": "اربط كل كلمة إسبانية بمعناها.",
+                  "hint": "العمل والدراسة: اربط كل تعبير بمعناه، واستخدم كل زوج مرة واحدة.",
+                  "feedback": "راجع معنى كل تعبير، ثم قارنه بشريكه في القائمة."
+                }
               },
               "image_url": null,
               "hint": "When contrasting work and study: Match by meaning; each expression should have one partner.",
@@ -6376,7 +6478,12 @@
                   "spa-a1-v0412"
                 ],
                 "skill": "sentence-order",
-                "can_do": "I work in the morning and study in the afternoon."
+                "can_do": "I work in the morning and study in the afternoon.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «أعمل في الصباح وأدرس بعد الظهر.»",
+                  "hint": "العمل والدراسة: استخدم جميع البطاقات مرة واحدة مع الحفاظ على معنى الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Trabajo por la mañana y estudio por la tarde.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting work and study: Use every tile once and preserve the sentence meaning.",
@@ -6406,7 +6513,12 @@
                   "spa-a1-v0409"
                 ],
                 "skill": "controlled-production",
-                "can_do": "I work in the morning and study in the afternoon."
+                "can_do": "I work in the morning and study in the afternoon.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Trabajo ___ la mañana y estudio por la tarde.⁩ (أعمل في الصباح وأدرس بعد الظهر.)",
+                  "hint": "العمل والدراسة: انتبه إلى الكلمات قبل الفراغ وبعده.",
+                  "feedback": "الإجابة المطلوبة: ⁨por⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting work and study: Check the words on both sides of the gap before choosing.",
@@ -6445,7 +6557,12 @@
                   "spa-a1-v0407"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "I always have breakfast at home."
+                "can_do": "I always have breakfast at home.",
+                "ar": {
+                  "question": "ما معنى ⁨ir⁩؟",
+                  "hint": "التكرار: ابحث عن المعنى المناسب، ولا تعتمد على تشابه شكل الكلمات.",
+                  "feedback": "الإجابة المطلوبة: ⁨يذهب⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When describing a habitual action: Identify the meaning, rather than a word with a similar spelling.",
@@ -6475,7 +6592,12 @@
                   "spa-a1-v0410"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "I always have breakfast at home."
+                "can_do": "I always have breakfast at home.",
+                "ar": {
+                  "question": "كيف تقول «يذهب» بالإسبانية؟",
+                  "hint": "التكرار: اختر التعبير الإسباني الذي يؤدي المعنى المطلوب.",
+                  "feedback": "الإجابة المطلوبة: ⁨ir⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When describing a habitual action: Choose the Spanish expression that matches the requested meaning.",
@@ -6505,7 +6627,12 @@
                   "spa-a1-v0411"
                 ],
                 "skill": "controlled-production",
-                "can_do": "I always have breakfast at home."
+                "can_do": "I always have breakfast at home.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨___ desayuno en casa.⁩ (أتناول الإفطار دائماً في المنزل.)",
+                  "hint": "التكرار: اقرأ الجملة المحيطة بالفراغ قبل الاختيار.",
+                  "feedback": "الإجابة المطلوبة: ⁨siempre⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When describing a habitual action: Use the surrounding sentence to choose the missing expression.",
@@ -6532,7 +6659,12 @@
                   "spa-a1-v0410"
                 ],
                 "skill": "sentence-order",
-                "can_do": "I always have breakfast at home."
+                "can_do": "I always have breakfast at home.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «أتناول الإفطار دائماً في المنزل.»",
+                  "hint": "التكرار: رتّب مجموعات الكلمات مع مراعاة موضع الفعل وبقية الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Siempre desayuno en casa.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When describing a habitual action: Check the subject and verb position, then place the remaining groups.",
@@ -6562,7 +6694,12 @@
                   "spa-a1-v0412"
                 ],
                 "skill": "listening",
-                "can_do": "I always have breakfast at home."
+                "can_do": "I always have breakfast at home.",
+                "ar": {
+                  "question": "استمع واختر الجملة الإسبانية التي تسمعها.",
+                  "hint": "التكرار: استمع إلى التسجيل كاملًا قبل مقارنة الخيارات.",
+                  "feedback": "الإجابة المطلوبة: ⁨Siempre desayuno en casa.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When describing a habitual action: Listen to the whole recording before comparing the choices.",
@@ -6584,7 +6721,12 @@
                   "spa-a1-v0410"
                 ],
                 "skill": "speaking",
-                "can_do": "I always have breakfast at home."
+                "can_do": "I always have breakfast at home.",
+                "ar": {
+                  "question": "قل بالإسبانية: «أتناول الإفطار دائماً في المنزل.»",
+                  "hint": "التكرار: انطق العبارة كاملة، وتوقف عند علامات الترقيم.",
+                  "feedback": "الإجابة المطلوبة: ⁨Siempre desayuno en casa.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When describing a habitual action: Say the whole phrase aloud with pauses at its punctuation.",
@@ -6609,7 +6751,12 @@
                   "spa-a1-v0408"
                 ],
                 "skill": "meaning-discrimination",
-                "can_do": "I always have breakfast at home."
+                "can_do": "I always have breakfast at home.",
+                "ar": {
+                  "question": "هل ⁨hoy⁩ تعني «اليوم»؟",
+                  "hint": "التكرار: تحقق من مطابقة المعنى المقترح للتعبير الإسباني.",
+                  "feedback": "الترجمة المقترحة مطابقة لمعنى التعبير الإسباني."
+                }
               },
               "image_url": null,
               "hint": "When describing a habitual action: Check whether the proposed translation matches the quoted expression.",
@@ -6640,7 +6787,12 @@
                   "spa-a1-v0409"
                 ],
                 "skill": "vocabulary-matching",
-                "can_do": "I always have breakfast at home."
+                "can_do": "I always have breakfast at home.",
+                "ar": {
+                  "question": "اربط كل كلمة إسبانية بمعناها.",
+                  "hint": "التكرار: اربط كل تعبير بمعناه، واستخدم كل زوج مرة واحدة.",
+                  "feedback": "راجع معنى كل تعبير، ثم قارنه بشريكه في القائمة."
+                }
               },
               "image_url": null,
               "hint": "When describing a habitual action: Match by meaning; each expression should have one partner.",
@@ -6667,7 +6819,12 @@
                   "spa-a1-v0410"
                 ],
                 "skill": "sentence-order",
-                "can_do": "I always have breakfast at home."
+                "can_do": "I always have breakfast at home.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «أتناول الإفطار دائماً في المنزل.»",
+                  "hint": "التكرار: استخدم جميع البطاقات مرة واحدة مع الحفاظ على معنى الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Siempre desayuno en casa.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When describing a habitual action: Use every tile once and preserve the sentence meaning.",
@@ -6697,7 +6854,12 @@
                   "spa-a1-v0410"
                 ],
                 "skill": "controlled-production",
-                "can_do": "I always have breakfast at home."
+                "can_do": "I always have breakfast at home.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Siempre ___ en casa.⁩ (أتناول الإفطار دائماً في المنزل.)",
+                  "hint": "التكرار: انتبه إلى الكلمات قبل الفراغ وبعده.",
+                  "feedback": "الإجابة المطلوبة: ⁨desayuno⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When describing a habitual action: Check the words on both sides of the gap before choosing.",
@@ -6736,7 +6898,12 @@
                   "spa-a1-v0410"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "Today I work and tomorrow I study."
+                "can_do": "Today I work and tomorrow I study.",
+                "ar": {
+                  "question": "ما معنى ⁨siempre⁩؟",
+                  "hint": "روتين يومي متكامل: ابحث عن المعنى المناسب، ولا تعتمد على تشابه شكل الكلمات.",
+                  "feedback": "الإجابة المطلوبة: ⁨دائمًا⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting today and tomorrow: Identify the meaning, rather than a word with a similar spelling.",
@@ -6767,7 +6934,12 @@
                   "spa-a1-v0412"
                 ],
                 "skill": "vocabulary-recognition",
-                "can_do": "Today I work and tomorrow I study."
+                "can_do": "Today I work and tomorrow I study.",
+                "ar": {
+                  "question": "كيف تقول «دائمًا» بالإسبانية؟",
+                  "hint": "روتين يومي متكامل: اختر التعبير الإسباني الذي يؤدي المعنى المطلوب.",
+                  "feedback": "الإجابة المطلوبة: ⁨siempre⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting today and tomorrow: Choose the Spanish expression that matches the requested meaning.",
@@ -6798,7 +6970,12 @@
                   "spa-a1-v0412"
                 ],
                 "skill": "controlled-production",
-                "can_do": "Today I work and tomorrow I study."
+                "can_do": "Today I work and tomorrow I study.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨___ trabajo y mañana estudio.⁩ (أعمل اليوم وأدرس غداً.)",
+                  "hint": "روتين يومي متكامل: اقرأ الجملة المحيطة بالفراغ قبل الاختيار.",
+                  "feedback": "الإجابة المطلوبة: ⁨hoy⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting today and tomorrow: Use the surrounding sentence to choose the missing expression.",
@@ -6827,7 +7004,12 @@
                   "spa-a1-v0409"
                 ],
                 "skill": "sentence-order",
-                "can_do": "Today I work and tomorrow I study."
+                "can_do": "Today I work and tomorrow I study.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «أعمل اليوم وأدرس غداً.»",
+                  "hint": "روتين يومي متكامل: رتّب مجموعات الكلمات مع مراعاة موضع الفعل وبقية الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Hoy trabajo y mañana estudio.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting today and tomorrow: Check the subject and verb position, then place the remaining groups.",
@@ -6857,7 +7039,12 @@
                   "spa-a1-v0412"
                 ],
                 "skill": "listening",
-                "can_do": "Today I work and tomorrow I study."
+                "can_do": "Today I work and tomorrow I study.",
+                "ar": {
+                  "question": "استمع واختر الجملة الإسبانية التي تسمعها.",
+                  "hint": "روتين يومي متكامل: استمع إلى التسجيل كاملًا قبل مقارنة الخيارات.",
+                  "feedback": "الإجابة المطلوبة: ⁨Hoy trabajo y mañana estudio.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting today and tomorrow: Listen to the whole recording before comparing the choices.",
@@ -6880,7 +7067,12 @@
                   "spa-a1-v0409"
                 ],
                 "skill": "speaking",
-                "can_do": "Today I work and tomorrow I study."
+                "can_do": "Today I work and tomorrow I study.",
+                "ar": {
+                  "question": "قل بالإسبانية: «أعمل اليوم وأدرس غداً.»",
+                  "hint": "روتين يومي متكامل: انطق العبارة كاملة، وتوقف عند علامات الترقيم.",
+                  "feedback": "الإجابة المطلوبة: ⁨Hoy trabajo y mañana estudio.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting today and tomorrow: Say the whole phrase aloud with pauses at its punctuation.",
@@ -6905,7 +7097,12 @@
                   "spa-a1-v0411"
                 ],
                 "skill": "meaning-discrimination",
-                "can_do": "Today I work and tomorrow I study."
+                "can_do": "Today I work and tomorrow I study.",
+                "ar": {
+                  "question": "هل ⁨a veces⁩ تعني «يستيقظ»؟",
+                  "hint": "روتين يومي متكامل: تحقق من مطابقة المعنى المقترح للتعبير الإسباني.",
+                  "feedback": "الترجمة المقترحة غير مطابقة لمعنى التعبير الإسباني."
+                }
               },
               "image_url": null,
               "hint": "When contrasting today and tomorrow: Check whether the proposed translation matches the quoted expression.",
@@ -6937,7 +7134,12 @@
                   "spa-a1-v0412"
                 ],
                 "skill": "vocabulary-matching",
-                "can_do": "Today I work and tomorrow I study."
+                "can_do": "Today I work and tomorrow I study.",
+                "ar": {
+                  "question": "اربط كل كلمة إسبانية بمعناها.",
+                  "hint": "روتين يومي متكامل: اربط كل تعبير بمعناه، واستخدم كل زوج مرة واحدة.",
+                  "feedback": "راجع معنى كل تعبير، ثم قارنه بشريكه في القائمة."
+                }
               },
               "image_url": null,
               "hint": "When contrasting today and tomorrow: Match by meaning; each expression should have one partner.",
@@ -6966,7 +7168,12 @@
                   "spa-a1-v0409"
                 ],
                 "skill": "sentence-order",
-                "can_do": "Today I work and tomorrow I study."
+                "can_do": "Today I work and tomorrow I study.",
+                "ar": {
+                  "question": "رتّب البطاقات لتقول بالإسبانية: «أعمل اليوم وأدرس غداً.»",
+                  "hint": "روتين يومي متكامل: استخدم جميع البطاقات مرة واحدة مع الحفاظ على معنى الجملة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Hoy trabajo y mañana estudio.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting today and tomorrow: Use every tile once and preserve the sentence meaning.",
@@ -6997,7 +7204,12 @@
                   "spa-a1-v0412"
                 ],
                 "skill": "controlled-production",
-                "can_do": "Today I work and tomorrow I study."
+                "can_do": "Today I work and tomorrow I study.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Hoy ___ y mañana estudio.⁩ (أعمل اليوم وأدرس غداً.)",
+                  "hint": "روتين يومي متكامل: انتبه إلى الكلمات قبل الفراغ وبعده.",
+                  "feedback": "الإجابة المطلوبة: ⁨trabajo⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting today and tomorrow: Check the words on both sides of the gap before choosing.",
@@ -7027,7 +7239,12 @@
                   "spa-a1-v0412"
                 ],
                 "skill": "listening",
-                "can_do": "Today I work and tomorrow I study."
+                "can_do": "Today I work and tomorrow I study.",
+                "ar": {
+                  "question": "استمع مرة أخرى واختر الجملة الإسبانية التي تسمعها.",
+                  "hint": "روتين يومي متكامل: قارن التسجيل كاملًا بكل جملة معروضة.",
+                  "feedback": "الإجابة المطلوبة: ⁨Hoy trabajo y mañana estudio.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting today and tomorrow: Compare the entire recording with each complete sentence.",
@@ -7050,7 +7267,12 @@
                   "spa-a1-v0409"
                 ],
                 "skill": "speaking",
-                "can_do": "Today I work and tomorrow I study."
+                "can_do": "Today I work and tomorrow I study.",
+                "ar": {
+                  "question": "قل بالإسبانية: «أعمل اليوم وأدرس غداً.»",
+                  "hint": "روتين يومي متكامل: اقرأ العبارة أولًا، ثم انطقها بإيقاع واضح.",
+                  "feedback": "الإجابة المطلوبة: ⁨Hoy trabajo y mañana estudio.⁩. راجع المعنى في سياق الدرس."
+                }
               },
               "image_url": null,
               "hint": "When contrasting today and tomorrow: Read once silently, then say the complete checkpoint phrase.",
@@ -7059,6 +7281,212 @@
               "order_number": 12
             }
           ]
+        }
+      ],
+      "guidebooks": [
+        {
+          "id": "spa-a1-u04-gb",
+          "unit_id": "spa-a1-u04",
+          "title": "Daily Life",
+          "title_ar": "الحياة اليومية",
+          "grammar_notes": [
+            {
+              "rule": "Reflexive routines use a reflexive pronoun, as in me despierto.",
+              "examples": [
+                {
+                  "target": "Me despierto a las siete.",
+                  "en": "I wake up at seven.",
+                  "ar": "أستيقظ في السابعة."
+                },
+                {
+                  "target": "Trabajo por la mañana y estudio por la tarde.",
+                  "en": "I work in the morning and study in the afternoon.",
+                  "ar": "أعمل في الصباح وأدرس بعد الظهر."
+                }
+              ],
+              "common_mistake": "Compare the verb form and required preposition; do not translate Arabic or English word order directly."
+            },
+            {
+              "rule": "Time expressions distinguish habits from actions today or tomorrow.",
+              "examples": [
+                {
+                  "target": "Siempre desayuno en casa.",
+                  "en": "I always have breakfast at home.",
+                  "ar": "أتناول الإفطار دائماً في المنزل."
+                },
+                {
+                  "target": "Hoy trabajo y mañana estudio.",
+                  "en": "Today I work and tomorrow I study.",
+                  "ar": "أعمل اليوم وأدرس غداً."
+                }
+              ],
+              "common_mistake": "Compare the verb form and required preposition; do not translate Arabic or English word order directly."
+            }
+          ],
+          "grammar_notes_ar": [
+            {
+              "rule": "تحتاج بعض أفعال الروتين إلى ضمير انعكاسي، مثل me despierto.",
+              "examples": [
+                {
+                  "target": "Me despierto a las siete.",
+                  "translation": "أستيقظ في السابعة."
+                },
+                {
+                  "target": "Trabajo por la mañana y estudio por la tarde.",
+                  "translation": "أعمل في الصباح وأدرس بعد الظهر."
+                }
+              ],
+              "common_mistake": "انتبه إلى صيغة الفعل وحرف الجر، ولا تنقل ترتيب الكلمات من العربية أو الإنجليزية حرفيًا."
+            },
+            {
+              "rule": "تساعد عبارات الزمن على التمييز بين العادات وما تفعله اليوم أو غدًا.",
+              "examples": [
+                {
+                  "target": "Siempre desayuno en casa.",
+                  "translation": "أتناول الإفطار دائماً في المنزل."
+                },
+                {
+                  "target": "Hoy trabajo y mañana estudio.",
+                  "translation": "أعمل اليوم وأدرس غداً."
+                }
+              ],
+              "common_mistake": "انتبه إلى صيغة الفعل وحرف الجر، ولا تنقل ترتيب الكلمات من العربية أو الإنجليزية حرفيًا."
+            }
+          ],
+          "key_phrases": [
+            {
+              "phrase": "Me despierto a las siete.",
+              "translation": "I wake up at seven.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u04-01.mp3"
+            },
+            {
+              "phrase": "Trabajo por la mañana y estudio por la tarde.",
+              "translation": "I work in the morning and study in the afternoon.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u04-02.mp3"
+            },
+            {
+              "phrase": "Siempre desayuno en casa.",
+              "translation": "I always have breakfast at home.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u04-03.mp3"
+            },
+            {
+              "phrase": "Hoy trabajo y mañana estudio.",
+              "translation": "Today I work and tomorrow I study.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u04-04.mp3"
+            },
+            {
+              "phrase": "despertarse",
+              "translation": "to wake up",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-01.mp3"
+            },
+            {
+              "phrase": "levantarse",
+              "translation": "to get up",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-02.mp3"
+            },
+            {
+              "phrase": "trabajar",
+              "translation": "to work",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-03.mp3"
+            },
+            {
+              "phrase": "estudiar",
+              "translation": "to study",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-04.mp3"
+            },
+            {
+              "phrase": "comer",
+              "translation": "to eat",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-05.mp3"
+            },
+            {
+              "phrase": "beber",
+              "translation": "to drink",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-06.mp3"
+            },
+            {
+              "phrase": "ir",
+              "translation": "to go",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-07.mp3"
+            },
+            {
+              "phrase": "hoy",
+              "translation": "today",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-08.mp3"
+            }
+          ],
+          "key_phrases_ar": [
+            {
+              "phrase": "Me despierto a las siete.",
+              "translation": "أستيقظ في السابعة.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u04-01.mp3"
+            },
+            {
+              "phrase": "Trabajo por la mañana y estudio por la tarde.",
+              "translation": "أعمل في الصباح وأدرس بعد الظهر.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u04-02.mp3"
+            },
+            {
+              "phrase": "Siempre desayuno en casa.",
+              "translation": "أتناول الإفطار دائماً في المنزل.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u04-03.mp3"
+            },
+            {
+              "phrase": "Hoy trabajo y mañana estudio.",
+              "translation": "أعمل اليوم وأدرس غداً.",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/l-spa-a1-u04-04.mp3"
+            },
+            {
+              "phrase": "despertarse",
+              "translation": "يستيقظ",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-01.mp3"
+            },
+            {
+              "phrase": "levantarse",
+              "translation": "ينهض",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-02.mp3"
+            },
+            {
+              "phrase": "trabajar",
+              "translation": "يعمل",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-03.mp3"
+            },
+            {
+              "phrase": "estudiar",
+              "translation": "يدرس",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-04.mp3"
+            },
+            {
+              "phrase": "comer",
+              "translation": "يأكل",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-05.mp3"
+            },
+            {
+              "phrase": "beber",
+              "translation": "يشرب",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-06.mp3"
+            },
+            {
+              "phrase": "ir",
+              "translation": "يذهب",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-07.mp3"
+            },
+            {
+              "phrase": "hoy",
+              "translation": "اليوم",
+              "audio_url": "https://realtime.erydu.com/media/audio/spanish-a1/v-spa-a1-u04-08.mp3"
+            }
+          ],
+          "tips": [
+            "Keep ñ and accent marks in Spanish. In Spain, familiar and formal address depend on the relationship and situation.",
+            "Contrast: Spanish states the present-tense verb explicitly in these examples; do not omit it as Arabic sometimes allows."
+          ],
+          "tips_ar": [
+            "حافظ على ñ وعلامات النبر في الإسبانية. في إسبانيا، تتحدد المخاطبة المألوفة أو الرسمية بحسب العلاقة والموقف.",
+            "مقارنة: تحتاج الأمثلة هنا إلى الفعل الإسباني، فلا تحذفه قياسًا على الجملة الاسمية العربية."
+          ],
+          "review_status": "needs native review",
+          "audio_status": "URLs inherited from unverified draft; licence/availability not verified"
         }
       ]
     },
