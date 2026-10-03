@@ -10,7 +10,7 @@ const { getMaxHearts } = require('../utils/gameSettings');
 const auth = require('../middleware/auth');
 const LeagueService = require('../services/leagueService');
 const { requireCourseAccess, fromLessonParam, fromExerciseParam } = require('../services/entitlementService');
-const { localizeRows, localizeRow, getLang } = require('../helpers/i18nContent');
+const { localizeRows, localizeRow, getLang, localizeExercise } = require('../helpers/i18nContent');
 // Social activity is optional — safe to skip if missing
 let socialRecord = null;
 try { socialRecord = require('./socialRoutes').recordActivity; } catch (_) {}
@@ -130,7 +130,7 @@ router.get('/lessons/:lessonId/exercises', auth, requireCourseAccess(fromLessonP
       'SELECT * FROM exercises WHERE lesson_id = ? ORDER BY difficulty',
       [req.params.lessonId]
     );
-    res.json(rows);
+    res.json(rows.map(row => localizeExercise(row, getLang(req))));
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: err.message });
@@ -143,7 +143,7 @@ router.get('/exercises/:id', auth, requireCourseAccess(fromExerciseParam()), asy
     if (rows.length === 0) {
       return res.status(404).json({ error: 'Exercise not found' });
     }
-    res.json(rows[0]);
+    res.json(localizeExercise(rows[0], getLang(req)));
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: err.message });
@@ -1167,7 +1167,7 @@ router.get('/vocabulary', auth, async (req, res) => {
   const userId = req.user.userId;
   const rows = await _safe(async () => {
     const [r] = await db.query(
-      `SELECT v.id, v.word, v.translation, v.pronunciation
+      `SELECT v.id, v.word, v.translation, v.translation_ar, v.pronunciation
        FROM vocabulary v
        JOIN courses c ON c.id = v.course_id
        WHERE c.id IN (
@@ -1178,7 +1178,7 @@ router.get('/vocabulary', auth, async (req, res) => {
     );
     return r;
   }, []);
-  res.json(rows);
+  res.json(localizeRows(rows, ['translation'], getLang(req)));
 });
 
 // ── Stories ──

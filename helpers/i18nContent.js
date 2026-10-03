@@ -29,4 +29,27 @@ function getLang(req) {
   return l === 'ar' ? 'ar' : 'en';
 }
 
-module.exports = { pickLang, localizeRow, localizeRows, getLang };
+
+function metadataObject(value) {
+  if (value && typeof value === 'object' && !Array.isArray(value)) return value;
+  if (typeof value === 'string') { try { const parsed = JSON.parse(value); return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {}; } catch {} }
+  return {};
+}
+function localizeExercise(row, lang) {
+  if (!row || lang !== 'ar') return row;
+  const ar = metadataObject(row.metadata).ar;
+  if (!ar || typeof ar !== 'object' || Array.isArray(ar)) return row;
+  const out = { ...row };
+  for (const field of ['question', 'hint', 'feedback']) {
+    if (typeof ar[field] === 'string' && ar[field].trim()) out[field] = ar[field];
+  }
+  return out; // Target options/answers, metadata and speech locale remain untouched.
+}
+function serializeGuidebook(row, lang) {
+  if (!row) return { id: null, title: '', grammarNotes: '', keyPhrases: '', tips: '' };
+  const g = localizeRow(row, ['title', 'grammar_notes', 'key_phrases', 'tips'], lang);
+  return { id: g.id, unitId: g.unit_id, title: g.title || '',
+    grammarNotes: g.grammar_notes || '', keyPhrases: g.key_phrases || '', tips: g.tips || '' };
+}
+
+module.exports = { pickLang, localizeRow, localizeRows, getLang, localizeExercise, serializeGuidebook };
