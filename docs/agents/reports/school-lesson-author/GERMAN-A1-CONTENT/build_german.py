@@ -1,5 +1,6 @@
 """Original German beginner content draft. No network, database, or fake audio URLs."""
 import copy
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -177,6 +178,9 @@ def build():
             if li==3:
                 for p in [known[-3],known[-4]]:
                     add('multiple-choice','Choose the German expression for: '+p['translation'],'اختر العبارة الألمانية التي تعني: '+p['translation_ar'],p['word'],choices(p,known),[p],'checkpoint-recognition')
+            for item in ex:
+                if item['type'] in ['multiple-choice','listening','fill-blank']:
+                    item['options']=sorted(item['options'],key=lambda option:hashlib.sha256((item['id']+'|'+option).encode('utf-8')).hexdigest())
             lesson['exercises']=ex
             for e in ex:
                 assert e['id'] not in source_ids
@@ -188,7 +192,8 @@ def build():
             'description_ar':'مسوّدة أصلية للمبتدئين تتناول التحيات والاحتياجات اليومية والسفر الأساسي باللغة الألمانية.'},
         'source_plan':'docs/agents/languages/lang/DE.md','original_content':True,'units':units,
         'release_blockers':{'audio':'96 listening tasks and 48 speaking tasks have no recordings; all vocabulary and guidebook audio missing',
-            'native_review':'G2/G3/G4/G5 not reviewed','missing_vocabulary_examples':pending_examples,
+            'native_review':'G2/G3/G4/G5 not reviewed',
+            'scope':'Selected number/calendar expressions are authored; comprehensive syllabus coverage is not verified','missing_vocabulary_examples':pending_examples,
             'vocabulary_counts':'187 entries obey the 10+4+3 lesson caps; the full German vocabulary scope still needs reconciliation',
             'platform':'Arabic match-option localization implemented on web; Flutter and fill-blank ambiguity review remain unverified'},
         'standards_note':'Uses the approved German syllabus. Independent German and CEFR review remains pending.',
