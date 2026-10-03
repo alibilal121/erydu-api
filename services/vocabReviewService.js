@@ -8,6 +8,7 @@
 // Scheduling maths: services/srs/scheduler.js.
 // ─────────────────────────────────────────────────────────────
 const db = require('../config/database');
+const { localizeRow } = require('../helpers/i18nContent');
 const Economy = require('./economy/economyService');
 const RewardsConfig = require('./economy/rewardsConfig');
 const { firstSchedule, nextSchedule } = require('./srs/scheduler');
@@ -88,7 +89,7 @@ function shuffle(a) {
  *   mode 'meaning'   — show the word, pick the translation
  *   mode 'listening' — play audio, pick the word (only when audio exists)
  */
-async function getDue(userId, { courseId = null, limit = 20 } = {}) {
+async function getDue(userId, { courseId = null, limit = 20, lang = 'en' } = {}) {
   const n = Math.min(50, Math.max(1, Number(limit) || 20));
   const params = [userId];
   let courseSql = '';
@@ -96,7 +97,7 @@ async function getDue(userId, { courseId = null, limit = 20 } = {}) {
   params.push(n);
   const [due] = await db.query(
     `SELECT r.vocab_id, r.course_id, r.due_at, r.interval_days, r.repetitions,
-            v.word, v.translation, v.pronunciation, v.audio_url, v.image_url
+            v.word, v.translation, v.translation_ar, v.pronunciation, v.audio_url, v.image_url
        FROM vocab_review_schedules r
        JOIN vocabulary v ON v.id = r.vocab_id
       WHERE r.user_id = ? AND r.due_at <= NOW() ${courseSql}
@@ -109,12 +110,14 @@ async function getDue(userId, { courseId = null, limit = 20 } = {}) {
   // Distractor pool per course.
   const courses = [...new Set(due.map((d) => d.course_id))];
   const [pool] = await db.query(
-    'SELECT id, course_id, word, translation FROM vocabulary WHERE course_id IN (?)',
+    'SELECT id, course_id, word, translation, translation_ar FROM vocabulary WHERE course_id IN (?)',
     [courses]
   );
 
-  return due.map((d, i) => {
-    const others = shuffle(pool.filter((p) => p.course_id === d.course_id && p.id !== d.vocab_id));
+  const localizedPool = pool.map(row => localizeRow(row, ['translation'], lang));
+  return due.map((row, i) => {
+    const d = localizeRow(row, ['translation'], lang);
+    const others = shuffle(localizedPool.filter((p) => p.course_id === d.course_id && p.id !== d.vocab_id));
     const mode = d.audio_url && i % 2 === 1 ? 'listening' : 'meaning';
     const key = mode === 'meaning' ? 'translation' : 'word';
     const answer = d[key];
