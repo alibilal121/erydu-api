@@ -177,7 +177,7 @@ def build():
             lesson['new_vocabulary_ids']=[p['id'] for p in introduced]
             lesson['review_vocabulary_ids']=[p['id'] for p in retrieval] if previous else []
             lesson['exercise_content_status']='AUTHORED DRAFT'
-            lesson['audio_status']='MISSING — blocks release'
+            lesson['audio_status']='EMPTY BY OWNER REQUEST — audio task #199'
             ex=[]
             def add(typ, question, ar, answer, options, items, skill, **extra):
                 n=len(ex)+1
@@ -237,7 +237,7 @@ def build():
             for e in ex:
                 assert e['id'] not in source_ids
                 source_ids.add(e['id'])
-    result={'kind':'authored-content-draft','status':'NOT RELEASE READY — missing audio, examples, fluent review and count reconciliation',
+    result={'kind':'authored-content-draft','status':'AUTHORED DRAFT — fluent review and count reconciliation pending; audio empty by owner request',
         'course':{'id':'turkish-journey','name':'Turkish A1 — Beginner','name_ar':'التركية A1 — مبتدئ','name_target':'Türkçe A1 — Başlangıç',
             'language':'Turkish','level':'A1','locale':'tr-TR','is_published':0,
             'description':'An original beginner draft for greetings, everyday needs and basic travel in standard Turkish.',
@@ -246,7 +246,7 @@ def build():
         'release_blockers':{'audio':'96 listening tasks and 48 speaking tasks have no recordings; all vocabulary and guidebook audio missing',
             'native_review':'G2/G3/G4/G5 not reviewed','missing_vocabulary_examples':pending_examples,
             'vocabulary_counts':'187 core items obey the 10+4+3 lesson caps; they do not meet the conflicting 290–360 core target',
-            'platform':'Arabic match-option localization is not implemented; some fill-blank alternatives need fluent ambiguity checks'},
+            'platform':'Arabic match-option localization implemented on web; Flutter and fill-blank ambiguity review remain unverified'},
         'standards_note':'Uses approved theme/grammar order. Official YEE publication page verified; exact A1 grammar alignment not independently certified.',
         'sources':['https://yee.org.tr/tr/yayinlar/yedi-iklim-turkce-a1-ders-kitabi']}
     destination=ROOT/'turkish-a1-content.json'

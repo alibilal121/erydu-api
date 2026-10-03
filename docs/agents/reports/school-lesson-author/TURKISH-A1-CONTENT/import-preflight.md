@@ -38,3 +38,9 @@ Exit 2 means structural checks block importing; no writes occur. The prepared JS
 The owner accepts empty audio. This does not make the official listening audio audit pass.
 Audio replacement and another-agent handoff: [issue #199](https://github.com/alibilal121/erydu-api/issues/199).
 Only the owner merges.
+
+## Follow-up: draft imported on 2026-10-03
+
+The original preflight blocker above was resolved by applying the idempotent Arabic-example schema addition twice successfully. The transactional importer then loaded all 12 units, 48 lessons, 504 exercises, 187 vocabulary entries and 12 guidebooks. Read-back counts match. Every vocabulary item has an Arabic example translation; every guidebook has Arabic grammar and phrases. Exercise/vocabulary recording counts are both zero. The course is unpublished (is_published=0), available for Admin review. No existing course IDs or learner progress were modified.
+
+Backup: /home/eryducom/backups/turkish-draft-20261003T194623Z. The folder contains the original course/schema, an insert-ID manifest and matching metadata before correction. Independent review and full learner/app verification remain unverified. The API Arabic-example endpoint changes are pushed separately in PR #194 and have not been deployed because its live checkout has unrelated edits. Web missing-audio/Arabic-matching handling is deployed from commit 47a638e, with backup /home/eryducom/backups/web-empty-audio-20261003T195136Z.
