@@ -1,0 +1,2157 @@
+{
+  "kind": "partial-authored-course-draft",
+  "status": "ORIGINAL AUTHORING DRAFT — not imported or published; reviews pending",
+  "course": {
+    "id": "korean-topik1",
+    "language": "Korean",
+    "locale": "ko-KR",
+    "is_published": 0
+  },
+  "units": [
+    {
+      "id": "kor-t1-u10",
+      "title": "Health and Needs",
+      "title_ar": "الصحة والاحتياجات",
+      "title_target": "건강과 필요",
+      "order_number": 10,
+      "grammar_and_function": [
+        "아파요",
+        "-아야 / 어야 해요",
+        "-(으)세요",
+        "pharmacy"
+      ],
+      "sound_or_script": "ㅎ sound changes",
+      "guidebook_id": "kor-t1-u10-gb",
+      "guidebook_status": "AUTHORED DRAFT — review pending",
+      "vocabulary_status": "AUTHORED DRAFT — review pending",
+      "lessons": [
+        {
+          "id": "kor-t1-u10-l01",
+          "title": "Body words and describing pain",
+          "title_ar": "أعضاء الجسم ووصف الألم",
+          "title_target": "몸과 통증",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "아파요",
+            "이/가"
+          ],
+          "sound_or_script": "ㅎ sound changes",
+          "can_do": "Describe a fictional speaker’s discomfort.",
+          "can_do_ar": "وصف انزعاج متكلم خيالي.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u09-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "Body nouns take 이 after a final consonant and 가 otherwise in these statements. 아파요 is the taught polite form of 아프다. 목 can mean neck or throat; throat is explicit only in the stated scene. This unit teaches communication, not diagnoses.",
+          "explanation_ar": "تأخذ أسماء الأعضاء 이 بعد حرف ساكن نهائي و가 في غير ذلك في هذه العبارات. 아파요 الصيغة المهذبة المدرّسة من 아프다. قد تعني 목 الرقبة أو الحلق؛ يحدد الحلق في المشهد المذكور فقط. تعلم الوحدة التواصل لا التشخيص.",
+          "description": "Body nouns take 이 after a final consonant and 가 otherwise in these statements. 아파요 is the taught polite form of 아프다. 목 can mean neck or throat; throat is explicit only in the stated scene. This unit teaches communication, not diagnoses.",
+          "description_ar": "تأخذ أسماء الأعضاء 이 بعد حرف ساكن نهائي و가 في غير ذلك في هذه العبارات. 아파요 الصيغة المهذبة المدرّسة من 아프다. قد تعني 목 الرقبة أو الحلق؛ يحدد الحلق في المشهد المذكور فقط. تعلم الوحدة التواصل لا التشخيص.",
+          "new_vocabulary_ids": [
+            "kor-t1-v0210",
+            "kor-t1-v0211",
+            "kor-t1-v0212",
+            "kor-t1-v0213",
+            "kor-t1-v0214",
+            "kor-t1-v0215",
+            "kor-t1-v0216",
+            "kor-t1-v0217",
+            "kor-t1-v0218",
+            "kor-t1-v0219"
+          ],
+          "new_vocabulary_distribution_status": "PROPOSED — plan conflict pending",
+          "exercises": [
+            {
+              "id": "kor-t1-u10-l01-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I want to watch a film.",
+              "correct_answer": "영화를 보고 싶어요.",
+              "options": [
+                "공원에 갈 거예요.",
+                "영화를 보고 싶어요."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أريد مشاهدة فيلم.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0194"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l01-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I plan to go to the park.",
+              "correct_answer": "공원에 갈 거예요.",
+              "options": [
+                "공원에 갈 거예요.",
+                "영화를 보고 싶어요."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أنوي الذهاب إلى الحديقة العامة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0195"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l01-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "머리가 아파요.",
+              "options": [
+                "배",
+                "머리",
+                "손",
+                "머리가 아파요."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0216"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "머리가 아파요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l01-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "목이 아파요.",
+              "options": [
+                "목이 아파요.",
+                "손",
+                "머리",
+                "배"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0219"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "목이 아파요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l01-ex05",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: ____ 아파요. Meaning: My stomach hurts.",
+              "correct_answer": "배가",
+              "options": [
+                "머리가",
+                "배가",
+                "손이"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: ____ 아파요. المعنى: بطني يؤلمني.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0217"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u10-l01-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: ____ 아파요. Meaning: My hand hurts.",
+              "correct_answer": "손이",
+              "options": [
+                "손이",
+                "배가",
+                "머리가"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: ____ 아파요. المعنى: يدي تؤلمني.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0218"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u10-l01-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: My head hurts.",
+              "correct_answer": "머리가 아파요.",
+              "options": [
+                "아파요.",
+                "머리가"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: رأسي يؤلمني.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0216"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "머리가",
+                  "아파요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u10-l01-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "머리",
+                "head",
+                "배",
+                "stomach / abdomen",
+                "손",
+                "hand",
+                "발",
+                "foot",
+                "목",
+                "throat / neck",
+                "아파요",
+                "hurts / is painful (polite)"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "머리",
+                    "رأس",
+                    "배",
+                    "بطن",
+                    "손",
+                    "يد",
+                    "발",
+                    "قدم",
+                    "목",
+                    "حلق أو رقبة",
+                    "아파요",
+                    "يؤلم بصيغة مهذبة"
+                  ]
+                },
+                "vocab_ids": [
+                  "kor-t1-v0210",
+                  "kor-t1-v0211",
+                  "kor-t1-v0212",
+                  "kor-t1-v0213",
+                  "kor-t1-v0214",
+                  "kor-t1-v0215"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u10-l01-ex09",
+              "type": "true-false",
+              "question": "Does 머리 mean head?",
+              "correct_answer": "true",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «머리» «رأس»؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0210"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u10-l01-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: My stomach hurts.",
+              "correct_answer": "배가 아파요.",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: بطني يؤلمني.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0217"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "배가 아파요.",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kor-t1-u10-l02",
+          "title": "Needs, an appointment and a pharmacy",
+          "title_ar": "احتياجات وموعد وصيدلية",
+          "title_target": "필요와 약속",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "필요해요",
+            "가야 해요"
+          ],
+          "sound_or_script": "ㅎ sound changes",
+          "can_do": "State a need and an obligation in an appointment scene.",
+          "can_do_ar": "ذكر حاجة والتزام في مشهد موعد.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u10-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "필요해요 means need. 가야 해요 states the fictional speaker’s obligation to attend their appointment, not clinical advice to the learner. 가다 yields 가야; this limited example does not certify all 아야/어야 forms. Pharmacy location reuses earlier 어디 and 있어요.",
+          "explanation_ar": "تعني 필요해요 الحاجة. تعبر 가야 해요 عن التزام متكلم خيالي بموعده لا نصيحة سريرية للمتعلم. تعطي 가다 صيغة 가야؛ لا يثبت هذا المثال المحدود إتقان جميع صيغ 아야/어야. يعيد مكان الصيدلية استعمال 어디 و있어요 من قبل.",
+          "description": "필요해요 means need. 가야 해요 states the fictional speaker’s obligation to attend their appointment, not clinical advice to the learner. 가다 yields 가야; this limited example does not certify all 아야/어야 forms. Pharmacy location reuses earlier 어디 and 있어요.",
+          "description_ar": "تعني 필요해요 الحاجة. تعبر 가야 해요 عن التزام متكلم خيالي بموعده لا نصيحة سريرية للمتعلم. تعطي 가다 صيغة 가야؛ لا يثبت هذا المثال المحدود إتقان جميع صيغ 아야/어야. يعيد مكان الصيدلية استعمال 어디 و있어요 من قبل.",
+          "new_vocabulary_ids": [
+            "kor-t1-v0220",
+            "kor-t1-v0221",
+            "kor-t1-v0222",
+            "kor-t1-v0223",
+            "kor-t1-v0224",
+            "kor-t1-v0225",
+            "kor-t1-v0226",
+            "kor-t1-v0227"
+          ],
+          "new_vocabulary_distribution_status": "PROPOSED — plan conflict pending",
+          "exercises": [
+            {
+              "id": "kor-t1-u10-l02-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: head",
+              "correct_answer": "머리",
+              "options": [
+                "배",
+                "발",
+                "손",
+                "머리"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: رأس",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0210"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l02-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: My hand hurts.",
+              "correct_answer": "손이 아파요.",
+              "options": [
+                "손",
+                "머리",
+                "손이 아파요.",
+                "배"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: يدي تؤلمني.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0218"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l02-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "도움이 필요해요.",
+              "options": [
+                "배",
+                "머리",
+                "도움이 필요해요.",
+                "손"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0224"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "도움이 필요해요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l02-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "약국은 어디에 있어요?",
+              "options": [
+                "머리",
+                "손",
+                "약국은 어디에 있어요?",
+                "배"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0227"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "약국은 어디에 있어요?",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l02-ex05",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: ____ 필요해요. Meaning: I need an interpreter.",
+              "correct_answer": "통역사가",
+              "options": [
+                "머리가",
+                "통역사가",
+                "도움이"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: ____ 필요해요. المعنى: أحتاج إلى مترجم شفوي.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0225"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u10-l02-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: 병원에 ____ 해요. Meaning: I have to go to the hospital (the speaker’s appointment).",
+              "correct_answer": "가야",
+              "options": [
+                "수",
+                "가야",
+                "보고"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: 병원에 ____ 해요. المعنى: علي الذهاب إلى المستشفى لموعد المتكلم.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0226"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u10-l02-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: I have to go to the hospital (the speaker’s appointment).",
+              "correct_answer": "병원에 가야 해요.",
+              "options": [
+                "해요.",
+                "가야",
+                "병원에"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: علي الذهاب إلى المستشفى لموعد المتكلم.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0226"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "병원에",
+                  "가야",
+                  "해요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u10-l02-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "병원",
+                "hospital",
+                "약국",
+                "pharmacy",
+                "통역사",
+                "interpreter",
+                "도움",
+                "help / assistance",
+                "도움이 필요해요.",
+                "I need help.",
+                "통역사가 필요해요.",
+                "I need an interpreter."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "병원",
+                    "مستشفى",
+                    "약국",
+                    "صيدلية",
+                    "통역사",
+                    "مترجم شفوي",
+                    "도움",
+                    "مساعدة",
+                    "도움이 필요해요.",
+                    "أحتاج إلى مساعدة.",
+                    "통역사가 필요해요.",
+                    "أحتاج إلى مترجم شفوي."
+                  ]
+                },
+                "vocab_ids": [
+                  "kor-t1-v0220",
+                  "kor-t1-v0221",
+                  "kor-t1-v0222",
+                  "kor-t1-v0223",
+                  "kor-t1-v0224",
+                  "kor-t1-v0225"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u10-l02-ex09",
+              "type": "true-false",
+              "question": "Does 도움이 필요해요. mean I want to swim.?",
+              "correct_answer": "false",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «도움이 필요해요.» «أريد السباحة.»؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0224"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u10-l02-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: Where is the pharmacy?",
+              "correct_answer": "약국은 어디에 있어요?",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: أين الصيدلية؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0227"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "약국은 어디에 있어요?",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kor-t1-u10-l03",
+          "title": "Polite help and communication requests",
+          "title_ar": "طلبات المساعدة والتواصل المهذبة",
+          "title_target": "부탁",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "limited 으세요/세요",
+            "아/어 주세요"
+          ],
+          "sound_or_script": "ㅎ sound changes",
+          "can_do": "Ask someone to repeat or speak slowly.",
+          "can_do_ar": "طلب الإعادة أو التحدث ببطء.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u10-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "기다리다 gives 기다리세요; 앉다 has a final consonant and gives 앉으세요. Requests with 주세요 include 말해 주세요 and 불러 주세요; 불러 from 부르다 is a limited irregular form. 도와주세요 is the taught lexicalized help request, whose internal spelling must not gain a space when rendered. Reception directions are fictional, not treatment.",
+          "explanation_ar": "تعطي 기다리다 صيغة 기다리세요؛ ولـ앉다 ساكن نهائي فتعطي 앉으세요. تشمل طلبات 주세요 صيغتي 말해 주세요 و불러 주세요؛ 불러 من 부르다 صيغة غير منتظمة محدودة. 도와주세요 طلب المساعدة المدرّس ولا تضاف مسافة داخل تهجئته عند العرض. توجيهات الاستقبال خيالية لا علاجية.",
+          "description": "기다리다 gives 기다리세요; 앉다 has a final consonant and gives 앉으세요. Requests with 주세요 include 말해 주세요 and 불러 주세요; 불러 from 부르다 is a limited irregular form. 도와주세요 is the taught lexicalized help request, whose internal spelling must not gain a space when rendered. Reception directions are fictional, not treatment.",
+          "description_ar": "تعطي 기다리다 صيغة 기다리세요؛ ولـ앉다 ساكن نهائي فتعطي 앉으세요. تشمل طلبات 주세요 صيغتي 말해 주세요 و불러 주세요؛ 불러 من 부르다 صيغة غير منتظمة محدودة. 도와주세요 طلب المساعدة المدرّس ولا تضاف مسافة داخل تهجئته عند العرض. توجيهات الاستقبال خيالية لا علاجية.",
+          "new_vocabulary_ids": [
+            "kor-t1-v0228",
+            "kor-t1-v0229",
+            "kor-t1-v0230",
+            "kor-t1-v0231",
+            "kor-t1-v0232",
+            "kor-t1-v0233"
+          ],
+          "new_vocabulary_distribution_status": "PROPOSED — plan conflict pending",
+          "exercises": [
+            {
+              "id": "kor-t1-u10-l03-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I need help.",
+              "correct_answer": "도움이 필요해요.",
+              "options": [
+                "배",
+                "손",
+                "머리",
+                "도움이 필요해요."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أحتاج إلى مساعدة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0224"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l03-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Where is the pharmacy?",
+              "correct_answer": "약국은 어디에 있어요?",
+              "options": [
+                "손",
+                "머리",
+                "배",
+                "약국은 어디에 있어요?"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أين الصيدلية؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0227"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l03-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "도와주세요.",
+              "options": [
+                "도와주세요.",
+                "머리",
+                "배",
+                "손"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0228"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "도와주세요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l03-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "통역사를 불러 주세요.",
+              "options": [
+                "손",
+                "배",
+                "통역사를 불러 주세요.",
+                "머리"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0233"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "통역사를 불러 주세요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l03-ex05",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: ____ 말해 주세요. Meaning: Please say it again.",
+              "correct_answer": "다시",
+              "options": [
+                "다시",
+                "여기에",
+                "천천히"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: ____ 말해 주세요. المعنى: قل ذلك مرة أخرى من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0230"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u10-l03-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: ____ 말해 주세요. Meaning: Please speak slowly.",
+              "correct_answer": "천천히",
+              "options": [
+                "천천히",
+                "다시",
+                "여기에"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: ____ 말해 주세요. المعنى: تحدث ببطء من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0231"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u10-l03-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: Please sit here.",
+              "correct_answer": "여기에 앉으세요.",
+              "options": [
+                "앉으세요.",
+                "여기에"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: اجلس هنا من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0232"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "여기에",
+                  "앉으세요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u10-l03-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "도와주세요.",
+                "Please help me.",
+                "기다리세요.",
+                "Please wait.",
+                "다시 말해 주세요.",
+                "Please say it again.",
+                "천천히 말해 주세요.",
+                "Please speak slowly.",
+                "여기에 앉으세요.",
+                "Please sit here.",
+                "통역사를 불러 주세요.",
+                "Please call an interpreter."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "도와주세요.",
+                    "ساعدني من فضلك.",
+                    "기다리세요.",
+                    "انتظر من فضلك.",
+                    "다시 말해 주세요.",
+                    "قل ذلك مرة أخرى من فضلك.",
+                    "천천히 말해 주세요.",
+                    "تحدث ببطء من فضلك.",
+                    "여기에 앉으세요.",
+                    "اجلس هنا من فضلك.",
+                    "통역사를 불러 주세요.",
+                    "استدعِ مترجمًا شفويًا من فضلك."
+                  ]
+                },
+                "vocab_ids": [
+                  "kor-t1-v0228",
+                  "kor-t1-v0229",
+                  "kor-t1-v0230",
+                  "kor-t1-v0231",
+                  "kor-t1-v0232",
+                  "kor-t1-v0233"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u10-l03-ex09",
+              "type": "true-false",
+              "question": "Does 기다리세요. mean Please wait.?",
+              "correct_answer": "true",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «기다리세요.» «انتظر من فضلك.»؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0229"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u10-l03-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: Please speak slowly.",
+              "correct_answer": "천천히 말해 주세요.",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: تحدث ببطء من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0231"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "천천히 말해 주세요.",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kor-t1-u10-l04",
+          "title": "Unit 10 checkpoint",
+          "title_ar": "مراجعة الوحدة 10",
+          "title_target": "단원 복습 10",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "pain",
+            "needs",
+            "requests"
+          ],
+          "sound_or_script": "ㅎ sound changes",
+          "can_do": "Use help phrases with no new entries.",
+          "can_do_ar": "استخدام عبارات المساعدة دون مفردات جديدة.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u10-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "Retrieve taught phrases in an explicit fictional reception scene. No clinical competence is certified.",
+          "explanation_ar": "استرجع العبارات المدرّسة في مشهد استقبال خيالي واضح. لا اعتماد لكفاءة سريرية.",
+          "description": "Retrieve taught phrases in an explicit fictional reception scene. No clinical competence is certified.",
+          "description_ar": "استرجع العبارات المدرّسة في مشهد استقبال خيالي واضح. لا اعتماد لكفاءة سريرية.",
+          "new_vocabulary_ids": [],
+          "new_vocabulary_distribution_status": "PROPOSED — plan conflict pending",
+          "exercises": [
+            {
+              "id": "kor-t1-u10-l04-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: My throat hurts (this scene).",
+              "correct_answer": "목이 아파요.",
+              "options": [
+                "머리",
+                "목이 아파요.",
+                "손",
+                "배"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: حلقي يؤلمني في هذا المشهد.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0219"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l04-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I have to go to the hospital (the speaker’s appointment).",
+              "correct_answer": "병원에 가야 해요.",
+              "options": [
+                "머리",
+                "배",
+                "병원에 가야 해요.",
+                "손"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: علي الذهاب إلى المستشفى لموعد المتكلم.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0226"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l04-ex03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Please say it again.",
+              "correct_answer": "다시 말해 주세요.",
+              "options": [
+                "머리",
+                "배",
+                "손",
+                "다시 말해 주세요."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: قل ذلك مرة أخرى من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0230"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l04-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "통역사가 필요해요.",
+              "options": [
+                "머리",
+                "손",
+                "배",
+                "통역사가 필요해요."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0225"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "통역사가 필요해요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l04-ex05",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "기다리세요.",
+              "options": [
+                "기다리세요.",
+                "손",
+                "배",
+                "머리"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0229"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "기다리세요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l04-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: ____ 아파요. Meaning: My head hurts.",
+              "correct_answer": "머리가",
+              "options": [
+                "손이",
+                "배가",
+                "머리가"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: ____ 아파요. المعنى: رأسي يؤلمني.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0216"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l04-ex07",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: 도움이 ____ Meaning: I need help.",
+              "correct_answer": "필요해요.",
+              "options": [
+                "아파요.",
+                "없어요.",
+                "필요해요."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: 도움이 ____ المعنى: أحتاج إلى مساعدة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0224"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l04-ex08",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: 통역사를 ____ 주세요. Meaning: Please call an interpreter.",
+              "correct_answer": "불러",
+              "options": [
+                "불러",
+                "기다려",
+                "말해"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: 통역사를 ____ 주세요. المعنى: استدعِ مترجمًا شفويًا من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0233"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l04-ex09",
+              "type": "word-order",
+              "question": "Build the taught statement: Please call an interpreter.",
+              "correct_answer": "통역사를 불러 주세요.",
+              "options": [
+                "주세요.",
+                "불러",
+                "통역사를"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: استدعِ مترجمًا شفويًا من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0233"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "word_order_tokens": [
+                  "통역사를",
+                  "불러",
+                  "주세요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u10-l04-ex10",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "병원",
+                "hospital",
+                "약국",
+                "pharmacy",
+                "머리",
+                "head",
+                "목",
+                "throat / neck"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "병원",
+                    "مستشفى",
+                    "약국",
+                    "صيدلية",
+                    "머리",
+                    "رأس",
+                    "목",
+                    "حلق أو رقبة"
+                  ]
+                },
+                "vocab_ids": [
+                  "kor-t1-v0220",
+                  "kor-t1-v0221",
+                  "kor-t1-v0210",
+                  "kor-t1-v0214"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l04-ex11",
+              "type": "true-false",
+              "question": "Does 약국 mean hospital?",
+              "correct_answer": "false",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «약국» «مستشفى»؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0221"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u10-l04-ex12",
+              "type": "speaking",
+              "question": "Say the taught expression for: Please help me.",
+              "correct_answer": "도와주세요.",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: ساعدني من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0228"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "도와주세요.",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "key": "head",
+          "target": "머리",
+          "en": "head",
+          "ar": "رأس",
+          "introduced_in": 1,
+          "id": "kor-t1-v0210",
+          "word": "머리",
+          "translation": "head",
+          "translation_ar": "رأس",
+          "audio_url": null,
+          "example_sentence": "머리",
+          "example_translation": "head",
+          "example_translation_ar": "رأس",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "stomach",
+          "target": "배",
+          "en": "stomach / abdomen",
+          "ar": "بطن",
+          "introduced_in": 1,
+          "id": "kor-t1-v0211",
+          "word": "배",
+          "translation": "stomach / abdomen",
+          "translation_ar": "بطن",
+          "audio_url": null,
+          "example_sentence": "배",
+          "example_translation": "stomach / abdomen",
+          "example_translation_ar": "بطن",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "hand",
+          "target": "손",
+          "en": "hand",
+          "ar": "يد",
+          "introduced_in": 1,
+          "id": "kor-t1-v0212",
+          "word": "손",
+          "translation": "hand",
+          "translation_ar": "يد",
+          "audio_url": null,
+          "example_sentence": "손",
+          "example_translation": "hand",
+          "example_translation_ar": "يد",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "foot",
+          "target": "발",
+          "en": "foot",
+          "ar": "قدم",
+          "introduced_in": 1,
+          "id": "kor-t1-v0213",
+          "word": "발",
+          "translation": "foot",
+          "translation_ar": "قدم",
+          "audio_url": null,
+          "example_sentence": "발",
+          "example_translation": "foot",
+          "example_translation_ar": "قدم",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "throat",
+          "target": "목",
+          "en": "throat / neck",
+          "ar": "حلق أو رقبة",
+          "introduced_in": 1,
+          "id": "kor-t1-v0214",
+          "word": "목",
+          "translation": "throat / neck",
+          "translation_ar": "حلق أو رقبة",
+          "audio_url": null,
+          "example_sentence": "목",
+          "example_translation": "throat / neck",
+          "example_translation_ar": "حلق أو رقبة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "pain",
+          "target": "아파요",
+          "en": "hurts / is painful (polite)",
+          "ar": "يؤلم بصيغة مهذبة",
+          "introduced_in": 1,
+          "id": "kor-t1-v0215",
+          "word": "아파요",
+          "translation": "hurts / is painful (polite)",
+          "translation_ar": "يؤلم بصيغة مهذبة",
+          "audio_url": null,
+          "example_sentence": "아파요",
+          "example_translation": "hurts / is painful (polite)",
+          "example_translation_ar": "يؤلم بصيغة مهذبة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "head_pain",
+          "target": "머리가 아파요.",
+          "en": "My head hurts.",
+          "ar": "رأسي يؤلمني.",
+          "introduced_in": 1,
+          "tokens": [
+            "머리가",
+            "아파요."
+          ],
+          "id": "kor-t1-v0216",
+          "word": "머리가 아파요.",
+          "translation": "My head hurts.",
+          "translation_ar": "رأسي يؤلمني.",
+          "audio_url": null,
+          "example_sentence": "머리가 아파요.",
+          "example_translation": "My head hurts.",
+          "example_translation_ar": "رأسي يؤلمني.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "stomach_pain",
+          "target": "배가 아파요.",
+          "en": "My stomach hurts.",
+          "ar": "بطني يؤلمني.",
+          "introduced_in": 1,
+          "tokens": [
+            "배가",
+            "아파요."
+          ],
+          "id": "kor-t1-v0217",
+          "word": "배가 아파요.",
+          "translation": "My stomach hurts.",
+          "translation_ar": "بطني يؤلمني.",
+          "audio_url": null,
+          "example_sentence": "배가 아파요.",
+          "example_translation": "My stomach hurts.",
+          "example_translation_ar": "بطني يؤلمني.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "hand_pain",
+          "target": "손이 아파요.",
+          "en": "My hand hurts.",
+          "ar": "يدي تؤلمني.",
+          "introduced_in": 1,
+          "tokens": [
+            "손이",
+            "아파요."
+          ],
+          "id": "kor-t1-v0218",
+          "word": "손이 아파요.",
+          "translation": "My hand hurts.",
+          "translation_ar": "يدي تؤلمني.",
+          "audio_url": null,
+          "example_sentence": "손이 아파요.",
+          "example_translation": "My hand hurts.",
+          "example_translation_ar": "يدي تؤلمني.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "throat_pain",
+          "target": "목이 아파요.",
+          "en": "My throat hurts (this scene).",
+          "ar": "حلقي يؤلمني في هذا المشهد.",
+          "introduced_in": 1,
+          "tokens": [
+            "목이",
+            "아파요."
+          ],
+          "id": "kor-t1-v0219",
+          "word": "목이 아파요.",
+          "translation": "My throat hurts (this scene).",
+          "translation_ar": "حلقي يؤلمني في هذا المشهد.",
+          "audio_url": null,
+          "example_sentence": "목이 아파요.",
+          "example_translation": "My throat hurts (this scene).",
+          "example_translation_ar": "حلقي يؤلمني في هذا المشهد.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "hospital",
+          "target": "병원",
+          "en": "hospital",
+          "ar": "مستشفى",
+          "introduced_in": 2,
+          "id": "kor-t1-v0220",
+          "word": "병원",
+          "translation": "hospital",
+          "translation_ar": "مستشفى",
+          "audio_url": null,
+          "example_sentence": "병원",
+          "example_translation": "hospital",
+          "example_translation_ar": "مستشفى",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "pharmacy",
+          "target": "약국",
+          "en": "pharmacy",
+          "ar": "صيدلية",
+          "introduced_in": 2,
+          "id": "kor-t1-v0221",
+          "word": "약국",
+          "translation": "pharmacy",
+          "translation_ar": "صيدلية",
+          "audio_url": null,
+          "example_sentence": "약국",
+          "example_translation": "pharmacy",
+          "example_translation_ar": "صيدلية",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "interpreter",
+          "target": "통역사",
+          "en": "interpreter",
+          "ar": "مترجم شفوي",
+          "introduced_in": 2,
+          "id": "kor-t1-v0222",
+          "word": "통역사",
+          "translation": "interpreter",
+          "translation_ar": "مترجم شفوي",
+          "audio_url": null,
+          "example_sentence": "통역사",
+          "example_translation": "interpreter",
+          "example_translation_ar": "مترجم شفوي",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "help",
+          "target": "도움",
+          "en": "help / assistance",
+          "ar": "مساعدة",
+          "introduced_in": 2,
+          "id": "kor-t1-v0223",
+          "word": "도움",
+          "translation": "help / assistance",
+          "translation_ar": "مساعدة",
+          "audio_url": null,
+          "example_sentence": "도움",
+          "example_translation": "help / assistance",
+          "example_translation_ar": "مساعدة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "need_help",
+          "target": "도움이 필요해요.",
+          "en": "I need help.",
+          "ar": "أحتاج إلى مساعدة.",
+          "introduced_in": 2,
+          "tokens": [
+            "도움이",
+            "필요해요."
+          ],
+          "id": "kor-t1-v0224",
+          "word": "도움이 필요해요.",
+          "translation": "I need help.",
+          "translation_ar": "أحتاج إلى مساعدة.",
+          "audio_url": null,
+          "example_sentence": "도움이 필요해요.",
+          "example_translation": "I need help.",
+          "example_translation_ar": "أحتاج إلى مساعدة.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "need_interpreter",
+          "target": "통역사가 필요해요.",
+          "en": "I need an interpreter.",
+          "ar": "أحتاج إلى مترجم شفوي.",
+          "introduced_in": 2,
+          "tokens": [
+            "통역사가",
+            "필요해요."
+          ],
+          "id": "kor-t1-v0225",
+          "word": "통역사가 필요해요.",
+          "translation": "I need an interpreter.",
+          "translation_ar": "أحتاج إلى مترجم شفوي.",
+          "audio_url": null,
+          "example_sentence": "통역사가 필요해요.",
+          "example_translation": "I need an interpreter.",
+          "example_translation_ar": "أحتاج إلى مترجم شفوي.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "must_go",
+          "target": "병원에 가야 해요.",
+          "en": "I have to go to the hospital (the speaker’s appointment).",
+          "ar": "علي الذهاب إلى المستشفى لموعد المتكلم.",
+          "introduced_in": 2,
+          "tokens": [
+            "병원에",
+            "가야",
+            "해요."
+          ],
+          "id": "kor-t1-v0226",
+          "word": "병원에 가야 해요.",
+          "translation": "I have to go to the hospital (the speaker’s appointment).",
+          "translation_ar": "علي الذهاب إلى المستشفى لموعد المتكلم.",
+          "audio_url": null,
+          "example_sentence": "병원에 가야 해요.",
+          "example_translation": "I have to go to the hospital (the speaker’s appointment).",
+          "example_translation_ar": "علي الذهاب إلى المستشفى لموعد المتكلم.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "pharmacy_where",
+          "target": "약국은 어디에 있어요?",
+          "en": "Where is the pharmacy?",
+          "ar": "أين الصيدلية؟",
+          "introduced_in": 2,
+          "tokens": [
+            "약국은",
+            "어디에",
+            "있어요?"
+          ],
+          "id": "kor-t1-v0227",
+          "word": "약국은 어디에 있어요?",
+          "translation": "Where is the pharmacy?",
+          "translation_ar": "أين الصيدلية؟",
+          "audio_url": null,
+          "example_sentence": "약국은 어디에 있어요?",
+          "example_translation": "Where is the pharmacy?",
+          "example_translation_ar": "أين الصيدلية؟",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "help_me",
+          "target": "도와주세요.",
+          "en": "Please help me.",
+          "ar": "ساعدني من فضلك.",
+          "introduced_in": 3,
+          "tokens": [
+            "도와주세요."
+          ],
+          "id": "kor-t1-v0228",
+          "word": "도와주세요.",
+          "translation": "Please help me.",
+          "translation_ar": "ساعدني من فضلك.",
+          "audio_url": null,
+          "example_sentence": "도와주세요.",
+          "example_translation": "Please help me.",
+          "example_translation_ar": "ساعدني من فضلك.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "wait",
+          "target": "기다리세요.",
+          "en": "Please wait.",
+          "ar": "انتظر من فضلك.",
+          "introduced_in": 3,
+          "tokens": [
+            "기다리세요."
+          ],
+          "id": "kor-t1-v0229",
+          "word": "기다리세요.",
+          "translation": "Please wait.",
+          "translation_ar": "انتظر من فضلك.",
+          "audio_url": null,
+          "example_sentence": "기다리세요.",
+          "example_translation": "Please wait.",
+          "example_translation_ar": "انتظر من فضلك.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "say_again",
+          "target": "다시 말해 주세요.",
+          "en": "Please say it again.",
+          "ar": "قل ذلك مرة أخرى من فضلك.",
+          "introduced_in": 3,
+          "tokens": [
+            "다시",
+            "말해",
+            "주세요."
+          ],
+          "id": "kor-t1-v0230",
+          "word": "다시 말해 주세요.",
+          "translation": "Please say it again.",
+          "translation_ar": "قل ذلك مرة أخرى من فضلك.",
+          "audio_url": null,
+          "example_sentence": "다시 말해 주세요.",
+          "example_translation": "Please say it again.",
+          "example_translation_ar": "قل ذلك مرة أخرى من فضلك.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "slowly",
+          "target": "천천히 말해 주세요.",
+          "en": "Please speak slowly.",
+          "ar": "تحدث ببطء من فضلك.",
+          "introduced_in": 3,
+          "tokens": [
+            "천천히",
+            "말해",
+            "주세요."
+          ],
+          "id": "kor-t1-v0231",
+          "word": "천천히 말해 주세요.",
+          "translation": "Please speak slowly.",
+          "translation_ar": "تحدث ببطء من فضلك.",
+          "audio_url": null,
+          "example_sentence": "천천히 말해 주세요.",
+          "example_translation": "Please speak slowly.",
+          "example_translation_ar": "تحدث ببطء من فضلك.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "sit",
+          "target": "여기에 앉으세요.",
+          "en": "Please sit here.",
+          "ar": "اجلس هنا من فضلك.",
+          "introduced_in": 3,
+          "tokens": [
+            "여기에",
+            "앉으세요."
+          ],
+          "id": "kor-t1-v0232",
+          "word": "여기에 앉으세요.",
+          "translation": "Please sit here.",
+          "translation_ar": "اجلس هنا من فضلك.",
+          "audio_url": null,
+          "example_sentence": "여기에 앉으세요.",
+          "example_translation": "Please sit here.",
+          "example_translation_ar": "اجلس هنا من فضلك.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "call",
+          "target": "통역사를 불러 주세요.",
+          "en": "Please call an interpreter.",
+          "ar": "استدعِ مترجمًا شفويًا من فضلك.",
+          "introduced_in": 3,
+          "tokens": [
+            "통역사를",
+            "불러",
+            "주세요."
+          ],
+          "id": "kor-t1-v0233",
+          "word": "통역사를 불러 주세요.",
+          "translation": "Please call an interpreter.",
+          "translation_ar": "استدعِ مترجمًا شفويًا من فضلك.",
+          "audio_url": null,
+          "example_sentence": "통역사를 불러 주세요.",
+          "example_translation": "Please call an interpreter.",
+          "example_translation_ar": "استدعِ مترجمًا شفويًا من فضلك.",
+          "review": "NOT REVIEWED"
+        }
+      ],
+      "guidebook": {
+        "id": "kor-t1-u10-gb",
+        "review": "NOT REVIEWED",
+        "grammar_notes": [
+          {
+            "title": "Body words and describing pain",
+            "title_ar": "أعضاء الجسم ووصف الألم",
+            "rule": "Body nouns take 이 after a final consonant and 가 otherwise in these statements. 아파요 is the taught polite form of 아프다. 목 can mean neck or throat; throat is explicit only in the stated scene. This unit teaches communication, not diagnoses.",
+            "rule_ar": "تأخذ أسماء الأعضاء 이 بعد حرف ساكن نهائي و가 في غير ذلك في هذه العبارات. 아파요 الصيغة المهذبة المدرّسة من 아프다. قد تعني 목 الرقبة أو الحلق؛ يحدد الحلق في المشهد المذكور فقط. تعلم الوحدة التواصل لا التشخيص."
+          },
+          {
+            "title": "Needs, an appointment and a pharmacy",
+            "title_ar": "احتياجات وموعد وصيدلية",
+            "rule": "필요해요 means need. 가야 해요 states the fictional speaker’s obligation to attend their appointment, not clinical advice to the learner. 가다 yields 가야; this limited example does not certify all 아야/어야 forms. Pharmacy location reuses earlier 어디 and 있어요.",
+            "rule_ar": "تعني 필요해요 الحاجة. تعبر 가야 해요 عن التزام متكلم خيالي بموعده لا نصيحة سريرية للمتعلم. تعطي 가다 صيغة 가야؛ لا يثبت هذا المثال المحدود إتقان جميع صيغ 아야/어야. يعيد مكان الصيدلية استعمال 어디 و있어요 من قبل."
+          },
+          {
+            "title": "Polite help and communication requests",
+            "title_ar": "طلبات المساعدة والتواصل المهذبة",
+            "rule": "기다리다 gives 기다리세요; 앉다 has a final consonant and gives 앉으세요. Requests with 주세요 include 말해 주세요 and 불러 주세요; 불러 from 부르다 is a limited irregular form. 도와주세요 is the taught lexicalized help request, whose internal spelling must not gain a space when rendered. Reception directions are fictional, not treatment.",
+            "rule_ar": "تعطي 기다리다 صيغة 기다리세요؛ ولـ앉다 ساكن نهائي فتعطي 앉으세요. تشمل طلبات 주세요 صيغتي 말해 주세요 و불러 주세요؛ 불러 من 부르다 صيغة غير منتظمة محدودة. 도와주세요 طلب المساعدة المدرّس ولا تضاف مسافة داخل تهجئته عند العرض. توجيهات الاستقبال خيالية لا علاجية."
+          }
+        ],
+        "key_phrases": [
+          {
+            "phrase": "머리가 아파요.",
+            "translation": "My head hurts.",
+            "audio_url": null
+          },
+          {
+            "phrase": "배가 아파요.",
+            "translation": "My stomach hurts.",
+            "audio_url": null
+          },
+          {
+            "phrase": "손이 아파요.",
+            "translation": "My hand hurts.",
+            "audio_url": null
+          },
+          {
+            "phrase": "목이 아파요.",
+            "translation": "My throat hurts (this scene).",
+            "audio_url": null
+          },
+          {
+            "phrase": "도움이 필요해요.",
+            "translation": "I need help.",
+            "audio_url": null
+          },
+          {
+            "phrase": "통역사가 필요해요.",
+            "translation": "I need an interpreter.",
+            "audio_url": null
+          },
+          {
+            "phrase": "병원에 가야 해요.",
+            "translation": "I have to go to the hospital (the speaker’s appointment).",
+            "audio_url": null
+          },
+          {
+            "phrase": "약국은 어디에 있어요?",
+            "translation": "Where is the pharmacy?",
+            "audio_url": null
+          },
+          {
+            "phrase": "도와주세요.",
+            "translation": "Please help me.",
+            "audio_url": null
+          },
+          {
+            "phrase": "기다리세요.",
+            "translation": "Please wait.",
+            "audio_url": null
+          },
+          {
+            "phrase": "다시 말해 주세요.",
+            "translation": "Please say it again.",
+            "audio_url": null
+          },
+          {
+            "phrase": "천천히 말해 주세요.",
+            "translation": "Please speak slowly.",
+            "audio_url": null
+          },
+          {
+            "phrase": "여기에 앉으세요.",
+            "translation": "Please sit here.",
+            "audio_url": null
+          },
+          {
+            "phrase": "통역사를 불러 주세요.",
+            "translation": "Please call an interpreter.",
+            "audio_url": null
+          }
+        ],
+        "key_phrases_ar": [
+          {
+            "phrase": "머리가 아파요.",
+            "translation": "رأسي يؤلمني.",
+            "audio_url": null
+          },
+          {
+            "phrase": "배가 아파요.",
+            "translation": "بطني يؤلمني.",
+            "audio_url": null
+          },
+          {
+            "phrase": "손이 아파요.",
+            "translation": "يدي تؤلمني.",
+            "audio_url": null
+          },
+          {
+            "phrase": "목이 아파요.",
+            "translation": "حلقي يؤلمني في هذا المشهد.",
+            "audio_url": null
+          },
+          {
+            "phrase": "도움이 필요해요.",
+            "translation": "أحتاج إلى مساعدة.",
+            "audio_url": null
+          },
+          {
+            "phrase": "통역사가 필요해요.",
+            "translation": "أحتاج إلى مترجم شفوي.",
+            "audio_url": null
+          },
+          {
+            "phrase": "병원에 가야 해요.",
+            "translation": "علي الذهاب إلى المستشفى لموعد المتكلم.",
+            "audio_url": null
+          },
+          {
+            "phrase": "약국은 어디에 있어요?",
+            "translation": "أين الصيدلية؟",
+            "audio_url": null
+          },
+          {
+            "phrase": "도와주세요.",
+            "translation": "ساعدني من فضلك.",
+            "audio_url": null
+          },
+          {
+            "phrase": "기다리세요.",
+            "translation": "انتظر من فضلك.",
+            "audio_url": null
+          },
+          {
+            "phrase": "다시 말해 주세요.",
+            "translation": "قل ذلك مرة أخرى من فضلك.",
+            "audio_url": null
+          },
+          {
+            "phrase": "천천히 말해 주세요.",
+            "translation": "تحدث ببطء من فضلك.",
+            "audio_url": null
+          },
+          {
+            "phrase": "여기에 앉으세요.",
+            "translation": "اجلس هنا من فضلك.",
+            "audio_url": null
+          },
+          {
+            "phrase": "통역사를 불러 주세요.",
+            "translation": "استدعِ مترجمًا شفويًا من فضلك.",
+            "audio_url": null
+          }
+        ],
+        "script_reference": {
+          "status": "Written forms only; pronunciation, ASR equivalence and Hangul reference review pending."
+        },
+        "pragmatics": "Original fictional learning situations. No assumptions about the learner’s identity or possessions. Independent language and Arabic review required.",
+        "pragmatics_ar": "مواقف تعلم خيالية أصلية. لا افتراضات عن هوية المتعلم أو ممتلكاته. تلزم مراجعة مستقلة للغة والعربية."
+      }
+    }
+  ],
+  "release_blockers": [
+    "Independent language/Arabic/level/platform review pending.",
+    "No recordings by owner instruction; listening unavailable.",
+    "Proposed 10/8/6 entries require resolution of conflicting architecture vocabulary limits.",
+    "Sound objectives, ASR equivalence, individual images and authenticated web/Flutter not verified.",
+    "Full N5/TOPIK level mapping remains unverified.",
+    "Units 11–12 unfinished."
+  ],
+  "sources": [
+    {
+      "url": "https://krdict.korean.go.kr/kor/dicMarinerSearch/search",
+      "use": "Official beginner pharmacy communication scope; original scenarios, no prescribing."
+    },
+    {
+      "url": "https://www.korean.go.kr/kornorms/m/m_regltn.do",
+      "use": "Official 아/어 joining rules consulted; full irregular review still pending."
+    }
+  ],
+  "previous_unit_dependencies": [
+    "kor-t1-v0194",
+    "kor-t1-v0195"
+  ],
+  "authoring_note": "Unit 10 only. Earlier unit IDs are preserved in its separate draft. Fixed phrases count as vocabulary entries, not independent lemmas."
+}
