@@ -25,11 +25,41 @@
 - **Backup path:** database dump before any migration; exact dump destination was not specified in the source facts, so this plan does not invent one. Preserve the saved hand-edit branch and prior application state before updating.
 - **Owner deploy steps from AGENTS.md §6 (not run by this agent):**
   ```
+  # API
+  mysqldump <database> > <owner-chosen-backup-path>
   cd ~/apps/erydu-api && git checkout main && git pull --ff-only origin main && npm ci
-  # apply ONLY the new numbered files in migrations/ that the PR added; then restart the app in cPanel -> Setup Node.js App
+  # apply ONLY the new numbered files in migrations/ that the PR added
+  # then restart the app in cPanel -> Setup Node.js App
   ```
-  In addition, take the database backup first with `mysqldump`; apply only `2026-09-28-agent-office.sql` and, only after the control PR is merged, `2026-09-30-agent-office-registry.sql`. Never run `npm run migrate` blindly. Do not overwrite the server's hand edits while reconciling the 14 commits.
+  Apply only `2026-09-28-agent-office.sql`, then (only after the control PR is merged) `2026-09-30-agent-office-registry.sql`. Never run `npm run migrate` blindly. Do not overwrite the server's hand edits while reconciling the 14 commits.
 - **How to verify:** `https://realtime.erydu.com/api/health` should return a healthy 200 response; `https://realtime.erydu.com/api/admin/agent-office/registry` should return 401 without login. Confirm the intended commit is present, only the listed migrations were applied, and the Node app restarted successfully.
 - **How to undo:** Stop the app, restore the database from the pre-migration dump if needed, restore the prior application state, and restore the saved hand-edit branch. Do not overwrite the hand edits.
 - **Not run by this agent:** no server access, database dump, build, migration, restart, HTTP check, or deployment was run.
 - **READY status:** NOT READY: no PR exists for `feat/agent-office-control`, so there is no current PR review-qa verdict; no CI status was verified for that branch, and owner go naming the deployment target is still required. No open `[SECURITY]` issue was found.
+
+## Checklists
+
+### API
+- [ ] Back up the database with `mysqldump` before any migration.
+- [ ] Preserve and reconcile the server's hand edits before updating code.
+- [ ] Pull `main`, run `npm ci`, and apply only the exact new numbered migration files listed above.
+- [ ] Restart in cPanel -> Setup Node.js App.
+- [ ] Verify the exact health and protected registry URLs above.
+
+### Web
+- [ ] Back up `~/public_html` to `~/public_html-backup-$(date +%F-%H%M)` (copy index.html, icons, and top-level files).
+- [ ] Run `npm ci --ignore-scripts && node node_modules/vite/bin/vite.js build`.
+- [ ] Copy `dist/.` into `~/public_html/`; keep `.htaccess` and old `assets/`.
+- [ ] Verify `https://erydu.com` returns the expected learner app.
+
+### Admin
+- [ ] Back up `~/realtime.erydu.com/admin` to `~/admin-backup-$(date +%F-%H%M)`.
+- [ ] Run `npm ci --ignore-scripts && node node_modules/vite/bin/vite.js build`.
+- [ ] Copy `dist/.` into `~/realtime.erydu.com/admin/` without deleting old assets.
+- [ ] Verify `https://realtime.erydu.com/admin/` returns 200.
+
+## Rollback
+- API: stop the app, restore the pre-migration database dump, restore the prior application state and saved hand-edit branch, then restart in cPanel.
+- Admin: with the owner's go, restore the selected admin backup into `~/realtime.erydu.com/admin/`.
+- Web: with the owner's go, restore the selected `~/public_html-backup-YYYY-MM-DD-HHMM` contents while preserving the current `.htaccess`.
+- Keep backups for at least 7 days before deletion.
