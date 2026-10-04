@@ -1,0 +1,2094 @@
+{
+  "kind": "syllabus-only",
+  "status": "DRAFT — requires G3 and fluent review",
+  "course": {
+    "id": "german-a1",
+    "language": "German",
+    "level": "A1",
+    "locale": "de-DE",
+    "is_published": 0
+  },
+  "source_plan": "docs/agents/languages/lang/DE.md",
+  "units": [
+    {
+      "id": "deu-a1-u01",
+      "title": "Hello and Nice to Meet You",
+      "title_ar": "مرحبًا وتشرفنا",
+      "title_target": "Hallo! Freut mich",
+      "order_number": 1,
+      "grammar_and_function": [
+        "sein, heißen",
+        "personal pronouns",
+        "du / Sie",
+        "W-questions",
+        "verb in second position"
+      ],
+      "sound_or_script": "alphabet; umlauts; ß",
+      "guidebook_id": "deu-a1-u01-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "deu-a1-u01-l01",
+          "title": "Greeting and leaving",
+          "title_ar": "التحية والوداع",
+          "title_target": "Begrüßen und verabschieden",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "sein, heißen",
+            "personal pronouns"
+          ],
+          "sound_or_script": "alphabet; umlauts; ß",
+          "can_do": "Complete the task “Greeting and leaving” using sein, heißen; personal pronouns.",
+          "can_do_ar": "إنجاز مهمة «التحية والوداع» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [],
+          "retrieval_minimum": 0,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u01-l02",
+          "title": "Introducing yourself",
+          "title_ar": "التعريف بالنفس",
+          "title_target": "Sich vorstellen",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "du / Sie",
+            "W-questions"
+          ],
+          "sound_or_script": "alphabet; umlauts; ß",
+          "can_do": "Complete the task “Introducing yourself” using du / Sie; W-questions.",
+          "can_do_ar": "إنجاز مهمة «التعريف بالنفس» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u01-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u01-l03",
+          "title": "Polite conversation",
+          "title_ar": "محادثة مهذبة",
+          "title_target": "Höflich sprechen",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "verb in second position"
+          ],
+          "sound_or_script": "alphabet; umlauts; ß",
+          "can_do": "Complete the task “Polite conversation” using verb in second position.",
+          "can_do_ar": "إنجاز مهمة «محادثة مهذبة» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u01-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u01-l04",
+          "title": "Unit 1 checkpoint",
+          "title_ar": "مراجعة الوحدة 1",
+          "title_target": "Lernkontrolle 1",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "sein, heißen",
+            "personal pronouns",
+            "du / Sie",
+            "W-questions",
+            "verb in second position"
+          ],
+          "sound_or_script": "alphabet; umlauts; ß",
+          "can_do": "Complete the task “Unit 1 checkpoint” using sein, heißen; personal pronouns; du / Sie; W-questions; verb in second position.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 1» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u01-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "deu-a1-u02",
+      "title": "Personal Information",
+      "title_ar": "المعلومات الشخصية",
+      "title_target": "Persönliche Angaben",
+      "order_number": 2,
+      "grammar_and_function": [
+        "numbers 0-100",
+        "wohnen, kommen aus",
+        "haben",
+        "nationalities",
+        "age"
+      ],
+      "sound_or_script": "ch; numbers",
+      "guidebook_id": "deu-a1-u02-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "deu-a1-u02-l01",
+          "title": "Names and countries",
+          "title_ar": "الأسماء والبلدان",
+          "title_target": "Namen und Länder",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "numbers 0-100",
+            "wohnen, kommen aus"
+          ],
+          "sound_or_script": "ch; numbers",
+          "can_do": "Complete the task “Names and countries” using numbers 0-100; wohnen, kommen aus.",
+          "can_do_ar": "إنجاز مهمة «الأسماء والبلدان» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u01-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u02-l02",
+          "title": "Age and numbers",
+          "title_ar": "العمر والأعداد",
+          "title_target": "Alter und Zahlen",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "haben",
+            "nationalities"
+          ],
+          "sound_or_script": "ch; numbers",
+          "can_do": "Complete the task “Age and numbers” using haben; nationalities.",
+          "can_do_ar": "إنجاز مهمة «العمر والأعداد» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u02-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u02-l03",
+          "title": "Contact details",
+          "title_ar": "معلومات التواصل",
+          "title_target": "Kontaktdaten",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "age"
+          ],
+          "sound_or_script": "ch; numbers",
+          "can_do": "Complete the task “Contact details” using age.",
+          "can_do_ar": "إنجاز مهمة «معلومات التواصل» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u02-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u02-l04",
+          "title": "Unit 2 checkpoint",
+          "title_ar": "مراجعة الوحدة 2",
+          "title_target": "Lernkontrolle 2",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "numbers 0-100",
+            "wohnen, kommen aus",
+            "haben",
+            "nationalities",
+            "age"
+          ],
+          "sound_or_script": "ch; numbers",
+          "can_do": "Complete the task “Unit 2 checkpoint” using numbers 0-100; wohnen, kommen aus; haben; nationalities; age.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 2» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u02-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "deu-a1-u03",
+      "title": "Family and People",
+      "title_ar": "العائلة والأشخاص",
+      "title_target": "Familie und Menschen",
+      "order_number": 3,
+      "grammar_and_function": [
+        "nominative",
+        "der / die / das",
+        "ein / eine",
+        "mein / dein",
+        "plural forms"
+      ],
+      "sound_or_script": "plural endings",
+      "guidebook_id": "deu-a1-u03-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "deu-a1-u03-l01",
+          "title": "Family members",
+          "title_ar": "أفراد العائلة",
+          "title_target": "Familienmitglieder",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "nominative",
+            "der / die / das"
+          ],
+          "sound_or_script": "plural endings",
+          "can_do": "Complete the task “Family members” using nominative; der / die / das.",
+          "can_do_ar": "إنجاز مهمة «أفراد العائلة» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u02-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u03-l02",
+          "title": "Describing people",
+          "title_ar": "وصف الأشخاص",
+          "title_target": "Menschen beschreiben",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "ein / eine",
+            "mein / dein"
+          ],
+          "sound_or_script": "plural endings",
+          "can_do": "Complete the task “Describing people” using ein / eine; mein / dein.",
+          "can_do_ar": "إنجاز مهمة «وصف الأشخاص» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u03-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u03-l03",
+          "title": "Introducing your family",
+          "title_ar": "التعريف بعائلتك",
+          "title_target": "Die eigene Familie vorstellen",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "plural forms"
+          ],
+          "sound_or_script": "plural endings",
+          "can_do": "Complete the task “Introducing your family” using plural forms.",
+          "can_do_ar": "إنجاز مهمة «التعريف بعائلتك» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u03-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u03-l04",
+          "title": "Unit 3 checkpoint",
+          "title_ar": "مراجعة الوحدة 3",
+          "title_target": "Lernkontrolle 3",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "nominative",
+            "der / die / das",
+            "ein / eine",
+            "mein / dein",
+            "plural forms"
+          ],
+          "sound_or_script": "plural endings",
+          "can_do": "Complete the task “Unit 3 checkpoint” using nominative; der / die / das; ein / eine; mein / dein; plural forms.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 3» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u03-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "deu-a1-u04",
+      "title": "Daily Life",
+      "title_ar": "الحياة اليومية",
+      "title_target": "Der Alltag",
+      "order_number": 4,
+      "grammar_and_function": [
+        "present tense",
+        "separable verbs",
+        "Uhrzeit",
+        "days",
+        "word order"
+      ],
+      "sound_or_script": "final devoicing",
+      "guidebook_id": "deu-a1-u04-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "deu-a1-u04-l01",
+          "title": "Everyday actions",
+          "title_ar": "الأعمال اليومية",
+          "title_target": "Alltägliche Tätigkeiten",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "present tense",
+            "separable verbs"
+          ],
+          "sound_or_script": "final devoicing",
+          "can_do": "Complete the task “Everyday actions” using present tense; separable verbs.",
+          "can_do_ar": "إنجاز مهمة «الأعمال اليومية» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u03-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u04-l02",
+          "title": "Time and days",
+          "title_ar": "الوقت وأيام الأسبوع",
+          "title_target": "Uhrzeiten und Wochentage",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "Uhrzeit",
+            "days"
+          ],
+          "sound_or_script": "final devoicing",
+          "can_do": "Complete the task “Time and days” using Uhrzeit; days.",
+          "can_do_ar": "إنجاز مهمة «الوقت وأيام الأسبوع» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u04-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u04-l03",
+          "title": "Describing your routine",
+          "title_ar": "وصف يومك",
+          "title_target": "Den Tagesablauf beschreiben",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "word order"
+          ],
+          "sound_or_script": "final devoicing",
+          "can_do": "Complete the task “Describing your routine” using word order.",
+          "can_do_ar": "إنجاز مهمة «وصف يومك» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u04-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u04-l04",
+          "title": "Unit 4 checkpoint",
+          "title_ar": "مراجعة الوحدة 4",
+          "title_target": "Lernkontrolle 4",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "present tense",
+            "separable verbs",
+            "Uhrzeit",
+            "days",
+            "word order"
+          ],
+          "sound_or_script": "final devoicing",
+          "can_do": "Complete the task “Unit 4 checkpoint” using present tense; separable verbs; Uhrzeit; days; word order.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 4» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u04-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "deu-a1-u05",
+      "title": "My Home",
+      "title_ar": "بيتي",
+      "title_target": "Meine Wohnung",
+      "order_number": 5,
+      "grammar_and_function": [
+        "es gibt",
+        "accusative (einen, eine, ein)",
+        "Wo ist...?",
+        "rooms"
+      ],
+      "sound_or_script": "long vs short vowels",
+      "guidebook_id": "deu-a1-u05-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "deu-a1-u05-l01",
+          "title": "Rooms and objects",
+          "title_ar": "الغرف والأشياء",
+          "title_target": "Zimmer und Gegenstände",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "es gibt",
+            "accusative (einen, eine, ein)"
+          ],
+          "sound_or_script": "long vs short vowels",
+          "can_do": "Complete the task “Rooms and objects” using es gibt; accusative (einen, eine, ein).",
+          "can_do_ar": "إنجاز مهمة «الغرف والأشياء» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u04-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u05-l02",
+          "title": "Location and position",
+          "title_ar": "المكان والموقع",
+          "title_target": "Ort und Lage",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "Wo ist...?",
+            "rooms"
+          ],
+          "sound_or_script": "long vs short vowels",
+          "can_do": "Complete the task “Location and position” using Wo ist...?; rooms.",
+          "can_do_ar": "إنجاز مهمة «المكان والموقع» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u05-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u05-l03",
+          "title": "Describing your home",
+          "title_ar": "وصف بيتك",
+          "title_target": "Die Wohnung beschreiben",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "es gibt",
+            "accusative (einen, eine, ein)",
+            "Wo ist...?",
+            "rooms"
+          ],
+          "sound_or_script": "long vs short vowels",
+          "can_do": "Complete the task “Describing your home” using es gibt; accusative (einen, eine, ein); Wo ist...?; rooms.",
+          "can_do_ar": "إنجاز مهمة «وصف بيتك» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u05-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u05-l04",
+          "title": "Unit 5 checkpoint",
+          "title_ar": "مراجعة الوحدة 5",
+          "title_target": "Lernkontrolle 5",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "es gibt",
+            "accusative (einen, eine, ein)",
+            "Wo ist...?",
+            "rooms"
+          ],
+          "sound_or_script": "long vs short vowels",
+          "can_do": "Complete the task “Unit 5 checkpoint” using es gibt; accusative (einen, eine, ein); Wo ist...?; rooms.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 5» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u05-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "deu-a1-u06",
+      "title": "Food and Café",
+      "title_ar": "الطعام والمقهى",
+      "title_target": "Essen und Café",
+      "order_number": 6,
+      "grammar_and_function": [
+        "möchten",
+        "kein / nicht",
+        "ordering",
+        "quantities"
+      ],
+      "sound_or_script": "z, sch",
+      "guidebook_id": "deu-a1-u06-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "deu-a1-u06-l01",
+          "title": "Food and drinks",
+          "title_ar": "الطعام والمشروبات",
+          "title_target": "Essen und Getränke",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "möchten",
+            "kein / nicht"
+          ],
+          "sound_or_script": "z, sch",
+          "can_do": "Complete the task “Food and drinks” using möchten; kein / nicht.",
+          "can_do_ar": "إنجاز مهمة «الطعام والمشروبات» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u05-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u06-l02",
+          "title": "Preferences and quantities",
+          "title_ar": "التفضيلات والكميات",
+          "title_target": "Vorlieben und Mengen",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "ordering",
+            "quantities"
+          ],
+          "sound_or_script": "z, sch",
+          "can_do": "Complete the task “Preferences and quantities” using ordering; quantities.",
+          "can_do_ar": "إنجاز مهمة «التفضيلات والكميات» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u06-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u06-l03",
+          "title": "Ordering at a café",
+          "title_ar": "الطلب في المقهى",
+          "title_target": "Im Café bestellen",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "möchten",
+            "kein / nicht",
+            "ordering",
+            "quantities"
+          ],
+          "sound_or_script": "z, sch",
+          "can_do": "Complete the task “Ordering at a café” using möchten; kein / nicht; ordering; quantities.",
+          "can_do_ar": "إنجاز مهمة «الطلب في المقهى» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u06-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u06-l04",
+          "title": "Unit 6 checkpoint",
+          "title_ar": "مراجعة الوحدة 6",
+          "title_target": "Lernkontrolle 6",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "möchten",
+            "kein / nicht",
+            "ordering",
+            "quantities"
+          ],
+          "sound_or_script": "z, sch",
+          "can_do": "Complete the task “Unit 6 checkpoint” using möchten; kein / nicht; ordering; quantities.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 6» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u06-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "deu-a1-u07",
+      "title": "The City and Directions",
+      "title_ar": "المدينة والاتجاهات",
+      "title_target": "Die Stadt und der Weg",
+      "order_number": 7,
+      "grammar_and_function": [
+        "Wo / Wohin",
+        "imperative",
+        "mit + dative in set phrases",
+        "prepositions"
+      ],
+      "sound_or_script": "sp, st",
+      "guidebook_id": "deu-a1-u07-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "deu-a1-u07-l01",
+          "title": "Places in town",
+          "title_ar": "أماكن المدينة",
+          "title_target": "Orte in der Stadt",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "Wo / Wohin",
+            "imperative"
+          ],
+          "sound_or_script": "sp, st",
+          "can_do": "Complete the task “Places in town” using Wo / Wohin; imperative.",
+          "can_do_ar": "إنجاز مهمة «أماكن المدينة» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u06-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u07-l02",
+          "title": "Asking the way",
+          "title_ar": "السؤال عن الطريق",
+          "title_target": "Nach dem Weg fragen",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "mit + dative in set phrases",
+            "prepositions"
+          ],
+          "sound_or_script": "sp, st",
+          "can_do": "Complete the task “Asking the way” using mit + dative in set phrases; prepositions.",
+          "can_do_ar": "إنجاز مهمة «السؤال عن الطريق» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u07-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u07-l03",
+          "title": "Following directions",
+          "title_ar": "اتباع الإرشادات",
+          "title_target": "Einer Wegbeschreibung folgen",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "Wo / Wohin",
+            "imperative",
+            "mit + dative in set phrases",
+            "prepositions"
+          ],
+          "sound_or_script": "sp, st",
+          "can_do": "Complete the task “Following directions” using Wo / Wohin; imperative; mit + dative in set phrases; prepositions.",
+          "can_do_ar": "إنجاز مهمة «اتباع الإرشادات» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u07-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u07-l04",
+          "title": "Unit 7 checkpoint",
+          "title_ar": "مراجعة الوحدة 7",
+          "title_target": "Lernkontrolle 7",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "Wo / Wohin",
+            "imperative",
+            "mit + dative in set phrases",
+            "prepositions"
+          ],
+          "sound_or_script": "sp, st",
+          "can_do": "Complete the task “Unit 7 checkpoint” using Wo / Wohin; imperative; mit + dative in set phrases; prepositions.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 7» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u07-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "deu-a1-u08",
+      "title": "Shopping and Clothes",
+      "title_ar": "التسوق والملابس",
+      "title_target": "Einkaufen und Kleidung",
+      "order_number": 8,
+      "grammar_and_function": [
+        "wie viel",
+        "colours",
+        "predicate adjectives",
+        "dieser",
+        "prices"
+      ],
+      "sound_or_script": "numbers and prices",
+      "guidebook_id": "deu-a1-u08-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "deu-a1-u08-l01",
+          "title": "Clothes and colours",
+          "title_ar": "الملابس والألوان",
+          "title_target": "Kleidung und Farben",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "wie viel",
+            "colours"
+          ],
+          "sound_or_script": "numbers and prices",
+          "can_do": "Complete the task “Clothes and colours” using wie viel; colours.",
+          "can_do_ar": "إنجاز مهمة «الملابس والألوان» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u07-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u08-l02",
+          "title": "Sizes and prices",
+          "title_ar": "المقاسات والأسعار",
+          "title_target": "Größen und Preise",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "predicate adjectives",
+            "dieser"
+          ],
+          "sound_or_script": "numbers and prices",
+          "can_do": "Complete the task “Sizes and prices” using predicate adjectives; dieser.",
+          "can_do_ar": "إنجاز مهمة «المقاسات والأسعار» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u08-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u08-l03",
+          "title": "Buying an item",
+          "title_ar": "شراء غرض",
+          "title_target": "Einen Artikel kaufen",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "prices"
+          ],
+          "sound_or_script": "numbers and prices",
+          "can_do": "Complete the task “Buying an item” using prices.",
+          "can_do_ar": "إنجاز مهمة «شراء غرض» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u08-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u08-l04",
+          "title": "Unit 8 checkpoint",
+          "title_ar": "مراجعة الوحدة 8",
+          "title_target": "Lernkontrolle 8",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "wie viel",
+            "colours",
+            "predicate adjectives",
+            "dieser",
+            "prices"
+          ],
+          "sound_or_script": "numbers and prices",
+          "can_do": "Complete the task “Unit 8 checkpoint” using wie viel; colours; predicate adjectives; dieser; prices.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 8» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u08-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "deu-a1-u09",
+      "title": "Free Time and Plans",
+      "title_ar": "وقت الفراغ والخطط",
+      "title_target": "Freizeit und Pläne",
+      "order_number": 9,
+      "grammar_and_function": [
+        "können, wollen",
+        "invitations",
+        "hobbies",
+        "time of day"
+      ],
+      "sound_or_script": "intonation",
+      "guidebook_id": "deu-a1-u09-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "deu-a1-u09-l01",
+          "title": "Hobbies and abilities",
+          "title_ar": "الهوايات والقدرات",
+          "title_target": "Hobbys und Fähigkeiten",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "können, wollen",
+            "invitations"
+          ],
+          "sound_or_script": "intonation",
+          "can_do": "Complete the task “Hobbies and abilities” using können, wollen; invitations.",
+          "can_do_ar": "إنجاز مهمة «الهوايات والقدرات» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u08-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u09-l02",
+          "title": "Making plans",
+          "title_ar": "وضع الخطط",
+          "title_target": "Pläne machen",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "hobbies",
+            "time of day"
+          ],
+          "sound_or_script": "intonation",
+          "can_do": "Complete the task “Making plans” using hobbies; time of day.",
+          "can_do_ar": "إنجاز مهمة «وضع الخطط» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u09-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u09-l03",
+          "title": "Inviting someone",
+          "title_ar": "دعوة شخص",
+          "title_target": "Jemanden einladen",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "können, wollen",
+            "invitations",
+            "hobbies",
+            "time of day"
+          ],
+          "sound_or_script": "intonation",
+          "can_do": "Complete the task “Inviting someone” using können, wollen; invitations; hobbies; time of day.",
+          "can_do_ar": "إنجاز مهمة «دعوة شخص» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u09-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u09-l04",
+          "title": "Unit 9 checkpoint",
+          "title_ar": "مراجعة الوحدة 9",
+          "title_target": "Lernkontrolle 9",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "können, wollen",
+            "invitations",
+            "hobbies",
+            "time of day"
+          ],
+          "sound_or_script": "intonation",
+          "can_do": "Complete the task “Unit 9 checkpoint” using können, wollen; invitations; hobbies; time of day.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 9» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u09-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "deu-a1-u10",
+      "title": "Health and Needs",
+      "title_ar": "الصحة والاحتياجات",
+      "title_target": "Gesundheit und Bedürfnisse",
+      "order_number": 10,
+      "grammar_and_function": [
+        "müssen, sollen, dürfen",
+        "body parts",
+        "wehtun"
+      ],
+      "sound_or_script": "ch / sch contrast",
+      "guidebook_id": "deu-a1-u10-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "deu-a1-u10-l01",
+          "title": "Body and symptoms",
+          "title_ar": "الجسم والأعراض",
+          "title_target": "Körper und Beschwerden",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "müssen, sollen, dürfen",
+            "body parts"
+          ],
+          "sound_or_script": "ch / sch contrast",
+          "can_do": "Complete the task “Body and symptoms” using müssen, sollen, dürfen; body parts.",
+          "can_do_ar": "إنجاز مهمة «الجسم والأعراض» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u09-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u10-l02",
+          "title": "Needs and advice",
+          "title_ar": "الاحتياجات والنصائح",
+          "title_target": "Bedürfnisse und Ratschläge",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "wehtun"
+          ],
+          "sound_or_script": "ch / sch contrast",
+          "can_do": "Complete the task “Needs and advice” using wehtun.",
+          "can_do_ar": "إنجاز مهمة «الاحتياجات والنصائح» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u10-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u10-l03",
+          "title": "Asking for help",
+          "title_ar": "طلب المساعدة",
+          "title_target": "Um Hilfe bitten",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "müssen, sollen, dürfen",
+            "body parts",
+            "wehtun"
+          ],
+          "sound_or_script": "ch / sch contrast",
+          "can_do": "Complete the task “Asking for help” using müssen, sollen, dürfen; body parts; wehtun.",
+          "can_do_ar": "إنجاز مهمة «طلب المساعدة» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u10-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u10-l04",
+          "title": "Unit 10 checkpoint",
+          "title_ar": "مراجعة الوحدة 10",
+          "title_target": "Lernkontrolle 10",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "müssen, sollen, dürfen",
+            "body parts",
+            "wehtun"
+          ],
+          "sound_or_script": "ch / sch contrast",
+          "can_do": "Complete the task “Unit 10 checkpoint” using müssen, sollen, dürfen; body parts; wehtun.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 10» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u10-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "deu-a1-u11",
+      "title": "Travel and Real Situations",
+      "title_ar": "السفر والمواقف الحقيقية",
+      "title_target": "Reisen und Alltagssituationen",
+      "order_number": 11,
+      "grammar_and_function": [
+        "Perfekt introduced (haben / sein + participle)",
+        "tickets, hotel"
+      ],
+      "sound_or_script": "stress in separable verbs",
+      "guidebook_id": "deu-a1-u11-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "deu-a1-u11-l01",
+          "title": "Tickets and accommodation",
+          "title_ar": "التذاكر والإقامة",
+          "title_target": "Fahrkarten und Unterkunft",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "Perfekt introduced (haben / sein + participle)",
+            "tickets, hotel"
+          ],
+          "sound_or_script": "stress in separable verbs",
+          "can_do": "Complete the task “Tickets and accommodation” using Perfekt introduced (haben / sein + participle); tickets, hotel.",
+          "can_do_ar": "إنجاز مهمة «التذاكر والإقامة» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u10-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u11-l02",
+          "title": "A completed journey",
+          "title_ar": "رحلة انتهت",
+          "title_target": "Eine vergangene Reise",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "Perfekt introduced (haben / sein + participle)",
+            "tickets, hotel"
+          ],
+          "sound_or_script": "stress in separable verbs",
+          "can_do": "Complete the task “A completed journey” using Perfekt introduced (haben / sein + participle); tickets, hotel.",
+          "can_do_ar": "إنجاز مهمة «رحلة انتهت» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u11-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u11-l03",
+          "title": "Solving a travel problem",
+          "title_ar": "حل مشكلة في السفر",
+          "title_target": "Ein Reiseproblem lösen",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "Perfekt introduced (haben / sein + participle)",
+            "tickets, hotel"
+          ],
+          "sound_or_script": "stress in separable verbs",
+          "can_do": "Complete the task “Solving a travel problem” using Perfekt introduced (haben / sein + participle); tickets, hotel.",
+          "can_do_ar": "إنجاز مهمة «حل مشكلة في السفر» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u11-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u11-l04",
+          "title": "Unit 11 checkpoint",
+          "title_ar": "مراجعة الوحدة 11",
+          "title_target": "Lernkontrolle 11",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "Perfekt introduced (haben / sein + participle)",
+            "tickets, hotel"
+          ],
+          "sound_or_script": "stress in separable verbs",
+          "can_do": "Complete the task “Unit 11 checkpoint” using Perfekt introduced (haben / sein + participle); tickets, hotel.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 11» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u11-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    },
+    {
+      "id": "deu-a1-u12",
+      "title": "A1 Review and Real-Life Tasks",
+      "title_ar": "مراجعة A1 والمهام الحياتية",
+      "title_target": "A1-Wiederholung und Alltagsaufgaben",
+      "order_number": 12,
+      "grammar_and_function": [
+        "integration"
+      ],
+      "sound_or_script": "review",
+      "guidebook_id": "deu-a1-u12-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "deu-a1-u12-l01",
+          "title": "Meet a new person",
+          "title_ar": "التعرف على شخص جديد",
+          "title_target": "Eine neue Person kennenlernen",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "integration"
+          ],
+          "sound_or_script": "review",
+          "can_do": "Complete the task “Meet a new person” using integration.",
+          "can_do_ar": "إنجاز مهمة «التعرف على شخص جديد» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u11-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u12-l02",
+          "title": "Plan an everyday outing",
+          "title_ar": "التخطيط لخروج يومي",
+          "title_target": "Einen Ausflug planen",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "integration"
+          ],
+          "sound_or_script": "review",
+          "can_do": "Complete the task “Plan an everyday outing” using integration.",
+          "can_do_ar": "إنجاز مهمة «التخطيط لخروج يومي» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u12-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u12-l03",
+          "title": "Handle an unexpected need",
+          "title_ar": "التعامل مع حاجة غير متوقعة",
+          "title_target": "Auf ein unerwartetes Problem reagieren",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "integration"
+          ],
+          "sound_or_script": "review",
+          "can_do": "Complete the task “Handle an unexpected need” using integration.",
+          "can_do_ar": "إنجاز مهمة «التعامل مع حاجة غير متوقعة» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u12-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        },
+        {
+          "id": "deu-a1-u12-l04",
+          "title": "Unit 12 checkpoint",
+          "title_ar": "مراجعة الوحدة 12",
+          "title_target": "Lernkontrolle 12",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "integration"
+          ],
+          "sound_or_script": "review",
+          "can_do": "Complete the task “Unit 12 checkpoint” using integration.",
+          "can_do_ar": "إنجاز مهمة «مراجعة الوحدة 12» باستخدام الأنماط المحددة في هذا الدرس.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "deu-a1-u12-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "de-DE"
+          },
+          "exercise_content_status": "NOT WRITTEN",
+          "audio_status": "NOT GENERATED",
+          "review_status": "NOT REVIEWED"
+        }
+      ]
+    }
+  ],
+  "publication_blockers": [
+    "Vocabulary and exercises not authored",
+    "Guidebooks not authored",
+    "Licensed audio provider/budget not chosen",
+    "G2/G3/G4/G5 not passed",
+    "Named fluent reviewer not assigned",
+    "ENG-13 platform readiness not verified"
+  ]
+}
