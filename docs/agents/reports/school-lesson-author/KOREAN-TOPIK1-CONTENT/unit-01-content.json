@@ -1,0 +1,2020 @@
+{
+  "kind": "partial-authored-course-draft",
+  "status": "PARTIAL ORIGINAL DRAFT — unit 1 only; not imported or published",
+  "course": {
+    "id": "korean-topik1",
+    "language": "Korean",
+    "level": "TOPIK 1",
+    "locale": "ko-KR",
+    "is_published": 0,
+    "name": "Korean TOPIK 1 — Beginner draft",
+    "name_ar": "الكورية TOPIK 1 — مسودة للمبتدئين",
+    "name_target": "한국어 TOPIK 1 — 초급"
+  },
+  "units": [
+    {
+      "id": "kor-t1-u01",
+      "title": "Hello and Nice to Meet You",
+      "title_ar": "مرحبًا وتشرفنا",
+      "title_target": "안녕하세요, 만나서 반갑습니다",
+      "order_number": 1,
+      "grammar_and_function": [
+        "입니다 / 이에요",
+        "은 / 는, 이 / 가",
+        "greetings",
+        "names"
+      ],
+      "sound_or_script": "Hangul vowels and consonants",
+      "guidebook_id": "kor-t1-u01-gb",
+      "guidebook_status": "AUTHORED DRAFT — review pending",
+      "vocabulary_status": "PARTIAL AUTHORED DRAFT",
+      "lessons": [
+        {
+          "id": "kor-t1-u01-l01",
+          "title": "Greeting and leaving",
+          "title_ar": "التحية والوداع",
+          "title_target": "인사와 작별",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "입니다 / 이에요",
+            "은 / 는, 이 / 가"
+          ],
+          "sound_or_script": "Hangul vowels and consonants",
+          "can_do": "Use a polite greeting and introduce Mina.",
+          "can_do_ar": "استخدام تحية مهذبة وتقديم مينا.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [],
+          "retrieval_minimum": 0,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "description": "저 is a humble first-person pronoun. 는 marks the topic after a vowel; 은 is used after a final consonant. Keep 저는 together as one written word.",
+          "description_ar": "الضمير 저 صيغة متواضعة للمتكلم. تأتي 는 بعد حرف متحرك، وتأتي 은 بعد ساكن نهائي. تُكتب 저는 كلمة واحدة.",
+          "new_vocabulary_ids": [
+            "kor-t1-u01-v01",
+            "kor-t1-u01-v02",
+            "kor-t1-u01-v03",
+            "kor-t1-u01-v04",
+            "kor-t1-u01-v05",
+            "kor-t1-u01-v06",
+            "kor-t1-u01-v07",
+            "kor-t1-u01-v08",
+            "kor-t1-u01-v09",
+            "kor-t1-u01-v10"
+          ],
+          "review_vocabulary_ids": [],
+          "exercises": [
+            {
+              "id": "kor-t1-u01-l01-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the Korean expression for: hello (polite)",
+              "options": [
+                "감사합니다",
+                "죄송합니다",
+                "네",
+                "안녕하세요"
+              ],
+              "correct_answer": "안녕하세요",
+              "hint": "Greeting and leaving: meaning retrieval",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: مرحبًا بصيغة مهذبة",
+                  "hint": "لا تضع مسافة بين 저 وأداة الموضوع 는."
+                },
+                "skill": "meaning retrieval",
+                "vocab_ids": [
+                  "kor-t1-u01-v01"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l01-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the Korean expression for: thank you (formal polite)",
+              "options": [
+                "죄송합니다",
+                "안녕하세요",
+                "네",
+                "감사합니다"
+              ],
+              "correct_answer": "감사합니다",
+              "hint": "Greeting and leaving: meaning retrieval",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: شكرًا بصيغة رسمية مهذبة",
+                  "hint": "لا تضع مسافة بين 저 وأداة الموضوع 는."
+                },
+                "skill": "meaning retrieval",
+                "vocab_ids": [
+                  "kor-t1-u01-v02"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l01-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "options": [
+                "죄송합니다",
+                "선생님",
+                "안녕하세요",
+                "감사합니다"
+              ],
+              "correct_answer": "선생님",
+              "hint": "Greeting and leaving: listening",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "لا تضع مسافة بين 저 وأداة الموضوع 는."
+                },
+                "skill": "listening",
+                "vocab_ids": [
+                  "kor-t1-u01-v09"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "transcript": "선생님",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u01-l01-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "options": [
+                "감사합니다",
+                "죄송합니다",
+                "안녕하세요",
+                "저는 민아예요."
+              ],
+              "correct_answer": "저는 민아예요.",
+              "hint": "Greeting and leaving: listening",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "لا تضع مسافة بين 저 وأداة الموضوع 는."
+                },
+                "skill": "listening",
+                "vocab_ids": [
+                  "kor-t1-u01-v10"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "transcript": "저는 민아예요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u01-l01-ex05",
+              "type": "fill-blank",
+              "question": "Complete the taught expression: ____ 민아예요. Meaning: I am Mina.",
+              "options": [
+                "감사합니다",
+                "저는",
+                "안녕하세요",
+                "죄송합니다"
+              ],
+              "correct_answer": "저는",
+              "hint": "Greeting and leaving: phrase completion",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة: ____ 민아예요. المعنى: أنا مينا.",
+                  "hint": "لا تضع مسافة بين 저 وأداة الموضوع 는."
+                },
+                "skill": "phrase completion",
+                "vocab_ids": [
+                  "kor-t1-u01-v10"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l01-ex06",
+              "type": "fill-blank",
+              "question": "Complete the taught expression: 저는 ____ Meaning: I am Mina.",
+              "options": [
+                "민아예요.",
+                "안녕하세요",
+                "죄송합니다",
+                "감사합니다"
+              ],
+              "correct_answer": "민아예요.",
+              "hint": "Greeting and leaving: phrase completion",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة: 저는 ____ المعنى: أنا مينا.",
+                  "hint": "لا تضع مسافة بين 저 وأداة الموضوع 는."
+                },
+                "skill": "phrase completion",
+                "vocab_ids": [
+                  "kor-t1-u01-v10"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l01-ex07",
+              "type": "word-order",
+              "question": "Build the taught neutral expression: I am Mina.",
+              "options": [
+                "민아예요.",
+                "저는"
+              ],
+              "correct_answer": "저는 민아예요.",
+              "hint": "Greeting and leaving: sentence construction",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: أنا مينا.",
+                  "hint": "لا تضع مسافة بين 저 وأداة الموضوع 는."
+                },
+                "skill": "sentence construction",
+                "vocab_ids": [
+                  "kor-t1-u01-v10"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "word_order_tokens": [
+                  "저는",
+                  "민아예요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u01-l01-ex08",
+              "type": "match",
+              "question": "Match each target expression to its English meaning.",
+              "options": [
+                "안녕하세요",
+                "hello (polite)",
+                "감사합니다",
+                "thank you (formal polite)",
+                "죄송합니다",
+                "I am sorry (formal polite)"
+              ],
+              "correct_answer": "all-pairs",
+              "hint": "Greeting and leaving: meaning matching",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "راجع معنى العبارة في هذا الدرس.",
+                  "options": [
+                    "안녕하세요",
+                    "مرحبًا بصيغة مهذبة",
+                    "감사합니다",
+                    "شكرًا بصيغة رسمية مهذبة",
+                    "죄송합니다",
+                    "أنا آسف بصيغة رسمية مهذبة"
+                  ]
+                },
+                "skill": "meaning matching",
+                "vocab_ids": [
+                  "kor-t1-u01-v01",
+                  "kor-t1-u01-v02",
+                  "kor-t1-u01-v03"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l01-ex09",
+              "type": "true-false",
+              "question": "Does 저는 민아예요. mean I am Mina.?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "hint": "Greeting and leaving: meaning judgment",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «저는 민아예요.» «أنا مينا.»؟",
+                  "hint": "لا تضع مسافة بين 저 وأداة الموضوع 는."
+                },
+                "skill": "meaning judgment",
+                "vocab_ids": [
+                  "kor-t1-u01-v10"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l01-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: I am Mina.",
+              "options": null,
+              "correct_answer": "저는 민아예요.",
+              "hint": "Greeting and leaving: speaking",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: أنا مينا.",
+                  "hint": "لا تضع مسافة بين 저 وأداة الموضوع 는."
+                },
+                "skill": "speaking",
+                "vocab_ids": [
+                  "kor-t1-u01-v10"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "transcript": "저는 민아예요.",
+                "audio_pending": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "kor-t1-u01-l02",
+          "title": "Introducing yourself",
+          "title_ar": "التعريف بالنفس",
+          "title_target": "자기소개",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "greetings",
+            "names"
+          ],
+          "sound_or_script": "Hangul vowels and consonants",
+          "can_do": "Ask a name and give a name or occupation reply with the appropriate ending.",
+          "can_do_ar": "السؤال عن الاسم والإجابة بالاسم أو المهنة باستخدام النهاية المناسبة.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u01-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "description": "Use 예요 after a noun ending in a vowel and 이에요 after a noun ending in a consonant: 민아예요, 학생이에요. 이 marks the subject after the final consonant in 이름이.",
+          "description_ar": "تأتي 예요 بعد اسم ينتهي بحرف متحرك، وتأتي 이에요 بعد اسم ينتهي بساكن، مثل 민아예요 و 학생이에요. تأتي أداة الفاعل 이 بعد الساكن النهائي في 이름이.",
+          "new_vocabulary_ids": [
+            "kor-t1-u01-v11",
+            "kor-t1-u01-v12",
+            "kor-t1-u01-v13",
+            "kor-t1-u01-v14"
+          ],
+          "review_vocabulary_ids": [
+            "kor-t1-u01-v09",
+            "kor-t1-u01-v10"
+          ],
+          "exercises": [
+            {
+              "id": "kor-t1-u01-l02-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the Korean expression for: teacher (respectful)",
+              "options": [
+                "감사합니다",
+                "죄송합니다",
+                "선생님",
+                "안녕하세요"
+              ],
+              "correct_answer": "선생님",
+              "hint": "Introducing yourself: meaning retrieval",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: معلّم أو معلّمة بصيغة احترام",
+                  "hint": "استخدم 학생이에요 وليس 학생예요، وأبقِ الأداة متصلة بالاسم."
+                },
+                "skill": "meaning retrieval",
+                "vocab_ids": [
+                  "kor-t1-u01-v09"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l02-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the Korean expression for: I am Mina.",
+              "options": [
+                "죄송합니다",
+                "저는 민아예요.",
+                "감사합니다",
+                "안녕하세요"
+              ],
+              "correct_answer": "저는 민아예요.",
+              "hint": "Introducing yourself: meaning retrieval",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أنا مينا.",
+                  "hint": "استخدم 학생이에요 وليس 학생예요، وأبقِ الأداة متصلة بالاسم."
+                },
+                "skill": "meaning retrieval",
+                "vocab_ids": [
+                  "kor-t1-u01-v10"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l02-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "options": [
+                "안녕하세요",
+                "죄송합니다",
+                "감사합니다",
+                "저는 학생이에요."
+              ],
+              "correct_answer": "저는 학생이에요.",
+              "hint": "Introducing yourself: listening",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "استخدم 학생이에요 وليس 학생예요، وأبقِ الأداة متصلة بالاسم."
+                },
+                "skill": "listening",
+                "vocab_ids": [
+                  "kor-t1-u01-v13"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "transcript": "저는 학생이에요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u01-l02-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "options": [
+                "감사합니다",
+                "죄송합니다",
+                "저는 선생님이에요.",
+                "안녕하세요"
+              ],
+              "correct_answer": "저는 선생님이에요.",
+              "hint": "Introducing yourself: listening",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "استخدم 학생이에요 وليس 학생예요، وأبقِ الأداة متصلة بالاسم."
+                },
+                "skill": "listening",
+                "vocab_ids": [
+                  "kor-t1-u01-v14"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "transcript": "저는 선생님이에요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u01-l02-ex05",
+              "type": "fill-blank",
+              "question": "Complete the taught expression: ____ 학생이에요. Meaning: I am a student.",
+              "options": [
+                "감사합니다",
+                "안녕하세요",
+                "죄송합니다",
+                "저는"
+              ],
+              "correct_answer": "저는",
+              "hint": "Introducing yourself: phrase completion",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة: ____ 학생이에요. المعنى: أنا طالب أو طالبة.",
+                  "hint": "استخدم 학생이에요 وليس 학생예요، وأبقِ الأداة متصلة بالاسم."
+                },
+                "skill": "phrase completion",
+                "vocab_ids": [
+                  "kor-t1-u01-v13"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l02-ex06",
+              "type": "fill-blank",
+              "question": "Complete the taught expression: 저는 ____ Meaning: I am a student.",
+              "options": [
+                "안녕하세요",
+                "학생이에요.",
+                "감사합니다",
+                "죄송합니다"
+              ],
+              "correct_answer": "학생이에요.",
+              "hint": "Introducing yourself: phrase completion",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة: 저는 ____ المعنى: أنا طالب أو طالبة.",
+                  "hint": "راجع صيغة العبارة التي تعلمتها في درس «التعريف بالنفس» دون النظر إلى الإجابة."
+                },
+                "skill": "phrase completion",
+                "vocab_ids": [
+                  "kor-t1-u01-v13"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l02-ex07",
+              "type": "word-order",
+              "question": "Build the taught neutral expression: I am a student.",
+              "options": [
+                "학생이에요.",
+                "저는"
+              ],
+              "correct_answer": "저는 학생이에요.",
+              "hint": "Introducing yourself: sentence construction",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: أنا طالب أو طالبة.",
+                  "hint": "استخدم 학생이에요 وليس 학생예요، وأبقِ الأداة متصلة بالاسم."
+                },
+                "skill": "sentence construction",
+                "vocab_ids": [
+                  "kor-t1-u01-v13"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "word_order_tokens": [
+                  "저는",
+                  "학생이에요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u01-l02-ex08",
+              "type": "match",
+              "question": "Match each target expression to its English meaning.",
+              "options": [
+                "안녕하세요",
+                "hello (polite)",
+                "감사합니다",
+                "thank you (formal polite)",
+                "죄송합니다",
+                "I am sorry (formal polite)"
+              ],
+              "correct_answer": "all-pairs",
+              "hint": "Introducing yourself: meaning matching",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "راجع معنى العبارة في هذا الدرس.",
+                  "options": [
+                    "안녕하세요",
+                    "مرحبًا بصيغة مهذبة",
+                    "감사합니다",
+                    "شكرًا بصيغة رسمية مهذبة",
+                    "죄송합니다",
+                    "أنا آسف بصيغة رسمية مهذبة"
+                  ]
+                },
+                "skill": "meaning matching",
+                "vocab_ids": [
+                  "kor-t1-u01-v01",
+                  "kor-t1-u01-v02",
+                  "kor-t1-u01-v03"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l02-ex09",
+              "type": "true-false",
+              "question": "Does 저는 선생님이에요. mean hello (polite)?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "hint": "Introducing yourself: meaning judgment",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «저는 선생님이에요.» «مرحبًا بصيغة مهذبة»؟",
+                  "hint": "استخدم 학생이에요 وليس 학생예요، وأبقِ الأداة متصلة بالاسم."
+                },
+                "skill": "meaning judgment",
+                "vocab_ids": [
+                  "kor-t1-u01-v14"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l02-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: I am a student.",
+              "options": null,
+              "correct_answer": "저는 학생이에요.",
+              "hint": "Introducing yourself: speaking",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: أنا طالب أو طالبة.",
+                  "hint": "استخدم 학생이에요 وليس 학생예요، وأبقِ الأداة متصلة بالاسم."
+                },
+                "skill": "speaking",
+                "vocab_ids": [
+                  "kor-t1-u01-v13"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "transcript": "저는 학생이에요.",
+                "audio_pending": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "kor-t1-u01-l03",
+          "title": "Polite conversation",
+          "title_ar": "محادثة مهذبة",
+          "title_target": "공손한 대화",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "입니다 / 이에요",
+            "은 / 는, 이 / 가",
+            "greetings",
+            "names"
+          ],
+          "sound_or_script": "Hangul vowels and consonants",
+          "can_do": "Complete a polite introduction and choose a goodbye based on who leaves.",
+          "can_do_ar": "إتمام تعارف مهذب واختيار عبارة الوداع بحسب من يغادر.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u01-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "description": "Everyday polite phrases may end in 요. 감사합니다 and 죄송합니다 are fixed formal polite expressions. At departure, 가세요 addresses the person leaving and 계세요 the person staying.",
+          "description_ar": "قد تنتهي العبارة المهذبة اليومية بـ 요. وتُستخدم 감사합니다 و 죄송합니다 كعبارتين رسميتين مهذبتين. عند الوداع تُقال 가세요 للمغادر، و 계세요 لمن يبقى.",
+          "new_vocabulary_ids": [
+            "kor-t1-u01-v15",
+            "kor-t1-u01-v16",
+            "kor-t1-u01-v17"
+          ],
+          "review_vocabulary_ids": [
+            "kor-t1-u01-v13",
+            "kor-t1-u01-v14"
+          ],
+          "dialogue": [
+            {
+              "speaker": "A",
+              "target": "안녕하세요",
+              "translation": "hello (polite)",
+              "translation_ar": "مرحبًا بصيغة مهذبة",
+              "audio_url": null
+            },
+            {
+              "speaker": "B",
+              "target": "안녕하세요",
+              "translation": "hello (polite)",
+              "translation_ar": "مرحبًا بصيغة مهذبة",
+              "audio_url": null
+            },
+            {
+              "speaker": "A",
+              "target": "저는 민아예요.",
+              "translation": "I am Mina.",
+              "translation_ar": "أنا مينا.",
+              "audio_url": null
+            },
+            {
+              "speaker": "B",
+              "target": "만나서 반가워요.",
+              "translation": "Nice to meet you. (polite)",
+              "translation_ar": "تشرفت بلقائك بصيغة مهذبة.",
+              "audio_url": null
+            },
+            {
+              "speaker": "A",
+              "target": "만나서 반가워요.",
+              "translation": "Nice to meet you. (polite)",
+              "translation_ar": "تشرفت بلقائك بصيغة مهذبة.",
+              "audio_url": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "kor-t1-u01-l03-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the Korean expression for: I am a student.",
+              "options": [
+                "죄송합니다",
+                "감사합니다",
+                "저는 학생이에요.",
+                "안녕하세요"
+              ],
+              "correct_answer": "저는 학생이에요.",
+              "hint": "Polite conversation: meaning retrieval",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أنا طالب أو طالبة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "meaning retrieval",
+                "vocab_ids": [
+                  "kor-t1-u01-v13"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l03-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the Korean expression for: I am a teacher.",
+              "options": [
+                "감사합니다",
+                "안녕하세요",
+                "죄송합니다",
+                "저는 선생님이에요."
+              ],
+              "correct_answer": "저는 선생님이에요.",
+              "hint": "Polite conversation: meaning retrieval",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أنا معلّم أو معلّمة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "meaning retrieval",
+                "vocab_ids": [
+                  "kor-t1-u01-v14"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l03-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "options": [
+                "안녕하세요",
+                "감사합니다",
+                "안녕히 가세요.",
+                "죄송합니다"
+              ],
+              "correct_answer": "안녕히 가세요.",
+              "hint": "Polite conversation: listening",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "listening",
+                "vocab_ids": [
+                  "kor-t1-u01-v16"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "transcript": "안녕히 가세요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u01-l03-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "options": [
+                "감사합니다",
+                "안녕히 계세요.",
+                "죄송합니다",
+                "안녕하세요"
+              ],
+              "correct_answer": "안녕히 계세요.",
+              "hint": "Polite conversation: listening",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "listening",
+                "vocab_ids": [
+                  "kor-t1-u01-v17"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "transcript": "안녕히 계세요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u01-l03-ex05",
+              "type": "fill-blank",
+              "question": "Complete the taught expression: ____ 반가워요. Meaning: Nice to meet you. (polite)",
+              "options": [
+                "안녕하세요",
+                "죄송합니다",
+                "감사합니다",
+                "만나서"
+              ],
+              "correct_answer": "만나서",
+              "hint": "Polite conversation: phrase completion",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة: ____ 반가워요. المعنى: تشرفت بلقائك بصيغة مهذبة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "phrase completion",
+                "vocab_ids": [
+                  "kor-t1-u01-v15"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l03-ex06",
+              "type": "fill-blank",
+              "question": "Complete the taught expression: 만나서 ____ Meaning: Nice to meet you. (polite)",
+              "options": [
+                "반가워요.",
+                "죄송합니다",
+                "안녕하세요",
+                "감사합니다"
+              ],
+              "correct_answer": "반가워요.",
+              "hint": "Polite conversation: phrase completion",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة: 만나서 ____ المعنى: تشرفت بلقائك بصيغة مهذبة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "phrase completion",
+                "vocab_ids": [
+                  "kor-t1-u01-v15"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l03-ex07",
+              "type": "word-order",
+              "question": "Build the taught neutral expression: Nice to meet you. (polite)",
+              "options": [
+                "반가워요.",
+                "만나서"
+              ],
+              "correct_answer": "만나서 반가워요.",
+              "hint": "Polite conversation: sentence construction",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: تشرفت بلقائك بصيغة مهذبة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "sentence construction",
+                "vocab_ids": [
+                  "kor-t1-u01-v15"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "word_order_tokens": [
+                  "만나서",
+                  "반가워요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u01-l03-ex08",
+              "type": "match",
+              "question": "Match each target expression to its English meaning.",
+              "options": [
+                "안녕하세요",
+                "hello (polite)",
+                "감사합니다",
+                "thank you (formal polite)",
+                "죄송합니다",
+                "I am sorry (formal polite)"
+              ],
+              "correct_answer": "all-pairs",
+              "hint": "Polite conversation: meaning matching",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "راجع معنى العبارة في هذا الدرس.",
+                  "options": [
+                    "안녕하세요",
+                    "مرحبًا بصيغة مهذبة",
+                    "감사합니다",
+                    "شكرًا بصيغة رسمية مهذبة",
+                    "죄송합니다",
+                    "أنا آسف بصيغة رسمية مهذبة"
+                  ]
+                },
+                "skill": "meaning matching",
+                "vocab_ids": [
+                  "kor-t1-u01-v01",
+                  "kor-t1-u01-v02",
+                  "kor-t1-u01-v03"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l03-ex09",
+              "type": "true-false",
+              "question": "Does 안녕히 계세요. mean Goodbye. (said to the person staying)?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "hint": "Polite conversation: meaning judgment",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «안녕히 계세요.» «مع السلامة، تُقال للشخص الباقي.»؟",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "meaning judgment",
+                "vocab_ids": [
+                  "kor-t1-u01-v17"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l03-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: Nice to meet you. (polite)",
+              "options": null,
+              "correct_answer": "만나서 반가워요.",
+              "hint": "Polite conversation: speaking",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: تشرفت بلقائك بصيغة مهذبة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "speaking",
+                "vocab_ids": [
+                  "kor-t1-u01-v15"
+                ],
+                "retrieval": false,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "transcript": "만나서 반가워요.",
+                "audio_pending": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "kor-t1-u01-l04",
+          "title": "Unit 1 checkpoint",
+          "title_ar": "مراجعة الوحدة 1",
+          "title_target": "단원 복습 1",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "입니다 / 이에요",
+            "은 / 는, 이 / 가",
+            "greetings",
+            "names"
+          ],
+          "sound_or_script": "Hangul vowels and consonants",
+          "can_do": "Complete the three unit outcomes without new material.",
+          "can_do_ar": "إنجاز أهداف الوحدة الثلاثة دون مفردات جديدة.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u01-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "description": "Everyday polite phrases may end in 요. 감사합니다 and 죄송합니다 are fixed formal polite expressions. At departure, 가세요 addresses the person leaving and 계세요 the person staying.",
+          "description_ar": "قد تنتهي العبارة المهذبة اليومية بـ 요. وتُستخدم 감사합니다 و 죄송합니다 كعبارتين رسميتين مهذبتين. عند الوداع تُقال 가세요 للمغادر، و 계세요 لمن يبقى.",
+          "new_vocabulary_ids": [],
+          "review_vocabulary_ids": [
+            "kor-t1-u01-v16",
+            "kor-t1-u01-v17"
+          ],
+          "exercises": [
+            {
+              "id": "kor-t1-u01-l04-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the Korean expression for: Goodbye. (said to the person leaving)",
+              "options": [
+                "감사합니다",
+                "안녕하세요",
+                "안녕히 가세요.",
+                "죄송합니다"
+              ],
+              "correct_answer": "안녕히 가세요.",
+              "hint": "Unit 1 checkpoint: meaning retrieval",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: مع السلامة، تُقال للشخص المغادر.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "meaning retrieval",
+                "vocab_ids": [
+                  "kor-t1-u01-v16"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l04-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the Korean expression for: Goodbye. (said to the person staying)",
+              "options": [
+                "감사합니다",
+                "안녕하세요",
+                "죄송합니다",
+                "안녕히 계세요."
+              ],
+              "correct_answer": "안녕히 계세요.",
+              "hint": "Unit 1 checkpoint: meaning retrieval",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: مع السلامة، تُقال للشخص الباقي.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "meaning retrieval",
+                "vocab_ids": [
+                  "kor-t1-u01-v17"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l04-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "options": [
+                "죄송합니다",
+                "감사합니다",
+                "안녕하세요",
+                "안녕히 가세요."
+              ],
+              "correct_answer": "안녕히 가세요.",
+              "hint": "Unit 1 checkpoint: listening",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "listening",
+                "vocab_ids": [
+                  "kor-t1-u01-v16"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "transcript": "안녕히 가세요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u01-l04-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "options": [
+                "감사합니다",
+                "죄송합니다",
+                "안녕히 계세요.",
+                "안녕하세요"
+              ],
+              "correct_answer": "안녕히 계세요.",
+              "hint": "Unit 1 checkpoint: listening",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "listening",
+                "vocab_ids": [
+                  "kor-t1-u01-v17"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "transcript": "안녕히 계세요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u01-l04-ex05",
+              "type": "fill-blank",
+              "question": "Complete the taught expression: ____ 반가워요. Meaning: Nice to meet you. (polite)",
+              "options": [
+                "안녕하세요",
+                "만나서",
+                "죄송합니다",
+                "감사합니다"
+              ],
+              "correct_answer": "만나서",
+              "hint": "Unit 1 checkpoint: phrase completion",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة: ____ 반가워요. المعنى: تشرفت بلقائك بصيغة مهذبة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "phrase completion",
+                "vocab_ids": [
+                  "kor-t1-u01-v15"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l04-ex06",
+              "type": "fill-blank",
+              "question": "Complete the taught expression: 만나서 ____ Meaning: Nice to meet you. (polite)",
+              "options": [
+                "반가워요.",
+                "죄송합니다",
+                "안녕하세요",
+                "감사합니다"
+              ],
+              "correct_answer": "반가워요.",
+              "hint": "Unit 1 checkpoint: phrase completion",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة: 만나서 ____ المعنى: تشرفت بلقائك بصيغة مهذبة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "phrase completion",
+                "vocab_ids": [
+                  "kor-t1-u01-v15"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l04-ex07",
+              "type": "word-order",
+              "question": "Build the taught neutral expression: Nice to meet you. (polite)",
+              "options": [
+                "반가워요.",
+                "만나서"
+              ],
+              "correct_answer": "만나서 반가워요.",
+              "hint": "Unit 1 checkpoint: sentence construction",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: تشرفت بلقائك بصيغة مهذبة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "sentence construction",
+                "vocab_ids": [
+                  "kor-t1-u01-v15"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "word_order_tokens": [
+                  "만나서",
+                  "반가워요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u01-l04-ex08",
+              "type": "match",
+              "question": "Match each target expression to its English meaning.",
+              "options": [
+                "안녕하세요",
+                "hello (polite)",
+                "감사합니다",
+                "thank you (formal polite)",
+                "죄송합니다",
+                "I am sorry (formal polite)"
+              ],
+              "correct_answer": "all-pairs",
+              "hint": "Unit 1 checkpoint: meaning matching",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "راجع معنى العبارة في هذا الدرس.",
+                  "options": [
+                    "안녕하세요",
+                    "مرحبًا بصيغة مهذبة",
+                    "감사합니다",
+                    "شكرًا بصيغة رسمية مهذبة",
+                    "죄송합니다",
+                    "أنا آسف بصيغة رسمية مهذبة"
+                  ]
+                },
+                "skill": "meaning matching",
+                "vocab_ids": [
+                  "kor-t1-u01-v01",
+                  "kor-t1-u01-v02",
+                  "kor-t1-u01-v03"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l04-ex09",
+              "type": "true-false",
+              "question": "Does 안녕히 계세요. mean hello (polite)?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "hint": "Unit 1 checkpoint: meaning judgment",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «안녕히 계세요.» «مرحبًا بصيغة مهذبة»؟",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "meaning judgment",
+                "vocab_ids": [
+                  "kor-t1-u01-v17"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l04-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: Nice to meet you. (polite)",
+              "options": null,
+              "correct_answer": "만나서 반가워요.",
+              "hint": "Unit 1 checkpoint: speaking",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: تشرفت بلقائك بصيغة مهذبة.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "speaking",
+                "vocab_ids": [
+                  "kor-t1-u01-v15"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "transcript": "만나서 반가워요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u01-l04-ex11",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: What is your name?",
+              "options": [
+                "죄송합니다",
+                "안녕하세요",
+                "감사합니다",
+                "이름이 뭐예요?"
+              ],
+              "correct_answer": "이름이 뭐예요?",
+              "hint": "Unit 1 checkpoint: checkpoint retrieval",
+              "audio_url": null,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: ما اسمك؟",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "checkpoint retrieval",
+                "vocab_ids": [
+                  "kor-t1-u01-v11"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            },
+            {
+              "id": "kor-t1-u01-l04-ex12",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I am Mina. (name reply)",
+              "options": [
+                "안녕하세요",
+                "민아예요.",
+                "감사합니다",
+                "죄송합니다"
+              ],
+              "correct_answer": "민아예요.",
+              "hint": "Unit 1 checkpoint: checkpoint retrieval",
+              "audio_url": null,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: اسمي مينا، عند الإجابة عن الاسم.",
+                  "hint": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+                },
+                "skill": "checkpoint retrieval",
+                "vocab_ids": [
+                  "kor-t1-u01-v12"
+                ],
+                "retrieval": true,
+                "source": "daybook-original",
+                "review": "NOT REVIEWED"
+              }
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "kor-t1-u01-v01",
+          "word": "안녕하세요",
+          "translation": "hello (polite)",
+          "translation_ar": "مرحبًا بصيغة مهذبة",
+          "tokens": [
+            "안녕하세요"
+          ],
+          "example_sentence": "안녕하세요",
+          "example_translation": "hello (polite)",
+          "example_translation_ar": "مرحبًا بصيغة مهذبة",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v02",
+          "word": "감사합니다",
+          "translation": "thank you (formal polite)",
+          "translation_ar": "شكرًا بصيغة رسمية مهذبة",
+          "tokens": [
+            "감사합니다"
+          ],
+          "example_sentence": "감사합니다",
+          "example_translation": "thank you (formal polite)",
+          "example_translation_ar": "شكرًا بصيغة رسمية مهذبة",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v03",
+          "word": "죄송합니다",
+          "translation": "I am sorry (formal polite)",
+          "translation_ar": "أنا آسف بصيغة رسمية مهذبة",
+          "tokens": [
+            "죄송합니다"
+          ],
+          "example_sentence": "죄송합니다",
+          "example_translation": "I am sorry (formal polite)",
+          "example_translation_ar": "أنا آسف بصيغة رسمية مهذبة",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v04",
+          "word": "네",
+          "translation": "yes",
+          "translation_ar": "نعم",
+          "tokens": [
+            "네"
+          ],
+          "example_sentence": "네",
+          "example_translation": "yes",
+          "example_translation_ar": "نعم",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v05",
+          "word": "아니요",
+          "translation": "no",
+          "translation_ar": "لا",
+          "tokens": [
+            "아니요"
+          ],
+          "example_sentence": "아니요",
+          "example_translation": "no",
+          "example_translation_ar": "لا",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v06",
+          "word": "저",
+          "translation": "I (humble)",
+          "translation_ar": "أنا بصيغة متواضعة مهذبة",
+          "tokens": [
+            "저"
+          ],
+          "example_sentence": "저는 민아예요.",
+          "example_translation": "I am Mina.",
+          "example_translation_ar": "أنا مينا.",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v07",
+          "word": "이름",
+          "translation": "name",
+          "translation_ar": "اسم",
+          "tokens": [
+            "이름"
+          ],
+          "example_sentence": "이름",
+          "example_translation": "name",
+          "example_translation_ar": "اسم",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v08",
+          "word": "학생",
+          "translation": "student",
+          "translation_ar": "طالب أو طالبة",
+          "tokens": [
+            "학생"
+          ],
+          "example_sentence": "학생",
+          "example_translation": "student",
+          "example_translation_ar": "طالب أو طالبة",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v09",
+          "word": "선생님",
+          "translation": "teacher (respectful)",
+          "translation_ar": "معلّم أو معلّمة بصيغة احترام",
+          "tokens": [
+            "선생님"
+          ],
+          "example_sentence": "선생님",
+          "example_translation": "teacher (respectful)",
+          "example_translation_ar": "معلّم أو معلّمة بصيغة احترام",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v10",
+          "word": "저는 민아예요.",
+          "translation": "I am Mina.",
+          "translation_ar": "أنا مينا.",
+          "tokens": [
+            "저는",
+            "민아예요."
+          ],
+          "example_sentence": "저는 민아예요.",
+          "example_translation": "I am Mina.",
+          "example_translation_ar": "أنا مينا.",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v11",
+          "word": "이름이 뭐예요?",
+          "translation": "What is your name?",
+          "translation_ar": "ما اسمك؟",
+          "tokens": [
+            "이름이",
+            "뭐예요?"
+          ],
+          "example_sentence": "이름이 뭐예요?",
+          "example_translation": "What is your name?",
+          "example_translation_ar": "ما اسمك؟",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v12",
+          "word": "민아예요.",
+          "translation": "I am Mina. (name reply)",
+          "translation_ar": "اسمي مينا، عند الإجابة عن الاسم.",
+          "tokens": [
+            "민아예요."
+          ],
+          "example_sentence": "민아예요.",
+          "example_translation": "I am Mina. (name reply)",
+          "example_translation_ar": "اسمي مينا، عند الإجابة عن الاسم.",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v13",
+          "word": "저는 학생이에요.",
+          "translation": "I am a student.",
+          "translation_ar": "أنا طالب أو طالبة.",
+          "tokens": [
+            "저는",
+            "학생이에요."
+          ],
+          "example_sentence": "저는 학생이에요.",
+          "example_translation": "I am a student.",
+          "example_translation_ar": "أنا طالب أو طالبة.",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v14",
+          "word": "저는 선생님이에요.",
+          "translation": "I am a teacher.",
+          "translation_ar": "أنا معلّم أو معلّمة.",
+          "tokens": [
+            "저는",
+            "선생님이에요."
+          ],
+          "example_sentence": "저는 선생님이에요.",
+          "example_translation": "I am a teacher.",
+          "example_translation_ar": "أنا معلّم أو معلّمة.",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v15",
+          "word": "만나서 반가워요.",
+          "translation": "Nice to meet you. (polite)",
+          "translation_ar": "تشرفت بلقائك بصيغة مهذبة.",
+          "tokens": [
+            "만나서",
+            "반가워요."
+          ],
+          "example_sentence": "만나서 반가워요.",
+          "example_translation": "Nice to meet you. (polite)",
+          "example_translation_ar": "تشرفت بلقائك بصيغة مهذبة.",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v16",
+          "word": "안녕히 가세요.",
+          "translation": "Goodbye. (said to the person leaving)",
+          "translation_ar": "مع السلامة، تُقال للشخص المغادر.",
+          "tokens": [
+            "안녕히",
+            "가세요."
+          ],
+          "example_sentence": "안녕히 가세요.",
+          "example_translation": "Goodbye. (said to the person leaving)",
+          "example_translation_ar": "مع السلامة، تُقال للشخص المغادر.",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "id": "kor-t1-u01-v17",
+          "word": "안녕히 계세요.",
+          "translation": "Goodbye. (said to the person staying)",
+          "translation_ar": "مع السلامة، تُقال للشخص الباقي.",
+          "tokens": [
+            "안녕히",
+            "계세요."
+          ],
+          "example_sentence": "안녕히 계세요.",
+          "example_translation": "Goodbye. (said to the person staying)",
+          "example_translation_ar": "مع السلامة، تُقال للشخص الباقي.",
+          "audio_url": null,
+          "source": "daybook-original",
+          "review": "NOT REVIEWED"
+        }
+      ],
+      "guidebook": {
+        "id": "kor-t1-u01-gb",
+        "grammar_notes": [
+          {
+            "rule": "저 is a humble first-person pronoun. 는 marks the topic after a vowel; 은 is used after a final consonant. Keep 저는 together as one written word.",
+            "rule_ar": "الضمير 저 صيغة متواضعة للمتكلم. تأتي 는 بعد حرف متحرك، وتأتي 은 بعد ساكن نهائي. تُكتب 저는 كلمة واحدة.",
+            "examples": [
+              {
+                "target": "저는 민아예요.",
+                "translation": "I am Mina.",
+                "translation_ar": "أنا مينا.",
+                "audio_url": null
+              }
+            ],
+            "common_mistake": "Do not insert a space between 저 and its particle 는.",
+            "common_mistake_ar": "لا تضع مسافة بين 저 وأداة الموضوع 는."
+          },
+          {
+            "rule": "Use 예요 after a noun ending in a vowel and 이에요 after a noun ending in a consonant: 민아예요, 학생이에요. 이 marks the subject after the final consonant in 이름이.",
+            "rule_ar": "تأتي 예요 بعد اسم ينتهي بحرف متحرك، وتأتي 이에요 بعد اسم ينتهي بساكن، مثل 민아예요 و 학생이에요. تأتي أداة الفاعل 이 بعد الساكن النهائي في 이름이.",
+            "examples": [
+              {
+                "target": "민아예요.",
+                "translation": "I am Mina. (name reply)",
+                "translation_ar": "اسمي مينا، عند الإجابة عن الاسم.",
+                "audio_url": null
+              },
+              {
+                "target": "저는 학생이에요.",
+                "translation": "I am a student.",
+                "translation_ar": "أنا طالب أو طالبة.",
+                "audio_url": null
+              },
+              {
+                "target": "이름이 뭐예요?",
+                "translation": "What is your name?",
+                "translation_ar": "ما اسمك؟",
+                "audio_url": null
+              }
+            ],
+            "common_mistake": "Use 학생이에요, not 학생예요; keep the particle attached to its noun.",
+            "common_mistake_ar": "استخدم 학생이에요 وليس 학생예요، وأبقِ الأداة متصلة بالاسم."
+          },
+          {
+            "rule": "Everyday polite phrases may end in 요. 감사합니다 and 죄송합니다 are fixed formal polite expressions. At departure, 가세요 addresses the person leaving and 계세요 the person staying.",
+            "rule_ar": "قد تنتهي العبارة المهذبة اليومية بـ 요. وتُستخدم 감사합니다 و 죄송합니다 كعبارتين رسميتين مهذبتين. عند الوداع تُقال 가세요 للمغادر، و 계세요 لمن يبقى.",
+            "examples": [
+              {
+                "target": "만나서 반가워요.",
+                "translation": "Nice to meet you. (polite)",
+                "translation_ar": "تشرفت بلقائك بصيغة مهذبة.",
+                "audio_url": null
+              },
+              {
+                "target": "안녕히 가세요.",
+                "translation": "Goodbye. (said to the person leaving)",
+                "translation_ar": "مع السلامة، تُقال للشخص المغادر.",
+                "audio_url": null
+              },
+              {
+                "target": "안녕히 계세요.",
+                "translation": "Goodbye. (said to the person staying)",
+                "translation_ar": "مع السلامة، تُقال للشخص الباقي.",
+                "audio_url": null
+              }
+            ],
+            "common_mistake": "Choose the departure expression by who leaves, not by the speaker's gender.",
+            "common_mistake_ar": "اختر عبارة الوداع بحسب من يغادر، وليس بحسب جنس المتكلم."
+          }
+        ],
+        "key_phrases": [
+          {
+            "phrase": "저는 민아예요.",
+            "translation": "I am Mina.",
+            "audio_url": null
+          },
+          {
+            "phrase": "이름이 뭐예요?",
+            "translation": "What is your name?",
+            "audio_url": null
+          },
+          {
+            "phrase": "민아예요.",
+            "translation": "I am Mina. (name reply)",
+            "audio_url": null
+          },
+          {
+            "phrase": "저는 학생이에요.",
+            "translation": "I am a student.",
+            "audio_url": null
+          },
+          {
+            "phrase": "저는 선생님이에요.",
+            "translation": "I am a teacher.",
+            "audio_url": null
+          },
+          {
+            "phrase": "만나서 반가워요.",
+            "translation": "Nice to meet you. (polite)",
+            "audio_url": null
+          },
+          {
+            "phrase": "안녕히 가세요.",
+            "translation": "Goodbye. (said to the person leaving)",
+            "audio_url": null
+          },
+          {
+            "phrase": "안녕히 계세요.",
+            "translation": "Goodbye. (said to the person staying)",
+            "audio_url": null
+          }
+        ],
+        "key_phrases_ar": [
+          {
+            "phrase": "저는 민아예요.",
+            "translation": "أنا مينا.",
+            "audio_url": null
+          },
+          {
+            "phrase": "이름이 뭐예요?",
+            "translation": "ما اسمك؟",
+            "audio_url": null
+          },
+          {
+            "phrase": "민아예요.",
+            "translation": "اسمي مينا، عند الإجابة عن الاسم.",
+            "audio_url": null
+          },
+          {
+            "phrase": "저는 학생이에요.",
+            "translation": "أنا طالب أو طالبة.",
+            "audio_url": null
+          },
+          {
+            "phrase": "저는 선생님이에요.",
+            "translation": "أنا معلّم أو معلّمة.",
+            "audio_url": null
+          },
+          {
+            "phrase": "만나서 반가워요.",
+            "translation": "تشرفت بلقائك بصيغة مهذبة.",
+            "audio_url": null
+          },
+          {
+            "phrase": "안녕히 가세요.",
+            "translation": "مع السلامة، تُقال للشخص المغادر.",
+            "audio_url": null
+          },
+          {
+            "phrase": "안녕히 계세요.",
+            "translation": "مع السلامة، تُقال للشخص الباقي.",
+            "audio_url": null
+          }
+        ],
+        "script_reference": {
+          "vowels": [
+            "ㅏ",
+            "ㅑ",
+            "ㅓ",
+            "ㅕ",
+            "ㅗ",
+            "ㅛ",
+            "ㅜ",
+            "ㅠ",
+            "ㅡ",
+            "ㅣ"
+          ],
+          "consonants": [
+            "ㄱ",
+            "ㄴ",
+            "ㄷ",
+            "ㄹ",
+            "ㅁ",
+            "ㅂ",
+            "ㅅ",
+            "ㅇ",
+            "ㅈ",
+            "ㅊ",
+            "ㅋ",
+            "ㅌ",
+            "ㅍ",
+            "ㅎ"
+          ],
+          "blocks": [
+            "ㄴ + ㅏ = 나",
+            "ㅇ + ㅏ + ㄴ = 안"
+          ],
+          "note": "Block-building reference only. Batchim, tense consonants, listening sound contrasts and handwriting remain incomplete or unverified.",
+          "note_ar": "مرجع لتركيب المقاطع فقط. ما زالت السواكن النهائية والسواكن المشددة وتمييز الأصوات والكتابة اليدوية غير مكتملة أو غير متحقق منها."
+        },
+        "register": "Polite 해요체 for everyday phrases; formal fixed greeting phrases marked. No 반말.",
+        "review": "NOT REVIEWED"
+      }
+    }
+  ],
+  "release_blockers": [
+    "Units 2–12 not authored",
+    "No recordings",
+    "Independent Korean and Arabic reviews not verified",
+    "Complete TOPIK 1 vocabulary/grammar scope not met",
+    "Hangul keyboard, sound contrasts, font coverage and mobile playthrough not verified"
+  ],
+  "sources": [
+    {
+      "url": "https://nuri.iksi.or.kr/front/cms/contents/layout2/learningcyber/detail.do?csCmsMastrSeq=15258&menuSn=647",
+      "use": "Introductory curriculum scope reference only; no textbook exercise or example sentence copied."
+    }
+  ],
+  "authoring_note": "Only unit 1 is authored. Vocabulary entries include fixed expressions; their count is not a count of distinct independent lemmas. No full-course completion claim."
+}

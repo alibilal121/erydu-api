@@ -2,7 +2,7 @@ const express = require('express');
 const router = express.Router();
 const db = require('../config/database');
 const auth = require('../middleware/auth');
-const { localizeRows, getLang } = require('../helpers/i18nContent');
+const { localizeRows, getLang, serializeGuidebook } = require('../helpers/i18nContent');
 const { requireCourseAccess, fromLessonParam } = require('../services/entitlementService');
 
 router.use(auth);
@@ -160,21 +160,13 @@ router.get('/guidebook/:unitId', async (req, res) => {
       return res.json({
         id: null,
         unitId: req.params.unitId,
-        title: 'No guidebook yet',
+        title: '',
         grammarNotes: '',
         keyPhrases: '',
         tips: '',
       });
     }
-    const g = rows[0];
-    res.json({
-      id: g.id,
-      unitId: g.unit_id,
-      title: g.title,
-      grammarNotes: g.grammar_notes || '',
-      keyPhrases: g.key_phrases || '',
-      tips: g.tips || '',
-    });
+    res.json(serializeGuidebook(rows[0], getLang(req)));
   } catch (e) {
     res.status(500).json({ error: e.message });
   }
