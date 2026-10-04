@@ -1,0 +1,2211 @@
+{
+  "kind": "partial-authored-course-draft",
+  "status": "ORIGINAL AUTHORING DRAFT — not imported or published; reviews pending",
+  "course": {
+    "id": "japanese-n5",
+    "language": "Japanese",
+    "locale": "ja-JP",
+    "is_published": 0
+  },
+  "units": [
+    {
+      "id": "jpn-n5-u11",
+      "title": "Travel and Real Situations",
+      "title_ar": "السفر والمواقف الحقيقية",
+      "title_target": "旅行といろいろな場面",
+      "order_number": 11,
+      "grammar_and_function": [
+        "past ～ました / ～でした",
+        "tickets, hotel"
+      ],
+      "sound_or_script": "kanji review",
+      "guidebook_id": "jpn-n5-u11-gb",
+      "guidebook_status": "AUTHORED DRAFT — review pending",
+      "vocabulary_status": "AUTHORED DRAFT — review pending",
+      "lessons": [
+        {
+          "id": "jpn-n5-u11-l01",
+          "title": "Tickets and completed journeys",
+          "title_ar": "التذاكر والرحلات المنجزة",
+          "title_target": "きっぷといどう",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "ました",
+            "travel nouns"
+          ],
+          "sound_or_script": "kanji review",
+          "can_do": "Distinguish a completed action from a current request.",
+          "can_do_ar": "تمييز فعل منجز من طلب حالي.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u10-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "For these polite verbs, change ます to ました: かいます/かいました and いきます/いきました. The phrase says the action happened, not a future plan. A ticket request uses the already taught をください; destination へ remains unchanged.",
+          "explanation_ar": "في هذه الأفعال المهذبة بدّل ます إلى ました: かいます/かいました وいきます/いきました. حدث الفعل وليس خطة مستقبلية. يستعمل طلب التذكرة をください المدرّسة وتبقى へ للوجهة.",
+          "description": "For these polite verbs, change ます to ました: かいます/かいました and いきます/いきました. The phrase says the action happened, not a future plan. A ticket request uses the already taught をください; destination へ remains unchanged.",
+          "description_ar": "في هذه الأفعال المهذبة بدّل ます إلى ました: かいます/かいました وいきます/いきました. حدث الفعل وليس خطة مستقبلية. يستعمل طلب التذكرة をください المدرّسة وتبقى へ للوجهة.",
+          "new_vocabulary_ids": [
+            "jpn-n5-v0234",
+            "jpn-n5-v0235",
+            "jpn-n5-v0236",
+            "jpn-n5-v0237",
+            "jpn-n5-v0238",
+            "jpn-n5-v0239",
+            "jpn-n5-v0240",
+            "jpn-n5-v0241",
+            "jpn-n5-v0242",
+            "jpn-n5-v0243"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n5-u11-l01-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I need help.",
+              "correct_answer": "たすけがひつようです。",
+              "options": [
+                "たすけがひつようです。",
+                "まってください。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أحتاج إلى مساعدة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0224"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l01-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Please wait.",
+              "correct_answer": "まってください。",
+              "options": [
+                "たすけがひつようです。",
+                "まってください。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: انتظر من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0229"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l01-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "きっぷをかいました。",
+              "options": [
+                "へや",
+                "きっぷをかいました。",
+                "ホテル",
+                "きっぷ"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0240"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "きっぷをかいました。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l01-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "くうこうへいきました。",
+              "options": [
+                "ホテル",
+                "きっぷ",
+                "へや",
+                "くうこうへいきました。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0241"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "くうこうへいきました。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l01-ex05",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: きっぷを____ Meaning: I bought a ticket.",
+              "correct_answer": "かいました。",
+              "options": [
+                "いきました。",
+                "かいます。",
+                "かいました。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: きっぷを____ المعنى: اشتريت تذكرة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0240"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l01-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: よやくが____ Meaning: I have a reservation.",
+              "correct_answer": "あります。",
+              "options": [
+                "いました。",
+                "ありません。",
+                "あります。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: よやくが____ المعنى: لدي حجز.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0242"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l01-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: A ticket, please.",
+              "correct_answer": "きっぷをください。",
+              "options": [
+                "ください。",
+                "を",
+                "きっぷ"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: تذكرة من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0243"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "きっぷ",
+                  "を",
+                  "ください。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l01-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "きっぷ",
+                "ticket",
+                "ホテル",
+                "hotel",
+                "へや",
+                "room",
+                "よやく",
+                "reservation",
+                "くうこう",
+                "airport",
+                "かばん",
+                "bag"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "きっぷ",
+                    "تذكرة",
+                    "ホテル",
+                    "فندق",
+                    "へや",
+                    "غرفة",
+                    "よやく",
+                    "حجز",
+                    "くうこう",
+                    "مطار",
+                    "かばん",
+                    "حقيبة"
+                  ]
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0234",
+                  "jpn-n5-v0235",
+                  "jpn-n5-v0236",
+                  "jpn-n5-v0237",
+                  "jpn-n5-v0238",
+                  "jpn-n5-v0239"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l01-ex09",
+              "type": "true-false",
+              "question": "Does きっぷ mean ticket?",
+              "correct_answer": "true",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "هل تعني «きっぷ» «تذكرة»؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0234"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l01-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: I went to the airport.",
+              "correct_answer": "くうこうへいきました。",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: ذهبت إلى المطار.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0241"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "くうこうへいきました。",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n5-u11-l02",
+          "title": "A past hotel stay",
+          "title_ar": "إقامة سابقة في فندق",
+          "title_target": "ホテルのはなし",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "ました",
+            "でした",
+            "staying に"
+          ],
+          "sound_or_script": "kanji review",
+          "can_do": "Describe a fictional completed trip and quiet room.",
+          "can_do_ar": "وصف رحلة خيالية منجزة وغرفة هادئة.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u11-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "しました is the polite past of します; とまりました means stayed, with the lodging place marked に. でした is the polite past after a noun or the taught na-adjective しずか; it is not the past ending for every adjective. Yesterday explicitly anchors the trip. Do not infer actual hotel prices or booking availability.",
+          "explanation_ar": "しました ماضي します المهذب، وとまりました تعني أقمت ويأخذ مكان الإقامة に. تأتي でした بعد الاسم أو الصفة من نوع نا しずか المدرّسة، وليست نهاية الماضي لكل صفة. يحدد أمس زمن الرحلة. لا افتراض لأسعار الفنادق أو توافر الحجز.",
+          "description": "しました is the polite past of します; とまりました means stayed, with the lodging place marked に. でした is the polite past after a noun or the taught na-adjective しずか; it is not the past ending for every adjective. Yesterday explicitly anchors the trip. Do not infer actual hotel prices or booking availability.",
+          "description_ar": "しました ماضي します المهذب، وとまりました تعني أقمت ويأخذ مكان الإقامة に. تأتي でした بعد الاسم أو الصفة من نوع نا しずか المدرّسة، وليست نهاية الماضي لكل صفة. يحدد أمس زمن الرحلة. لا افتراض لأسعار الفنادق أو توافر الحجز.",
+          "new_vocabulary_ids": [
+            "jpn-n5-v0244",
+            "jpn-n5-v0245",
+            "jpn-n5-v0246",
+            "jpn-n5-v0247",
+            "jpn-n5-v0248",
+            "jpn-n5-v0249",
+            "jpn-n5-v0250",
+            "jpn-n5-v0251"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n5-u11-l02-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I bought a ticket.",
+              "correct_answer": "きっぷをかいました。",
+              "options": [
+                "へや",
+                "ホテル",
+                "きっぷ",
+                "きっぷをかいました。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: اشتريت تذكرة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0240"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l02-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I have a reservation.",
+              "correct_answer": "よやくがあります。",
+              "options": [
+                "へや",
+                "ホテル",
+                "きっぷ",
+                "よやくがあります。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: لدي حجز.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0242"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l02-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "ホテルにとまりました。",
+              "options": [
+                "へや",
+                "ホテル",
+                "きっぷ",
+                "ホテルにとまりました。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0247"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "ホテルにとまりました。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l02-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "へやはしずかでした。",
+              "options": [
+                "ホテル",
+                "きっぷ",
+                "へやはしずかでした。",
+                "へや"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0249"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "へやはしずかでした。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l02-ex05",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: ここはホテル____ Meaning: This place was a hotel.",
+              "correct_answer": "でした。",
+              "options": [
+                "ます。",
+                "です。",
+                "でした。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: ここはホテル____ المعنى: كان هذا المكان فندقًا.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0250"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l02-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: ____りょこうしました。 Meaning: I travelled yesterday.",
+              "correct_answer": "きのう",
+              "options": [
+                "あした",
+                "きょう",
+                "きのう"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: ____りょこうしました。 المعنى: سافرت أمس.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0251"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l02-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: I reserved a room.",
+              "correct_answer": "へやをよやくしました。",
+              "options": [
+                "よやくしました。",
+                "を",
+                "へや"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: حجزت غرفة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0248"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "へや",
+                  "を",
+                  "よやくしました。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l02-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "きのう",
+                "yesterday",
+                "りょこう",
+                "travel / trip",
+                "ホテルへいきました。",
+                "I went to the hotel.",
+                "ホテルにとまりました。",
+                "I stayed at the hotel.",
+                "へやをよやくしました。",
+                "I reserved a room.",
+                "きのうりょこうしました。",
+                "I travelled yesterday."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "きのう",
+                    "أمس",
+                    "りょこう",
+                    "سفر أو رحلة",
+                    "ホテルへいきました。",
+                    "ذهبت إلى الفندق.",
+                    "ホテルにとまりました。",
+                    "أقمت في الفندق.",
+                    "へやをよやくしました。",
+                    "حجزت غرفة.",
+                    "きのうりょこうしました。",
+                    "سافرت أمس."
+                  ]
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0244",
+                  "jpn-n5-v0245",
+                  "jpn-n5-v0246",
+                  "jpn-n5-v0247",
+                  "jpn-n5-v0248",
+                  "jpn-n5-v0251"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l02-ex09",
+              "type": "true-false",
+              "question": "Does へやはしずかでした。 mean The room is quiet now.?",
+              "correct_answer": "false",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "هل تعني «へやはしずかでした。» «الغرفة هادئة الآن.»؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0249"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l02-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: This place was a hotel.",
+              "correct_answer": "ここはホテルでした。",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: كان هذا المكان فندقًا.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0250"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "ここはホテルでした。",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n5-u11-l03",
+          "title": "A reception problem",
+          "title_ar": "مشكلة في الاستقبال",
+          "title_target": "フロントで",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "ませんでした",
+            "limited みせて request",
+            "なくしました"
+          ],
+          "sound_or_script": "kanji review",
+          "can_do": "Explain a lost bag or absent reservation.",
+          "can_do_ar": "ذكر حقيبة مفقودة أو عدم وجود حجز.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u11-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "なくしました reports losing the bag. いきませんでした reports not going, the taught polite past negative. ありません reports the current absence of a reservation; it is not past. みせてください is the limited show request. Sara is a fictional reservation name.",
+          "explanation_ar": "تخبر なくしました عن إضاعة الحقيبة. تخبر いきませんでした عن عدم الذهاب بصيغة الماضي المنفي المهذبة. تخبر ありません عن غياب الحجز حاليًا لا في الماضي. みせてください طلب إظهار محدود. سارة اسم حجز خيالي.",
+          "description": "なくしました reports losing the bag. いきませんでした reports not going, the taught polite past negative. ありません reports the current absence of a reservation; it is not past. みせてください is the limited show request. Sara is a fictional reservation name.",
+          "description_ar": "تخبر なくしました عن إضاعة الحقيبة. تخبر いきませんでした عن عدم الذهاب بصيغة الماضي المنفي المهذبة. تخبر ありません عن غياب الحجز حاليًا لا في الماضي. みせてください طلب إظهار محدود. سارة اسم حجز خيالي.",
+          "new_vocabulary_ids": [
+            "jpn-n5-v0252",
+            "jpn-n5-v0253",
+            "jpn-n5-v0254",
+            "jpn-n5-v0255",
+            "jpn-n5-v0256",
+            "jpn-n5-v0257"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n5-u11-l03-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I stayed at the hotel.",
+              "correct_answer": "ホテルにとまりました。",
+              "options": [
+                "ホテル",
+                "へや",
+                "ホテルにとまりました。",
+                "きっぷ"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أقمت في الفندق.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0247"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l03-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: This place was a hotel.",
+              "correct_answer": "ここはホテルでした。",
+              "options": [
+                "きっぷ",
+                "ホテル",
+                "へや",
+                "ここはホテルでした。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: كان هذا المكان فندقًا.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0250"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l03-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "かばんをなくしました。",
+              "options": [
+                "きっぷ",
+                "かばんをなくしました。",
+                "ホテル",
+                "へや"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0253"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "かばんをなくしました。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l03-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "ホテルへいきませんでした。",
+              "options": [
+                "きっぷ",
+                "へや",
+                "ホテルへいきませんでした。",
+                "ホテル"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0256"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "ホテルへいきませんでした。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l03-ex05",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: へやは____ですか。 Meaning: Where is the room?",
+              "correct_answer": "どこ",
+              "options": [
+                "どこ",
+                "だれ",
+                "いくら"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: へやは____ですか。 المعنى: أين الغرفة؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0254"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l03-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: きっぷを____ください。 Meaning: Please show the ticket.",
+              "correct_answer": "みせて",
+              "options": [
+                "すわって",
+                "まって",
+                "みせて"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: きっぷを____ください。 المعنى: أرني التذكرة من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0255"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l03-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: The name on the reservation is Sara.",
+              "correct_answer": "よやくのなまえはサラです。",
+              "options": [
+                "です。",
+                "サラ",
+                "は",
+                "なまえ",
+                "の",
+                "よやく"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: الاسم في الحجز سارة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0257"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "よやく",
+                  "の",
+                  "なまえ",
+                  "は",
+                  "サラ",
+                  "です。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l03-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "よやくはありません。",
+                "I do not have a reservation.",
+                "かばんをなくしました。",
+                "I lost my bag.",
+                "へやはどこですか。",
+                "Where is the room?",
+                "きっぷをみせてください。",
+                "Please show the ticket.",
+                "ホテルへいきませんでした。",
+                "I did not go to the hotel.",
+                "よやくのなまえはサラです。",
+                "The name on the reservation is Sara."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "よやくはありません。",
+                    "ليس لدي حجز.",
+                    "かばんをなくしました。",
+                    "أضعت حقيبتي.",
+                    "へやはどこですか。",
+                    "أين الغرفة؟",
+                    "きっぷをみせてください。",
+                    "أرني التذكرة من فضلك.",
+                    "ホテルへいきませんでした。",
+                    "لم أذهب إلى الفندق.",
+                    "よやくのなまえはサラです。",
+                    "الاسم في الحجز سارة."
+                  ]
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0252",
+                  "jpn-n5-v0253",
+                  "jpn-n5-v0254",
+                  "jpn-n5-v0255",
+                  "jpn-n5-v0256",
+                  "jpn-n5-v0257"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l03-ex09",
+              "type": "true-false",
+              "question": "Does かばんをなくしました。 mean I lost my bag.?",
+              "correct_answer": "true",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "هل تعني «かばんをなくしました。» «أضعت حقيبتي.»؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0253"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l03-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: Please show the ticket.",
+              "correct_answer": "きっぷをみせてください。",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: أرني التذكرة من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0255"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "きっぷをみせてください。",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n5-u11-l04",
+          "title": "Unit 11 checkpoint",
+          "title_ar": "مراجعة الوحدة 11",
+          "title_target": "まとめ 11",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "completed actions",
+            "past descriptions",
+            "reception"
+          ],
+          "sound_or_script": "kanji review",
+          "can_do": "Retrieve travel language without new entries.",
+          "can_do_ar": "استرجاع لغة السفر دون مفردات جديدة.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u11-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "Use only the stated fictional itinerary and reception information; past versus present must follow the meaning supplied.",
+          "explanation_ar": "استخدم خط السير ومعلومات الاستقبال الخيالية المحددة فقط؛ يتبع الماضي والحاضر المعنى المعطى.",
+          "description": "Use only the stated fictional itinerary and reception information; past versus present must follow the meaning supplied.",
+          "description_ar": "استخدم خط السير ومعلومات الاستقبال الخيالية المحددة فقط؛ يتبع الماضي والحاضر المعنى المعطى.",
+          "new_vocabulary_ids": [],
+          "exercises": [
+            {
+              "id": "jpn-n5-u11-l04-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: travel / trip",
+              "correct_answer": "りょこう",
+              "options": [
+                "へや",
+                "ホテル",
+                "きっぷ",
+                "りょこう"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: سفر أو رحلة",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0245"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l04-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: The room was quiet.",
+              "correct_answer": "へやはしずかでした。",
+              "options": [
+                "へや",
+                "きっぷ",
+                "ホテル",
+                "へやはしずかでした。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: كانت الغرفة هادئة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0249"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l04-ex03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I do not have a reservation.",
+              "correct_answer": "よやくはありません。",
+              "options": [
+                "きっぷ",
+                "ホテル",
+                "よやくはありません。",
+                "へや"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: ليس لدي حجز.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0252"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l04-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "よやくのなまえはサラです。",
+              "options": [
+                "よやくのなまえはサラです。",
+                "へや",
+                "ホテル",
+                "きっぷ"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0257"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "よやくのなまえはサラです。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l04-ex05",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "へやをよやくしました。",
+              "options": [
+                "へやをよやくしました。",
+                "へや",
+                "きっぷ",
+                "ホテル"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0248"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "へやをよやくしました。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l04-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: ホテルへ____ Meaning: I went to the hotel.",
+              "correct_answer": "いきました。",
+              "options": [
+                "いきます。",
+                "いきました。",
+                "いきませんでした。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: ホテルへ____ المعنى: ذهبت إلى الفندق.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0246"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l04-ex07",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: へやはしずか____ Meaning: The room was quiet.",
+              "correct_answer": "でした。",
+              "options": [
+                "でした。",
+                "です。",
+                "ます。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: へやはしずか____ المعنى: كانت الغرفة هادئة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0249"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l04-ex08",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: ホテルへ____ Meaning: I did not go to the hotel.",
+              "correct_answer": "いきませんでした。",
+              "options": [
+                "いきます。",
+                "いきませんでした。",
+                "いきました。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: ホテルへ____ المعنى: لم أذهب إلى الفندق.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0256"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l04-ex09",
+              "type": "word-order",
+              "question": "Build the taught statement: I lost my bag.",
+              "correct_answer": "かばんをなくしました。",
+              "options": [
+                "なくしました。",
+                "を",
+                "かばん"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: أضعت حقيبتي.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0253"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "word_order_tokens": [
+                  "かばん",
+                  "を",
+                  "なくしました。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l04-ex10",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "きっぷ",
+                "ticket",
+                "へや",
+                "room",
+                "よやく",
+                "reservation",
+                "くうこう",
+                "airport"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "きっぷ",
+                    "تذكرة",
+                    "へや",
+                    "غرفة",
+                    "よやく",
+                    "حجز",
+                    "くうこう",
+                    "مطار"
+                  ]
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0234",
+                  "jpn-n5-v0236",
+                  "jpn-n5-v0237",
+                  "jpn-n5-v0238"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l04-ex11",
+              "type": "true-false",
+              "question": "Does きのう mean tomorrow?",
+              "correct_answer": "false",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "هل تعني «きのう» «غدًا»؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0244"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u11-l04-ex12",
+              "type": "speaking",
+              "question": "Say the taught expression for: I stayed at the hotel.",
+              "correct_answer": "ホテルにとまりました。",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: أقمت في الفندق.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0247"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "ホテルにとまりました。",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "key": "ticket",
+          "target": "きっぷ",
+          "en": "ticket",
+          "ar": "تذكرة",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0234",
+          "word": "きっぷ",
+          "translation": "ticket",
+          "translation_ar": "تذكرة",
+          "audio_url": null,
+          "example_sentence": "きっぷ",
+          "example_translation": "ticket",
+          "example_translation_ar": "تذكرة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "hotel",
+          "target": "ホテル",
+          "en": "hotel",
+          "ar": "فندق",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0235",
+          "word": "ホテル",
+          "translation": "hotel",
+          "translation_ar": "فندق",
+          "audio_url": null,
+          "example_sentence": "ホテル",
+          "example_translation": "hotel",
+          "example_translation_ar": "فندق",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "room",
+          "target": "へや",
+          "en": "room",
+          "ar": "غرفة",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0236",
+          "word": "へや",
+          "translation": "room",
+          "translation_ar": "غرفة",
+          "audio_url": null,
+          "example_sentence": "へや",
+          "example_translation": "room",
+          "example_translation_ar": "غرفة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "reservation",
+          "target": "よやく",
+          "en": "reservation",
+          "ar": "حجز",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0237",
+          "word": "よやく",
+          "translation": "reservation",
+          "translation_ar": "حجز",
+          "audio_url": null,
+          "example_sentence": "よやく",
+          "example_translation": "reservation",
+          "example_translation_ar": "حجز",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "airport",
+          "target": "くうこう",
+          "en": "airport",
+          "ar": "مطار",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0238",
+          "word": "くうこう",
+          "translation": "airport",
+          "translation_ar": "مطار",
+          "audio_url": null,
+          "example_sentence": "くうこう",
+          "example_translation": "airport",
+          "example_translation_ar": "مطار",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "bag",
+          "target": "かばん",
+          "en": "bag",
+          "ar": "حقيبة",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0239",
+          "word": "かばん",
+          "translation": "bag",
+          "translation_ar": "حقيبة",
+          "audio_url": null,
+          "example_sentence": "かばん",
+          "example_translation": "bag",
+          "example_translation_ar": "حقيبة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "buy_ticket",
+          "target": "きっぷをかいました。",
+          "en": "I bought a ticket.",
+          "ar": "اشتريت تذكرة.",
+          "introduced_in": 1,
+          "tokens": [
+            "きっぷ",
+            "を",
+            "かいました。"
+          ],
+          "id": "jpn-n5-v0240",
+          "word": "きっぷをかいました。",
+          "translation": "I bought a ticket.",
+          "translation_ar": "اشتريت تذكرة.",
+          "audio_url": null,
+          "example_sentence": "きっぷをかいました。",
+          "example_translation": "I bought a ticket.",
+          "example_translation_ar": "اشتريت تذكرة.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "go_airport",
+          "target": "くうこうへいきました。",
+          "en": "I went to the airport.",
+          "ar": "ذهبت إلى المطار.",
+          "introduced_in": 1,
+          "tokens": [
+            "くうこう",
+            "へ",
+            "いきました。"
+          ],
+          "id": "jpn-n5-v0241",
+          "word": "くうこうへいきました。",
+          "translation": "I went to the airport.",
+          "translation_ar": "ذهبت إلى المطار.",
+          "audio_url": null,
+          "example_sentence": "くうこうへいきました。",
+          "example_translation": "I went to the airport.",
+          "example_translation_ar": "ذهبت إلى المطار.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "have_reservation",
+          "target": "よやくがあります。",
+          "en": "I have a reservation.",
+          "ar": "لدي حجز.",
+          "introduced_in": 1,
+          "tokens": [
+            "よやく",
+            "が",
+            "あります。"
+          ],
+          "id": "jpn-n5-v0242",
+          "word": "よやくがあります。",
+          "translation": "I have a reservation.",
+          "translation_ar": "لدي حجز.",
+          "audio_url": null,
+          "example_sentence": "よやくがあります。",
+          "example_translation": "I have a reservation.",
+          "example_translation_ar": "لدي حجز.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "want_ticket",
+          "target": "きっぷをください。",
+          "en": "A ticket, please.",
+          "ar": "تذكرة من فضلك.",
+          "introduced_in": 1,
+          "tokens": [
+            "きっぷ",
+            "を",
+            "ください。"
+          ],
+          "id": "jpn-n5-v0243",
+          "word": "きっぷをください。",
+          "translation": "A ticket, please.",
+          "translation_ar": "تذكرة من فضلك.",
+          "audio_url": null,
+          "example_sentence": "きっぷをください。",
+          "example_translation": "A ticket, please.",
+          "example_translation_ar": "تذكرة من فضلك.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "yesterday",
+          "target": "きのう",
+          "en": "yesterday",
+          "ar": "أمس",
+          "introduced_in": 2,
+          "id": "jpn-n5-v0244",
+          "word": "きのう",
+          "translation": "yesterday",
+          "translation_ar": "أمس",
+          "audio_url": null,
+          "example_sentence": "きのう",
+          "example_translation": "yesterday",
+          "example_translation_ar": "أمس",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "travel",
+          "target": "りょこう",
+          "en": "travel / trip",
+          "ar": "سفر أو رحلة",
+          "introduced_in": 2,
+          "id": "jpn-n5-v0245",
+          "word": "りょこう",
+          "translation": "travel / trip",
+          "translation_ar": "سفر أو رحلة",
+          "audio_url": null,
+          "example_sentence": "りょこう",
+          "example_translation": "travel / trip",
+          "example_translation_ar": "سفر أو رحلة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "went_hotel",
+          "target": "ホテルへいきました。",
+          "en": "I went to the hotel.",
+          "ar": "ذهبت إلى الفندق.",
+          "introduced_in": 2,
+          "tokens": [
+            "ホテル",
+            "へ",
+            "いきました。"
+          ],
+          "id": "jpn-n5-v0246",
+          "word": "ホテルへいきました。",
+          "translation": "I went to the hotel.",
+          "translation_ar": "ذهبت إلى الفندق.",
+          "audio_url": null,
+          "example_sentence": "ホテルへいきました。",
+          "example_translation": "I went to the hotel.",
+          "example_translation_ar": "ذهبت إلى الفندق.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "stayed",
+          "target": "ホテルにとまりました。",
+          "en": "I stayed at the hotel.",
+          "ar": "أقمت في الفندق.",
+          "introduced_in": 2,
+          "tokens": [
+            "ホテル",
+            "に",
+            "とまりました。"
+          ],
+          "id": "jpn-n5-v0247",
+          "word": "ホテルにとまりました。",
+          "translation": "I stayed at the hotel.",
+          "translation_ar": "أقمت في الفندق.",
+          "audio_url": null,
+          "example_sentence": "ホテルにとまりました。",
+          "example_translation": "I stayed at the hotel.",
+          "example_translation_ar": "أقمت في الفندق.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "reserved",
+          "target": "へやをよやくしました。",
+          "en": "I reserved a room.",
+          "ar": "حجزت غرفة.",
+          "introduced_in": 2,
+          "tokens": [
+            "へや",
+            "を",
+            "よやくしました。"
+          ],
+          "id": "jpn-n5-v0248",
+          "word": "へやをよやくしました。",
+          "translation": "I reserved a room.",
+          "translation_ar": "حجزت غرفة.",
+          "audio_url": null,
+          "example_sentence": "へやをよやくしました。",
+          "example_translation": "I reserved a room.",
+          "example_translation_ar": "حجزت غرفة.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "quiet_room",
+          "target": "へやはしずかでした。",
+          "en": "The room was quiet.",
+          "ar": "كانت الغرفة هادئة.",
+          "introduced_in": 2,
+          "tokens": [
+            "へや",
+            "は",
+            "しずか",
+            "でした。"
+          ],
+          "id": "jpn-n5-v0249",
+          "word": "へやはしずかでした。",
+          "translation": "The room was quiet.",
+          "translation_ar": "كانت الغرفة هادئة.",
+          "audio_url": null,
+          "example_sentence": "へやはしずかでした。",
+          "example_translation": "The room was quiet.",
+          "example_translation_ar": "كانت الغرفة هادئة.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "was_hotel",
+          "target": "ここはホテルでした。",
+          "en": "This place was a hotel.",
+          "ar": "كان هذا المكان فندقًا.",
+          "introduced_in": 2,
+          "tokens": [
+            "ここ",
+            "は",
+            "ホテル",
+            "でした。"
+          ],
+          "id": "jpn-n5-v0250",
+          "word": "ここはホテルでした。",
+          "translation": "This place was a hotel.",
+          "translation_ar": "كان هذا المكان فندقًا.",
+          "audio_url": null,
+          "example_sentence": "ここはホテルでした。",
+          "example_translation": "This place was a hotel.",
+          "example_translation_ar": "كان هذا المكان فندقًا.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "yesterday_travel",
+          "target": "きのうりょこうしました。",
+          "en": "I travelled yesterday.",
+          "ar": "سافرت أمس.",
+          "introduced_in": 2,
+          "tokens": [
+            "きのう",
+            "りょこう",
+            "しました。"
+          ],
+          "id": "jpn-n5-v0251",
+          "word": "きのうりょこうしました。",
+          "translation": "I travelled yesterday.",
+          "translation_ar": "سافرت أمس.",
+          "audio_url": null,
+          "example_sentence": "きのうりょこうしました。",
+          "example_translation": "I travelled yesterday.",
+          "example_translation_ar": "سافرت أمس.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "no_reservation",
+          "target": "よやくはありません。",
+          "en": "I do not have a reservation.",
+          "ar": "ليس لدي حجز.",
+          "introduced_in": 3,
+          "tokens": [
+            "よやく",
+            "は",
+            "ありません。"
+          ],
+          "id": "jpn-n5-v0252",
+          "word": "よやくはありません。",
+          "translation": "I do not have a reservation.",
+          "translation_ar": "ليس لدي حجز.",
+          "audio_url": null,
+          "example_sentence": "よやくはありません。",
+          "example_translation": "I do not have a reservation.",
+          "example_translation_ar": "ليس لدي حجز.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "lost_bag",
+          "target": "かばんをなくしました。",
+          "en": "I lost my bag.",
+          "ar": "أضعت حقيبتي.",
+          "introduced_in": 3,
+          "tokens": [
+            "かばん",
+            "を",
+            "なくしました。"
+          ],
+          "id": "jpn-n5-v0253",
+          "word": "かばんをなくしました。",
+          "translation": "I lost my bag.",
+          "translation_ar": "أضعت حقيبتي.",
+          "audio_url": null,
+          "example_sentence": "かばんをなくしました。",
+          "example_translation": "I lost my bag.",
+          "example_translation_ar": "أضعت حقيبتي.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "room_where",
+          "target": "へやはどこですか。",
+          "en": "Where is the room?",
+          "ar": "أين الغرفة؟",
+          "introduced_in": 3,
+          "tokens": [
+            "へや",
+            "は",
+            "どこ",
+            "ですか。"
+          ],
+          "id": "jpn-n5-v0254",
+          "word": "へやはどこですか。",
+          "translation": "Where is the room?",
+          "translation_ar": "أين الغرفة؟",
+          "audio_url": null,
+          "example_sentence": "へやはどこですか。",
+          "example_translation": "Where is the room?",
+          "example_translation_ar": "أين الغرفة؟",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "show_ticket",
+          "target": "きっぷをみせてください。",
+          "en": "Please show the ticket.",
+          "ar": "أرني التذكرة من فضلك.",
+          "introduced_in": 3,
+          "tokens": [
+            "きっぷ",
+            "を",
+            "みせて",
+            "ください。"
+          ],
+          "id": "jpn-n5-v0255",
+          "word": "きっぷをみせてください。",
+          "translation": "Please show the ticket.",
+          "translation_ar": "أرني التذكرة من فضلك.",
+          "audio_url": null,
+          "example_sentence": "きっぷをみせてください。",
+          "example_translation": "Please show the ticket.",
+          "example_translation_ar": "أرني التذكرة من فضلك.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "did_not_go",
+          "target": "ホテルへいきませんでした。",
+          "en": "I did not go to the hotel.",
+          "ar": "لم أذهب إلى الفندق.",
+          "introduced_in": 3,
+          "tokens": [
+            "ホテル",
+            "へ",
+            "いきませんでした。"
+          ],
+          "id": "jpn-n5-v0256",
+          "word": "ホテルへいきませんでした。",
+          "translation": "I did not go to the hotel.",
+          "translation_ar": "لم أذهب إلى الفندق.",
+          "audio_url": null,
+          "example_sentence": "ホテルへいきませんでした。",
+          "example_translation": "I did not go to the hotel.",
+          "example_translation_ar": "لم أذهب إلى الفندق.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "reservation_name",
+          "target": "よやくのなまえはサラです。",
+          "en": "The name on the reservation is Sara.",
+          "ar": "الاسم في الحجز سارة.",
+          "introduced_in": 3,
+          "tokens": [
+            "よやく",
+            "の",
+            "なまえ",
+            "は",
+            "サラ",
+            "です。"
+          ],
+          "id": "jpn-n5-v0257",
+          "word": "よやくのなまえはサラです。",
+          "translation": "The name on the reservation is Sara.",
+          "translation_ar": "الاسم في الحجز سارة.",
+          "audio_url": null,
+          "example_sentence": "よやくのなまえはサラです。",
+          "example_translation": "The name on the reservation is Sara.",
+          "example_translation_ar": "الاسم في الحجز سارة.",
+          "review": "NOT REVIEWED"
+        }
+      ],
+      "guidebook": {
+        "id": "jpn-n5-u11-gb",
+        "review": "NOT REVIEWED",
+        "grammar_notes": [
+          {
+            "title": "Tickets and completed journeys",
+            "title_ar": "التذاكر والرحلات المنجزة",
+            "rule": "For these polite verbs, change ます to ました: かいます/かいました and いきます/いきました. The phrase says the action happened, not a future plan. A ticket request uses the already taught をください; destination へ remains unchanged.",
+            "rule_ar": "في هذه الأفعال المهذبة بدّل ます إلى ました: かいます/かいました وいきます/いきました. حدث الفعل وليس خطة مستقبلية. يستعمل طلب التذكرة をください المدرّسة وتبقى へ للوجهة."
+          },
+          {
+            "title": "A past hotel stay",
+            "title_ar": "إقامة سابقة في فندق",
+            "rule": "しました is the polite past of します; とまりました means stayed, with the lodging place marked に. でした is the polite past after a noun or the taught na-adjective しずか; it is not the past ending for every adjective. Yesterday explicitly anchors the trip. Do not infer actual hotel prices or booking availability.",
+            "rule_ar": "しました ماضي します المهذب، وとまりました تعني أقمت ويأخذ مكان الإقامة に. تأتي でした بعد الاسم أو الصفة من نوع نا しずか المدرّسة، وليست نهاية الماضي لكل صفة. يحدد أمس زمن الرحلة. لا افتراض لأسعار الفنادق أو توافر الحجز."
+          },
+          {
+            "title": "A reception problem",
+            "title_ar": "مشكلة في الاستقبال",
+            "rule": "なくしました reports losing the bag. いきませんでした reports not going, the taught polite past negative. ありません reports the current absence of a reservation; it is not past. みせてください is the limited show request. Sara is a fictional reservation name.",
+            "rule_ar": "تخبر なくしました عن إضاعة الحقيبة. تخبر いきませんでした عن عدم الذهاب بصيغة الماضي المنفي المهذبة. تخبر ありません عن غياب الحجز حاليًا لا في الماضي. みせてください طلب إظهار محدود. سارة اسم حجز خيالي."
+          }
+        ],
+        "key_phrases": [
+          {
+            "phrase": "きっぷをかいました。",
+            "translation": "I bought a ticket.",
+            "audio_url": null
+          },
+          {
+            "phrase": "くうこうへいきました。",
+            "translation": "I went to the airport.",
+            "audio_url": null
+          },
+          {
+            "phrase": "よやくがあります。",
+            "translation": "I have a reservation.",
+            "audio_url": null
+          },
+          {
+            "phrase": "きっぷをください。",
+            "translation": "A ticket, please.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ホテルへいきました。",
+            "translation": "I went to the hotel.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ホテルにとまりました。",
+            "translation": "I stayed at the hotel.",
+            "audio_url": null
+          },
+          {
+            "phrase": "へやをよやくしました。",
+            "translation": "I reserved a room.",
+            "audio_url": null
+          },
+          {
+            "phrase": "へやはしずかでした。",
+            "translation": "The room was quiet.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ここはホテルでした。",
+            "translation": "This place was a hotel.",
+            "audio_url": null
+          },
+          {
+            "phrase": "きのうりょこうしました。",
+            "translation": "I travelled yesterday.",
+            "audio_url": null
+          },
+          {
+            "phrase": "よやくはありません。",
+            "translation": "I do not have a reservation.",
+            "audio_url": null
+          },
+          {
+            "phrase": "かばんをなくしました。",
+            "translation": "I lost my bag.",
+            "audio_url": null
+          },
+          {
+            "phrase": "へやはどこですか。",
+            "translation": "Where is the room?",
+            "audio_url": null
+          },
+          {
+            "phrase": "きっぷをみせてください。",
+            "translation": "Please show the ticket.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ホテルへいきませんでした。",
+            "translation": "I did not go to the hotel.",
+            "audio_url": null
+          },
+          {
+            "phrase": "よやくのなまえはサラです。",
+            "translation": "The name on the reservation is Sara.",
+            "audio_url": null
+          }
+        ],
+        "key_phrases_ar": [
+          {
+            "phrase": "きっぷをかいました。",
+            "translation": "اشتريت تذكرة.",
+            "audio_url": null
+          },
+          {
+            "phrase": "くうこうへいきました。",
+            "translation": "ذهبت إلى المطار.",
+            "audio_url": null
+          },
+          {
+            "phrase": "よやくがあります。",
+            "translation": "لدي حجز.",
+            "audio_url": null
+          },
+          {
+            "phrase": "きっぷをください。",
+            "translation": "تذكرة من فضلك.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ホテルへいきました。",
+            "translation": "ذهبت إلى الفندق.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ホテルにとまりました。",
+            "translation": "أقمت في الفندق.",
+            "audio_url": null
+          },
+          {
+            "phrase": "へやをよやくしました。",
+            "translation": "حجزت غرفة.",
+            "audio_url": null
+          },
+          {
+            "phrase": "へやはしずかでした。",
+            "translation": "كانت الغرفة هادئة.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ここはホテルでした。",
+            "translation": "كان هذا المكان فندقًا.",
+            "audio_url": null
+          },
+          {
+            "phrase": "きのうりょこうしました。",
+            "translation": "سافرت أمس.",
+            "audio_url": null
+          },
+          {
+            "phrase": "よやくはありません。",
+            "translation": "ليس لدي حجز.",
+            "audio_url": null
+          },
+          {
+            "phrase": "かばんをなくしました。",
+            "translation": "أضعت حقيبتي.",
+            "audio_url": null
+          },
+          {
+            "phrase": "へやはどこですか。",
+            "translation": "أين الغرفة؟",
+            "audio_url": null
+          },
+          {
+            "phrase": "きっぷをみせてください。",
+            "translation": "أرني التذكرة من فضلك.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ホテルへいきませんでした。",
+            "translation": "لم أذهب إلى الفندق.",
+            "audio_url": null
+          },
+          {
+            "phrase": "よやくのなまえはサラです。",
+            "translation": "الاسم في الحجز سارة.",
+            "audio_url": null
+          }
+        ],
+        "script_reference": {
+          "status": "Written forms only; full N5 mapping, kanji reading and ASR review pending."
+        },
+        "pragmatics": "Original fictional learning situations. No assumptions about the learner’s identity or possessions. Independent language and Arabic review required.",
+        "pragmatics_ar": "مواقف تعلم خيالية أصلية. لا افتراضات عن هوية المتعلم أو ممتلكاته. تلزم مراجعة مستقلة للغة والعربية."
+      }
+    }
+  ],
+  "release_blockers": [
+    "Independent language/Arabic/level/platform review pending.",
+    "No recordings by owner instruction; listening unavailable.",
+    "Proposed 10/8/6 entries require resolution of conflicting architecture vocabulary limits.",
+    "Sound objectives, ASR equivalence, individual images and authenticated web/Flutter not verified.",
+    "Full N5/TOPIK level mapping remains unverified.",
+    "Units 12–12 unfinished."
+  ],
+  "sources": [
+    {
+      "url": "https://www.jpf.go.jp/j/urawa/j_rsorcs/textbook/dl/setsumei/setsumei_all.pdf",
+      "use": "JF polite past grammar reference previously consulted; exercises original."
+    },
+    {
+      "url": "https://www.irodori.jpf.go.jp/elementary02/pdf.html",
+      "use": "Official travel topic reference; its A2 material is not evidence of N5 level equivalence."
+    }
+  ],
+  "previous_unit_dependencies": [
+    "jpn-n5-v0224",
+    "jpn-n5-v0229"
+  ],
+  "authoring_note": "Unit 11 only. Earlier unit IDs are preserved in its separate draft. Fixed phrases count as vocabulary entries, not independent lemmas."
+}

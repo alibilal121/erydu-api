@@ -5,6 +5,7 @@ const express = require('express');
 const router = express.Router();
 const db = require('../config/database');
 const auth = require('../middleware/auth');
+const {getLang, pickLang} = require('../helpers/i18nContent');
 
 // ── Helper: normalize an exercise row for the app ──
 function normalizeExercise(row) {
@@ -146,12 +147,12 @@ router.get('/courses/:courseId/vocabulary', auth, async (req, res) => {
       id: v.id,
       courseId: v.course_id,
       word: v.word,
-      translation: v.translation,
+      translation: pickLang(v, 'translation', getLang(req)),
       pronunciation: v.pronunciation || null,
       partOfSpeech: v.part_of_speech || null,
       gender: v.gender || null,
       exampleSentence: v.example_sentence || null,
-      exampleTranslation: v.example_translation || null,
+      exampleTranslation: pickLang(v, 'example_translation', getLang(req)) || null,
       audioUrl: v.audio_url || null,
       imageUrl: v.image_url || null,
       tags: (() => {
