@@ -1,24 +1,17 @@
 # Japanese N5 — original beginner content draft
 
-Five authored units: 20 lessons, 210 exercises, 113 vocabulary entries (including fixed phrases), five bilingual guidebooks. Units 6–12 are not authored. This is not a complete or independently certified N5 course.
+Six authored units: 24 lessons, 252 exercises, 137 vocabulary entries (including fixed phrases), six English/Arabic guidebooks. Units 7–12 unfinished; full level coverage is not independently certified.
 
-## Unit 5: home and location
+## Unit 6: food and café
 
-Original rooms/objects, existence-location に/が, ordinary objects あります versus people/animals います, above/below, object and place pointing words. Speaker/listener positions are explicit in meanings and cloze questions; these physical-scene examples do not assert a universal translation for discourse uses. English/Arabic titles, explanations, hints, matching labels and meanings; isolated 一/二/三 reading reference. Kana/katakana graded statements retain unspaced canonical segments.
+Requests with をください, preferences/desire with が, limited general counters ひとつ/ふたつ/みっつ, food katakana and original fictional menu. Distinguishes requests from consumption and personal wants. Prior unit-5 retrieval uses real jpn-n5-v0098/v0105; original kana segments preserve unspaced answers.
 
-Unit-4 retrieval resolves jpn-n5-v0074/v0075. Existing unit files and identifiers are unchanged. Unit 5 has 24 entries in a proposed 10/8/6 teaching distribution; the conflicting architecture role caps remain unresolved.
+Earlier units and identifiers unchanged. Each of the 24 new entries has an exercise retrieval opportunity; 42 exercises, 10/10/10/12 lesson distribution. Proposed vocabulary pacing remains 10/8/6 pending the documented conflict with architecture role caps. Written sound/script references do not certify pronunciation or complete sound objectives.
 
 ## Validation actually run
 
-- Unit-5 author and builder; eight Python checks passed, including deterministic rebuild and prior-unit retrieval.
-- JavaScript syntax passed.
-- Complete isolated server branch suite with unit-5 fixture/test: 25 suites, 189 tests passed.
-- Current exercise audit on unit 5: eight R5 missing listening-audio FAIL, zero WARN. Audio is intentionally empty under owner instruction; these failures block readiness and are not waived.
+Unit-6 author/builder, eight Python checks including vocabulary reachability, deterministic rebuild, prior retrieval and semantic/context safeguards passed. JS syntax passed. Complete isolated server branch Jest with unit-6 fixture/test: 26 suites, 193 tests passed. Current unit-6 audit: eight R5 missing-listening-audio FAIL, zero WARN. Audio intentionally empty by owner instruction; failures remain readiness blockers.
 
-## Sources and remaining gates
+Official language sources consulted; links in authoring/content data. Original situations, no copied textbook exercise set or recordings.
 
-Official Japan Foundation existence grammar, NINJAL pointing-context reference, Agency for Cultural Affairs physical-pointing scope were consulted; source links are in authoring/content files. Original situations; no textbook exercise sets or recordings copied.
-
-Not verified: independent Japanese accuracy, Arabic review, N5 level mapping, pronunciation/ASR equivalence, authenticated web/Flutter, furigana/handwriting, pointing-scene images or full N5 coverage. G1 recordings and G2–G5 reviewers remain pending. No import, publication, live change, generation, billing or merge.
-
-Work packages: #211, #213, #215, #217. Owner merges.
+Not verified: independent language/Arabic/level/client review, pronunciation and ASR equivalence, individual lesson images, authenticated web/Flutter and full level coverage. G1 recordings and G2–G5 reviewer gates pending. No import, publication, live mutation, generation, spending or merge. Owner merges.
