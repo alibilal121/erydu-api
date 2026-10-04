@@ -1,0 +1,2118 @@
+{
+  "kind": "partial-authored-course-draft",
+  "status": "ORIGINAL AUTHORING DRAFT — not imported or published; reviews pending",
+  "course": {
+    "id": "japanese-n5",
+    "language": "Japanese",
+    "locale": "ja-JP",
+    "is_published": 0
+  },
+  "units": [
+    {
+      "id": "jpn-n5-u03",
+      "title": "Family and People",
+      "title_ar": "العائلة والأشخاص",
+      "title_target": "家族と友だち",
+      "order_number": 3,
+      "grammar_and_function": [
+        "の possession",
+        "family terms (own and others')",
+        "います / あります",
+        "～と"
+      ],
+      "sound_or_script": "hiragana set 3 (ま-ん); voiced marks",
+      "guidebook_id": "jpn-n5-u03-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "jpn-n5-u03-l01",
+          "title": "My family members",
+          "title_ar": "أفراد عائلتي",
+          "title_target": "わたしのかぞく",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "own-family terms",
+            "の possession",
+            "Aです"
+          ],
+          "sound_or_script": "hiragana set 3 (ま-ん); voiced marks",
+          "can_do": "Introduce your own relatives in the fictional family card using の and です.",
+          "can_do_ar": "تقديم أقاربك وفق بطاقة العائلة الخيالية باستخدام の وです.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u02-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "When speaking about your own family to someone outside it, use ちち and はは for father and mother. あに and あね name older siblings; おとうと and いもうと name younger siblings. の links the speaker to a relative, as in わたしのちち. Use です for the identification. These labels do not tell you which names to use when addressing a relative directly.",
+          "explanation_ar": "عند الحديث عن عائلتك مع شخص من خارجها، استخدم ちち للأب وはは للأم. تشير あに وあね إلى الأخ والأخت الأكبر، وتشير おとうと وいもうと إلى الأصغر. تربط の المتكلم بقريبه في わたしのちち. استخدم です للتعريف. لا تعني هذه المسميات أنها الصيغ المناسبة لمناداة القريب مباشرة.",
+          "description": "When speaking about your own family to someone outside it, use ちち and はは for father and mother. あに and あね name older siblings; おとうと and いもうと name younger siblings. の links the speaker to a relative, as in わたしのちち. Use です for the identification. These labels do not tell you which names to use when addressing a relative directly.",
+          "description_ar": "عند الحديث عن عائلتك مع شخص من خارجها، استخدم ちち للأب وはは للأم. تشير あに وあね إلى الأخ والأخت الأكبر، وتشير おとうと وいもうと إلى الأصغر. تربط の المتكلم بقريبه في わたしのちち. استخدم です للتعريف. لا تعني هذه المسميات أنها الصيغ المناسبة لمناداة القريب مباشرة.",
+          "new_vocabulary_ids": [
+            "jpn-n5-v0042",
+            "jpn-n5-v0043",
+            "jpn-n5-v0044",
+            "jpn-n5-v0045",
+            "jpn-n5-v0046",
+            "jpn-n5-v0047",
+            "jpn-n5-v0048",
+            "jpn-n5-v0049",
+            "jpn-n5-v0050",
+            "jpn-n5-v0051"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n5-u03-l01-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Japan",
+              "correct_answer": "にほん",
+              "options": [
+                "イラクじん",
+                "イラク",
+                "サラ",
+                "にほん"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: اليابان",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0020"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l01-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Iraq",
+              "correct_answer": "イラク",
+              "options": [
+                "イラク",
+                "サラ",
+                "にほん",
+                "イラクじん"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: العراق",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0021"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l01-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "ちち",
+              "options": [
+                "あに",
+                "はは",
+                "ちち",
+                "かぞく"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0043"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "ちち",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l01-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "はは",
+              "options": [
+                "あに",
+                "はは",
+                "ちち",
+                "かぞく"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0044"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "はは",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l01-ex05",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: わたしの____です。 Meaning: This is my father.",
+              "correct_answer": "ちち",
+              "options": [
+                "あね",
+                "ちち",
+                "はは"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: わたしの____です。 المعنى: هذا أبي.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0050"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l01-ex06",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: わたし____ははです。 Meaning: This is my mother.",
+              "correct_answer": "の",
+              "options": [
+                "と",
+                "の",
+                "か"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: わたし____ははです。 المعنى: هذه أمي.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0051"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l01-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: This is my father.",
+              "correct_answer": "わたしのちちです。",
+              "options": [
+                "です。",
+                "ちち",
+                "の",
+                "わたし"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: هذا أبي.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0050"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "わたし",
+                  "の",
+                  "ちち",
+                  "です。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l01-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "あに",
+                "my older brother",
+                "あね",
+                "my older sister",
+                "おとうと",
+                "my younger brother",
+                "いもうと",
+                "my younger sister"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "あに",
+                    "أخي الأكبر",
+                    "あね",
+                    "أختي الكبرى",
+                    "おとうと",
+                    "أخي الأصغر",
+                    "いもうと",
+                    "أختي الصغرى"
+                  ]
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0045",
+                  "jpn-n5-v0046",
+                  "jpn-n5-v0047",
+                  "jpn-n5-v0048"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l01-ex09",
+              "type": "true-false",
+              "question": "Does ちち mean my mother?",
+              "correct_answer": "false",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "هل تعني «ちち» «أمي»؟",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0043"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l01-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: This is my mother.",
+              "correct_answer": "わたしのははです。",
+              "options": null,
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: هذه أمي.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0051"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "わたしのははです。",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n5-u03-l02",
+          "title": "Other families and existence",
+          "title_ar": "عائلات الآخرين والوجود",
+          "title_target": "ほかのかぞくとそんざい",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "おとうさん/おかあさん",
+            "living がいます",
+            "nonliving があります"
+          ],
+          "sound_or_script": "hiragana set 3 (ま-ん); voiced marks",
+          "can_do": "Recognize respectful parent references and choose います for a person or animal, あります for a book.",
+          "can_do_ar": "تمييز الإشارة المحترمة إلى الوالدين واختيار います للشخص أو الحيوان وあります للكتاب.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u03-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "おとうさん and おかあさん are respectful references to another person’s parents in this unit. Use います to state the existence of people or animals; use あります for a book or other nonliving thing. が marks the thing or person whose existence is stated. Compare ともだちがいます and ほんがあります. Polite existence statements differ from the identifying です statements in lesson 1.",
+          "explanation_ar": "نستخدم おとうさん وおかあさん للإشارة باحترام إلى والدي شخص آخر في هذه الوحدة. تُستخدم います لوجود الأشخاص والحيوانات، وتُستخدم あります للكتاب أو الشيء غير الحي. تحدد が الشخص أو الشيء الذي يُذكر وجوده. قارن ともだちがいます وほんがあります. تختلف عبارات الوجود المهذبة عن عبارات التعريف بـです في الدرس 1.",
+          "description": "おとうさん and おかあさん are respectful references to another person’s parents in this unit. Use います to state the existence of people or animals; use あります for a book or other nonliving thing. が marks the thing or person whose existence is stated. Compare ともだちがいます and ほんがあります. Polite existence statements differ from the identifying です statements in lesson 1.",
+          "description_ar": "نستخدم おとうさん وおかあさん للإشارة باحترام إلى والدي شخص آخر في هذه الوحدة. تُستخدم います لوجود الأشخاص والحيوانات، وتُستخدم あります للكتاب أو الشيء غير الحي. تحدد が الشخص أو الشيء الذي يُذكر وجوده. قارن ともだちがいます وほんがあります. تختلف عبارات الوجود المهذبة عن عبارات التعريف بـです في الدرس 1.",
+          "new_vocabulary_ids": [
+            "jpn-n5-v0052",
+            "jpn-n5-v0053",
+            "jpn-n5-v0054",
+            "jpn-n5-v0055",
+            "jpn-n5-v0056",
+            "jpn-n5-v0057",
+            "jpn-n5-v0058",
+            "jpn-n5-v0059"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n5-u03-l02-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: This is my father.",
+              "correct_answer": "わたしのちちです。",
+              "options": [
+                "はは",
+                "わたしのちちです。",
+                "かぞく",
+                "ちち"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: هذا أبي.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0050"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l02-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: my younger sister",
+              "correct_answer": "いもうと",
+              "options": [
+                "いもうと",
+                "ちち",
+                "はは",
+                "かぞく"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أختي الصغرى",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0048"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l02-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "おとうさん",
+              "options": [
+                "ちち",
+                "かぞく",
+                "はは",
+                "おとうさん"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0052"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "おとうさん",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l02-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "おかあさん",
+              "options": [
+                "はは",
+                "ちち",
+                "おかあさん",
+                "かぞく"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0053"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "おかあさん",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l02-ex05",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: ともだちが____ Meaning: There is a friend.",
+              "correct_answer": "います。",
+              "options": [
+                "あります。",
+                "です。",
+                "います。"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: ともだちが____ المعنى: يوجد صديق أو صديقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0058"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l02-ex06",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: ほんが____ Meaning: There is a book.",
+              "correct_answer": "あります。",
+              "options": [
+                "あります。",
+                "です。",
+                "います。"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: ほんが____ المعنى: يوجد كتاب.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0059"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l02-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: There is a friend.",
+              "correct_answer": "ともだちがいます。",
+              "options": [
+                "います。",
+                "が",
+                "ともだち"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: يوجد صديق أو صديقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0058"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "ともだち",
+                  "が",
+                  "います。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l02-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "そぼ",
+                "my grandmother",
+                "ともだち",
+                "friend",
+                "ねこ",
+                "cat",
+                "ほん",
+                "book"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "そぼ",
+                    "جدتي",
+                    "ともだち",
+                    "صديق أو صديقة",
+                    "ねこ",
+                    "قط أو قطة",
+                    "ほん",
+                    "كتاب"
+                  ]
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0054",
+                  "jpn-n5-v0055",
+                  "jpn-n5-v0056",
+                  "jpn-n5-v0057"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l02-ex09",
+              "type": "true-false",
+              "question": "Does おとうさん mean your father (respectful reference)?",
+              "correct_answer": "true",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "هل تعني «おとうさん» «والدك بصيغة احترام»؟",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0052"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l02-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: There is a book.",
+              "correct_answer": "ほんがあります。",
+              "options": null,
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: يوجد كتاب.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0059"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "ほんがあります。",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n5-u03-l03",
+          "title": "Introduce a fictional family",
+          "title_ar": "تقديم عائلة خيالية",
+          "title_target": "かぞくをしょうかい",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "NとN",
+            "sibling がいます",
+            "の possession"
+          ],
+          "sound_or_script": "hiragana set 3 (ま-ん); voiced marks",
+          "can_do": "Introduce two parents with と and say you have a taught sibling using がいます.",
+          "can_do_ar": "تقديم الوالدين باستخدام と وذكر وجود أخ أو أخت بالصيغة المدرّسة がいます.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u03-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "と links the two nouns in the taught parent introduction. In あにがいます, the family context makes the meaning I have an older brother rather than identifying someone in a photograph. Keep の for the relationship to the speaker. Use the fictional card, not your personal family circumstances. This unit does not teach family-member counters or every respectful sibling term.",
+          "explanation_ar": "تربط と الاسمين في تقديم الوالدين المدرّس. في あにがいます، يجعل سياق العائلة المعنى «لدي أخ أكبر»، بدل تعريف شخص في صورة. استخدم の لربط القريب بالمتكلم. تدرب وفق البطاقة الخيالية، لا وفق ظروف عائلتك الشخصية. لا تُدرّس هذه الوحدة عدادات أفراد العائلة أو جميع صيغ الاحترام للأشقاء.",
+          "description": "と links the two nouns in the taught parent introduction. In あにがいます, the family context makes the meaning I have an older brother rather than identifying someone in a photograph. Keep の for the relationship to the speaker. Use the fictional card, not your personal family circumstances. This unit does not teach family-member counters or every respectful sibling term.",
+          "description_ar": "تربط と الاسمين في تقديم الوالدين المدرّس. في あにがいます، يجعل سياق العائلة المعنى «لدي أخ أكبر»، بدل تعريف شخص في صورة. استخدم の لربط القريب بالمتكلم. تدرب وفق البطاقة الخيالية، لا وفق ظروف عائلتك الشخصية. لا تُدرّس هذه الوحدة عدادات أفراد العائلة أو جميع صيغ الاحترام للأشقاء.",
+          "new_vocabulary_ids": [
+            "jpn-n5-v0060",
+            "jpn-n5-v0061",
+            "jpn-n5-v0062",
+            "jpn-n5-v0063",
+            "jpn-n5-v0064",
+            "jpn-n5-v0065"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n5-u03-l03-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: There is a friend.",
+              "correct_answer": "ともだちがいます。",
+              "options": [
+                "ちち",
+                "はは",
+                "かぞく",
+                "ともだちがいます。"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: يوجد صديق أو صديقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0058"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l03-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: There is a book.",
+              "correct_answer": "ほんがあります。",
+              "options": [
+                "ちち",
+                "ほんがあります。",
+                "はは",
+                "かぞく"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: يوجد كتاب.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0059"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l03-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "あにがいます。",
+              "options": [
+                "はは",
+                "かぞく",
+                "ちち",
+                "あにがいます。"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0061"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "あにがいます。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l03-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "いもうとがいます。",
+              "options": [
+                "かぞく",
+                "はは",
+                "ちち",
+                "いもうとがいます。"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0062"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "いもうとがいます。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l03-ex05",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: ちち____ははです。 Meaning: These are my father and mother.",
+              "correct_answer": "と",
+              "options": [
+                "の",
+                "と",
+                "か"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: ちち____ははです。 المعنى: هذان أبي وأمي.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0060"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l03-ex06",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: わたしの____です。 Meaning: This is my family.",
+              "correct_answer": "かぞく",
+              "options": [
+                "ほん",
+                "ともだち",
+                "かぞく"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: わたしの____です。 المعنى: هذه عائلتي.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0064"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l03-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: These are my father and mother.",
+              "correct_answer": "ちちとははです。",
+              "options": [
+                "です。",
+                "はは",
+                "と",
+                "ちち"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: هذان أبي وأمي.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0060"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "ちち",
+                  "と",
+                  "はは",
+                  "です。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l03-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "あにがいます。",
+                "I have an older brother.",
+                "いもうとがいます。",
+                "I have a younger sister.",
+                "おとうとがいます。",
+                "I have a younger brother.",
+                "わたしのそぼです。",
+                "This is my grandmother."
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "あにがいます。",
+                    "لدي أخ أكبر.",
+                    "いもうとがいます。",
+                    "لدي أخت صغرى.",
+                    "おとうとがいます。",
+                    "لدي أخ أصغر.",
+                    "わたしのそぼです。",
+                    "هذه جدتي."
+                  ]
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0061",
+                  "jpn-n5-v0062",
+                  "jpn-n5-v0063",
+                  "jpn-n5-v0065"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l03-ex09",
+              "type": "true-false",
+              "question": "Does いもうとがいます。 mean I have an older sister.?",
+              "correct_answer": "false",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "هل تعني «いもうとがいます。» «لدي أخت كبرى.»؟",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0062"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l03-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: This is my family.",
+              "correct_answer": "わたしのかぞくです。",
+              "options": null,
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: هذه عائلتي.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0064"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "わたしのかぞくです。",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n5-u03-l04",
+          "title": "Unit 3 checkpoint",
+          "title_ar": "مراجعة الوحدة 3",
+          "title_target": "まとめ 3",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "family register",
+            "の",
+            "と",
+            "います/あります"
+          ],
+          "sound_or_script": "hiragana set 3 (ま-ん); voiced marks",
+          "can_do": "Distinguish family register, relationship, enumeration and existence without new vocabulary.",
+          "can_do_ar": "التمييز بين صيغة الإشارة إلى الأقارب والقرابة والتعداد والوجود دون مفردات جديدة.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u03-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "Use the fictional family card to review own-family labels, respectful references to other parents, と and existence statements. Retrieval also reviews the two countries taught in unit 2. This checkpoint introduces no new vocabulary.",
+          "explanation_ar": "راجع وفق البطاقة الخيالية مسميات أفراد عائلتك والإشارة المحترمة إلى والدي الآخرين وと وعبارات الوجود. استرجع أيضًا البلدين المدرّسين في الوحدة 2. لا تضيف هذه المراجعة مفردات جديدة.",
+          "description": "Use the fictional family card to review own-family labels, respectful references to other parents, と and existence statements. Retrieval also reviews the two countries taught in unit 2. This checkpoint introduces no new vocabulary.",
+          "description_ar": "راجع وفق البطاقة الخيالية مسميات أفراد عائلتك والإشارة المحترمة إلى والدي الآخرين وと وعبارات الوجود. استرجع أيضًا البلدين المدرّسين في الوحدة 2. لا تضيف هذه المراجعة مفردات جديدة.",
+          "new_vocabulary_ids": [],
+          "exercises": [
+            {
+              "id": "jpn-n5-u03-l04-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: your mother (respectful reference)",
+              "correct_answer": "おかあさん",
+              "options": [
+                "かぞく",
+                "ちち",
+                "はは",
+                "おかあさん"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: والدتك بصيغة احترام",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0053"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l04-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: There is a book.",
+              "correct_answer": "ほんがあります。",
+              "options": [
+                "ちち",
+                "かぞく",
+                "はは",
+                "ほんがあります。"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: يوجد كتاب.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0059"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l04-ex03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I have a younger brother.",
+              "correct_answer": "おとうとがいます。",
+              "options": [
+                "おとうとがいます。",
+                "かぞく",
+                "はは",
+                "ちち"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: لدي أخ أصغر.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0063"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l04-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "わたしのかぞくです。",
+              "options": [
+                "ちち",
+                "はは",
+                "かぞく",
+                "わたしのかぞくです。"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0064"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "わたしのかぞくです。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l04-ex05",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "ちちとははです。",
+              "options": [
+                "ちち",
+                "ちちとははです。",
+                "はは",
+                "かぞく"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0060"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "ちちとははです。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l04-ex06",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: わたしの____です。 Meaning: This is my grandmother.",
+              "correct_answer": "そぼ",
+              "options": [
+                "あに",
+                "そふ",
+                "そぼ"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: わたしの____です。 المعنى: هذه جدتي.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0065"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l04-ex07",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: ほんが____ Meaning: There is a book.",
+              "correct_answer": "あります。",
+              "options": [
+                "です。",
+                "います。",
+                "あります。"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: ほんが____ المعنى: يوجد كتاب.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0059"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l04-ex08",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: ____がいます。 Meaning: I have a younger brother.",
+              "correct_answer": "おとうと",
+              "options": [
+                "あに",
+                "いもうと",
+                "おとうと"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: ____がいます。 المعنى: لدي أخ أصغر.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0063"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l04-ex09",
+              "type": "word-order",
+              "question": "Build the taught statement: This is my grandmother.",
+              "correct_answer": "わたしのそぼです。",
+              "options": [
+                "です。",
+                "そぼ",
+                "の",
+                "わたし"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: هذه جدتي.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0065"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "word_order_tokens": [
+                  "わたし",
+                  "の",
+                  "そぼ",
+                  "です。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l04-ex10",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "ちち",
+                "my father (when speaking to someone outside my family)",
+                "はは",
+                "my mother (when speaking to someone outside my family)",
+                "おとうさん",
+                "your father (respectful reference)",
+                "おかあさん",
+                "your mother (respectful reference)"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "ちち",
+                    "أبي عند الحديث مع شخص من خارج العائلة",
+                    "はは",
+                    "أمي عند الحديث مع شخص من خارج العائلة",
+                    "おとうさん",
+                    "والدك بصيغة احترام",
+                    "おかあさん",
+                    "والدتك بصيغة احترام"
+                  ]
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0043",
+                  "jpn-n5-v0044",
+                  "jpn-n5-v0052",
+                  "jpn-n5-v0053"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l04-ex11",
+              "type": "true-false",
+              "question": "Does あにがいます。 mean I have an older brother.?",
+              "correct_answer": "true",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "هل تعني «あにがいます。» «لدي أخ أكبر.»؟",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0061"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u03-l04-ex12",
+              "type": "speaking",
+              "question": "Say the taught expression for: I have a younger brother.",
+              "correct_answer": "おとうとがいます。",
+              "options": null,
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: لدي أخ أصغر.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0063"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "おとうとがいます。",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "key": "family",
+          "target": "かぞく",
+          "en": "family",
+          "ar": "عائلة",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0042",
+          "word": "かぞく",
+          "translation": "family",
+          "translation_ar": "عائلة",
+          "audio_url": null,
+          "example_sentence": "かぞく",
+          "example_translation": "family",
+          "example_translation_ar": "عائلة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "father",
+          "target": "ちち",
+          "en": "my father (when speaking to someone outside my family)",
+          "ar": "أبي عند الحديث مع شخص من خارج العائلة",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0043",
+          "word": "ちち",
+          "translation": "my father (when speaking to someone outside my family)",
+          "translation_ar": "أبي عند الحديث مع شخص من خارج العائلة",
+          "audio_url": null,
+          "example_sentence": "ちち",
+          "example_translation": "my father (when speaking to someone outside my family)",
+          "example_translation_ar": "أبي عند الحديث مع شخص من خارج العائلة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "mother",
+          "target": "はは",
+          "en": "my mother (when speaking to someone outside my family)",
+          "ar": "أمي عند الحديث مع شخص من خارج العائلة",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0044",
+          "word": "はは",
+          "translation": "my mother (when speaking to someone outside my family)",
+          "translation_ar": "أمي عند الحديث مع شخص من خارج العائلة",
+          "audio_url": null,
+          "example_sentence": "はは",
+          "example_translation": "my mother (when speaking to someone outside my family)",
+          "example_translation_ar": "أمي عند الحديث مع شخص من خارج العائلة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "older_brother",
+          "target": "あに",
+          "en": "my older brother",
+          "ar": "أخي الأكبر",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0045",
+          "word": "あに",
+          "translation": "my older brother",
+          "translation_ar": "أخي الأكبر",
+          "audio_url": null,
+          "example_sentence": "あに",
+          "example_translation": "my older brother",
+          "example_translation_ar": "أخي الأكبر",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "older_sister",
+          "target": "あね",
+          "en": "my older sister",
+          "ar": "أختي الكبرى",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0046",
+          "word": "あね",
+          "translation": "my older sister",
+          "translation_ar": "أختي الكبرى",
+          "audio_url": null,
+          "example_sentence": "あね",
+          "example_translation": "my older sister",
+          "example_translation_ar": "أختي الكبرى",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "younger_brother",
+          "target": "おとうと",
+          "en": "my younger brother",
+          "ar": "أخي الأصغر",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0047",
+          "word": "おとうと",
+          "translation": "my younger brother",
+          "translation_ar": "أخي الأصغر",
+          "audio_url": null,
+          "example_sentence": "おとうと",
+          "example_translation": "my younger brother",
+          "example_translation_ar": "أخي الأصغر",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "younger_sister",
+          "target": "いもうと",
+          "en": "my younger sister",
+          "ar": "أختي الصغرى",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0048",
+          "word": "いもうと",
+          "translation": "my younger sister",
+          "translation_ar": "أختي الصغرى",
+          "audio_url": null,
+          "example_sentence": "いもうと",
+          "example_translation": "my younger sister",
+          "example_translation_ar": "أختي الصغرى",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "grandfather",
+          "target": "そふ",
+          "en": "my grandfather",
+          "ar": "جدي",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0049",
+          "word": "そふ",
+          "translation": "my grandfather",
+          "translation_ar": "جدي",
+          "audio_url": null,
+          "example_sentence": "そふ",
+          "example_translation": "my grandfather",
+          "example_translation_ar": "جدي",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "my_father",
+          "target": "わたしのちちです。",
+          "en": "This is my father.",
+          "ar": "هذا أبي.",
+          "introduced_in": 1,
+          "tokens": [
+            "わたし",
+            "の",
+            "ちち",
+            "です。"
+          ],
+          "id": "jpn-n5-v0050",
+          "word": "わたしのちちです。",
+          "translation": "This is my father.",
+          "translation_ar": "هذا أبي.",
+          "audio_url": null,
+          "example_sentence": "わたしのちちです。",
+          "example_translation": "This is my father.",
+          "example_translation_ar": "هذا أبي.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "my_mother",
+          "target": "わたしのははです。",
+          "en": "This is my mother.",
+          "ar": "هذه أمي.",
+          "introduced_in": 1,
+          "tokens": [
+            "わたし",
+            "の",
+            "はは",
+            "です。"
+          ],
+          "id": "jpn-n5-v0051",
+          "word": "わたしのははです。",
+          "translation": "This is my mother.",
+          "translation_ar": "هذه أمي.",
+          "audio_url": null,
+          "example_sentence": "わたしのははです。",
+          "example_translation": "This is my mother.",
+          "example_translation_ar": "هذه أمي.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "your_father",
+          "target": "おとうさん",
+          "en": "your father (respectful reference)",
+          "ar": "والدك بصيغة احترام",
+          "introduced_in": 2,
+          "id": "jpn-n5-v0052",
+          "word": "おとうさん",
+          "translation": "your father (respectful reference)",
+          "translation_ar": "والدك بصيغة احترام",
+          "audio_url": null,
+          "example_sentence": "おとうさん",
+          "example_translation": "your father (respectful reference)",
+          "example_translation_ar": "والدك بصيغة احترام",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "your_mother",
+          "target": "おかあさん",
+          "en": "your mother (respectful reference)",
+          "ar": "والدتك بصيغة احترام",
+          "introduced_in": 2,
+          "id": "jpn-n5-v0053",
+          "word": "おかあさん",
+          "translation": "your mother (respectful reference)",
+          "translation_ar": "والدتك بصيغة احترام",
+          "audio_url": null,
+          "example_sentence": "おかあさん",
+          "example_translation": "your mother (respectful reference)",
+          "example_translation_ar": "والدتك بصيغة احترام",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "grandmother",
+          "target": "そぼ",
+          "en": "my grandmother",
+          "ar": "جدتي",
+          "introduced_in": 2,
+          "id": "jpn-n5-v0054",
+          "word": "そぼ",
+          "translation": "my grandmother",
+          "translation_ar": "جدتي",
+          "audio_url": null,
+          "example_sentence": "そぼ",
+          "example_translation": "my grandmother",
+          "example_translation_ar": "جدتي",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "friend",
+          "target": "ともだち",
+          "en": "friend",
+          "ar": "صديق أو صديقة",
+          "introduced_in": 2,
+          "id": "jpn-n5-v0055",
+          "word": "ともだち",
+          "translation": "friend",
+          "translation_ar": "صديق أو صديقة",
+          "audio_url": null,
+          "example_sentence": "ともだち",
+          "example_translation": "friend",
+          "example_translation_ar": "صديق أو صديقة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "cat",
+          "target": "ねこ",
+          "en": "cat",
+          "ar": "قط أو قطة",
+          "introduced_in": 2,
+          "id": "jpn-n5-v0056",
+          "word": "ねこ",
+          "translation": "cat",
+          "translation_ar": "قط أو قطة",
+          "audio_url": null,
+          "example_sentence": "ねこ",
+          "example_translation": "cat",
+          "example_translation_ar": "قط أو قطة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "book",
+          "target": "ほん",
+          "en": "book",
+          "ar": "كتاب",
+          "introduced_in": 2,
+          "id": "jpn-n5-v0057",
+          "word": "ほん",
+          "translation": "book",
+          "translation_ar": "كتاب",
+          "audio_url": null,
+          "example_sentence": "ほん",
+          "example_translation": "book",
+          "example_translation_ar": "كتاب",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "friend_exists",
+          "target": "ともだちがいます。",
+          "en": "There is a friend.",
+          "ar": "يوجد صديق أو صديقة.",
+          "introduced_in": 2,
+          "tokens": [
+            "ともだち",
+            "が",
+            "います。"
+          ],
+          "id": "jpn-n5-v0058",
+          "word": "ともだちがいます。",
+          "translation": "There is a friend.",
+          "translation_ar": "يوجد صديق أو صديقة.",
+          "audio_url": null,
+          "example_sentence": "ともだちがいます。",
+          "example_translation": "There is a friend.",
+          "example_translation_ar": "يوجد صديق أو صديقة.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "book_exists",
+          "target": "ほんがあります。",
+          "en": "There is a book.",
+          "ar": "يوجد كتاب.",
+          "introduced_in": 2,
+          "tokens": [
+            "ほん",
+            "が",
+            "あります。"
+          ],
+          "id": "jpn-n5-v0059",
+          "word": "ほんがあります。",
+          "translation": "There is a book.",
+          "translation_ar": "يوجد كتاب.",
+          "audio_url": null,
+          "example_sentence": "ほんがあります。",
+          "example_translation": "There is a book.",
+          "example_translation_ar": "يوجد كتاب.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "parents",
+          "target": "ちちとははです。",
+          "en": "These are my father and mother.",
+          "ar": "هذان أبي وأمي.",
+          "introduced_in": 3,
+          "tokens": [
+            "ちち",
+            "と",
+            "はは",
+            "です。"
+          ],
+          "id": "jpn-n5-v0060",
+          "word": "ちちとははです。",
+          "translation": "These are my father and mother.",
+          "translation_ar": "هذان أبي وأمي.",
+          "audio_url": null,
+          "example_sentence": "ちちとははです。",
+          "example_translation": "These are my father and mother.",
+          "example_translation_ar": "هذان أبي وأمي.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "have_older_brother",
+          "target": "あにがいます。",
+          "en": "I have an older brother.",
+          "ar": "لدي أخ أكبر.",
+          "introduced_in": 3,
+          "tokens": [
+            "あに",
+            "が",
+            "います。"
+          ],
+          "id": "jpn-n5-v0061",
+          "word": "あにがいます。",
+          "translation": "I have an older brother.",
+          "translation_ar": "لدي أخ أكبر.",
+          "audio_url": null,
+          "example_sentence": "あにがいます。",
+          "example_translation": "I have an older brother.",
+          "example_translation_ar": "لدي أخ أكبر.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "have_younger_sister",
+          "target": "いもうとがいます。",
+          "en": "I have a younger sister.",
+          "ar": "لدي أخت صغرى.",
+          "introduced_in": 3,
+          "tokens": [
+            "いもうと",
+            "が",
+            "います。"
+          ],
+          "id": "jpn-n5-v0062",
+          "word": "いもうとがいます。",
+          "translation": "I have a younger sister.",
+          "translation_ar": "لدي أخت صغرى.",
+          "audio_url": null,
+          "example_sentence": "いもうとがいます。",
+          "example_translation": "I have a younger sister.",
+          "example_translation_ar": "لدي أخت صغرى.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "have_younger_brother",
+          "target": "おとうとがいます。",
+          "en": "I have a younger brother.",
+          "ar": "لدي أخ أصغر.",
+          "introduced_in": 3,
+          "tokens": [
+            "おとうと",
+            "が",
+            "います。"
+          ],
+          "id": "jpn-n5-v0063",
+          "word": "おとうとがいます。",
+          "translation": "I have a younger brother.",
+          "translation_ar": "لدي أخ أصغر.",
+          "audio_url": null,
+          "example_sentence": "おとうとがいます。",
+          "example_translation": "I have a younger brother.",
+          "example_translation_ar": "لدي أخ أصغر.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "my_family",
+          "target": "わたしのかぞくです。",
+          "en": "This is my family.",
+          "ar": "هذه عائلتي.",
+          "introduced_in": 3,
+          "tokens": [
+            "わたし",
+            "の",
+            "かぞく",
+            "です。"
+          ],
+          "id": "jpn-n5-v0064",
+          "word": "わたしのかぞくです。",
+          "translation": "This is my family.",
+          "translation_ar": "هذه عائلتي.",
+          "audio_url": null,
+          "example_sentence": "わたしのかぞくです。",
+          "example_translation": "This is my family.",
+          "example_translation_ar": "هذه عائلتي.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "my_grandmother",
+          "target": "わたしのそぼです。",
+          "en": "This is my grandmother.",
+          "ar": "هذه جدتي.",
+          "introduced_in": 3,
+          "tokens": [
+            "わたし",
+            "の",
+            "そぼ",
+            "です。"
+          ],
+          "id": "jpn-n5-v0065",
+          "word": "わたしのそぼです。",
+          "translation": "This is my grandmother.",
+          "translation_ar": "هذه جدتي.",
+          "audio_url": null,
+          "example_sentence": "わたしのそぼです。",
+          "example_translation": "This is my grandmother.",
+          "example_translation_ar": "هذه جدتي.",
+          "review": "NOT REVIEWED"
+        }
+      ],
+      "guidebook": {
+        "id": "jpn-n5-u03-gb",
+        "review": "NOT REVIEWED",
+        "grammar_notes": [
+          {
+            "title": "My family members",
+            "title_ar": "أفراد عائلتي",
+            "rule": "When speaking about your own family to someone outside it, use ちち and はは for father and mother. あに and あね name older siblings; おとうと and いもうと name younger siblings. の links the speaker to a relative, as in わたしのちち. Use です for the identification. These labels do not tell you which names to use when addressing a relative directly.",
+            "rule_ar": "عند الحديث عن عائلتك مع شخص من خارجها، استخدم ちち للأب وはは للأم. تشير あに وあね إلى الأخ والأخت الأكبر، وتشير おとうと وいもうと إلى الأصغر. تربط の المتكلم بقريبه في わたしのちち. استخدم です للتعريف. لا تعني هذه المسميات أنها الصيغ المناسبة لمناداة القريب مباشرة."
+          },
+          {
+            "title": "Other families and existence",
+            "title_ar": "عائلات الآخرين والوجود",
+            "rule": "おとうさん and おかあさん are respectful references to another person’s parents in this unit. Use います to state the existence of people or animals; use あります for a book or other nonliving thing. が marks the thing or person whose existence is stated. Compare ともだちがいます and ほんがあります. Polite existence statements differ from the identifying です statements in lesson 1.",
+            "rule_ar": "نستخدم おとうさん وおかあさん للإشارة باحترام إلى والدي شخص آخر في هذه الوحدة. تُستخدم います لوجود الأشخاص والحيوانات، وتُستخدم あります للكتاب أو الشيء غير الحي. تحدد が الشخص أو الشيء الذي يُذكر وجوده. قارن ともだちがいます وほんがあります. تختلف عبارات الوجود المهذبة عن عبارات التعريف بـです في الدرس 1."
+          },
+          {
+            "title": "Introduce a fictional family",
+            "title_ar": "تقديم عائلة خيالية",
+            "rule": "と links the two nouns in the taught parent introduction. In あにがいます, the family context makes the meaning I have an older brother rather than identifying someone in a photograph. Keep の for the relationship to the speaker. Use the fictional card, not your personal family circumstances. This unit does not teach family-member counters or every respectful sibling term.",
+            "rule_ar": "تربط と الاسمين في تقديم الوالدين المدرّس. في あにがいます، يجعل سياق العائلة المعنى «لدي أخ أكبر»، بدل تعريف شخص في صورة. استخدم の لربط القريب بالمتكلم. تدرب وفق البطاقة الخيالية، لا وفق ظروف عائلتك الشخصية. لا تُدرّس هذه الوحدة عدادات أفراد العائلة أو جميع صيغ الاحترام للأشقاء."
+          }
+        ],
+        "key_phrases": [
+          {
+            "phrase": "わたしのちちです。",
+            "translation": "This is my father.",
+            "audio_url": null
+          },
+          {
+            "phrase": "わたしのははです。",
+            "translation": "This is my mother.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ともだちがいます。",
+            "translation": "There is a friend.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ほんがあります。",
+            "translation": "There is a book.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ちちとははです。",
+            "translation": "These are my father and mother.",
+            "audio_url": null
+          },
+          {
+            "phrase": "あにがいます。",
+            "translation": "I have an older brother.",
+            "audio_url": null
+          },
+          {
+            "phrase": "いもうとがいます。",
+            "translation": "I have a younger sister.",
+            "audio_url": null
+          },
+          {
+            "phrase": "おとうとがいます。",
+            "translation": "I have a younger brother.",
+            "audio_url": null
+          },
+          {
+            "phrase": "わたしのかぞくです。",
+            "translation": "This is my family.",
+            "audio_url": null
+          },
+          {
+            "phrase": "わたしのそぼです。",
+            "translation": "This is my grandmother.",
+            "audio_url": null
+          }
+        ],
+        "key_phrases_ar": [
+          {
+            "phrase": "わたしのちちです。",
+            "translation": "هذا أبي.",
+            "audio_url": null
+          },
+          {
+            "phrase": "わたしのははです。",
+            "translation": "هذه أمي.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ともだちがいます。",
+            "translation": "يوجد صديق أو صديقة.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ほんがあります。",
+            "translation": "يوجد كتاب.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ちちとははです。",
+            "translation": "هذان أبي وأمي.",
+            "audio_url": null
+          },
+          {
+            "phrase": "あにがいます。",
+            "translation": "لدي أخ أكبر.",
+            "audio_url": null
+          },
+          {
+            "phrase": "いもうとがいます。",
+            "translation": "لدي أخت صغرى.",
+            "audio_url": null
+          },
+          {
+            "phrase": "おとうとがいます。",
+            "translation": "لدي أخ أصغر.",
+            "audio_url": null
+          },
+          {
+            "phrase": "わたしのかぞくです。",
+            "translation": "هذه عائلتي.",
+            "audio_url": null
+          },
+          {
+            "phrase": "わたしのそぼです。",
+            "translation": "هذه جدتي.",
+            "audio_url": null
+          }
+        ],
+        "script_reference": {
+          "hiragana": [
+            "ま",
+            "み",
+            "む",
+            "め",
+            "も",
+            "や",
+            "ゆ",
+            "よ",
+            "ら",
+            "り",
+            "る",
+            "れ",
+            "ろ",
+            "わ",
+            "を",
+            "ん"
+          ],
+          "voiced_examples": [
+            "か→が",
+            "さ→ざ",
+            "た→だ",
+            "は→ば",
+            "は→ぱ"
+          ],
+          "note": "Reading reference only; no handwriting/input assessment or sound-contrast recordings.",
+          "note_ar": "مرجع للقراءة فقط؛ لا يوجد تقييم للكتابة اليدوية أو الإدخال أو تسجيلات لتمييز الأصوات."
+        },
+        "pragmatics": "Own-family versus other-family reference is contextual. Direct address and all honorific variants are outside the assessed scope. Family scenarios are fictional and do not ask learners to disclose real relatives.",
+        "pragmatics_ar": "يعتمد التفريق بين الإشارة إلى عائلتك وعائلة غيرك على السياق. المناداة المباشرة وجميع صيغ الاحترام خارج الأسئلة المقيمة. المواقف العائلية خيالية ولا تطلب الإفصاح عن أقارب المتعلم الحقيقيين."
+      }
+    }
+  ],
+  "release_blockers": [
+    "Independent Japanese/Arabic/level/platform review pending.",
+    "No recordings, by owner instruction; listening exercises are unavailable.",
+    "Proposed 10/8/6 new items require resolution of conflicting architecture vocabulary caps.",
+    "Kanji/kana ASR equivalence and script-reference rendering are not verified.",
+    "Full N5 coverage is not met; units 4–12 remain unfinished."
+  ],
+  "sources": [
+    {
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L04.pdf",
+      "use": "Family-register and noun-linking scope reference only; common phrases and exercise situations originally authored."
+    }
+  ],
+  "previous_unit_dependencies": [
+    "jpn-n5-v0020",
+    "jpn-n5-v0021"
+  ],
+  "authoring_note": "Unit 3 only. Units 1–2 IDs are preserved in its separate draft. Fixed phrases count as vocabulary entries, not independent lemmas."
+}

@@ -1,0 +1,339 @@
+{
+  "status": "ORIGINAL AUTHORING DRAFT — not imported or published; reviews pending",
+  "locale": "ja-JP",
+  "course_id": "japanese-n5",
+  "unit_id": "jpn-n5-u07",
+  "vocabulary": [
+    {
+      "key": "station",
+      "target": "えき",
+      "en": "station",
+      "ar": "محطة",
+      "introduced_in": 1
+    },
+    {
+      "key": "park",
+      "target": "こうえん",
+      "en": "park",
+      "ar": "حديقة عامة",
+      "introduced_in": 1
+    },
+    {
+      "key": "bank",
+      "target": "ぎんこう",
+      "en": "bank",
+      "ar": "مصرف",
+      "introduced_in": 1
+    },
+    {
+      "key": "hospital",
+      "target": "びょういん",
+      "en": "hospital",
+      "ar": "مستشفى",
+      "introduced_in": 1
+    },
+    {
+      "key": "post",
+      "target": "ゆうびんきょく",
+      "en": "post office",
+      "ar": "مكتب بريد",
+      "introduced_in": 1
+    },
+    {
+      "key": "shop",
+      "target": "みせ",
+      "en": "shop",
+      "ar": "متجر",
+      "introduced_in": 1
+    },
+    {
+      "key": "town",
+      "target": "まち",
+      "en": "town",
+      "ar": "مدينة",
+      "introduced_in": 1
+    },
+    {
+      "key": "where",
+      "target": "どこ",
+      "en": "where",
+      "ar": "أين",
+      "introduced_in": 1
+    },
+    {
+      "key": "station_where",
+      "target": "えきはどこですか。",
+      "en": "Where is the station?",
+      "ar": "أين المحطة؟",
+      "introduced_in": 1,
+      "tokens": [
+        "えき",
+        "は",
+        "どこ",
+        "ですか。"
+      ]
+    },
+    {
+      "key": "park_go",
+      "target": "こうえんへいきます。",
+      "en": "I go to the park.",
+      "ar": "أذهب إلى الحديقة العامة.",
+      "introduced_in": 1,
+      "tokens": [
+        "こうえん",
+        "へ",
+        "いきます。"
+      ]
+    },
+    {
+      "key": "right",
+      "target": "みぎ",
+      "en": "right (direction)",
+      "ar": "اليمين كاتجاه",
+      "introduced_in": 2
+    },
+    {
+      "key": "left",
+      "target": "ひだり",
+      "en": "left (direction)",
+      "ar": "اليسار كاتجاه",
+      "introduced_in": 2
+    },
+    {
+      "key": "bus",
+      "target": "バス",
+      "en": "bus",
+      "ar": "حافلة",
+      "introduced_in": 2
+    },
+    {
+      "key": "train",
+      "target": "でんしゃ",
+      "en": "train",
+      "ar": "قطار",
+      "introduced_in": 2
+    },
+    {
+      "key": "corner",
+      "target": "かど",
+      "en": "corner",
+      "ar": "زاوية",
+      "introduced_in": 2
+    },
+    {
+      "key": "bus_station",
+      "target": "バスでえきへいきます。",
+      "en": "I go to the station by bus.",
+      "ar": "أذهب إلى المحطة بالحافلة.",
+      "introduced_in": 2,
+      "tokens": [
+        "バス",
+        "で",
+        "えき",
+        "へ",
+        "いきます。"
+      ]
+    },
+    {
+      "key": "train_park",
+      "target": "でんしゃでこうえんへいきます。",
+      "en": "I go to the park by train.",
+      "ar": "أذهب إلى الحديقة العامة بالقطار.",
+      "introduced_in": 2,
+      "tokens": [
+        "でんしゃ",
+        "で",
+        "こうえん",
+        "へ",
+        "いきます。"
+      ]
+    },
+    {
+      "key": "station_right",
+      "target": "えきはみぎです。",
+      "en": "The station is on the right.",
+      "ar": "المحطة على اليمين.",
+      "introduced_in": 2,
+      "tokens": [
+        "えき",
+        "は",
+        "みぎ",
+        "です。"
+      ]
+    },
+    {
+      "key": "straight",
+      "target": "まっすぐ",
+      "en": "straight ahead (direction)",
+      "ar": "إلى الأمام مباشرة كاتجاه",
+      "introduced_in": 3
+    },
+    {
+      "key": "turn_right",
+      "target": "みぎにまがってください。",
+      "en": "Please turn right.",
+      "ar": "انعطف يمينًا، من فضلك.",
+      "introduced_in": 3,
+      "tokens": [
+        "みぎ",
+        "に",
+        "まがって",
+        "ください。"
+      ]
+    },
+    {
+      "key": "turn_left",
+      "target": "ひだりにまがってください。",
+      "en": "Please turn left.",
+      "ar": "انعطف يسارًا، من فضلك.",
+      "introduced_in": 3,
+      "tokens": [
+        "ひだり",
+        "に",
+        "まがって",
+        "ください。"
+      ]
+    },
+    {
+      "key": "go_straight",
+      "target": "まっすぐいってください。",
+      "en": "Please go straight ahead.",
+      "ar": "اذهب إلى الأمام مباشرة، من فضلك.",
+      "introduced_in": 3,
+      "tokens": [
+        "まっすぐ",
+        "いって",
+        "ください。"
+      ]
+    },
+    {
+      "key": "stop_here",
+      "target": "ここでとまってください。",
+      "en": "Please stop here.",
+      "ar": "توقف هنا، من فضلك.",
+      "introduced_in": 3,
+      "tokens": [
+        "ここ",
+        "で",
+        "とまって",
+        "ください。"
+      ]
+    },
+    {
+      "key": "station_left",
+      "target": "えきはひだりです。",
+      "en": "The station is on the left.",
+      "ar": "المحطة على اليسار.",
+      "introduced_in": 3,
+      "tokens": [
+        "えき",
+        "は",
+        "ひだり",
+        "です。"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Places and destinations",
+      "title_ar": "الأماكن والوجهات",
+      "title_target": "まちのばしょ",
+      "can_do": "Recognize town places, ask where the station is and state a park destination.",
+      "can_do_ar": "تمييز أماكن المدينة والسؤال عن المحطة وذكر الحديقة كوجهة.",
+      "grammar_and_function": [
+        "どこですか",
+        "destination へ",
+        "いきます"
+      ],
+      "explanation": "えきはどこですか asks the station’s location. へ marks direction toward the park with いきます and is pronounced e, despite its spelling. に can also mark a destination in real Japanese, so it is not used as an incorrect equivalent option here. This lesson uses the taught へ pattern only. Retrieve café requests/preferences from unit 6 before new place practice.",
+      "explanation_ar": "تسأل えきはどこですか عن مكان المحطة. تحدد へ الاتجاه نحو الحديقة مع いきます وتُنطق «إي» رغم كتابتها. قد تحدد に الوجهة أيضًا في اليابانية الواقعية، لذلك لا تُستخدم كخيار مكافئ خاطئ هنا. يستخدم الدرس نمط へ المدرّس فقط. استرجع طلبات المقهى وتفضيلاته من الوحدة 6 قبل التدريب الجديد."
+    },
+    {
+      "title": "Transport and right or left",
+      "title_ar": "وسائل النقل واليمين واليسار",
+      "title_target": "こうつうとみぎひだり",
+      "can_do": "Distinguish bus/train travel and a station on the right.",
+      "can_do_ar": "تمييز السفر بالحافلة أو القطار ومحطة على اليمين.",
+      "grammar_and_function": [
+        "vehicle で",
+        "みぎ / ひだり",
+        "location predicate"
+      ],
+      "explanation": "With a vehicle, で marks the transport means; it is not the destination particle へ. In the original fictional route, bus/train and destination are stated explicitly. えきはみぎです places the station on the right relative to the current traveller’s facing direction, not east on a map. かど names a corner; the next lesson introduces only a few memorized direction requests. No real route or traffic-safety guidance is provided.",
+      "explanation_ar": "مع وسيلة النقل تحدد で وسيلة التنقل، وليست أداة الوجهة へ. تُحدد الحافلة أو القطار والوجهة صراحة في المسار الخيالي الأصلي. تضع えきはみぎです المحطة على يمين المسافر بحسب اتجاه نظره الحالي، لا شرق الخريطة. تسمي かど الزاوية؛ ويقدم الدرس التالي بضعة طلبات إرشاد محفوظة فقط. لا يقدم الدرس مسارًا واقعيًا أو إرشادات سلامة مرورية."
+    },
+    {
+      "title": "Taught direction requests",
+      "title_ar": "طلبات الإرشاد المدرّسة",
+      "title_target": "みちあんないのいらい",
+      "can_do": "Recognize taught requests to turn, go straight or stop here.",
+      "can_do_ar": "تمييز الطلبات المدرّسة للانعطاف أو السير مباشرة أو التوقف هنا.",
+      "grammar_and_function": [
+        "limited te-form + ください",
+        "まがって / いって / とまって"
+      ],
+      "explanation": "These action requests use a taught te-form followed by ください. Learn the complete forms: まがる becomes まがって, いく becomes the exceptional いって, and とまる becomes とまって. Do not obtain them by attaching て directly to ます forms. This is a limited phrase introduction, not all verb conjugation. Unlike noun をください in unit 6, these requests ask for an action. Left/right is relative to the fictional traveller’s facing direction.",
+      "explanation_ar": "تستخدم طلبات الأفعال صيغة «تي» المدرّسة متبوعة بـください. تعلم الصيغ كاملة: تصبح まがる بصيغة まがって، وتصبح いく بصيغتها الخاصة いって، وتصبح とまる بصيغة とまって. لا تكونها بإضافة て مباشرة إلى صيغ ます. هذا تقديم لعبارات محدودة، لا لكل تصريفات الأفعال. بخلاف الاسم مع をください في الوحدة 6، تطلب هذه العبارات فعلًا. اليمين واليسار نسبيان لاتجاه نظر المسافر الخيالي."
+    },
+    {
+      "title": "Unit 7 checkpoint",
+      "title_ar": "مراجعة الوحدة 7",
+      "title_target": "まとめ 7",
+      "can_do": "Combine taught town, travel and direction requests without new words.",
+      "can_do_ar": "الجمع بين صيغ المدينة والتنقل وطلبات الإرشاد المدرّسة دون كلمات جديدة.",
+      "grammar_and_function": [
+        "どこ",
+        "へ / で",
+        "right / left",
+        "limited te-form requests"
+      ],
+      "explanation": "Review the explicitly stated fictional routes and direction meanings. Distinguish transport, destination and the requested action. No unlabeled map, new verb conjugations or real-world route claims are used. Written kanji readings are a reference, not a handwriting or pronunciation certification.",
+      "explanation_ar": "راجع المسارات الخيالية ومعاني الاتجاهات المحددة صراحة. ميّز وسيلة النقل والوجهة والفعل المطلوب. لا تُستخدم خريطة غير معنونة أو تصريفات جديدة أو ادعاءات عن مسار واقعي. قراءات الكانجي المكتوبة مرجع، لا اعتماد للكتابة اليدوية أو النطق."
+    }
+  ],
+  "pragmatics_en": "Fictional route. Right/left refer to the traveller’s facing direction, not compass points. No real transport schedule or safety directions.",
+  "pragmatics_ar": "مسار خيالي. اليمين واليسار بحسب اتجاه نظر المسافر، لا نقاط البوصلة. لا مواعيد نقل واقعية أو إرشادات سلامة.",
+  "sources": [
+    {
+      "url": "https://www.kit.ac.jp/01/WA-japanese-for-beginners/html/lesson05.html",
+      "use": "Official university direction/transport particle reference."
+    },
+    {
+      "url": "https://marugoto.jpf.go.jp/assets/docs/about/elementary1_activities_contents_en.pdf",
+      "use": "JF elementary direction-request scope reference; not a claim of N5 certification or complete te-form coverage."
+    }
+  ],
+  "release_blockers": [
+    "Independent Japanese/Arabic/level/platform review pending.",
+    "No recordings by owner instruction; listening unavailable.",
+    "Proposed 10/8/6 entries require resolution of conflicting architecture vocabulary limits.",
+    "Kanji aids, te-form level mapping, ASR equivalence, route illustrations and authenticated web/Flutter not verified.",
+    "Limited directions unit only; units 8–12 unfinished."
+  ],
+  "script_reference": {
+    "kanji": [
+      {
+        "target": "上",
+        "reading": "うえ",
+        "meaning": "above"
+      },
+      {
+        "target": "下",
+        "reading": "した",
+        "meaning": "below"
+      },
+      {
+        "target": "右",
+        "reading": "みぎ",
+        "meaning": "right"
+      },
+      {
+        "target": "左",
+        "reading": "ひだり",
+        "meaning": "left"
+      }
+    ],
+    "note": "Isolated readings for taught position words, not universal kanji readings. Assessed answers use kana.",
+    "note_ar": "قراءات مفردة لكلمات الموقع المدرّسة، لا قراءات عامة للكانجي. تستخدم الإجابات المقيمة الكانا."
+  }
+}
