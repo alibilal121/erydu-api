@@ -1,15 +1,25 @@
-# Japanese N5 authoring draft — units 1–11
+# Japanese N5 — twelve-unit beginner authoring draft
 
-11 units authored: 44 lessons, 462 exercises, 257 vocabulary entries including fixed phrases, 11 unit guidebooks. Units 12–12 unfinished. Unpublished; no import or live changes.
+The planned beginner spine is drafted: **12 units, 48 lessons, 504 exercises, 257 vocabulary records including fixed phrases, and 12 guidebooks**. Integration unit 12 adds no new vocabulary and retrieves 24 real entries from nine earlier units. English/Arabic support is written. No import or publication occurred. This is not full-level certification. Advanced levels remain unwritten.
 
-## Unit 11
+## Rebuild for review
 
-Travel and Real Situations. Original fictional situations, bilingual English/Arabic instructions, guidebook explanations and checkpoint with no new vocabulary. Earlier IDs preserved and retrieved by actual reference.
+Run `python3 assemble-beginner-draft.py` from this folder to assemble the twelve unit files and create `complete-beginner-draft.json` and `audio-handoff.json`. The assembler adds original unit/function hints, bilingual meaning-based feedback, unit objectives/descriptions and three-language draft course titles. It preserves every ID, answer, option and recording field. This command has no database or live-server access. Generated audio handoff has 96 listening and 48 speaking records with empty audio URLs. No generation or spending occurs.
 
-## Validation
+## Checks actually run
 
-Eight unit Python checks and four unit Jest checks passed locally; JavaScript syntax passed. Audit: eight R5 failures for missing listening audio, no other failures/warnings. Four speaking targets are also empty, by owner instruction. Full server suite not run for this unit: DC returned HTTP 504.
+Units 9–12 each pass eight Python checks; units 9–11 pass four local Jest checks each and unit 12 passes five. Unit 12 Jest also checks the entire 504-exercise reference graph and single-record multiple-choice answers against actual stored vocabulary. All units 1–11 local source files matched their pushed Git blob hashes before assembly. The assembler validates IDs/counts, review registry identity, and empty recordings. Full server suites for units 9–12: **not run**, DC HTTP 504. Authenticated web/Flutter: **not verified**.
+
+Audit results for the complete draft and vocabulary review are recorded in `completion-check.md`. Empty listening audio remains a quality-gate failure by owner instruction.
+
+## Repeated written targets
+
+These are distinct stored records, not 257 unique lemmas. The following repeated strings need storage/review decisions; Korean 저 and 이 have different senses (pronoun/determiner and numeral/determiner), so written-string equality alone is not a deletion rule. All existing IDs are preserved.
+
+- へや: jpn-n5-v0091, jpn-n5-v0236
+- びょういん: jpn-n5-v0141, jpn-n5-v0220
+- かばん: jpn-n5-v0165, jpn-n5-v0239
 
 ## Required before release
 
-Independent language, level, Arabic, owner-web and owner-app reviews; resolve conflicting vocabulary limits; recorded audio; ASR equivalence; per-lesson illustration review; authenticated web/Flutter verification. No claim of full N5/TOPIK level competence or publish readiness. Only the owner merges.
+Independent language/level/Arabic and owner-web/owner-app review; resolve conflicting architecture vocabulary limits; complete sound/script mapping and ASR equivalence; recorded audio; individual lesson illustrations and authenticated client checks. Courses remain unpublished and unimported. Only the owner merges.
