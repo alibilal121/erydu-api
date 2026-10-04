@@ -11,6 +11,7 @@ test('earlier-unit retrieval resolves previous earlier taught records and does n
     lesson.exercises.forEach(e => {
       e.metadata.vocab_ids.forEach(id => {
         expect(prior.has(id) || words.has(id)).toBe(true);
+        if (prior.has(id) && e.type === "multiple-choice" && e.metadata.vocab_ids.length === 1) expect(e.correct_answer).toBe(prior.get(id).word);
         if (words.has(id)) expect(words.get(id).introduced_in).toBeLessThanOrEqual(Math.min(index + 1, 3));
       });
       if (e.metadata.retrieval) {
