@@ -1,17 +1,17 @@
 # Korean TOPIK 1 — original beginner content draft
 
-Six authored units: 24 lessons, 252 exercises, 137 vocabulary entries (including fixed phrases), six English/Arabic guidebooks. Units 7–12 unfinished; full level coverage is not independently certified.
+Seven authored units: 28 lessons, 294 exercises, 161 vocabulary entries including fixed phrases, seven bilingual guidebooks. Units 8–12 unfinished; complete level coverage is not certified.
 
-## Unit 6: food and café
+## Unit 7: town and directions
 
-Requests with 을/를 주세요, preferences with 좋아해요, eating/drinking, native 한/두 before cup counter 잔, short negation 안 and original fictional menu. Particles attach, determiners/count/negative words stay separate. Prior unit-5 retrieval uses real kor-t1-v0098/v0107.
+Town/place words, 어디 location questions, destination 에 가요, directional (으)로 / 쪽, explicit right/left and near/far side wording. Canonical spacing keeps 역 쪽으로 as separate reference noun and directional word. Prior unit-6 retrieval uses kor-t1-v0122/v0125. Nasalization objective remains pending recordings/review.
 
-Earlier units and identifiers unchanged. Each of the 24 new entries has an exercise retrieval opportunity; 42 exercises, 10/10/10/12 lesson distribution. Proposed vocabulary pacing remains 10/8/6 pending the documented conflict with architecture role caps. Written sound/script references do not certify pronunciation or complete sound objectives.
+Original fictional traveller contexts, English/Arabic titles, explanations, prompts, matching labels and meanings. Right/left are relative to the traveller’s facing direction. No real route, schedule or traffic-safety claims. Existing unit files and learner identifiers unchanged. All 24 new entries have an exercise retrieval opportunity. Proposed 10/8/6 pacing retains the documented architecture role-cap conflict.
 
 ## Validation actually run
 
-Unit-6 author/builder, eight Python checks including vocabulary reachability, deterministic rebuild, prior retrieval and semantic/context safeguards passed. JS syntax passed. Complete isolated server branch Jest with unit-6 fixture/test: 27 suites, 197 tests passed. Current unit-6 audit: eight R5 missing-listening-audio FAIL, zero WARN. Audio intentionally empty by owner instruction; failures remain readiness blockers.
+Unit-7 author/builder and eight Python checks passed; JS syntax passed. Complete isolated server branch Jest with unit-7 fixture/tests: 28 suites /201 tests passed. Current exercise audit: eight R5 missing-listening-audio FAIL, zero WARN. No audio under owner instruction; these remain readiness blockers.
 
-Official language sources consulted; links in authoring/content data. Original situations, no copied textbook exercise set or recordings.
+Official university/JF/NIKL references as applicable are linked in authoring/content files. Original situations; no copied exercise sets, recordings or illustrations.
 
-Not verified: independent language/Arabic/level/client review, pronunciation and ASR equivalence, individual lesson images, authenticated web/Flutter and full level coverage. G1 recordings and G2–G5 reviewer gates pending. No import, publication, live mutation, generation, spending or merge. Owner merges.
+Not verified: independent language/Arabic/level/client review, full level coverage, sound objectives/pronunciation, ASR equivalents, authenticated web/Flutter, route images and handwriting/furigana. G1 recordings and G2–G5 review gates pending. No import, publication, live mutation, media generation, billing or merge. Owner merges.
