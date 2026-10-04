@@ -63,7 +63,8 @@ test('offline assembly preserves IDs and answers while eliminating repeated gene
  expect(compiled.map(e=>[e.id,e.correct_answer,e.options])).toEqual(exercises.map(e=>[e.id,e.correct_answer,e.options]));
  const hints={};compiled.forEach(e=>hints[e.hint]=(hints[e.hint]||0)+1);
  expect(Math.max(...Object.values(hints))).toBeLessThan(10);
- const issues=compiled.flatMap(require('../scripts/audit-course-draft.js').auditExercise);
- expect(issues).toHaveLength(96);
- issues.forEach(i=>expect(i).toEqual(['FAIL','R5','listening without audio_url']));
+ const audit=require('child_process').spawnSync(process.execPath,[path.resolve(__dirname,'../scripts/audit-course-draft.js'),path.join(root,'complete-beginner-draft.json')],{encoding:'utf8'});
+ expect(audit.status).toBe(1);
+ expect(audit.stdout).toContain('SUMMARY: 96 failures, 0 warnings.');
+ expect((audit.stdout.match(/R5 .*listening without audio_url/g)||[])).toHaveLength(96);
 });
