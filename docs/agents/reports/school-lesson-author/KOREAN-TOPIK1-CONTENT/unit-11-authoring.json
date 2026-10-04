@@ -1,0 +1,516 @@
+{
+  "status": "ORIGINAL AUTHORING DRAFT — not imported or published; reviews pending",
+  "locale": "ko-KR",
+  "course_id": "korean-topik1",
+  "unit_id": "kor-t1-u11",
+  "vocabulary": [
+    {
+      "key": "ticket",
+      "target": "표",
+      "en": "ticket",
+      "ar": "تذكرة",
+      "introduced_in": 1
+    },
+    {
+      "key": "hotel",
+      "target": "호텔",
+      "en": "hotel",
+      "ar": "فندق",
+      "introduced_in": 1
+    },
+    {
+      "key": "room",
+      "target": "방",
+      "en": "room",
+      "ar": "غرفة",
+      "introduced_in": 1
+    },
+    {
+      "key": "reservation",
+      "target": "예약",
+      "en": "reservation",
+      "ar": "حجز",
+      "introduced_in": 1
+    },
+    {
+      "key": "airport",
+      "target": "공항",
+      "en": "airport",
+      "ar": "مطار",
+      "introduced_in": 1
+    },
+    {
+      "key": "bag",
+      "target": "가방",
+      "en": "bag",
+      "ar": "حقيبة",
+      "introduced_in": 1
+    },
+    {
+      "key": "buy_ticket",
+      "target": "표를 샀어요.",
+      "en": "I bought a ticket.",
+      "ar": "اشتريت تذكرة.",
+      "introduced_in": 1,
+      "tokens": [
+        "표를",
+        "샀어요."
+      ]
+    },
+    {
+      "key": "go_airport",
+      "target": "공항에 갔어요.",
+      "en": "I went to the airport.",
+      "ar": "ذهبت إلى المطار.",
+      "introduced_in": 1,
+      "tokens": [
+        "공항에",
+        "갔어요."
+      ]
+    },
+    {
+      "key": "have_reservation",
+      "target": "예약이 있어요.",
+      "en": "I have a reservation.",
+      "ar": "لدي حجز.",
+      "introduced_in": 1,
+      "tokens": [
+        "예약이",
+        "있어요."
+      ]
+    },
+    {
+      "key": "want_ticket",
+      "target": "표를 주세요.",
+      "en": "A ticket, please.",
+      "ar": "تذكرة من فضلك.",
+      "introduced_in": 1,
+      "tokens": [
+        "표를",
+        "주세요."
+      ]
+    },
+    {
+      "key": "yesterday",
+      "target": "어제",
+      "en": "yesterday",
+      "ar": "أمس",
+      "introduced_in": 2
+    },
+    {
+      "key": "travel",
+      "target": "여행",
+      "en": "travel / trip",
+      "ar": "سفر أو رحلة",
+      "introduced_in": 2
+    },
+    {
+      "key": "went_hotel",
+      "target": "호텔에 갔어요.",
+      "en": "I went to the hotel.",
+      "ar": "ذهبت إلى الفندق.",
+      "introduced_in": 2,
+      "tokens": [
+        "호텔에",
+        "갔어요."
+      ]
+    },
+    {
+      "key": "stayed",
+      "target": "호텔에서 잤어요.",
+      "en": "I slept at the hotel.",
+      "ar": "نمت في الفندق.",
+      "introduced_in": 2,
+      "tokens": [
+        "호텔에서",
+        "잤어요."
+      ]
+    },
+    {
+      "key": "reserved",
+      "target": "방을 예약했어요.",
+      "en": "I reserved a room.",
+      "ar": "حجزت غرفة.",
+      "introduced_in": 2,
+      "tokens": [
+        "방을",
+        "예약했어요."
+      ]
+    },
+    {
+      "key": "quiet_room",
+      "target": "방이 조용했어요.",
+      "en": "The room was quiet.",
+      "ar": "كانت الغرفة هادئة.",
+      "introduced_in": 2,
+      "tokens": [
+        "방이",
+        "조용했어요."
+      ]
+    },
+    {
+      "key": "was_hotel",
+      "target": "여기는 호텔이었어요.",
+      "en": "This place was a hotel.",
+      "ar": "كان هذا المكان فندقًا.",
+      "introduced_in": 2,
+      "tokens": [
+        "여기는",
+        "호텔이었어요."
+      ]
+    },
+    {
+      "key": "yesterday_travel",
+      "target": "어제 여행했어요.",
+      "en": "I travelled yesterday.",
+      "ar": "سافرت أمس.",
+      "introduced_in": 2,
+      "tokens": [
+        "어제",
+        "여행했어요."
+      ]
+    },
+    {
+      "key": "no_reservation",
+      "target": "예약이 없어요.",
+      "en": "I do not have a reservation.",
+      "ar": "ليس لدي حجز.",
+      "introduced_in": 3,
+      "tokens": [
+        "예약이",
+        "없어요."
+      ]
+    },
+    {
+      "key": "lost_bag",
+      "target": "가방을 잃어버렸어요.",
+      "en": "I lost my bag.",
+      "ar": "أضعت حقيبتي.",
+      "introduced_in": 3,
+      "tokens": [
+        "가방을",
+        "잃어버렸어요."
+      ]
+    },
+    {
+      "key": "room_where",
+      "target": "방은 어디에 있어요?",
+      "en": "Where is the room?",
+      "ar": "أين الغرفة؟",
+      "introduced_in": 3,
+      "tokens": [
+        "방은",
+        "어디에",
+        "있어요?"
+      ]
+    },
+    {
+      "key": "show_ticket",
+      "target": "표를 보여 주세요.",
+      "en": "Please show the ticket.",
+      "ar": "أرني التذكرة من فضلك.",
+      "introduced_in": 3,
+      "tokens": [
+        "표를",
+        "보여",
+        "주세요."
+      ]
+    },
+    {
+      "key": "did_not_go",
+      "target": "호텔에 안 갔어요.",
+      "en": "I did not go to the hotel.",
+      "ar": "لم أذهب إلى الفندق.",
+      "introduced_in": 3,
+      "tokens": [
+        "호텔에",
+        "안",
+        "갔어요."
+      ]
+    },
+    {
+      "key": "reservation_name",
+      "target": "예약 이름은 사라예요.",
+      "en": "The name on the reservation is Sara.",
+      "ar": "الاسم في الحجز سارة.",
+      "introduced_in": 3,
+      "tokens": [
+        "예약",
+        "이름은",
+        "사라예요."
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Tickets and completed journeys",
+      "title_ar": "التذاكر والرحلات المنجزة",
+      "title_target": "표와 이동",
+      "grammar_and_function": [
+        "았어요/었어요",
+        "샀어요",
+        "갔어요"
+      ],
+      "can_do": "Distinguish a completed action from a current request.",
+      "can_do_ar": "تمييز فعل منجز من طلب حالي.",
+      "explanation": "The taught polite past forms are 사다 → 샀어요 and 가다 → 갔어요. They report completed fictional actions rather than intentions. Destination 에 and object 를 remain attached to their nouns. Do not mechanically attach 았어요 to every verb.",
+      "explanation_ar": "صيغتا الماضي المهذبتان المدرّستان هما 사다 → 샀어요 و가다 → 갔어요. تخبران عن أفعال خيالية منجزة لا نيات. تبقى 에 للوجهة و를 للمفعول متصلتين بالاسم. لا تلصق 았어요 آليًا بكل فعل."
+    },
+    {
+      "title": "A past hotel stay",
+      "title_ar": "إقامة سابقة في فندق",
+      "title_target": "지난 여행",
+      "grammar_and_function": [
+        "했어요",
+        "이었어요",
+        "action place 에서"
+      ],
+      "can_do": "Describe a fictional past trip and quiet room.",
+      "can_do_ar": "وصف رحلة خيالية سابقة وغرفة هادئة.",
+      "explanation": "하다 yields 했어요 in 예약했어요 and 여행했어요. 자다 yields 잤어요: slept; the action place uses 에서. 조용했어요 is the taught quiet predicate in past, not a full adjective paradigm. 호텔 ends in a consonant, so the past noun predicate here is 호텔이었어요. 어제 anchors yesterday.",
+      "explanation_ar": "تعطي 하다 صيغة 했어요 في 예약했어요 و여행했어요. تعطي 자다 صيغة 잤어요 أي نمت، ويأخذ مكان الفعل 에서. 조용했어요 صفة الهدوء المدرّسة في الماضي لا تصريفًا شاملًا للصفات. تنتهي 호텔 بساكن فتأتي هنا 호텔이었어요 خبرًا اسميًا في الماضي. تحدد 어제 زمن أمس."
+    },
+    {
+      "title": "A reception problem",
+      "title_ar": "مشكلة في الاستقبال",
+      "title_target": "접수 문제",
+      "grammar_and_function": [
+        "안 + past",
+        "limited 보여 주세요",
+        "잃어버렸어요"
+      ],
+      "can_do": "Explain a lost bag or absent reservation.",
+      "can_do_ar": "ذكر حقيبة مفقودة أو عدم وجود حجز.",
+      "explanation": "잃어버렸어요 reports a lost item and is taught as a complete limited form. 안 precedes 갔어요 in the negative past; it does not change the past ending itself. 없어요 is present absence, not past. 보여 주세요 is a limited show request. The reservation identity is fictional.",
+      "explanation_ar": "تخبر 잃어버렸어요 عن غرض مفقود وتدرّس صيغة كاملة محدودة. تسبق 안 صيغة 갔어요 في الماضي المنفي ولا تغير نهاية الماضي ذاتها. تدل 없어요 على الغياب حاليًا لا في الماضي. 보여 주세요 طلب إظهار محدود. هوية الحجز خيالية."
+    },
+    {
+      "title": "Unit 11 checkpoint",
+      "title_ar": "مراجعة الوحدة 11",
+      "title_target": "단원 복습 11",
+      "grammar_and_function": [
+        "completed actions",
+        "past descriptions",
+        "reception"
+      ],
+      "can_do": "Retrieve travel language without new entries.",
+      "can_do_ar": "استرجاع لغة السفر دون مفردات جديدة.",
+      "explanation": "Use only the stated fictional itinerary and reception information; past versus present follows the supplied meaning.",
+      "explanation_ar": "استخدم خط السير ومعلومات الاستقبال الخيالية المحددة فقط؛ يتبع الماضي والحاضر المعنى المعطى."
+    }
+  ],
+  "scenarios": [
+    {
+      "mc": [],
+      "listen": [
+        "buy_ticket",
+        "go_airport"
+      ],
+      "cloze": [
+        [
+          "buy_ticket",
+          1,
+          [
+            "샀어요.",
+            "사요.",
+            "갔어요."
+          ]
+        ],
+        [
+          "have_reservation",
+          1,
+          [
+            "있어요.",
+            "없어요.",
+            "아파요."
+          ]
+        ]
+      ],
+      "order": "want_ticket",
+      "match": [
+        "ticket",
+        "hotel",
+        "room",
+        "reservation",
+        "airport",
+        "bag"
+      ],
+      "truth": [
+        "ticket",
+        "ticket",
+        "تذكرة",
+        true
+      ],
+      "speak": "go_airport"
+    },
+    {
+      "mc": [
+        "buy_ticket",
+        "have_reservation"
+      ],
+      "listen": [
+        "stayed",
+        "quiet_room"
+      ],
+      "cloze": [
+        [
+          "was_hotel",
+          1,
+          [
+            "호텔이었어요.",
+            "호텔이에요.",
+            "호텔에"
+          ]
+        ],
+        [
+          "yesterday_travel",
+          0,
+          [
+            "어제",
+            "내일",
+            "오늘"
+          ]
+        ]
+      ],
+      "order": "reserved",
+      "match": [
+        "yesterday",
+        "travel",
+        "went_hotel",
+        "stayed",
+        "reserved",
+        "yesterday_travel"
+      ],
+      "truth": [
+        "quiet_room",
+        "The room is quiet now.",
+        "الغرفة هادئة الآن.",
+        false
+      ],
+      "speak": "was_hotel"
+    },
+    {
+      "mc": [
+        "stayed",
+        "was_hotel"
+      ],
+      "listen": [
+        "lost_bag",
+        "did_not_go"
+      ],
+      "cloze": [
+        [
+          "room_where",
+          1,
+          [
+            "어디에",
+            "얼마",
+            "누구"
+          ]
+        ],
+        [
+          "show_ticket",
+          1,
+          [
+            "보여",
+            "불러",
+            "말해"
+          ]
+        ]
+      ],
+      "order": "reservation_name",
+      "match": [
+        "no_reservation",
+        "lost_bag",
+        "room_where",
+        "show_ticket",
+        "did_not_go",
+        "reservation_name"
+      ],
+      "truth": [
+        "lost_bag",
+        "I lost my bag.",
+        "أضعت حقيبتي.",
+        true
+      ],
+      "speak": "show_ticket"
+    },
+    {
+      "mc": [
+        "travel",
+        "quiet_room",
+        "no_reservation"
+      ],
+      "listen": [
+        "reservation_name",
+        "reserved"
+      ],
+      "cloze": [
+        [
+          "went_hotel",
+          1,
+          [
+            "갔어요.",
+            "가요.",
+            "샀어요."
+          ]
+        ],
+        [
+          "quiet_room",
+          1,
+          [
+            "조용했어요.",
+            "조용해요.",
+            "아파요."
+          ]
+        ],
+        [
+          "did_not_go",
+          1,
+          [
+            "안",
+            "같이",
+            "내일"
+          ]
+        ]
+      ],
+      "order": "lost_bag",
+      "match": [
+        "ticket",
+        "room",
+        "reservation",
+        "airport"
+      ],
+      "truth": [
+        "yesterday",
+        "tomorrow",
+        "غدًا",
+        false
+      ],
+      "speak": "stayed"
+    }
+  ],
+  "pragmatics_en": "Original fictional learning situations. No assumptions about the learner’s identity or possessions. Independent language and Arabic review required.",
+  "pragmatics_ar": "مواقف تعلم خيالية أصلية. لا افتراضات عن هوية المتعلم أو ممتلكاته. تلزم مراجعة مستقلة للغة والعربية.",
+  "sources": [
+    {
+      "url": "https://korean.go.kr/kornorms/m/m_regltn.do",
+      "use": "Official conjugation rules consulted; original past-tense examples."
+    },
+    {
+      "url": "https://krdict.korean.go.kr/kor/dicMarinerSearch/search",
+      "use": "Official travel topic scope; original fictional reception situations."
+    }
+  ],
+  "script_reference": {
+    "status": "Written forms only; pronunciation, full level equivalence and ASR review pending."
+  },
+  "release_blockers": [
+    "Independent language/Arabic/level/platform review pending.",
+    "No recordings by owner instruction; listening unavailable.",
+    "Proposed 10/8/6 entries require resolution of conflicting architecture vocabulary limits.",
+    "Sound objectives, ASR equivalence, individual images and authenticated web/Flutter not verified.",
+    "Full N5/TOPIK level mapping remains unverified.",
+    "Units 12–12 unfinished."
+  ]
+}
