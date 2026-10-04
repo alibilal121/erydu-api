@@ -46,3 +46,14 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Audit update — 2026-10-04
+
+- Safety: **not frozen**. No open issue or pull request with label `freeze` was returned for `erydu-api`, `daybook-admin`, `daybook-web`, or `daybook-app` during this run.
+- Work item: issue #101 ("TASK f12-i18n-design: audit which languages and keys are incomplete") remains open and was selected as the oldest matching F12 issue.
+- Verified repository guidance and scope: the F12 API scope allows this feature note plus `routes/adminLegalRoutes.js`, `routes/legalRoutes.js`, and `services/translateService.js`. Client repos were checked for their `AGENTS.md` guidance.
+- Locale-key counts: **not verified**. The connector returned 404 for guessed directory paths such as `src/i18n`; no readable client locale file listing was available in this run, so no missing-key totals or examples are claimed.
+- RTL findings: **not verified** for the same reason. The known-open Web RTL item (fa/ur/he/ku) remains a follow-up requiring a readable source-tree path before editing.
+- Checks: npm, flutter, builds, tests, and CI — **not run**.
+- Next run: obtain exact locale/design-token file paths from repository tree/search, then compare English keys against each language and record counts/examples here before any client edit.
