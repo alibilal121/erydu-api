@@ -1,0 +1,2182 @@
+{
+  "kind": "partial-authored-course-draft",
+  "status": "ORIGINAL AUTHORING DRAFT — not imported or published; reviews pending",
+  "course": {
+    "id": "japanese-n5",
+    "language": "Japanese",
+    "locale": "ja-JP",
+    "is_published": 0
+  },
+  "units": [
+    {
+      "id": "jpn-n5-u10",
+      "title": "Health and Needs",
+      "title_ar": "الصحة والاحتياجات",
+      "title_target": "体と必要なもの",
+      "order_number": 10,
+      "grammar_and_function": [
+        "いたい",
+        "～てください",
+        "～がひつよう"
+      ],
+      "sound_or_script": "kanji: 体",
+      "guidebook_id": "jpn-n5-u10-gb",
+      "guidebook_status": "AUTHORED DRAFT — review pending",
+      "vocabulary_status": "AUTHORED DRAFT — review pending",
+      "lessons": [
+        {
+          "id": "jpn-n5-u10-l01",
+          "title": "Body words and describing pain",
+          "title_ar": "أعضاء الجسم ووصف الألم",
+          "title_target": "からだといたみ",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "いたい",
+            "が"
+          ],
+          "sound_or_script": "kanji: 体",
+          "can_do": "Describe a fictional speaker’s discomfort.",
+          "can_do_ar": "وصف انزعاج متكلم خيالي.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u09-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "A body noun with が and いたいです identifies the painful part. あし covers foot or leg, so no exercise forces that distinction without a picture. These are communication phrases, not diagnoses or treatment instructions.",
+          "explanation_ar": "اسم عضو الجسم مع が وいたいです يحدد موضع الألم. تغطي あし القدم أو الساق، فلا يختبر تمييزهما دون صورة. عبارات تواصل لا تشخيص ولا تعليمات علاج.",
+          "description": "A body noun with が and いたいです identifies the painful part. あし covers foot or leg, so no exercise forces that distinction without a picture. These are communication phrases, not diagnoses or treatment instructions.",
+          "description_ar": "اسم عضو الجسم مع が وいたいです يحدد موضع الألم. تغطي あし القدم أو الساق، فلا يختبر تمييزهما دون صورة. عبارات تواصل لا تشخيص ولا تعليمات علاج.",
+          "new_vocabulary_ids": [
+            "jpn-n5-v0210",
+            "jpn-n5-v0211",
+            "jpn-n5-v0212",
+            "jpn-n5-v0213",
+            "jpn-n5-v0214",
+            "jpn-n5-v0215",
+            "jpn-n5-v0216",
+            "jpn-n5-v0217",
+            "jpn-n5-v0218",
+            "jpn-n5-v0219"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n5-u10-l01-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Would you like to watch a film together?",
+              "correct_answer": "いっしょにえいがをみませんか。",
+              "options": [
+                "いっしょにえいがをみませんか。",
+                "えいがをみたいです。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: هل ترغب في مشاهدة فيلم معًا؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0194"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l01-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I want to watch a film.",
+              "correct_answer": "えいがをみたいです。",
+              "options": [
+                "いっしょにえいがをみませんか。",
+                "えいがをみたいです。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أريد مشاهدة فيلم.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0199"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l01-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "あたまがいたいです。",
+              "options": [
+                "て",
+                "あたま",
+                "あたまがいたいです。",
+                "おなか"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0216"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "あたまがいたいです。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l01-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "のどがいたいです。",
+              "options": [
+                "て",
+                "あたま",
+                "おなか",
+                "のどがいたいです。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0219"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "のどがいたいです。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l01-ex05",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: ____がいたいです。 Meaning: My stomach hurts.",
+              "correct_answer": "おなか",
+              "options": [
+                "おなか",
+                "あたま",
+                "のど"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: ____がいたいです。 المعنى: بطني يؤلمني.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0217"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l01-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: てが____です。 Meaning: My hand hurts.",
+              "correct_answer": "いたい",
+              "options": [
+                "いたい",
+                "おおきい",
+                "ひま"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: てが____です。 المعنى: يدي تؤلمني.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0218"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l01-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: My head hurts.",
+              "correct_answer": "あたまがいたいです。",
+              "options": [
+                "です。",
+                "いたい",
+                "が",
+                "あたま"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: رأسي يؤلمني.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0216"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "あたま",
+                  "が",
+                  "いたい",
+                  "です。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l01-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "あたま",
+                "head",
+                "おなか",
+                "stomach / abdomen",
+                "て",
+                "hand",
+                "あし",
+                "foot / leg",
+                "のど",
+                "throat",
+                "いたい",
+                "painful"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "あたま",
+                    "رأس",
+                    "おなか",
+                    "بطن",
+                    "て",
+                    "يد",
+                    "あし",
+                    "قدم أو ساق",
+                    "のど",
+                    "حلق",
+                    "いたい",
+                    "مؤلم"
+                  ]
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0210",
+                  "jpn-n5-v0211",
+                  "jpn-n5-v0212",
+                  "jpn-n5-v0213",
+                  "jpn-n5-v0214",
+                  "jpn-n5-v0215"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l01-ex09",
+              "type": "true-false",
+              "question": "Does あたま mean head?",
+              "correct_answer": "true",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "هل تعني «あたま» «رأس»؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0210"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l01-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: My stomach hurts.",
+              "correct_answer": "おなかがいたいです。",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: بطني يؤلمني.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0217"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "おなかがいたいです。",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n5-u10-l02",
+          "title": "Needs and finding assistance",
+          "title_ar": "الاحتياجات وإيجاد المساعدة",
+          "title_target": "ひつようなもの",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "がひつようです",
+            "pharmacy location"
+          ],
+          "sound_or_script": "kanji: 体",
+          "can_do": "Ask for help or an interpreter and locate a pharmacy.",
+          "can_do_ar": "طلب المساعدة أو مترجم شفوي وتحديد مكان صيدلية.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u10-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "ひつよう is a need predicate: the thing needed takes が in these taught statements. It does not mean wanting a leisure activity. Water and どこ are earlier language reused inside new fixed phrases; no medicine, dosage or healthcare recommendation is taught.",
+          "explanation_ar": "تعبّر ひつよう عن الحاجة ويأخذ المطلوب が في العبارات المدرّسة. ليست رغبة في نشاط ترفيهي. يعاد استعمال الماء وどこ من وحدات سابقة داخل عبارات ثابتة جديدة؛ لا تعليم لدواء أو جرعة أو توصية صحية.",
+          "description": "ひつよう is a need predicate: the thing needed takes が in these taught statements. It does not mean wanting a leisure activity. Water and どこ are earlier language reused inside new fixed phrases; no medicine, dosage or healthcare recommendation is taught.",
+          "description_ar": "تعبّر ひつよう عن الحاجة ويأخذ المطلوب が في العبارات المدرّسة. ليست رغبة في نشاط ترفيهي. يعاد استعمال الماء وどこ من وحدات سابقة داخل عبارات ثابتة جديدة؛ لا تعليم لدواء أو جرعة أو توصية صحية.",
+          "new_vocabulary_ids": [
+            "jpn-n5-v0220",
+            "jpn-n5-v0221",
+            "jpn-n5-v0222",
+            "jpn-n5-v0223",
+            "jpn-n5-v0224",
+            "jpn-n5-v0225",
+            "jpn-n5-v0226",
+            "jpn-n5-v0227"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n5-u10-l02-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: head",
+              "correct_answer": "あたま",
+              "options": [
+                "て",
+                "あし",
+                "おなか",
+                "あたま"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: رأس",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0210"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l02-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: My hand hurts.",
+              "correct_answer": "てがいたいです。",
+              "options": [
+                "てがいたいです。",
+                "あたま",
+                "て",
+                "おなか"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: يدي تؤلمني.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0218"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l02-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "たすけがひつようです。",
+              "options": [
+                "あたま",
+                "て",
+                "おなか",
+                "たすけがひつようです。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0224"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "たすけがひつようです。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l02-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "やっきょくはどこですか。",
+              "options": [
+                "おなか",
+                "あたま",
+                "やっきょくはどこですか。",
+                "て"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0227"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "やっきょくはどこですか。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l02-ex05",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: つうやくが____です。 Meaning: I need an interpreter.",
+              "correct_answer": "ひつよう",
+              "options": [
+                "ひま",
+                "ひつよう",
+                "いたい"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: つうやくが____です。 المعنى: أحتاج إلى مترجم شفوي.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0225"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l02-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: ____がひつようです。 Meaning: I need water.",
+              "correct_answer": "みず",
+              "options": [
+                "つうやく",
+                "みず",
+                "たすけ"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: ____がひつようです。 المعنى: أحتاج إلى ماء.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0226"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l02-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: I need an interpreter.",
+              "correct_answer": "つうやくがひつようです。",
+              "options": [
+                "です。",
+                "ひつよう",
+                "が",
+                "つうやく"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: أحتاج إلى مترجم شفوي.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0225"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "つうやく",
+                  "が",
+                  "ひつよう",
+                  "です。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l02-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "びょういん",
+                "hospital",
+                "やっきょく",
+                "pharmacy",
+                "たすけ",
+                "help / assistance",
+                "つうやく",
+                "interpreting / interpreter",
+                "たすけがひつようです。",
+                "I need help.",
+                "みずがひつようです。",
+                "I need water."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "びょういん",
+                    "مستشفى",
+                    "やっきょく",
+                    "صيدلية",
+                    "たすけ",
+                    "مساعدة",
+                    "つうやく",
+                    "ترجمة شفوية أو مترجم شفوي",
+                    "たすけがひつようです。",
+                    "أحتاج إلى مساعدة.",
+                    "みずがひつようです。",
+                    "أحتاج إلى ماء."
+                  ]
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0220",
+                  "jpn-n5-v0221",
+                  "jpn-n5-v0222",
+                  "jpn-n5-v0223",
+                  "jpn-n5-v0224",
+                  "jpn-n5-v0226"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l02-ex09",
+              "type": "true-false",
+              "question": "Does たすけがひつようです。 mean I want to swim.?",
+              "correct_answer": "false",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "هل تعني «たすけがひつようです。» «أريد السباحة.»؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0224"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l02-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: Where is the pharmacy?",
+              "correct_answer": "やっきょくはどこですか。",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: أين الصيدلية؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0227"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "やっきょくはどこですか。",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n5-u10-l03",
+          "title": "Polite requests for communication",
+          "title_ar": "طلبات التواصل المهذبة",
+          "title_target": "おねがい",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "limited te-form + ください"
+          ],
+          "sound_or_script": "kanji: 体",
+          "can_do": "Ask someone to wait, repeat or speak slowly.",
+          "can_do_ar": "طلب الانتظار أو الإعادة أو التحدث ببطء.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u10-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "Use the complete taught requests, including まって, いって, はなして and よんで before ください. These different stems are not formed by simply removing ます. Sit here is a fictional reception instruction, not medical advice. Interpreter as the object uses を.",
+          "explanation_ar": "استعمل الطلبات الكاملة المدرّسة، ومنها まって وいって وはなして وよんで قبل ください. لا تنتج هذه الجذور المختلفة بمجرد حذف ます. اجلس هنا تعليمة استقبال خيالية لا نصيحة طبية. يأخذ المترجم بوصفه مفعولًا を.",
+          "description": "Use the complete taught requests, including まって, いって, はなして and よんで before ください. These different stems are not formed by simply removing ます. Sit here is a fictional reception instruction, not medical advice. Interpreter as the object uses を.",
+          "description_ar": "استعمل الطلبات الكاملة المدرّسة، ومنها まって وいって وはなして وよんで قبل ください. لا تنتج هذه الجذور المختلفة بمجرد حذف ます. اجلس هنا تعليمة استقبال خيالية لا نصيحة طبية. يأخذ المترجم بوصفه مفعولًا を.",
+          "new_vocabulary_ids": [
+            "jpn-n5-v0228",
+            "jpn-n5-v0229",
+            "jpn-n5-v0230",
+            "jpn-n5-v0231",
+            "jpn-n5-v0232",
+            "jpn-n5-v0233"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n5-u10-l03-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I need help.",
+              "correct_answer": "たすけがひつようです。",
+              "options": [
+                "て",
+                "あたま",
+                "おなか",
+                "たすけがひつようです。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أحتاج إلى مساعدة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0224"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l03-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Where is the pharmacy?",
+              "correct_answer": "やっきょくはどこですか。",
+              "options": [
+                "やっきょくはどこですか。",
+                "あたま",
+                "て",
+                "おなか"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أين الصيدلية؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0227"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l03-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "たすけてください。",
+              "options": [
+                "たすけてください。",
+                "て",
+                "おなか",
+                "あたま"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0228"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "たすけてください。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l03-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "つうやくをよんでください。",
+              "options": [
+                "て",
+                "つうやくをよんでください。",
+                "あたま",
+                "おなか"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0233"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "つうやくをよんでください。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l03-ex05",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: もういちど____ください。 Meaning: Please say it again.",
+              "correct_answer": "いって",
+              "options": [
+                "いって",
+                "まって",
+                "すわって"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: もういちど____ください。 المعنى: قل ذلك مرة أخرى من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0230"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l03-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: ____はなしてください。 Meaning: Please speak slowly.",
+              "correct_answer": "ゆっくり",
+              "options": [
+                "ゆっくり",
+                "もういちど",
+                "ここ"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: ____はなしてください。 المعنى: تحدث ببطء من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0231"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l03-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: Please sit here.",
+              "correct_answer": "ここにすわってください。",
+              "options": [
+                "ください。",
+                "すわって",
+                "に",
+                "ここ"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: اجلس هنا من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0232"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "ここ",
+                  "に",
+                  "すわって",
+                  "ください。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l03-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "たすけてください。",
+                "Please help me.",
+                "まってください。",
+                "Please wait.",
+                "もういちどいってください。",
+                "Please say it again.",
+                "ゆっくりはなしてください。",
+                "Please speak slowly.",
+                "ここにすわってください。",
+                "Please sit here.",
+                "つうやくをよんでください。",
+                "Please call an interpreter."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "たすけてください。",
+                    "ساعدني من فضلك.",
+                    "まってください。",
+                    "انتظر من فضلك.",
+                    "もういちどいってください。",
+                    "قل ذلك مرة أخرى من فضلك.",
+                    "ゆっくりはなしてください。",
+                    "تحدث ببطء من فضلك.",
+                    "ここにすわってください。",
+                    "اجلس هنا من فضلك.",
+                    "つうやくをよんでください。",
+                    "استدعِ مترجمًا شفويًا من فضلك."
+                  ]
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0228",
+                  "jpn-n5-v0229",
+                  "jpn-n5-v0230",
+                  "jpn-n5-v0231",
+                  "jpn-n5-v0232",
+                  "jpn-n5-v0233"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l03-ex09",
+              "type": "true-false",
+              "question": "Does まってください。 mean Please wait.?",
+              "correct_answer": "true",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "هل تعني «まってください。» «انتظر من فضلك.»؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0229"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l03-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: Please speak slowly.",
+              "correct_answer": "ゆっくりはなしてください。",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: تحدث ببطء من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0231"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "ゆっくりはなしてください。",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n5-u10-l04",
+          "title": "Unit 10 checkpoint",
+          "title_ar": "مراجعة الوحدة 10",
+          "title_target": "まとめ 10",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "pain",
+            "needs",
+            "requests"
+          ],
+          "sound_or_script": "kanji: 体",
+          "can_do": "Use help phrases with no new entries.",
+          "can_do_ar": "استخدام عبارات المساعدة دون مفردات جديدة.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "jpn-n5-u10-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ja-JP"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "Retrieve taught phrases in an explicit fictional reception scene. No emergency or clinical competence is certified.",
+          "explanation_ar": "استرجع العبارات المدرّسة في مشهد استقبال خيالي واضح. لا اعتماد لكفاءة طوارئ أو كفاءة سريرية.",
+          "description": "Retrieve taught phrases in an explicit fictional reception scene. No emergency or clinical competence is certified.",
+          "description_ar": "استرجع العبارات المدرّسة في مشهد استقبال خيالي واضح. لا اعتماد لكفاءة طوارئ أو كفاءة سريرية.",
+          "new_vocabulary_ids": [],
+          "exercises": [
+            {
+              "id": "jpn-n5-u10-l04-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: My throat hurts.",
+              "correct_answer": "のどがいたいです。",
+              "options": [
+                "おなか",
+                "あたま",
+                "のどがいたいです。",
+                "て"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: حلقي يؤلمني.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0219"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l04-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I need water.",
+              "correct_answer": "みずがひつようです。",
+              "options": [
+                "て",
+                "みずがひつようです。",
+                "あたま",
+                "おなか"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أحتاج إلى ماء.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0226"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l04-ex03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Please say it again.",
+              "correct_answer": "もういちどいってください。",
+              "options": [
+                "て",
+                "おなか",
+                "あたま",
+                "もういちどいってください。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: قل ذلك مرة أخرى من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0230"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l04-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "つうやくがひつようです。",
+              "options": [
+                "あたま",
+                "て",
+                "おなか",
+                "つうやくがひつようです。"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0225"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "つうやくがひつようです。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l04-ex05",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "まってください。",
+              "options": [
+                "まってください。",
+                "て",
+                "おなか",
+                "あたま"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0229"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "まってください。",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l04-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: あたま____いたいです。 Meaning: My head hurts.",
+              "correct_answer": "が",
+              "options": [
+                "で",
+                "を",
+                "が"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: あたま____いたいです。 المعنى: رأسي يؤلمني.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0216"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l04-ex07",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: たすけが____です。 Meaning: I need help.",
+              "correct_answer": "ひつよう",
+              "options": [
+                "ひま",
+                "ひつよう",
+                "いたい"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: たすけが____です。 المعنى: أحتاج إلى مساعدة.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0224"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l04-ex08",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional situation: つうやくを____ください。 Meaning: Please call an interpreter.",
+              "correct_answer": "よんで",
+              "options": [
+                "すわって",
+                "よんで",
+                "まって"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق الموقف الخيالي المحدد: つうやくを____ください。 المعنى: استدعِ مترجمًا شفويًا من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0233"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l04-ex09",
+              "type": "word-order",
+              "question": "Build the taught statement: Please call an interpreter.",
+              "correct_answer": "つうやくをよんでください。",
+              "options": [
+                "ください。",
+                "よんで",
+                "を",
+                "つうやく"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: استدعِ مترجمًا شفويًا من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0233"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "word_order_tokens": [
+                  "つうやく",
+                  "を",
+                  "よんで",
+                  "ください。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l04-ex10",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "びょういん",
+                "hospital",
+                "やっきょく",
+                "pharmacy",
+                "あたま",
+                "head",
+                "のど",
+                "throat"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "びょういん",
+                    "مستشفى",
+                    "やっきょく",
+                    "صيدلية",
+                    "あたま",
+                    "رأس",
+                    "のど",
+                    "حلق"
+                  ]
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0220",
+                  "jpn-n5-v0221",
+                  "jpn-n5-v0210",
+                  "jpn-n5-v0214"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l04-ex11",
+              "type": "true-false",
+              "question": "Does やっきょく mean hospital?",
+              "correct_answer": "false",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "هل تعني «やっきょく» «مستشفى»؟",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0221"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "jpn-n5-u10-l04-ex12",
+              "type": "speaking",
+              "question": "Say the taught expression for: Please help me.",
+              "correct_answer": "たすけてください。",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional situation.",
+              "audio_url": null,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: ساعدني من فضلك.",
+                  "hint": "راجع المعنى المدرّس والموقف الخيالي المحدد."
+                },
+                "vocab_ids": [
+                  "jpn-n5-v0228"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "たすけてください。",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "key": "head",
+          "target": "あたま",
+          "en": "head",
+          "ar": "رأس",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0210",
+          "word": "あたま",
+          "translation": "head",
+          "translation_ar": "رأس",
+          "audio_url": null,
+          "example_sentence": "あたま",
+          "example_translation": "head",
+          "example_translation_ar": "رأس",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "stomach",
+          "target": "おなか",
+          "en": "stomach / abdomen",
+          "ar": "بطن",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0211",
+          "word": "おなか",
+          "translation": "stomach / abdomen",
+          "translation_ar": "بطن",
+          "audio_url": null,
+          "example_sentence": "おなか",
+          "example_translation": "stomach / abdomen",
+          "example_translation_ar": "بطن",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "hand",
+          "target": "て",
+          "en": "hand",
+          "ar": "يد",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0212",
+          "word": "て",
+          "translation": "hand",
+          "translation_ar": "يد",
+          "audio_url": null,
+          "example_sentence": "て",
+          "example_translation": "hand",
+          "example_translation_ar": "يد",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "foot",
+          "target": "あし",
+          "en": "foot / leg",
+          "ar": "قدم أو ساق",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0213",
+          "word": "あし",
+          "translation": "foot / leg",
+          "translation_ar": "قدم أو ساق",
+          "audio_url": null,
+          "example_sentence": "あし",
+          "example_translation": "foot / leg",
+          "example_translation_ar": "قدم أو ساق",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "throat",
+          "target": "のど",
+          "en": "throat",
+          "ar": "حلق",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0214",
+          "word": "のど",
+          "translation": "throat",
+          "translation_ar": "حلق",
+          "audio_url": null,
+          "example_sentence": "のど",
+          "example_translation": "throat",
+          "example_translation_ar": "حلق",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "pain",
+          "target": "いたい",
+          "en": "painful",
+          "ar": "مؤلم",
+          "introduced_in": 1,
+          "id": "jpn-n5-v0215",
+          "word": "いたい",
+          "translation": "painful",
+          "translation_ar": "مؤلم",
+          "audio_url": null,
+          "example_sentence": "いたい",
+          "example_translation": "painful",
+          "example_translation_ar": "مؤلم",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "head_pain",
+          "target": "あたまがいたいです。",
+          "en": "My head hurts.",
+          "ar": "رأسي يؤلمني.",
+          "introduced_in": 1,
+          "tokens": [
+            "あたま",
+            "が",
+            "いたい",
+            "です。"
+          ],
+          "id": "jpn-n5-v0216",
+          "word": "あたまがいたいです。",
+          "translation": "My head hurts.",
+          "translation_ar": "رأسي يؤلمني.",
+          "audio_url": null,
+          "example_sentence": "あたまがいたいです。",
+          "example_translation": "My head hurts.",
+          "example_translation_ar": "رأسي يؤلمني.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "stomach_pain",
+          "target": "おなかがいたいです。",
+          "en": "My stomach hurts.",
+          "ar": "بطني يؤلمني.",
+          "introduced_in": 1,
+          "tokens": [
+            "おなか",
+            "が",
+            "いたい",
+            "です。"
+          ],
+          "id": "jpn-n5-v0217",
+          "word": "おなかがいたいです。",
+          "translation": "My stomach hurts.",
+          "translation_ar": "بطني يؤلمني.",
+          "audio_url": null,
+          "example_sentence": "おなかがいたいです。",
+          "example_translation": "My stomach hurts.",
+          "example_translation_ar": "بطني يؤلمني.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "hand_pain",
+          "target": "てがいたいです。",
+          "en": "My hand hurts.",
+          "ar": "يدي تؤلمني.",
+          "introduced_in": 1,
+          "tokens": [
+            "て",
+            "が",
+            "いたい",
+            "です。"
+          ],
+          "id": "jpn-n5-v0218",
+          "word": "てがいたいです。",
+          "translation": "My hand hurts.",
+          "translation_ar": "يدي تؤلمني.",
+          "audio_url": null,
+          "example_sentence": "てがいたいです。",
+          "example_translation": "My hand hurts.",
+          "example_translation_ar": "يدي تؤلمني.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "throat_pain",
+          "target": "のどがいたいです。",
+          "en": "My throat hurts.",
+          "ar": "حلقي يؤلمني.",
+          "introduced_in": 1,
+          "tokens": [
+            "のど",
+            "が",
+            "いたい",
+            "です。"
+          ],
+          "id": "jpn-n5-v0219",
+          "word": "のどがいたいです。",
+          "translation": "My throat hurts.",
+          "translation_ar": "حلقي يؤلمني.",
+          "audio_url": null,
+          "example_sentence": "のどがいたいです。",
+          "example_translation": "My throat hurts.",
+          "example_translation_ar": "حلقي يؤلمني.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "hospital",
+          "target": "びょういん",
+          "en": "hospital",
+          "ar": "مستشفى",
+          "introduced_in": 2,
+          "id": "jpn-n5-v0220",
+          "word": "びょういん",
+          "translation": "hospital",
+          "translation_ar": "مستشفى",
+          "audio_url": null,
+          "example_sentence": "びょういん",
+          "example_translation": "hospital",
+          "example_translation_ar": "مستشفى",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "pharmacy",
+          "target": "やっきょく",
+          "en": "pharmacy",
+          "ar": "صيدلية",
+          "introduced_in": 2,
+          "id": "jpn-n5-v0221",
+          "word": "やっきょく",
+          "translation": "pharmacy",
+          "translation_ar": "صيدلية",
+          "audio_url": null,
+          "example_sentence": "やっきょく",
+          "example_translation": "pharmacy",
+          "example_translation_ar": "صيدلية",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "help",
+          "target": "たすけ",
+          "en": "help / assistance",
+          "ar": "مساعدة",
+          "introduced_in": 2,
+          "id": "jpn-n5-v0222",
+          "word": "たすけ",
+          "translation": "help / assistance",
+          "translation_ar": "مساعدة",
+          "audio_url": null,
+          "example_sentence": "たすけ",
+          "example_translation": "help / assistance",
+          "example_translation_ar": "مساعدة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "interpreter",
+          "target": "つうやく",
+          "en": "interpreting / interpreter",
+          "ar": "ترجمة شفوية أو مترجم شفوي",
+          "introduced_in": 2,
+          "id": "jpn-n5-v0223",
+          "word": "つうやく",
+          "translation": "interpreting / interpreter",
+          "translation_ar": "ترجمة شفوية أو مترجم شفوي",
+          "audio_url": null,
+          "example_sentence": "つうやく",
+          "example_translation": "interpreting / interpreter",
+          "example_translation_ar": "ترجمة شفوية أو مترجم شفوي",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "need_help",
+          "target": "たすけがひつようです。",
+          "en": "I need help.",
+          "ar": "أحتاج إلى مساعدة.",
+          "introduced_in": 2,
+          "tokens": [
+            "たすけ",
+            "が",
+            "ひつよう",
+            "です。"
+          ],
+          "id": "jpn-n5-v0224",
+          "word": "たすけがひつようです。",
+          "translation": "I need help.",
+          "translation_ar": "أحتاج إلى مساعدة.",
+          "audio_url": null,
+          "example_sentence": "たすけがひつようです。",
+          "example_translation": "I need help.",
+          "example_translation_ar": "أحتاج إلى مساعدة.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "need_interpreter",
+          "target": "つうやくがひつようです。",
+          "en": "I need an interpreter.",
+          "ar": "أحتاج إلى مترجم شفوي.",
+          "introduced_in": 2,
+          "tokens": [
+            "つうやく",
+            "が",
+            "ひつよう",
+            "です。"
+          ],
+          "id": "jpn-n5-v0225",
+          "word": "つうやくがひつようです。",
+          "translation": "I need an interpreter.",
+          "translation_ar": "أحتاج إلى مترجم شفوي.",
+          "audio_url": null,
+          "example_sentence": "つうやくがひつようです。",
+          "example_translation": "I need an interpreter.",
+          "example_translation_ar": "أحتاج إلى مترجم شفوي.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "need_water",
+          "target": "みずがひつようです。",
+          "en": "I need water.",
+          "ar": "أحتاج إلى ماء.",
+          "introduced_in": 2,
+          "tokens": [
+            "みず",
+            "が",
+            "ひつよう",
+            "です。"
+          ],
+          "id": "jpn-n5-v0226",
+          "word": "みずがひつようです。",
+          "translation": "I need water.",
+          "translation_ar": "أحتاج إلى ماء.",
+          "audio_url": null,
+          "example_sentence": "みずがひつようです。",
+          "example_translation": "I need water.",
+          "example_translation_ar": "أحتاج إلى ماء.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "pharmacy_where",
+          "target": "やっきょくはどこですか。",
+          "en": "Where is the pharmacy?",
+          "ar": "أين الصيدلية؟",
+          "introduced_in": 2,
+          "tokens": [
+            "やっきょく",
+            "は",
+            "どこ",
+            "ですか。"
+          ],
+          "id": "jpn-n5-v0227",
+          "word": "やっきょくはどこですか。",
+          "translation": "Where is the pharmacy?",
+          "translation_ar": "أين الصيدلية؟",
+          "audio_url": null,
+          "example_sentence": "やっきょくはどこですか。",
+          "example_translation": "Where is the pharmacy?",
+          "example_translation_ar": "أين الصيدلية؟",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "help_me",
+          "target": "たすけてください。",
+          "en": "Please help me.",
+          "ar": "ساعدني من فضلك.",
+          "introduced_in": 3,
+          "tokens": [
+            "たすけて",
+            "ください。"
+          ],
+          "id": "jpn-n5-v0228",
+          "word": "たすけてください。",
+          "translation": "Please help me.",
+          "translation_ar": "ساعدني من فضلك.",
+          "audio_url": null,
+          "example_sentence": "たすけてください。",
+          "example_translation": "Please help me.",
+          "example_translation_ar": "ساعدني من فضلك.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "wait",
+          "target": "まってください。",
+          "en": "Please wait.",
+          "ar": "انتظر من فضلك.",
+          "introduced_in": 3,
+          "tokens": [
+            "まって",
+            "ください。"
+          ],
+          "id": "jpn-n5-v0229",
+          "word": "まってください。",
+          "translation": "Please wait.",
+          "translation_ar": "انتظر من فضلك.",
+          "audio_url": null,
+          "example_sentence": "まってください。",
+          "example_translation": "Please wait.",
+          "example_translation_ar": "انتظر من فضلك.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "say_again",
+          "target": "もういちどいってください。",
+          "en": "Please say it again.",
+          "ar": "قل ذلك مرة أخرى من فضلك.",
+          "introduced_in": 3,
+          "tokens": [
+            "もういちど",
+            "いって",
+            "ください。"
+          ],
+          "id": "jpn-n5-v0230",
+          "word": "もういちどいってください。",
+          "translation": "Please say it again.",
+          "translation_ar": "قل ذلك مرة أخرى من فضلك.",
+          "audio_url": null,
+          "example_sentence": "もういちどいってください。",
+          "example_translation": "Please say it again.",
+          "example_translation_ar": "قل ذلك مرة أخرى من فضلك.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "slowly",
+          "target": "ゆっくりはなしてください。",
+          "en": "Please speak slowly.",
+          "ar": "تحدث ببطء من فضلك.",
+          "introduced_in": 3,
+          "tokens": [
+            "ゆっくり",
+            "はなして",
+            "ください。"
+          ],
+          "id": "jpn-n5-v0231",
+          "word": "ゆっくりはなしてください。",
+          "translation": "Please speak slowly.",
+          "translation_ar": "تحدث ببطء من فضلك.",
+          "audio_url": null,
+          "example_sentence": "ゆっくりはなしてください。",
+          "example_translation": "Please speak slowly.",
+          "example_translation_ar": "تحدث ببطء من فضلك.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "sit",
+          "target": "ここにすわってください。",
+          "en": "Please sit here.",
+          "ar": "اجلس هنا من فضلك.",
+          "introduced_in": 3,
+          "tokens": [
+            "ここ",
+            "に",
+            "すわって",
+            "ください。"
+          ],
+          "id": "jpn-n5-v0232",
+          "word": "ここにすわってください。",
+          "translation": "Please sit here.",
+          "translation_ar": "اجلس هنا من فضلك.",
+          "audio_url": null,
+          "example_sentence": "ここにすわってください。",
+          "example_translation": "Please sit here.",
+          "example_translation_ar": "اجلس هنا من فضلك.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "call",
+          "target": "つうやくをよんでください。",
+          "en": "Please call an interpreter.",
+          "ar": "استدعِ مترجمًا شفويًا من فضلك.",
+          "introduced_in": 3,
+          "tokens": [
+            "つうやく",
+            "を",
+            "よんで",
+            "ください。"
+          ],
+          "id": "jpn-n5-v0233",
+          "word": "つうやくをよんでください。",
+          "translation": "Please call an interpreter.",
+          "translation_ar": "استدعِ مترجمًا شفويًا من فضلك.",
+          "audio_url": null,
+          "example_sentence": "つうやくをよんでください。",
+          "example_translation": "Please call an interpreter.",
+          "example_translation_ar": "استدعِ مترجمًا شفويًا من فضلك.",
+          "review": "NOT REVIEWED"
+        }
+      ],
+      "guidebook": {
+        "id": "jpn-n5-u10-gb",
+        "review": "NOT REVIEWED",
+        "grammar_notes": [
+          {
+            "title": "Body words and describing pain",
+            "title_ar": "أعضاء الجسم ووصف الألم",
+            "rule": "A body noun with が and いたいです identifies the painful part. あし covers foot or leg, so no exercise forces that distinction without a picture. These are communication phrases, not diagnoses or treatment instructions.",
+            "rule_ar": "اسم عضو الجسم مع が وいたいです يحدد موضع الألم. تغطي あし القدم أو الساق، فلا يختبر تمييزهما دون صورة. عبارات تواصل لا تشخيص ولا تعليمات علاج."
+          },
+          {
+            "title": "Needs and finding assistance",
+            "title_ar": "الاحتياجات وإيجاد المساعدة",
+            "rule": "ひつよう is a need predicate: the thing needed takes が in these taught statements. It does not mean wanting a leisure activity. Water and どこ are earlier language reused inside new fixed phrases; no medicine, dosage or healthcare recommendation is taught.",
+            "rule_ar": "تعبّر ひつよう عن الحاجة ويأخذ المطلوب が في العبارات المدرّسة. ليست رغبة في نشاط ترفيهي. يعاد استعمال الماء وどこ من وحدات سابقة داخل عبارات ثابتة جديدة؛ لا تعليم لدواء أو جرعة أو توصية صحية."
+          },
+          {
+            "title": "Polite requests for communication",
+            "title_ar": "طلبات التواصل المهذبة",
+            "rule": "Use the complete taught requests, including まって, いって, はなして and よんで before ください. These different stems are not formed by simply removing ます. Sit here is a fictional reception instruction, not medical advice. Interpreter as the object uses を.",
+            "rule_ar": "استعمل الطلبات الكاملة المدرّسة، ومنها まって وいって وはなして وよんで قبل ください. لا تنتج هذه الجذور المختلفة بمجرد حذف ます. اجلس هنا تعليمة استقبال خيالية لا نصيحة طبية. يأخذ المترجم بوصفه مفعولًا を."
+          }
+        ],
+        "key_phrases": [
+          {
+            "phrase": "あたまがいたいです。",
+            "translation": "My head hurts.",
+            "audio_url": null
+          },
+          {
+            "phrase": "おなかがいたいです。",
+            "translation": "My stomach hurts.",
+            "audio_url": null
+          },
+          {
+            "phrase": "てがいたいです。",
+            "translation": "My hand hurts.",
+            "audio_url": null
+          },
+          {
+            "phrase": "のどがいたいです。",
+            "translation": "My throat hurts.",
+            "audio_url": null
+          },
+          {
+            "phrase": "たすけがひつようです。",
+            "translation": "I need help.",
+            "audio_url": null
+          },
+          {
+            "phrase": "つうやくがひつようです。",
+            "translation": "I need an interpreter.",
+            "audio_url": null
+          },
+          {
+            "phrase": "みずがひつようです。",
+            "translation": "I need water.",
+            "audio_url": null
+          },
+          {
+            "phrase": "やっきょくはどこですか。",
+            "translation": "Where is the pharmacy?",
+            "audio_url": null
+          },
+          {
+            "phrase": "たすけてください。",
+            "translation": "Please help me.",
+            "audio_url": null
+          },
+          {
+            "phrase": "まってください。",
+            "translation": "Please wait.",
+            "audio_url": null
+          },
+          {
+            "phrase": "もういちどいってください。",
+            "translation": "Please say it again.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ゆっくりはなしてください。",
+            "translation": "Please speak slowly.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ここにすわってください。",
+            "translation": "Please sit here.",
+            "audio_url": null
+          },
+          {
+            "phrase": "つうやくをよんでください。",
+            "translation": "Please call an interpreter.",
+            "audio_url": null
+          }
+        ],
+        "key_phrases_ar": [
+          {
+            "phrase": "あたまがいたいです。",
+            "translation": "رأسي يؤلمني.",
+            "audio_url": null
+          },
+          {
+            "phrase": "おなかがいたいです。",
+            "translation": "بطني يؤلمني.",
+            "audio_url": null
+          },
+          {
+            "phrase": "てがいたいです。",
+            "translation": "يدي تؤلمني.",
+            "audio_url": null
+          },
+          {
+            "phrase": "のどがいたいです。",
+            "translation": "حلقي يؤلمني.",
+            "audio_url": null
+          },
+          {
+            "phrase": "たすけがひつようです。",
+            "translation": "أحتاج إلى مساعدة.",
+            "audio_url": null
+          },
+          {
+            "phrase": "つうやくがひつようです。",
+            "translation": "أحتاج إلى مترجم شفوي.",
+            "audio_url": null
+          },
+          {
+            "phrase": "みずがひつようです。",
+            "translation": "أحتاج إلى ماء.",
+            "audio_url": null
+          },
+          {
+            "phrase": "やっきょくはどこですか。",
+            "translation": "أين الصيدلية؟",
+            "audio_url": null
+          },
+          {
+            "phrase": "たすけてください。",
+            "translation": "ساعدني من فضلك.",
+            "audio_url": null
+          },
+          {
+            "phrase": "まってください。",
+            "translation": "انتظر من فضلك.",
+            "audio_url": null
+          },
+          {
+            "phrase": "もういちどいってください。",
+            "translation": "قل ذلك مرة أخرى من فضلك.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ゆっくりはなしてください。",
+            "translation": "تحدث ببطء من فضلك.",
+            "audio_url": null
+          },
+          {
+            "phrase": "ここにすわってください。",
+            "translation": "اجلس هنا من فضلك.",
+            "audio_url": null
+          },
+          {
+            "phrase": "つうやくをよんでください。",
+            "translation": "استدعِ مترجمًا شفويًا من فضلك.",
+            "audio_url": null
+          }
+        ],
+        "script_reference": {
+          "status": "Written forms only; recorded pronunciation, ASR and kanji display not certified."
+        },
+        "pragmatics": "Original fictional learning situations. No assumptions about the learner’s identity or possessions. Independent language and Arabic review required.",
+        "pragmatics_ar": "مواقف تعلم خيالية أصلية. لا افتراضات عن هوية المتعلم أو ممتلكاته. تلزم مراجعة مستقلة للغة والعربية."
+      }
+    }
+  ],
+  "release_blockers": [
+    "Independent language/Arabic/level/platform review pending.",
+    "No recordings by owner instruction; listening unavailable.",
+    "Proposed 10/8/6 entries require resolution of conflicting architecture vocabulary limits.",
+    "Sound objectives, ASR equivalence, individual images and authenticated web/Flutter not verified.",
+    "Full N5/TOPIK level mapping remains unverified.",
+    "Units 11–12 unfinished."
+  ],
+  "sources": [
+    {
+      "url": "https://yg.jpf.go.jp/wp-content/uploads/2020/10/IRODORI-Teaching-Plan_E1.pdf",
+      "use": "JF communication scope for describing discomfort; original scenarios, no treatment advice."
+    },
+    {
+      "url": "https://www.jpf.go.jp/j/urawa/j_rsorcs/textbook/dl/setsumei/setsumei_all.pdf",
+      "use": "Earlier consulted JF request construction reference; original exercises."
+    }
+  ],
+  "previous_unit_dependencies": [
+    "jpn-n5-v0194",
+    "jpn-n5-v0199"
+  ],
+  "authoring_note": "Unit 10 only. Earlier unit IDs are preserved in its separate draft. Fixed phrases count as vocabulary entries, not independent lemmas."
+}

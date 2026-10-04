@@ -37,16 +37,24 @@ const opts = (e) => {
 };
 
 function validWordTiles(e, options) {
+  if (!Array.isArray(options) || options.length < 2 ||
+      !options.every(t => typeof t === 'string' && t.trim())) return false;
   let metadata = e.metadata;
-  if (typeof metadata === 'string') { try { metadata = JSON.parse(metadata); } catch { metadata = null; } }
+  if (typeof metadata === 'string') { try { metadata = JSON.parse(metadata); } catch { return false; } }
   const tokens = metadata?.word_order_tokens;
   if (tokens !== undefined) {
-    if (!Array.isArray(tokens) || tokens.length < 2 || !tokens.every(t => typeof t === 'string' && t.trim()) ||
-        !options.every(t => typeof t === 'string' && t.trim())) return false;
-    const compact = value => norm(value).replace(/\s+/g, '');
+    if (!Array.isArray(tokens) || tokens.length < 2 ||
+        !tokens.every(t => typeof t === 'string' && t.trim())) return false;
     const multiset = values => values.map(norm).sort();
-    return JSON.stringify(multiset(options)) === JSON.stringify(multiset(tokens)) &&
-      compact(tokens.join('')) === compact(e.correct_answer);
+    if (JSON.stringify(multiset(options)) !== JSON.stringify(multiset(tokens))) return false;
+    const answer = String(e.correct_answer ?? '');
+    // Explicit Japanese/Chinese tiles supply word boundaries absent from the written answer.
+    // Spaced languages retain their spaces: metadata must not silently merge words.
+    if (/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(answer) && !/\s/.test(answer)) {
+      const compact = value => norm(value).replace(/\s+/g, '');
+      return compact(tokens.join('')) === compact(answer);
+    }
+    return norm(tokens.join(' ')) === norm(answer);
   }
   // Chinese has no word spaces. Validate a complete arrangement of the supplied tiles,
   // rather than pretending every sentence is a single word.
@@ -83,7 +91,7 @@ function auditExercise(e) {
       out.push(['FAIL','R2','duplicate labels within a matching column']);
   } else if (o && !['word-order','sentence-builder'].includes(t) && new Set(o.map(norm)).size !== o.length)
     out.push(['FAIL', 'R2', 'duplicate options']);
-  if (['word-order', 'sentence-builder'].includes(t) && o && !validWordTiles(e, o)) out.push(['FAIL', 'R3', 'tiles are not exactly the words of the answer']);
+  if (['word-order', 'sentence-builder'].includes(t) && !validWordTiles(e, o)) out.push(['FAIL', 'R3', 'tiles are not exactly the words of the answer']);
   if (['match', 'matching'].includes(t) && (!o || o.length % 2 || o.length < 4)) out.push(['FAIL', 'R4', 'match needs an even number of options (at least 2 pairs)']);
   if (t === 'listening' && !e.audio_url) out.push(['FAIL', 'R5', 'listening without audio_url']);
   if (['speaking', 'speak'].includes(t) && !String(a || '').trim()) out.push(['FAIL', 'R5', 'speaking without a target sentence']);
@@ -133,4 +141,4 @@ function main() {
   process.exit(fails ? 1 : 0);
 }
 if (require.main === module) main();
-module.exports = {auditExercise, validWordTiles};
+module.exports = { auditExercise, validWordTiles };
