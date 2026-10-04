@@ -20,6 +20,7 @@ const fs = require('fs');
 const multer = require('multer');
 const db = require('../config/database');
 const auth = require('../middleware/auth');
+const { serializeGuidebook, getLang } = require('../helpers/i18nContent');
 const AIConfig = require('../services/aiConfig');
 
 // ───────────────────────── ROLEPLAY ─────────────────────────
@@ -291,17 +292,9 @@ router.get('/guidebook/:unitId', auth, async (req, res) => {
   try {
     const [rows] = await db.query('SELECT * FROM guidebooks WHERE unit_id = ? LIMIT 1', [req.params.unitId]);
     if (rows.length === 0) {
-      return res.json({ id: null, unitId: req.params.unitId, title: 'No guidebook yet', grammarNotes: '', keyPhrases: '', tips: '' });
+      return res.json({ id: null, unitId: req.params.unitId, title: '', grammarNotes: '', keyPhrases: '', tips: '' });
     }
-    const g = rows[0];
-    res.json({
-      id: g.id,
-      unitId: g.unit_id,
-      title: g.title,
-      grammarNotes: g.grammar_notes || '',
-      keyPhrases: g.key_phrases || '',
-      tips: g.tips || '',
-    });
+    res.json(serializeGuidebook(rows[0], getLang(req)));
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 

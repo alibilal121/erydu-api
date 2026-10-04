@@ -20,17 +20,17 @@ router.get('/course/:courseId', async (req, res) => {
 // Create
 router.post('/', async (req, res) => {
   try {
-    const { id, course_id, word, translation, pronunciation, part_of_speech,
+    const { id, course_id, word, translation, translation_ar, example_translation_ar, pronunciation, part_of_speech,
             gender, example_sentence, example_translation, image_url, audio_url, tags, order_number } = req.body;
     if (!id || !course_id || !word || !translation) {
       return res.status(400).json({ error: 'id, course_id, word, translation required' });
     }
     await db.query(
       `INSERT INTO vocabulary 
-       (id, course_id, word, translation, pronunciation, part_of_speech, gender,
+       (id, course_id, word, translation, translation_ar, example_translation_ar, pronunciation, part_of_speech, gender,
         example_sentence, example_translation, image_url, audio_url, tags, order_number, created_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
-      [id, course_id, word, translation, pronunciation || null, part_of_speech || null,
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
+      [id, course_id, word, translation, translation_ar || null, example_translation_ar || null, pronunciation || null, part_of_speech || null,
        gender || null, example_sentence || null, example_translation || null,
        image_url || null, audio_url || null, tags ? JSON.stringify(tags) : null, order_number || 0]
     );
@@ -45,7 +45,7 @@ router.post('/', async (req, res) => {
 // Update
 router.put('/:id', async (req, res) => {
   try {
-    const allowed = ['word', 'translation', 'pronunciation', 'part_of_speech', 'gender',
+    const allowed = ['word', 'translation', 'translation_ar', 'example_translation_ar', 'pronunciation', 'part_of_speech', 'gender',
                      'example_sentence', 'example_translation', 'image_url', 'audio_url',
                      'tags', 'order_number'];
     const updates = [];
