@@ -26,3 +26,11 @@ No course data, IDs, answers, options, recordings, live files, API handlers, adm
 
 Independent code review, language/level/Arabic/client quality gates, actual Flutter/web walkthrough, server execution, deployment and publication: not verified/not run. All Desktop Commander server devices are offline. Audio deliberately remains empty. Advanced courses remain unfinished. This validates declared tile integrity; it does not certify pedagogical word boundaries or native phrasing.
 
+
+## Server staging verification — 2026-10-04
+
+Desktop Commander restored; server user eryducom, host nl1-cl8-ats1.a2hosting.com. Exact own commits checked out in detached worktrees under /home/eryducom/staging/language-20261004/{japanese,korean,audit}; live API checkout untouched. Node 22 at /opt/alt/alt-nodejs22/root/usr/bin/node. Dependency lock files byte-match the installed API dependency lock; staging links dependencies only, no secret/environment files.
+
+Commands actually run: Node 22 node_modules/jest/bin/jest.js --runInBand in each worktree. Japanese 33 suites/223 tests, Korean 34 suites/227 tests, audit 22 suites/190 tests all passed. Both offline assemblers rebuilt 12 units/48 lessons/504 exercises/257 vocabulary records/12 guides. The new audit CLI on each generated package reports 96 R5 missing-audio failures, zero warnings, exit 1. All remains unpublished/unimported. No API restart, migration or live deployment. The shared API still contains another agent's uncommitted school edits; those were neither changed nor activated by this verification.
+
+Independent G2-G5 review and advanced-level work remain unfinished. Staging checks do not substitute for client walkthroughs or language approval.
