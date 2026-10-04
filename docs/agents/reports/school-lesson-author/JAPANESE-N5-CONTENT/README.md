@@ -1,10 +1,10 @@
-# Japanese N5 authoring draft — units 1–10
+# Japanese N5 authoring draft — units 1–11
 
-10 units authored: 40 lessons, 420 exercises, 233 vocabulary entries including fixed phrases, 10 unit guidebooks. Units 11–12 unfinished. Unpublished; no import or live changes.
+11 units authored: 44 lessons, 462 exercises, 257 vocabulary entries including fixed phrases, 11 unit guidebooks. Units 12–12 unfinished. Unpublished; no import or live changes.
 
-## Unit 10
+## Unit 11
 
-Health and Needs. Original fictional situations, bilingual English/Arabic instructions, guidebook explanations and checkpoint with no new vocabulary. Earlier IDs preserved and retrieved by actual reference.
+Travel and Real Situations. Original fictional situations, bilingual English/Arabic instructions, guidebook explanations and checkpoint with no new vocabulary. Earlier IDs preserved and retrieved by actual reference.
 
 ## Validation
 
