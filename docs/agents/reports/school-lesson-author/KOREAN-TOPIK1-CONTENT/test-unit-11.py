@@ -64,7 +64,7 @@ class UnitReview(unittest.TestCase):
 
 class ScopeReview(unittest.TestCase):
     def test_prior_dependency_identity(self):
-        self.assertEqual(set(DATA['previous_unit_dependencies']),set(['kor-t1-v0220', 'kor-t1-v0225']))
+        self.assertEqual(set(DATA['previous_unit_dependencies']),set(['kor-t1-v0224', 'kor-t1-v0229']))
     def test_checkpoint_context(self):
         cloze=[e for e in UNIT['lessons'][3]['exercises'] if e['type']=='fill-blank']
         self.assertTrue(all('Meaning:' in e['question'] for e in cloze))
