@@ -23,3 +23,7 @@ These are distinct stored records, not 257 unique lemmas. The following repeated
 ## Required before release
 
 Independent language/level/Arabic and owner-web/owner-app review; resolve conflicting architecture vocabulary limits; complete sound/script mapping and ASR equivalence; recorded audio; individual lesson illustrations and authenticated client checks. Courses remain unpublished and unimported. Only the owner merges.
+
+## Guidebook enrichment (review pending)
+
+The offline assembler now loads guidebook-supplement.json through guidebook_enrichment.py and generates guidebooks-review.json. Each guide has three bilingual rules/common mistakes, six source-backed examples, 8–12 paired key phrases and four tips. See guidebook-completion-check.md and branch-audit.log for checks and remaining gates. Prior full-audit.log used a newer audit fixture; branch-audit.log records the actual branch CLI results. No import/publication/audio generation was performed.
