@@ -1,0 +1,534 @@
+{
+  "status": "ORIGINAL AUTHORING DRAFT — not imported or published; reviews pending",
+  "locale": "ja-JP",
+  "course_id": "japanese-n5",
+  "unit_id": "jpn-n5-u11",
+  "vocabulary": [
+    {
+      "key": "ticket",
+      "target": "きっぷ",
+      "en": "ticket",
+      "ar": "تذكرة",
+      "introduced_in": 1
+    },
+    {
+      "key": "hotel",
+      "target": "ホテル",
+      "en": "hotel",
+      "ar": "فندق",
+      "introduced_in": 1
+    },
+    {
+      "key": "room",
+      "target": "へや",
+      "en": "room",
+      "ar": "غرفة",
+      "introduced_in": 1
+    },
+    {
+      "key": "reservation",
+      "target": "よやく",
+      "en": "reservation",
+      "ar": "حجز",
+      "introduced_in": 1
+    },
+    {
+      "key": "airport",
+      "target": "くうこう",
+      "en": "airport",
+      "ar": "مطار",
+      "introduced_in": 1
+    },
+    {
+      "key": "bag",
+      "target": "かばん",
+      "en": "bag",
+      "ar": "حقيبة",
+      "introduced_in": 1
+    },
+    {
+      "key": "buy_ticket",
+      "target": "きっぷをかいました。",
+      "en": "I bought a ticket.",
+      "ar": "اشتريت تذكرة.",
+      "introduced_in": 1,
+      "tokens": [
+        "きっぷ",
+        "を",
+        "かいました。"
+      ]
+    },
+    {
+      "key": "go_airport",
+      "target": "くうこうへいきました。",
+      "en": "I went to the airport.",
+      "ar": "ذهبت إلى المطار.",
+      "introduced_in": 1,
+      "tokens": [
+        "くうこう",
+        "へ",
+        "いきました。"
+      ]
+    },
+    {
+      "key": "have_reservation",
+      "target": "よやくがあります。",
+      "en": "I have a reservation.",
+      "ar": "لدي حجز.",
+      "introduced_in": 1,
+      "tokens": [
+        "よやく",
+        "が",
+        "あります。"
+      ]
+    },
+    {
+      "key": "want_ticket",
+      "target": "きっぷをください。",
+      "en": "A ticket, please.",
+      "ar": "تذكرة من فضلك.",
+      "introduced_in": 1,
+      "tokens": [
+        "きっぷ",
+        "を",
+        "ください。"
+      ]
+    },
+    {
+      "key": "yesterday",
+      "target": "きのう",
+      "en": "yesterday",
+      "ar": "أمس",
+      "introduced_in": 2
+    },
+    {
+      "key": "travel",
+      "target": "りょこう",
+      "en": "travel / trip",
+      "ar": "سفر أو رحلة",
+      "introduced_in": 2
+    },
+    {
+      "key": "went_hotel",
+      "target": "ホテルへいきました。",
+      "en": "I went to the hotel.",
+      "ar": "ذهبت إلى الفندق.",
+      "introduced_in": 2,
+      "tokens": [
+        "ホテル",
+        "へ",
+        "いきました。"
+      ]
+    },
+    {
+      "key": "stayed",
+      "target": "ホテルにとまりました。",
+      "en": "I stayed at the hotel.",
+      "ar": "أقمت في الفندق.",
+      "introduced_in": 2,
+      "tokens": [
+        "ホテル",
+        "に",
+        "とまりました。"
+      ]
+    },
+    {
+      "key": "reserved",
+      "target": "へやをよやくしました。",
+      "en": "I reserved a room.",
+      "ar": "حجزت غرفة.",
+      "introduced_in": 2,
+      "tokens": [
+        "へや",
+        "を",
+        "よやくしました。"
+      ]
+    },
+    {
+      "key": "quiet_room",
+      "target": "へやはしずかでした。",
+      "en": "The room was quiet.",
+      "ar": "كانت الغرفة هادئة.",
+      "introduced_in": 2,
+      "tokens": [
+        "へや",
+        "は",
+        "しずか",
+        "でした。"
+      ]
+    },
+    {
+      "key": "was_hotel",
+      "target": "ここはホテルでした。",
+      "en": "This place was a hotel.",
+      "ar": "كان هذا المكان فندقًا.",
+      "introduced_in": 2,
+      "tokens": [
+        "ここ",
+        "は",
+        "ホテル",
+        "でした。"
+      ]
+    },
+    {
+      "key": "yesterday_travel",
+      "target": "きのうりょこうしました。",
+      "en": "I travelled yesterday.",
+      "ar": "سافرت أمس.",
+      "introduced_in": 2,
+      "tokens": [
+        "きのう",
+        "りょこう",
+        "しました。"
+      ]
+    },
+    {
+      "key": "no_reservation",
+      "target": "よやくはありません。",
+      "en": "I do not have a reservation.",
+      "ar": "ليس لدي حجز.",
+      "introduced_in": 3,
+      "tokens": [
+        "よやく",
+        "は",
+        "ありません。"
+      ]
+    },
+    {
+      "key": "lost_bag",
+      "target": "かばんをなくしました。",
+      "en": "I lost my bag.",
+      "ar": "أضعت حقيبتي.",
+      "introduced_in": 3,
+      "tokens": [
+        "かばん",
+        "を",
+        "なくしました。"
+      ]
+    },
+    {
+      "key": "room_where",
+      "target": "へやはどこですか。",
+      "en": "Where is the room?",
+      "ar": "أين الغرفة؟",
+      "introduced_in": 3,
+      "tokens": [
+        "へや",
+        "は",
+        "どこ",
+        "ですか。"
+      ]
+    },
+    {
+      "key": "show_ticket",
+      "target": "きっぷをみせてください。",
+      "en": "Please show the ticket.",
+      "ar": "أرني التذكرة من فضلك.",
+      "introduced_in": 3,
+      "tokens": [
+        "きっぷ",
+        "を",
+        "みせて",
+        "ください。"
+      ]
+    },
+    {
+      "key": "did_not_go",
+      "target": "ホテルへいきませんでした。",
+      "en": "I did not go to the hotel.",
+      "ar": "لم أذهب إلى الفندق.",
+      "introduced_in": 3,
+      "tokens": [
+        "ホテル",
+        "へ",
+        "いきませんでした。"
+      ]
+    },
+    {
+      "key": "reservation_name",
+      "target": "よやくのなまえはサラです。",
+      "en": "The name on the reservation is Sara.",
+      "ar": "الاسم في الحجز سارة.",
+      "introduced_in": 3,
+      "tokens": [
+        "よやく",
+        "の",
+        "なまえ",
+        "は",
+        "サラ",
+        "です。"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Tickets and completed journeys",
+      "title_ar": "التذاكر والرحلات المنجزة",
+      "title_target": "きっぷといどう",
+      "grammar_and_function": [
+        "ました",
+        "travel nouns"
+      ],
+      "can_do": "Distinguish a completed action from a current request.",
+      "can_do_ar": "تمييز فعل منجز من طلب حالي.",
+      "explanation": "For these polite verbs, change ます to ました: かいます/かいました and いきます/いきました. The phrase says the action happened, not a future plan. A ticket request uses the already taught をください; destination へ remains unchanged.",
+      "explanation_ar": "في هذه الأفعال المهذبة بدّل ます إلى ました: かいます/かいました وいきます/いきました. حدث الفعل وليس خطة مستقبلية. يستعمل طلب التذكرة をください المدرّسة وتبقى へ للوجهة."
+    },
+    {
+      "title": "A past hotel stay",
+      "title_ar": "إقامة سابقة في فندق",
+      "title_target": "ホテルのはなし",
+      "grammar_and_function": [
+        "ました",
+        "でした",
+        "staying に"
+      ],
+      "can_do": "Describe a fictional completed trip and quiet room.",
+      "can_do_ar": "وصف رحلة خيالية منجزة وغرفة هادئة.",
+      "explanation": "しました is the polite past of します; とまりました means stayed, with the lodging place marked に. でした is the polite past after a noun or the taught na-adjective しずか; it is not the past ending for every adjective. Yesterday explicitly anchors the trip. Do not infer actual hotel prices or booking availability.",
+      "explanation_ar": "しました ماضي します المهذب، وとまりました تعني أقمت ويأخذ مكان الإقامة に. تأتي でした بعد الاسم أو الصفة من نوع نا しずか المدرّسة، وليست نهاية الماضي لكل صفة. يحدد أمس زمن الرحلة. لا افتراض لأسعار الفنادق أو توافر الحجز."
+    },
+    {
+      "title": "A reception problem",
+      "title_ar": "مشكلة في الاستقبال",
+      "title_target": "フロントで",
+      "grammar_and_function": [
+        "ませんでした",
+        "limited みせて request",
+        "なくしました"
+      ],
+      "can_do": "Explain a lost bag or absent reservation.",
+      "can_do_ar": "ذكر حقيبة مفقودة أو عدم وجود حجز.",
+      "explanation": "なくしました reports losing the bag. いきませんでした reports not going, the taught polite past negative. ありません reports the current absence of a reservation; it is not past. みせてください is the limited show request. Sara is a fictional reservation name.",
+      "explanation_ar": "تخبر なくしました عن إضاعة الحقيبة. تخبر いきませんでした عن عدم الذهاب بصيغة الماضي المنفي المهذبة. تخبر ありません عن غياب الحجز حاليًا لا في الماضي. みせてください طلب إظهار محدود. سارة اسم حجز خيالي."
+    },
+    {
+      "title": "Unit 11 checkpoint",
+      "title_ar": "مراجعة الوحدة 11",
+      "title_target": "まとめ 11",
+      "grammar_and_function": [
+        "completed actions",
+        "past descriptions",
+        "reception"
+      ],
+      "can_do": "Retrieve travel language without new entries.",
+      "can_do_ar": "استرجاع لغة السفر دون مفردات جديدة.",
+      "explanation": "Use only the stated fictional itinerary and reception information; past versus present must follow the meaning supplied.",
+      "explanation_ar": "استخدم خط السير ومعلومات الاستقبال الخيالية المحددة فقط؛ يتبع الماضي والحاضر المعنى المعطى."
+    }
+  ],
+  "scenarios": [
+    {
+      "mc": [],
+      "listen": [
+        "buy_ticket",
+        "go_airport"
+      ],
+      "cloze": [
+        [
+          "buy_ticket",
+          2,
+          [
+            "かいました。",
+            "かいます。",
+            "いきました。"
+          ]
+        ],
+        [
+          "have_reservation",
+          2,
+          [
+            "あります。",
+            "ありません。",
+            "いました。"
+          ]
+        ]
+      ],
+      "order": "want_ticket",
+      "match": [
+        "ticket",
+        "hotel",
+        "room",
+        "reservation",
+        "airport",
+        "bag"
+      ],
+      "truth": [
+        "ticket",
+        "ticket",
+        "تذكرة",
+        true
+      ],
+      "speak": "go_airport"
+    },
+    {
+      "mc": [
+        "buy_ticket",
+        "have_reservation"
+      ],
+      "listen": [
+        "stayed",
+        "quiet_room"
+      ],
+      "cloze": [
+        [
+          "was_hotel",
+          3,
+          [
+            "でした。",
+            "です。",
+            "ます。"
+          ]
+        ],
+        [
+          "yesterday_travel",
+          0,
+          [
+            "きのう",
+            "あした",
+            "きょう"
+          ]
+        ]
+      ],
+      "order": "reserved",
+      "match": [
+        "yesterday",
+        "travel",
+        "went_hotel",
+        "stayed",
+        "reserved",
+        "yesterday_travel"
+      ],
+      "truth": [
+        "quiet_room",
+        "The room is quiet now.",
+        "الغرفة هادئة الآن.",
+        false
+      ],
+      "speak": "was_hotel"
+    },
+    {
+      "mc": [
+        "stayed",
+        "was_hotel"
+      ],
+      "listen": [
+        "lost_bag",
+        "did_not_go"
+      ],
+      "cloze": [
+        [
+          "room_where",
+          2,
+          [
+            "どこ",
+            "いくら",
+            "だれ"
+          ]
+        ],
+        [
+          "show_ticket",
+          2,
+          [
+            "みせて",
+            "まって",
+            "すわって"
+          ]
+        ]
+      ],
+      "order": "reservation_name",
+      "match": [
+        "no_reservation",
+        "lost_bag",
+        "room_where",
+        "show_ticket",
+        "did_not_go",
+        "reservation_name"
+      ],
+      "truth": [
+        "lost_bag",
+        "I lost my bag.",
+        "أضعت حقيبتي.",
+        true
+      ],
+      "speak": "show_ticket"
+    },
+    {
+      "mc": [
+        "travel",
+        "quiet_room",
+        "no_reservation"
+      ],
+      "listen": [
+        "reservation_name",
+        "reserved"
+      ],
+      "cloze": [
+        [
+          "went_hotel",
+          2,
+          [
+            "いきました。",
+            "いきます。",
+            "いきませんでした。"
+          ]
+        ],
+        [
+          "quiet_room",
+          3,
+          [
+            "でした。",
+            "です。",
+            "ます。"
+          ]
+        ],
+        [
+          "did_not_go",
+          2,
+          [
+            "いきませんでした。",
+            "いきました。",
+            "いきます。"
+          ]
+        ]
+      ],
+      "order": "lost_bag",
+      "match": [
+        "ticket",
+        "room",
+        "reservation",
+        "airport"
+      ],
+      "truth": [
+        "yesterday",
+        "tomorrow",
+        "غدًا",
+        false
+      ],
+      "speak": "stayed"
+    }
+  ],
+  "pragmatics_en": "Original fictional learning situations. No assumptions about the learner’s identity or possessions. Independent language and Arabic review required.",
+  "pragmatics_ar": "مواقف تعلم خيالية أصلية. لا افتراضات عن هوية المتعلم أو ممتلكاته. تلزم مراجعة مستقلة للغة والعربية.",
+  "sources": [
+    {
+      "url": "https://www.jpf.go.jp/j/urawa/j_rsorcs/textbook/dl/setsumei/setsumei_all.pdf",
+      "use": "JF polite past grammar reference previously consulted; exercises original."
+    },
+    {
+      "url": "https://www.irodori.jpf.go.jp/elementary02/pdf.html",
+      "use": "Official travel topic reference; its A2 material is not evidence of N5 level equivalence."
+    }
+  ],
+  "script_reference": {
+    "status": "Written forms only; full N5 mapping, kanji reading and ASR review pending."
+  },
+  "release_blockers": [
+    "Independent language/Arabic/level/platform review pending.",
+    "No recordings by owner instruction; listening unavailable.",
+    "Proposed 10/8/6 entries require resolution of conflicting architecture vocabulary limits.",
+    "Sound objectives, ASR equivalence, individual images and authenticated web/Flutter not verified.",
+    "Full N5/TOPIK level mapping remains unverified.",
+    "Units 12–12 unfinished."
+  ]
+}
