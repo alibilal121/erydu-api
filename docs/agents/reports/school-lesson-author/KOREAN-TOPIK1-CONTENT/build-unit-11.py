@@ -42,7 +42,7 @@ def build():
             for n,(target,en,ar) in enumerate(retrieval):
                 add('multiple-choice','Choose the expression for: '+en,'اختر العبارة التي تعني: '+ar,target,
                     ['도움이 필요해요.', '기다리세요.'],[],
-                    {"retrieval":True,"vocab_ids":[['kor-t1-v0220', 'kor-t1-v0225'][n]]})
+                    {"retrieval":True,"vocab_ids":[['kor-t1-v0224', 'kor-t1-v0229'][n]]})
             mc = []
         else: mc = scenario['mc']
         for key in mc:
@@ -78,7 +78,7 @@ def build():
     result={'kind':'partial-authored-course-draft','status':author['status'],
         'course':{'id':'korean-topik1','language':'Korean','locale':'ko-KR','is_published':0},
         'units':[unit],'release_blockers':author['release_blockers'],'sources':author['sources'],
-        'previous_unit_dependencies':['kor-t1-v0220', 'kor-t1-v0225'],
+        'previous_unit_dependencies':['kor-t1-v0224', 'kor-t1-v0229'],
         'authoring_note':'Unit 11 only. Earlier unit IDs are preserved in its separate draft. Fixed phrases count as vocabulary entries, not independent lemmas.'}
     (ROOT/'unit-11-content.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     assert [len(l['exercises']) for l in unit['lessons']]==[10,10,10,12]
