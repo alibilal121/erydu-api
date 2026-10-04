@@ -1,17 +1,19 @@
-# Japanese N5 — original beginner content draft
+# Japanese N5 content draft — units 1–9
 
-Eight authored units: 32 lessons, 336 exercises, 185 vocabulary entries including fixed phrases, eight English/Arabic guidebooks. Units 9–12 unfinished; full level coverage is not independently certified.
+Nine units authored: 36 lessons, 378 exercises, 209 vocabulary entries including fixed phrases, nine unit guidebooks. Units 10–12 remain unfinished. This is an unpublished authoring draft; it does not certify the full level.
 
-## Unit 8: shopping and clothes
+## Unit 9
 
-Original garment/colour words, price questions, この/その/あの in explicit pointing scenes, i- versus na-adjectives including きれいなシャツ, and the limited 100/200-yen written price reference. Existing noun request reused; Japanese tiles preserve unspaced target sentences.
+Original hobbies, wishes, plans and invitation situations, with English/Arabic support. Japanese separates suggestions, wishes and purpose for going; Korean separates wishes, intentions, abilities and limited invitation forms. Earlier shopping vocabulary is retrieved by its existing IDs. No course or learner data changed.
 
-Original fictional shop card; no real prices, currency conversion or gender-specific clothing requirements. English/Arabic titles, explanations, prompts, matching meanings and hints. Real unit-7 retrieval uses jpn-n5-v0146/v0147. All 24 new entries have an exercise retrieval opportunity. Earlier files and learner identifiers unchanged. Proposed 10/8/6 vocabulary pacing retains the documented conflict with architecture role caps.
+## Checks actually run
 
-## Validation actually run
+- Unit 9 Python: eight checks passed, including deterministic rebuilding and vocabulary reachability.
+- Unit 9 Jest: four checks passed locally, resolving unit 8 vocabulary and canonical sentence tiles.
+- JavaScript syntax passed.
+- Course audit: eight R5 failures for empty listening audio; zero other failures and zero warnings. Audio remains empty by owner instruction. Four speaking targets also have no recording.
+- Full server suite: not run for unit 9; Remote Desktop Commander returned HTTP 504.
 
-Author-data generation and builder; eight Python checks passed, including deterministic rebuild, vocabulary reachability, prior retrieval and meaning/price safeguards. JS syntax passed. Complete isolated server branch suite with unit-8 fixture/test: 28 suites /201 tests passed. Current unit-8 exercise audit: eight R5 missing-listening-audio FAIL, zero WARN. Empty audio is owner-requested but remains a readiness blocker.
+## Release blockers
 
-Official language references consulted as linked in authoring/content files; original exercises, no copied textbook exercise set or media.
-
-Not verified: independent language accuracy, Arabic/level/client review, full level scope, sound/pronunciation objectives, ASR equivalence, individual lesson images, authenticated web/Flutter and handwriting/furigana. G1 recordings and G2–G5 reviews remain pending. No import, publication, live mutation, generation, billing or merge. Owner merges.
+Independent language, level, Arabic and web/app reviewers are still required. The proposed 10/8/6 vocabulary distribution requires resolution against conflicting architecture limits. Recorded audio, ASR equivalence, individual lesson images, authenticated web and Flutter playback are not verified. Do not import or publish as a reviewed course. Only the owner merges.
