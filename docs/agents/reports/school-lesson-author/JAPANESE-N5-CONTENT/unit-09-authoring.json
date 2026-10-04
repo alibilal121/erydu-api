@@ -1,0 +1,522 @@
+{
+  "status": "ORIGINAL AUTHORING DRAFT — not imported or published; reviews pending",
+  "locale": "ja-JP",
+  "course_id": "japanese-n5",
+  "unit_id": "jpn-n5-u09",
+  "vocabulary": [
+    {
+      "key": "film",
+      "target": "えいが",
+      "en": "film",
+      "ar": "فيلم",
+      "introduced_in": 1
+    },
+    {
+      "key": "music",
+      "target": "おんがく",
+      "en": "music",
+      "ar": "موسيقى",
+      "introduced_in": 1
+    },
+    {
+      "key": "sport",
+      "target": "スポーツ",
+      "en": "sport",
+      "ar": "رياضة",
+      "introduced_in": 1
+    },
+    {
+      "key": "swim",
+      "target": "およぎます",
+      "en": "swim (polite)",
+      "ar": "أسبح بصيغة مهذبة",
+      "introduced_in": 1
+    },
+    {
+      "key": "tennis",
+      "target": "テニス",
+      "en": "tennis",
+      "ar": "تنس",
+      "introduced_in": 1
+    },
+    {
+      "key": "sing",
+      "target": "うたいます",
+      "en": "sing (polite)",
+      "ar": "أغني بصيغة مهذبة",
+      "introduced_in": 1
+    },
+    {
+      "key": "weekend",
+      "target": "しゅうまつ",
+      "en": "weekend",
+      "ar": "عطلة نهاية الأسبوع",
+      "introduced_in": 1
+    },
+    {
+      "key": "together",
+      "target": "いっしょに",
+      "en": "together",
+      "ar": "معًا",
+      "introduced_in": 1
+    },
+    {
+      "key": "invite_film",
+      "target": "いっしょにえいがをみませんか。",
+      "en": "Would you like to watch a film together?",
+      "ar": "هل ترغب في مشاهدة فيلم معًا؟",
+      "introduced_in": 1,
+      "tokens": [
+        "いっしょに",
+        "えいが",
+        "を",
+        "みませんか。"
+      ]
+    },
+    {
+      "key": "lets_park",
+      "target": "こうえんへいきましょう。",
+      "en": "Let’s go to the park.",
+      "ar": "لنذهب إلى الحديقة العامة.",
+      "introduced_in": 1,
+      "tokens": [
+        "こうえん",
+        "へ",
+        "いきましょう。"
+      ]
+    },
+    {
+      "key": "tomorrow",
+      "target": "あした",
+      "en": "tomorrow",
+      "ar": "غدًا",
+      "introduced_in": 2
+    },
+    {
+      "key": "today",
+      "target": "きょう",
+      "en": "today",
+      "ar": "اليوم",
+      "introduced_in": 2
+    },
+    {
+      "key": "free",
+      "target": "ひま",
+      "en": "free / available (time)",
+      "ar": "متفرغ من حيث الوقت",
+      "introduced_in": 2
+    },
+    {
+      "key": "want_film",
+      "target": "えいがをみたいです。",
+      "en": "I want to watch a film.",
+      "ar": "أريد مشاهدة فيلم.",
+      "introduced_in": 2,
+      "tokens": [
+        "えいが",
+        "を",
+        "みたい",
+        "です。"
+      ]
+    },
+    {
+      "key": "want_swim",
+      "target": "およぎたいです。",
+      "en": "I want to swim.",
+      "ar": "أريد السباحة.",
+      "introduced_in": 2,
+      "tokens": [
+        "およぎたい",
+        "です。"
+      ]
+    },
+    {
+      "key": "park_play",
+      "target": "こうえんへあそびにいきます。",
+      "en": "I go to the park to play.",
+      "ar": "أذهب إلى الحديقة العامة للعب.",
+      "introduced_in": 2,
+      "tokens": [
+        "こうえん",
+        "へ",
+        "あそび",
+        "に",
+        "いきます。"
+      ]
+    },
+    {
+      "key": "film_purpose",
+      "target": "えいがをみにいきます。",
+      "en": "I go to watch a film.",
+      "ar": "أذهب لمشاهدة فيلم.",
+      "introduced_in": 2,
+      "tokens": [
+        "えいが",
+        "を",
+        "み",
+        "に",
+        "いきます。"
+      ]
+    },
+    {
+      "key": "eat_purpose",
+      "target": "ごはんをたべにいきます。",
+      "en": "I go to eat a meal.",
+      "ar": "أذهب لتناول وجبة.",
+      "introduced_in": 2,
+      "tokens": [
+        "ごはん",
+        "を",
+        "たべ",
+        "に",
+        "いきます。"
+      ]
+    },
+    {
+      "key": "accept",
+      "target": "いいですね。",
+      "en": "That sounds good.",
+      "ar": "يبدو ذلك جيدًا.",
+      "introduced_in": 3,
+      "tokens": [
+        "いい",
+        "ですね。"
+      ]
+    },
+    {
+      "key": "decline",
+      "target": "すみません。きょうはひまではありません。",
+      "en": "Sorry, I am not free today.",
+      "ar": "عذرًا، لست متفرغًا اليوم.",
+      "introduced_in": 3,
+      "tokens": [
+        "すみません。",
+        "きょう",
+        "は",
+        "ひま",
+        "ではありません。"
+      ]
+    },
+    {
+      "key": "lets_film",
+      "target": "えいがをみましょう。",
+      "en": "Let’s watch a film.",
+      "ar": "لنشاهد فيلمًا.",
+      "introduced_in": 3,
+      "tokens": [
+        "えいが",
+        "を",
+        "みましょう。"
+      ]
+    },
+    {
+      "key": "invite_tennis",
+      "target": "テニスをしませんか。",
+      "en": "Would you like to play tennis?",
+      "ar": "هل ترغب في لعب التنس؟",
+      "introduced_in": 3,
+      "tokens": [
+        "テニス",
+        "を",
+        "しませんか。"
+      ]
+    },
+    {
+      "key": "want_music",
+      "target": "おんがくをききたいです。",
+      "en": "I want to listen to music.",
+      "ar": "أريد الاستماع إلى الموسيقى.",
+      "introduced_in": 3,
+      "tokens": [
+        "おんがく",
+        "を",
+        "ききたい",
+        "です。"
+      ]
+    },
+    {
+      "key": "tomorrow_film",
+      "target": "あしたえいがをみたいです。",
+      "en": "I want to watch a film tomorrow.",
+      "ar": "أريد مشاهدة فيلم غدًا.",
+      "introduced_in": 3,
+      "tokens": [
+        "あした",
+        "えいが",
+        "を",
+        "みたい",
+        "です。"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Hobbies and polite suggestions",
+      "title_ar": "الهوايات والاقتراحات المهذبة",
+      "title_target": "しゅみとさそい",
+      "grammar_and_function": [
+        "ませんか",
+        "ましょう"
+      ],
+      "can_do": "Invite someone to a film and suggest going to a park.",
+      "can_do_ar": "دعوة شخص إلى فيلم واقتراح الذهاب إلى الحديقة.",
+      "explanation": "ませんか asks the listener about joining an activity; ましょう suggests doing it together. The invitation is not a question about inability. Learn みませんか from みます and いきましょう from いきます. Activity labels do not imply the learner likes them.",
+      "explanation_ar": "تسأل ませんか المخاطَب عن المشاركة، وتقترح ましょう فعل النشاط معًا. الدعوة ليست سؤالًا عن العجز. تعلم みませんか من みます وいきましょう من いきます. لا تفترض أسماء الأنشطة أن المتعلم يحبها."
+    },
+    {
+      "title": "Wishes and a purpose for going",
+      "title_ar": "الرغبات وغاية الذهاب",
+      "title_target": "きぼうともくてき",
+      "grammar_and_function": [
+        "stem + たい",
+        "stem + にいきます"
+      ],
+      "can_do": "Distinguish a wish from going somewhere for an activity.",
+      "can_do_ar": "تمييز الرغبة من الذهاب إلى مكان لأداء نشاط.",
+      "explanation": "たい follows the taught verb stem: みたい, およぎたい. This states the speaker’s wish, not a confirmed appointment. Purpose uses the stem plus にいきます: みにいきます and たべにいきます. Destination へ and purpose に have different jobs. General verb conjugation and abilities are not certified by these limited forms.",
+      "explanation_ar": "تأتي たい بعد جذر الفعل المدرّس: みたい وおよぎたい. تعبر عن رغبة المتكلم، لا موعد مؤكد. تستعمل الغاية الجذر مع にいきます: みにいきます وたべにいきます. تختلف وظيفة へ للوجهة عن に للغاية. لا تثبت هذه الصيغ المحدودة إتقان التصريف العام أو التعبير عن القدرات."
+    },
+    {
+      "title": "Accepting or declining an invitation",
+      "title_ar": "قبول الدعوة أو الاعتذار عنها",
+      "title_target": "さそいへのへんじ",
+      "grammar_and_function": [
+        "いいですね",
+        "limited polite decline",
+        "ませんか / ましょう"
+      ],
+      "can_do": "Give a taught acceptance or time-based decline.",
+      "can_do_ar": "تقديم قبول مدرّس أو اعتذار بسبب الوقت.",
+      "explanation": "いいですね acknowledges a positive suggestion. The complete decline uses ひまではありません, a polite negative of the availability predicate; it is a fictional time constraint, not criticism of the inviter. Reuse film/tennis invitations and wish forms with explicit tomorrow context.",
+      "explanation_ar": "تقبل いいですね الاقتراح بإيجابية. يستعمل الاعتذار الكامل ひまではありません، وهي نفي مهذب للتفرغ؛ قيد وقت خيالي لا انتقاد للداعي. أعد استعمال دعوات الفيلم والتنس وصيغ الرغبة مع سياق الغد الواضح."
+    },
+    {
+      "title": "Unit 9 checkpoint",
+      "title_ar": "مراجعة الوحدة 9",
+      "title_target": "まとめ 9",
+      "grammar_and_function": [
+        "invitation",
+        "wish",
+        "purpose"
+      ],
+      "can_do": "Use taught plans without new vocabulary.",
+      "can_do_ar": "استخدام الصيغ المدرّسة دون مفردات جديدة.",
+      "explanation": "Review wishes, purpose and suggestions using the explicit fictional schedule. No claim that the learner has agreed to an invitation.",
+      "explanation_ar": "راجع الرغبات والغاية والاقتراحات وفق الجدول الخيالي الواضح. لا افتراض بموافقة المتعلم على دعوة."
+    }
+  ],
+  "scenarios": [
+    {
+      "mc": [],
+      "listen": [
+        "invite_film",
+        "lets_park"
+      ],
+      "cloze": [
+        [
+          "invite_film",
+          3,
+          [
+            "みませんか。",
+            "みます。",
+            "のみます。"
+          ]
+        ],
+        [
+          "lets_park",
+          2,
+          [
+            "いきましょう。",
+            "いきます。",
+            "たべます。"
+          ]
+        ]
+      ],
+      "order": "invite_film",
+      "match": [
+        "film",
+        "music",
+        "sport",
+        "swim",
+        "tennis",
+        "sing"
+      ],
+      "truth": [
+        "weekend",
+        "weekend",
+        "عطلة نهاية الأسبوع",
+        true
+      ],
+      "speak": "lets_park"
+    },
+    {
+      "mc": [
+        "together",
+        "invite_film"
+      ],
+      "listen": [
+        "want_swim",
+        "park_play"
+      ],
+      "cloze": [
+        [
+          "want_film",
+          2,
+          [
+            "みたい",
+            "のみたい",
+            "およぎたい"
+          ]
+        ],
+        [
+          "film_purpose",
+          3,
+          [
+            "に",
+            "を",
+            "で"
+          ]
+        ]
+      ],
+      "order": "film_purpose",
+      "match": [
+        "tomorrow",
+        "today",
+        "free",
+        "want_film",
+        "park_play",
+        "eat_purpose"
+      ],
+      "truth": [
+        "want_swim",
+        "I want to eat.",
+        "أريد الأكل.",
+        false
+      ],
+      "speak": "want_film"
+    },
+    {
+      "mc": [
+        "want_film",
+        "film_purpose"
+      ],
+      "listen": [
+        "want_music",
+        "lets_film"
+      ],
+      "cloze": [
+        [
+          "tomorrow_film",
+          0,
+          [
+            "あした",
+            "きょう",
+            "しゅうまつ"
+          ]
+        ],
+        [
+          "invite_tennis",
+          2,
+          [
+            "しませんか。",
+            "します。",
+            "のみます。"
+          ]
+        ]
+      ],
+      "order": "invite_tennis",
+      "match": [
+        "accept",
+        "decline",
+        "lets_film",
+        "invite_tennis",
+        "want_music",
+        "tomorrow_film"
+      ],
+      "truth": [
+        "accept",
+        "That sounds good.",
+        "يبدو ذلك جيدًا.",
+        true
+      ],
+      "speak": "decline"
+    },
+    {
+      "mc": [
+        "free",
+        "park_play",
+        "invite_tennis"
+      ],
+      "listen": [
+        "tomorrow_film",
+        "decline"
+      ],
+      "cloze": [
+        [
+          "film_purpose",
+          3,
+          [
+            "に",
+            "を",
+            "で"
+          ]
+        ],
+        [
+          "want_music",
+          2,
+          [
+            "ききたい",
+            "みたい",
+            "およぎたい"
+          ]
+        ],
+        [
+          "lets_film",
+          2,
+          [
+            "みましょう。",
+            "のみましょう。",
+            "いきましょう。"
+          ]
+        ]
+      ],
+      "order": "park_play",
+      "match": [
+        "film",
+        "music",
+        "weekend",
+        "together"
+      ],
+      "truth": [
+        "tomorrow",
+        "today",
+        "اليوم",
+        false
+      ],
+      "speak": "want_swim"
+    }
+  ],
+  "pragmatics_en": "Original fictional learning situations. No assumptions about the learner’s identity or possessions. Independent language and Arabic review required.",
+  "pragmatics_ar": "مواقف تعلم خيالية أصلية. لا افتراضات عن هوية المتعلم أو ممتلكاته. تلزم مراجعة مستقلة للغة والعربية.",
+  "sources": [
+    {
+      "url": "https://marugoto.jpf.go.jp/assets/docs/teacher/resource/elementary1_c/elementary1_competences_teachers_notes.pdf",
+      "use": "JF invitation/purpose scope; original activities."
+    },
+    {
+      "url": "https://www.jpf.go.jp/j/urawa/j_rsorcs/textbook/dl/setsumei/setsumei_all.pdf",
+      "use": "JF beginner wishes and invitation reference; no exercise set copied."
+    }
+  ],
+  "script_reference": {
+    "status": "Written forms only; audio, ASR and ability scope not certified."
+  },
+  "release_blockers": [
+    "Independent language/Arabic/level/platform review pending.",
+    "No recordings by owner instruction; listening unavailable.",
+    "Proposed 10/8/6 entries require resolution of conflicting architecture vocabulary limits.",
+    "Sound objectives, ASR equivalence, individual images and authenticated web/Flutter not verified.",
+    "Full N5/TOPIK level mapping remains unverified.",
+    "Units 10–12 unfinished."
+  ]
+}

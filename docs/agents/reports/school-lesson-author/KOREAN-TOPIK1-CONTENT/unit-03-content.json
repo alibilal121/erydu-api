@@ -1,0 +1,2073 @@
+{
+  "kind": "partial-authored-course-draft",
+  "status": "ORIGINAL AUTHORING DRAFT — not imported or published; reviews pending",
+  "course": {
+    "id": "korean-topik1",
+    "language": "Korean",
+    "locale": "ko-KR",
+    "is_published": 0
+  },
+  "units": [
+    {
+      "id": "kor-t1-u03",
+      "title": "Family and People",
+      "title_ar": "العائلة والأشخاص",
+      "title_target": "가족과 사람들",
+      "order_number": 3,
+      "grammar_and_function": [
+        "의 possession",
+        "있어요 / 없어요",
+        "honorific nouns (계세요, 분)",
+        "counters"
+      ],
+      "sound_or_script": "batchim",
+      "guidebook_id": "kor-t1-u03-gb",
+      "guidebook_status": "NOT WRITTEN",
+      "vocabulary_status": "NOT WRITTEN",
+      "lessons": [
+        {
+          "id": "kor-t1-u03-l01",
+          "title": "Family labels and speaker context",
+          "title_ar": "مسميات العائلة وسياق المتكلم",
+          "title_target": "가족 호칭과 화자",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "family terms",
+            "형/오빠/누나/언니",
+            "제 + noun"
+          ],
+          "sound_or_script": "batchim",
+          "can_do": "Identify family members and choose an older-sibling term for an explicitly male or female fictional speaker.",
+          "can_do_ar": "تمييز أفراد العائلة واختيار مسمى الأخ أو الأخت الأكبر وفق جنس المتكلم الخيالي المحدد.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u02-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "형 and 오빠 both refer to an older brother, but 형 is used by a male speaker and 오빠 by a female speaker. 누나 and 언니 refer to an older sister for male and female speakers respectively. 동생 can refer to a younger sibling of either gender. Every graded sibling question states the fictional speaker context. 제 marks my politely in the photo introduction. These forms have wider social uses, which this unit does not assess.",
+          "explanation_ar": "يشير 형 و오빠 إلى الأخ الأكبر؛ يستخدم المتكلم الذكر 형، وتستخدم المتكلمة الأنثى 오빠. وتشير 누나 و언니 إلى الأخت الكبرى للمتكلم الذكر والأنثى على الترتيب. قد تشير 동생 إلى أخ أو أخت أصغر. يحدد كل سؤال مقيم عن الأشقاء سياق المتكلم الخيالي. تستخدم 제 بمعنى «لي» المهذب في تقديم الصورة. لهذه الكلمات استخدامات اجتماعية أوسع لا تُقيّمها هذه الوحدة.",
+          "description": "형 and 오빠 both refer to an older brother, but 형 is used by a male speaker and 오빠 by a female speaker. 누나 and 언니 refer to an older sister for male and female speakers respectively. 동생 can refer to a younger sibling of either gender. Every graded sibling question states the fictional speaker context. 제 marks my politely in the photo introduction. These forms have wider social uses, which this unit does not assess.",
+          "description_ar": "يشير 형 و오빠 إلى الأخ الأكبر؛ يستخدم المتكلم الذكر 형، وتستخدم المتكلمة الأنثى 오빠. وتشير 누나 و언니 إلى الأخت الكبرى للمتكلم الذكر والأنثى على الترتيب. قد تشير 동생 إلى أخ أو أخت أصغر. يحدد كل سؤال مقيم عن الأشقاء سياق المتكلم الخيالي. تستخدم 제 بمعنى «لي» المهذب في تقديم الصورة. لهذه الكلمات استخدامات اجتماعية أوسع لا تُقيّمها هذه الوحدة.",
+          "new_vocabulary_ids": [
+            "kor-t1-v0042",
+            "kor-t1-v0043",
+            "kor-t1-v0044",
+            "kor-t1-v0045",
+            "kor-t1-v0046",
+            "kor-t1-v0047",
+            "kor-t1-v0048",
+            "kor-t1-v0049",
+            "kor-t1-v0050",
+            "kor-t1-v0051"
+          ],
+          "new_vocabulary_distribution_status": "PROPOSED — plan conflict pending",
+          "exercises": [
+            {
+              "id": "kor-t1-u03-l01-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: South Korea",
+              "correct_answer": "한국",
+              "options": [
+                "한국",
+                "이라크 사람",
+                "이라크",
+                "사라"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: كوريا الجنوبية",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0019"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l01-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Iraq",
+              "correct_answer": "이라크",
+              "options": [
+                "이라크 사람",
+                "한국",
+                "사라",
+                "이라크"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: العراق",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0020"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l01-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "아버지",
+              "options": [
+                "어머니",
+                "아버지",
+                "가족",
+                "형"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0043"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "아버지",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l01-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "어머니",
+              "options": [
+                "가족",
+                "형",
+                "아버지",
+                "어머니"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0044"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "어머니",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l01-ex05",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: 제 ____ 사진이에요. Meaning: This is my family photograph.",
+              "correct_answer": "가족",
+              "options": [
+                "아버지",
+                "어머니",
+                "가족"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: 제 ____ 사진이에요. المعنى: هذه صورتي العائلية.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0051"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u03-l01-ex06",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: ____ 가족 사진이에요. Meaning: This is my family photograph.",
+              "correct_answer": "제",
+              "options": [
+                "동생",
+                "제",
+                "형"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: ____ 가족 사진이에요. المعنى: هذه صورتي العائلية.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0051"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u03-l01-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: This is my family photograph.",
+              "correct_answer": "제 가족 사진이에요.",
+              "options": [
+                "사진이에요.",
+                "가족",
+                "제"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: هذه صورتي العائلية.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0051"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "제",
+                  "가족",
+                  "사진이에요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u03-l01-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "형",
+                "older brother (male speaker)",
+                "오빠",
+                "older brother (female speaker)",
+                "누나",
+                "older sister (male speaker)",
+                "언니",
+                "older sister (female speaker)"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "형",
+                    "أخ أكبر، عندما يكون المتكلم ذكرًا",
+                    "오빠",
+                    "أخ أكبر، عندما تكون المتكلمة أنثى",
+                    "누나",
+                    "أخت كبرى، عندما يكون المتكلم ذكرًا",
+                    "언니",
+                    "أخت كبرى، عندما تكون المتكلمة أنثى"
+                  ]
+                },
+                "vocab_ids": [
+                  "kor-t1-v0045",
+                  "kor-t1-v0046",
+                  "kor-t1-v0047",
+                  "kor-t1-v0048"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u03-l01-ex09",
+              "type": "true-false",
+              "question": "Does 형 mean older brother (female speaker)?",
+              "correct_answer": "false",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «형» «أخ أكبر، عندما تكون المتكلمة أنثى»؟",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0045"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u03-l01-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: This is my family photograph.",
+              "correct_answer": "제 가족 사진이에요.",
+              "options": null,
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: هذه صورتي العائلية.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0051"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "제 가족 사진이에요.",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kor-t1-u03-l02",
+          "title": "Family size and polite existence",
+          "title_ar": "حجم العائلة والوجود المهذب",
+          "title_target": "가족 수와 존재",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "native number + 명",
+            "honorific counter 분",
+            "동생이 있어요",
+            "계세요"
+          ],
+          "sound_or_script": "batchim",
+          "can_do": "Use the taught four-person family count and distinguish a sibling-have statement from respectful presence.",
+          "can_do_ar": "استخدام صيغة العائلة المكونة من أربعة أفراد، والتمييز بين وجود أخ أو أخت وحضور شخص بصيغة احترام.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u03-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "The taught family count uses the native counter form 네, not the standalone 넷, before 명. Keep a space between the number and counter. 분 is a respectful counter for people; it is not the ordinary family-count answer used here. 동생이 있어요 means I have a younger sibling in this family context. 계세요 is respectful presence about a person; do not use it to mean a person possesses an object. 우리 가족 commonly refers to the speaker’s family, so it is translated my family here.",
+          "explanation_ar": "تستخدم صيغة تعداد العائلة المدرّسة 네 قبل 명، لا العدد المستقل 넷. ضع مسافة بين العدد والعداد. تُستخدم 분 لعد الأشخاص باحترام؛ وليست جواب تعداد العائلة العادي المقيم هنا. تعني 동생이 있어요 «لدي أخ أو أخت أصغر» في سياق العائلة. تدل 계세요 على حضور شخص باحترام؛ لا تستخدمها لمجرد امتلاك شخص لشيء. تشير 우리 가족 عادة إلى عائلة المتكلم، ولذلك تُترجم هنا «عائلتي».",
+          "description": "The taught family count uses the native counter form 네, not the standalone 넷, before 명. Keep a space between the number and counter. 분 is a respectful counter for people; it is not the ordinary family-count answer used here. 동생이 있어요 means I have a younger sibling in this family context. 계세요 is respectful presence about a person; do not use it to mean a person possesses an object. 우리 가족 commonly refers to the speaker’s family, so it is translated my family here.",
+          "description_ar": "تستخدم صيغة تعداد العائلة المدرّسة 네 قبل 명، لا العدد المستقل 넷. ضع مسافة بين العدد والعداد. تُستخدم 분 لعد الأشخاص باحترام؛ وليست جواب تعداد العائلة العادي المقيم هنا. تعني 동생이 있어요 «لدي أخ أو أخت أصغر» في سياق العائلة. تدل 계세요 على حضور شخص باحترام؛ لا تستخدمها لمجرد امتلاك شخص لشيء. تشير 우리 가족 عادة إلى عائلة المتكلم، ولذلك تُترجم هنا «عائلتي».",
+          "new_vocabulary_ids": [
+            "kor-t1-v0052",
+            "kor-t1-v0053",
+            "kor-t1-v0054",
+            "kor-t1-v0055",
+            "kor-t1-v0056",
+            "kor-t1-v0057",
+            "kor-t1-v0058",
+            "kor-t1-v0059"
+          ],
+          "new_vocabulary_distribution_status": "PROPOSED — plan conflict pending",
+          "exercises": [
+            {
+              "id": "kor-t1-u03-l02-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: older brother (male speaker)",
+              "correct_answer": "형",
+              "options": [
+                "어머니",
+                "아버지",
+                "형",
+                "가족"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أخ أكبر، عندما يكون المتكلم ذكرًا",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0045"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l02-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: older brother (female speaker)",
+              "correct_answer": "오빠",
+              "options": [
+                "가족",
+                "아버지",
+                "어머니",
+                "오빠"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أخ أكبر، عندما تكون المتكلمة أنثى",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0046"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l02-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "부모님",
+              "options": [
+                "어머니",
+                "가족",
+                "아버지",
+                "부모님"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0052"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "부모님",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l02-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "할머니",
+              "options": [
+                "가족",
+                "어머니",
+                "아버지",
+                "할머니"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0054"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "할머니",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l02-ex05",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: 우리 가족은 ____ 명이에요. Meaning: There are four people in my family.",
+              "correct_answer": "네",
+              "options": [
+                "사",
+                "네",
+                "넷"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: 우리 가족은 ____ 명이에요. المعنى: عائلتي مكوّنة من أربعة أشخاص.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0058"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u03-l02-ex06",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: ____ 있어요. Meaning: I have a younger sibling.",
+              "correct_answer": "동생이",
+              "options": [
+                "동생를",
+                "동생가",
+                "동생이"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: ____ 있어요. المعنى: لدي أخ أو أخت أصغر.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0059"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u03-l02-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: There are four people in my family.",
+              "correct_answer": "우리 가족은 네 명이에요.",
+              "options": [
+                "명이에요.",
+                "네",
+                "가족은",
+                "우리"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: عائلتي مكوّنة من أربعة أشخاص.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0058"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "우리",
+                  "가족은",
+                  "네",
+                  "명이에요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u03-l02-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "부모님",
+                "parents (respectful)",
+                "할아버지",
+                "grandfather",
+                "할머니",
+                "grandmother",
+                "계세요",
+                "is present (honorific polite, about a respected person)"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "부모님",
+                    "الوالدان بصيغة احترام",
+                    "할아버지",
+                    "جد",
+                    "할머니",
+                    "جدة",
+                    "계세요",
+                    "موجود بصيغة احترام مهذبة عن شخص محترم"
+                  ]
+                },
+                "vocab_ids": [
+                  "kor-t1-v0052",
+                  "kor-t1-v0053",
+                  "kor-t1-v0054",
+                  "kor-t1-v0055"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u03-l02-ex09",
+              "type": "true-false",
+              "question": "Does 분 mean person counter (honorific)?",
+              "correct_answer": "true",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «분» «عداد الأشخاص بصيغة احترام»؟",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0057"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u03-l02-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: I have a younger sibling.",
+              "correct_answer": "동생이 있어요.",
+              "options": null,
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: لدي أخ أو أخت أصغر.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0059"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "동생이 있어요.",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kor-t1-u03-l03",
+          "title": "Introduce a fictional family",
+          "title_ar": "تقديم عائلة خيالية",
+          "title_target": "가상의 가족 소개",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "이/가 있어요/없어요",
+            "respected person + 계세요",
+            "N의 N"
+          ],
+          "sound_or_script": "batchim",
+          "can_do": "State absence of a younger sibling, respectfully identify a parent’s presence and link Sara to her family with 의.",
+          "can_do_ar": "ذكر عدم وجود أخ أو أخت أصغر، وحضور أحد الوالدين باحترام، وربط سارا بعائلتها باستخدام 의.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u03-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "없어요 gives the negative have/exist statement in the taught family context. Use 이 after the consonant-ending 동생 and 형; use 가 after the vowel-ending 언니 and 아버지. 의 attaches to Sara’s name in 사라의 가족. In the presence task, 아버지가 계세요 is a respectful statement that the father is here; it is not an ownership statement. Practice with the fictional card rather than disclosing real family circumstances.",
+          "explanation_ar": "تعبّر 없어요 عن عدم الوجود في سياق العائلة المدرّس. استخدم 이 بعد 동생 و형 المنتهيين بساكن، و가 بعد 언니 و아버지 المنتهيين بمتحرك. تتصل 의 باسم سارا في 사라의 가족. في مهمة الحضور، تفيد 아버지가 계세요 وجود الأب هنا باحترام، لا امتلاك شيء. تدرب وفق البطاقة الخيالية بدل الإفصاح عن ظروف عائلتك الحقيقية.",
+          "description": "없어요 gives the negative have/exist statement in the taught family context. Use 이 after the consonant-ending 동생 and 형; use 가 after the vowel-ending 언니 and 아버지. 의 attaches to Sara’s name in 사라의 가족. In the presence task, 아버지가 계세요 is a respectful statement that the father is here; it is not an ownership statement. Practice with the fictional card rather than disclosing real family circumstances.",
+          "description_ar": "تعبّر 없어요 عن عدم الوجود في سياق العائلة المدرّس. استخدم 이 بعد 동생 و형 المنتهيين بساكن، و가 بعد 언니 و아버지 المنتهيين بمتحرك. تتصل 의 باسم سارا في 사라의 가족. في مهمة الحضور، تفيد 아버지가 계세요 وجود الأب هنا باحترام، لا امتلاك شيء. تدرب وفق البطاقة الخيالية بدل الإفصاح عن ظروف عائلتك الحقيقية.",
+          "new_vocabulary_ids": [
+            "kor-t1-v0060",
+            "kor-t1-v0061",
+            "kor-t1-v0062",
+            "kor-t1-v0063",
+            "kor-t1-v0064",
+            "kor-t1-v0065"
+          ],
+          "new_vocabulary_distribution_status": "PROPOSED — plan conflict pending",
+          "exercises": [
+            {
+              "id": "kor-t1-u03-l03-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: There are four people in my family.",
+              "correct_answer": "우리 가족은 네 명이에요.",
+              "options": [
+                "어머니",
+                "가족",
+                "우리 가족은 네 명이에요.",
+                "아버지"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: عائلتي مكوّنة من أربعة أشخاص.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0058"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l03-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I have a younger sibling.",
+              "correct_answer": "동생이 있어요.",
+              "options": [
+                "동생이 있어요.",
+                "가족",
+                "아버지",
+                "어머니"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: لدي أخ أو أخت أصغر.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0059"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l03-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "아버지가 계세요.",
+              "options": [
+                "아버지가 계세요.",
+                "아버지",
+                "어머니",
+                "가족"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0061"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "아버지가 계세요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l03-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "할머니가 계세요.",
+              "options": [
+                "가족",
+                "어머니",
+                "아버지",
+                "할머니가 계세요."
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0062"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "할머니가 계세요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l03-ex05",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: 동생이 ____ Meaning: I do not have a younger sibling.",
+              "correct_answer": "없어요.",
+              "options": [
+                "없어요.",
+                "계세요.",
+                "있어요."
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: 동생이 ____ المعنى: ليس لدي أخ أو أخت أصغر.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0060"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u03-l03-ex06",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: ____ 가족이에요. Meaning: This is Sara’s family.",
+              "correct_answer": "사라의",
+              "options": [
+                "사라가",
+                "사라를",
+                "사라의"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: ____ 가족이에요. المعنى: هذه عائلة سارا.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0063"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u03-l03-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: This is Sara’s family.",
+              "correct_answer": "사라의 가족이에요.",
+              "options": [
+                "가족이에요.",
+                "사라의"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: هذه عائلة سارا.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0063"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "사라의",
+                  "가족이에요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u03-l03-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "동생이 없어요.",
+                "I do not have a younger sibling.",
+                "아버지가 계세요.",
+                "My father is here (respectful).",
+                "할머니가 계세요.",
+                "My grandmother is here (respectful).",
+                "언니가 있어요.",
+                "I have an older sister (female speaker)."
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "동생이 없어요.",
+                    "ليس لدي أخ أو أخت أصغر.",
+                    "아버지가 계세요.",
+                    "أبي موجود هنا بصيغة احترام.",
+                    "할머니가 계세요.",
+                    "جدتي موجودة هنا بصيغة احترام.",
+                    "언니가 있어요.",
+                    "لدي أخت كبرى، والمتكلمة أنثى."
+                  ]
+                },
+                "vocab_ids": [
+                  "kor-t1-v0060",
+                  "kor-t1-v0061",
+                  "kor-t1-v0062",
+                  "kor-t1-v0065"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u03-l03-ex09",
+              "type": "true-false",
+              "question": "Does 형이 있어요. mean I have an older brother (female speaker).?",
+              "correct_answer": "false",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «형이 있어요.» «لدي أخ أكبر، والمتكلمة أنثى.»؟",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0064"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u03-l03-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: My father is here (respectful).",
+              "correct_answer": "아버지가 계세요.",
+              "options": null,
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: أبي موجود هنا بصيغة احترام.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0061"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "아버지가 계세요.",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kor-t1-u03-l04",
+          "title": "Unit 3 checkpoint",
+          "title_ar": "مراجعة الوحدة 3",
+          "title_target": "단원 복습 3",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "kinship context",
+            "counters",
+            "의",
+            "있어요/없어요/계세요"
+          ],
+          "sound_or_script": "batchim",
+          "can_do": "Distinguish speaker-dependent kinship labels, family counts, presence and absence without new words.",
+          "can_do_ar": "التمييز بين مسميات القرابة بحسب المتكلم وتعداد العائلة والحضور والغياب دون مفردات جديدة.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u03-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "Mix fictional family descriptions, sibling labels and polite presence statements. Review the two countries from unit 2. This checkpoint adds no new vocabulary; every question that distinguishes older-sibling forms identifies the fictional speaker.",
+          "explanation_ar": "راجع أوصاف العائلة الخيالية ومسميات الأشقاء والحضور المهذب. استرجع البلدين من الوحدة 2. لا تضيف المراجعة مفردات جديدة؛ ويحدد كل سؤال يميز صيغ الأشقاء الأكبر هوية المتكلم الخيالي.",
+          "description": "Mix fictional family descriptions, sibling labels and polite presence statements. Review the two countries from unit 2. This checkpoint adds no new vocabulary; every question that distinguishes older-sibling forms identifies the fictional speaker.",
+          "description_ar": "راجع أوصاف العائلة الخيالية ومسميات الأشقاء والحضور المهذب. استرجع البلدين من الوحدة 2. لا تضيف المراجعة مفردات جديدة؛ ويحدد كل سؤال يميز صيغ الأشقاء الأكبر هوية المتكلم الخيالي.",
+          "new_vocabulary_ids": [],
+          "new_vocabulary_distribution_status": "PROPOSED — plan conflict pending",
+          "exercises": [
+            {
+              "id": "kor-t1-u03-l04-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: older brother (male speaker)",
+              "correct_answer": "형",
+              "options": [
+                "어머니",
+                "아버지",
+                "형",
+                "가족"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أخ أكبر، عندما يكون المتكلم ذكرًا",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0045"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l04-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: older sister (female speaker)",
+              "correct_answer": "언니",
+              "options": [
+                "언니",
+                "어머니",
+                "아버지",
+                "가족"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أخت كبرى، عندما تكون المتكلمة أنثى",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0048"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l04-ex03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I do not have a younger sibling.",
+              "correct_answer": "동생이 없어요.",
+              "options": [
+                "동생이 없어요.",
+                "가족",
+                "아버지",
+                "어머니"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: ليس لدي أخ أو أخت أصغر.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0060"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l04-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "우리 가족은 네 명이에요.",
+              "options": [
+                "아버지",
+                "우리 가족은 네 명이에요.",
+                "어머니",
+                "가족"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0058"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "우리 가족은 네 명이에요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l04-ex05",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "할머니가 계세요.",
+              "options": [
+                "할머니가 계세요.",
+                "아버지",
+                "어머니",
+                "가족"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0062"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "할머니가 계세요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l04-ex06",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: 동생이 ____ Meaning: I do not have a younger sibling.",
+              "correct_answer": "없어요.",
+              "options": [
+                "있어요.",
+                "없어요.",
+                "계세요."
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: 동생이 ____ المعنى: ليس لدي أخ أو أخت أصغر.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0060"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l04-ex07",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: 우리 가족은 ____ 명이에요. Meaning: There are four people in my family.",
+              "correct_answer": "네",
+              "options": [
+                "네",
+                "사",
+                "넷"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: 우리 가족은 ____ 명이에요. المعنى: عائلتي مكوّنة من أربعة أشخاص.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0058"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l04-ex08",
+              "type": "fill-blank",
+              "question": "Complete the fictional family card: ____ 있어요. Meaning: I have an older sister (female speaker).",
+              "correct_answer": "언니가",
+              "options": [
+                "언니가",
+                "오빠가",
+                "형이"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق بطاقة العائلة: ____ 있어요. المعنى: لدي أخت كبرى، والمتكلمة أنثى.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0065"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l04-ex09",
+              "type": "word-order",
+              "question": "Build the taught statement: My grandmother is here (respectful).",
+              "correct_answer": "할머니가 계세요.",
+              "options": [
+                "계세요.",
+                "할머니가"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: جدتي موجودة هنا بصيغة احترام.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0062"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "word_order_tokens": [
+                  "할머니가",
+                  "계세요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u03-l04-ex10",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "형",
+                "older brother (male speaker)",
+                "오빠",
+                "older brother (female speaker)",
+                "누나",
+                "older sister (male speaker)",
+                "언니",
+                "older sister (female speaker)"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "형",
+                    "أخ أكبر، عندما يكون المتكلم ذكرًا",
+                    "오빠",
+                    "أخ أكبر، عندما تكون المتكلمة أنثى",
+                    "누나",
+                    "أخت كبرى، عندما يكون المتكلم ذكرًا",
+                    "언니",
+                    "أخت كبرى، عندما تكون المتكلمة أنثى"
+                  ]
+                },
+                "vocab_ids": [
+                  "kor-t1-v0045",
+                  "kor-t1-v0046",
+                  "kor-t1-v0047",
+                  "kor-t1-v0048"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l04-ex11",
+              "type": "true-false",
+              "question": "Does 언니가 있어요. mean I have an older sister (female speaker).?",
+              "correct_answer": "true",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «언니가 있어요.» «لدي أخت كبرى، والمتكلمة أنثى.»؟",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0065"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u03-l04-ex12",
+              "type": "speaking",
+              "question": "Say the taught expression for: I have an older sister (female speaker).",
+              "correct_answer": "언니가 있어요.",
+              "options": null,
+              "hint": "Recall the taught expression and the fictional profile.",
+              "audio_url": null,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: لدي أخت كبرى، والمتكلمة أنثى.",
+                  "hint": "راجع العبارة المدرّسة وبطاقة العائلة الخيالية."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0065"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "언니가 있어요.",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "key": "family",
+          "target": "가족",
+          "en": "family",
+          "ar": "عائلة",
+          "introduced_in": 1,
+          "id": "kor-t1-v0042",
+          "word": "가족",
+          "translation": "family",
+          "translation_ar": "عائلة",
+          "audio_url": null,
+          "example_sentence": "가족",
+          "example_translation": "family",
+          "example_translation_ar": "عائلة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "father",
+          "target": "아버지",
+          "en": "father",
+          "ar": "أب",
+          "introduced_in": 1,
+          "id": "kor-t1-v0043",
+          "word": "아버지",
+          "translation": "father",
+          "translation_ar": "أب",
+          "audio_url": null,
+          "example_sentence": "아버지",
+          "example_translation": "father",
+          "example_translation_ar": "أب",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "mother",
+          "target": "어머니",
+          "en": "mother",
+          "ar": "أم",
+          "introduced_in": 1,
+          "id": "kor-t1-v0044",
+          "word": "어머니",
+          "translation": "mother",
+          "translation_ar": "أم",
+          "audio_url": null,
+          "example_sentence": "어머니",
+          "example_translation": "mother",
+          "example_translation_ar": "أم",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "hyeong",
+          "target": "형",
+          "en": "older brother (male speaker)",
+          "ar": "أخ أكبر، عندما يكون المتكلم ذكرًا",
+          "introduced_in": 1,
+          "id": "kor-t1-v0045",
+          "word": "형",
+          "translation": "older brother (male speaker)",
+          "translation_ar": "أخ أكبر، عندما يكون المتكلم ذكرًا",
+          "audio_url": null,
+          "example_sentence": "형",
+          "example_translation": "older brother (male speaker)",
+          "example_translation_ar": "أخ أكبر، عندما يكون المتكلم ذكرًا",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "oppa",
+          "target": "오빠",
+          "en": "older brother (female speaker)",
+          "ar": "أخ أكبر، عندما تكون المتكلمة أنثى",
+          "introduced_in": 1,
+          "id": "kor-t1-v0046",
+          "word": "오빠",
+          "translation": "older brother (female speaker)",
+          "translation_ar": "أخ أكبر، عندما تكون المتكلمة أنثى",
+          "audio_url": null,
+          "example_sentence": "오빠",
+          "example_translation": "older brother (female speaker)",
+          "example_translation_ar": "أخ أكبر، عندما تكون المتكلمة أنثى",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "nuna",
+          "target": "누나",
+          "en": "older sister (male speaker)",
+          "ar": "أخت كبرى، عندما يكون المتكلم ذكرًا",
+          "introduced_in": 1,
+          "id": "kor-t1-v0047",
+          "word": "누나",
+          "translation": "older sister (male speaker)",
+          "translation_ar": "أخت كبرى، عندما يكون المتكلم ذكرًا",
+          "audio_url": null,
+          "example_sentence": "누나",
+          "example_translation": "older sister (male speaker)",
+          "example_translation_ar": "أخت كبرى، عندما يكون المتكلم ذكرًا",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "eonni",
+          "target": "언니",
+          "en": "older sister (female speaker)",
+          "ar": "أخت كبرى، عندما تكون المتكلمة أنثى",
+          "introduced_in": 1,
+          "id": "kor-t1-v0048",
+          "word": "언니",
+          "translation": "older sister (female speaker)",
+          "translation_ar": "أخت كبرى، عندما تكون المتكلمة أنثى",
+          "audio_url": null,
+          "example_sentence": "언니",
+          "example_translation": "older sister (female speaker)",
+          "example_translation_ar": "أخت كبرى، عندما تكون المتكلمة أنثى",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "younger_sibling",
+          "target": "동생",
+          "en": "younger sibling",
+          "ar": "أخ أو أخت أصغر",
+          "introduced_in": 1,
+          "id": "kor-t1-v0049",
+          "word": "동생",
+          "translation": "younger sibling",
+          "translation_ar": "أخ أو أخت أصغر",
+          "audio_url": null,
+          "example_sentence": "동생",
+          "example_translation": "younger sibling",
+          "example_translation_ar": "أخ أو أخت أصغر",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "family_photo",
+          "target": "가족 사진",
+          "en": "family photograph",
+          "ar": "صورة عائلية",
+          "introduced_in": 1,
+          "id": "kor-t1-v0050",
+          "word": "가족 사진",
+          "translation": "family photograph",
+          "translation_ar": "صورة عائلية",
+          "audio_url": null,
+          "example_sentence": "가족 사진",
+          "example_translation": "family photograph",
+          "example_translation_ar": "صورة عائلية",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "my_photo",
+          "target": "제 가족 사진이에요.",
+          "en": "This is my family photograph.",
+          "ar": "هذه صورتي العائلية.",
+          "introduced_in": 1,
+          "tokens": [
+            "제",
+            "가족",
+            "사진이에요."
+          ],
+          "id": "kor-t1-v0051",
+          "word": "제 가족 사진이에요.",
+          "translation": "This is my family photograph.",
+          "translation_ar": "هذه صورتي العائلية.",
+          "audio_url": null,
+          "example_sentence": "제 가족 사진이에요.",
+          "example_translation": "This is my family photograph.",
+          "example_translation_ar": "هذه صورتي العائلية.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "parents",
+          "target": "부모님",
+          "en": "parents (respectful)",
+          "ar": "الوالدان بصيغة احترام",
+          "introduced_in": 2,
+          "id": "kor-t1-v0052",
+          "word": "부모님",
+          "translation": "parents (respectful)",
+          "translation_ar": "الوالدان بصيغة احترام",
+          "audio_url": null,
+          "example_sentence": "부모님",
+          "example_translation": "parents (respectful)",
+          "example_translation_ar": "الوالدان بصيغة احترام",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "grandfather",
+          "target": "할아버지",
+          "en": "grandfather",
+          "ar": "جد",
+          "introduced_in": 2,
+          "id": "kor-t1-v0053",
+          "word": "할아버지",
+          "translation": "grandfather",
+          "translation_ar": "جد",
+          "audio_url": null,
+          "example_sentence": "할아버지",
+          "example_translation": "grandfather",
+          "example_translation_ar": "جد",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "grandmother",
+          "target": "할머니",
+          "en": "grandmother",
+          "ar": "جدة",
+          "introduced_in": 2,
+          "id": "kor-t1-v0054",
+          "word": "할머니",
+          "translation": "grandmother",
+          "translation_ar": "جدة",
+          "audio_url": null,
+          "example_sentence": "할머니",
+          "example_translation": "grandmother",
+          "example_translation_ar": "جدة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "honorific_exist",
+          "target": "계세요",
+          "en": "is present (honorific polite, about a respected person)",
+          "ar": "موجود بصيغة احترام مهذبة عن شخص محترم",
+          "introduced_in": 2,
+          "id": "kor-t1-v0055",
+          "word": "계세요",
+          "translation": "is present (honorific polite, about a respected person)",
+          "translation_ar": "موجود بصيغة احترام مهذبة عن شخص محترم",
+          "audio_url": null,
+          "example_sentence": "계세요",
+          "example_translation": "is present (honorific polite, about a respected person)",
+          "example_translation_ar": "موجود بصيغة احترام مهذبة عن شخص محترم",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "counter_myeong",
+          "target": "명",
+          "en": "person counter (ordinary)",
+          "ar": "عداد الأشخاص العادي",
+          "introduced_in": 2,
+          "id": "kor-t1-v0056",
+          "word": "명",
+          "translation": "person counter (ordinary)",
+          "translation_ar": "عداد الأشخاص العادي",
+          "audio_url": null,
+          "example_sentence": "명",
+          "example_translation": "person counter (ordinary)",
+          "example_translation_ar": "عداد الأشخاص العادي",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "counter_bun",
+          "target": "분",
+          "en": "person counter (honorific)",
+          "ar": "عداد الأشخاص بصيغة احترام",
+          "introduced_in": 2,
+          "id": "kor-t1-v0057",
+          "word": "분",
+          "translation": "person counter (honorific)",
+          "translation_ar": "عداد الأشخاص بصيغة احترام",
+          "audio_url": null,
+          "example_sentence": "분",
+          "example_translation": "person counter (honorific)",
+          "example_translation_ar": "عداد الأشخاص بصيغة احترام",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "family_four",
+          "target": "우리 가족은 네 명이에요.",
+          "en": "There are four people in my family.",
+          "ar": "عائلتي مكوّنة من أربعة أشخاص.",
+          "introduced_in": 2,
+          "tokens": [
+            "우리",
+            "가족은",
+            "네",
+            "명이에요."
+          ],
+          "id": "kor-t1-v0058",
+          "word": "우리 가족은 네 명이에요.",
+          "translation": "There are four people in my family.",
+          "translation_ar": "عائلتي مكوّنة من أربعة أشخاص.",
+          "audio_url": null,
+          "example_sentence": "우리 가족은 네 명이에요.",
+          "example_translation": "There are four people in my family.",
+          "example_translation_ar": "عائلتي مكوّنة من أربعة أشخاص.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "have_sibling",
+          "target": "동생이 있어요.",
+          "en": "I have a younger sibling.",
+          "ar": "لدي أخ أو أخت أصغر.",
+          "introduced_in": 2,
+          "tokens": [
+            "동생이",
+            "있어요."
+          ],
+          "id": "kor-t1-v0059",
+          "word": "동생이 있어요.",
+          "translation": "I have a younger sibling.",
+          "translation_ar": "لدي أخ أو أخت أصغر.",
+          "audio_url": null,
+          "example_sentence": "동생이 있어요.",
+          "example_translation": "I have a younger sibling.",
+          "example_translation_ar": "لدي أخ أو أخت أصغر.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "no_sibling",
+          "target": "동생이 없어요.",
+          "en": "I do not have a younger sibling.",
+          "ar": "ليس لدي أخ أو أخت أصغر.",
+          "introduced_in": 3,
+          "tokens": [
+            "동생이",
+            "없어요."
+          ],
+          "id": "kor-t1-v0060",
+          "word": "동생이 없어요.",
+          "translation": "I do not have a younger sibling.",
+          "translation_ar": "ليس لدي أخ أو أخت أصغر.",
+          "audio_url": null,
+          "example_sentence": "동생이 없어요.",
+          "example_translation": "I do not have a younger sibling.",
+          "example_translation_ar": "ليس لدي أخ أو أخت أصغر.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "father_here",
+          "target": "아버지가 계세요.",
+          "en": "My father is here (respectful).",
+          "ar": "أبي موجود هنا بصيغة احترام.",
+          "introduced_in": 3,
+          "tokens": [
+            "아버지가",
+            "계세요."
+          ],
+          "id": "kor-t1-v0061",
+          "word": "아버지가 계세요.",
+          "translation": "My father is here (respectful).",
+          "translation_ar": "أبي موجود هنا بصيغة احترام.",
+          "audio_url": null,
+          "example_sentence": "아버지가 계세요.",
+          "example_translation": "My father is here (respectful).",
+          "example_translation_ar": "أبي موجود هنا بصيغة احترام.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "grandmother_here",
+          "target": "할머니가 계세요.",
+          "en": "My grandmother is here (respectful).",
+          "ar": "جدتي موجودة هنا بصيغة احترام.",
+          "introduced_in": 3,
+          "tokens": [
+            "할머니가",
+            "계세요."
+          ],
+          "id": "kor-t1-v0062",
+          "word": "할머니가 계세요.",
+          "translation": "My grandmother is here (respectful).",
+          "translation_ar": "جدتي موجودة هنا بصيغة احترام.",
+          "audio_url": null,
+          "example_sentence": "할머니가 계세요.",
+          "example_translation": "My grandmother is here (respectful).",
+          "example_translation_ar": "جدتي موجودة هنا بصيغة احترام.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "saras_family",
+          "target": "사라의 가족이에요.",
+          "en": "This is Sara’s family.",
+          "ar": "هذه عائلة سارا.",
+          "introduced_in": 3,
+          "tokens": [
+            "사라의",
+            "가족이에요."
+          ],
+          "id": "kor-t1-v0063",
+          "word": "사라의 가족이에요.",
+          "translation": "This is Sara’s family.",
+          "translation_ar": "هذه عائلة سارا.",
+          "audio_url": null,
+          "example_sentence": "사라의 가족이에요.",
+          "example_translation": "This is Sara’s family.",
+          "example_translation_ar": "هذه عائلة سارا.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "have_hyeong",
+          "target": "형이 있어요.",
+          "en": "I have an older brother (male speaker).",
+          "ar": "لدي أخ أكبر، والمتكلم ذكر.",
+          "introduced_in": 3,
+          "tokens": [
+            "형이",
+            "있어요."
+          ],
+          "id": "kor-t1-v0064",
+          "word": "형이 있어요.",
+          "translation": "I have an older brother (male speaker).",
+          "translation_ar": "لدي أخ أكبر، والمتكلم ذكر.",
+          "audio_url": null,
+          "example_sentence": "형이 있어요.",
+          "example_translation": "I have an older brother (male speaker).",
+          "example_translation_ar": "لدي أخ أكبر، والمتكلم ذكر.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "have_eonni",
+          "target": "언니가 있어요.",
+          "en": "I have an older sister (female speaker).",
+          "ar": "لدي أخت كبرى، والمتكلمة أنثى.",
+          "introduced_in": 3,
+          "tokens": [
+            "언니가",
+            "있어요."
+          ],
+          "id": "kor-t1-v0065",
+          "word": "언니가 있어요.",
+          "translation": "I have an older sister (female speaker).",
+          "translation_ar": "لدي أخت كبرى، والمتكلمة أنثى.",
+          "audio_url": null,
+          "example_sentence": "언니가 있어요.",
+          "example_translation": "I have an older sister (female speaker).",
+          "example_translation_ar": "لدي أخت كبرى، والمتكلمة أنثى.",
+          "review": "NOT REVIEWED"
+        }
+      ],
+      "guidebook": {
+        "id": "kor-t1-u03-gb",
+        "review": "NOT REVIEWED",
+        "grammar_notes": [
+          {
+            "title": "Family labels and speaker context",
+            "title_ar": "مسميات العائلة وسياق المتكلم",
+            "rule": "형 and 오빠 both refer to an older brother, but 형 is used by a male speaker and 오빠 by a female speaker. 누나 and 언니 refer to an older sister for male and female speakers respectively. 동생 can refer to a younger sibling of either gender. Every graded sibling question states the fictional speaker context. 제 marks my politely in the photo introduction. These forms have wider social uses, which this unit does not assess.",
+            "rule_ar": "يشير 형 و오빠 إلى الأخ الأكبر؛ يستخدم المتكلم الذكر 형، وتستخدم المتكلمة الأنثى 오빠. وتشير 누나 و언니 إلى الأخت الكبرى للمتكلم الذكر والأنثى على الترتيب. قد تشير 동생 إلى أخ أو أخت أصغر. يحدد كل سؤال مقيم عن الأشقاء سياق المتكلم الخيالي. تستخدم 제 بمعنى «لي» المهذب في تقديم الصورة. لهذه الكلمات استخدامات اجتماعية أوسع لا تُقيّمها هذه الوحدة."
+          },
+          {
+            "title": "Family size and polite existence",
+            "title_ar": "حجم العائلة والوجود المهذب",
+            "rule": "The taught family count uses the native counter form 네, not the standalone 넷, before 명. Keep a space between the number and counter. 분 is a respectful counter for people; it is not the ordinary family-count answer used here. 동생이 있어요 means I have a younger sibling in this family context. 계세요 is respectful presence about a person; do not use it to mean a person possesses an object. 우리 가족 commonly refers to the speaker’s family, so it is translated my family here.",
+            "rule_ar": "تستخدم صيغة تعداد العائلة المدرّسة 네 قبل 명، لا العدد المستقل 넷. ضع مسافة بين العدد والعداد. تُستخدم 분 لعد الأشخاص باحترام؛ وليست جواب تعداد العائلة العادي المقيم هنا. تعني 동생이 있어요 «لدي أخ أو أخت أصغر» في سياق العائلة. تدل 계세요 على حضور شخص باحترام؛ لا تستخدمها لمجرد امتلاك شخص لشيء. تشير 우리 가족 عادة إلى عائلة المتكلم، ولذلك تُترجم هنا «عائلتي»."
+          },
+          {
+            "title": "Introduce a fictional family",
+            "title_ar": "تقديم عائلة خيالية",
+            "rule": "없어요 gives the negative have/exist statement in the taught family context. Use 이 after the consonant-ending 동생 and 형; use 가 after the vowel-ending 언니 and 아버지. 의 attaches to Sara’s name in 사라의 가족. In the presence task, 아버지가 계세요 is a respectful statement that the father is here; it is not an ownership statement. Practice with the fictional card rather than disclosing real family circumstances.",
+            "rule_ar": "تعبّر 없어요 عن عدم الوجود في سياق العائلة المدرّس. استخدم 이 بعد 동생 و형 المنتهيين بساكن، و가 بعد 언니 و아버지 المنتهيين بمتحرك. تتصل 의 باسم سارا في 사라의 가족. في مهمة الحضور، تفيد 아버지가 계세요 وجود الأب هنا باحترام، لا امتلاك شيء. تدرب وفق البطاقة الخيالية بدل الإفصاح عن ظروف عائلتك الحقيقية."
+          }
+        ],
+        "key_phrases": [
+          {
+            "phrase": "제 가족 사진이에요.",
+            "translation": "This is my family photograph.",
+            "audio_url": null
+          },
+          {
+            "phrase": "우리 가족은 네 명이에요.",
+            "translation": "There are four people in my family.",
+            "audio_url": null
+          },
+          {
+            "phrase": "동생이 있어요.",
+            "translation": "I have a younger sibling.",
+            "audio_url": null
+          },
+          {
+            "phrase": "동생이 없어요.",
+            "translation": "I do not have a younger sibling.",
+            "audio_url": null
+          },
+          {
+            "phrase": "아버지가 계세요.",
+            "translation": "My father is here (respectful).",
+            "audio_url": null
+          },
+          {
+            "phrase": "할머니가 계세요.",
+            "translation": "My grandmother is here (respectful).",
+            "audio_url": null
+          },
+          {
+            "phrase": "사라의 가족이에요.",
+            "translation": "This is Sara’s family.",
+            "audio_url": null
+          },
+          {
+            "phrase": "형이 있어요.",
+            "translation": "I have an older brother (male speaker).",
+            "audio_url": null
+          },
+          {
+            "phrase": "언니가 있어요.",
+            "translation": "I have an older sister (female speaker).",
+            "audio_url": null
+          }
+        ],
+        "key_phrases_ar": [
+          {
+            "phrase": "제 가족 사진이에요.",
+            "translation": "هذه صورتي العائلية.",
+            "audio_url": null
+          },
+          {
+            "phrase": "우리 가족은 네 명이에요.",
+            "translation": "عائلتي مكوّنة من أربعة أشخاص.",
+            "audio_url": null
+          },
+          {
+            "phrase": "동생이 있어요.",
+            "translation": "لدي أخ أو أخت أصغر.",
+            "audio_url": null
+          },
+          {
+            "phrase": "동생이 없어요.",
+            "translation": "ليس لدي أخ أو أخت أصغر.",
+            "audio_url": null
+          },
+          {
+            "phrase": "아버지가 계세요.",
+            "translation": "أبي موجود هنا بصيغة احترام.",
+            "audio_url": null
+          },
+          {
+            "phrase": "할머니가 계세요.",
+            "translation": "جدتي موجودة هنا بصيغة احترام.",
+            "audio_url": null
+          },
+          {
+            "phrase": "사라의 가족이에요.",
+            "translation": "هذه عائلة سارا.",
+            "audio_url": null
+          },
+          {
+            "phrase": "형이 있어요.",
+            "translation": "لدي أخ أكبر، والمتكلم ذكر.",
+            "audio_url": null
+          },
+          {
+            "phrase": "언니가 있어요.",
+            "translation": "لدي أخت كبرى، والمتكلمة أنثى.",
+            "audio_url": null
+          }
+        ],
+        "script_reference": {
+          "batchim_examples": [
+            "동: ㄷ + ㅗ + ㅇ",
+            "생: ㅅ + ㅐ + ㅇ",
+            "형: ㅎ + ㅕ + ㅇ"
+          ],
+          "note": "Block/letter reference only. Audio-based final-consonant contrasts, linking and pronunciation assessment remain unavailable.",
+          "note_ar": "مرجع للحروف وتركيب المقاطع فقط. لا تتوفر تدريبات صوتية لتمييز السواكن النهائية والربط أو تقييم النطق."
+        },
+        "pragmatics": "Fictional male/female speaker contexts are linguistic role cards, not assumptions about the learner. Ordinary family-count and respectful-person counter uses are distinguished. Respectful presence is not ownership.",
+        "pragmatics_ar": "سياقا المتكلم الذكر والأنثى بطاقتا دور لغويتان خياليتان، لا افتراضات عن المتعلم. نفرّق بين عد أفراد العائلة العادي وعداد الأشخاص المحترم. الحضور المحترم ليس امتلاكًا."
+      }
+    }
+  ],
+  "release_blockers": [
+    "Independent Korean/Arabic/level/platform review pending.",
+    "No recordings, by owner instruction; listening unavailable.",
+    "Proposed 10/8/6 entries need resolution of conflicting architecture vocabulary caps.",
+    "ASR number equivalents, batchim sound contrasts, guidebook/script rendering and authenticated clients not verified.",
+    "Full TOPIK level scope not met; units 4–12 unfinished."
+  ],
+  "sources": [
+    {
+      "url": "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=31971&nation=eng",
+      "use": "Official sibling-term speaker context consulted; no example sentences copied."
+    },
+    {
+      "url": "https://www.korean.go.kr/common/download.do?c_file_name=efae3e45-ded4-46ce-a8fe-6a7d0be0f978_1.pdf&file_path=reportData&o_file_name=%EC%9A%B0%EB%A6%AC%EB%A7%90%EC%9D%B4%EB%AA%A8%EC%A0%80%EB%AA%A8-%EB%B3%B8%EB%AC%B89-16%EC%9E%A5-%EC%98%81.pdf",
+      "use": "Official honorific existence table consulted, not copied into exercises."
+    }
+  ],
+  "previous_unit_dependencies": [
+    "kor-t1-v0019",
+    "kor-t1-v0020"
+  ],
+  "authoring_note": "Unit 3 only. Units 1–2 IDs are preserved in its separate draft. Fixed phrases count as vocabulary entries, not independent lemmas."
+}
