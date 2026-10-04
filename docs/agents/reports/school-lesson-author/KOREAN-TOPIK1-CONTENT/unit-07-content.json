@@ -1,0 +1,2087 @@
+{
+  "kind": "partial-authored-course-draft",
+  "status": "ORIGINAL AUTHORING DRAFT — not imported or published; reviews pending",
+  "course": {
+    "id": "korean-topik1",
+    "language": "Korean",
+    "locale": "ko-KR",
+    "is_published": 0
+  },
+  "units": [
+    {
+      "id": "kor-t1-u07",
+      "title": "The City and Directions",
+      "title_ar": "المدينة والاتجاهات",
+      "title_target": "도시와 길 찾기",
+      "order_number": 7,
+      "grammar_and_function": [
+        "어디",
+        "에 가요",
+        "(으)로 for direction",
+        "쪽"
+      ],
+      "sound_or_script": "nasalization",
+      "guidebook_id": "kor-t1-u07-gb",
+      "guidebook_status": "AUTHORED DRAFT — review pending",
+      "vocabulary_status": "AUTHORED DRAFT — review pending",
+      "lessons": [
+        {
+          "id": "kor-t1-u07-l01",
+          "title": "Places and destinations",
+          "title_ar": "الأماكن والوجهات",
+          "title_target": "도시의 장소와 목적지",
+          "order_number": 1,
+          "role": "discover",
+          "grammar_and_function": [
+            "어디예요?",
+            "destination 에",
+            "가요"
+          ],
+          "sound_or_script": "nasalization",
+          "can_do": "Recognize town places, ask where the station is and state a park destination.",
+          "can_do_ar": "تمييز أماكن المدينة والسؤال عن المحطة وذكر الحديقة كوجهة.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u06-l04"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 10,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "역은 어디예요? asks where the station is. 어디예요 is the polite question form used here, with no space within that word. 공원에 가요 uses 에 for the destination, unlike its existence-location use in unit 5 and clock-time use in unit 4. 가요 is the taught polite form of 가다. The same short form can serve different conversational functions; our English/Arabic meanings explicitly identify a first-person route statement. Retrieve café requests/preferences before new place practice.",
+          "explanation_ar": "تسأل 역은 어디예요? عن مكان المحطة. 어디예요 صيغة السؤال المهذبة المستخدمة هنا دون مسافة داخل الكلمة. تستخدم 공원에 가요 أداة 에 للوجهة، بخلاف استعمالها لمكان الوجود في الوحدة 5 ولوقت الساعة في الوحدة 4. 가요 صيغة 가다 المهذبة المدرّسة. قد تؤدي الصيغة القصيرة وظائف حوارية مختلفة؛ توضح معاني الإنجليزية والعربية خبر مسار بضمير المتكلم. استرجع طلبات المقهى وتفضيلاته قبل التدريب الجديد.",
+          "description": "역은 어디예요? asks where the station is. 어디예요 is the polite question form used here, with no space within that word. 공원에 가요 uses 에 for the destination, unlike its existence-location use in unit 5 and clock-time use in unit 4. 가요 is the taught polite form of 가다. The same short form can serve different conversational functions; our English/Arabic meanings explicitly identify a first-person route statement. Retrieve café requests/preferences before new place practice.",
+          "description_ar": "تسأل 역은 어디예요? عن مكان المحطة. 어디예요 صيغة السؤال المهذبة المستخدمة هنا دون مسافة داخل الكلمة. تستخدم 공원에 가요 أداة 에 للوجهة، بخلاف استعمالها لمكان الوجود في الوحدة 5 ولوقت الساعة في الوحدة 4. 가요 صيغة 가다 المهذبة المدرّسة. قد تؤدي الصيغة القصيرة وظائف حوارية مختلفة؛ توضح معاني الإنجليزية والعربية خبر مسار بضمير المتكلم. استرجع طلبات المقهى وتفضيلاته قبل التدريب الجديد.",
+          "new_vocabulary_ids": [
+            "kor-t1-v0138",
+            "kor-t1-v0139",
+            "kor-t1-v0140",
+            "kor-t1-v0141",
+            "kor-t1-v0142",
+            "kor-t1-v0143",
+            "kor-t1-v0144",
+            "kor-t1-v0145",
+            "kor-t1-v0146",
+            "kor-t1-v0147"
+          ],
+          "new_vocabulary_distribution_status": "PROPOSED — plan conflict pending",
+          "exercises": [
+            {
+              "id": "kor-t1-u07-l01-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Coffee, please.",
+              "correct_answer": "커피를 주세요.",
+              "options": [
+                "커피를 주세요.",
+                "빵을 먹어요.",
+                "주스를 마셔요.",
+                "차를 좋아해요."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: قهوة، من فضلك.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0122"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l01-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I like tea.",
+              "correct_answer": "차를 좋아해요.",
+              "options": [
+                "커피를 주세요.",
+                "주스를 마셔요.",
+                "차를 좋아해요.",
+                "빵을 먹어요."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أحب الشاي.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0125"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l01-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "역은 어디예요?",
+              "options": [
+                "은행",
+                "공원",
+                "역",
+                "역은 어디예요?"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0146"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "역은 어디예요?",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l01-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "공원에 가요.",
+              "options": [
+                "은행",
+                "역",
+                "공원",
+                "공원에 가요."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0147"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "공원에 가요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l01-ex05",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional route: 역은 ____ Meaning: Where is the station?",
+              "correct_answer": "어디예요?",
+              "options": [
+                "공원이에요?",
+                "역이에요?",
+                "어디예요?"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق المسار الخيالي المحدد: 역은 ____ المعنى: أين المحطة؟",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0146"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u07-l01-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional route: ____ 가요. Meaning: I go to the park.",
+              "correct_answer": "공원에",
+              "options": [
+                "공원을",
+                "공원에서",
+                "공원에"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق المسار الخيالي المحدد: ____ 가요. المعنى: أذهب إلى الحديقة العامة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0147"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u07-l01-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: I go to the park.",
+              "correct_answer": "공원에 가요.",
+              "options": [
+                "가요.",
+                "공원에"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: أذهب إلى الحديقة العامة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0147"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "공원에",
+                  "가요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u07-l01-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "역",
+                "station",
+                "공원",
+                "park",
+                "은행",
+                "bank",
+                "병원",
+                "hospital",
+                "우체국",
+                "post office",
+                "가게",
+                "shop"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "역",
+                    "محطة",
+                    "공원",
+                    "حديقة عامة",
+                    "은행",
+                    "مصرف",
+                    "병원",
+                    "مستشفى",
+                    "우체국",
+                    "مكتب بريد",
+                    "가게",
+                    "متجر"
+                  ]
+                },
+                "vocab_ids": [
+                  "kor-t1-v0138",
+                  "kor-t1-v0139",
+                  "kor-t1-v0140",
+                  "kor-t1-v0141",
+                  "kor-t1-v0142",
+                  "kor-t1-v0143"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u07-l01-ex09",
+              "type": "true-false",
+              "question": "Does 도시 mean city?",
+              "correct_answer": "true",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «도시» «مدينة»؟",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0144"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u07-l01-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: Where is the station?",
+              "correct_answer": "역은 어디예요?",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: أين المحطة؟",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0146"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "역은 어디예요?",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kor-t1-u07-l02",
+          "title": "Right, left and toward a place",
+          "title_ar": "اليمين واليسار والاتجاه نحو مكان",
+          "title_target": "방향과 장소 쪽",
+          "order_number": 2,
+          "role": "practice",
+          "grammar_and_function": [
+            "(으)로 direction",
+            "쪽",
+            "오른쪽 / 왼쪽"
+          ],
+          "sound_or_script": "nasalization",
+          "can_do": "Distinguish right/left movement and a route toward the station.",
+          "can_do_ar": "تمييز الحركة يمينًا ويسارًا والمسار نحو المحطة.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u07-l01"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 4,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "Direction uses 로 after a vowel or ㄹ, and 으로 after other final consonants. 오른쪽 and 왼쪽 end with ㄱ, so these taught forms use 으로. 쪽 can express the side or direction of a reference place: keep a space in 역 쪽으로. The direction wording emphasizes heading toward a place rather than asserting arrival. 에 is also grammatical with many destinations, so it is not used as a supposedly wrong equivalent answer. Right/left refer to the fictional traveller’s facing direction. Bus/train names are vocabulary only; transport-by grammar is not assessed here.",
+          "explanation_ar": "يُستخدم 로 للاتجاه بعد متحرك أوㄹ، و으로 بعد السواكن النهائية الأخرى. تنتهي 오른쪽 و왼쪽 بـㄱ، فتستخدم الصيغ المدرّسة 으로. قد تعبر 쪽 عن جهة مكان مرجعي: أبقِ مسافة في 역 쪽으로. تؤكد صيغة الاتجاه التوجه نحو المكان، لا تحقق الوصول. تكون 에 صحيحة أيضًا مع وجهات كثيرة، لذلك لا تُستخدم كإجابة مكافئة مفترض أنها خاطئة. اليمين واليسار بحسب اتجاه نظر المسافر الخيالي. اسما الحافلة والقطار مفردات فقط؛ لا تُقيّم قواعد التعبير عن وسيلة النقل هنا.",
+          "description": "Direction uses 로 after a vowel or ㄹ, and 으로 after other final consonants. 오른쪽 and 왼쪽 end with ㄱ, so these taught forms use 으로. 쪽 can express the side or direction of a reference place: keep a space in 역 쪽으로. The direction wording emphasizes heading toward a place rather than asserting arrival. 에 is also grammatical with many destinations, so it is not used as a supposedly wrong equivalent answer. Right/left refer to the fictional traveller’s facing direction. Bus/train names are vocabulary only; transport-by grammar is not assessed here.",
+          "description_ar": "يُستخدم 로 للاتجاه بعد متحرك أوㄹ، و으로 بعد السواكن النهائية الأخرى. تنتهي 오른쪽 و왼쪽 بـㄱ، فتستخدم الصيغ المدرّسة 으로. قد تعبر 쪽 عن جهة مكان مرجعي: أبقِ مسافة في 역 쪽으로. تؤكد صيغة الاتجاه التوجه نحو المكان، لا تحقق الوصول. تكون 에 صحيحة أيضًا مع وجهات كثيرة، لذلك لا تُستخدم كإجابة مكافئة مفترض أنها خاطئة. اليمين واليسار بحسب اتجاه نظر المسافر الخيالي. اسما الحافلة والقطار مفردات فقط؛ لا تُقيّم قواعد التعبير عن وسيلة النقل هنا.",
+          "new_vocabulary_ids": [
+            "kor-t1-v0148",
+            "kor-t1-v0149",
+            "kor-t1-v0150",
+            "kor-t1-v0151",
+            "kor-t1-v0152",
+            "kor-t1-v0153",
+            "kor-t1-v0154",
+            "kor-t1-v0155"
+          ],
+          "new_vocabulary_distribution_status": "PROPOSED — plan conflict pending",
+          "exercises": [
+            {
+              "id": "kor-t1-u07-l02-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: where",
+              "correct_answer": "어디",
+              "options": [
+                "은행",
+                "역",
+                "어디",
+                "공원"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أين",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0145"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l02-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I go to the park.",
+              "correct_answer": "공원에 가요.",
+              "options": [
+                "공원",
+                "역",
+                "은행",
+                "공원에 가요."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أذهب إلى الحديقة العامة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0147"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l02-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "오른쪽으로 가요.",
+              "options": [
+                "오른쪽으로 가요.",
+                "역",
+                "은행",
+                "공원"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0153"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "오른쪽으로 가요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l02-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "왼쪽으로 가요.",
+              "options": [
+                "은행",
+                "공원",
+                "왼쪽으로 가요.",
+                "역"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0154"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "왼쪽으로 가요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l02-ex05",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional route: ____ 가요. Meaning: I go to the right.",
+              "correct_answer": "오른쪽으로",
+              "options": [
+                "오른쪽으로",
+                "공원에",
+                "왼쪽으로"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق المسار الخيالي المحدد: ____ 가요. المعنى: أتجه إلى اليمين.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0153"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u07-l02-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional route: ____ 쪽으로 가요. Meaning: I go toward the station.",
+              "correct_answer": "역",
+              "options": [
+                "은행",
+                "역",
+                "공원"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق المسار الخيالي المحدد: ____ 쪽으로 가요. المعنى: أتجه نحو المحطة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0155"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u07-l02-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: I go to the left.",
+              "correct_answer": "왼쪽으로 가요.",
+              "options": [
+                "가요.",
+                "왼쪽으로"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: أتجه إلى اليسار.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0154"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "왼쪽으로",
+                  "가요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u07-l02-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "오른쪽",
+                "right side / direction",
+                "왼쪽",
+                "left side / direction",
+                "똑바로",
+                "straight ahead (direction)",
+                "버스",
+                "bus",
+                "기차",
+                "train",
+                "역 쪽으로 가요.",
+                "I go toward the station."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "오른쪽",
+                    "جهة اليمين",
+                    "왼쪽",
+                    "جهة اليسار",
+                    "똑바로",
+                    "إلى الأمام مباشرة كاتجاه",
+                    "버스",
+                    "حافلة",
+                    "기차",
+                    "قطار",
+                    "역 쪽으로 가요.",
+                    "أتجه نحو المحطة."
+                  ]
+                },
+                "vocab_ids": [
+                  "kor-t1-v0148",
+                  "kor-t1-v0149",
+                  "kor-t1-v0150",
+                  "kor-t1-v0151",
+                  "kor-t1-v0152",
+                  "kor-t1-v0155"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u07-l02-ex09",
+              "type": "true-false",
+              "question": "Does 오른쪽으로 가요. mean I go to the left.?",
+              "correct_answer": "false",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «오른쪽으로 가요.» «أتجه إلى اليسار.»؟",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0153"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u07-l02-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: I go to the right.",
+              "correct_answer": "오른쪽으로 가요.",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: أتجه إلى اليمين.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0153"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "오른쪽으로 가요.",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kor-t1-u07-l03",
+          "title": "Following a fictional route",
+          "title_ar": "اتباع مسار خيالي",
+          "title_target": "가상의 길 따라가기",
+          "order_number": 3,
+          "role": "use",
+          "grammar_and_function": [
+            "어디예요?",
+            "에 가요",
+            "place 쪽으로 가요",
+            "이쪽 / 저쪽"
+          ],
+          "sound_or_script": "nasalization",
+          "can_do": "Ask about a bank, state taught destinations and distinguish the indicated sides.",
+          "can_do_ar": "السؤال عن المصرف وذكر الوجهات المدرّسة وتمييز الجهات المشار إليها.",
+          "estimated_time": 6,
+          "xp_reward": 10,
+          "planned_exercise_count": 10,
+          "planned_mix": {
+            "multiple-choice": 2,
+            "listening": 2,
+            "fill-blank": 2,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u07-l02"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 3,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "Use the bank question and hospital/post-office destination statements exactly as taught. 공원 쪽으로 가요 heads toward the park. 이쪽 points to the side near the speaker and 저쪽 to the side far from both people in the specified physical scene; they are complete words here, unlike the separate determiners 이/저 before 방 in unit 5. This lesson contains route statements, not a new imperative conjugation. It does not supply real directions or transport schedules.",
+          "explanation_ar": "استخدم سؤال المصرف وخبري الذهاب إلى المستشفى والبريد كما دُرّسا. تتجه 공원 쪽으로 가요 نحو الحديقة. تشير 이쪽 إلى الجهة القريبة من المتكلم و저쪽 إلى الجهة البعيدة عن الشخصين في المشهد المكاني المحدد؛ هما كلمتان كاملتان هنا، بخلاف محددي الاسم المنفصلين 이 و저 قبل 방 في الوحدة 5. يحتوي الدرس على أخبار مسارات، لا تصريف أمر جديد. لا يقدم إرشادات طريق واقعية أو مواعيد نقل.",
+          "description": "Use the bank question and hospital/post-office destination statements exactly as taught. 공원 쪽으로 가요 heads toward the park. 이쪽 points to the side near the speaker and 저쪽 to the side far from both people in the specified physical scene; they are complete words here, unlike the separate determiners 이/저 before 방 in unit 5. This lesson contains route statements, not a new imperative conjugation. It does not supply real directions or transport schedules.",
+          "description_ar": "استخدم سؤال المصرف وخبري الذهاب إلى المستشفى والبريد كما دُرّسا. تتجه 공원 쪽으로 가요 نحو الحديقة. تشير 이쪽 إلى الجهة القريبة من المتكلم و저쪽 إلى الجهة البعيدة عن الشخصين في المشهد المكاني المحدد؛ هما كلمتان كاملتان هنا، بخلاف محددي الاسم المنفصلين 이 و저 قبل 방 في الوحدة 5. يحتوي الدرس على أخبار مسارات، لا تصريف أمر جديد. لا يقدم إرشادات طريق واقعية أو مواعيد نقل.",
+          "new_vocabulary_ids": [
+            "kor-t1-v0156",
+            "kor-t1-v0157",
+            "kor-t1-v0158",
+            "kor-t1-v0159",
+            "kor-t1-v0160",
+            "kor-t1-v0161"
+          ],
+          "new_vocabulary_distribution_status": "PROPOSED — plan conflict pending",
+          "exercises": [
+            {
+              "id": "kor-t1-u07-l03-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I go to the right.",
+              "correct_answer": "오른쪽으로 가요.",
+              "options": [
+                "은행",
+                "역",
+                "오른쪽으로 가요.",
+                "공원"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أتجه إلى اليمين.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0153"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l03-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: where",
+              "correct_answer": "어디",
+              "options": [
+                "어디",
+                "공원",
+                "역",
+                "은행"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أين",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0145"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l03-ex03",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "은행은 어디예요?",
+              "options": [
+                "역",
+                "공원",
+                "은행은 어디예요?",
+                "은행"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0156"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "은행은 어디예요?",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l03-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "우체국에 가요.",
+              "options": [
+                "은행",
+                "역",
+                "공원",
+                "우체국에 가요."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0158"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "우체국에 가요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l03-ex05",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional route: ____ 가요. Meaning: I go to the hospital.",
+              "correct_answer": "병원에",
+              "options": [
+                "병원에서",
+                "병원을",
+                "병원에"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق المسار الخيالي المحدد: ____ 가요. المعنى: أذهب إلى المستشفى.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0157"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u07-l03-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional route: ____ 쪽으로 가요. Meaning: I go toward the park.",
+              "correct_answer": "공원",
+              "options": [
+                "역",
+                "공원",
+                "병원"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق المسار الخيالي المحدد: ____ 쪽으로 가요. المعنى: أتجه نحو الحديقة العامة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0159"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u07-l03-ex07",
+              "type": "word-order",
+              "question": "Build the taught statement: I go toward the park.",
+              "correct_answer": "공원 쪽으로 가요.",
+              "options": [
+                "가요.",
+                "쪽으로",
+                "공원"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: أتجه نحو الحديقة العامة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0159"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "word_order_tokens": [
+                  "공원",
+                  "쪽으로",
+                  "가요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u07-l03-ex08",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "이쪽",
+                "this side / way near the speaker",
+                "저쪽",
+                "that side / way far from speaker and listener",
+                "은행은 어디예요?",
+                "Where is the bank?",
+                "병원에 가요.",
+                "I go to the hospital."
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "이쪽",
+                    "هذه الجهة القريبة من المتكلم",
+                    "저쪽",
+                    "تلك الجهة البعيدة عن المتكلم والمخاطَب",
+                    "은행은 어디예요?",
+                    "أين المصرف؟",
+                    "병원에 가요.",
+                    "أذهب إلى المستشفى."
+                  ]
+                },
+                "vocab_ids": [
+                  "kor-t1-v0160",
+                  "kor-t1-v0161",
+                  "kor-t1-v0156",
+                  "kor-t1-v0157"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u07-l03-ex09",
+              "type": "true-false",
+              "question": "Does 우체국에 가요. mean I go to the post office.?",
+              "correct_answer": "true",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «우체국에 가요.» «أذهب إلى مكتب البريد.»؟",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0158"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false
+              }
+            },
+            {
+              "id": "kor-t1-u07-l03-ex10",
+              "type": "speaking",
+              "question": "Say the taught expression for: Where is the bank?",
+              "correct_answer": "은행은 어디예요?",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: أين المصرف؟",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0156"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": false,
+                "transcript": "은행은 어디예요?",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kor-t1-u07-l04",
+          "title": "Unit 7 checkpoint",
+          "title_ar": "مراجعة الوحدة 7",
+          "title_target": "단원 복습 7",
+          "order_number": 4,
+          "role": "checkpoint",
+          "grammar_and_function": [
+            "어디",
+            "에 가요",
+            "(으)로 / 쪽",
+            "right / left"
+          ],
+          "sound_or_script": "nasalization",
+          "can_do": "Use taught questions, destinations and explicit directional meanings without new words.",
+          "can_do_ar": "استخدام الأسئلة والوجهات ومعاني الاتجاه المدرّسة الواضحة دون كلمات جديدة.",
+          "estimated_time": 8,
+          "xp_reward": 20,
+          "planned_exercise_count": 12,
+          "planned_mix": {
+            "multiple-choice": 3,
+            "listening": 2,
+            "fill-blank": 3,
+            "word-order": 1,
+            "match": 1,
+            "true-false": 1,
+            "speaking": 1
+          },
+          "retrieval_from": [
+            "kor-t1-u07-l03"
+          ],
+          "retrieval_minimum": 2,
+          "new_vocabulary_max": 0,
+          "metadata": {
+            "lang": "ko-KR"
+          },
+          "exercise_content_status": "AUTHORED DRAFT",
+          "audio_status": "EMPTY BY OWNER REQUEST",
+          "review_status": "NOT REVIEWED",
+          "explanation": "Review the fictional routes with stated meanings. Distinguish location questions from destination and direction statements. No real maps, imperative forms or new transport grammar are introduced. The syllabus nasalization sound objective remains pending recorded examples and independent pronunciation review.",
+          "explanation_ar": "راجع المسارات الخيالية بالمعاني المحددة. ميز أسئلة المكان من أخبار الوجهة والاتجاه. لا تُضاف خرائط واقعية أو صيغ أمر أو قواعد نقل جديدة. ما زال هدف الأنفنة في المنهج ينتظر أمثلة مسجلة ومراجعة مستقلة للنطق.",
+          "description": "Review the fictional routes with stated meanings. Distinguish location questions from destination and direction statements. No real maps, imperative forms or new transport grammar are introduced. The syllabus nasalization sound objective remains pending recorded examples and independent pronunciation review.",
+          "description_ar": "راجع المسارات الخيالية بالمعاني المحددة. ميز أسئلة المكان من أخبار الوجهة والاتجاه. لا تُضاف خرائط واقعية أو صيغ أمر أو قواعد نقل جديدة. ما زال هدف الأنفنة في المنهج ينتظر أمثلة مسجلة ومراجعة مستقلة للنطق.",
+          "new_vocabulary_ids": [],
+          "new_vocabulary_distribution_status": "PROPOSED — plan conflict pending",
+          "exercises": [
+            {
+              "id": "kor-t1-u07-l04-ex01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I go toward the station.",
+              "correct_answer": "역 쪽으로 가요.",
+              "options": [
+                "은행",
+                "역 쪽으로 가요.",
+                "공원",
+                "역"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أتجه نحو المحطة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0155"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l04-ex02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I go to the left.",
+              "correct_answer": "왼쪽으로 가요.",
+              "options": [
+                "왼쪽으로 가요.",
+                "은행",
+                "역",
+                "공원"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: أتجه إلى اليسار.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0154"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l04-ex03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: that side / way far from speaker and listener",
+              "correct_answer": "저쪽",
+              "options": [
+                "역",
+                "공원",
+                "은행",
+                "저쪽"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اختر العبارة التي تعني: تلك الجهة البعيدة عن المتكلم والمخاطَب",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0161"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l04-ex04",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "병원에 가요.",
+              "options": [
+                "공원",
+                "병원에 가요.",
+                "은행",
+                "역"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0157"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "병원에 가요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l04-ex05",
+              "type": "listening",
+              "question": "Listen and choose the exact expression.",
+              "correct_answer": "오른쪽으로 가요.",
+              "options": [
+                "은행",
+                "오른쪽으로 가요.",
+                "역",
+                "공원"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "استمع واختر العبارة المطابقة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0153"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "오른쪽으로 가요.",
+                "audio_pending": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l04-ex06",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional route: ____ 가요. Meaning: I go to the left.",
+              "correct_answer": "왼쪽으로",
+              "options": [
+                "이쪽으로",
+                "왼쪽으로",
+                "오른쪽으로"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق المسار الخيالي المحدد: ____ 가요. المعنى: أتجه إلى اليسار.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0154"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l04-ex07",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional route: 역은 ____ Meaning: Where is the station?",
+              "correct_answer": "어디예요?",
+              "options": [
+                "공원이에요?",
+                "역이에요?",
+                "어디예요?"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق المسار الخيالي المحدد: 역은 ____ المعنى: أين المحطة؟",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0146"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l04-ex08",
+              "type": "fill-blank",
+              "question": "Complete the stated fictional route: ____ 가요. Meaning: I go to the post office.",
+              "correct_answer": "우체국에",
+              "options": [
+                "우체국에서",
+                "우체국을",
+                "우체국에"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "أكمل العبارة المدرّسة وفق المسار الخيالي المحدد: ____ 가요. المعنى: أذهب إلى مكتب البريد.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0158"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l04-ex09",
+              "type": "word-order",
+              "question": "Build the taught statement: I go toward the station.",
+              "correct_answer": "역 쪽으로 가요.",
+              "options": [
+                "가요.",
+                "쪽으로",
+                "역"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "رتب أجزاء العبارة المدرّسة: أتجه نحو المحطة.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0155"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "word_order_tokens": [
+                  "역",
+                  "쪽으로",
+                  "가요."
+                ]
+              }
+            },
+            {
+              "id": "kor-t1-u07-l04-ex10",
+              "type": "match",
+              "question": "Match each expression to its meaning.",
+              "correct_answer": "all-pairs",
+              "options": [
+                "버스",
+                "bus",
+                "기차",
+                "train",
+                "역",
+                "station",
+                "공원",
+                "park"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "اربط كل عبارة بمعناها العربي.",
+                  "hint": "استرجع معاني كلمات الدرس.",
+                  "options": [
+                    "버스",
+                    "حافلة",
+                    "기차",
+                    "قطار",
+                    "역",
+                    "محطة",
+                    "공원",
+                    "حديقة عامة"
+                  ]
+                },
+                "vocab_ids": [
+                  "kor-t1-v0151",
+                  "kor-t1-v0152",
+                  "kor-t1-v0138",
+                  "kor-t1-v0139"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l04-ex11",
+              "type": "true-false",
+              "question": "Does 똑바로 mean left side / direction?",
+              "correct_answer": "false",
+              "options": [
+                "true",
+                "false"
+              ],
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "هل تعني «똑바로» «جهة اليسار»؟",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0150"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true
+              }
+            },
+            {
+              "id": "kor-t1-u07-l04-ex12",
+              "type": "speaking",
+              "question": "Say the taught expression for: I go to the post office.",
+              "correct_answer": "우체국에 가요.",
+              "options": null,
+              "hint": "Recall the taught meaning and the stated fictional route.",
+              "audio_url": null,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ko-KR",
+                "ar": {
+                  "question": "قل العبارة المدرّسة التي تعني: أذهب إلى مكتب البريد.",
+                  "hint": "راجع المعنى المدرّس والمسار الخيالي المحدد المحدد."
+                },
+                "vocab_ids": [
+                  "kor-t1-v0158"
+                ],
+                "source": "daybook-original",
+                "review": "NOT REVIEWED",
+                "retrieval": true,
+                "transcript": "우체국에 가요.",
+                "audio_pending": true,
+                "transcript_equivalence_review": "PENDING"
+              }
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "key": "station",
+          "target": "역",
+          "en": "station",
+          "ar": "محطة",
+          "introduced_in": 1,
+          "id": "kor-t1-v0138",
+          "word": "역",
+          "translation": "station",
+          "translation_ar": "محطة",
+          "audio_url": null,
+          "example_sentence": "역",
+          "example_translation": "station",
+          "example_translation_ar": "محطة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "park",
+          "target": "공원",
+          "en": "park",
+          "ar": "حديقة عامة",
+          "introduced_in": 1,
+          "id": "kor-t1-v0139",
+          "word": "공원",
+          "translation": "park",
+          "translation_ar": "حديقة عامة",
+          "audio_url": null,
+          "example_sentence": "공원",
+          "example_translation": "park",
+          "example_translation_ar": "حديقة عامة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "bank",
+          "target": "은행",
+          "en": "bank",
+          "ar": "مصرف",
+          "introduced_in": 1,
+          "id": "kor-t1-v0140",
+          "word": "은행",
+          "translation": "bank",
+          "translation_ar": "مصرف",
+          "audio_url": null,
+          "example_sentence": "은행",
+          "example_translation": "bank",
+          "example_translation_ar": "مصرف",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "hospital",
+          "target": "병원",
+          "en": "hospital",
+          "ar": "مستشفى",
+          "introduced_in": 1,
+          "id": "kor-t1-v0141",
+          "word": "병원",
+          "translation": "hospital",
+          "translation_ar": "مستشفى",
+          "audio_url": null,
+          "example_sentence": "병원",
+          "example_translation": "hospital",
+          "example_translation_ar": "مستشفى",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "post",
+          "target": "우체국",
+          "en": "post office",
+          "ar": "مكتب بريد",
+          "introduced_in": 1,
+          "id": "kor-t1-v0142",
+          "word": "우체국",
+          "translation": "post office",
+          "translation_ar": "مكتب بريد",
+          "audio_url": null,
+          "example_sentence": "우체국",
+          "example_translation": "post office",
+          "example_translation_ar": "مكتب بريد",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "shop",
+          "target": "가게",
+          "en": "shop",
+          "ar": "متجر",
+          "introduced_in": 1,
+          "id": "kor-t1-v0143",
+          "word": "가게",
+          "translation": "shop",
+          "translation_ar": "متجر",
+          "audio_url": null,
+          "example_sentence": "가게",
+          "example_translation": "shop",
+          "example_translation_ar": "متجر",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "city",
+          "target": "도시",
+          "en": "city",
+          "ar": "مدينة",
+          "introduced_in": 1,
+          "id": "kor-t1-v0144",
+          "word": "도시",
+          "translation": "city",
+          "translation_ar": "مدينة",
+          "audio_url": null,
+          "example_sentence": "도시",
+          "example_translation": "city",
+          "example_translation_ar": "مدينة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "where",
+          "target": "어디",
+          "en": "where",
+          "ar": "أين",
+          "introduced_in": 1,
+          "id": "kor-t1-v0145",
+          "word": "어디",
+          "translation": "where",
+          "translation_ar": "أين",
+          "audio_url": null,
+          "example_sentence": "어디",
+          "example_translation": "where",
+          "example_translation_ar": "أين",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "station_where",
+          "target": "역은 어디예요?",
+          "en": "Where is the station?",
+          "ar": "أين المحطة؟",
+          "introduced_in": 1,
+          "tokens": [
+            "역은",
+            "어디예요?"
+          ],
+          "id": "kor-t1-v0146",
+          "word": "역은 어디예요?",
+          "translation": "Where is the station?",
+          "translation_ar": "أين المحطة؟",
+          "audio_url": null,
+          "example_sentence": "역은 어디예요?",
+          "example_translation": "Where is the station?",
+          "example_translation_ar": "أين المحطة؟",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "park_go",
+          "target": "공원에 가요.",
+          "en": "I go to the park.",
+          "ar": "أذهب إلى الحديقة العامة.",
+          "introduced_in": 1,
+          "tokens": [
+            "공원에",
+            "가요."
+          ],
+          "id": "kor-t1-v0147",
+          "word": "공원에 가요.",
+          "translation": "I go to the park.",
+          "translation_ar": "أذهب إلى الحديقة العامة.",
+          "audio_url": null,
+          "example_sentence": "공원에 가요.",
+          "example_translation": "I go to the park.",
+          "example_translation_ar": "أذهب إلى الحديقة العامة.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "right",
+          "target": "오른쪽",
+          "en": "right side / direction",
+          "ar": "جهة اليمين",
+          "introduced_in": 2,
+          "id": "kor-t1-v0148",
+          "word": "오른쪽",
+          "translation": "right side / direction",
+          "translation_ar": "جهة اليمين",
+          "audio_url": null,
+          "example_sentence": "오른쪽",
+          "example_translation": "right side / direction",
+          "example_translation_ar": "جهة اليمين",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "left",
+          "target": "왼쪽",
+          "en": "left side / direction",
+          "ar": "جهة اليسار",
+          "introduced_in": 2,
+          "id": "kor-t1-v0149",
+          "word": "왼쪽",
+          "translation": "left side / direction",
+          "translation_ar": "جهة اليسار",
+          "audio_url": null,
+          "example_sentence": "왼쪽",
+          "example_translation": "left side / direction",
+          "example_translation_ar": "جهة اليسار",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "straight",
+          "target": "똑바로",
+          "en": "straight ahead (direction)",
+          "ar": "إلى الأمام مباشرة كاتجاه",
+          "introduced_in": 2,
+          "id": "kor-t1-v0150",
+          "word": "똑바로",
+          "translation": "straight ahead (direction)",
+          "translation_ar": "إلى الأمام مباشرة كاتجاه",
+          "audio_url": null,
+          "example_sentence": "똑바로",
+          "example_translation": "straight ahead (direction)",
+          "example_translation_ar": "إلى الأمام مباشرة كاتجاه",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "bus",
+          "target": "버스",
+          "en": "bus",
+          "ar": "حافلة",
+          "introduced_in": 2,
+          "id": "kor-t1-v0151",
+          "word": "버스",
+          "translation": "bus",
+          "translation_ar": "حافلة",
+          "audio_url": null,
+          "example_sentence": "버스",
+          "example_translation": "bus",
+          "example_translation_ar": "حافلة",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "train",
+          "target": "기차",
+          "en": "train",
+          "ar": "قطار",
+          "introduced_in": 2,
+          "id": "kor-t1-v0152",
+          "word": "기차",
+          "translation": "train",
+          "translation_ar": "قطار",
+          "audio_url": null,
+          "example_sentence": "기차",
+          "example_translation": "train",
+          "example_translation_ar": "قطار",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "right_go",
+          "target": "오른쪽으로 가요.",
+          "en": "I go to the right.",
+          "ar": "أتجه إلى اليمين.",
+          "introduced_in": 2,
+          "tokens": [
+            "오른쪽으로",
+            "가요."
+          ],
+          "id": "kor-t1-v0153",
+          "word": "오른쪽으로 가요.",
+          "translation": "I go to the right.",
+          "translation_ar": "أتجه إلى اليمين.",
+          "audio_url": null,
+          "example_sentence": "오른쪽으로 가요.",
+          "example_translation": "I go to the right.",
+          "example_translation_ar": "أتجه إلى اليمين.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "left_go",
+          "target": "왼쪽으로 가요.",
+          "en": "I go to the left.",
+          "ar": "أتجه إلى اليسار.",
+          "introduced_in": 2,
+          "tokens": [
+            "왼쪽으로",
+            "가요."
+          ],
+          "id": "kor-t1-v0154",
+          "word": "왼쪽으로 가요.",
+          "translation": "I go to the left.",
+          "translation_ar": "أتجه إلى اليسار.",
+          "audio_url": null,
+          "example_sentence": "왼쪽으로 가요.",
+          "example_translation": "I go to the left.",
+          "example_translation_ar": "أتجه إلى اليسار.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "station_toward",
+          "target": "역 쪽으로 가요.",
+          "en": "I go toward the station.",
+          "ar": "أتجه نحو المحطة.",
+          "introduced_in": 2,
+          "tokens": [
+            "역",
+            "쪽으로",
+            "가요."
+          ],
+          "id": "kor-t1-v0155",
+          "word": "역 쪽으로 가요.",
+          "translation": "I go toward the station.",
+          "translation_ar": "أتجه نحو المحطة.",
+          "audio_url": null,
+          "example_sentence": "역 쪽으로 가요.",
+          "example_translation": "I go toward the station.",
+          "example_translation_ar": "أتجه نحو المحطة.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "bank_where",
+          "target": "은행은 어디예요?",
+          "en": "Where is the bank?",
+          "ar": "أين المصرف؟",
+          "introduced_in": 3,
+          "tokens": [
+            "은행은",
+            "어디예요?"
+          ],
+          "id": "kor-t1-v0156",
+          "word": "은행은 어디예요?",
+          "translation": "Where is the bank?",
+          "translation_ar": "أين المصرف؟",
+          "audio_url": null,
+          "example_sentence": "은행은 어디예요?",
+          "example_translation": "Where is the bank?",
+          "example_translation_ar": "أين المصرف؟",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "hospital_go",
+          "target": "병원에 가요.",
+          "en": "I go to the hospital.",
+          "ar": "أذهب إلى المستشفى.",
+          "introduced_in": 3,
+          "tokens": [
+            "병원에",
+            "가요."
+          ],
+          "id": "kor-t1-v0157",
+          "word": "병원에 가요.",
+          "translation": "I go to the hospital.",
+          "translation_ar": "أذهب إلى المستشفى.",
+          "audio_url": null,
+          "example_sentence": "병원에 가요.",
+          "example_translation": "I go to the hospital.",
+          "example_translation_ar": "أذهب إلى المستشفى.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "post_go",
+          "target": "우체국에 가요.",
+          "en": "I go to the post office.",
+          "ar": "أذهب إلى مكتب البريد.",
+          "introduced_in": 3,
+          "tokens": [
+            "우체국에",
+            "가요."
+          ],
+          "id": "kor-t1-v0158",
+          "word": "우체국에 가요.",
+          "translation": "I go to the post office.",
+          "translation_ar": "أذهب إلى مكتب البريد.",
+          "audio_url": null,
+          "example_sentence": "우체국에 가요.",
+          "example_translation": "I go to the post office.",
+          "example_translation_ar": "أذهب إلى مكتب البريد.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "park_toward",
+          "target": "공원 쪽으로 가요.",
+          "en": "I go toward the park.",
+          "ar": "أتجه نحو الحديقة العامة.",
+          "introduced_in": 3,
+          "tokens": [
+            "공원",
+            "쪽으로",
+            "가요."
+          ],
+          "id": "kor-t1-v0159",
+          "word": "공원 쪽으로 가요.",
+          "translation": "I go toward the park.",
+          "translation_ar": "أتجه نحو الحديقة العامة.",
+          "audio_url": null,
+          "example_sentence": "공원 쪽으로 가요.",
+          "example_translation": "I go toward the park.",
+          "example_translation_ar": "أتجه نحو الحديقة العامة.",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "this_side",
+          "target": "이쪽",
+          "en": "this side / way near the speaker",
+          "ar": "هذه الجهة القريبة من المتكلم",
+          "introduced_in": 3,
+          "id": "kor-t1-v0160",
+          "word": "이쪽",
+          "translation": "this side / way near the speaker",
+          "translation_ar": "هذه الجهة القريبة من المتكلم",
+          "audio_url": null,
+          "example_sentence": "이쪽",
+          "example_translation": "this side / way near the speaker",
+          "example_translation_ar": "هذه الجهة القريبة من المتكلم",
+          "review": "NOT REVIEWED"
+        },
+        {
+          "key": "far_side",
+          "target": "저쪽",
+          "en": "that side / way far from speaker and listener",
+          "ar": "تلك الجهة البعيدة عن المتكلم والمخاطَب",
+          "introduced_in": 3,
+          "id": "kor-t1-v0161",
+          "word": "저쪽",
+          "translation": "that side / way far from speaker and listener",
+          "translation_ar": "تلك الجهة البعيدة عن المتكلم والمخاطَب",
+          "audio_url": null,
+          "example_sentence": "저쪽",
+          "example_translation": "that side / way far from speaker and listener",
+          "example_translation_ar": "تلك الجهة البعيدة عن المتكلم والمخاطَب",
+          "review": "NOT REVIEWED"
+        }
+      ],
+      "guidebook": {
+        "id": "kor-t1-u07-gb",
+        "review": "NOT REVIEWED",
+        "grammar_notes": [
+          {
+            "title": "Places and destinations",
+            "title_ar": "الأماكن والوجهات",
+            "rule": "역은 어디예요? asks where the station is. 어디예요 is the polite question form used here, with no space within that word. 공원에 가요 uses 에 for the destination, unlike its existence-location use in unit 5 and clock-time use in unit 4. 가요 is the taught polite form of 가다. The same short form can serve different conversational functions; our English/Arabic meanings explicitly identify a first-person route statement. Retrieve café requests/preferences before new place practice.",
+            "rule_ar": "تسأل 역은 어디예요? عن مكان المحطة. 어디예요 صيغة السؤال المهذبة المستخدمة هنا دون مسافة داخل الكلمة. تستخدم 공원에 가요 أداة 에 للوجهة، بخلاف استعمالها لمكان الوجود في الوحدة 5 ولوقت الساعة في الوحدة 4. 가요 صيغة 가다 المهذبة المدرّسة. قد تؤدي الصيغة القصيرة وظائف حوارية مختلفة؛ توضح معاني الإنجليزية والعربية خبر مسار بضمير المتكلم. استرجع طلبات المقهى وتفضيلاته قبل التدريب الجديد."
+          },
+          {
+            "title": "Right, left and toward a place",
+            "title_ar": "اليمين واليسار والاتجاه نحو مكان",
+            "rule": "Direction uses 로 after a vowel or ㄹ, and 으로 after other final consonants. 오른쪽 and 왼쪽 end with ㄱ, so these taught forms use 으로. 쪽 can express the side or direction of a reference place: keep a space in 역 쪽으로. The direction wording emphasizes heading toward a place rather than asserting arrival. 에 is also grammatical with many destinations, so it is not used as a supposedly wrong equivalent answer. Right/left refer to the fictional traveller’s facing direction. Bus/train names are vocabulary only; transport-by grammar is not assessed here.",
+            "rule_ar": "يُستخدم 로 للاتجاه بعد متحرك أوㄹ، و으로 بعد السواكن النهائية الأخرى. تنتهي 오른쪽 و왼쪽 بـㄱ، فتستخدم الصيغ المدرّسة 으로. قد تعبر 쪽 عن جهة مكان مرجعي: أبقِ مسافة في 역 쪽으로. تؤكد صيغة الاتجاه التوجه نحو المكان، لا تحقق الوصول. تكون 에 صحيحة أيضًا مع وجهات كثيرة، لذلك لا تُستخدم كإجابة مكافئة مفترض أنها خاطئة. اليمين واليسار بحسب اتجاه نظر المسافر الخيالي. اسما الحافلة والقطار مفردات فقط؛ لا تُقيّم قواعد التعبير عن وسيلة النقل هنا."
+          },
+          {
+            "title": "Following a fictional route",
+            "title_ar": "اتباع مسار خيالي",
+            "rule": "Use the bank question and hospital/post-office destination statements exactly as taught. 공원 쪽으로 가요 heads toward the park. 이쪽 points to the side near the speaker and 저쪽 to the side far from both people in the specified physical scene; they are complete words here, unlike the separate determiners 이/저 before 방 in unit 5. This lesson contains route statements, not a new imperative conjugation. It does not supply real directions or transport schedules.",
+            "rule_ar": "استخدم سؤال المصرف وخبري الذهاب إلى المستشفى والبريد كما دُرّسا. تتجه 공원 쪽으로 가요 نحو الحديقة. تشير 이쪽 إلى الجهة القريبة من المتكلم و저쪽 إلى الجهة البعيدة عن الشخصين في المشهد المكاني المحدد؛ هما كلمتان كاملتان هنا، بخلاف محددي الاسم المنفصلين 이 و저 قبل 방 في الوحدة 5. يحتوي الدرس على أخبار مسارات، لا تصريف أمر جديد. لا يقدم إرشادات طريق واقعية أو مواعيد نقل."
+          }
+        ],
+        "key_phrases": [
+          {
+            "phrase": "역은 어디예요?",
+            "translation": "Where is the station?",
+            "audio_url": null
+          },
+          {
+            "phrase": "공원에 가요.",
+            "translation": "I go to the park.",
+            "audio_url": null
+          },
+          {
+            "phrase": "오른쪽으로 가요.",
+            "translation": "I go to the right.",
+            "audio_url": null
+          },
+          {
+            "phrase": "왼쪽으로 가요.",
+            "translation": "I go to the left.",
+            "audio_url": null
+          },
+          {
+            "phrase": "역 쪽으로 가요.",
+            "translation": "I go toward the station.",
+            "audio_url": null
+          },
+          {
+            "phrase": "은행은 어디예요?",
+            "translation": "Where is the bank?",
+            "audio_url": null
+          },
+          {
+            "phrase": "병원에 가요.",
+            "translation": "I go to the hospital.",
+            "audio_url": null
+          },
+          {
+            "phrase": "우체국에 가요.",
+            "translation": "I go to the post office.",
+            "audio_url": null
+          },
+          {
+            "phrase": "공원 쪽으로 가요.",
+            "translation": "I go toward the park.",
+            "audio_url": null
+          }
+        ],
+        "key_phrases_ar": [
+          {
+            "phrase": "역은 어디예요?",
+            "translation": "أين المحطة؟",
+            "audio_url": null
+          },
+          {
+            "phrase": "공원에 가요.",
+            "translation": "أذهب إلى الحديقة العامة.",
+            "audio_url": null
+          },
+          {
+            "phrase": "오른쪽으로 가요.",
+            "translation": "أتجه إلى اليمين.",
+            "audio_url": null
+          },
+          {
+            "phrase": "왼쪽으로 가요.",
+            "translation": "أتجه إلى اليسار.",
+            "audio_url": null
+          },
+          {
+            "phrase": "역 쪽으로 가요.",
+            "translation": "أتجه نحو المحطة.",
+            "audio_url": null
+          },
+          {
+            "phrase": "은행은 어디예요?",
+            "translation": "أين المصرف؟",
+            "audio_url": null
+          },
+          {
+            "phrase": "병원에 가요.",
+            "translation": "أذهب إلى المستشفى.",
+            "audio_url": null
+          },
+          {
+            "phrase": "우체국에 가요.",
+            "translation": "أذهب إلى مكتب البريد.",
+            "audio_url": null
+          },
+          {
+            "phrase": "공원 쪽으로 가요.",
+            "translation": "أتجه نحو الحديقة العامة.",
+            "audio_url": null
+          }
+        ],
+        "script_reference": {
+          "sound_objective": "nasalization",
+          "status": "NOT VERIFIED — recorded examples and independent pronunciation review pending",
+          "note": "Canonical Hangul word spacing only; no new sound model or pronunciation certification.",
+          "note_ar": "مسافات الكلمات المكتوبة بالهانغول فقط؛ لا نموذج صوت جديد أو اعتماد للنطق."
+        },
+        "pragmatics": "Fictional traveller’s facing direction; no real route, safety or transport schedule. Route statements do not certify imperative-form competence.",
+        "pragmatics_ar": "اتجاه نظر مسافر خيالي؛ لا مسار أو سلامة أو مواعيد نقل واقعية. لا تثبت أخبار المسار إتقان صيغ الأمر."
+      }
+    }
+  ],
+  "release_blockers": [
+    "Independent Korean/Arabic/level/platform review pending.",
+    "No recordings by owner instruction; listening unavailable.",
+    "Proposed 10/8/6 entries require resolution of conflicting architecture vocabulary limits.",
+    "Nasalization objective, ASR equivalence, route illustrations and authenticated web/Flutter not verified.",
+    "Limited directions unit only; units 8–12 unfinished."
+  ],
+  "sources": [
+    {
+      "url": "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=85761&nation=eng",
+      "use": "Official directional 로 and vowel/ㄹ attachment reference."
+    },
+    {
+      "url": "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=86572",
+      "use": "Official destination 에 scope reference."
+    }
+  ],
+  "previous_unit_dependencies": [
+    "kor-t1-v0122",
+    "kor-t1-v0125"
+  ],
+  "authoring_note": "Unit 7 only. Units 1–6 IDs are preserved in its separate draft. Fixed phrases count as vocabulary entries, not independent lemmas."
+}
