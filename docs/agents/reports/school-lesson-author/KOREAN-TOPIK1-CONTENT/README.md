@@ -1,11 +1,21 @@
-# Korean beginner authoring
+# Korean TOPIK 1 — original beginner content draft
 
-Partial original draft: units 1–4, 16 lessons, 168 exercises, 89 vocabulary entries (including fixed expressions), four bilingual grammar guidebooks. Units 5–12 remain un-authored. Nothing imported/published; prior exercise content and IDs preserved.
+Five authored units: 20 lessons, 210 exercises, 113 vocabulary entries (including fixed phrases), five bilingual guidebooks. Units 6–12 remain unwritten; full TOPIK scope is not certified.
 
-Unit 4 covers polite daily-action forms, object 을/를, weekday names, a taught native-hour/Sino-minute clock reading, clock-time 에, action-place 에서 and interval 부터–까지. Word-order tokens preserve counter spacing and attached particles. Official NIKL guidance permits Sino-Korean hours in some contexts, so no same-meaning hour alternative is used as a wrong choice; the course teaches the native-hour form for the fictional routine.
+## Unit 5: home and location
 
-Rebuild: python3 author-unit-04.py; python3 build-unit-04.py. Eight Python checks and JS syntax passed. Complete isolated server branch Jest suite with unit-4 tests: 25 suites/189 tests passed. Current auditExercise over unit 4: eight missing-listening-audio R5 FAIL, zero WARN. Earlier units each previously had eight missing-audio FAIL and zero WARN. Audio remains empty under owner instruction; no generation or spending.
+Original home objects, existence-location 에 versus studying-place 에서, entity 이/가, 위/아래/앞/뒤, and 이/그/저 before nouns in explicit speaker/listener pointing scenes. Determiner 저 is distinguished from the previously taught humble pronoun. English/Arabic support, original home layouts, canonical Hangul word-order segments with particles attached and determiners separate.
 
-Independent Korean/Arabic/level/client review, complete TOPIK coverage, ASR numeral equivalents, linking/sound contrasts and authenticated web/Flutter remain NOT VERIFIED. Written clock/linking references do not establish pronunciation assessment. Only taught clock forms are assessed; all hour/minute readings are not covered.
+Unit-4 retrieval uses real kor-t1-v0074/v0075. Earlier exercise content and IDs are unchanged. Proposed 10/8/6 entry distribution still conflicts with architecture role caps. Written tense-consonant reference does not complete the sound objective.
 
-The later-unit 10/8/6 vocabulary distribution remains subject to the documented architecture/quality conflict (24–40/unit versus 10+4+3 lesson caps). All publication gates remain pending. Official sources and the clock-rule nuance are in unit-04-authoring.json; examples/exercises are original and no textbook media was copied.
+## Checks actually run
+
+- Unit-5 author/builder, eight Python checks and JS syntax passed.
+- Complete isolated server branch suite with unit-5 fixture/test: 26 suites, 193 tests passed.
+- Current unit-5 exercise audit: eight R5 missing-listening-audio FAIL, zero WARN. Empty audio is owner-requested, but remains a readiness blocker.
+
+Official NIKL dictionary references for particles and pointing terms were consulted; original exercises, no textbook set or recordings copied. Sources in authoring/content files.
+
+Not verified: independent Korean/Arabic/level/client review, full TOPIK scope, tense-consonant pronunciation and recordings, ASR equivalence, pointing-scene images, authenticated web/Flutter. G1 recordings and G2–G5 reviewer gates pending. No import, publication, live mutation, media generation, billing or merge.
+
+Work packages #212/#214/#216/#218. Owner merges.
