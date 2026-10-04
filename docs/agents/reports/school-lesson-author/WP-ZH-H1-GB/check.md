@@ -26,3 +26,7 @@ Independent client G5, authenticated web/Flutter rendering and RTL: not verified
 
 Original course descriptors define scope; examples and wording are original authoring. British Council's official present-simple and past-simple reference pages were consulted for limited rule cross-checks (no copied exercises): https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple and https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple . Several direct Chinese Grammar Wiki pages returned 403/unavailable; those page contents were not verified and are not treated as proof of approval.
 
+
+## Server verification — 2026-10-04
+
+Exact authoring commit b8a9bff72ebe24d2841b262ef270161e3e32f3ce staged in /home/eryducom/staging/language-20261004/guidebooks. Node 22 full mocked Jest suite: 22 suites/183 tests passed. Offline builder rebuilt 10 English guides/33 notes/66 examples and 11 Chinese guides/34 notes/68 examples. git diff --stat after regeneration was empty. Live API checkout remained at 615ddc2627001a6c59d57922cc92164c361d1313 with the same other-agent school edits; not reset/restarted/deployed. Database access was read-only curriculum inventory/schema queries, not learner-data reads or writes. Guides remain not imported and NOT_REVIEWED.
