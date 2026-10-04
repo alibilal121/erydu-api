@@ -36,6 +36,29 @@ const opts = (e) => {
   return Array.isArray(o) ? o : null;
 };
 
+function validWordTiles(e, options) {
+  if (!Array.isArray(options) || options.length < 2 ||
+      !options.every(t => typeof t === 'string' && t.trim())) return false;
+  let metadata = e.metadata;
+  if (typeof metadata === 'string') { try { metadata = JSON.parse(metadata); } catch { return false; } }
+  const tokens = metadata?.word_order_tokens;
+  if (tokens !== undefined) {
+    if (!Array.isArray(tokens) || tokens.length < 2 ||
+        !tokens.every(t => typeof t === 'string' && t.trim())) return false;
+    const multiset = values => values.map(norm).sort();
+    if (JSON.stringify(multiset(options)) !== JSON.stringify(multiset(tokens))) return false;
+    const answer = String(e.correct_answer ?? '');
+    // Explicit Japanese/Chinese tiles supply word boundaries absent from the written answer.
+    // Spaced languages retain their spaces: metadata must not silently merge words.
+    if (/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(answer) && !/\s/.test(answer)) {
+      const compact = value => norm(value).replace(/\s+/g, '');
+      return compact(tokens.join('')) === compact(answer);
+    }
+    return norm(tokens.join(' ')) === norm(answer);
+  }
+  return words(options.join(' ')) === words(e.correct_answer);
+}
+
 function auditExercise(e) {
   const out = [];
   const t = e.type; const o = opts(e); const a = e.correct_answer;
@@ -44,8 +67,8 @@ function auditExercise(e) {
     else if (!o.map(norm).includes(norm(a))) out.push(['FAIL', 'R1', `answer "${a}" is not among the options`]);
   }
   if (t === 'true-false' && !['true', 'false', 'verdadero', 'falso'].includes(norm(a)) && !(o && o.map(norm).includes(norm(a)))) out.push(['FAIL', 'R1', `true-false answer "${a}" not true/false`]);
-  if (o && new Set(o.map(norm)).size !== o.length) out.push(['FAIL', 'R2', 'duplicate options']);
-  if (['word-order', 'sentence-builder'].includes(t) && o && words(o.join(' ')) !== words(a)) out.push(['FAIL', 'R3', 'tiles are not exactly the words of the answer']);
+  if (o && !['word-order', 'sentence-builder'].includes(t) && new Set(o.map(norm)).size !== o.length) out.push(['FAIL', 'R2', 'duplicate options']);
+  if (['word-order', 'sentence-builder'].includes(t) && !validWordTiles(e, o)) out.push(['FAIL', 'R3', 'tiles are not exactly the words of the answer']);
   if (['match', 'matching'].includes(t) && (!o || o.length % 2 || o.length < 4)) out.push(['FAIL', 'R4', 'match needs an even number of options (at least 2 pairs)']);
   if (t === 'listening' && !e.audio_url) out.push(['FAIL', 'R5', 'listening without audio_url']);
   if (['speaking', 'speak'].includes(t) && !String(a || '').trim()) out.push(['FAIL', 'R5', 'speaking without a target sentence']);
@@ -89,4 +112,5 @@ function main() {
   console.log(`\nSUMMARY: ${fails} failures, ${warns} warnings. Lessons with no failure: ${cleanLessons}/${lessons}.`);
   process.exit(fails ? 1 : 0);
 }
-main();
+if (require.main === module) main();
+module.exports = { auditExercise, validWordTiles };
