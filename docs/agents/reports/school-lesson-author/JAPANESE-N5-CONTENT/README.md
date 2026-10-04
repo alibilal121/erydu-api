@@ -1,19 +1,15 @@
-# Japanese N5 content draft — units 1–9
+# Japanese N5 authoring draft — units 1–10
 
-Nine units authored: 36 lessons, 378 exercises, 209 vocabulary entries including fixed phrases, nine unit guidebooks. Units 10–12 remain unfinished. This is an unpublished authoring draft; it does not certify the full level.
+10 units authored: 40 lessons, 420 exercises, 233 vocabulary entries including fixed phrases, 10 unit guidebooks. Units 11–12 unfinished. Unpublished; no import or live changes.
 
-## Unit 9
+## Unit 10
 
-Original hobbies, wishes, plans and invitation situations, with English/Arabic support. Japanese separates suggestions, wishes and purpose for going; Korean separates wishes, intentions, abilities and limited invitation forms. Earlier shopping vocabulary is retrieved by its existing IDs. No course or learner data changed.
+Health and Needs. Original fictional situations, bilingual English/Arabic instructions, guidebook explanations and checkpoint with no new vocabulary. Earlier IDs preserved and retrieved by actual reference.
 
-## Checks actually run
+## Validation
 
-- Unit 9 Python: eight checks passed, including deterministic rebuilding and vocabulary reachability.
-- Unit 9 Jest: four checks passed locally, resolving unit 8 vocabulary and canonical sentence tiles.
-- JavaScript syntax passed.
-- Course audit: eight R5 failures for empty listening audio; zero other failures and zero warnings. Audio remains empty by owner instruction. Four speaking targets also have no recording.
-- Full server suite: not run for unit 9; Remote Desktop Commander returned HTTP 504.
+Eight unit Python checks and four unit Jest checks passed locally; JavaScript syntax passed. Audit: eight R5 failures for missing listening audio, no other failures/warnings. Four speaking targets are also empty, by owner instruction. Full server suite not run for this unit: DC returned HTTP 504.
 
-## Release blockers
+## Required before release
 
-Independent language, level, Arabic and web/app reviewers are still required. The proposed 10/8/6 vocabulary distribution requires resolution against conflicting architecture limits. Recorded audio, ASR equivalence, individual lesson images, authenticated web and Flutter playback are not verified. Do not import or publish as a reviewed course. Only the owner merges.
+Independent language, level, Arabic, owner-web and owner-app reviews; resolve conflicting vocabulary limits; recorded audio; ASR equivalence; per-lesson illustration review; authenticated web/Flutter verification. No claim of full N5/TOPIK level competence or publish readiness. Only the owner merges.
