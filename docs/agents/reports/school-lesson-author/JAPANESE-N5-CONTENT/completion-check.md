@@ -23,14 +23,14 @@ The twelve-unit beginner authoring spine is now drafted, not published or indepe
 | Source identity | Local units 1–11 match pushed Git blob SHA-1 hashes |
 | Offline assembler | 12/48/504/257 counts and globally unique IDs pass; review registry matches earlier records |
 | Full course audit before enrichment | 96 R5 missing-listening failures and six R10 repeated-hint warnings |
-| Full course audit of assembled draft | **96 failures, zero warnings**, exit 1. All failures are R5 missing listening audio. See full-audit.log. This is not a passing G1 gate. |
+| Full course audit of assembled draft | Current branch CLI: **144 failures, zero warnings**, exit 1. 96 are R5 missing listening audio. The older branch audit also flags 48 Japanese R3 items because it splits answers on spaces and does not read explicit Japanese tile metadata. See branch-audit.log. This is not a passing G1 gate. |
 | Server tests units 9–12 | **Not run**. Command returned HTTP 504; later inventory reports all five server devices offline |
 | Deployment/import/publication | **Not done** in this run |
 | Native language/level/Arabic review | **Not verified / not approved** |
 | Authenticated web, mobile/Flutter, RTL layout | **Not verified** |
 | Audio quality/licence/cost | **Not verified**; no recordings generated |
 
-The earlier per-exercise check omitted course-level R10. The assembled audit above is the full script result. Unit 11’s incorrect help/wait dependency IDs were caught and corrected to v0224/v0229 in a separate commit; stronger assertions now compare the answer with the real source record.
+The earlier per-exercise check omitted course-level R10. The earlier 96-failure full-audit.log was produced with a newer modular audit fixture, not this branch’s CLI-only script. The branch CLI is now run directly; the mistaken require-based test has been corrected. Japanese canonical tile metadata is independently checked, but the branch audit compatibility gap remains open. Unit 11’s incorrect help/wait dependency IDs were caught and corrected to v0224/v0229 in a separate commit; stronger assertions now compare the answer with the real source record.
 
 ## Remaining requirements
 
@@ -43,7 +43,7 @@ The earlier per-exercise check omitted course-level R10. The assembled audit abo
 | G5 | Authenticated web and actual Flutter/device walkthrough; recorded audio, ASR equivalence and RTL |
 | Vocabulary | 257 records include phrases and repeated written targets, below the plan’s 290–360 internal beginner target. Do not add filler to satisfy a count. Full level mapper must select any required additions. |
 | Size recipe | Proposed 10/8/6 new-entry distribution conflicts with 10/4/3 lesson-role caps; architecture also proposes incompatible per-level numbers. Requires a documented resolution. |
-| Guidebooks | Full 2–3 example sets/common-mistake/Arabic-English contrast boxes, per-word pronunciation and source/level tags are not consistently complete. |
+| Guidebooks | All 12 compiled guides now have three bilingual rules/common mistakes, two existing-record examples per rule, 8–12 paired key phrases, pronunciation cues and English/Arabic comparison tips. Native/Arabic review, per-word recordings and formal level tags remain pending. |
 | Exercise fields | Difficulty, per-exercise XP, can-do links, inline explanation/transfer coverage require contract review; current count alone is not completion. |
 | Media | Existing unit-cover art is not a complete set of lesson-specific illustrations. Option-tap voice needs reviewed recordings. |
 | Other languages | Arabic, Turkish, French and German beginner drafts still need independent review; existing Spanish/Chinese/English repair and live client checks remain. These were not reverified from the database in this run. |
