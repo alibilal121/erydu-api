@@ -1,21 +1,17 @@
 # Korean TOPIK 1 — original beginner content draft
 
-Five authored units: 20 lessons, 210 exercises, 113 vocabulary entries (including fixed phrases), five bilingual guidebooks. Units 6–12 remain unwritten; full TOPIK scope is not certified.
+Six authored units: 24 lessons, 252 exercises, 137 vocabulary entries (including fixed phrases), six English/Arabic guidebooks. Units 7–12 unfinished; full level coverage is not independently certified.
 
-## Unit 5: home and location
+## Unit 6: food and café
 
-Original home objects, existence-location 에 versus studying-place 에서, entity 이/가, 위/아래/앞/뒤, and 이/그/저 before nouns in explicit speaker/listener pointing scenes. Determiner 저 is distinguished from the previously taught humble pronoun. English/Arabic support, original home layouts, canonical Hangul word-order segments with particles attached and determiners separate.
+Requests with 을/를 주세요, preferences with 좋아해요, eating/drinking, native 한/두 before cup counter 잔, short negation 안 and original fictional menu. Particles attach, determiners/count/negative words stay separate. Prior unit-5 retrieval uses real kor-t1-v0098/v0107.
 
-Unit-4 retrieval uses real kor-t1-v0074/v0075. Earlier exercise content and IDs are unchanged. Proposed 10/8/6 entry distribution still conflicts with architecture role caps. Written tense-consonant reference does not complete the sound objective.
+Earlier units and identifiers unchanged. Each of the 24 new entries has an exercise retrieval opportunity; 42 exercises, 10/10/10/12 lesson distribution. Proposed vocabulary pacing remains 10/8/6 pending the documented conflict with architecture role caps. Written sound/script references do not certify pronunciation or complete sound objectives.
 
-## Checks actually run
+## Validation actually run
 
-- Unit-5 author/builder, eight Python checks and JS syntax passed.
-- Complete isolated server branch suite with unit-5 fixture/test: 26 suites, 193 tests passed.
-- Current unit-5 exercise audit: eight R5 missing-listening-audio FAIL, zero WARN. Empty audio is owner-requested, but remains a readiness blocker.
+Unit-6 author/builder, eight Python checks including vocabulary reachability, deterministic rebuild, prior retrieval and semantic/context safeguards passed. JS syntax passed. Complete isolated server branch Jest with unit-6 fixture/test: 27 suites, 197 tests passed. Current unit-6 audit: eight R5 missing-listening-audio FAIL, zero WARN. Audio intentionally empty by owner instruction; failures remain readiness blockers.
 
-Official NIKL dictionary references for particles and pointing terms were consulted; original exercises, no textbook set or recordings copied. Sources in authoring/content files.
+Official language sources consulted; links in authoring/content data. Original situations, no copied textbook exercise set or recordings.
 
-Not verified: independent Korean/Arabic/level/client review, full TOPIK scope, tense-consonant pronunciation and recordings, ASR equivalence, pointing-scene images, authenticated web/Flutter. G1 recordings and G2–G5 reviewer gates pending. No import, publication, live mutation, media generation, billing or merge.
-
-Work packages #212/#214/#216/#218. Owner merges.
+Not verified: independent language/Arabic/level/client review, pronunciation and ASR equivalence, individual lesson images, authenticated web/Flutter and full level coverage. G1 recordings and G2–G5 reviewer gates pending. No import, publication, live mutation, generation, spending or merge. Owner merges.
