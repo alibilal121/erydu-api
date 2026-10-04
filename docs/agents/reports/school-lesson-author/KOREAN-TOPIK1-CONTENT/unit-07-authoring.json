@@ -1,0 +1,299 @@
+{
+  "status": "ORIGINAL AUTHORING DRAFT — not imported or published; reviews pending",
+  "locale": "ko-KR",
+  "course_id": "korean-topik1",
+  "unit_id": "kor-t1-u07",
+  "vocabulary": [
+    {
+      "key": "station",
+      "target": "역",
+      "en": "station",
+      "ar": "محطة",
+      "introduced_in": 1
+    },
+    {
+      "key": "park",
+      "target": "공원",
+      "en": "park",
+      "ar": "حديقة عامة",
+      "introduced_in": 1
+    },
+    {
+      "key": "bank",
+      "target": "은행",
+      "en": "bank",
+      "ar": "مصرف",
+      "introduced_in": 1
+    },
+    {
+      "key": "hospital",
+      "target": "병원",
+      "en": "hospital",
+      "ar": "مستشفى",
+      "introduced_in": 1
+    },
+    {
+      "key": "post",
+      "target": "우체국",
+      "en": "post office",
+      "ar": "مكتب بريد",
+      "introduced_in": 1
+    },
+    {
+      "key": "shop",
+      "target": "가게",
+      "en": "shop",
+      "ar": "متجر",
+      "introduced_in": 1
+    },
+    {
+      "key": "city",
+      "target": "도시",
+      "en": "city",
+      "ar": "مدينة",
+      "introduced_in": 1
+    },
+    {
+      "key": "where",
+      "target": "어디",
+      "en": "where",
+      "ar": "أين",
+      "introduced_in": 1
+    },
+    {
+      "key": "station_where",
+      "target": "역은 어디예요?",
+      "en": "Where is the station?",
+      "ar": "أين المحطة؟",
+      "introduced_in": 1,
+      "tokens": [
+        "역은",
+        "어디예요?"
+      ]
+    },
+    {
+      "key": "park_go",
+      "target": "공원에 가요.",
+      "en": "I go to the park.",
+      "ar": "أذهب إلى الحديقة العامة.",
+      "introduced_in": 1,
+      "tokens": [
+        "공원에",
+        "가요."
+      ]
+    },
+    {
+      "key": "right",
+      "target": "오른쪽",
+      "en": "right side / direction",
+      "ar": "جهة اليمين",
+      "introduced_in": 2
+    },
+    {
+      "key": "left",
+      "target": "왼쪽",
+      "en": "left side / direction",
+      "ar": "جهة اليسار",
+      "introduced_in": 2
+    },
+    {
+      "key": "straight",
+      "target": "똑바로",
+      "en": "straight ahead (direction)",
+      "ar": "إلى الأمام مباشرة كاتجاه",
+      "introduced_in": 2
+    },
+    {
+      "key": "bus",
+      "target": "버스",
+      "en": "bus",
+      "ar": "حافلة",
+      "introduced_in": 2
+    },
+    {
+      "key": "train",
+      "target": "기차",
+      "en": "train",
+      "ar": "قطار",
+      "introduced_in": 2
+    },
+    {
+      "key": "right_go",
+      "target": "오른쪽으로 가요.",
+      "en": "I go to the right.",
+      "ar": "أتجه إلى اليمين.",
+      "introduced_in": 2,
+      "tokens": [
+        "오른쪽으로",
+        "가요."
+      ]
+    },
+    {
+      "key": "left_go",
+      "target": "왼쪽으로 가요.",
+      "en": "I go to the left.",
+      "ar": "أتجه إلى اليسار.",
+      "introduced_in": 2,
+      "tokens": [
+        "왼쪽으로",
+        "가요."
+      ]
+    },
+    {
+      "key": "station_toward",
+      "target": "역 쪽으로 가요.",
+      "en": "I go toward the station.",
+      "ar": "أتجه نحو المحطة.",
+      "introduced_in": 2,
+      "tokens": [
+        "역",
+        "쪽으로",
+        "가요."
+      ]
+    },
+    {
+      "key": "bank_where",
+      "target": "은행은 어디예요?",
+      "en": "Where is the bank?",
+      "ar": "أين المصرف؟",
+      "introduced_in": 3,
+      "tokens": [
+        "은행은",
+        "어디예요?"
+      ]
+    },
+    {
+      "key": "hospital_go",
+      "target": "병원에 가요.",
+      "en": "I go to the hospital.",
+      "ar": "أذهب إلى المستشفى.",
+      "introduced_in": 3,
+      "tokens": [
+        "병원에",
+        "가요."
+      ]
+    },
+    {
+      "key": "post_go",
+      "target": "우체국에 가요.",
+      "en": "I go to the post office.",
+      "ar": "أذهب إلى مكتب البريد.",
+      "introduced_in": 3,
+      "tokens": [
+        "우체국에",
+        "가요."
+      ]
+    },
+    {
+      "key": "park_toward",
+      "target": "공원 쪽으로 가요.",
+      "en": "I go toward the park.",
+      "ar": "أتجه نحو الحديقة العامة.",
+      "introduced_in": 3,
+      "tokens": [
+        "공원",
+        "쪽으로",
+        "가요."
+      ]
+    },
+    {
+      "key": "this_side",
+      "target": "이쪽",
+      "en": "this side / way near the speaker",
+      "ar": "هذه الجهة القريبة من المتكلم",
+      "introduced_in": 3
+    },
+    {
+      "key": "far_side",
+      "target": "저쪽",
+      "en": "that side / way far from speaker and listener",
+      "ar": "تلك الجهة البعيدة عن المتكلم والمخاطَب",
+      "introduced_in": 3
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Places and destinations",
+      "title_ar": "الأماكن والوجهات",
+      "title_target": "도시의 장소와 목적지",
+      "can_do": "Recognize town places, ask where the station is and state a park destination.",
+      "can_do_ar": "تمييز أماكن المدينة والسؤال عن المحطة وذكر الحديقة كوجهة.",
+      "grammar_and_function": [
+        "어디예요?",
+        "destination 에",
+        "가요"
+      ],
+      "explanation": "역은 어디예요? asks where the station is. 어디예요 is the polite question form used here, with no space within that word. 공원에 가요 uses 에 for the destination, unlike its existence-location use in unit 5 and clock-time use in unit 4. 가요 is the taught polite form of 가다. The same short form can serve different conversational functions; our English/Arabic meanings explicitly identify a first-person route statement. Retrieve café requests/preferences before new place practice.",
+      "explanation_ar": "تسأل 역은 어디예요? عن مكان المحطة. 어디예요 صيغة السؤال المهذبة المستخدمة هنا دون مسافة داخل الكلمة. تستخدم 공원에 가요 أداة 에 للوجهة، بخلاف استعمالها لمكان الوجود في الوحدة 5 ولوقت الساعة في الوحدة 4. 가요 صيغة 가다 المهذبة المدرّسة. قد تؤدي الصيغة القصيرة وظائف حوارية مختلفة؛ توضح معاني الإنجليزية والعربية خبر مسار بضمير المتكلم. استرجع طلبات المقهى وتفضيلاته قبل التدريب الجديد."
+    },
+    {
+      "title": "Right, left and toward a place",
+      "title_ar": "اليمين واليسار والاتجاه نحو مكان",
+      "title_target": "방향과 장소 쪽",
+      "can_do": "Distinguish right/left movement and a route toward the station.",
+      "can_do_ar": "تمييز الحركة يمينًا ويسارًا والمسار نحو المحطة.",
+      "grammar_and_function": [
+        "(으)로 direction",
+        "쪽",
+        "오른쪽 / 왼쪽"
+      ],
+      "explanation": "Direction uses 로 after a vowel or ㄹ, and 으로 after other final consonants. 오른쪽 and 왼쪽 end with ㄱ, so these taught forms use 으로. 쪽 can express the side or direction of a reference place: keep a space in 역 쪽으로. The direction wording emphasizes heading toward a place rather than asserting arrival. 에 is also grammatical with many destinations, so it is not used as a supposedly wrong equivalent answer. Right/left refer to the fictional traveller’s facing direction. Bus/train names are vocabulary only; transport-by grammar is not assessed here.",
+      "explanation_ar": "يُستخدم 로 للاتجاه بعد متحرك أوㄹ، و으로 بعد السواكن النهائية الأخرى. تنتهي 오른쪽 و왼쪽 بـㄱ، فتستخدم الصيغ المدرّسة 으로. قد تعبر 쪽 عن جهة مكان مرجعي: أبقِ مسافة في 역 쪽으로. تؤكد صيغة الاتجاه التوجه نحو المكان، لا تحقق الوصول. تكون 에 صحيحة أيضًا مع وجهات كثيرة، لذلك لا تُستخدم كإجابة مكافئة مفترض أنها خاطئة. اليمين واليسار بحسب اتجاه نظر المسافر الخيالي. اسما الحافلة والقطار مفردات فقط؛ لا تُقيّم قواعد التعبير عن وسيلة النقل هنا."
+    },
+    {
+      "title": "Following a fictional route",
+      "title_ar": "اتباع مسار خيالي",
+      "title_target": "가상의 길 따라가기",
+      "can_do": "Ask about a bank, state taught destinations and distinguish the indicated sides.",
+      "can_do_ar": "السؤال عن المصرف وذكر الوجهات المدرّسة وتمييز الجهات المشار إليها.",
+      "grammar_and_function": [
+        "어디예요?",
+        "에 가요",
+        "place 쪽으로 가요",
+        "이쪽 / 저쪽"
+      ],
+      "explanation": "Use the bank question and hospital/post-office destination statements exactly as taught. 공원 쪽으로 가요 heads toward the park. 이쪽 points to the side near the speaker and 저쪽 to the side far from both people in the specified physical scene; they are complete words here, unlike the separate determiners 이/저 before 방 in unit 5. This lesson contains route statements, not a new imperative conjugation. It does not supply real directions or transport schedules.",
+      "explanation_ar": "استخدم سؤال المصرف وخبري الذهاب إلى المستشفى والبريد كما دُرّسا. تتجه 공원 쪽으로 가요 نحو الحديقة. تشير 이쪽 إلى الجهة القريبة من المتكلم و저쪽 إلى الجهة البعيدة عن الشخصين في المشهد المكاني المحدد؛ هما كلمتان كاملتان هنا، بخلاف محددي الاسم المنفصلين 이 و저 قبل 방 في الوحدة 5. يحتوي الدرس على أخبار مسارات، لا تصريف أمر جديد. لا يقدم إرشادات طريق واقعية أو مواعيد نقل."
+    },
+    {
+      "title": "Unit 7 checkpoint",
+      "title_ar": "مراجعة الوحدة 7",
+      "title_target": "단원 복습 7",
+      "can_do": "Use taught questions, destinations and explicit directional meanings without new words.",
+      "can_do_ar": "استخدام الأسئلة والوجهات ومعاني الاتجاه المدرّسة الواضحة دون كلمات جديدة.",
+      "grammar_and_function": [
+        "어디",
+        "에 가요",
+        "(으)로 / 쪽",
+        "right / left"
+      ],
+      "explanation": "Review the fictional routes with stated meanings. Distinguish location questions from destination and direction statements. No real maps, imperative forms or new transport grammar are introduced. The syllabus nasalization sound objective remains pending recorded examples and independent pronunciation review.",
+      "explanation_ar": "راجع المسارات الخيالية بالمعاني المحددة. ميز أسئلة المكان من أخبار الوجهة والاتجاه. لا تُضاف خرائط واقعية أو صيغ أمر أو قواعد نقل جديدة. ما زال هدف الأنفنة في المنهج ينتظر أمثلة مسجلة ومراجعة مستقلة للنطق."
+    }
+  ],
+  "pragmatics_en": "Fictional traveller’s facing direction; no real route, safety or transport schedule. Route statements do not certify imperative-form competence.",
+  "pragmatics_ar": "اتجاه نظر مسافر خيالي؛ لا مسار أو سلامة أو مواعيد نقل واقعية. لا تثبت أخبار المسار إتقان صيغ الأمر.",
+  "sources": [
+    {
+      "url": "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=85761&nation=eng",
+      "use": "Official directional 로 and vowel/ㄹ attachment reference."
+    },
+    {
+      "url": "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=86572",
+      "use": "Official destination 에 scope reference."
+    }
+  ],
+  "release_blockers": [
+    "Independent Korean/Arabic/level/platform review pending.",
+    "No recordings by owner instruction; listening unavailable.",
+    "Proposed 10/8/6 entries require resolution of conflicting architecture vocabulary limits.",
+    "Nasalization objective, ASR equivalence, route illustrations and authenticated web/Flutter not verified.",
+    "Limited directions unit only; units 8–12 unfinished."
+  ],
+  "script_reference": {
+    "sound_objective": "nasalization",
+    "status": "NOT VERIFIED — recorded examples and independent pronunciation review pending",
+    "note": "Canonical Hangul word spacing only; no new sound model or pronunciation certification.",
+    "note_ar": "مسافات الكلمات المكتوبة بالهانغول فقط؛ لا نموذج صوت جديد أو اعتماد للنطق."
+  }
+}

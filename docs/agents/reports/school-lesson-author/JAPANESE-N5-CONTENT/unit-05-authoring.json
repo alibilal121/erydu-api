@@ -1,0 +1,336 @@
+{
+  "status": "ORIGINAL AUTHORING DRAFT — not imported or published; reviews pending",
+  "locale": "ja-JP",
+  "course_id": "japanese-n5",
+  "unit_id": "jpn-n5-u05",
+  "vocabulary": [
+    {
+      "key": "home",
+      "target": "いえ",
+      "en": "house / home",
+      "ar": "بيت",
+      "introduced_in": 1
+    },
+    {
+      "key": "room",
+      "target": "へや",
+      "en": "room",
+      "ar": "غرفة",
+      "introduced_in": 1
+    },
+    {
+      "key": "desk",
+      "target": "つくえ",
+      "en": "desk",
+      "ar": "مكتب",
+      "introduced_in": 1
+    },
+    {
+      "key": "chair",
+      "target": "いす",
+      "en": "chair",
+      "ar": "كرسي",
+      "introduced_in": 1
+    },
+    {
+      "key": "bed",
+      "target": "ベッド",
+      "en": "bed",
+      "ar": "سرير",
+      "introduced_in": 1
+    },
+    {
+      "key": "kitchen",
+      "target": "だいどころ",
+      "en": "kitchen",
+      "ar": "مطبخ",
+      "introduced_in": 1
+    },
+    {
+      "key": "window",
+      "target": "まど",
+      "en": "window",
+      "ar": "نافذة",
+      "introduced_in": 1
+    },
+    {
+      "key": "door",
+      "target": "ドア",
+      "en": "door",
+      "ar": "باب",
+      "introduced_in": 1
+    },
+    {
+      "key": "desk_room",
+      "target": "へやにつくえがあります。",
+      "en": "There is a desk in the room.",
+      "ar": "يوجد مكتب في الغرفة.",
+      "introduced_in": 1,
+      "tokens": [
+        "へや",
+        "に",
+        "つくえ",
+        "が",
+        "あります。"
+      ]
+    },
+    {
+      "key": "cat_room",
+      "target": "へやにねこがいます。",
+      "en": "There is a cat in the room.",
+      "ar": "توجد قطة في الغرفة.",
+      "introduced_in": 1,
+      "tokens": [
+        "へや",
+        "に",
+        "ねこ",
+        "が",
+        "います。"
+      ]
+    },
+    {
+      "key": "above",
+      "target": "うえ",
+      "en": "above / on top",
+      "ar": "فوق",
+      "introduced_in": 2
+    },
+    {
+      "key": "below",
+      "target": "した",
+      "en": "below / underneath",
+      "ar": "تحت",
+      "introduced_in": 2
+    },
+    {
+      "key": "this",
+      "target": "これ",
+      "en": "this object near the speaker",
+      "ar": "هذا الشيء القريب من المتكلم",
+      "introduced_in": 2
+    },
+    {
+      "key": "that_you",
+      "target": "それ",
+      "en": "that object near the listener in this pointing scene",
+      "ar": "ذلك الشيء القريب من المخاطَب في مشهد الإشارة هذا",
+      "introduced_in": 2
+    },
+    {
+      "key": "that_far",
+      "target": "あれ",
+      "en": "that object far from both people in this pointing scene",
+      "ar": "ذلك الشيء البعيد عن المتكلم والمخاطَب في مشهد الإشارة هذا",
+      "introduced_in": 2
+    },
+    {
+      "key": "book_above",
+      "target": "つくえのうえにほんがあります。",
+      "en": "There is a book on the desk.",
+      "ar": "يوجد كتاب فوق المكتب.",
+      "introduced_in": 2,
+      "tokens": [
+        "つくえ",
+        "の",
+        "うえ",
+        "に",
+        "ほん",
+        "が",
+        "あります。"
+      ]
+    },
+    {
+      "key": "cat_below",
+      "target": "つくえのしたにねこがいます。",
+      "en": "There is a cat under the desk.",
+      "ar": "توجد قطة تحت المكتب.",
+      "introduced_in": 2,
+      "tokens": [
+        "つくえ",
+        "の",
+        "した",
+        "に",
+        "ねこ",
+        "が",
+        "います。"
+      ]
+    },
+    {
+      "key": "this_chair",
+      "target": "これはいすです。",
+      "en": "This object near me is a chair.",
+      "ar": "هذا الشيء القريب مني كرسي.",
+      "introduced_in": 2,
+      "tokens": [
+        "これ",
+        "は",
+        "いす",
+        "です。"
+      ]
+    },
+    {
+      "key": "here",
+      "target": "ここ",
+      "en": "here near the speaker",
+      "ar": "هنا بالقرب من المتكلم",
+      "introduced_in": 3
+    },
+    {
+      "key": "there_you",
+      "target": "そこ",
+      "en": "there near the listener in this pointing scene",
+      "ar": "هناك بالقرب من المخاطَب في مشهد الإشارة هذا",
+      "introduced_in": 3
+    },
+    {
+      "key": "there_far",
+      "target": "あそこ",
+      "en": "over there far from both people in this pointing scene",
+      "ar": "هناك بعيدًا عن المتكلم والمخاطَب في مشهد الإشارة هذا",
+      "introduced_in": 3
+    },
+    {
+      "key": "here_kitchen",
+      "target": "ここはだいどころです。",
+      "en": "This place near me is the kitchen.",
+      "ar": "هذا المكان القريب مني هو المطبخ.",
+      "introduced_in": 3,
+      "tokens": [
+        "ここ",
+        "は",
+        "だいどころ",
+        "です。"
+      ]
+    },
+    {
+      "key": "bed_there",
+      "target": "そこにベッドがあります。",
+      "en": "There is a bed there near you in this pointing scene.",
+      "ar": "يوجد سرير هناك بالقرب منك في مشهد الإشارة هذا.",
+      "introduced_in": 3,
+      "tokens": [
+        "そこ",
+        "に",
+        "ベッド",
+        "が",
+        "あります。"
+      ]
+    },
+    {
+      "key": "chair_far",
+      "target": "あそこにいすがあります。",
+      "en": "There is a chair over there far from both of us in this pointing scene.",
+      "ar": "يوجد كرسي هناك بعيدًا عنا كِلينا في مشهد الإشارة هذا.",
+      "introduced_in": 3,
+      "tokens": [
+        "あそこ",
+        "に",
+        "いす",
+        "が",
+        "あります。"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Rooms and objects",
+      "title_ar": "الغرف والأشياء",
+      "title_target": "へやともの",
+      "can_do": "Name taught home objects and locate a desk or a cat in a room.",
+      "can_do_ar": "تسمية الأشياء المنزلية المدرّسة وتحديد وجود مكتب أو قطة في غرفة.",
+      "grammar_and_function": [
+        "location に",
+        "entity が",
+        "あります / います"
+      ],
+      "explanation": "In these existence statements, place に tells where the entity is and が identifies it. Use あります for the desk and います for the cat. The assessed contrast concerns ordinary objects versus people and animals; do not extend it to a blanket rule for all living things such as plants. ベッド and ドア use katakana. The cat word ねこ was introduced in unit 3. This is location/existence, unlike action-place で taught with studying in unit 4. Events and other advanced uses of あります are outside this lesson.",
+      "explanation_ar": "في عبارات الوجود هنا تحدد に المكان، وتحدد が الشيء أو الكائن الموجود. نستخدم あります للمكتب وいます للقطة. المقارنة المقيمة بين الأشياء العادية والأشخاص والحيوانات؛ لا تعممها على جميع الكائنات الحية كالنباتات. تُكتب ベッド وドア بالكاتاكانا. سبق تدريس ねこ في الوحدة 3. هذا تحديد للمكان والوجود، بخلاف で لمكان فعل الدراسة في الوحدة 4. الأحداث والاستعمالات المتقدمة لـあります خارج هذا الدرس."
+    },
+    {
+      "title": "Position and pointing to objects",
+      "title_ar": "الموقع والإشارة إلى الأشياء",
+      "title_target": "いちとものをさすこと",
+      "can_do": "Locate a book on a desk or a cat underneath it, and distinguish the taught pointing words.",
+      "can_do_ar": "تحديد مكان كتاب فوق المكتب أو قطة تحته وتمييز كلمات الإشارة المدرّسة.",
+      "grammar_and_function": [
+        "noun の うえ / した",
+        "これ / それ / あれ"
+      ],
+      "explanation": "Attach の to the reference object before うえ or した, then に to locate the book or cat. For this unit, imagine two people at different positions: これ points to an object near the speaker, それ to one near the listener, and あれ to one far from both. These words stand alone as object expressions, not directly before a noun; この/その/あの are different forms and are not assessed here. Discourse reference and shared territory can change the pointing interpretation; our prompts state the physical scene explicitly. ほん is retrieved from unit 3 and the unit 4 reading phrase.",
+      "explanation_ar": "أضف の بعد الشيء المرجعي وقبل うえ أوした، ثم に لتحديد مكان الكتاب أو القطة. نتخيل في هذه الوحدة شخصين في موضعين مختلفين: تشير これ إلى شيء قرب المتكلم، وそれ إلى شيء قرب المخاطَب، وあれ إلى شيء بعيد عنهما. تستقل هذه الكلمات للإشارة إلى الأشياء ولا تأتي مباشرة قبل الاسم؛ この وその وあの صيغ مختلفة غير مقيمة هنا. قد يغير السياق الكلامي أو المجال المشترك تفسير الإشارة؛ لذلك توضح الأسئلة المشهد المكاني صراحة. نسترجع ほん من الوحدة 3 وعبارة القراءة في الوحدة 4."
+    },
+    {
+      "title": "Showing places in a home",
+      "title_ar": "الإشارة إلى الأماكن في البيت",
+      "title_target": "いえのばしょ",
+      "can_do": "Identify a kitchen and locate a bed or chair using an explicit pointing scene.",
+      "can_do_ar": "تحديد المطبخ وموقع سرير أو كرسي وفق مشهد إشارة واضح.",
+      "grammar_and_function": [
+        "ここ / そこ / あそこ",
+        "place は noun です",
+        "existence location に"
+      ],
+      "explanation": "ここ, そこ and あそこ point to places, while これ, それ and あれ point to objects. Keep the same two-person physical scene: here near the speaker, there near the listener, and over there away from both. ここはだいどころです identifies the nearby place; そこにベッドがあります locates an object. The sentences do not describe actions performed there. This unit does not teach all possible discourse uses of these pointing words.",
+      "explanation_ar": "تشير ここ وそこ وあそこ إلى الأماكن، بينما تشير これ وそれ وあれ إلى الأشياء. حافظ على المشهد المكاني نفسه لشخصين: هنا قرب المتكلم، وهناك قرب المخاطَب، وهناك بعيدًا عن كليهما. تحدد ここはだいどころです هوية المكان القريب؛ وتحدد そこにベッドがあります وجود سرير في مكان. لا تصف العبارات أفعالًا تؤدى هناك. لا تدرس الوحدة كل الاستعمالات الكلامية الممكنة لهذه الكلمات."
+    },
+    {
+      "title": "Unit 5 checkpoint",
+      "title_ar": "مراجعة الوحدة 5",
+      "title_target": "まとめ 5",
+      "can_do": "Combine taught existence, position and pointing forms without new words.",
+      "can_do_ar": "الجمع بين صيغ الوجود والموقع والإشارة المدرّسة دون كلمات جديدة.",
+      "grammar_and_function": [
+        "に / が",
+        "あります / います",
+        "のうえ / のした",
+        "object versus place pointing"
+      ],
+      "explanation": "Review only the taught home scenes. Read the stated location and the speaker/listener positions before selecting a pointing word. The cat and desk determine the taught existence-verb contrast; semantic context distinguishes above from underneath. Retrieve the unit 4 drinking and reading statements, and do not substitute action-place で for the existence-location に in these statements.",
+      "explanation_ar": "راجع مشاهد البيت المدرّسة فقط. اقرأ المكان المحدد وموضعي المتكلم والمخاطَب قبل اختيار كلمة الإشارة. تحدد القطة والمكتب المقارنة المدرّسة بين فعلي الوجود؛ ويميز المعنى بين فوق وتحت. استرجع عبارتي الشرب والقراءة من الوحدة 4، ولا تستبدل に لتحديد مكان الوجود بـで لمكان الفعل في هذه العبارات."
+    }
+  ],
+  "pragmatics_en": "Use a fictional home and explicitly separated speaker/listener positions. No assumption about the learner’s housing or possessions. Pointing expressions are taught in limited physical scenes, not as universal one-word translation equivalents.",
+  "pragmatics_ar": "استخدم بيتًا خياليًا وموضعين محددين للمتكلم والمخاطَب. لا تفترض نوع سكن المتعلم أو ممتلكاته. تُدرس كلمات الإشارة في مشاهد مكانية محدودة، لا كمقابلات ترجمة عامة ثابتة.",
+  "sources": [
+    {
+      "url": "https://www.kyozai.jpf.go.jp/kyozai/material/BTS00160/ja/render.do",
+      "use": "JF existence location and entity grammar consulted; original situations."
+    },
+    {
+      "url": "https://kotoba.ninjal.ac.jp/qa/yokuaru/qa-62/",
+      "use": "NINJAL deictic context distinctions; not all uses are assessed."
+    },
+    {
+      "url": "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kyoiku/china_kikokusha/pdf/seikatsu/division_03.pdf",
+      "use": "Official physical speaker/listener pointing scope; no textbook exercises copied."
+    }
+  ],
+  "release_blockers": [
+    "Independent Japanese/Arabic/level/platform review pending.",
+    "No recordings by owner instruction; listening unavailable.",
+    "Proposed 10/8/6 entries require resolution of conflicting architecture vocabulary limits.",
+    "Kanji reading aids, pointing-scene images, ASR equivalence and authenticated web/Flutter are not verified.",
+    "Limited home/location unit only; units 6–12 unfinished."
+  ],
+  "script_reference": {
+    "number_kanji": [
+      {
+        "target": "一",
+        "reading": "いち",
+        "meaning": "one"
+      },
+      {
+        "target": "二",
+        "reading": "に",
+        "meaning": "two"
+      },
+      {
+        "target": "三",
+        "reading": "さん",
+        "meaning": "three"
+      }
+    ],
+    "note": "Isolated number-reading reference, not a general counter rule. Numeral handwriting, furigana and ASR not verified. Exercises use kana and taught katakana.",
+    "note_ar": "مرجع لقراءة الأعداد منفردة، لا قاعدة عامة للعدادات. الكتابة اليدوية والفوريغانا والتعرف الصوتي غير متحقق منها. تستخدم الأسئلة الكانا والكاتاكانا المدرّسة."
+  }
+}

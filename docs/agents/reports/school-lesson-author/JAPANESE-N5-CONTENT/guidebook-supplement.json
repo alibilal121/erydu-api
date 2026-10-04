@@ -1,0 +1,768 @@
+{
+  "status": "ORIGINAL AUTHORING DRAFT — independent G2/G3/G4/G5 review pending",
+  "language": "japanese",
+  "units": {
+    "1": {
+      "grammar_notes": [
+        {
+          "rule": "Use は to mark the topic and です for a polite noun predicate.",
+          "rule_ar": "استخدم は لموضوع الجملة وです للخبر الاسمي المهذب.",
+          "common_mistake": "Do not replace the written topic particle は with わ.",
+          "common_mistake_ar": "لا تستبدل أداة الموضوع المكتوبة は بـわ.",
+          "example_refs": [
+            {
+              "unit": 1,
+              "id_suffix": "u01-v10"
+            },
+            {
+              "unit": 1,
+              "id_suffix": "u01-v13"
+            }
+          ]
+        },
+        {
+          "rule": "Keep か in the taught name question; a name plus です gives a polite reply.",
+          "rule_ar": "أبقِ か في سؤال الاسم المدرّس؛ الاسم مع です جواب مهذب.",
+          "common_mistake": "A question is not the same utterance as the short name reply.",
+          "common_mistake_ar": "السؤال ليس العبارة نفسها التي تجيب بالاسم باختصار.",
+          "example_refs": [
+            {
+              "unit": 1,
+              "id_suffix": "u01-v11"
+            },
+            {
+              "unit": 1,
+              "id_suffix": "u01-v12"
+            }
+          ]
+        },
+        {
+          "rule": "Choose the first-meeting and introduction formulas for their social function.",
+          "rule_ar": "اختر عبارات اللقاء الأول والتعارف بحسب وظيفتها الاجتماعية.",
+          "common_mistake": "Do not repeat the first-meeting formula at every later meeting.",
+          "common_mistake_ar": "لا تكرر عبارة اللقاء الأول في كل لقاء لاحق.",
+          "example_refs": [
+            {
+              "unit": 1,
+              "id_suffix": "u01-v09"
+            },
+            {
+              "unit": 1,
+              "id_suffix": "u01-v15"
+            }
+          ]
+        }
+      ],
+      "contrast_box": {
+        "text": "English uses a form of be in these name statements; Arabic may omit a present-tense copula, but the taught polite Japanese reply still keeps です.",
+        "text_ar": "تستعمل الإنجليزية فعل الكينونة في أخبار الاسم هذه؛ وقد تحذف العربية الرابطة في الحاضر، لكن الجواب الياباني المهذب المدرّس يحتفظ بـです."
+      },
+      "pronunciation_tip": {
+        "text": "The written greeting こんにちは ends in は, and the topic は is pronounced wa; these are written-form cues, not recorded pronunciation assessment.",
+        "text_ar": "تنتهي التحية المكتوبة こんにちは بـは، وتُنطق أداة الموضوع は بصوت وا؛ هذه إشارات كتابية وليست تقييمًا للنطق المسجل."
+      },
+      "phrase_review_refs": []
+    },
+    "2": {
+      "grammar_notes": [
+        {
+          "rule": "A nationality expression ends in じん, while さん follows another person’s name.",
+          "rule_ar": "تنتهي عبارة الجنسية بـじん، وتأتي さん بعد اسم شخص آخر.",
+          "common_mistake": "Do not add さん to your own name when introducing yourself.",
+          "common_mistake_ar": "لا تضف さん إلى اسمك عند تقديم نفسك.",
+          "example_refs": [
+            {
+              "unit": 2,
+              "key": "introduce_sara"
+            },
+            {
+              "unit": 2,
+              "key": "i_am_iraqi"
+            }
+          ]
+        },
+        {
+          "rule": "State the fictional age with a taught number and さい.",
+          "rule_ar": "اذكر العمر الخيالي باستعمال عدد مدرّس مع さい.",
+          "common_mistake": "Do not treat the age word as a telephone-number reading.",
+          "common_mistake_ar": "لا تعامل كلمة العمر كقراءة لرقم هاتف.",
+          "example_refs": [
+            {
+              "unit": 2,
+              "key": "i_am_twenty_three"
+            },
+            {
+              "unit": 2,
+              "key": "how_old"
+            }
+          ]
+        },
+        {
+          "rule": "Use the taught contact question and の to link a person to their address.",
+          "rule_ar": "استعمل سؤال التواصل المدرّس وの لربط الشخص بعنوانه.",
+          "common_mistake": "Practice the example.com address, not the learner’s real contact details.",
+          "common_mistake_ar": "تدرب على عنوان example.com لا بيانات تواصل المتعلم الحقيقية.",
+          "example_refs": [
+            {
+              "unit": 2,
+              "key": "ask_email"
+            },
+            {
+              "unit": 2,
+              "key": "my_email"
+            }
+          ]
+        }
+      ],
+      "contrast_box": {
+        "text": "English possessives and Arabic possessive constructions do not remove Japanese の from the taught relation; nationality and language names are distinct.",
+        "text_ar": "لا تلغي ملكية الإنجليزية أو الإضافة العربية の من العلاقة اليابانية المدرّسة؛ وتختلف أسماء الجنسيات عن أسماء اللغات."
+      },
+      "pronunciation_tip": {
+        "text": "Keep the long-vowel mark in メール and the full written age ending さい; do not infer irregular age readings from one example.",
+        "text_ar": "أبقِ علامة المد في メール ونهاية العمر المكتوبة さい كاملة؛ لا تستنتج قراءات الأعمار الخاصة من مثال واحد."
+      },
+      "phrase_review_refs": [
+        {
+          "unit": 1,
+          "id_suffix": "u01-v01"
+        }
+      ]
+    },
+    "3": {
+      "grammar_notes": [
+        {
+          "rule": "When talking about your own parents to outsiders, use the taught own-family terms.",
+          "rule_ar": "عند الحديث عن والديك للآخرين استعمل ألفاظ أسرة المتكلم المدرّسة.",
+          "common_mistake": "Do not switch the own-family and respectful other-family labels in the stated role.",
+          "common_mistake_ar": "لا تبدل ألفاظ أسرة المتكلم وألفاظ أسرة الآخرين المحترمة في الدور المحدد.",
+          "example_refs": [
+            {
+              "unit": 3,
+              "key": "my_father"
+            },
+            {
+              "unit": 3,
+              "key": "my_mother"
+            }
+          ]
+        },
+        {
+          "rule": "Use います for the taught person and あります for the taught book.",
+          "rule_ar": "استخدم います للشخص المدرّس وあります للكتاب المدرّس.",
+          "common_mistake": "The two existence predicates are not interchangeable in these examples.",
+          "common_mistake_ar": "لا يمكن تبديل خبري الوجود في هذين المثالين.",
+          "example_refs": [
+            {
+              "unit": 3,
+              "key": "friend_exists"
+            },
+            {
+              "unit": 3,
+              "key": "book_exists"
+            }
+          ]
+        },
+        {
+          "rule": "Use と to join family nouns and の to express the stated relationship.",
+          "rule_ar": "استخدم と لربط أسماء الأسرة وの للعلاقة المذكورة.",
+          "common_mistake": "A statement of having a relative is not the same task as identifying a photograph.",
+          "common_mistake_ar": "خبر وجود قريب ليس المهمة نفسها التي تحدد شخصًا في صورة.",
+          "example_refs": [
+            {
+              "unit": 3,
+              "key": "parents"
+            },
+            {
+              "unit": 3,
+              "key": "my_family"
+            }
+          ]
+        }
+      ],
+      "contrast_box": {
+        "text": "English and Arabic family nouns do not encode the same own-family versus respectful reference choices; follow the fictional speaker’s role.",
+        "text_ar": "لا ترمز أسماء الأسرة الإنجليزية والعربية إلى اختيارات أسرة المتكلم والإشارة المحترمة بالطريقة اليابانية نفسها؛ اتبع دور المتكلم الخيالي."
+      },
+      "pronunciation_tip": {
+        "text": "Read each family word as taught; kana spelling is a cue, and accent or natural pacing still requires reviewed audio.",
+        "text_ar": "اقرأ كل كلمة أسرية كما تعلمتها؛ تهجئة الكانا إشارة، وما زال النبر والإيقاع الطبيعي يتطلبان صوتًا مراجعًا."
+      },
+      "phrase_review_refs": []
+    },
+    "4": {
+      "grammar_notes": [
+        {
+          "rule": "Put を after the object of the taught drinking or reading action.",
+          "rule_ar": "ضع を بعد مفعول فعل الشرب أو القراءة المدرّس.",
+          "common_mistake": "Do not use the action-place marker in place of the object marker.",
+          "common_mistake_ar": "لا تستبدل أداة مكان الفعل بأداة المفعول.",
+          "example_refs": [
+            {
+              "unit": 4,
+              "key": "drink_water"
+            },
+            {
+              "unit": 4,
+              "key": "read_book"
+            }
+          ]
+        },
+        {
+          "rule": "Use the taught 7:30 reading and に for the specified clock time.",
+          "rule_ar": "استخدم قراءة 7:30 المدرّسة وに للوقت المحدد.",
+          "common_mistake": "Do not assume all minute readings are regular after learning this one.",
+          "common_mistake_ar": "لا تفترض انتظام قراءات الدقائق كلها بعد تعلم هذه القراءة.",
+          "example_refs": [
+            {
+              "unit": 4,
+              "key": "wake_730"
+            },
+            {
+              "unit": 4,
+              "key": "wake_am"
+            }
+          ]
+        },
+        {
+          "rule": "Use で for the study location and から/まで for the work interval.",
+          "rule_ar": "استخدم で لمكان الدراسة وから/まで لفترة العمل.",
+          "common_mistake": "Clock-time に and action-place で have different roles here.",
+          "common_mistake_ar": "تختلف وظيفة に للوقت عن で لمكان الفعل هنا.",
+          "example_refs": [
+            {
+              "unit": 4,
+              "key": "study_school"
+            },
+            {
+              "unit": 4,
+              "key": "work_range"
+            }
+          ]
+        }
+      ],
+      "contrast_box": {
+        "text": "The English or Arabic word order does not dictate Japanese order: the taught object precedes its verb, and its particle stays with that role.",
+        "text_ar": "لا يفرض ترتيب الإنجليزية أو العربية ترتيب اليابانية: يسبق المفعول المدرّس فعله وتبقى أداته مرتبطة بوظيفته."
+      },
+      "pronunciation_tip": {
+        "text": "The object particle を is pronounced o here; keep its written form, and preserve the small っ in the taught minute reading.",
+        "text_ar": "تُنطق أداة المفعول を بصوت أو هنا؛ أبقِ كتابتها واحفظ っ الصغيرة في قراءة الدقائق المدرّسة."
+      },
+      "phrase_review_refs": [
+        {
+          "unit": 3,
+          "key": "parents"
+        },
+        {
+          "unit": 3,
+          "key": "my_family"
+        }
+      ]
+    },
+    "5": {
+      "grammar_notes": [
+        {
+          "rule": "Mark the place with に before the taught existence statement.",
+          "rule_ar": "حدد المكان بـに قبل خبر الوجود المدرّس.",
+          "common_mistake": "Use the object or animal predicate specified by the taught example.",
+          "common_mistake_ar": "استخدم خبر الشيء أو الحيوان الذي يحدده المثال المدرّس.",
+          "example_refs": [
+            {
+              "unit": 5,
+              "key": "desk_room"
+            },
+            {
+              "unit": 5,
+              "key": "cat_room"
+            }
+          ]
+        },
+        {
+          "rule": "Link a reference object and position word with の.",
+          "rule_ar": "اربط الشيء المرجعي وكلمة الموقع بـの.",
+          "common_mistake": "Above and below refer to the stated desk, not the page layout.",
+          "common_mistake_ar": "يعود أعلى وأسفل إلى المكتب المحدد لا إلى تخطيط الصفحة.",
+          "example_refs": [
+            {
+              "unit": 5,
+              "key": "book_above"
+            },
+            {
+              "unit": 5,
+              "key": "cat_below"
+            }
+          ]
+        },
+        {
+          "rule": "Choose the taught here/there expression from the physical pointing scene.",
+          "rule_ar": "اختر عبارة هنا أو هناك المدرّسة من مشهد الإشارة المكاني.",
+          "common_mistake": "Do not choose a demonstrative without knowing the speaker’s location.",
+          "common_mistake_ar": "لا تختر إشارة دون معرفة موضع المتكلم.",
+          "example_refs": [
+            {
+              "unit": 5,
+              "key": "here_kitchen"
+            },
+            {
+              "unit": 5,
+              "key": "bed_there"
+            }
+          ]
+        }
+      ],
+      "contrast_box": {
+        "text": "English there is/are and Arabic location sentences do not decide between Japanese います and あります; use the taught referent and scene.",
+        "text_ar": "لا يحدد تركيب there is/are الإنجليزي أو جملة المكان العربية الاختيار بين います وあります؛ استعمل المرجع والمشهد المدرّسين."
+      },
+      "pronunciation_tip": {
+        "text": "Keep katakana in ベッド, including the small ッ; a written cue cannot replace hearing the consonant timing.",
+        "text_ar": "أبقِ الكاتاكانا في ベッド بما فيها ッ الصغيرة؛ لا تعوض الإشارة الكتابية سماع توقيت الساكن."
+      },
+      "phrase_review_refs": []
+    },
+    "6": {
+      "grammar_notes": [
+        {
+          "rule": "Use the taught item plus をください for a service request.",
+          "rule_ar": "استعمل العنصر المدرّس مع をください لطلب خدمة.",
+          "common_mistake": "A request for an item is not a statement that it is being eaten or drunk.",
+          "common_mistake_ar": "طلب عنصر ليس خبرًا بأنه يؤكل أو يشرب.",
+          "example_refs": [
+            {
+              "unit": 6,
+              "key": "coffee_please"
+            },
+            {
+              "unit": 6,
+              "key": "cake_please"
+            }
+          ]
+        },
+        {
+          "rule": "Use が with the taught preference or desire predicate.",
+          "rule_ar": "استخدم が مع خبر التفضيل أو الرغبة المدرّس.",
+          "common_mistake": "Do not copy the object を from an eating action into these preference phrases.",
+          "common_mistake_ar": "لا تنسخ を للمفعول من فعل الأكل إلى عبارات التفضيل هذه.",
+          "example_refs": [
+            {
+              "unit": 6,
+              "key": "tea_like"
+            },
+            {
+              "unit": 6,
+              "key": "water_want"
+            }
+          ]
+        },
+        {
+          "rule": "Use the taught general counting forms in the stated café request.",
+          "rule_ar": "استخدم صيغ العد العامة المدرّسة في طلب المقهى المحدد.",
+          "common_mistake": "These item counts are not the bare numbers learned earlier.",
+          "common_mistake_ar": "أعداد العناصر هذه ليست الأعداد المجردة التي تعلمتها سابقًا.",
+          "example_refs": [
+            {
+              "unit": 6,
+              "key": "cake_one"
+            },
+            {
+              "unit": 6,
+              "key": "juice_two"
+            }
+          ]
+        }
+      ],
+      "contrast_box": {
+        "text": "English like/want can take an object, while these Japanese preference patterns use が; translating from English or Arabic does not justify changing it to を.",
+        "text_ar": "قد يأخذ فعلا الإعجاب والرغبة الإنجليزيان مفعولًا، لكن أنماط التفضيل اليابانية هذه تستعمل が؛ لا تبرر الترجمة من الإنجليزية أو العربية تغييرها إلى を."
+      },
+      "pronunciation_tip": {
+        "text": "Preserve the long-vowel mark in コーヒー, ケーキ and ジュース; short and long sounds must later be checked with reviewed recordings.",
+        "text_ar": "احفظ علامة المد في コーヒー وケーキ وジュース؛ يجب التحقق لاحقًا من الأصوات القصيرة والطويلة بتسجيلات مراجعة."
+      },
+      "phrase_review_refs": []
+    },
+    "7": {
+      "grammar_notes": [
+        {
+          "rule": "Use the taught location question and へ destination pattern for different tasks.",
+          "rule_ar": "استعمل سؤال المكان ونمط الوجهة بـへ المدرّسين لمهمتين مختلفتين.",
+          "common_mistake": "Do not mark に as universally wrong for destinations; this task uses the taught へ form.",
+          "common_mistake_ar": "لا تعد に خاطئة دائمًا للوجهات؛ تستعمل هذه المهمة صيغة へ المدرّسة.",
+          "example_refs": [
+            {
+              "unit": 7,
+              "key": "station_where"
+            },
+            {
+              "unit": 7,
+              "key": "park_go"
+            }
+          ]
+        },
+        {
+          "rule": "Use で for the vehicle and へ for the stated destination.",
+          "rule_ar": "استخدم で لوسيلة النقل وへ للوجهة المذكورة.",
+          "common_mistake": "Right and left follow the traveller’s facing direction, not compass directions.",
+          "common_mistake_ar": "يتبع اليمين واليسار اتجاه مواجهة المسافر لا الجهات الأصلية.",
+          "example_refs": [
+            {
+              "unit": 7,
+              "key": "bus_station"
+            },
+            {
+              "unit": 7,
+              "key": "train_park"
+            }
+          ]
+        },
+        {
+          "rule": "Use the complete taught te-form before ください in a direction request.",
+          "rule_ar": "استعمل صيغة تي المدرّسة كاملة قبل ください في طلب اتجاه.",
+          "common_mistake": "Do not create these forms by adding て to a ます form.",
+          "common_mistake_ar": "لا تنشئ هذه الصيغ بإضافة て إلى صيغة ます.",
+          "example_refs": [
+            {
+              "unit": 7,
+              "key": "turn_right"
+            },
+            {
+              "unit": 7,
+              "key": "go_straight"
+            }
+          ]
+        }
+      ],
+      "contrast_box": {
+        "text": "English to/by and Arabic إلى/بـ do not correspond to one shared Japanese particle; distinguish destination and transport means.",
+        "text_ar": "لا تقابل to/by الإنجليزيتان وإلى/بـ العربيتان أداة يابانية مشتركة واحدة؛ ميّز الوجهة ووسيلة النقل."
+      },
+      "pronunciation_tip": {
+        "text": "The direction particle へ is pronounced e; preserve the small っ in the taught movement requests.",
+        "text_ar": "تُنطق أداة الاتجاه へ بصوت إي؛ احفظ っ الصغيرة في طلبات الحركة المدرّسة."
+      },
+      "phrase_review_refs": []
+    },
+    "8": {
+      "grammar_notes": [
+        {
+          "rule": "The taught shirt question asks price, not quantity.",
+          "rule_ar": "يسأل سؤال القميص المدرّس عن الثمن لا الكمية.",
+          "common_mistake": "Do not interpret a price question as a clothing-size question.",
+          "common_mistake_ar": "لا تفسر سؤال الثمن على أنه سؤال مقاس.",
+          "example_refs": [
+            {
+              "unit": 8,
+              "key": "shirt_price"
+            },
+            {
+              "unit": 8,
+              "key": "price_100"
+            }
+          ]
+        },
+        {
+          "rule": "Use な before a noun after きれい, but not after the taught i-adjective.",
+          "rule_ar": "استخدم な قبل الاسم بعد きれい، لا بعد صفة إي المدرّسة.",
+          "common_mistake": "Final written い alone does not make きれい an i-adjective.",
+          "common_mistake_ar": "لا تجعل い المكتوبة في النهاية きれい صفة إي.",
+          "example_refs": [
+            {
+              "unit": 8,
+              "key": "pretty_shirt"
+            },
+            {
+              "unit": 8,
+              "key": "big_bag"
+            }
+          ]
+        },
+        {
+          "rule": "Use the taught yen price and near-speaker shirt request as stated.",
+          "rule_ar": "استعمل ثمن الين وطلب القميص القريب من المتكلم كما دُرّسا.",
+          "common_mistake": "Practice prices do not establish real costs or an exchange rate.",
+          "common_mistake_ar": "لا تحدد أسعار التدريب تكاليف واقعية أو سعر صرف.",
+          "example_refs": [
+            {
+              "unit": 8,
+              "key": "price_200"
+            },
+            {
+              "unit": 8,
+              "key": "buy_shirt"
+            }
+          ]
+        }
+      ],
+      "contrast_box": {
+        "text": "English or Arabic adjective labels do not determine the Japanese linking pattern; きれい and おおきい use different noun-modification forms.",
+        "text_ar": "لا تحدد أسماء الصفات في الإنجليزية أو العربية نمط الربط الياباني؛ تستعمل きれい وおおきい صيغتين مختلفتين لوصف الاسم."
+      },
+      "pronunciation_tip": {
+        "text": "Keep the taught 百 reading and the kana spelling of the currency unit; pitch accent has not been independently checked.",
+        "text_ar": "احفظ قراءة 百 المدرّسة وتهجئة وحدة العملة بالكانا؛ لم يُراجع النبر اللحني بصورة مستقلة."
+      },
+      "phrase_review_refs": [
+        {
+          "unit": 7,
+          "key": "station_where"
+        },
+        {
+          "unit": 7,
+          "key": "park_go"
+        }
+      ]
+    },
+    "9": {
+      "grammar_notes": [
+        {
+          "rule": "Use the taught invitation and shared-suggestion forms for their different functions.",
+          "rule_ar": "استخدم صيغتي الدعوة والاقتراح المشترك المدرّستين لوظيفتيهما المختلفتين.",
+          "common_mistake": "The negative-looking invitation does not ask about inability in this scene.",
+          "common_mistake_ar": "لا تسأل الدعوة ذات الشكل المنفي عن العجز في هذا المشهد.",
+          "example_refs": [
+            {
+              "unit": 9,
+              "key": "invite_film"
+            },
+            {
+              "unit": 9,
+              "key": "lets_park"
+            }
+          ]
+        },
+        {
+          "rule": "A taught たい phrase expresses a wish, while stem plus にいきます states purpose.",
+          "rule_ar": "تعبر عبارة たい المدرّسة عن رغبة، ويبين الجذر مع にいきます الغاية.",
+          "common_mistake": "A wish alone is not a confirmed appointment or purpose-for-going statement.",
+          "common_mistake_ar": "ليست الرغبة وحدها موعدًا مؤكدًا أو خبرًا عن غاية الذهاب.",
+          "example_refs": [
+            {
+              "unit": 9,
+              "key": "want_film"
+            },
+            {
+              "unit": 9,
+              "key": "film_purpose"
+            }
+          ]
+        },
+        {
+          "rule": "Use a taught positive response or time-based polite decline.",
+          "rule_ar": "استخدم ردًا إيجابيًا مدرّسًا أو اعتذارًا مهذبًا بسبب الوقت.",
+          "common_mistake": "The decline concerns fictional availability, not criticism of the inviter.",
+          "common_mistake_ar": "يتعلق الاعتذار بتفرغ خيالي لا بانتقاد الداعي.",
+          "example_refs": [
+            {
+              "unit": 9,
+              "key": "accept"
+            },
+            {
+              "unit": 9,
+              "key": "decline"
+            }
+          ]
+        }
+      ],
+      "contrast_box": {
+        "text": "English would you like and Arabic هل ترغب can express invitations; do not translate the Japanese invitation mechanically as an inability question.",
+        "text_ar": "قد تعبر would you like الإنجليزية وهل ترغب العربية عن دعوة؛ لا تترجم الدعوة اليابانية آليًا كسؤال عن العجز."
+      },
+      "pronunciation_tip": {
+        "text": "Preserve the taught kana sequences when changing the polite verb form; spelling does not provide a full pitch-accent model.",
+        "text_ar": "احفظ تسلسل الكانا المدرّس عند تغيير صيغة الفعل المهذبة؛ لا تقدم التهجئة نموذجًا كاملًا للنبر اللحني."
+      },
+      "phrase_review_refs": []
+    },
+    "10": {
+      "grammar_notes": [
+        {
+          "rule": "Use the taught body noun with がいたいです to describe the stated discomfort.",
+          "rule_ar": "استعمل اسم عضو الجسم المدرّس مع がいたいです لوصف الانزعاج المحدد.",
+          "common_mistake": "あし can mean leg or foot; do not force that distinction without a stated context.",
+          "common_mistake_ar": "قد تعني あし الساق أو القدم؛ لا تفرض التمييز دون سياق محدد.",
+          "example_refs": [
+            {
+              "unit": 10,
+              "key": "head_pain"
+            },
+            {
+              "unit": 10,
+              "key": "stomach_pain"
+            }
+          ]
+        },
+        {
+          "rule": "Use がひつようです for the help or interpreter the fictional speaker needs.",
+          "rule_ar": "استخدم がひつようです للمساعدة أو المترجم الذي يحتاج إليه المتكلم الخيالي.",
+          "common_mistake": "A need statement is not a leisure wish or clinical recommendation.",
+          "common_mistake_ar": "خبر الحاجة ليس رغبة ترفيهية أو توصية سريرية.",
+          "example_refs": [
+            {
+              "unit": 10,
+              "key": "need_help"
+            },
+            {
+              "unit": 10,
+              "key": "need_interpreter"
+            }
+          ]
+        },
+        {
+          "rule": "Use complete taught request forms for repeating or speaking slowly.",
+          "rule_ar": "استعمل صيغ الطلب الكاملة المدرّسة للإعادة أو التحدث ببطء.",
+          "common_mistake": "Do not assume every request has the same verb stem.",
+          "common_mistake_ar": "لا تفترض أن كل طلب يستعمل جذر الفعل نفسه.",
+          "example_refs": [
+            {
+              "unit": 10,
+              "key": "say_again"
+            },
+            {
+              "unit": 10,
+              "key": "slowly"
+            }
+          ]
+        }
+      ],
+      "contrast_box": {
+        "text": "Arabic and English requests may omit an explicit politeness marker in some settings; retain ください in these taught polite requests.",
+        "text_ar": "قد تحذف الطلبات العربية والإنجليزية علامة التأدب الصريحة في بعض المواقف؛ احتفظ بـください في الطلبات المهذبة المدرّسة."
+      },
+      "pronunciation_tip": {
+        "text": "Small っ in いって and ゆっくり represents consonant timing; it is not a full-size extra syllable.",
+        "text_ar": "تمثل っ الصغيرة في いって وゆっくり توقيت الساكن؛ ليست مقطعًا إضافيًا بحجم كامل."
+      },
+      "phrase_review_refs": []
+    },
+    "11": {
+      "grammar_notes": [
+        {
+          "rule": "Use the taught ました forms to report completed journeys or purchases.",
+          "rule_ar": "استخدم صيغ ました المدرّسة للإخبار عن رحلات أو مشتريات منجزة.",
+          "common_mistake": "A past purchase is not a current request for a ticket.",
+          "common_mistake_ar": "الشراء السابق ليس طلب تذكرة حاليًا.",
+          "example_refs": [
+            {
+              "unit": 11,
+              "key": "buy_ticket"
+            },
+            {
+              "unit": 11,
+              "key": "go_airport"
+            }
+          ]
+        },
+        {
+          "rule": "Use でした for the taught past noun or na-adjective predicate.",
+          "rule_ar": "استخدم でした للخبر الاسمي أو خبر صفة نا المدرّسين في الماضي.",
+          "common_mistake": "Do not attach this ending to every adjective type.",
+          "common_mistake_ar": "لا تلصق هذه النهاية بكل أنواع الصفات.",
+          "example_refs": [
+            {
+              "unit": 11,
+              "key": "quiet_room"
+            },
+            {
+              "unit": 11,
+              "key": "was_hotel"
+            }
+          ]
+        },
+        {
+          "rule": "Use the stated past loss or negative journey phrase at reception.",
+          "rule_ar": "استخدم عبارة الفقد أو الرحلة المنفية المحددة في الماضي عند الاستقبال.",
+          "common_mistake": "Current absence of a reservation is different from a past negative action.",
+          "common_mistake_ar": "يختلف غياب الحجز حاليًا عن فعل منفي في الماضي.",
+          "example_refs": [
+            {
+              "unit": 11,
+              "key": "lost_bag"
+            },
+            {
+              "unit": 11,
+              "key": "did_not_go"
+            }
+          ]
+        }
+      ],
+      "contrast_box": {
+        "text": "English tense endings and Arabic past verbs do not supply the Japanese polite ending; keep the taught distinction between ました and でした.",
+        "text_ar": "لا توفر نهايات الزمن الإنجليزية أو أفعال الماضي العربية النهاية المهذبة اليابانية؛ حافظ على التمييز المدرّس بين ました وでした."
+      },
+      "pronunciation_tip": {
+        "text": "Read the complete past ending rather than only the familiar verb stem; accurate pacing awaits reviewed recordings.",
+        "text_ar": "اقرأ نهاية الماضي كاملة لا جذر الفعل المألوف فقط؛ ينتظر الإيقاع الدقيق تسجيلات مراجعة."
+      },
+      "phrase_review_refs": []
+    },
+    "12": {
+      "grammar_notes": [
+        {
+          "rule": "Retrieve the earlier fictional identity and family expressions without changing their register.",
+          "rule_ar": "استرجع عبارات الهوية والأسرة الخيالية السابقة دون تغيير أسلوبها.",
+          "common_mistake": "The learner is not required to share Sara’s identity or family circumstances.",
+          "common_mistake_ar": "لا يُطلب من المتعلم أن يشارك سارة هويتها أو ظروفها الأسرية.",
+          "example_refs": [
+            {
+              "unit": 2,
+              "key": "introduce_sara"
+            },
+            {
+              "unit": 3,
+              "key": "parents"
+            }
+          ]
+        },
+        {
+          "rule": "Distinguish an outing request from an invitation or wish using the supplied meaning.",
+          "rule_ar": "ميّز طلب الخروج من الدعوة أو الرغبة باستخدام المعنى المعطى.",
+          "common_mistake": "A familiar activity word does not make different sentence functions equivalent.",
+          "common_mistake_ar": "لا تجعل كلمة نشاط مألوفة وظائف الجمل المختلفة متكافئة.",
+          "example_refs": [
+            {
+              "unit": 6,
+              "key": "coffee_please"
+            },
+            {
+              "unit": 9,
+              "key": "invite_film"
+            }
+          ]
+        },
+        {
+          "rule": "Use earlier help and past-event phrases for the stated unexpected need.",
+          "rule_ar": "استخدم عبارات المساعدة والحدث الماضي السابقة للحاجة غير المتوقعة المحددة.",
+          "common_mistake": "Do not change a current need into a past event merely because another sentence is past.",
+          "common_mistake_ar": "لا تحول حاجة حالية إلى حدث ماض لمجرد أن جملة أخرى في الماضي.",
+          "example_refs": [
+            {
+              "unit": 10,
+              "key": "need_help"
+            },
+            {
+              "unit": 11,
+              "key": "lost_bag"
+            }
+          ]
+        }
+      ],
+      "contrast_box": {
+        "text": "Combine the earlier Japanese patterns rather than copying Arabic or English sentence order; context still controls omitted subjects and family register.",
+        "text_ar": "اجمع الأنماط اليابانية السابقة بدل نسخ ترتيب الجملة العربية أو الإنجليزية؛ ما زال السياق يحدد الفاعل المحذوف وأسلوب الأسرة."
+      },
+      "pronunciation_tip": {
+        "text": "Integration reuses earlier sounds; it introduces no new pronunciation rule and is not a listening or speaking certificate.",
+        "text_ar": "تعيد المراجعة التكاملية الأصوات السابقة؛ لا تقدم قاعدة نطق جديدة وليست شهادة استماع أو تحدث."
+      },
+      "phrase_review_refs": []
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.jpf.go.jp/j/project/japanese/teach/tsushin/research/031.html",
+      "use": "Official pronunciation/spelling reference consulted; notes and examples are original, not copied exercises."
+    }
+  ],
+  "audio_policy": "Owner-authorized empty audio. No generation or spending; written cues do not certify pronunciation."
+}
