@@ -1,0 +1,784 @@
+{
+  "model": "seed_audio",
+  "speech_rate": -15,
+  "characters": {
+    "sara": {
+      "name": "Sara",
+      "gender": "female",
+      "age_group": "adult",
+      "voice_name": "Ainsley",
+      "voice_id": "731b4ffe-e95e-59f4-8c00-81608936091f",
+      "voice_type": "preset"
+    },
+    "lina": {
+      "name": "Lina",
+      "gender": "female",
+      "age_group": "adult",
+      "voice_name": "Brielle",
+      "voice_id": "a00bc7f3-0236-5e76-ac65-90137ce0f5a4",
+      "voice_type": "preset"
+    },
+    "omar": {
+      "name": "Omar",
+      "gender": "male",
+      "age_group": "adult",
+      "voice_name": "Grady",
+      "voice_id": "e2a2d2e6-9ed2-59cd-82af-feaa27f8a678",
+      "voice_type": "preset"
+    },
+    "sara-a": {
+      "name": "Sara A",
+      "gender": "female",
+      "age_group": "adult",
+      "voice_name": "Ainsley",
+      "voice_id": "731b4ffe-e95e-59f4-8c00-81608936091f",
+      "voice_type": "preset"
+    },
+    "sara-b": {
+      "name": "Sara B",
+      "gender": "female",
+      "age_group": "adult",
+      "voice_name": "Brielle",
+      "voice_id": "a00bc7f3-0236-5e76-ac65-90137ce0f5a4",
+      "voice_type": "preset"
+    }
+  },
+  "lines": [
+    {
+      "line_id": "read-eng-a1-u01-01-l01",
+      "story_id": "read-eng-a1-u01-01",
+      "character_id": "sara-a",
+      "text": "Hello! My name is Sara.",
+      "status": "generated",
+      "job_id": "b6f60ed9-5bed-4b72-92be-b5a9203cbc3e",
+      "audio_url": "https://erydu.com/story-audio/read-eng-a1-u01-01/read-eng-a1-u01-01-l01.mp3"
+    },
+    {
+      "line_id": "read-eng-a1-u01-01-l02",
+      "story_id": "read-eng-a1-u01-01",
+      "character_id": "sara-b",
+      "text": "Hello! My name is Sara, too!",
+      "status": "generated",
+      "job_id": "5d8cb797-20da-4d84-bb9d-cf6bcdd66f96",
+      "audio_url": "https://erydu.com/story-audio/read-eng-a1-u01-01/read-eng-a1-u01-01-l02.mp3"
+    },
+    {
+      "line_id": "read-eng-a1-u01-01-l03",
+      "story_id": "read-eng-a1-u01-01",
+      "character_id": "sara-a",
+      "text": "Sara?",
+      "status": "generated",
+      "job_id": "764e0840-d59d-48a6-937e-1cfe02584696",
+      "audio_url": "https://erydu.com/story-audio/read-eng-a1-u01-01/read-eng-a1-u01-01-l03.mp3"
+    },
+    {
+      "line_id": "read-eng-a1-u01-01-l04",
+      "story_id": "read-eng-a1-u01-01",
+      "character_id": "sara-b",
+      "text": "Yes, Sara. Nice to meet you.",
+      "status": "generated",
+      "job_id": "8ad062b2-e6f3-4d5a-957e-77fb6509b791",
+      "audio_url": "https://erydu.com/story-audio/read-eng-a1-u01-01/read-eng-a1-u01-01-l04.mp3"
+    },
+    {
+      "line_id": "read-eng-a1-u01-01-l05",
+      "story_id": "read-eng-a1-u01-01",
+      "character_id": "sara-a",
+      "text": "Nice to meet you, too.",
+      "status": "generated",
+      "job_id": "5ad93731-3ff2-4a30-9f59-631c78fcd8ba",
+      "audio_url": "https://erydu.com/story-audio/read-eng-a1-u01-01/read-eng-a1-u01-01-l05.mp3"
+    },
+    {
+      "line_id": "read-eng-a1-u01-01-l06",
+      "story_id": "read-eng-a1-u01-01",
+      "character_id": "sara-b",
+      "text": "Goodbye, Sara!",
+      "status": "generated",
+      "job_id": "f47fe964-efb8-46c0-86ab-430248fab382",
+      "audio_url": "https://erydu.com/story-audio/read-eng-a1-u01-01/read-eng-a1-u01-01-l06.mp3"
+    },
+    {
+      "line_id": "read-eng-a1-u01-01-l07",
+      "story_id": "read-eng-a1-u01-01",
+      "character_id": "sara-a",
+      "text": "Goodbye, Sara!",
+      "status": "generated",
+      "job_id": "beabb970-31f9-41f0-af36-4adad418255e",
+      "audio_url": "https://erydu.com/story-audio/read-eng-a1-u01-01/read-eng-a1-u01-01-l07.mp3"
+    },
+    {
+      "line_id": "read-eng-a1-u01-01-l08",
+      "story_id": "read-eng-a1-u01-01",
+      "character_id": "sara-b",
+      "text": "Two Saras!",
+      "status": "generated",
+      "job_id": "79a079ac-60c5-427c-8c05-a92d9548bd93",
+      "audio_url": "https://erydu.com/story-audio/read-eng-a1-u01-01/read-eng-a1-u01-01-l08.mp3"
+    },
+    {
+      "line_id": "read-eng-a1-u02-01-l01",
+      "story_id": "read-eng-a1-u02-01",
+      "character_id": "sara",
+      "text": "This is my family.",
+      "status": "generated",
+      "job_id": "2b6132f2-5ce1-41e1-8183-47ad1b4cb2df",
+      "audio_url": "https://erydu.com/story-audio/read-eng-a1-u02-01/read-eng-a1-u02-01-l01.mp3"
+    },
+    {
+      "line_id": "read-eng-a1-u02-01-l02",
+      "story_id": "read-eng-a1-u02-01",
+      "character_id": "lina",
+      "text": "Is this your brother?",
+      "status": "generated",
+      "job_id": "6e63e3ca-5dab-4a0c-b267-4248189d16b8",
+      "audio_url": "https://erydu.com/story-audio/read-eng-a1-u02-01/read-eng-a1-u02-01-l02.mp3"
+    },
+    {
+      "line_id": "read-eng-a1-u02-01-l03",
+      "story_id": "read-eng-a1-u02-01",
+      "character_id": "sara",
+      "text": "Yes. His name is Omar.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u02-01-l04",
+      "story_id": "read-eng-a1-u02-01",
+      "character_id": "lina",
+      "text": "Who is this?",
+      "status": "generated",
+      "job_id": "eca7e3c2-3f98-465a-8c10-86232da9c719",
+      "audio_url": "https://erydu.com/story-audio/read-eng-a1-u02-01/read-eng-a1-u02-01-l04.mp3"
+    },
+    {
+      "line_id": "read-eng-a1-u02-01-l05",
+      "story_id": "read-eng-a1-u02-01",
+      "character_id": "sara",
+      "text": "This is Mimi.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u02-01-l06",
+      "story_id": "read-eng-a1-u02-01",
+      "character_id": "lina",
+      "text": "Your sister?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u02-01-l07",
+      "story_id": "read-eng-a1-u02-01",
+      "character_id": "sara",
+      "text": "No! Mimi is my cat.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u02-01-l08",
+      "story_id": "read-eng-a1-u02-01",
+      "character_id": "lina",
+      "text": "Your cat is in the family, too!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u02-01-l09",
+      "story_id": "read-eng-a1-u02-01",
+      "character_id": "sara",
+      "text": "Mimi has a little bed at home.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u02-01-l10",
+      "story_id": "read-eng-a1-u02-01",
+      "character_id": "lina",
+      "text": "Then your family has a very small bedroom!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u03-01-l01",
+      "story_id": "read-eng-a1-u03-01",
+      "character_id": "omar",
+      "text": "Sara, it is seven o'clock!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u03-01-l02",
+      "story_id": "read-eng-a1-u03-01",
+      "character_id": "sara",
+      "text": "I get up at seven every day.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u03-01-l03",
+      "story_id": "read-eng-a1-u03-01",
+      "character_id": "omar",
+      "text": "Do you go to school today?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u03-01-l04",
+      "story_id": "read-eng-a1-u03-01",
+      "character_id": "sara",
+      "text": "Yes. I have my bag.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u03-01-l05",
+      "story_id": "read-eng-a1-u03-01",
+      "character_id": "omar",
+      "text": "What day is it?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u03-01-l06",
+      "story_id": "read-eng-a1-u03-01",
+      "character_id": "sara",
+      "text": "It is Sunday.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u03-01-l07",
+      "story_id": "read-eng-a1-u03-01",
+      "character_id": "omar",
+      "text": "Sunday? We do not go to school on Sunday!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u03-01-l08",
+      "story_id": "read-eng-a1-u03-01",
+      "character_id": "sara",
+      "text": "Then my bag can sleep, too!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u03-01-l09",
+      "story_id": "read-eng-a1-u03-01",
+      "character_id": "omar",
+      "text": "Do you want breakfast first?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u03-01-l10",
+      "story_id": "read-eng-a1-u03-01",
+      "character_id": "sara",
+      "text": "Yes. Breakfast does not take a day off!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u04-01-l01",
+      "story_id": "read-eng-a1-u04-01",
+      "character_id": "sara",
+      "text": "Where is my key?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u04-01-l02",
+      "story_id": "read-eng-a1-u04-01",
+      "character_id": "omar",
+      "text": "Is it on the table?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u04-01-l03",
+      "story_id": "read-eng-a1-u04-01",
+      "character_id": "sara",
+      "text": "No. There is a book on the table.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u04-01-l04",
+      "story_id": "read-eng-a1-u04-01",
+      "character_id": "omar",
+      "text": "Is it in the kitchen?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u04-01-l05",
+      "story_id": "read-eng-a1-u04-01",
+      "character_id": "sara",
+      "text": "No. It is not in the kitchen.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u04-01-l06",
+      "story_id": "read-eng-a1-u04-01",
+      "character_id": "omar",
+      "text": "What is in your hand?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u04-01-l07",
+      "story_id": "read-eng-a1-u04-01",
+      "character_id": "sara",
+      "text": "Oh! My key is in my hand!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u04-01-l08",
+      "story_id": "read-eng-a1-u04-01",
+      "character_id": "omar",
+      "text": "Now we can go!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u04-01-l09",
+      "story_id": "read-eng-a1-u04-01",
+      "character_id": "sara",
+      "text": "I looked in every room.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u04-01-l10",
+      "story_id": "read-eng-a1-u04-01",
+      "character_id": "omar",
+      "text": "But the key was with you all the time!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u05-01-l01",
+      "story_id": "read-eng-a1-u05-01",
+      "character_id": "omar",
+      "text": "Hello! What would you like?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u05-01-l02",
+      "story_id": "read-eng-a1-u05-01",
+      "character_id": "sara",
+      "text": "A tea and a bowl of water, please.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u05-01-l03",
+      "story_id": "read-eng-a1-u05-01",
+      "character_id": "omar",
+      "text": "Do you want milk in your tea?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u05-01-l04",
+      "story_id": "read-eng-a1-u05-01",
+      "character_id": "sara",
+      "text": "No, thank you. I like tea without milk.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u05-01-l05",
+      "story_id": "read-eng-a1-u05-01",
+      "character_id": "omar",
+      "text": "And the water?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u05-01-l06",
+      "story_id": "read-eng-a1-u05-01",
+      "character_id": "sara",
+      "text": "It is for my friend.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u05-01-l07",
+      "story_id": "read-eng-a1-u05-01",
+      "character_id": "omar",
+      "text": "Where is your friend?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u05-01-l08",
+      "story_id": "read-eng-a1-u05-01",
+      "character_id": "sara",
+      "text": "Here! Mimi is my cat.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u05-01-l09",
+      "story_id": "read-eng-a1-u05-01",
+      "character_id": "omar",
+      "text": "A bowl for a cat! Now I understand.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u05-01-l10",
+      "story_id": "read-eng-a1-u05-01",
+      "character_id": "sara",
+      "text": "Yes. And the tea is for me!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u06-01-l01",
+      "story_id": "read-eng-a1-u06-01",
+      "character_id": "omar",
+      "text": "How much is this blue shirt?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u06-01-l02",
+      "story_id": "read-eng-a1-u06-01",
+      "character_id": "sara",
+      "text": "It is twenty.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u06-01-l03",
+      "story_id": "read-eng-a1-u06-01",
+      "character_id": "omar",
+      "text": "I have fifteen.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u06-01-l04",
+      "story_id": "read-eng-a1-u06-01",
+      "character_id": "sara",
+      "text": "This red shirt is fifteen.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u06-01-l05",
+      "story_id": "read-eng-a1-u06-01",
+      "character_id": "omar",
+      "text": "Do you have a large one?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u06-01-l06",
+      "story_id": "read-eng-a1-u06-01",
+      "character_id": "sara",
+      "text": "Yes. Try this one.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u06-01-l07",
+      "story_id": "read-eng-a1-u06-01",
+      "character_id": "omar",
+      "text": "It fits! The red shirt, please.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u06-01-l08",
+      "story_id": "read-eng-a1-u06-01",
+      "character_id": "sara",
+      "text": "Now red is your favourite colour!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u06-01-l09",
+      "story_id": "read-eng-a1-u06-01",
+      "character_id": "omar",
+      "text": "I like blue, but I like this shirt, too.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u06-01-l10",
+      "story_id": "read-eng-a1-u06-01",
+      "character_id": "sara",
+      "text": "A good shirt and the right size. That is a good day!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u07-01-l01",
+      "story_id": "read-eng-a1-u07-01",
+      "character_id": "omar",
+      "text": "Excuse me. Where is the library?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u07-01-l02",
+      "story_id": "read-eng-a1-u07-01",
+      "character_id": "sara",
+      "text": "Go straight, then turn left.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u07-01-l03",
+      "story_id": "read-eng-a1-u07-01",
+      "character_id": "omar",
+      "text": "Is it near the park?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u07-01-l04",
+      "story_id": "read-eng-a1-u07-01",
+      "character_id": "sara",
+      "text": "Yes. It is next to the café.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u07-01-l05",
+      "story_id": "read-eng-a1-u07-01",
+      "character_id": "omar",
+      "text": "I am at the café now.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u07-01-l06",
+      "story_id": "read-eng-a1-u07-01",
+      "character_id": "sara",
+      "text": "Then look to your left!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u07-01-l07",
+      "story_id": "read-eng-a1-u07-01",
+      "character_id": "omar",
+      "text": "Oh! There is the library!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u07-01-l08",
+      "story_id": "read-eng-a1-u07-01",
+      "character_id": "sara",
+      "text": "Your coffee and your book are very close!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u07-01-l09",
+      "story_id": "read-eng-a1-u07-01",
+      "character_id": "omar",
+      "text": "I can read after my coffee.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u07-01-l10",
+      "story_id": "read-eng-a1-u07-01",
+      "character_id": "sara",
+      "text": "Yes. First the café, then the library!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u08-01-l01",
+      "story_id": "read-eng-a1-u08-01",
+      "character_id": "sara",
+      "text": "Omar, do you have your homework?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u08-01-l02",
+      "story_id": "read-eng-a1-u08-01",
+      "character_id": "omar",
+      "text": "Yes. It is in my notebook.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u08-01-l03",
+      "story_id": "read-eng-a1-u08-01",
+      "character_id": "sara",
+      "text": "Open your notebook, please.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u08-01-l04",
+      "story_id": "read-eng-a1-u08-01",
+      "character_id": "omar",
+      "text": "Oh! There are pictures of cats.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u08-01-l05",
+      "story_id": "read-eng-a1-u08-01",
+      "character_id": "sara",
+      "text": "Is this your homework?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u08-01-l06",
+      "story_id": "read-eng-a1-u08-01",
+      "character_id": "omar",
+      "text": "No. This is my sister's notebook!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u08-01-l07",
+      "story_id": "read-eng-a1-u08-01",
+      "character_id": "sara",
+      "text": "Where is your notebook?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u08-01-l08",
+      "story_id": "read-eng-a1-u08-01",
+      "character_id": "omar",
+      "text": "At home. My sister has my homework!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u08-01-l09",
+      "story_id": "read-eng-a1-u08-01",
+      "character_id": "sara",
+      "text": "Your sister likes drawing cats!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u08-01-l10",
+      "story_id": "read-eng-a1-u08-01",
+      "character_id": "omar",
+      "text": "Yes, but she has my homework today!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u09-01-l01",
+      "story_id": "read-eng-a1-u09-01",
+      "character_id": "sara",
+      "text": "Hi, Omar. I am at the café.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u09-01-l02",
+      "story_id": "read-eng-a1-u09-01",
+      "character_id": "omar",
+      "text": "I am at the café, too. Where are you?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u09-01-l03",
+      "story_id": "read-eng-a1-u09-01",
+      "character_id": "sara",
+      "text": "At number twelve.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u09-01-l04",
+      "story_id": "read-eng-a1-u09-01",
+      "character_id": "omar",
+      "text": "My message says number twenty-one.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u09-01-l05",
+      "story_id": "read-eng-a1-u09-01",
+      "character_id": "sara",
+      "text": "Oh! I read the numbers the wrong way round.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u09-01-l06",
+      "story_id": "read-eng-a1-u09-01",
+      "character_id": "omar",
+      "text": "Can you come here?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u09-01-l07",
+      "story_id": "read-eng-a1-u09-01",
+      "character_id": "sara",
+      "text": "Yes. I will send you a message when I arrive.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u09-01-l08",
+      "story_id": "read-eng-a1-u09-01",
+      "character_id": "omar",
+      "text": "Good! This time, read it twice!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u09-01-l09",
+      "story_id": "read-eng-a1-u09-01",
+      "character_id": "sara",
+      "text": "I am here now. Number twenty-one!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u09-01-l10",
+      "story_id": "read-eng-a1-u09-01",
+      "character_id": "omar",
+      "text": "Good! Now I can see you!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l01",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "omar",
+      "text": "How was your picnic yesterday?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l02",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "sara",
+      "text": "It was good, but the weather was not good.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l03",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "omar",
+      "text": "Did you go to the park?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l04",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "sara",
+      "text": "No. It rained, so we stayed at home.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l05",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "omar",
+      "text": "What did you eat?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l06",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "sara",
+      "text": "We ate sandwiches and fruit.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l07",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "omar",
+      "text": "Was Mimi at home, too?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l08",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "sara",
+      "text": "Yes. She was in our picnic bag!",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l09",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "omar",
+      "text": "Why was she in the bag?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l10",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "sara",
+      "text": "She wanted to come with us.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l11",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "omar",
+      "text": "What are you going to do tomorrow?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l12",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "sara",
+      "text": "We are going to try again. It is going to be sunny.",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l13",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "omar",
+      "text": "And Mimi?",
+      "status": "pending"
+    },
+    {
+      "line_id": "read-eng-a1-u10-01-l14",
+      "story_id": "read-eng-a1-u10-01",
+      "character_id": "sara",
+      "text": "She is going to have her own little bag!",
+      "status": "pending"
+    }
+  ]
+}
