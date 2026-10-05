@@ -57,3 +57,25 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - RTL findings: **not verified** for the same reason. The known-open Web RTL item (fa/ur/he/ku) remains a follow-up requiring a readable source-tree path before editing.
 - Checks: npm, flutter, builds, tests, and CI — **not run**.
 - Next run: obtain exact locale/design-token file paths from repository tree/search, then compare English keys against each language and record counts/examples here before any client edit.
+
+
+## Audit completion — 2026-10-05
+
+- Safety: **not frozen**. No open issue or pull request labelled `freeze` was found in the four repositories.
+- Selected work: issue #101, the oldest open F12 issue.
+- Exact i18n sources verified on `main`:
+  - Web: `src/contexts/LocaleContext.jsx`
+  - Admin: `src/contexts/LocaleContext.jsx`
+  - App: `lib/providers/locale_provider.dart`
+  - API translation service: `services/translateService.js`
+- Verified findings:
+  - Web `LocaleContext.jsx`: `t()` returns the key when a translation is missing; RTL is enabled only for `ar`.
+  - Admin `LocaleContext.jsx`: `t()` returns the key when a translation is missing; RTL is enabled for `ar` and `ku` only.
+  - App `locale_provider.dart`: cached-start RTL is hard-coded to `ar` and `ku`; runtime direction otherwise follows `Language.isRtl`.
+- Translation key counts and untranslated-value counts remain **not verified** because the fetched provider files load translations from the API and do not contain the locale maps themselves; no dedicated locale-map files were exposed by the repository tree inspection.
+- No client code was changed because those files are outside the erydu-api F12 allow-list. No legal text, migrations, deploy files, live systems, or databases were touched.
+- Checks: GitHub file/tree reads only; npm, flutter, builds, tests, and CI **not run**.
+
+### Next run
+1. If the owner wants implementation, open owner-web/owner-admin/owner-app handoff issues for the verified provider defects.
+2. For a true key-count audit, inspect the API response source or backend translation tables/routes and record counts per language.
