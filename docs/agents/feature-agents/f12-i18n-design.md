@@ -46,3 +46,8 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Audit note — 2026-10-05
+
+A read-only audit for issue #101 was recorded in `docs/agents/reports/f12-i18n-design/2026-10-05-translation-key-audit.md`. The API-side F12 docs and known gaps were verified. Exact Web/Admin/App locale file paths and per-language missing/untranslated key counts remain **not verified** because the connected code-search index returned no matches for the expected i18n paths or symbols. Do not infer counts from this run; the next run should use a file-tree-capable checkout and replace the report's “not verified” cells with exact values.
