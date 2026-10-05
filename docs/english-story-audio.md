@@ -1,13 +1,13 @@
 # English story dialogue audio
 
-Each story line has its own static MP3 in story_lines.audio_url. The React reader plays one line at a time and highlights it. It has no full-story audio player.
+Each story line has its own static MP3 in story_lines.audio_url. The React reader plays one line at a time and highlights it. It has no full-story audio player or visible speaker labels.
 
-seed/english-story-voices.json records the exact text, character identity, preset voice, generation status, and successful job ID. The two Saras in unit 1 have separate identities and female voices. Sara uses Ainsley, Lina uses Brielle, and Omar is assigned Grady. These current characters are cast as adults. There are no speaking children or older characters in this release. For future characters, explicitly specify gender and age group and audition a suitable voice; never silently use the adult/default male voice for a child or older character.
+seed/english-story-voices.json records the exact text, character identity, preset voice, generation status, and successful job ID. The two Saras in unit 1 have separate identities and distinct female voices. Sara uses Ainsley, Lina uses Brielle, and Omar uses Grady. These characters are cast as adults; this release has no speaking children or older characters. Future characters must have an explicit gender and age group and an auditioned suitable voice.
 
-Generation is incomplete: unit 1 has eight clips; unit 2 has clips for lines 1, 2, and 4. Remaining 91 lines are marked pending. The current Higgsfield account has zero audio credits. Pending entries must not receive a clip from another speaker or a fabricated audio URL.
+Units 1–6 have complete dialogue audio: 58 clips total. Units 7–10 have 44 pending lines. Both connected accounts' available audio credits were used; the second account generated 47 new clips for exactly 10 credits. Never attach another speaker's clip or invent a URL for a pending entry.
 
-Earlier full-story Grady takes are retained as source assets, but these ten new stories have null story-level audio_url. They must not replace character-specific dialogue recordings. One earlier full-story unit 3 submission timed out after charging; do not submit it again without recovering its job outcome.
+Earlier full-story Grady takes remain archived as source assets. These ten unit stories have null story-level audio_url. The original full-story unit 3 submission timed out after charging; its outcome remains unknown and must not be retried automatically.
 
-New dated migrations attach the line recordings safely. Seed inserts accept optional line.audio_url and update an existing recording only when its exact text still matches. Existing course gating, translations, quiz grading, and progress remain intact.
+Dated migrations attach line recordings safely. Seed inserts accept optional line.audio_url and update an existing recording only when the exact dialogue text matches. Course access, translations, quiz grading, and reading progress are unchanged.
 
-Validation: all 11 clips decoded with ffmpeg, web Vite build passed, 26 API test suites / 201 tests passed. Live browser verified sentence playback, active highlighting, switching between lines, and automatic reset on playback end.
+Validation: all new clips decoded with ffmpeg; the final audit verified exact text, voice-manifest and database URLs, and matching live/source files for 58 recordings; 26 API suites / 201 tests passed. React playback, line switching, automatic end-state reset, and the absence of speaker labels were verified in the live browser. Backups and validation logs are under /home/eryducom/story-second-account-backup-20261005.
