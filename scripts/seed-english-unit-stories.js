@@ -17,14 +17,15 @@ async function main() {
     await conn.beginTransaction();
     for (const s of stories) {
       await conn.query(`INSERT IGNORE INTO stories (id, course_id, unit_id, title, title_ar, description, description_ar,
-        cover_image_url, difficulty, xp_reward, order_number, is_published) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?, 1)`,
-        [s.id, s.course_id, s.unit_id, s.title, s.title_ar, s.description, s.description_ar, s.cover_image_url, s.difficulty, s.order]);
+        cover_image_url, audio_url, difficulty, xp_reward, order_number, is_published) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?, 1)`,
+        [s.id, s.course_id, s.unit_id, s.title, s.title_ar, s.description, s.description_ar, s.cover_image_url, s.audio_url || null, s.difficulty, s.order]);
       await conn.query('INSERT IGNORE INTO story_learning_meta (story_id, level_label, scene, image_index, questions) VALUES (?, ?, ?, ?, ?)',
         [s.id, s.level_label, s.scene, s.image_index, JSON.stringify(s.questions)]);
       for (let i = 0; i < s.lines.length; i++) {
         const line = s.lines[i], id = `${s.id}-l${String(i + 1).padStart(2, '0')}`;
-        await conn.query('INSERT IGNORE INTO story_lines (id, story_id, speaker, line_text, line_translation, order_number) VALUES (?, ?, ?, ?, ?, ?)',
-          [id, s.id, line.speaker, line.text, line.translation_ar, i + 1]);
+        await conn.query('INSERT IGNORE INTO story_lines (id, story_id, speaker, line_text, line_translation, order_number, audio_url) VALUES (?, ?, ?, ?, ?, ?, ?)',
+          [id, s.id, line.speaker, line.text, line.translation_ar, i + 1, line.audio_url || null]);
+        if (line.audio_url) await conn.query('UPDATE story_lines SET audio_url=? WHERE id=? AND line_text=?', [line.audio_url, id, line.text]);
         await conn.query('INSERT IGNORE INTO story_line_translations (line_id, lang, text) VALUES (?, ?, ?)', [id, 'ar', line.translation_ar]);
         await conn.query('INSERT IGNORE INTO story_line_translations (line_id, lang, text) VALUES (?, ?, ?)', [id, 'en', line.text]);
       }
