@@ -93,6 +93,7 @@ router.use('/media', mediaRoutes);
 router.use('/learning/gem-store', require('./gemStoreRoutes'));
 router.use('/learning/review', require('./vocabReviewRoutes'));
 router.use('/clips', require('./clipRoutes'));
+router.use('/learning', require('./unitStoryRoutes'));
 router.use('/learning', learningRoutes);
 router.use('/learning', pushRoutes);
 router.use('/learning', require('./learning-aliases'));
