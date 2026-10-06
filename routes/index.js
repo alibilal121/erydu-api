@@ -92,6 +92,9 @@ router.use('/media', mediaRoutes);
 // Learning — user
 router.use('/learning/gem-store', require('./gemStoreRoutes'));
 router.use('/learning/review', require('./vocabReviewRoutes'));
+// Which language course a learner studies (enrolled list, enroll + make active, activate, leave).
+// This file existed but was never mounted, so no course choice was ever saved on the server.
+router.use('/enrollment', require('./enrollRoutes'));
 router.use('/clips', require('./clipRoutes'));
 router.use('/learning', learningRoutes);
 router.use('/learning', pushRoutes);
