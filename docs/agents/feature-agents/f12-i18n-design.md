@@ -46,3 +46,13 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+## Audit record — 2026-10-06
+
+- Safety: **not frozen**. No open issue or PR with label `freeze` was returned for `erydu-api`, `daybook-admin`, `daybook-web`, or `daybook-app`.
+- Task selected: issue #101, “audit which languages and keys are incomplete”.
+- Repository reads completed: each repo's `AGENTS.md`; `docs/agents/SCHEDULE.md`; `docs/agents/scopes.json`; `docs/agents/OWNERSHIP.md`; F12 in `docs/agents/FEATURES.md`; this feature file; the F12 role block; and `services/translateService.js`.
+- Client locale audit status: **blocked**. GitHub code search returned no readable locale/i18n file results for the client repositories, so exact per-language missing-key counts and examples cannot be verified from the available source surface. No paths were guessed and no client files were edited.
+- API translation service status: verified on `main`; malformed upstream data falls back to source text and request failures return `null`. No API change was justified by this read-only audit.
+- Checks: repository/issue/PR/file reads completed; npm, flutter, builds, tests, and CI **not run**.
+- Next run: use a readable client repository tree or exact locale paths to compare English keys with each language, then update this audit with counts/examples and open the smallest scoped PR.
