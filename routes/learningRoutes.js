@@ -1121,16 +1121,7 @@ router.get('/side-quests', auth, async (req, res) => {
   res.json(rows);
 });
 
-router.get('/radio/episodes', auth, async (req, res) => {
-  const rows = await _safe(async () => {
-    const [r] = await db.query(
-      `SELECT e.*, (SELECT COUNT(*) FROM radio_lines WHERE episode_id = e.id) AS lines_count
-       FROM radio_episodes e ORDER BY e.order_number LIMIT 20`
-    );
-    return r;
-  }, []);
-  res.json(rows);
-});
+// GET /radio/episodes is served by radioRoutes.js (active course, progress, camelCase).
 
 // ── Speaking ──
 router.get('/speaking/prompts', auth, async (req, res) => {

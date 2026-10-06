@@ -21,9 +21,10 @@ router.get('/radio/episodes', async (req, res) => {
     const courseId = active[0]?.course_id || 'chinese-basics';
 
     const [rows] = await db.query(
-      `SELECT re.id, re.title, re.description, re.cover_image_url,
-              re.duration_seconds, re.difficulty, re.xp_reward,
+      `SELECT re.id, re.title, re.title_ar, re.description, re.description_ar,
+              re.cover_image_url, re.duration_seconds, re.difficulty, re.xp_reward,
               re.order_number,
+              (SELECT COUNT(*) FROM radio_lines rl WHERE rl.episode_id = re.id) AS lines_count,
               COALESCE(urp.completed, FALSE) AS completed,
               urp.last_line_index
        FROM radio_episodes re
@@ -38,7 +39,10 @@ router.get('/radio/episodes', async (req, res) => {
     res.json(rows.map(r => ({
       id: r.id,
       title: r.title,
+      titleAr: r.title_ar || null,
       description: r.description || '',
+      descriptionAr: r.description_ar || null,
+      linesCount: Number(r.lines_count) || 0,
       coverImageUrl: r.cover_image_url,
       durationSeconds: r.duration_seconds || 0,
       difficulty: r.difficulty || 1,
@@ -84,7 +88,9 @@ router.get('/radio/episodes/:id', async (req, res) => {
     res.json({
       id: ep.id,
       title: ep.title,
+      titleAr: ep.title_ar || null,
       description: ep.description || '',
+      descriptionAr: ep.description_ar || null,
       coverImageUrl: ep.cover_image_url,
       durationSeconds: ep.duration_seconds || 0,
       difficulty: ep.difficulty || 1,
@@ -97,6 +103,8 @@ router.get('/radio/episodes/:id', async (req, res) => {
         speakerAvatar: l.speaker_avatar,
         text: l.text,
         translation: l.translation,
+        translationAr: l.translation_ar || null,
+        transliteration: l.transliteration || null,
         audioUrl: l.audio_url,
         orderNumber: l.order_number,
       })),
