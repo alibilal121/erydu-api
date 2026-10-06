@@ -255,11 +255,16 @@ async function startAttempt(userId, assessmentId) {
 
   if (existing.length) {
     const attempt = existing[0];
-    let answers = [];
-    try { answers = typeof attempt.answers_json === 'string'
-            ? JSON.parse(attempt.answers_json) : (attempt.answers_json || []); }
-    catch { answers = []; }
-    return { attempt_id: attempt.id, resumed: true, answers, started_at: attempt.started_at };
+    let stored = {};
+    try { stored = typeof attempt.answers_json === 'string'
+            ? JSON.parse(attempt.answers_json) : (attempt.answers_json || {}); }
+    catch { stored = {}; }
+    return {
+      attempt_id: attempt.id, resumed: true,
+      answers: Array.isArray(stored.answers) ? stored.answers : [],
+      started_at: attempt.started_at,
+      total_items: (stored.item_ids || []).length,
+    };
   }
 
   // Fresh attempt: pick items
@@ -308,21 +313,53 @@ async function getAttempt(attemptId, lang = 'en') {
     });
   }
 
+  const assessment = await getById(attempt.assessment_id, lang);
+  let report = null;
+  if (attempt.submitted_at && attempt.report_json) {
+    try { report = typeof attempt.report_json === 'string' ? JSON.parse(attempt.report_json) : attempt.report_json; }
+    catch { report = null; }
+  }
   return {
     attempt_id: attemptId,
     assessment_id: attempt.assessment_id,
+    assessment_title: assessment?.title || null,
+    duration_minutes: assessment?.duration_minutes || 60,
     user_id: attempt.user_id,
     started_at: attempt.started_at,
+    server_now: new Date(),
     submitted_at: attempt.submitted_at,
     score: attempt.score,
     max_score: attempt.max_score,
     items,
     answers: stored.answers || [],
+    report,
   };
 }
 
+// Save the running answers (owner only, unsubmitted attempts only).
+async function saveProgress(attemptId, userId, answers) {
+  const [rows] = await db.query(
+    `SELECT answers_json, submitted_at FROM school_assessment_attempts WHERE id = ? AND user_id = ? LIMIT 1`,
+    [attemptId, userId]
+  );
+  if (!rows.length) throw Object.assign(new Error('Attempt not found'), { status: 404 });
+  if (rows[0].submitted_at) throw Object.assign(new Error('Attempt already submitted'), { status: 409 });
+  let stored = {};
+  try { stored = typeof rows[0].answers_json === 'string'
+          ? JSON.parse(rows[0].answers_json) : (rows[0].answers_json || {}); }
+  catch { stored = {}; }
+  const clean = (Array.isArray(answers) ? answers : [])
+    .filter(a => a && typeof a.item_id === 'string')
+    .map(a => ({ item_id: a.item_id, answer_json: a.answer_json || {} }));
+  await db.query(
+    `UPDATE school_assessment_attempts SET answers_json = ? WHERE id = ? AND user_id = ? AND submitted_at IS NULL`,
+    [JSON.stringify({ item_ids: stored.item_ids || [], answers: clean }), attemptId, userId]
+  );
+  return { ok: true, saved: clean.length };
+}
+
 // Only the attempt's owner can submit it, and only once.
-async function submitAttempt(attemptId, answers, userId) {
+async function submitAttempt(attemptId, answers, userId, lang = 'en') {
   const [rows] = await db.query(
     `SELECT * FROM school_assessment_attempts WHERE id = ? AND user_id = ? LIMIT 1`,
     [attemptId, userId]
@@ -340,7 +377,12 @@ async function submitAttempt(attemptId, answers, userId) {
   const items = [];
   for (const id of itemIds) {
     const item = await itemSvc.getById(id, 'en');
-    if (item) items.push(item);
+    if (item) {
+      // The localized view is only used for the review text; scoring stays on the English payload.
+      const localized = lang === 'en' ? item : await itemSvc.getById(id, lang).catch(() => item);
+      item._review = reviewFor(item, localized || item);
+      items.push(item);
+    }
   }
 
   // Score each answer
@@ -360,8 +402,10 @@ async function submitAttempt(attemptId, answers, userId) {
       code: item.code,
       template_code: item.template_code,
       user_answer: a.answer_json || null,
+      answered: Object.keys(a.answer_json || {}).length > 0,
       correct,
       points: pts,
+      ...item._review,
     });
   }
 
@@ -372,7 +416,7 @@ async function submitAttempt(attemptId, answers, userId) {
       `SELECT skill_id FROM school_item_skills WHERE item_id = ?`, [item.id]
     );
     for (const l of links) {
-      const sk = skillBreakdown[l.skill_id] ||= { correct: 0, total: 0 };
+      const sk = skillBreakdown[l.skill_id] ||= { correct: 0, total: 0, title: await skillTitle(l.skill_id, lang) };
       const p = perItem.find(p => p.item_id === item.id);
       sk.total += 1;
       if (p?.correct) sk.correct += 1;
@@ -392,12 +436,40 @@ async function submitAttempt(attemptId, answers, userId) {
   // A parallel submit got there first.
   if (!upd.affectedRows) throw Object.assign(new Error('Attempt already submitted'), { status: 409 });
 
+  // Exam answers count as evidence for the student's mastery of each linked skill (best-effort).
+  try {
+    const studentSvc = require('./studentService');
+    for (const p of perItem) {
+      if (p.answered) await studentSvc.updateMasteryForAttempt(userId, p.item_id, p.correct);
+    }
+  } catch (e) { console.error('[school/assessment] mastery update failed:', e.message); }
+
   return {
     attempt_id: attemptId,
     score, max_score: maxScore,
     percent: maxScore > 0 ? Math.round((score / maxScore) * 100) : 0,
     report: { per_item: perItem, skills: skillBreakdown },
   };
+}
+
+async function skillTitle(skillId, lang) {
+  const col = ['ar', 'ku'].includes(lang) ? `title_${lang}` : 'title_en';
+  const [r] = await db.query(
+    `SELECT COALESCE(NULLIF(${col}, ''), NULLIF(title_en, ''), NULLIF(title_ar, ''), code) AS t FROM school_skills WHERE id = ?`,
+    [skillId]);
+  return r[0]?.t || null;
+}
+
+// Text for the review screen: the question, the right answer and the explanation (MCQ and fill-in).
+function reviewFor(item, localized) {
+  const lp = localized.payload_projected || {};
+  const ep = item.payload_projected || item.payload_json || {};
+  const out = { question: lp.question || lp.text || lp.prompt || null, explanation: lp.explanation || null };
+  if (item.template_code === 'mcq') {
+    out.options = Array.isArray(lp.options) ? lp.options : null;
+    out.correct_index = Number(ep.correct_index);
+  }
+  return out;
 }
 
 function computeCorrect(item, answer) {
@@ -458,5 +530,5 @@ module.exports = {
   list, getById, create, update, remove,
   addBlueprint, updateBlueprint, removeBlueprint,
   autoSelectItems, buildManifest,
-  startAttempt, getAttempt, submitAttempt,
+  startAttempt, getAttempt, saveProgress, submitAttempt,
 };

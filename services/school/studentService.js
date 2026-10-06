@@ -487,20 +487,47 @@ async function updateMasteryForAttempt(userId, itemId, isCorrect) {
 // ─────────────────────────────────────────────────────────────
 //  User's own progress (for dashboard)
 // ─────────────────────────────────────────────────────────────
-async function getMyMastery(userId, lang = 'en') {
-  const [rows] = await db.query(`
-    SELECT m.*, s.code, s.grade_id, s.subject_id, s.difficulty,
-           COALESCE(tt.trans_value, te.trans_value, s.code) AS title
-    FROM school_mastery_states m
-    JOIN school_skills s ON s.id = m.skill_id
+async function getMyMastery(userId, lang = 'en', opts = {}) {
+  const col = ['ar', 'ku'].includes(lang) ? `title_${lang}` : 'title_en';
+  const subjCol = ['ar', 'ku'].includes(lang) ? `name_${lang}` : 'name_en';
+  // Title: translations table first, then the skill's own title columns, then the code.
+  const title = `COALESCE(tt.trans_value, te.trans_value, NULLIF(s.${col}, ''), NULLIF(s.title_en, ''), NULLIF(s.title_ar, ''), s.code)`;
+  const joins = `
     LEFT JOIN translations tt
       ON tt.trans_key = CONCAT('school.skill.', s.code, '.title') AND tt.lang_code = ?
     LEFT JOIN translations te
       ON te.trans_key = CONCAT('school.skill.', s.code, '.title') AND te.lang_code = 'en'
+    LEFT JOIN school_subjects sub ON sub.id = s.subject_id`;
+  const [rows] = await db.query(`
+    SELECT m.*, s.code, s.grade_id, s.subject_id, s.difficulty,
+           ${title} AS title, COALESCE(NULLIF(sub.${subjCol}, ''), sub.name_en) AS subject_name
+    FROM school_mastery_states m
+    JOIN school_skills s ON s.id = m.skill_id
+    ${joins}
     WHERE m.user_id = ?
     ORDER BY m.updated_at DESC
   `, [lang, userId]);
-  return rows;
+  if (!opts.includeUnseen) return rows;
+
+  // Also list the skills of the student's own grade/branch they have not practised yet.
+  const [cur] = await db.query(
+    `SELECT grade_id, branch_id FROM school_student_curriculum WHERE user_id = ? LIMIT 1`, [userId]);
+  if (!cur.length) return rows;
+  const seen = new Set(rows.map(r => r.skill_id));
+  const [open] = await db.query(`
+    SELECT s.id AS skill_id, s.code, s.grade_id, s.subject_id, s.difficulty,
+           ${title} AS title, COALESCE(NULLIF(sub.${subjCol}, ''), sub.name_en) AS subject_name
+    FROM school_skills s
+    ${joins}
+    WHERE s.grade_id = ? AND s.deprecated_at IS NULL
+      AND s.subject_id IN (SELECT t.subject_id FROM school_terms t
+                           WHERE t.grade_id = ? AND (t.branch_id IS NULL OR t.branch_id <=> ?))
+    ORDER BY s.subject_id, s.code
+  `, [lang, cur[0].grade_id, cur[0].grade_id, cur[0].branch_id]);
+  const unseen = open.filter(r => !seen.has(r.skill_id)).map(r => ({
+    ...r, user_id: userId, state: 'unseen', mastery_score: 0, evidence_count: 0,
+  }));
+  return rows.concat(unseen);
 }
 
 // Enroll user in a grade (or update existing)
@@ -612,6 +639,6 @@ async function getMarketplaceLesson(lessonId, lang = 'en', opts = {}) {
 
 module.exports = {
   listGrades, listSubjectsForGrade, subjectTree,
-  getLesson, logAttempt, getMyMastery, enroll, getMyCurriculum,
+  getLesson, logAttempt, getMyMastery, updateMasteryForAttempt, enroll, getMyCurriculum,
   saveBlockAnswer, getBlockAnswers,
 };
