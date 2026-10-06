@@ -6,7 +6,9 @@ const MarketplaceService = {
   async listPublished(opts = {}) {
     const { gradeId, subjectId, search, sort = 'recent', minPrice, maxPrice, freeOnly, page = 1, limit = 20 } = opts;
     const where = ["b.status = 'published'"]; const params = [];
-    if (gradeId) { where.push('b.grade_id = ?'); params.push(gradeId); }
+    // 'general' = books for every age (no school grade), e.g. free open-licence books
+    if (gradeId === 'general') where.push('b.grade_id IS NULL');
+    else if (gradeId) { where.push('b.grade_id = ?'); params.push(gradeId); }
     if (subjectId) { where.push('b.subject_id = ?'); params.push(subjectId); }
     if (search) { where.push('(b.title_ar LIKE ? OR b.title_en LIKE ? OR b.title_ku LIKE ? OR b.description_ar LIKE ? OR b.description_en LIKE ?)'); const q='%'+search+'%'; params.push(q,q,q,q,q); }
     if (freeOnly) where.push('b.is_free = 1');
@@ -54,6 +56,20 @@ const MarketplaceService = {
         [g.id, g.id]
       );
       g.subjects = subjects;
+    }
+    // Books with no school grade (open-licence library, adult learning) get their own "General" shelf.
+    const [[{ n: generalCount }]] = await db.query(
+      "SELECT COUNT(*) AS n FROM marketplace_books WHERE grade_id IS NULL AND status = 'published'"
+    );
+    if (generalCount > 0) {
+      const [subjects] = await db.query(
+        `SELECT s.id, s.name_ar, s.name_en, s.color, s.icon_url,
+                (SELECT COUNT(*) FROM marketplace_books WHERE grade_id IS NULL AND subject_id = s.id AND status = 'published') AS book_count
+         FROM school_subjects s
+         WHERE EXISTS (SELECT 1 FROM marketplace_books WHERE grade_id IS NULL AND subject_id = s.id AND status = 'published')
+         ORDER BY s.name_en`
+      );
+      grades.push({ id: 'general', name_ar: 'عام (لجميع الأعمار)', name_en: 'General (all ages)', rank_order: 999, book_count: generalCount, subjects });
     }
     return grades;
   },
