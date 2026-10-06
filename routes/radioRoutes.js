@@ -2,6 +2,7 @@ const express = require('express');
 const Economy = require('../services/economy/economyService');
 const RewardsConfig = require('../services/economy/rewardsConfig');
 const router = express.Router();
+const { resolveCourseId } = require('../services/learningCourse');
 const db = require('../config/database');
 const auth = require('../middleware/auth');
 const LeagueService = require('../services/leagueService');
@@ -13,12 +14,7 @@ router.get('/radio/episodes', async (req, res) => {
   try {
     const userId = req.user.userId;
 
-    const [active] = await db.query(
-      `SELECT course_id FROM user_courses
-       WHERE user_id = ? AND is_active = TRUE LIMIT 1`,
-      [userId]
-    );
-    const courseId = active[0]?.course_id || 'chinese-basics';
+    const courseId = await resolveCourseId(req);
 
     const [rows] = await db.query(
       `SELECT re.id, re.title, re.title_ar, re.description, re.description_ar,

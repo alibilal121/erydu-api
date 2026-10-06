@@ -189,7 +189,7 @@ router.get('/me/mistakes', wrap(async (req, res) => {
     LEFT JOIN translations tt
       ON tt.trans_key = CONCAT('school.lesson.', l.id, '.title') AND tt.lang_code = ?
     LEFT JOIN translations te
-      ON te.trans_key = CONCAT('school.lesson.', l.id, '.title') AND te.lang_code = 'en'
+      ON te.trans_key = CONCAT('school.lesson.', l.id, '.title') AND te.lang_code = '${require('../../services/school/lang').fbLang(lang)}'
     WHERE lba.user_id = ?
       AND lba.is_correct = 0
       AND l.status = 'published'
@@ -727,7 +727,7 @@ const historySvc = require('../../services/school/userHistoryService');
 
 router.get('/me/assessment-history', wrap(async (req, res) => {
   const limit = parseInt(req.query.limit) || 20;
-  res.json(await historySvc.assessmentHistory(req.user.userId, limit));
+  res.json(await historySvc.assessmentHistory(req.user.userId, limit, req.query.lang || 'ar'));
 }));
 
 router.get('/skills/:skillId/detail', wrap(async (req, res) => {

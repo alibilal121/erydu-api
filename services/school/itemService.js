@@ -5,6 +5,7 @@ const Ajv = require('ajv');
 const templateSvc = require('./templateService');
 
 const uuid = () => crypto.randomUUID();
+const SL = require('./lang');
 const ajv = new Ajv({ allErrors: true, strict: false });
 
 // Common language codes — extend if you add more
@@ -22,7 +23,9 @@ function projectToLang(payload, lang) {
   if (payload === null || typeof payload !== 'object') return payload;
   if (Array.isArray(payload)) return payload.map(x => projectToLang(x, lang));
   if (isI18nObject(payload)) {
-    return payload[lang] ?? payload.en ?? null;
+    // Requested language, then the other of Arabic/English, then anything that is there.
+    for (const l of SL.order(lang)) if (payload[l] != null && payload[l] !== '') return payload[l];
+    return null;
   }
   const out = {};
   for (const [k, v] of Object.entries(payload)) out[k] = projectToLang(v, lang);
@@ -117,11 +120,11 @@ async function getById(id, lang = 'en') {
   // Fetch linked skills
   const [skills] = await db.query(`
     SELECT is_.skill_id, is_.weight, s.code, s.difficulty,
-           COALESCE(tt.trans_value, te.trans_value, s.code) AS title
+           COALESCE(tt.trans_value, te.trans_value, ${SL.cols('s', 'title', lang)}, s.code) AS title
     FROM school_item_skills is_
     JOIN school_skills s ON s.id = is_.skill_id
     LEFT JOIN translations tt ON tt.trans_key = CONCAT('school.skill.', s.code, '.title') AND tt.lang_code = ?
-    LEFT JOIN translations te ON te.trans_key = CONCAT('school.skill.', s.code, '.title') AND te.lang_code = 'en'
+    LEFT JOIN translations te ON te.trans_key = CONCAT('school.skill.', s.code, '.title') AND te.lang_code = '${SL.fbLang(lang)}'
     WHERE is_.item_id = ?
   `, [lang, id]);
 

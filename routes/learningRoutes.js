@@ -9,6 +9,7 @@ const RewardsConfig = require('../services/economy/rewardsConfig');
 const { getMaxHearts } = require('../utils/gameSettings');
 const auth = require('../middleware/auth');
 const LeagueService = require('../services/leagueService');
+const { resolveCourseId } = require('../services/learningCourse');
 const { requireCourseAccess, fromLessonParam, fromExerciseParam } = require('../services/entitlementService');
 const { localizeRows, localizeRow, localizeLearningRow, localizeLearningRows, getLang, localizeExercise } = require('../helpers/i18nContent');
 // Social activity is optional — safe to skip if missing
@@ -1088,13 +1089,14 @@ router.get('/practice/mistakes', auth, async (req, res) => {
 });
 
 router.get('/match-madness/pairs', auth, async (req, res) => {
-  const userId = req.user.userId;
   const pairs = await _safe(async () => {
+    const courseId = await resolveCourseId(req);
     const [rows] = await db.query(
-      `SELECT id, word AS \`left\`, translation AS \`right\`
-       FROM vocabulary LIMIT 8`
+      `SELECT id, word AS \`left\`, translation AS \`right\`, translation_ar
+       FROM vocabulary WHERE course_id = ? ORDER BY RAND() LIMIT 8`,
+      [courseId]
     );
-    return rows;
+    return localizeRows(rows, ['right'], getLang(req)).map(r => ({ id: r.id, left: r.left, right: r.right === undefined ? r.translation : r.right }));
   }, []);
   res.json(pairs);
 });
@@ -1126,7 +1128,10 @@ router.get('/side-quests', auth, async (req, res) => {
 // ── Speaking ──
 router.get('/speaking/prompts', auth, async (req, res) => {
   const rows = await _safe(async () => {
-    const [r] = await db.query('SELECT * FROM speaking_prompts LIMIT 20');
+    const courseId = await resolveCourseId(req);
+    const [r] = await db.query(
+      'SELECT * FROM speaking_prompts WHERE course_id = ? AND is_published = 1 ORDER BY order_number ASC LIMIT 50',
+      [courseId]);
     return r;
   }, []);
   res.json(rows);
@@ -1147,7 +1152,10 @@ router.get('/speaking/submissions', auth, async (req, res) => {
 // ── Roleplay ──
 router.get('/roleplay/scenarios', auth, async (req, res) => {
   const rows = await _safe(async () => {
-    const [r] = await db.query('SELECT * FROM roleplay_scenarios LIMIT 20');
+    const courseId = await resolveCourseId(req);
+    const [r] = await db.query(
+      'SELECT * FROM roleplay_scenarios WHERE course_id = ? AND is_published = 1 ORDER BY order_number ASC LIMIT 50',
+      [courseId]);
     return r;
   }, []);
   res.json(rows);
@@ -1185,17 +1193,7 @@ router.get('/vocabulary', auth, async (req, res) => {
         [...params, limit]
       );
     } else {
-      let courseId = req.query.course_id ? String(req.query.course_id) : null;
-      if (!courseId) {
-        const [act] = await db.query(
-          `SELECT course_id FROM user_courses WHERE user_id = ? ORDER BY is_active DESC LIMIT 1`, [userId]);
-        courseId = act[0]?.course_id || null;
-      }
-      if (!courseId) {
-        const [top] = await db.query(
-          `SELECT course_id FROM vocab_review_schedules WHERE user_id = ? GROUP BY course_id ORDER BY COUNT(*) DESC LIMIT 1`, [userId]);
-        courseId = top[0]?.course_id || null;
-      }
+      const courseId = await resolveCourseId(req, { fallback: null });
       if (!courseId) return res.json([]);
       [rows] = await db.query(
         `SELECT ${cols}, (s.vocab_id IS NOT NULL) AS learned, s.repetitions, s.lapses, s.due_at, s.last_review_at, s.created_at AS learned_at
@@ -1221,11 +1219,17 @@ router.get('/vocabulary', auth, async (req, res) => {
 });
 
 // ── Stories ──
+// Stories of the language the learner is studying (not every language mixed together).
 router.get('/stories', auth, async (req, res) => {
   const rows = await _safe(async () => {
+    const courseId = await resolveCourseId(req);
     const [r] = await db.query(
-      `SELECT id, title, title_ar, description, description_ar, difficulty, xp_reward
-       FROM stories WHERE is_published = 1 ORDER BY created_at DESC LIMIT 30`
+      `SELECT s.id, s.course_id, s.title, s.title_ar, s.description, s.description_ar, s.difficulty, s.xp_reward,
+              s.cover_image_url, s.image_url, s.order_number,
+              (SELECT COUNT(*) FROM story_lines sl WHERE sl.story_id = s.id) AS line_count
+       FROM stories s WHERE s.is_published = 1 AND s.course_id = ?
+       ORDER BY s.order_number ASC, s.created_at DESC LIMIT 100`,
+      [courseId]
     );
     return r;
   }, []);
