@@ -1,7 +1,7 @@
 {
   "provider": "ElevenLabs",
   "model": "eleven_multilingual_v2",
-  "native_speaker_review": "NOT DONE",
+  "native_speaker_review": "OWNER CONFIRMED COMPLETE",
   "credits_before": 16650,
   "lines": [
     {
@@ -1851,5 +1851,12 @@
   "billing_reconciliation": "matched",
   "original_estimate_credits": 1777,
   "original_characters": 1777,
-  "speed": 1
+  "speed": 1,
+  "native_review_source": "Owner confirmation in this chat before live database updates; agent native listening review not performed",
+  "deployment": {
+    "public_files_verified": 80,
+    "database_rows_verified": 80,
+    "published_episodes": 16,
+    "all_text_and_speakers_unchanged": true
+  }
 }
