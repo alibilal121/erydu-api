@@ -43,8 +43,8 @@ async function importBook(creatorId, b, replace) {
   await db.query(
     `INSERT INTO marketplace_books (id, creator_id, grade_id, subject_id, title_ar, title_en, description_ar, description_en, cover_url,
        price, currency, is_free, status, submitted_at, approved_at, approved_by, total_units, total_lessons)
-     VALUES (?, ?, NULL, ?, ?, ?, ?, ?, NULL, 0, 'IQD', 1, 'published', NOW(), NOW(), 1, 1, ?)`,
-    [bookId, creatorId, b.subject, b.title_ar, b.title_en, b.desc_ar + creditAr, b.desc_en + credit, b.lessons.length]
+     VALUES (?, ?, NULL, ?, ?, ?, ?, ?, ?, 0, 'IQD', 1, 'published', NOW(), NOW(), 1, 1, ?)`,
+    [bookId, creatorId, b.subject, b.title_ar, b.title_en, b.desc_ar + creditAr, b.desc_en + credit, `/media/images/lib-${b.key}.jpg`, b.lessons.length]
   );
   const unitId = rid('mu_');
   await db.query(

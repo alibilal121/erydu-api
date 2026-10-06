@@ -13,10 +13,14 @@ export default function BlockPreview({ content }) {
   );
 }
 
-function Block({ block }) {
+export function Block({ block }) {
   const t = block.type;
   const props = block.props || {};
   const cont = Array.isArray(block.content) ? block.content : [];
+
+  if (t === 'code') {
+    return <pre dir="ltr" className="text-[13px] leading-relaxed bg-zinc-900 text-zinc-100 rounded-lg p-4 overflow-x-auto"><code>{cont.map(c => c.text).join(' ')}</code></pre>;
+  }
 
   if (t === 'heading') {
     return <h3 className="text-lg font-semibold tracking-tight">{cont.map(c => c.text).join(' ')}</h3>;
