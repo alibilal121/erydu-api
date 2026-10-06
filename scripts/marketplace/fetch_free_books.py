@@ -174,6 +174,8 @@ def wikibook(root, maxpages=40, minchars=400):
         p.feed(h); p._flush()
         blocks = to_blocks(p.out)
         title = t.split('/', 1)[1]
+        if title.lower() in ('print version', 'to do', 'links', 'index'):
+            continue
         if textlen(blocks) < minchars:
             continue
         blocks.insert(0, {'id': 'b0', 'type': 'heading', 'props': {'level': 1}, 'content': [{'text': title}]})
@@ -214,15 +216,17 @@ def gutenberg(pgid, split_tags=('h2',), minchars=500, maxlessons=60):
     close()
     out = []
     for l in lessons[:maxlessons]:
+        if re.search(r'project gutenberg|^footnotes$', l['title'], re.I):
+            continue
         out.append({'title': re.sub(r'\s+', ' ', l['title']).strip()[:200], 'blocks': to_blocks(l['items']),
                     'source': 'https://www.gutenberg.org/ebooks/%d' % pgid})
     return out
 
 
 BOOKS = {
-    'html': dict(src='wikibooks', page='HTML', subject='sub-cs', license='CC BY-SA 4.0',
+    'html': dict(src='wikibooks', page='HyperText Markup Language', subject='sub-cs', license='CC BY-SA 4.0',
                  license_url='https://creativecommons.org/licenses/by-sa/4.0/',
-                 source_url='https://en.wikibooks.org/wiki/HTML', authors='Wikibooks contributors',
+                 source_url='https://en.wikibooks.org/wiki/HyperText_Markup_Language', authors='Wikibooks contributors',
                  title_en='HTML: Building Web Pages', title_ar='HTML: بناء صفحات الويب',
                  desc_en='A free, open textbook on HTML, the markup language of every web page.',
                  desc_ar='كتاب مفتوح ومجاني عن لغة HTML، لغة هيكلة كل صفحات الويب. المحتوى بالإنجليزية.'),
