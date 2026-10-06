@@ -1,5 +1,6 @@
 const express = require('express');
 const router = express.Router();
+const { resolveCourseId } = require('../services/learningCourse');
 const db = require('../config/database');
 const auth = require('../middleware/auth');
 
@@ -9,15 +10,7 @@ router.use(auth);
 router.get('/match-madness/pairs', async (req, res) => {
   try {
     const userId = req.user.userId;
-    const [active] = await db.query(
-      `SELECT course_id FROM user_courses
-       WHERE user_id = ? AND is_active = TRUE LIMIT 1`,
-      [userId]
-    );
-    if (active.length === 0) {
-      return res.json({ pairs: [] });
-    }
-    const courseId = active[0].course_id;
+    const courseId = await resolveCourseId(req);
 
     const [rows] = await db.query(
       `SELECT id, word, translation, pronunciation, image_url, audio_url
@@ -45,14 +38,7 @@ router.post('/match-madness/score', async (req, res) => {
     }
 
     let cid = courseId;
-    if (!cid) {
-      const [active] = await db.query(
-        `SELECT course_id FROM user_courses
-         WHERE user_id = ? AND is_active = TRUE LIMIT 1`,
-        [userId]
-      );
-      cid = active[0]?.course_id || 'chinese-basics';
-    }
+    if (!cid) cid = await resolveCourseId(req);
 
     const [result] = await db.query(
       `INSERT INTO match_madness_scores

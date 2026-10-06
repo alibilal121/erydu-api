@@ -2,6 +2,7 @@ const db = require('../../config/database');
 const { pickColumns, setClause } = require('../../utils/safeColumns');
 const crypto = require('crypto');
 const itemSvc = require('./itemService');
+const SL = require('./lang');
 const uuid = () => crypto.randomUUID();
 
 // ── i18n helper — writes to the shared `translations` table ──
@@ -24,10 +25,10 @@ async function upsertAssessmentTranslations(code, translations) {
 
 // ── i18n lookup — joins translations for the title ──
 // Falls back to school_assessments.title_en if no translation row exists.
-function localizedSelect() {
+function localizedSelect(lang = 'en') {
   return `
     SELECT a.*,
-           COALESCE(tt.trans_value, te.trans_value, a.title_en, a.code) AS title,
+           COALESCE(tt.trans_value, te.trans_value, ${SL.cols('a', 'title', lang, ['ar', 'en'])}, a.code) AS title,
            (SELECT COUNT(*) FROM school_assessment_blueprints b WHERE b.assessment_id = a.id) AS blueprint_count,
            (SELECT COUNT(*) FROM school_assessment_attempts at WHERE at.assessment_id = a.id) AS attempt_count,
            (SELECT COUNT(*) FROM school_assessment_attempts at WHERE at.assessment_id = a.id AND at.submitted_at IS NOT NULL) AS completed_count
@@ -37,7 +38,7 @@ function localizedSelect() {
      AND tt.lang_code = ?
     LEFT JOIN translations te
       ON te.trans_key = CONCAT('school.assessment.', a.code, '.title')
-     AND te.lang_code = 'en'
+     AND te.lang_code = '${SL.fbLang(lang)}'
   `;
 }
 
@@ -52,7 +53,7 @@ async function list(f = {}, lang = 'en') {
   const where = conds.length ? 'WHERE ' + conds.join(' AND ') : '';
 
   const [rows] = await db.query(`
-    ${localizedSelect()}
+    ${localizedSelect(lang)}
     ${where}
     ORDER BY a.created_at DESC
   `, params);
@@ -61,17 +62,17 @@ async function list(f = {}, lang = 'en') {
 
 async function getById(id, lang = 'en') {
   const [rows] = await db.query(
-    `${localizedSelect()} WHERE a.id = ? LIMIT 1`,
+    `${localizedSelect(lang)} WHERE a.id = ? LIMIT 1`,
     [lang, id]
   );
   if (!rows.length) return null;
 
   const [blueprints] = await db.query(
-    `SELECT b.*, COALESCE(tt.trans_value, te.trans_value, s.code) AS skill_title, s.code AS skill_code
+    `SELECT b.*, COALESCE(tt.trans_value, te.trans_value, ${SL.cols('s', 'title', lang)}, s.code) AS skill_title, s.code AS skill_code
      FROM school_assessment_blueprints b
      LEFT JOIN school_skills s ON s.id = b.skill_id
-     LEFT JOIN translations tt ON tt.trans_key = CONCAT('school.skill.', s.code, '.title') AND tt.lang_code = 'en'
-     LEFT JOIN translations te ON te.trans_key = CONCAT('school.skill.', s.code, '.title') AND te.lang_code = 'en'
+     LEFT JOIN translations tt ON tt.trans_key = CONCAT('school.skill.', s.code, '.title') AND tt.lang_code = '${SL.norm(lang)}'
+     LEFT JOIN translations te ON te.trans_key = CONCAT('school.skill.', s.code, '.title') AND te.lang_code = '${SL.fbLang(lang)}'
      WHERE b.assessment_id = ?`,
     [id]
   );
