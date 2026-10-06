@@ -74,6 +74,8 @@ router.post('/side-quests/:id/start', async (req, res) => {
        JOIN lessons l ON l.id = e.lesson_id
        JOIN units u ON u.id = l.unit_id
        WHERE u.course_id = ?
+         AND e.type <> 'speaking'
+         AND e.options IS NOT NULL AND e.options <> '[]' AND e.options <> ''
        ORDER BY RAND()
        LIMIT ?`,
       [quest.course_id, quest.exercise_count]
