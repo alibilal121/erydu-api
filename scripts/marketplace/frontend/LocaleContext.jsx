@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useLayoutEffect, useState, useCallback, useMemo, Fragment } from 'react';
+import { createContext, useContext, useEffect, useLayoutEffect, useState, useCallback, useMemo } from 'react';
 import api from '../api/client';
 
 const LocaleCtx = createContext(null);
@@ -21,7 +21,7 @@ function readCache(l) {
 const dirOf = (l) => (l === 'ar' || l === 'ku' ? 'rtl' : 'ltr');
 
 // The locale lives in a module variable too, so plain helpers (tr / lx / ln) work anywhere without a hook.
-// Switching language re-mounts the tree (see <Fragment key>), so every helper re-evaluates.
+// Switching language reloads the page, so every helper starts from the new language.
 let current = detectInitial();
 
 /** Inline bilingual text: tr('Free', 'مجاني'). Kurdish falls back to Arabic. */
@@ -48,7 +48,7 @@ export function ln(o, base) {
 }
 
 export function LocaleProvider({ children }) {
-  const [locale, setLocaleState] = useState(detectInitial);
+  const [locale] = useState(detectInitial);
   const [strings, setStrings] = useState(() => readCache(detectInitial()));
   const [loading, setLoading] = useState(false);
 
@@ -81,8 +81,15 @@ export function LocaleProvider({ children }) {
     return () => { cancelled = true; };
   }, [locale]);
 
-  const setLocale = useCallback((l) => { if (SUPPORTED.includes(l)) setLocaleState(l); }, []);
-  const toggleLocale = useCallback(() => setLocaleState((l) => (l === 'ar' ? 'en' : 'ar')), []);
+  // Some pages build lists of labels once (module level), so a language change reloads the page:
+  // the choice is saved first and the new language is in place from the first frame.
+  const switchTo = useCallback((l) => {
+    if (!SUPPORTED.includes(l) || l === current) return;
+    safeSet(STORAGE_KEY, l);
+    window.location.reload();
+  }, []);
+  const setLocale = switchTo;
+  const toggleLocale = useCallback(() => switchTo(current === 'ar' ? 'en' : 'ar'), [switchTo]);
 
   // t(key): server text, otherwise the key (callers pair keys with tr() where a fallback matters)
   const t = useCallback((key) => strings[key] || key, [strings]);
@@ -93,8 +100,7 @@ export function LocaleProvider({ children }) {
 
   return (
     <LocaleCtx.Provider value={value}>
-      {/* a fresh tree per language so every plain tr()/lx() call re-evaluates */}
-      <Fragment key={locale}>{children}</Fragment>
+      {children}
     </LocaleCtx.Provider>
   );
 }
