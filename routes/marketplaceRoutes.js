@@ -135,7 +135,7 @@ router.delete('/books/:id/wishlist', auth, wrap(async (req, res) => {
 
 // ── Preview (public) ────────────────────────────────────────────────
 router.get('/books/:id/preview', wrap(async (req, res) => {
-  const p = await svc.getPreview(req.params.id);
+  const p = await svc.getPreview(req.params.id, typeof req.query.lesson === 'string' ? req.query.lesson.slice(0, 40) : null);
   if (!p) return res.status(404).json({ error: 'No preview available' });
   res.json(p);
 }));

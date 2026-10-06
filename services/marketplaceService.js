@@ -390,9 +390,21 @@ const MarketplaceService = {
   },
 
   // ── Preview (free sample) ───────────────────────────────────────────
-  async getPreview(bookId) {
-    // Prefer an explicitly marked preview lesson; else the first published
-    let [[lesson]] = await db.query(
+  async getPreview(bookId, lessonId = null) {
+    // All lessons the creator marked as preview (the reader can switch between them)
+    const [previewList] = await db.query(
+      `SELECT id, title_ar, title_en, rank_order FROM marketplace_book_lessons
+       WHERE book_id = ? AND status = 'published' AND is_preview = 1 ORDER BY rank_order`,
+      [bookId]
+    );
+    // A specific preview lesson was asked for: only if it really is a preview lesson of this book
+    let [[lesson]] = lessonId && previewList.some((l) => l.id === lessonId)
+      ? await db.query(
+          `SELECT id, title_ar, title_en, content_json_published, game_type, rank_order, unit_id
+           FROM marketplace_book_lessons WHERE id = ? AND book_id = ?`, [lessonId, bookId])
+      : [[null]];
+    // Otherwise prefer an explicitly marked preview lesson; else the first published
+    if (!lesson) [[lesson]] = await db.query(
       `SELECT id, title_ar, title_en, content_json_published, game_type, rank_order, unit_id
        FROM marketplace_book_lessons
        WHERE book_id = ? AND status = 'published' AND is_preview = 1
@@ -425,6 +437,7 @@ const MarketplaceService = {
       lesson: { id: lesson.id, title_ar: lesson.title_ar, title_en: lesson.title_en, game_type: lesson.game_type, rank_order: lesson.rank_order },
       unit,
       content,
+      lessons: previewList.map((l) => ({ id: l.id, title_ar: l.title_ar, title_en: l.title_en, rank_order: l.rank_order })),
       is_sample: true,
     };
   },
