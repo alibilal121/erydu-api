@@ -1,4 +1,10 @@
+const path = require('path');
 const db = require('../config/database');
+// Book files (PDF / EPUB / text) live outside the web root; they are only served through the API after an ownership check.
+const FILES_DIR = process.env.MARKET_FILES_DIR || path.join(__dirname, '..', 'private-books');
+const FILE_KEY_RE = /^[a-f0-9]{8,64}\.(pdf|epub|txt)$/;
+const FILE_TYPES = { pdf: 'application/pdf', epub: 'application/epub+zip', txt: 'text/plain; charset=utf-8' };
+function parseJson(v) { try { return v ? JSON.parse(v) : null; } catch { return null; } }
 const crypto = require('crypto');
 const rid = (p) => p + crypto.randomBytes(12).toString('hex');
 
@@ -465,14 +471,32 @@ const MarketplaceService = {
     const nav = (x) => (x ? { id: x.id, title_ar: x.title_ar, title_en: x.title_en, locked: !open(x) } : null);
     let content = null;
     try { content = typeof lesson.content_json_published === 'string' ? JSON.parse(lesson.content_json_published) : lesson.content_json_published; } catch { content = null; }
+    let position = null;
+    let progressPct = 0;
+    if (owned && userId) {
+      const [[p]] = await db.query('SELECT position, progress_pct FROM marketplace_book_progress WHERE user_id = ? AND book_id = ? AND lesson_id = ?', [userId, bookId, lessonId]);
+      if (p) { position = parseJson(p.position); progressPct = p.progress_pct; }
+    }
     return {
       owned,
+      saved: { position, progress_pct: progressPct },
       lesson: { id: lesson.id, unit_id: lesson.unit_id, title_ar: lesson.title_ar, title_en: lesson.title_en, estimated_minutes: lesson.estimated_minutes },
       content,
       position: { index: i + 1, total: order.length },
       prev: nav(order[i - 1]),
       next: nav(order[i + 1]),
     };
+  },
+
+  // The file behind a lesson's `file` block, if the reader may open this lesson.
+  async getLessonFile(userId, bookId, lessonId) {
+    const r = await this.getReadableLesson(userId, bookId, lessonId);
+    if (r.error) return r;
+    const block = (r.content?.blocks || []).find((b) => b.type === 'file');
+    const key = block?.props?.file;
+    if (!key || !FILE_KEY_RE.test(key)) return { error: 'not_found' };
+    const ext = key.split('.').pop();
+    return { path: path.join(FILES_DIR, key), type: FILE_TYPES[ext], name: String(block.props.name || key).slice(0, 120) };
   },
 
   async setPreviewFlag(userId, lessonId, isPreview) {
@@ -489,16 +513,32 @@ const MarketplaceService = {
   },
 
   // ── Progress ────────────────────────────────────────────────────────
-  async recordProgress(userId, bookId, lessonId, progressPct) {
+  // Only these keys are stored, with bounded values: scroll ratio, PDF page / zoom, EPUB location
+  cleanPosition(pos) {
+    if (!pos || typeof pos !== 'object') return null;
+    const out = {};
+    if (Number.isFinite(pos.scroll)) out.scroll = Math.max(0, Math.min(1, Number(pos.scroll.toFixed(4))));
+    if (Number.isInteger(pos.page) && pos.page >= 1 && pos.page <= 100000) out.page = pos.page;
+    if (Number.isFinite(pos.zoom)) out.zoom = Math.max(0.25, Math.min(5, Number(pos.zoom.toFixed(2))));
+    if (typeof pos.cfi === 'string' && pos.cfi.length <= 300) out.cfi = pos.cfi;
+    return Object.keys(out).length ? out : null;
+  },
+
+  async recordProgress(userId, bookId, lessonId, progressPct, position = null) {
     // Must own the book
     const [[own]] = await db.query('SELECT id FROM marketplace_purchases WHERE user_id = ? AND book_id = ? LIMIT 1', [userId, bookId]);
     if (!own) throw new Error('Purchase this book first');
+    // the lesson must belong to this book
+    const [[les]] = await db.query('SELECT id FROM marketplace_book_lessons WHERE id = ? AND book_id = ?', [lessonId, bookId]);
+    if (!les) throw new Error('Lesson not found');
+    const pos = this.cleanPosition(position);
 
     await db.query(
-      `INSERT INTO marketplace_book_progress (user_id, book_id, lesson_id, progress_pct)
-       VALUES (?, ?, ?, ?)
-       ON DUPLICATE KEY UPDATE progress_pct = GREATEST(progress_pct, VALUES(progress_pct)), last_read_at = NOW()`,
-      [userId, bookId, lessonId, Math.max(0, Math.min(100, progressPct | 0))]
+      `INSERT INTO marketplace_book_progress (user_id, book_id, lesson_id, progress_pct, position)
+       VALUES (?, ?, ?, ?, ?)
+       ON DUPLICATE KEY UPDATE progress_pct = GREATEST(progress_pct, VALUES(progress_pct)),
+         position = COALESCE(VALUES(position), position), last_read_at = NOW()`,
+      [userId, bookId, lessonId, Math.max(0, Math.min(100, progressPct | 0)), pos ? JSON.stringify(pos) : null]
     );
     return { ok: true };
   },
@@ -508,7 +548,7 @@ const MarketplaceService = {
     if (!own) return null;
 
     const [[last]] = await db.query(
-      `SELECT p.lesson_id, p.progress_pct, p.last_read_at, l.title_ar, l.title_en, l.rank_order
+      `SELECT p.lesson_id, p.progress_pct, p.last_read_at, p.position, l.title_ar, l.title_en, l.rank_order
        FROM marketplace_book_progress p
        LEFT JOIN marketplace_book_lessons l ON l.id = p.lesson_id
        WHERE p.user_id = ? AND p.book_id = ?
@@ -528,6 +568,7 @@ const MarketplaceService = {
 
     return {
       last_lesson_id: last ? last.lesson_id : null,
+      last_position: last ? parseJson(last.position) : null,
       last_lesson_title: last ? (last.title_ar || last.title_en) : null,
       last_pct: last ? last.progress_pct : 0,
       last_read_at: last ? last.last_read_at : null,

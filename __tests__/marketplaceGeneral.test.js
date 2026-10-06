@@ -46,9 +46,10 @@ describe('getReadableLesson', () => {
     expect(await svc.getReadableLesson(5, 'b1', 'l2')).toEqual({ error: 'locked' });
   });
   test('an owner gets the lesson with prev/next and position', async () => {
-    db.query.mockResolvedValueOnce([[lessonRow]]).mockResolvedValueOnce([[{ id: 'p1' }]]).mockResolvedValueOnce([order]);
+    db.query.mockResolvedValueOnce([[lessonRow]]).mockResolvedValueOnce([[{ id: 'p1' }]]).mockResolvedValueOnce([order]).mockResolvedValueOnce([[{ position: '{"scroll":0.4}', progress_pct: 40 }]]);
     const r = await svc.getReadableLesson(5, 'b1', 'l2');
     expect(r.owned).toBe(true);
+    expect(r.saved).toEqual({ position: { scroll: 0.4 }, progress_pct: 40 });
     expect(r.position).toEqual({ index: 2, total: 3 });
     expect(r.prev.id).toBe('l1');
     expect(r.next).toMatchObject({ id: 'l3', locked: false });
@@ -62,5 +63,45 @@ describe('getReadableLesson', () => {
   test('unknown lesson', async () => {
     db.query.mockResolvedValueOnce([[]]);
     expect(await svc.getReadableLesson(5, 'b1', 'zz')).toEqual({ error: 'not_found' });
+  });
+});
+
+describe('reader progress and files', () => {
+  test('only sane position values are stored', () => {
+    expect(svc.cleanPosition({ scroll: 0.123456, page: 12, zoom: 1.256, cfi: 'epubcfi(/6/2)', evil: 'x' })).toEqual({ scroll: 0.1235, page: 12, zoom: 1.26, cfi: 'epubcfi(/6/2)' });
+    expect(svc.cleanPosition({ scroll: 9, page: -3, zoom: 99 })).toEqual({ scroll: 1, zoom: 5 });
+    expect(svc.cleanPosition({ cfi: 'x'.repeat(301), page: 1.5 })).toBeNull();
+    expect(svc.cleanPosition('nope')).toBeNull();
+  });
+
+  test('progress keeps the furthest percent and saves where the reader stopped', async () => {
+    db.query.mockResolvedValueOnce([[{ id: 'p' }]]).mockResolvedValueOnce([[{ id: 'l1' }]]).mockResolvedValueOnce([{}]);
+    await svc.recordProgress(5, 'b1', 'l1', 150, { page: 7 });
+    const [sql, params] = db.query.mock.calls[2];
+    expect(sql).toContain('GREATEST(progress_pct');
+    expect(params).toEqual([5, 'b1', 'l1', 100, '{"page":7}']);
+  });
+
+  test('progress rejects a lesson from another book and non-owners', async () => {
+    db.query.mockResolvedValueOnce([[{ id: 'p' }]]).mockResolvedValueOnce([[]]);
+    await expect(svc.recordProgress(5, 'b1', 'other', 10)).rejects.toThrow('Lesson not found');
+    db.query.mockReset();
+    db.query.mockResolvedValueOnce([[]]);
+    await expect(svc.recordProgress(5, 'b1', 'l1', 10)).rejects.toThrow('Purchase this book first');
+  });
+
+  test('a lesson file is served only for a valid key from a readable lesson', async () => {
+    const mk = (props) => ({ id: 'l1', unit_id: 'u', title_ar: 'a', title_en: 'A', rank_order: 1, is_preview: 0, content_json_published: JSON.stringify({ blocks: [{ type: 'file', props }] }) });
+    const order = [{ id: 'l1', title_ar: 'a', title_en: 'A', is_preview: 0 }];
+    db.query.mockResolvedValueOnce([[mk({ file: 'abcdef0123456789.pdf', name: 'Book.pdf' })]]).mockResolvedValueOnce([[{ id: 'p' }]]).mockResolvedValueOnce([order]).mockResolvedValueOnce([[]]);
+    const f = await svc.getLessonFile(5, 'b1', 'l1');
+    expect(f.type).toBe('application/pdf');
+    expect(f.path.endsWith('abcdef0123456789.pdf')).toBe(true);
+    db.query.mockReset();
+    db.query.mockResolvedValueOnce([[mk({ file: '../../etc/passwd' })]]).mockResolvedValueOnce([[{ id: 'p' }]]).mockResolvedValueOnce([order]).mockResolvedValueOnce([[]]);
+    expect(await svc.getLessonFile(5, 'b1', 'l1')).toEqual({ error: 'not_found' });
+    db.query.mockReset();
+    db.query.mockResolvedValueOnce([[mk({ file: 'abcdef0123456789.pdf' })]]).mockResolvedValueOnce([[]]);
+    expect(await svc.getLessonFile(5, 'b1', 'l1')).toEqual({ error: 'locked' });
   });
 });
