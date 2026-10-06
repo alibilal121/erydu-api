@@ -439,8 +439,15 @@ async function submitAttempt(attemptId, answers, userId, lang = 'en') {
   // Exam answers count as evidence for the student's mastery of each linked skill (best-effort).
   try {
     const studentSvc = require('./studentService');
+    const srs = require('./srsService');
     for (const p of perItem) {
-      if (p.answered) await studentSvc.updateMasteryForAttempt(userId, p.item_id, p.correct);
+      if (!p.answered) continue;
+      await studentSvc.updateMasteryForAttempt(userId, p.item_id, p.correct);
+      const [links] = await db.query(`SELECT skill_id FROM school_item_skills WHERE item_id = ?`, [p.item_id]);
+      for (const l of links) {
+        // Same rule as lesson practice: a skill enters spaced review once mastery is high enough.
+        await srs.scheduleNextReview(userId, l.skill_id, p.correct);
+      }
     }
   } catch (e) { console.error('[school/assessment] mastery update failed:', e.message); }
 

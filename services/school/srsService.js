@@ -69,12 +69,16 @@ async function scheduleNextReview(userId, skillId, wasCorrect) {
 //  Get skills due for review right now
 // ─────────────────────────────────────────────────────────────
 async function getDueReviews(userId, lang = 'en', limit = 20) {
+  const col = ['ar', 'ku'].includes(lang) ? `title_${lang}` : 'title_en';
+  const subj = ['ar', 'ku'].includes(lang) ? `name_${lang}` : 'name_en';
   const [rows] = await db.query(`
     SELECT r.*, s.code, s.grade_id, s.subject_id, s.difficulty,
            m.state AS mastery_state, m.mastery_score,
-           COALESCE(tt.trans_value, te.trans_value, s.code) AS title
+           COALESCE(tt.trans_value, te.trans_value, NULLIF(s.${col}, ''), NULLIF(s.title_en, ''), NULLIF(s.title_ar, ''), s.code) AS title,
+           COALESCE(NULLIF(sub.${subj}, ''), sub.name_en) AS subject_name
     FROM school_review_schedules r
     JOIN school_skills s ON s.id = r.skill_id
+    LEFT JOIN school_subjects sub ON sub.id = s.subject_id
     LEFT JOIN school_mastery_states m ON m.user_id = r.user_id AND m.skill_id = r.skill_id
     LEFT JOIN translations tt ON tt.trans_key = CONCAT('school.skill.', s.code, '.title') AND tt.lang_code = ?
     LEFT JOIN translations te ON te.trans_key = CONCAT('school.skill.', s.code, '.title') AND te.lang_code = 'en'
