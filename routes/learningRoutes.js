@@ -1154,22 +1154,70 @@ router.get('/roleplay/scenarios', auth, async (req, res) => {
 });
 
 // ── Vocabulary ──
+// scope=learned (default): the words this student has learned, i.e. every word queued for spaced
+//   review when a lesson that teaches it was completed (vocab_review_schedules).
+// scope=course: every word of one course, each flagged `learned` for this student.
+//   course_id defaults to the active enrolled course, else the course the student has learned most from.
+// Rows carry audio, example sentence, part of speech and course info so the page needs no second call.
 router.get('/vocabulary', auth, async (req, res) => {
   const userId = req.user.userId;
-  const rows = await _safe(async () => {
-    const [r] = await db.query(
-      `SELECT v.id, v.word, v.translation, v.translation_ar, v.pronunciation
-       FROM vocabulary v
-       JOIN courses c ON c.id = v.course_id
-       WHERE c.id IN (
-         SELECT course_id FROM user_courses WHERE user_id = ?
-       )
-       LIMIT 100`,
-      [userId]
-    );
-    return r;
-  }, []);
-  res.json(localizeRows(rows, ['translation'], getLang(req)));
+  const lang = getLang(req);
+  const scope = req.query.scope === 'course' ? 'course' : 'learned';
+  const limit = Math.min(Math.max(parseInt(req.query.limit, 10) || 1000, 1), 1000);
+  const cols = `v.id, v.word, v.translation, v.translation_ar, v.pronunciation, v.part_of_speech,
+                v.example_sentence, v.example_translation, v.example_translation_ar,
+                v.audio_url, v.image_url, v.course_id,
+                c.name AS course_name, c.name_ar AS course_name_ar, c.language`;
+  try {
+    let rows;
+    if (scope === 'learned') {
+      const params = [userId];
+      let where = 's.user_id = ?';
+      if (req.query.course_id) { where += ' AND v.course_id = ?'; params.push(String(req.query.course_id)); }
+      [rows] = await db.query(
+        `SELECT ${cols}, 1 AS learned, s.repetitions, s.lapses, s.due_at, s.last_review_at, s.created_at AS learned_at
+         FROM vocab_review_schedules s
+         JOIN vocabulary v ON v.id = s.vocab_id
+         LEFT JOIN courses c ON c.id = v.course_id
+         WHERE ${where}
+         ORDER BY s.created_at DESC, v.order_number ASC
+         LIMIT ?`,
+        [...params, limit]
+      );
+    } else {
+      let courseId = req.query.course_id ? String(req.query.course_id) : null;
+      if (!courseId) {
+        const [act] = await db.query(
+          `SELECT course_id FROM user_courses WHERE user_id = ? ORDER BY is_active DESC LIMIT 1`, [userId]);
+        courseId = act[0]?.course_id || null;
+      }
+      if (!courseId) {
+        const [top] = await db.query(
+          `SELECT course_id FROM vocab_review_schedules WHERE user_id = ? GROUP BY course_id ORDER BY COUNT(*) DESC LIMIT 1`, [userId]);
+        courseId = top[0]?.course_id || null;
+      }
+      if (!courseId) return res.json([]);
+      [rows] = await db.query(
+        `SELECT ${cols}, (s.vocab_id IS NOT NULL) AS learned, s.repetitions, s.lapses, s.due_at, s.last_review_at, s.created_at AS learned_at
+         FROM vocabulary v
+         LEFT JOIN courses c ON c.id = v.course_id
+         LEFT JOIN vocab_review_schedules s ON s.vocab_id = v.id AND s.user_id = ?
+         WHERE v.course_id = ?
+         ORDER BY v.order_number ASC, v.id ASC
+         LIMIT ?`,
+        [userId, courseId, limit]
+      );
+    }
+    const out = localizeRows(rows, ['translation', 'example_translation'], lang).map(r => ({
+      ...r,
+      learned: r.learned === 1 || r.learned === true,
+      course_name: lang === 'ar' ? (r.course_name_ar || r.course_name) : r.course_name,
+    }));
+    res.json(out);
+  } catch (e) {
+    console.error('vocabulary list:', e.message);
+    res.status(500).json({ error: 'Could not load vocabulary' });
+  }
 });
 
 // ── Stories ──
