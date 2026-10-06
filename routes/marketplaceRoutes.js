@@ -140,6 +140,14 @@ router.get('/books/:id/preview', wrap(async (req, res) => {
   res.json(p);
 }));
 
+// ── Reader: one lesson's content (owner: any published lesson; others: preview lessons only) ──
+router.get('/books/:id/lessons/:lessonId', auth, wrap(async (req, res) => {
+  const r = await svc.getReadableLesson(req.user.userId, req.params.id, req.params.lessonId);
+  if (r.error === 'not_found') return res.status(404).json({ error: 'Lesson not found' });
+  if (r.error === 'locked') return res.status(403).json({ error: 'Get this book to read this lesson', code: 'BOOK_NOT_OWNED' });
+  res.json(r);
+}));
+
 // ── Progress (auth, must own) ──────────────────────────────────────
 router.get('/books/:id/progress', auth, wrap(async (req, res) => {
   res.json(await svc.getProgress(req.user.userId, req.params.id) || { ok: false });

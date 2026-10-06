@@ -36,3 +36,31 @@ test('preview lists preview lessons and only serves a requested one that is a pr
   expect(q.lesson.id).toBe('l1');
   expect(db.query.mock.calls[1][1]).toEqual(['b1']);
 });
+
+describe('getReadableLesson', () => {
+  const lessonRow = { id: 'l2', unit_id: 'u1', title_ar: 'b', title_en: 'B', estimated_minutes: 3, rank_order: 2, is_preview: 0, content_json_published: '{"blocks":[]}' };
+  const order = [{ id: 'l1', title_ar: 'a', title_en: 'A', is_preview: 1 }, { id: 'l2', title_ar: 'b', title_en: 'B', is_preview: 0 }, { id: 'l3', title_ar: 'c', title_en: 'C', is_preview: 0 }];
+
+  test('a non-owner cannot read a lesson that is not a preview', async () => {
+    db.query.mockResolvedValueOnce([[lessonRow]]).mockResolvedValueOnce([[]]); // lesson, purchase check
+    expect(await svc.getReadableLesson(5, 'b1', 'l2')).toEqual({ error: 'locked' });
+  });
+  test('an owner gets the lesson with prev/next and position', async () => {
+    db.query.mockResolvedValueOnce([[lessonRow]]).mockResolvedValueOnce([[{ id: 'p1' }]]).mockResolvedValueOnce([order]);
+    const r = await svc.getReadableLesson(5, 'b1', 'l2');
+    expect(r.owned).toBe(true);
+    expect(r.position).toEqual({ index: 2, total: 3 });
+    expect(r.prev.id).toBe('l1');
+    expect(r.next).toMatchObject({ id: 'l3', locked: false });
+  });
+  test('a visitor reading a preview sees the next lesson as locked', async () => {
+    db.query.mockResolvedValueOnce([[{ ...lessonRow, id: 'l1', is_preview: 1 }]]).mockResolvedValueOnce([order]);
+    const r = await svc.getReadableLesson(null, 'b1', 'l1');
+    expect(r.owned).toBe(false);
+    expect(r.next).toMatchObject({ id: 'l2', locked: true });
+  });
+  test('unknown lesson', async () => {
+    db.query.mockResolvedValueOnce([[]]);
+    expect(await svc.getReadableLesson(5, 'b1', 'zz')).toEqual({ error: 'not_found' });
+  });
+});

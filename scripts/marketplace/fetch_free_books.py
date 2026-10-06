@@ -132,7 +132,9 @@ def to_blocks(items, start_id=1):
         bid = 'b%d' % n; n += 1
         if kind.startswith('h'):
             blocks.append({'id': bid, 'type': 'heading', 'props': {'level': min(int(kind[1]), 3)}, 'content': [{'text': val}]})
-        elif kind in ('p', 'pre'):
+        elif kind == 'pre':
+            blocks.append({'id': bid, 'type': 'code', 'content': [{'text': val}]})
+        elif kind == 'p':
             blocks.append({'id': bid, 'type': 'paragraph', 'content': [{'text': val}]})
         elif kind == 'ul':
             blocks.append({'id': bid, 'type': 'bulletList', 'items': val})

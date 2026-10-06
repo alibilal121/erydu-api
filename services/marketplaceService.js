@@ -130,7 +130,7 @@ const MarketplaceService = {
 
   async getBook(id) {
     const [[book]] = await db.query(
-      'SELECT b.*, u.username AS creator_name, g.name_en AS grade_name, s.name_en AS subject_name ' +
+      'SELECT b.*, u.username AS creator_name, g.name_en AS grade_name, g.name_ar AS grade_name_ar, s.name_en AS subject_name, s.name_ar AS subject_name_ar ' +
       'FROM marketplace_books b JOIN users u ON u.id = b.creator_id ' +
       'LEFT JOIN school_grades g ON g.id = b.grade_id LEFT JOIN school_subjects s ON s.id = b.subject_id WHERE b.id = ?', [id]
     );
@@ -138,7 +138,7 @@ const MarketplaceService = {
     const [units] = await db.query('SELECT * FROM marketplace_book_units WHERE book_id = ? ORDER BY rank_order', [id]);
     for (const u of units) {
       const [lessons] = await db.query(
-        'SELECT id, unit_id, book_id, code, title_ar, title_en, title_ku, summary_ar, estimated_minutes, game_type, rank_order, status, ' +
+        'SELECT id, unit_id, book_id, code, title_ar, title_en, title_ku, summary_ar, estimated_minutes, game_type, rank_order, status, is_preview, ' +
         'LENGTH(content_json_published) AS content_size FROM marketplace_book_lessons WHERE unit_id = ? ORDER BY rank_order', [u.id]
       );
       u.lessons = lessons;
@@ -439,6 +439,39 @@ const MarketplaceService = {
       content,
       lessons: previewList.map((l) => ({ id: l.id, title_ar: l.title_ar, title_en: l.title_en, rank_order: l.rank_order })),
       is_sample: true,
+    };
+  },
+
+  // A lesson for reading: the owner sees every published lesson, anyone else only the preview lessons.
+  async getReadableLesson(userId, bookId, lessonId) {
+    const [[lesson]] = await db.query(
+      `SELECT l.id, l.unit_id, l.title_ar, l.title_en, l.estimated_minutes, l.rank_order, l.is_preview, l.content_json_published
+       FROM marketplace_book_lessons l JOIN marketplace_books b ON b.id = l.book_id
+       WHERE l.id = ? AND l.book_id = ? AND l.status = 'published' AND b.status = 'published'`,
+      [lessonId, bookId]
+    );
+    if (!lesson) return { error: 'not_found' };
+    const owned = userId ? await this.hasPurchased(userId, bookId) : false;
+    if (!owned && !lesson.is_preview) return { error: 'locked' };
+    // reading order = unit order, then lesson order
+    const [order] = await db.query(
+      `SELECT l.id, l.title_ar, l.title_en, l.is_preview FROM marketplace_book_lessons l
+       JOIN marketplace_book_units u ON u.id = l.unit_id
+       WHERE l.book_id = ? AND l.status = 'published' ORDER BY u.rank_order, l.rank_order`,
+      [bookId]
+    );
+    const i = order.findIndex((x) => x.id === lessonId);
+    const open = (x) => x && (owned || x.is_preview);
+    const nav = (x) => (x ? { id: x.id, title_ar: x.title_ar, title_en: x.title_en, locked: !open(x) } : null);
+    let content = null;
+    try { content = typeof lesson.content_json_published === 'string' ? JSON.parse(lesson.content_json_published) : lesson.content_json_published; } catch { content = null; }
+    return {
+      owned,
+      lesson: { id: lesson.id, unit_id: lesson.unit_id, title_ar: lesson.title_ar, title_en: lesson.title_en, estimated_minutes: lesson.estimated_minutes },
+      content,
+      position: { index: i + 1, total: order.length },
+      prev: nav(order[i - 1]),
+      next: nav(order[i + 1]),
     };
   },
 
