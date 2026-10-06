@@ -28,6 +28,7 @@ const ALLOWED_ORIGINS = [
   'https://erydu.com',
   'https://www.erydu.com',
   'https://realtime.erydu.com',
+  'https://marketplace.erydu.com', // the book marketplace app (same accounts, own site)
 ];
 app.use(cors({
   origin: (origin, callback) => {
