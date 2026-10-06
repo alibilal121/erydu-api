@@ -111,9 +111,10 @@ async function status(userId) {
   if (!u) return null;
   const [cur] = await db.query('SELECT grade_id, branch_id FROM school_student_curriculum WHERE user_id = ? LIMIT 1', [userId]);
   const [courses] = await db.query('SELECT course_id, is_active, start_level FROM user_courses WHERE user_id = ?', [userId]);
+  const hasProgress = !!(await one("SELECT 1 AS x FROM learning_progress WHERE user_id = ? AND completed_lessons IS NOT NULL AND completed_lessons NOT IN ('', '[]') LIMIT 1", [userId]));
   return {
     // Learners who finished the older setup are not asked again; school_mode null = unchanged behaviour.
-    setupComplete: !!u.onboarding_complete,
+    setupComplete: !!u.onboarding_complete || courses.length > 0 || cur.length > 0 || hasProgress,
     schoolMode: u.school_mode || null,
     gradeId: cur[0]?.grade_id || null,
     branchId: cur[0]?.branch_id || null,
