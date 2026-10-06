@@ -1,34 +1,42 @@
-# F12 i18n translation-key audit — 2026-10-05
+# F12 i18n translation-key audit — 2026-10-06
 
-## Scope
-Read-only audit from repository default branches for the four Daybook repositories. No client source files were changed.
+Verified read-only audit. No client source files changed.
 
-## Verified repository/agent state
-- No open issue or PR labeled `freeze` found in `erydu-api`, `daybook-admin`, `daybook-web`, or `daybook-app`.
-- Oldest open issue labeled `agent:f12-i18n-design`: `erydu-api#101`.
-- No open PR owned by `f12-i18n-design` was found.
-- Class B budget is not marked as exhausted in the schedule documents read.
+- Safety: **not frozen**; no open issue or PR with the exact `freeze` label returned across the four repos.
+- Oldest open F12 issue: `erydu-api#101`.
+- No open PR for `f12-i18n-design` returned.
+- Git tree enumeration found:
+  - Web: `src/contexts/LocaleContext.jsx`
+  - Admin: `src/contexts/LocaleContext.jsx`
+  - App: `lib/core/i18n/i18n_reference_en.json`, `lib/core/i18n/i18n_reference_ar.json`, `lib/providers/locale_provider.dart`
 
-## Translation key comparison
-The connected GitHub code-search endpoint returned no indexed matches for the expected client i18n paths or symbols (`LocaleContext`, `LocaleProvider`, `i18n`, `translations`, `tokens.dart`). Exact locale-file paths and file contents for Web, Admin, and App therefore could not be verified safely from this run.
+## Verified app catalog counts
 
-| Repository | English key count | Missing-key count | Untranslated-value count | Status |
-|---|---:|---:|---:|---|
-| daybook-web | not verified | not verified | not verified | code-search returned no indexed locale matches |
-| daybook-admin | not verified | not verified | not verified | code-search returned no indexed locale matches |
-| daybook-app | not verified | not verified | not verified | code-search returned no indexed locale matches |
+| Language | Reference keys | Missing vs English | Values identical to English |
+|---|---:|---:|---:|
+| English | 3,221 | 0 | 0 |
+| Arabic | 3,215 | 6 | 3,198 |
 
-## Verified F12 feature gaps from current main documentation
-- Web `t()` returns the key when a string is missing, so a fallback expression such as `t(k) || fallback` cannot run.
-- Web RTL is documented as Arabic-only; Persian, Urdu, Hebrew, and Kurdish are not covered by the documented Web direction rule.
-- Many hard-coded strings remain; the feature note specifically calls out 51 hard-coded chat greens.
+Missing Arabic keys: `nav.work`, `legal.privacy`, `legal.terms`, `legal.cookies`, `search.learnOverview`, `settings.blockedUsers`.
+
+The 3,198 identical values are a completeness signal only; no language-quality judgment is made here.
+
+## Verified client gaps
+
+- Web `isRtl` is only true for `ar`.
+- Web and Admin `t()` return the key when a translation is missing, so `t(k) || fallback` cannot fall back.
+- Admin RTL is enabled for `ar` and `ku`, but not `fa`, `ur`, or `he`.
+- App offline cache restoration hard-codes RTL to `ar` and `ku` before language metadata loads.
+- Web/Admin use API-served catalogs; exact per-language local key counts are not applicable from repository-local files.
 
 ## Checks
-- Freeze-label searches: completed; no matches.
-- Open F12 issue/PR searches: completed.
-- Required `erydu-api` agent docs and F12 feature note: read.
-- Client code-search queries: completed; no indexed matches returned.
-- npm, Flutter, builds, tests, CI, live server/database checks: not run.
+
+- Freeze-label searches: completed; no exact-label matches.
+- Open F12 issue/PR searches: completed; #101 is oldest; no open F12 PR.
+- Required agent docs and F12 feature note: read.
+- Repository tree enumeration: completed for Web/Admin/App.
+- App English/Arabic comparison: completed; counts above.
+- npm, Flutter, builds, tests, CI, and live server/database checks: **not run**.
 
 ## Next action
-Use a checkout or file-tree-capable connector to enumerate the actual locale files in Web, Admin, and App, then replace the “not verified” cells with exact per-language counts and examples.
+Open a docs-only PR from the existing branch and add one worklog comment with the PR link. Owner follow-up should fix the Web/Admin fallback and RTL coverage, then fill the six missing Arabic keys and translate the mirrored Arabic values.
