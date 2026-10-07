@@ -13,4 +13,6 @@ Renderer fixes: import missing useRef; translated up/down buttons for sorting; b
 
 Teacher science/art review NOT DONE. The original TypeS organelle-only requirements were adapted to authorized introduction/tissue topics; no invented fourth meristem type. Original kit files remain unchanged.
 
-PASS: both timed games wait at Start activity until clicked; production build passed after start-button fix. Live introduction shows 13 graded items, video, diagrams and activities; live tissue verified with all 31 slots, six video scenes, pause, diagrams, sorting buttons and both explicit activity-start buttons. No console errors in the live tissue check.
+PASS: both timed games wait at Start activity until clicked; production build passed after start-button fix. Live introduction shows 13 graded items, video, diagrams and activities; live tissue verified without console errors.
+
+Final responsive correction: introduction's three-cell row now has scrollWidth 281 = clientWidth 281 at a 390px viewport. Nested group cells inherit their diagram scale and remain within artwork boundaries. Updated generator still passes original gates. Final content backup: /home/eryducom/lesson-backups/interactive-biology-2026-10-07T22-24-13-746Z.
