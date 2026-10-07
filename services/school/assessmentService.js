@@ -2,6 +2,7 @@ const db = require('../../config/database');
 const { pickColumns, setClause } = require('../../utils/safeColumns');
 const crypto = require('crypto');
 const itemSvc = require('./itemService');
+const SL = require('./lang');
 const uuid = () => crypto.randomUUID();
 
 // ── i18n helper — writes to the shared `translations` table ──
@@ -24,10 +25,10 @@ async function upsertAssessmentTranslations(code, translations) {
 
 // ── i18n lookup — joins translations for the title ──
 // Falls back to school_assessments.title_en if no translation row exists.
-function localizedSelect() {
+function localizedSelect(lang = 'en') {
   return `
     SELECT a.*,
-           COALESCE(tt.trans_value, te.trans_value, a.title_en, a.code) AS title,
+           COALESCE(tt.trans_value, te.trans_value, ${SL.cols('a', 'title', lang, ['ar', 'en'])}, a.code) AS title,
            (SELECT COUNT(*) FROM school_assessment_blueprints b WHERE b.assessment_id = a.id) AS blueprint_count,
            (SELECT COUNT(*) FROM school_assessment_attempts at WHERE at.assessment_id = a.id) AS attempt_count,
            (SELECT COUNT(*) FROM school_assessment_attempts at WHERE at.assessment_id = a.id AND at.submitted_at IS NOT NULL) AS completed_count
@@ -37,7 +38,7 @@ function localizedSelect() {
      AND tt.lang_code = ?
     LEFT JOIN translations te
       ON te.trans_key = CONCAT('school.assessment.', a.code, '.title')
-     AND te.lang_code = 'en'
+     AND te.lang_code = '${SL.fbLang(lang)}'
   `;
 }
 
@@ -52,7 +53,7 @@ async function list(f = {}, lang = 'en') {
   const where = conds.length ? 'WHERE ' + conds.join(' AND ') : '';
 
   const [rows] = await db.query(`
-    ${localizedSelect()}
+    ${localizedSelect(lang)}
     ${where}
     ORDER BY a.created_at DESC
   `, params);
@@ -61,17 +62,17 @@ async function list(f = {}, lang = 'en') {
 
 async function getById(id, lang = 'en') {
   const [rows] = await db.query(
-    `${localizedSelect()} WHERE a.id = ? LIMIT 1`,
+    `${localizedSelect(lang)} WHERE a.id = ? LIMIT 1`,
     [lang, id]
   );
   if (!rows.length) return null;
 
   const [blueprints] = await db.query(
-    `SELECT b.*, COALESCE(tt.trans_value, te.trans_value, s.code) AS skill_title, s.code AS skill_code
+    `SELECT b.*, COALESCE(tt.trans_value, te.trans_value, ${SL.cols('s', 'title', lang)}, s.code) AS skill_title, s.code AS skill_code
      FROM school_assessment_blueprints b
      LEFT JOIN school_skills s ON s.id = b.skill_id
-     LEFT JOIN translations tt ON tt.trans_key = CONCAT('school.skill.', s.code, '.title') AND tt.lang_code = 'en'
-     LEFT JOIN translations te ON te.trans_key = CONCAT('school.skill.', s.code, '.title') AND te.lang_code = 'en'
+     LEFT JOIN translations tt ON tt.trans_key = CONCAT('school.skill.', s.code, '.title') AND tt.lang_code = '${SL.norm(lang)}'
+     LEFT JOIN translations te ON te.trans_key = CONCAT('school.skill.', s.code, '.title') AND te.lang_code = '${SL.fbLang(lang)}'
      WHERE b.assessment_id = ?`,
     [id]
   );
@@ -255,11 +256,16 @@ async function startAttempt(userId, assessmentId) {
 
   if (existing.length) {
     const attempt = existing[0];
-    let answers = [];
-    try { answers = typeof attempt.answers_json === 'string'
-            ? JSON.parse(attempt.answers_json) : (attempt.answers_json || []); }
-    catch { answers = []; }
-    return { attempt_id: attempt.id, resumed: true, answers, started_at: attempt.started_at };
+    let stored = {};
+    try { stored = typeof attempt.answers_json === 'string'
+            ? JSON.parse(attempt.answers_json) : (attempt.answers_json || {}); }
+    catch { stored = {}; }
+    return {
+      attempt_id: attempt.id, resumed: true,
+      answers: Array.isArray(stored.answers) ? stored.answers : [],
+      started_at: attempt.started_at,
+      total_items: (stored.item_ids || []).length,
+    };
   }
 
   // Fresh attempt: pick items
@@ -308,21 +314,53 @@ async function getAttempt(attemptId, lang = 'en') {
     });
   }
 
+  const assessment = await getById(attempt.assessment_id, lang);
+  let report = null;
+  if (attempt.submitted_at && attempt.report_json) {
+    try { report = typeof attempt.report_json === 'string' ? JSON.parse(attempt.report_json) : attempt.report_json; }
+    catch { report = null; }
+  }
   return {
     attempt_id: attemptId,
     assessment_id: attempt.assessment_id,
+    assessment_title: assessment?.title || null,
+    duration_minutes: assessment?.duration_minutes || 60,
     user_id: attempt.user_id,
     started_at: attempt.started_at,
+    server_now: new Date(),
     submitted_at: attempt.submitted_at,
     score: attempt.score,
     max_score: attempt.max_score,
     items,
     answers: stored.answers || [],
+    report,
   };
 }
 
+// Save the running answers (owner only, unsubmitted attempts only).
+async function saveProgress(attemptId, userId, answers) {
+  const [rows] = await db.query(
+    `SELECT answers_json, submitted_at FROM school_assessment_attempts WHERE id = ? AND user_id = ? LIMIT 1`,
+    [attemptId, userId]
+  );
+  if (!rows.length) throw Object.assign(new Error('Attempt not found'), { status: 404 });
+  if (rows[0].submitted_at) throw Object.assign(new Error('Attempt already submitted'), { status: 409 });
+  let stored = {};
+  try { stored = typeof rows[0].answers_json === 'string'
+          ? JSON.parse(rows[0].answers_json) : (rows[0].answers_json || {}); }
+  catch { stored = {}; }
+  const clean = (Array.isArray(answers) ? answers : [])
+    .filter(a => a && typeof a.item_id === 'string')
+    .map(a => ({ item_id: a.item_id, answer_json: a.answer_json || {} }));
+  await db.query(
+    `UPDATE school_assessment_attempts SET answers_json = ? WHERE id = ? AND user_id = ? AND submitted_at IS NULL`,
+    [JSON.stringify({ item_ids: stored.item_ids || [], answers: clean }), attemptId, userId]
+  );
+  return { ok: true, saved: clean.length };
+}
+
 // Only the attempt's owner can submit it, and only once.
-async function submitAttempt(attemptId, answers, userId) {
+async function submitAttempt(attemptId, answers, userId, lang = 'en') {
   const [rows] = await db.query(
     `SELECT * FROM school_assessment_attempts WHERE id = ? AND user_id = ? LIMIT 1`,
     [attemptId, userId]
@@ -340,7 +378,12 @@ async function submitAttempt(attemptId, answers, userId) {
   const items = [];
   for (const id of itemIds) {
     const item = await itemSvc.getById(id, 'en');
-    if (item) items.push(item);
+    if (item) {
+      // The localized view is only used for the review text; scoring stays on the English payload.
+      const localized = lang === 'en' ? item : await itemSvc.getById(id, lang).catch(() => item);
+      item._review = reviewFor(item, localized || item);
+      items.push(item);
+    }
   }
 
   // Score each answer
@@ -360,8 +403,10 @@ async function submitAttempt(attemptId, answers, userId) {
       code: item.code,
       template_code: item.template_code,
       user_answer: a.answer_json || null,
+      answered: Object.keys(a.answer_json || {}).length > 0,
       correct,
       points: pts,
+      ...item._review,
     });
   }
 
@@ -372,7 +417,7 @@ async function submitAttempt(attemptId, answers, userId) {
       `SELECT skill_id FROM school_item_skills WHERE item_id = ?`, [item.id]
     );
     for (const l of links) {
-      const sk = skillBreakdown[l.skill_id] ||= { correct: 0, total: 0 };
+      const sk = skillBreakdown[l.skill_id] ||= { correct: 0, total: 0, title: await skillTitle(l.skill_id, lang) };
       const p = perItem.find(p => p.item_id === item.id);
       sk.total += 1;
       if (p?.correct) sk.correct += 1;
@@ -392,12 +437,47 @@ async function submitAttempt(attemptId, answers, userId) {
   // A parallel submit got there first.
   if (!upd.affectedRows) throw Object.assign(new Error('Attempt already submitted'), { status: 409 });
 
+  // Exam answers count as evidence for the student's mastery of each linked skill (best-effort).
+  try {
+    const studentSvc = require('./studentService');
+    const srs = require('./srsService');
+    for (const p of perItem) {
+      if (!p.answered) continue;
+      await studentSvc.updateMasteryForAttempt(userId, p.item_id, p.correct);
+      const [links] = await db.query(`SELECT skill_id FROM school_item_skills WHERE item_id = ?`, [p.item_id]);
+      for (const l of links) {
+        // Same rule as lesson practice: a skill enters spaced review once mastery is high enough.
+        await srs.scheduleNextReview(userId, l.skill_id, p.correct);
+      }
+    }
+  } catch (e) { console.error('[school/assessment] mastery update failed:', e.message); }
+
   return {
     attempt_id: attemptId,
     score, max_score: maxScore,
     percent: maxScore > 0 ? Math.round((score / maxScore) * 100) : 0,
     report: { per_item: perItem, skills: skillBreakdown },
   };
+}
+
+async function skillTitle(skillId, lang) {
+  const col = ['ar', 'ku'].includes(lang) ? `title_${lang}` : 'title_en';
+  const [r] = await db.query(
+    `SELECT COALESCE(NULLIF(${col}, ''), NULLIF(title_en, ''), NULLIF(title_ar, ''), code) AS t FROM school_skills WHERE id = ?`,
+    [skillId]);
+  return r[0]?.t || null;
+}
+
+// Text for the review screen: the question, the right answer and the explanation (MCQ and fill-in).
+function reviewFor(item, localized) {
+  const lp = localized.payload_projected || {};
+  const ep = item.payload_projected || item.payload_json || {};
+  const out = { question: lp.question || lp.text || lp.prompt || null, explanation: lp.explanation || null };
+  if (item.template_code === 'mcq') {
+    out.options = Array.isArray(lp.options) ? lp.options : null;
+    out.correct_index = Number(ep.correct_index);
+  }
+  return out;
 }
 
 function computeCorrect(item, answer) {
@@ -458,5 +538,5 @@ module.exports = {
   list, getById, create, update, remove,
   addBlueprint, updateBlueprint, removeBlueprint,
   autoSelectItems, buildManifest,
-  startAttempt, getAttempt, submitAttempt,
+  startAttempt, getAttempt, saveProgress, submitAttempt,
 };

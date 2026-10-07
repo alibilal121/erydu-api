@@ -2,6 +2,7 @@ const express = require('express');
 const Economy = require('../services/economy/economyService');
 const RewardsConfig = require('../services/economy/rewardsConfig');
 const router = express.Router();
+const { resolveCourseId } = require('../services/learningCourse');
 const db = require('../config/database');
 const auth = require('../middleware/auth');
 const LeagueService = require('../services/leagueService');
@@ -12,12 +13,7 @@ router.use(auth);
 router.get('/side-quests', async (req, res) => {
   try {
     const userId = req.user.userId;
-    const [active] = await db.query(
-      `SELECT course_id FROM user_courses
-       WHERE user_id = ? AND is_active = TRUE LIMIT 1`,
-      [userId]
-    );
-    const courseId = active[0]?.course_id || 'chinese-basics';
+    const courseId = await resolveCourseId(req);
 
     const [rows] = await db.query(
       `SELECT sq.*, 
@@ -74,6 +70,8 @@ router.post('/side-quests/:id/start', async (req, res) => {
        JOIN lessons l ON l.id = e.lesson_id
        JOIN units u ON u.id = l.unit_id
        WHERE u.course_id = ?
+         AND e.type <> 'speaking'
+         AND e.options IS NOT NULL AND e.options <> '[]' AND e.options <> ''
        ORDER BY RAND()
        LIMIT ?`,
       [quest.course_id, quest.exercise_count]

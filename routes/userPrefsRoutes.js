@@ -10,7 +10,7 @@ router.get('/prefs', async (req, res) => {
   try {
     const userId = req.user.userId;
     const [rows] = await db.query(
-      `SELECT daily_goal_minutes, onboarding_complete, gems, streak_freezes
+      `SELECT daily_goal_minutes, onboarding_complete, gems, streak_freezes, school_mode, weekly_word_goal
        FROM users WHERE id = ?`,
       [userId]
     );
@@ -21,6 +21,8 @@ router.get('/prefs', async (req, res) => {
       onboardingComplete: u.onboarding_complete === 1 || u.onboarding_complete === true,
       gems: u.gems || 0,
       streakFreezes: u.streak_freezes || 0,
+      schoolMode: u.school_mode || null,
+      weeklyWordGoal: u.weekly_word_goal || null,
     });
   } catch (e) {
     res.status(500).json({ error: e.message });

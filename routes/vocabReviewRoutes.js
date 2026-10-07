@@ -8,10 +8,17 @@ const { getLang } = require('../helpers/i18nContent');
 
 router.use(auth);
 
+// The course the learner is studying (header sent by the apps), unless a specific one was asked for.
+const ID_RE = /^[A-Za-z0-9_-]{1,50}$/;
+const courseOf = (req) => {
+  const asked = String(req.query.courseId || req.headers['x-learning-course'] || '').trim();
+  return ID_RE.test(asked) ? asked : null;
+};
+
 // GET /learning/review/count?courseId=
 router.get('/count', async (req, res) => {
   try {
-    const due = await Review.countDue(req.user.userId, req.query.courseId || null);
+    const due = await Review.countDue(req.user.userId, courseOf(req));
     res.json({ due });
   } catch (e) {
     console.error('[review/count]', e);
@@ -23,7 +30,7 @@ router.get('/count', async (req, res) => {
 router.get('/due', async (req, res) => {
   try {
     const cards = await Review.getDue(req.user.userId, {
-      courseId: req.query.courseId || null,
+      courseId: courseOf(req),
       limit: req.query.limit,
       lang: getLang(req),
     });

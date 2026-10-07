@@ -2,6 +2,7 @@
 // All queries are locale-aware via ?lang= and never expose draft items.
 
 const db = require('../../config/database');
+const SL = require('./lang');
 const srs = require('./srsService');
 
 // ─────────────────────────────────────────────────────────────
@@ -10,12 +11,12 @@ const srs = require('./srsService');
 async function listGrades(lang = 'en') {
   const [rows] = await db.query(`
     SELECT g.*,
-           COALESCE(tt.trans_value, te.trans_value, g.code) AS name
+           COALESCE(tt.trans_value, te.trans_value, ${SL.cols('g', 'name', lang)}, g.code) AS name
     FROM school_grades g
     LEFT JOIN translations tt
       ON tt.trans_key = CONCAT('school.grade.', g.code, '.name') AND tt.lang_code = ?
     LEFT JOIN translations te
-      ON te.trans_key = CONCAT('school.grade.', g.code, '.name') AND te.lang_code = 'en'
+      ON te.trans_key = CONCAT('school.grade.', g.code, '.name') AND te.lang_code = '${SL.fbLang(lang)}'
     ORDER BY g.rank_order
   `, [lang]);
   return rows;
@@ -34,7 +35,7 @@ async function listSubjectsForGrade(gradeId, lang = 'en', userId = null) {
   // Shared subjects have t.branch_id IS NULL; branch-specific terms match the student's branch.
   const [rows] = await db.query(`
     SELECT DISTINCT s.id, s.code, s.color,
-           COALESCE(tt.trans_value, te.trans_value, s.code) AS name,
+           COALESCE(tt.trans_value, te.trans_value, ${SL.cols('s', 'name', lang)}, s.code) AS name,
            (SELECT COUNT(*) FROM school_lessons l
               JOIN school_terms t ON t.id = l.term_id
              WHERE t.grade_id = ? AND t.subject_id = s.id
@@ -44,7 +45,7 @@ async function listSubjectsForGrade(gradeId, lang = 'en', userId = null) {
     LEFT JOIN translations tt
       ON tt.trans_key = CONCAT('school.subject.', s.code, '.name') AND tt.lang_code = ?
     LEFT JOIN translations te
-      ON te.trans_key = CONCAT('school.subject.', s.code, '.name') AND te.lang_code = 'en'
+      ON te.trans_key = CONCAT('school.subject.', s.code, '.name') AND te.lang_code = '${SL.fbLang(lang)}'
     WHERE (t.branch_id IS NULL OR t.branch_id = ?)
     ORDER BY s.code
   `, [gradeId, gradeId, lang, branchId]);
@@ -53,24 +54,24 @@ async function listSubjectsForGrade(gradeId, lang = 'en', userId = null) {
 
 async function subjectTree(gradeId, subjectId, lang = 'en', userId = null) {
   const [terms] = await db.query(`
-    SELECT t.*, COALESCE(tt.trans_value, te.trans_value, t.code) AS name
+    SELECT t.*, COALESCE(tt.trans_value, te.trans_value, ${SL.cols('t', 'name', lang, ['ar', 'en'])}, t.code) AS name
     FROM school_terms t
     LEFT JOIN translations tt
       ON tt.trans_key = CONCAT('school.term.', t.id, '.name') AND tt.lang_code = ?
     LEFT JOIN translations te
-      ON te.trans_key = CONCAT('school.term.', t.id, '.name') AND te.lang_code = 'en'
+      ON te.trans_key = CONCAT('school.term.', t.id, '.name') AND te.lang_code = '${SL.fbLang(lang)}'
     WHERE t.grade_id = ? AND t.subject_id = ?
     ORDER BY t.rank_order
   `, [lang, gradeId, subjectId]);
 
   const [units] = await db.query(`
-    SELECT u.*, COALESCE(tt.trans_value, te.trans_value, u.code) AS title
+    SELECT u.*, COALESCE(tt.trans_value, te.trans_value, ${SL.cols('u', 'title', lang)}, u.code) AS title
     FROM school_units u
     JOIN school_terms t ON t.id = u.term_id
     LEFT JOIN translations tt
       ON tt.trans_key = CONCAT('school.unit.', u.id, '.title') AND tt.lang_code = ?
     LEFT JOIN translations te
-      ON te.trans_key = CONCAT('school.unit.', u.id, '.title') AND te.lang_code = 'en'
+      ON te.trans_key = CONCAT('school.unit.', u.id, '.title') AND te.lang_code = '${SL.fbLang(lang)}'
     WHERE t.grade_id = ? AND t.subject_id = ?
     ORDER BY u.rank_order
   `, [lang, gradeId, subjectId]);
@@ -78,7 +79,7 @@ async function subjectTree(gradeId, subjectId, lang = 'en', userId = null) {
   const [lessons] = await db.query(`
     SELECT l.id, l.unit_id, l.term_id, l.code, l.estimated_minutes, l.rank_order, l.status,
            l.exercise_block_count, l.has_custom_layout,
-           COALESCE(tt.trans_value, te.trans_value, l.code) AS title,
+           COALESCE(tt.trans_value, te.trans_value, ${SL.cols('l', 'title', lang)}, l.code) AS title,
            COALESCE(ts.trans_value, ts_en.trans_value, l.summary_ar, '') AS summary,
            (SELECT COUNT(*) FROM school_items i
               WHERE i.lesson_id = l.id AND i.status = 'published') AS item_count,
@@ -91,11 +92,11 @@ async function subjectTree(gradeId, subjectId, lang = 'en', userId = null) {
     LEFT JOIN translations tt
       ON tt.trans_key = CONCAT('school.lesson.', l.id, '.title') AND tt.lang_code = ?
     LEFT JOIN translations te
-      ON te.trans_key = CONCAT('school.lesson.', l.id, '.title') AND te.lang_code = 'en'
+      ON te.trans_key = CONCAT('school.lesson.', l.id, '.title') AND te.lang_code = '${SL.fbLang(lang)}'
     LEFT JOIN translations ts
       ON ts.trans_key = CONCAT('school.lesson.', l.id, '.summary') AND ts.lang_code = ?
     LEFT JOIN translations ts_en
-      ON ts_en.trans_key = CONCAT('school.lesson.', l.id, '.summary') AND ts_en.lang_code = 'en'
+      ON ts_en.trans_key = CONCAT('school.lesson.', l.id, '.summary') AND ts_en.lang_code = '${SL.fbLang(lang)}'
     WHERE t.grade_id = ? AND t.subject_id = ? AND l.status = 'published'
     ORDER BY t.rank_order,
              COALESCE(u.rank_order, 9999),
@@ -261,7 +262,7 @@ async function getLesson(lessonId, lang = 'en', opts = {}) {
            u.title_en AS unit_title_en, u.title_ar AS unit_title_ar, u.title_ku AS unit_title_ku,
            u.rank_order AS unit_rank_order,
            t.grade_id, t.subject_id,
-           COALESCE(tt.trans_value, te.trans_value, l.code) AS title,
+           COALESCE(tt.trans_value, te.trans_value, ${SL.cols('l', 'title', lang)}, l.code) AS title,
            COALESCE(tt2.trans_value, te2.trans_value, '') AS summary,
            (SELECT COUNT(*) FROM school_lessons l2
             WHERE l2.term_id = l.term_id
@@ -285,11 +286,11 @@ async function getLesson(lessonId, lang = 'en', opts = {}) {
     LEFT JOIN translations tt
       ON tt.trans_key = CONCAT('school.lesson.', l.id, '.title') AND tt.lang_code = ?
     LEFT JOIN translations te
-      ON te.trans_key = CONCAT('school.lesson.', l.id, '.title') AND te.lang_code = 'en'
+      ON te.trans_key = CONCAT('school.lesson.', l.id, '.title') AND te.lang_code = '${SL.fbLang(lang)}'
     LEFT JOIN translations tt2
       ON tt2.trans_key = CONCAT('school.lesson.', l.id, '.summary') AND tt2.lang_code = ?
     LEFT JOIN translations te2
-      ON te2.trans_key = CONCAT('school.lesson.', l.id, '.summary') AND te2.lang_code = 'en'
+      ON te2.trans_key = CONCAT('school.lesson.', l.id, '.summary') AND te2.lang_code = '${SL.fbLang(lang)}'
     WHERE l.id = ? LIMIT 1
   `, [lang, lang, lessonId]);
 
@@ -487,20 +488,45 @@ async function updateMasteryForAttempt(userId, itemId, isCorrect) {
 // ─────────────────────────────────────────────────────────────
 //  User's own progress (for dashboard)
 // ─────────────────────────────────────────────────────────────
-async function getMyMastery(userId, lang = 'en') {
-  const [rows] = await db.query(`
-    SELECT m.*, s.code, s.grade_id, s.subject_id, s.difficulty,
-           COALESCE(tt.trans_value, te.trans_value, s.code) AS title
-    FROM school_mastery_states m
-    JOIN school_skills s ON s.id = m.skill_id
+async function getMyMastery(userId, lang = 'en', opts = {}) {
+  // Title: translations table first, then the skill's own title columns, then the code.
+  const title = `COALESCE(tt.trans_value, te.trans_value, ${SL.cols('s', 'title', lang)}, s.code)`;
+  const joins = `
     LEFT JOIN translations tt
       ON tt.trans_key = CONCAT('school.skill.', s.code, '.title') AND tt.lang_code = ?
     LEFT JOIN translations te
-      ON te.trans_key = CONCAT('school.skill.', s.code, '.title') AND te.lang_code = 'en'
+      ON te.trans_key = CONCAT('school.skill.', s.code, '.title') AND te.lang_code = '${SL.fbLang(lang)}'
+    LEFT JOIN school_subjects sub ON sub.id = s.subject_id`;
+  const [rows] = await db.query(`
+    SELECT m.*, s.code, s.grade_id, s.subject_id, s.difficulty,
+           ${title} AS title, COALESCE(${SL.cols('sub', 'name', lang)}) AS subject_name
+    FROM school_mastery_states m
+    JOIN school_skills s ON s.id = m.skill_id
+    ${joins}
     WHERE m.user_id = ?
     ORDER BY m.updated_at DESC
   `, [lang, userId]);
-  return rows;
+  if (!opts.includeUnseen) return rows;
+
+  // Also list the skills of the student's own grade/branch they have not practised yet.
+  const [cur] = await db.query(
+    `SELECT grade_id, branch_id FROM school_student_curriculum WHERE user_id = ? LIMIT 1`, [userId]);
+  if (!cur.length) return rows;
+  const seen = new Set(rows.map(r => r.skill_id));
+  const [open] = await db.query(`
+    SELECT s.id AS skill_id, s.code, s.grade_id, s.subject_id, s.difficulty,
+           ${title} AS title, COALESCE(${SL.cols('sub', 'name', lang)}) AS subject_name
+    FROM school_skills s
+    ${joins}
+    WHERE s.grade_id = ? AND s.deprecated_at IS NULL
+      AND s.subject_id IN (SELECT t.subject_id FROM school_terms t
+                           WHERE t.grade_id = ? AND (t.branch_id IS NULL OR t.branch_id <=> ?))
+    ORDER BY s.subject_id, s.code
+  `, [lang, cur[0].grade_id, cur[0].grade_id, cur[0].branch_id]);
+  const unseen = open.filter(r => !seen.has(r.skill_id)).map(r => ({
+    ...r, user_id: userId, state: 'unseen', mastery_score: 0, evidence_count: 0,
+  }));
+  return rows.concat(unseen);
 }
 
 // Enroll user in a grade (or update existing)
@@ -612,6 +638,6 @@ async function getMarketplaceLesson(lessonId, lang = 'en', opts = {}) {
 
 module.exports = {
   listGrades, listSubjectsForGrade, subjectTree,
-  getLesson, logAttempt, getMyMastery, enroll, getMyCurriculum,
+  getLesson, logAttempt, getMyMastery, updateMasteryForAttempt, enroll, getMyCurriculum,
   saveBlockAnswer, getBlockAnswers,
 };
