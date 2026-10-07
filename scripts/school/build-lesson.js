@@ -21,9 +21,29 @@ const KIND = { info: 'info', definition: 'info', warning: 'warning', note: 'warn
 let html = `<div class="ph-lesson ph-ar">\n  <header class="ph-hero">\n    <div class="ph-badge">${esc(spec.chapter_label)}</div>\n    <h1 class="ph-title">${esc(spec.title)}</h1>\n`;
 if (spec.subtitle) html += `    <p class="ph-sub">${esc(spec.subtitle)}</p>\n`;
 const activities = spec.practice.length;
+if (spec.hero_art === 'cell') html += '    <div class="ho" aria-hidden="true"><div class="hc"></div><div class="hn"></div></div>\n';
 html += `    <div class="ph-meta"><span>${esc(spec.minutes)} دقيقة</span><span>ص ${esc(spec.pages)}</span><span>${activities} نشاطًا</span></div>\n  </header>\n`;
 if (spec.objectives && spec.objectives.length) {
   html += `  <section class="ph-objectives"><h2 class="ph-eyebrow">${esc(spec.objectives_title || 'الأهداف')}</h2>\n    <ul class="ph-obj">${spec.objectives.map((o) => `<li>${esc(o)}</li>`).join('')}</ul></section>\n`;
+}
+let sceneCss = '';
+if (spec.cinematic) {
+  const c = spec.cinematic, D = c.duration || 60;
+  const scene = require('./scenes/' + c.scene);
+  const n = c.subtitles.length;
+  html += `  <section class="bc">\n  <div class="bc-top"><span class="bc-rec"></span><b>${esc(c.title)}</b><span class="bc-dur">${D} ثانية</span></div>\n`
+    + `  <details class="bc-pause"><summary aria-label="${esc(c.pause_label || 'إيقاف أو تشغيل العرض')}"></summary></details>\n`
+    + `  <div class="bs" role="img" aria-label="${esc(c.alt || c.title)}">${scene.html()}</div>\n`
+    + `  <div class="bc-subs">${c.subtitles.map((t, i) => `<p class="cs${i + 1}">${esc(t.text)}</p>`).join('')}</div>\n`
+    + `  <div class="bc-bar"><div class="bc-prog"><i></i></div></div>\n`
+    + (c.chips && c.chips.length ? `  <div class="bc-chips">${c.chips.map((t) => `<span>${esc(t.text || t)}</span>`).join('')}</div>\n` : '')
+    + `  <ol class="bc-script">${c.subtitles.map((t) => `<li>${esc(t.text)}</li>`).join('')}</ol>\n  </section>\n`;
+  sceneCss = scene.css(D) + '@keyframes ph-prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}\n'
+    + `.lesson-custom-scope .bc .bc-prog i{animation:ph-prog ${D}s linear infinite}\n`
+    + c.subtitles.map((t, i) => `@keyframes ms-s${i + 1}{0%,${Math.max(0, Math.round(t.from) - 1)}%{opacity:0}${Math.round(t.from)}%{opacity:0}${Math.min(Math.round(t.to), Math.round(t.from) + 2)}%{opacity:1}${Math.max(Math.round(t.from), Math.round(t.to) - 2)}%{opacity:1}${Math.round(t.to)}%{opacity:0}100%{opacity:0}}\n.lesson-custom-scope .bc-subs .cs${i + 1}{animation:ms-s${i + 1} ${D}s linear infinite}`).join('\n') + '\n'
+    + (c.chips || []).map((t, i) => (t.from == null ? '' : `@keyframes ms-ch${i}{0%,${Math.max(0, Math.round(t.from) - 1)}%{background:rgba(255,255,255,.14);color:rgba(255,255,255,.78)}${Math.round(t.from)}%,${Math.round(t.to)}%{background:#F59E0B;color:#3b2100}${Math.min(100, Math.round(t.to) + 1)}%,100%{background:rgba(255,255,255,.14);color:rgba(255,255,255,.78)}}\n.lesson-custom-scope .bc .bc-chips span:nth-child(${i + 1}){animation:ms-ch${i} ${D}s linear infinite}\n`)).join('')
+    + '.lesson-custom-scope .bc-pause[open] ~ .bs *,.lesson-custom-scope .bc-pause[open] ~ .bc-subs *,.lesson-custom-scope .bc-pause[open] ~ .bc-bar *{animation-play-state:paused!important}\n'
+    + '@media (prefers-reduced-motion:reduce){.lesson-custom-scope .bc .bs *,.lesson-custom-scope .bc .bc-prog i,.lesson-custom-scope .bc-subs *{animation:none!important}}\n';
 }
 spec.sections.forEach((s, si) => {
   if (!s.title || !Array.isArray(s.blocks) || !s.blocks.length) fail(`section ${si + 1} needs title and blocks`);
@@ -87,7 +107,7 @@ let kept = splitRules(model.layout.css).map(filterBlock).filter(Boolean);
 const body = kept.filter((r) => !r.startsWith('@keyframes')).join('\n');
 kept = kept.filter((r) => !r.startsWith('@keyframes') || body.includes(r.slice(11, r.indexOf('{')).trim()));
 const FIG_CSS = '.lesson-custom-scope .ph-fig{margin:1rem 0;padding:1rem;border:1px solid var(--line);border-radius:1.2rem;background:var(--card)}.lesson-custom-scope .ph-fig-labels{margin:0 0 .6rem;padding:0 1.2rem 0 0;display:grid;gap:.15rem;font-size:.95rem;color:var(--muted)}.lesson-custom-scope .ph-fig figcaption{font-weight:700;color:var(--teald)}';
-const css = kept.join('\n') + (html.includes('ph-fig') ? '\n' + FIG_CSS : '');
+const css = kept.join('\n') + (html.includes('ph-fig') ? '\n' + FIG_CSS : '') + (sceneCss ? '\n' + sceneCss.split('\n').map((r) => (r.startsWith('.lesson-custom-scope') || r.startsWith('@') || !r ? r : r)).join('\n') : '');
 
 const lesson = { version: 1, blocks, layout: { html, css } };
 fs.writeFileSync(outFile, JSON.stringify(lesson));
