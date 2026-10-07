@@ -645,12 +645,16 @@ const Lessons = {
       }
     };
 
+    // A lesson that was published without a draft (content only in content_json_published) would open
+    // as an empty editor. Seed the editor from the live content; the first save creates the draft.
+    const draftOnly = parse(row.content_json);
+    const seeded = !draftOnly && row.status === 'published' ? parse(row.content_json_published) : null;
     return {
       lesson_id: row.id,
       status: row.status,                                // stored status
-      computed_status: computeLessonStatus(row),         // draft / modified / published / archived
+      computed_status: seeded ? 'published' : computeLessonStatus(row),         // draft / modified / published / archived
       published_at: row.published_at,
-      content: parse(row.content_json) || { version: 1, blocks: [] },          // draft (what you edit)
+      content: draftOnly || seeded || { version: 1, blocks: [] },          // draft (what you edit)
       published_content: parse(row.content_json_published),                    // live (what students see)
     };
   },
