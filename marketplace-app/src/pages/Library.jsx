@@ -5,7 +5,7 @@ import { useAuth } from '../contexts/AuthContext';
 import { listInProgress } from '../api/client';
 import BookCard from '../components/BookCard';
 import { useLocale, tr, lx } from '../contexts/LocaleContext';
-import { BookOpen, TrendingUp } from 'lucide-react';
+import { BookOpen, TrendingUp, X, RotateCcw } from 'lucide-react';
 
 export default function Library() {
   const { user } = useAuth();
@@ -13,6 +13,20 @@ export default function Library() {
   const [books, setBooks] = useState([]);
   const [inProgress, setInProgress] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [removed, setRemoved] = useState([]);
+  const [showRemoved, setShowRemoved] = useState(false);
+
+  const hide = async (b) => {
+    if (!window.confirm(tr('Remove this book from your library? You keep it and your progress, and can bring it back.', 'إزالة هذا الكتاب من مكتبتك؟ يبقى ملكك ويُحفظ تقدّمك، ويمكنك إعادته.'))) return;
+    try { await api.post(`/marketplace/my-purchases/${b.id}/hide`); setBooks(l => l.filter(x => x.id !== b.id)); setRemoved(l => [b, ...l]); } catch { /* stays */ }
+  };
+  const restore = async (b) => {
+    try { await api.post(`/marketplace/my-purchases/${b.id}/unhide`); setRemoved(l => l.filter(x => x.id !== b.id)); setBooks(l => [b, ...l]); } catch { /* stays */ }
+  };
+  const toggleRemoved = () => {
+    const next = !showRemoved; setShowRemoved(next);
+    if (next) api.get('/marketplace/my-purchases', { params: { hidden: 1 } }).then(r => setRemoved(r.data || [])).catch(() => setRemoved([]));
+  };
 
   useEffect(() => {
     if (!user) return;
@@ -70,9 +84,29 @@ export default function Library() {
         </div>
       ) : (
         <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
-          {books.map(b => <BookCard key={b.id} book={b} />)}
+          {books.map(b => (
+            <div key={b.id} className="relative">
+              <BookCard book={b} />
+              <button type="button" onClick={() => hide(b)} aria-label={tr('Remove from my library','إزالة من مكتبتي')} title={tr('Remove from my library','إزالة من مكتبتي')}
+                className="absolute bottom-2 right-2 w-8 h-8 rounded-full bg-white/95 shadow flex items-center justify-center text-zinc-600 hover:text-rose-600"><X size={14} /></button>
+            </div>
+          ))}
         </div>
       )}
+
+      <div className="mt-10 border-t border-zinc-200 pt-4">
+        <button type="button" onClick={toggleRemoved} className="text-sm font-semibold text-zinc-600 hover:text-emerald-700">{tr('Removed books','الكتب المزالة')}</button>
+        {showRemoved && (
+          <div className="mt-3 space-y-2">
+            {removed.length === 0 ? <p className="text-sm text-zinc-500">{tr('No removed books.','لا توجد كتب مزالة.')}</p> : removed.map(b => (
+              <div key={b.id} className="flex items-center gap-3 rounded-xl border border-zinc-200 bg-white p-3">
+                <span className="min-w-0 flex-1 truncate text-sm font-semibold">{lx(b, 'title')}</span>
+                <button type="button" onClick={() => restore(b)} className="inline-flex items-center gap-1 rounded-lg px-3 py-1.5 text-xs font-bold text-emerald-700 hover:bg-emerald-50"><RotateCcw size={13} /> {tr('Bring back','إعادة')}</button>
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
     </div>
   );
 }
