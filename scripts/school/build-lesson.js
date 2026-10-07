@@ -18,7 +18,9 @@ if (!Array.isArray(spec.sections) || !spec.sections.length) fail('sections is em
 const blocks = [];
 const slot = (id) => `<div class="ph-slot"><div data-block="${id}"></div></div>`;
 const KIND = { info: 'info', definition: 'info', warning: 'warning', note: 'warning', tip: 'tip' };
-let html = `<div class="ph-lesson ph-ar">\n  <header class="ph-hero">\n    <div class="ph-badge">${esc(spec.chapter_label)}</div>\n    <h1 class="ph-title">${esc(spec.title)}</h1>\n`;
+const STYLES = { 'cream-aqua': path.join(__dirname, 'styles', 'cream-aqua.css') };
+if (spec.style && !STYLES[spec.style]) fail('unknown style ' + spec.style);
+let html = `<div class="ph-lesson ph-ar"${spec.style ? ` data-style="${esc(spec.style)}"` : ''}>\n  <header class="ph-hero">\n    <div class="ph-badge">${esc(spec.chapter_label)}</div>\n    <h1 class="ph-title">${esc(spec.title)}</h1>\n`;
 if (spec.subtitle) html += `    <p class="ph-sub">${esc(spec.subtitle)}</p>\n`;
 const practiceItems = spec.practice || [];
 const activities = practiceItems.length;
@@ -108,7 +110,8 @@ let kept = splitRules(model.layout.css).map(filterBlock).filter(Boolean);
 const body = kept.filter((r) => !r.startsWith('@keyframes')).join('\n');
 kept = kept.filter((r) => !r.startsWith('@keyframes') || body.includes(r.slice(11, r.indexOf('{')).trim()));
 const FIG_CSS = '.lesson-custom-scope .ph-fig{margin:1rem 0;padding:1rem;border:1px solid var(--line);border-radius:1.2rem;background:var(--card)}.lesson-custom-scope .ph-fig-labels{margin:0 0 .6rem;padding:0 1.2rem 0 0;display:grid;gap:.15rem;font-size:.95rem;color:var(--muted)}.lesson-custom-scope .ph-fig figcaption{font-weight:700;color:var(--teald)}';
-const css = kept.join('\n') + (html.includes('ph-fig') ? '\n' + FIG_CSS : '') + (sceneCss ? '\n' + sceneCss.split('\n').map((r) => (r.startsWith('.lesson-custom-scope') || r.startsWith('@') || !r ? r : r)).join('\n') : '');
+const styleCss = spec.style ? '\n' + fs.readFileSync(STYLES[spec.style], 'utf8').replace(/\/\*[\s\S]*?\*\//g, '') : '';
+const css = kept.join('\n') + styleCss + (html.includes('ph-fig') ? '\n' + FIG_CSS : '') + (sceneCss ? '\n' + sceneCss.split('\n').map((r) => (r.startsWith('.lesson-custom-scope') || r.startsWith('@') || !r ? r : r)).join('\n') : '');
 
 const lesson = { version: 1, blocks, layout: { html, css } };
 fs.writeFileSync(outFile, JSON.stringify(lesson));
