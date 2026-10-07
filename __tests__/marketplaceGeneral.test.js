@@ -71,6 +71,8 @@ describe('reader progress and files', () => {
     expect(svc.cleanPosition({ scroll: 0.123456, page: 12, zoom: 1.256, cfi: 'epubcfi(/6/2)', evil: 'x' })).toEqual({ scroll: 0.1235, page: 12, zoom: 1.26, cfi: 'epubcfi(/6/2)' });
     expect(svc.cleanPosition({ scroll: 9, page: -3, zoom: 99 })).toEqual({ scroll: 1, zoom: 5 });
     expect(svc.cleanPosition({ cfi: 'x'.repeat(301), page: 1.5 })).toBeNull();
+    expect(svc.cleanPosition({ track: 3, time: 125.9, junk: 1 })).toEqual({ track: 3, time: 125 });
+    expect(svc.cleanPosition({ track: -1, time: -5 })).toEqual({ time: 0 });
     expect(svc.cleanPosition('nope')).toBeNull();
   });
 
