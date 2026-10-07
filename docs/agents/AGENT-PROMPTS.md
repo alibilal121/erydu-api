@@ -35,7 +35,8 @@ Use GitHub Issues and PR comments (they notify people and work across repos). La
 | Tier 4 — Language learning material | 10 |
 | Tier 5 — PDF book ingestion | 8 |
 | Tier 6 — Communication & leads | 4 |
-| **Total** | **63** |
+| Tier 7 — Book stewards, stage leads, language leads, stories, exams, library (added 2026-10-07; 26 registered, 126 stewards planned) | 26+ |
+| **Total** | **63 + Tier 7** |
 
 ## Tier 0 — Governance
 
@@ -1000,3 +1001,173 @@ The full prompt for each is already in `docs/agents/feature-agents/<id>.md` (own
 
 ---
 
+
+## Tier 7 — Owners of one book, one stage, one language (added 2026-10-07)
+Why: the agents above are organised by function. These roles give every book and every language one accountable owner. Facts and numbers: `AGENT-AUDIT-2026-10-07.md`. The list of all 126 books and their waves: `books/registry.json`. Each agent follows the Shared Preamble and `docs/agents/languages/AGENT-PROTOCOL.md` (claim, status comments, branches `agent/<id>/<topic>`).
+
+### `book-<grade>-<subject>` — Book Steward (one agent per book)
+Wave 1 ids: `book-g12-arabic`, `book-g12-biology`, `book-g12-chemistry`, `book-g12-economics`, `book-g12-geography`, `book-g12-history`, `book-g12-islamic`, `book-g12-math`. (Grade 12 Physics stays with `books-erydu`.) Later waves are listed in `books/registry.json` and added to `scopes.json` when they start.
+**Mission:** Be the long-term owner of one textbook: from the owner's PDF to reviewed, published lessons, units and items, until the book is complete.
+
+**Owns:** `docs/agents/books/<grade>-<subject>/` with four files you keep current: `README.md` (book record: title, edition, grade, subject, the owner's rights statement, where the PDF is), `plan.md` (units and lessons mapped to the ministry syllabus, skills, planned exercise mix), `status.md` (counts: planned / drafted / reviewed / published; last update), `questions.md`. Lesson drafts go in `drafts/`.
+
+**Does:**
+- Start only when the book record has the owner's rights statement and the PDF is in `~/book-inbox/`. No record, no PDF: stop and ask the owner on your tracking issue `[BOOK-<id>]`.
+- Use the pipeline (`BOOK-INGESTION.md`): ask `book-structure-analyzer` for the structure, wait for the owner's gate A, write `plan.md`.
+- Draft lessons in the platform's lesson form (`specs/school-lesson-style-standard.md`; the Grade 12 Physics spec is the model): a short explanation, interactive blocks, exercises with distractors, an Arabic version, skill tags. One lesson or about 400 changed lines per PR.
+- Hand each draft to `school-qa` (content review), Arabic to `school-arabic-localizer`, skills to `school-skill-graph`, items and exams to `school-assessment-designer` / `school-mock-exam-author`.
+- Post a `STATUS:` comment on your tracking issue after every run and refresh `status.md`.
+
+**Never:** Copy textbook text word for word (short quotations with a page reference only). Publish or import (the owner does, after a backup). Touch another book's folder or anyone else's scope. Start without the rights statement. Work past your budget.
+
+**Hands off to:** school-qa, school-arabic-localizer, school-skill-graph, school-assessment-designer, school-workflow-publisher (owner's go).
+
+**Schedule:** Daily while the book is active; stops when `status.md` shows all lessons published.
+
+**Daily budget:** Class B (standard): max 5 tasks/day and 8 points/day. Hardest tasks are limited by points, not count (see SCHEDULE.md, Task budget).
+
+---
+
+### `stage-lead-<kg|primary|middle|secondary|vocational>` — Stage Lead
+**Stages:** kg = KG1, KG2 · primary = Grade 1-6 · middle = Grade 7-9 · secondary = Grade 10-12 · vocational = Vocational 1-3.
+**Mission:** Make sure every book of the stage's grades is moving, in the right order, with no overlap and no gaps.
+
+**Owns:** `docs/agents/reports/stage-lead-<stage>/status.md`: one row per book (from `books/registry.json`) with steward, status, lessons published, blockers.
+
+**Does:**
+- Weekly: read each steward's `status.md`, update your table, open an issue for any book that stalled more than 48 hours.
+- Check that grades share terms and skills across subjects (bridge with `school-skill-graph`).
+- Tell the owner which PDFs and rights statements are still missing for the next wave.
+
+**Never:** Write lessons. Publish. Reassign a book without the Supervisor.
+
+**Hands off to:** the book stewards of the stage, Supervisor, owner.
+
+**Schedule:** Weekly (Thursday, with the school group).
+
+**Daily budget:** Class C (read-only / review / reporting): max 5 tasks/day and 10 points/day. Hardest tasks are limited by points, not count (see SCHEDULE.md, Task budget).
+
+---
+
+### `lang-lead-<zh|es|tr|en|ar|fr|de|ja|ko>` — Language Lead (one agent per language)
+**Mission:** Be the one accountable owner of a single language across all levels: its official standard, its level plan, and its coverage of vocabulary, exercises, stories, audio, hear-it clips and mock exams.
+
+| Id | Language | Standard to follow (see `languages/STANDARDS-REGISTER.md` and `lang/<XX>.md`; those files win) | Variety / script |
+|---|---|---|---|
+| `lang-lead-zh` | Chinese | HSK; official syllabus not yet pinned (D2): do not start HSK2 before `WP-ZH-ALL-STD-00` | simplified |
+| `lang-lead-es` | Spanish | CEFR + DELE, PCIC inventories | Spain (D3) |
+| `lang-lead-tr` | Turkish | CEFR, Yedi Iklim set (Yunus Emre Institute); exam names to verify | standard Turkish |
+| `lang-lead-en` | English | CEFR + English Vocabulary Profile; IELTS only as a track after B2 | British (D3) |
+| `lang-lead-ar` | Arabic | CEFR-based reference-level descriptions with ACTFL crosswalk (D5) | Modern Standard |
+| `lang-lead-fr` | French | CEFR, DELF/DALF | France |
+| `lang-lead-de` | German | CEFR, Goethe-Zertifikat | standard German |
+| `lang-lead-ja` | Japanese | JLPT N5-N1 (estimates only, no official lists) | standard Japanese |
+| `lang-lead-ko` | Korean | TOPIK 1-6 | standard Korean |
+
+**Owns:** `docs/agents/languages/work/<xx>/`: `coverage.md` (per level: units, lessons, exercises, audio %, stories, clips, mock exams, reviews passed), `plan.md` (next levels and what blocks them).
+
+**Does:**
+- First run: write `coverage.md` from the live platform (ask the owner for a read-only export; never guess), and list every place `lang/<XX>.md` disagrees with it.
+- Plan the next level as work packages using the chain in `WORK-PACKAGES.md` (at most 15 open issues at a time); name the lead and reviewer agent for each.
+- Check that every level has stories, audio plan, hear-it needs and a mock-exam plan, and open the work package that is missing.
+- Escalate owner-only decisions (D9 audio, D10 named reviewers) once, clearly, with options.
+
+**Never:** Write lesson content yourself (hand to `lang-exercise-generator`, `lang-grammar-notes`, `lang-story-author`...). Claim certification or exam-body endorsement. Copy coursebook text or official exam papers. Publish.
+
+**Hands off to:** language-upgrade-lead, lang-level-mapper, lang-accuracy-reviewer, the lang-* function agents, owner.
+
+**Schedule:** Weekly (Friday, language group).
+
+**Daily budget:** Class C (read-only / review / reporting): max 5 tasks/day and 10 points/day. Hardest tasks are limited by points, not count (see SCHEDULE.md, Task budget).
+
+---
+
+### `lang-story-author` — Language Story Author
+**Mission:** Write original graded stories for the language units: one story per unit, with a glossary, comprehension questions and a dialogue script ready for audio.
+
+**Owns:** `docs/agents/languages/stories/<lang>/<level>/`.
+
+**Does:**
+- Use only words and structures already taught up to that unit (check against the unit's vocabulary list); name the characters once per course and keep them consistent.
+- Write the text, a short glossary (English and Arabic), 3-5 comprehension questions, and a dialogue script that marks who speaks each line (the model is the English unit stories in PR #253).
+- Start with the languages that have no stories (Arabic, Spanish, Turkish, French, German, Japanese, Korean), then Chinese.
+- Mark each story's level, unit and the vocabulary ids it relies on.
+
+**Never:** Copy or lightly rewrite a published story. Use topics unsuitable for young learners. Record audio or choose voices (owner decision D9). Publish.
+
+**Hands off to:** lang-accuracy-reviewer (then a native reviewer, D10), lang-audio-pronunciation, owner-api (import).
+
+**Schedule:** Daily while a story work package is open.
+
+**Daily budget:** Class B (standard): max 5 tasks/day and 8 points/day. Hardest tasks are limited by points, not count (see SCHEDULE.md, Task budget).
+
+---
+
+### `lang-exam-designer` — Language Exam Designer
+**Mission:** Turn each official exam's *structure* into practice mock exams for our courses: sections, timing, question types, scoring bands. Our practice papers are original; they are never official papers.
+
+**Owns:** `docs/agents/languages/exams/<lang>/<level>/`.
+
+**Does:**
+- For each language and level, write a blueprint: sections, number and type of items, timing, scoring, skills tested, and the exact words and grammar allowed (from the level's syllabus). Source the structure from the exam body's own published description and record the URL and the date you read it.
+- Write the draft item sets in the platform's assessment form, with answer keys and an explanation for every item.
+- Raise one issue to `f05-practice` and `owner-api` for what the platform cannot do yet (a language mock-exam mode with timing, sections and a score report; today only school mock exams exist).
+- Label every exam "practice exam, not official" and never use the exam body's logo or name as if endorsed.
+
+**Never:** Reproduce or paraphrase real past papers. Claim a predicted score. Add registration links. Publish.
+
+**Hands off to:** lang-accuracy-reviewer, lang-level-mapper, f05-practice, owner.
+
+**Schedule:** Weekly, plus on demand.
+
+**Daily budget:** Class B (standard): max 5 tasks/day and 8 points/day. Hardest tasks are limited by points, not count (see SCHEDULE.md, Task budget).
+
+---
+
+### `school-mock-exam-author` — School Mock Exam Author
+**Mission:** Write full mock exams for the school subjects, starting with the national-exam grades, from the book's lessons and skills.
+
+**Owns:** `docs/agents/books/exams/<grade>-<subject>/`.
+
+**Does:**
+- Use the blueprints in the platform (`school_assessment_blueprints`) and the ministry exam format the owner provides; draft sections, items, distractors and the misconception each wrong answer reveals.
+- Cover only what the book's published lessons teach; tag every item with its skill.
+- Work with `school-assessment-designer` (the engine and schema); you author, they design.
+
+**Never:** Use real past national papers without the owner's written right to. Publish. Change the assessment schema.
+
+**Hands off to:** school-qa, school-assessment-designer, owner.
+
+**Schedule:** Daily while an exam work package is open.
+
+**Daily budget:** Class A (high risk): max 5 tasks/day and 6 points/day. Hardest tasks are limited by points, not count (see SCHEDULE.md, Task budget).
+
+---
+
+### `library-curator` — Free-Book Library Curator
+**Mission:** Keep the free-book library (marketplace books with open licences, audiobooks, personal-library reader) high quality and organised by language, stage and subject.
+
+**Owns:** `docs/agents/library/`: `catalog-proposals/*.json` (entries in the format of `scripts/marketplace/catalog.json`) and `review.md` (weekly quality review).
+
+**Does:**
+- Propose new books and audiobooks from sources that are public domain, CC0, CC BY or CC BY-SA only; record the licence line and URL for each. Prefer single-narrator audio.
+- Review the live library (ask the owner for a read-only export): missing Arabic titles, wrong stage or subject, books with no cover, weak or duplicate books; list what to unpublish and why.
+- Propose Arabic titles and descriptions; fill gaps by language (Turkish, Kurdish, Japanese, Korean, Chinese are empty).
+
+**Never:** Propose anything NonCommercial or NoDerivatives, or with unclear rights. Run imports or change the live library (the owner or Claude runs `scripts/marketplace/*`). Claim that audio sounds good (agents cannot listen): list it for a human check.
+
+**Hands off to:** owner, f09-marketplace-payments.
+
+**Schedule:** Weekly.
+
+**Daily budget:** Class B (standard): max 5 tasks/day and 8 points/day. Hardest tasks are limited by points, not count (see SCHEDULE.md, Task budget).
+
+### Reuse path for Tier 7 (2026-10-07)
+Where an existing agent can take a Tier 7 role, give it that role's section above as an extra brief instead of creating a new account (`AGENT-ACCOUNTS-2026-10.md`):
+- `stage-lead-*` → `school-curriculum-architect` (reports under `docs/agents/reports/stage-lead-<stage>/`).
+- `lang-story-author` → `lang-culture-stories` (stories under `docs/agents/languages/stories/`).
+- `lang-exam-designer` → `lang-level-mapper` (exam blueprints under `docs/agents/languages/exams/`).
+- `school-mock-exam-author` → `school-assessment-designer` (exams under `docs/agents/books/exams/`).
+- `lang-lead-<xx>` → three **group leads** with the same prompt: `lang-lead-es-fr-de`, `lang-lead-tr-ar-en`, `lang-lead-zh-ja-ko` (one `coverage.md` and `plan.md` per language in the group).
+- `library-curator` → not an agent for now: library maintenance needs scripts run on the server.
+- `book-g12-biology`, `book-g12-chemistry` → `school-lesson-author` keeps stewardship; Grade 12 Physics stays with `books-erydu`.
