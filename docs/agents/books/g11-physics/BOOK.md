@@ -31,8 +31,8 @@ A **book** = this subject in this grade (2 terms). A **unit** = one chapter of t
 
 Read these before you write anything:
 
-1. `docs/agents/specs/school-lesson-style-standard.md` — the lesson style (identical in every book).
-2. `docs/agents/specs/examples/chemistry-g12-gold-lesson-1-1-04.json` — the quality bar (19 blocks, 16 interactive types).
+1. **`docs/agents/specs/school-lesson-model-bio-g12-ch1-12.md` — the owner's model lesson (Biology ch1-12, `lesson-g12-bio-1-1-12`): every lesson must look and be structured exactly like it.**
+2. `docs/agents/specs/school-lesson-style-standard.md` and `examples/chemistry-g12-gold-lesson-1-1-04.json` — older standard (interactive blocks); where it conflicts with item 1, see section 8 of the model document.
 3. `docs/agents/BOOK-INGESTION.md` — gates A (structure), B (rights/safety), C (QA); nothing publishes automatically.
 4. `docs/agents/SCHEDULE.md` — limits (tasks per day, 1 open PR, 400-line diff cap) and branch names `agent/<id>/<topic>`.
 
