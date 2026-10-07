@@ -48,6 +48,21 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - End with a 3-line summary: what you did, what the owner must run, what is next.
 
 
-## Audit note — 2026-10-05
+## Audit note — 2026-10-07
 
-A read-only audit for issue #101 was recorded in `docs/agents/reports/f12-i18n-design/2026-10-05-translation-key-audit.md`. The API-side F12 docs and known gaps were verified. Exact Web/Admin/App locale file paths and per-language missing/untranslated key counts remain **not verified** because the connected code-search index returned no matches for the expected i18n paths or symbols. Do not infer counts from this run; the next run should use a file-tree-capable checkout and replace the report's “not verified” cells with exact values.
+Issue #101 was verified on `main` and the read-only audit is recorded in `docs/agents/reports/f12-i18n-design/2026-10-05-translation-key-audit.md`.
+
+Verified App reference catalogs:
+- English: 3,221 keys.
+- Arabic: 3,215 keys.
+- Arabic missing vs English: 6 keys: `nav.work`, `legal.privacy`, `legal.terms`, `legal.cookies`, `search.learnOverview`, `settings.blockedUsers`.
+- Arabic values identical to English: 3,198 (completeness signal only; no language-quality judgment).
+
+Verified client gaps:
+- Web `t()` returns the key when missing, preventing fallback expressions from working.
+- Web RTL is enabled only for `ar`; `fa`, `ur`, `he`, and `ku` are not covered.
+- Admin RTL is enabled for `ar` and `ku`, but not `fa`, `ur`, or `he`.
+- App offline RTL restoration is hard-coded to `ar` and `ku` before language metadata loads.
+- Web/Admin catalogs are API-served, so repository-local per-language counts were not available.
+
+Builds, tests, CI, and live server/database checks: **not run**.
