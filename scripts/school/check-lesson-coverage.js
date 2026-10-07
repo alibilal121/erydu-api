@@ -22,10 +22,15 @@ const lessonText = norm(textBlocks.map((b) => b.text).join(' ') + ' ' + layoutTe
 const missing = items.filter((it) => !lessonText.includes(it));
 const sourceJoined = items.join(' ');
 const outside = textBlocks.filter((b) => !sourceJoined.includes(b.text));
+// cinematic player: subtitles and script lines in the layout must also be book text
+const subs = [...html.matchAll(/<(?:p class="cs\d+"|li)>([^<]*)<\/(?:p|li)>/g)].map((m) => norm(m[1].replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')));
+const sourceAll = items.join(' ');
+const subsOutside = subs.filter((t) => t && !sourceAll.includes(t));
 const practice = lesson.blocks.filter((b) => !['paragraph', 'custom.callout', 'heading'].includes(b.type)).length;
 console.log(`source items: ${items.length}; found in lesson: ${items.length - missing.length}; text blocks: ${textBlocks.length}; practice blocks: ${practice}`);
 missing.forEach((m) => console.log('MISSING FROM LESSON: ' + m.slice(0, 100)));
 outside.forEach((b) => console.log(`NOT IN SOURCE (outside text): [${b.id}] ${b.text.slice(0, 100)}`));
-const ok = !missing.length && !outside.length;
+subsOutside.forEach((t) => console.log('SUBTITLE NOT IN SOURCE: ' + t.slice(0, 100)));
+const ok = !missing.length && !outside.length && !subsOutside.length;
 console.log(ok ? 'RESULT: COVERAGE OK' : 'RESULT: COVERAGE FAIL');
 process.exit(ok ? 0 : 1);
