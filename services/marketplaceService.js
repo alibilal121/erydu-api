@@ -521,6 +521,9 @@ const MarketplaceService = {
     if (Number.isInteger(pos.page) && pos.page >= 1 && pos.page <= 100000) out.page = pos.page;
     if (Number.isFinite(pos.zoom)) out.zoom = Math.max(0.25, Math.min(5, Number(pos.zoom.toFixed(2))));
     if (typeof pos.cfi === 'string' && pos.cfi.length <= 300) out.cfi = pos.cfi;
+    // audiobooks: which recording and how many seconds in
+    if (Number.isInteger(pos.track) && pos.track >= 0 && pos.track <= 9999) out.track = pos.track;
+    if (Number.isFinite(pos.time)) out.time = Math.max(0, Math.min(1000000, Math.floor(pos.time)));
     return Object.keys(out).length ? out : null;
   },
 
