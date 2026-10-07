@@ -1,5 +1,7 @@
 # Model lesson: Grade 12 Biology, ch1-12 "الفجوات" (owner's chosen style for ALL school lessons)
 
+> **Read `school-book-text-rules.md` first.** The model is for the *screen style only*. Its own text is paraphrased and it cites an outside source and has an enrichment section: copy none of that. New lessons use the book's text word for word, all of it, with no outside sources and no enrichment section.
+
 Status: **owner decision, 2026-10-07** — "check the style of this lesson, I need it exactly for all my lessons".
 Model lesson: id `lesson-g12-bio-1-1-12` (code `ch1-12`, unit `ch1`, book page ٢٢), live at `https://erydu.com/school/lessons/lesson-g12-bio-1-1-12`.
 Analysed from its published JSON (`content_json_published`) on 2026-10-07. Numbers below are measured, not guessed.

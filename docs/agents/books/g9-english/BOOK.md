@@ -19,7 +19,7 @@
 | Current live state | empty — no units or lessons yet |
 | Wave | 2 (see `registry.json`) |
 | Work folder | `docs/agents/books/g9-english/` |
-| Rights | The owner supplies the PDF through the book pipeline (`BOOK-INGESTION.md`, `~/book-inbox/`, never in git). Own words only; short quotes with a page number. |
+| Rights | The owner supplies the PDF through the book pipeline (`BOOK-INGESTION.md`, `~/book-inbox/`, never in git). Text is used exactly as printed (see `school-book-text-rules.md`). |
 
 ## 2. Where this book sits in the platform
 
@@ -31,6 +31,7 @@ A **book** = this subject in this grade (2 terms). A **unit** = one chapter of t
 
 Read these before you write anything:
 
+0. **`docs/agents/specs/school-book-text-rules.md` — OWNER RULES: lesson text is the book's own text, word for word; nothing from any other source; every paragraph of the page range is included (nothing cut); images are redrawn to look similar. Read first; it overrides any "own words" wording below.**
 1. **`docs/agents/specs/school-lesson-model-bio-g12-ch1-12.md` — the owner's model lesson (Biology ch1-12, `lesson-g12-bio-1-1-12`): every lesson must look and be structured exactly like it.**
 2. `docs/agents/specs/school-lesson-style-standard.md` and `examples/chemistry-g12-gold-lesson-1-1-04.json` — older standard (interactive blocks); where it conflicts with item 1, see section 8 of the model document.
 3. `docs/agents/BOOK-INGESTION.md` — gates A (structure), B (rights/safety), C (QA); nothing publishes automatically.
@@ -40,6 +41,7 @@ Short form of the rules:
 
 - **Numbering (exactly like the Biology book):** unit code `ch<N>` (N = the chapter number printed in the book, continuing across terms), lesson code `ch<N>-<NN>` (two digits, in book order), `rank_order` 1,2,3… inside the unit. Book front/back matter uses `front-01` / `back-01`. Never reuse or renumber a published code.
 - **Titles:** Arabic, copied from the printed table of contents, same wording, same order. Same digits style as the book. No invented titles; no English titles.
+- **Text:** exactly the book's text, all of it for the page range, nothing from outside the PDF (`school-book-text-rules.md`). The bullets below describe only the screen style and features.
 - **Each lesson:** hero header (chapter + lesson badge, title, subtitle, minutes, **book pages**, number of activities) → hook callout → 3 goals → teaching sections (2–4 sentence chunks, then an interactive block; formulas/tables where the subject needs them) → at least 12 blocks and 6 different interactive types → closing question back to the hook → writing block → footer naming the next lesson. Minutes are 25–45.
 - **Technical:** valid JSON; all CSS scoped under `.lesson-custom-scope`; mobile `@media`; no scripts, no `@import`, no inline handlers; Arabic text has `dir="rtl"`, numbers/formulas/units stay LTR. Audit: `node scripts/audit-school-lesson.js <lesson.json>` must print `RESULT: PASS`.
 - **Done =** audit PASS + `school-qa` approval + a teacher spot-check + owner loads it. Agents never publish.
@@ -65,9 +67,9 @@ Lesson table (one block per unit, same columns as the Biology book):
 
 ## 5. Work log (the agent appends one row per piece of work — never edit old rows)
 
-| Date | Agent | Unit / lessons | Book pages (from → to) | What was done | How (source + method) | Branch / PR | Audit + review | Not done / not verified |
-|---|---|---|---|---|---|---|---|---|
-| _example 2026-10-08_ | _school-lesson-author_ | _ch5-03 … ch5-05_ | _p. 41 → p. 52_ | _3 lessons written_ | _read pages from the owner's PDF, wrote in own words, built from the gold lesson_ | _agent/school-lesson-author/english-g9-ch5 / #000_ | _audit PASS; school-qa pending_ | _figures on p. 47 not redrawn_ |
+| Date | Agent | Unit / lessons | Book pages (from → to) | What was done | How (source + method) | Branch / PR | Audit + review | Not done / not verified | Text coverage (items in book pages vs in lesson) |
+|---|---|---|---|---|---|---|---|---|---|
+| _example 2026-10-08_ | _school-lesson-author_ | _ch5-03 … ch5-05_ | _p. 41 → p. 52_ | _3 lessons written_ | _text copied word for word from the owner's PDF pages, placed in the model lesson layout_ | _agent/school-lesson-author/english-g9-ch5 / #000_ | _audit PASS; school-qa pending_ | _figures on p. 47 not redrawn_ | _paragraphs 14/14, tables 2/2, figures 3/3_ |
 
 Rules for the log:
 - **Book pages** = the printed page numbers the lesson covers (from the page of the section title to the last page of the section). One row per lesson batch.
