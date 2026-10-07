@@ -65,13 +65,16 @@ const SUBJECT_HINTS = [
 
   const stats = { imported: 0, skipped: 0, refused: 0, failed: 0 };
   const creatorId = DRY ? 0 : await libraryUser(db);
+  // books that exist under a slightly different title ("... (version 2)", a subtitle, a leading "The") count as already there
+  const sameBook = (t) => t.toLowerCase().replace(/\(.*?\)/g, '').split(/[;:]/)[0].replace(/^(the|a|an)\s+/, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const haveTitles = DRY ? new Set() : new Set((await db.query('SELECT title_en FROM marketplace_books WHERE creator_id = ?', [creatorId]))[0].map((r) => sameBook(r.title_en)));
   for (const e of entries) {
     const label = `${e.title_en} (${e.license})`;
     try {
       if (!licenseOk(e.license)) { console.log('REFUSED licence:', label); stats.refused++; continue; }
       if (!DRY) {
         const [ex] = await db.query('SELECT id FROM marketplace_books WHERE creator_id = ? AND title_en = ?', [creatorId, e.title_en]);
-        if (ex.length) { console.log('skip (exists):', e.title_en); stats.skipped++; continue; }
+        if (ex.length || haveTitles.has(sameBook(e.title_en))) { console.log('skip (exists):', e.title_en); stats.skipped++; continue; }
       }
       if (DRY) { console.log('would import:', label, '<-', e.fileUrl || '(audio only)', e.audio ? `+ audio ${e.audio.tracks.length} recordings` : ''); stats.imported++; continue; }
       let buf = null; let kind = null;
@@ -84,7 +87,7 @@ const SUBJECT_HINTS = [
       const cover = await getCover(e, key);
       await createBook(db, creatorId, { ...e, key, kind }, buf, cover ? `/media/images/lib-${key}.jpg` : null, pickSubject(`${e.subjects || ''} ${e.title_en}`, e.subject));
       console.log('imported:', label, buf ? `${(buf.length / 1048576).toFixed(1)} MB text` : 'audio only', e.audio ? `+ ${e.audio.tracks.length} recordings` : '');
-      stats.imported++;
+      stats.imported++; haveTitles.add(sameBook(e.title_en));
       await sleep(1000); // be polite to the source
     } catch (err) { console.log('FAILED:', e.title_en, '-', err.message); stats.failed++; }
   }
