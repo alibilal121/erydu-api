@@ -40,6 +40,19 @@ test('the catalogue filters by language and stage, ignoring junk values', async 
   db.query.mockClear();
   await svc.listPublished({ language: 'ar; DROP', stage: 'wizard' });
   sql = db.query.mock.calls[0][0];
-  const whereSql = sql.slice(sql.indexOf('WHERE'));
+  const whereSql = sql.slice(sql.indexOf('WHERE b.status'));
   expect(whereSql).not.toContain('b.language'); expect(whereSql).not.toContain('b.stage');
+});
+
+test('the catalogue can be limited to audio or to text books', async () => {
+  db.query.mockResolvedValue([[{ total: 0 }]]);
+  await svc.listPublished({ format: 'audio' });
+  expect(db.query.mock.calls[0][0]).toContain('al.content_json_published LIKE');
+  db.query.mockClear();
+  await svc.listPublished({ format: 'text' });
+  expect(db.query.mock.calls[0][0]).toContain('tl.content_json_published LIKE');
+  db.query.mockClear();
+  await svc.listPublished({ format: 'junk' });
+  const q = db.query.mock.calls[0][0];
+  expect(q.slice(q.indexOf("WHERE b.status"))).not.toContain('al.content_json_published');
 });
