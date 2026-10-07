@@ -334,7 +334,8 @@
     "routes/school/schoolAdminRoutes.js",
     "services/school/curriculumService.js",
     "services/school/schoolService.js",
-    "docs/agents/reports/stage-lead-*/**"
+    "docs/agents/reports/stage-lead-*/**",
+    "docs/agents/books/*/BOOK.md"
    ]
   },
   "school-skill-graph": {
@@ -516,7 +517,8 @@
   },
   "books-erydu": {
    "allow": [
-    "docs/agents/books/physics-g12/**"
+    "docs/agents/books/physics-g12/**",
+    "docs/agents/books/g12-physics/**"
    ]
   },
   "book-g12-arabic": {

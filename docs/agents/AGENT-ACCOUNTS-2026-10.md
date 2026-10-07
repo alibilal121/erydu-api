@@ -1,5 +1,7 @@
 # New agent accounts: what to create, what to reuse
 
+> **Superseded 2026-10-07:** the owner will reuse the existing agents; no new accounts or emails are needed. Per-book work is now tracked in `docs/agents/books/<grade>-<subject>/BOOK.md`.
+
 **Status:** proposal for the owner. Nothing here creates an account, an email or a server setting.
 Companion to `AGENT-AUDIT-2026-10-07.md`. The full list with one row per agent is `books/accounts.csv`.
 
