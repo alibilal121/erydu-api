@@ -11,7 +11,7 @@ const rid = (p) => p + crypto.randomBytes(12).toString('hex');
 const STAGES = ['kg', 'primary', 'middle', 'secondary', 'adult'];
 // what a book offers: a LibriVox-style audio chapter and/or readable text (a PDF/EPUB/TXT file or written chapters)
 const HAS_AUDIO_SQL = "EXISTS(SELECT 1 FROM marketplace_book_lessons al WHERE al.book_id = b.id AND al.status = 'published' AND al.content_json_published LIKE '%\"type\":\"audio\"%')";
-const HAS_TEXT_SQL = "EXISTS(SELECT 1 FROM marketplace_book_lessons tl WHERE tl.book_id = b.id AND tl.status = 'published' AND (tl.content_json_published LIKE '%\"type\":\"file\"%' OR tl.content_json_published LIKE '%\"type\":\"paragraph\"%'))";
+const HAS_TEXT_SQL = "(EXISTS(SELECT 1 FROM marketplace_book_lessons tl WHERE tl.book_id = b.id AND tl.status = 'published' AND tl.content_json_published LIKE '%\"type\":\"file\"%') OR (SELECT COUNT(*) FROM marketplace_book_lessons pl WHERE pl.book_id = b.id AND pl.status = 'published' AND pl.content_json_published LIKE '%\"type\":\"paragraph\"%') > 2)";
 
 const MarketplaceService = {
   async listPublished(opts = {}) {

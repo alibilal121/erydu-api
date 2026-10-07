@@ -107,7 +107,7 @@ const SUBJECT_HINTS = [
       const authors = (r.authors || []).join(', ') || 'Unknown';
       const text = await pairText(r.title, authors, iso);
       out.push({
-        key: `lv${r.id}`, title_en: r.title.replace(/\s+/g, ' ').trim(), title_ar: null, authors, license: 'Public domain (US); recording: public domain (LibriVox)',
+        key: `lv${r.id}`, title_en: r.title.replace(/\s*\(version \d+\)/i, '').replace(/\s+/g, ' ').trim(), title_ar: null, authors, license: 'Public domain (US); recording: public domain (LibriVox)',
         source_url: r.url, language: iso, stage: text ? stageFor(text.subjects) : 'secondary', subjects: text ? text.subjects : '',
         audio: { url: r.url, readers: r.readerNames || [], tracks: r.tracks },
         fileUrl: text ? text.epub : null, kind: 'epub', coverUrl: text ? text.cover : null,
