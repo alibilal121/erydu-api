@@ -36,7 +36,8 @@ extra=r'''
 @S .concept-figure{order:-1;position:relative;padding:1rem;border-radius:1rem;background:radial-gradient(circle at 50% 45%,#14524d,#06201f);color:white;display:grid;gap:.8rem;grid-template-columns:1fr}
 @S .concept-part{border:2px solid transparent;border-radius:.8rem;padding:.7rem;display:flex;align-items:center;gap:.7rem;min-width:0}
 @S .concept-part b{font-size:1rem;line-height:1.7}
-@S .concept-part .story-cell{font-size:.5rem}
+@S .concept-part .story-cell{font-size:.3rem}
+@S .concept-part .story-group .story-cell{font-size:inherit}
 @S .concept-part .story-plant{font-size:.35rem}
 @S .concept-part .split-cell{font-size:.45rem}
 @S .concept-part .story-group{font-size:.32rem}
@@ -53,6 +54,7 @@ extra=r'''
 @S .concept-state.v1{opacity:1}
 @S .concept-state .story-cell{font-size:.45rem}
 @S .concept-state .story-group{font-size:.28rem}
+@S .concept-state .story-group .story-cell{font-size:inherit}
 @S .concept-state .story-plant{font-size:.6rem}
 @S .concept-state .split-cell{font-size:.65rem}
 @S .concept-state b{color:#fde7b0;font-size:1rem;max-width:8rem;line-height:1.8}
