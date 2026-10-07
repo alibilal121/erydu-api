@@ -46,3 +46,13 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Audit run — 2026-10-07
+
+- Safety: no open issue or PR labeled `freeze` was returned for `erydu-api`, `daybook-admin`, `daybook-web`, or `daybook-app`.
+- Task selected: issue #101 (oldest open `agent:f12-i18n-design` task).
+- Repository reads verified this run: root `AGENTS.md` in all four repositories; `docs/agents/SCHEDULE.md`; `docs/agents/scopes.json`; this feature note; and the F12 role block in `docs/agents/AGENT-PROMPTS.md`.
+- The client repositories are readable at the root, but the connected GitHub code-search surface returned no readable results for `LocaleContext`, `translations`, `locales`, or `tokens.dart`. Exact locale file paths and key contents were therefore not verified.
+- Result: no missing-key counts or translation examples claimed; no client files edited; no out-of-scope issue opened.
+- Checks: repository/issue/PR/file reads completed; npm, flutter, builds, tests, and CI were not run.
