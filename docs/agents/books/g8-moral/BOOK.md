@@ -34,7 +34,7 @@ Read these before you write anything:
 0. **`docs/agents/specs/school-lesson-plan-2026-10.md` (the lesson plan: look of lesson A + features of lesson B) and `docs/agents/specs/school-book-text-rules.md` — OWNER RULES: lesson text is the book's own text, word for word; nothing from any other source; every paragraph of the page range is included (nothing cut); images are redrawn to look similar. Read first; it overrides any "own words" wording below.**
 1. **`docs/agents/specs/school-lesson-model-bio-g12-ch1-12.md` — the owner's model lesson (Biology ch1-12, `lesson-g12-bio-1-1-12`): every lesson must look and be structured exactly like it.**
 2. `docs/agents/specs/school-lesson-style-standard.md` and `examples/chemistry-g12-gold-lesson-1-1-04.json` — older standard (interactive blocks); where it conflicts with item 1, see section 8 of the model document.
-3. Tools: `scripts/school/build-lesson.js` (builds the lesson from your spec), `scripts/audit-school-lesson.js`, `scripts/school/check-lesson-coverage.js` (verbatim + completeness check). Model lesson to copy: `docs/agents/specs/examples/biology-g12-ch1-10-features-model-lesson.json`.
+3. Tools: `scripts/school/build-lesson.js` (builds the lesson from your spec; lectures only, with the cinematic explainer), `scripts/audit-school-lesson.js <lesson.json> --lecture`, `scripts/school/check-lesson-coverage.js` (verbatim + completeness check). Model lesson to copy: `docs/agents/specs/examples/biology-g12-ch1-10-features-model-lesson.json`.
 3. `docs/agents/BOOK-INGESTION.md` — gates A (structure), B (rights/safety), C (QA); nothing publishes automatically.
 4. `docs/agents/SCHEDULE.md` — limits (tasks per day, 1 open PR, 400-line diff cap) and branch names `agent/<id>/<topic>`.
 
