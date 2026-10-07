@@ -35,6 +35,7 @@ const licenseOk = (l) => !!l && OK_LICENSE.test(l.trim()) && !BAD_LICENSE.test(l
 
 // words in a book's subjects -> school_subjects.code fragments
 const SUBJECT_HINTS = [
+  [/fiction|novel|stories|romance|horror|gothic|detective|fairy|children|poetry|drama/i, ['english']], // classic literature goes under English Language
   [/comput|program|software|algorithm|data struct/i, ['cs', 'comput']], [/math|algebra|geometr|calculus|statistic/i, ['math']],
   [/physic|relativ|mechanic/i, ['phys']], [/chemi/i, ['chem']], [/biolog|natur|botan|zoolog/i, ['bio']],
   [/philosoph|ethic|stoic/i, ['philos']], [/histor|war|empire/i, ['hist']], [/geograph|travel/i, ['geo']],

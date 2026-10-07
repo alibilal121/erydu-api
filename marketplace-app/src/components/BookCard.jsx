@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Heart } from 'lucide-react';
+import { Heart, Headphones } from 'lucide-react';
 import Stars from './Stars';
 import { useAuth } from '../contexts/AuthContext';
 import { addToWishlist, removeWishlist, mediaUrl } from '../api/client';
@@ -42,6 +42,10 @@ export default function BookCard({ book, showViewCount = false }) {
         {book.is_free === 1 && !book.is_featured && (
           <span className="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-semibold">{tr('Free','مجاني')}</span>
         )}
+
+        {book.has_audio ? (
+          <span className="absolute bottom-2 left-2 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-zinc-900/85 text-white text-[10px] font-semibold"><Headphones size={11} /> {tr('Audiobook','كتاب مسموع')}</span>
+        ) : null}
 
         <button
           onClick={toggleWishlist}

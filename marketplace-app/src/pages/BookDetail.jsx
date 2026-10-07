@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
-import { ArrowLeft, Check, ShoppingCart, Lock, User, BookOpen, Calendar, Eye, Heart, Play, TrendingUp } from 'lucide-react';
+import { ArrowLeft, Check, ShoppingCart, Lock, User, BookOpen, Calendar, Eye, Heart, Play, TrendingUp, Headphones } from 'lucide-react';
 import { getBook, recordView, checkoutBook, listMyPurchases, addToWishlist, removeWishlist, mediaUrl } from '../api/client';
 import Stars from '../components/Stars';
 import ReviewSection from '../components/ReviewSection';
@@ -111,6 +111,10 @@ export default function BookDetail() {
             </div>
             <span className="text-xs text-emerald-700 font-medium shrink-0">{t('book.viewProfile')}</span>
           </Link>
+
+          {book.has_audio ? (
+            <div className="mt-4 inline-flex items-center gap-2 rounded-full bg-zinc-900 px-3 py-1.5 text-xs font-semibold text-white"><Headphones size={14} /> {tr('Audiobook included: listen to this book read aloud','يتضمن كتابًا مسموعًا: استمع إلى الكتاب بصوت قارئ')}</div>
+          ) : null}
 
           {/* Price + buy */}
           <div className="mt-6 flex items-center gap-4 flex-wrap">
