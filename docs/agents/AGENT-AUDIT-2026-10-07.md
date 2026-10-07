@@ -84,6 +84,8 @@ Other school figures: 55 items (all published), 4 assessments, 12 blueprints, 10
 | 11 | **Hear-it clips: none for five languages** | rights-cleared clips are slow to collect | `f13-hear-it` plus each `lang-lead-*` list needs per level |
 | 12 | **Isolation gaps #179-#191 unresolved** | needed before more than one school uses classes | owner decisions on the eleven labelled issues |
 
+> **Revised (same day): most of these roles can reuse existing agents. Only 9 new accounts are needed now, not 26. See section 11 and `AGENT-ACCOUNTS-2026-10.md`.**
+
 ## 6. New roles (26 scope entries added, prompts in `AGENT-PROMPTS.md` Tier 7)
 
 | Role | Count | Scope (see `scopes.json`) | Class |
@@ -140,3 +142,20 @@ Creating an agent means: GitHub account, invitation, connector, identity test, p
 | `school-mock-exam-author` | `[EXAM-G12-PHYSICS] Mock exam 1 from the published lessons` | `docs/agents/books/exams/g12-physics/exam-01.md` | 5 |
 | `library-curator` | `[LIBRARY] Weekly review: Arabic titles, stages, covers, weak books` | `docs/agents/library/review.md` | 2 |
 | `ci-builder` (existing) | `[ENG-16] GitHub Action: run the course audit on every draft file` and `[ENG-CI] flutter analyze and flutter test on daybook-app pull requests` | `.github/workflows/*` | 5 each |
+
+## 11. Revised path: reuse first (supersedes the counts in sections 6 and 8)
+
+Language work is function-shaped and weekly, so three group leads can hold nine languages; the big per-book workload is what needs new agents.
+
+| Instead of | Do this | Scope change in `scopes.json` |
+|---|---|---|
+| 9 × `lang-lead-<xx>` | 3 × `lang-lead-es-fr-de`, `lang-lead-tr-ar-en`, `lang-lead-zh-ja-ko`; `language-upgrade-lead` coordinates them | 3 new entries; the nine single-language entries stay for a later split |
+| 5 × `stage-lead-*` | `school-curriculum-architect` writes `docs/agents/reports/stage-lead-<stage>/status.md` | one extra path |
+| `lang-story-author` | `lang-culture-stories` (+ 2 clones when story production starts) | `docs/agents/languages/stories/**` |
+| `lang-exam-designer` | `lang-level-mapper` (blueprints) and `lang-exercise-generator` (items) | `docs/agents/languages/exams/**` |
+| `school-mock-exam-author` | `school-assessment-designer` | `docs/agents/books/exams/**` |
+| `library-curator` | Claude, on request (scripts must be run on the server) | none |
+| `book-g12-biology`, `book-g12-chemistry` | `school-lesson-author` stays steward (it wrote them) | none |
+
+**New accounts now: 6 Grade 12 book stewards + 3 language leads = 9.** Wave 2 onwards adds stewards (`books/accounts.csv`, 118 rows, status `later`).
+The prompts in `AGENT-PROMPTS.md` Tier 7 apply to whichever agent takes the role: give the reused agent the matching section as an extra task brief.

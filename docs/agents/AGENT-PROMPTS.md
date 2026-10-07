@@ -1161,3 +1161,13 @@ Wave 1 ids: `book-g12-arabic`, `book-g12-biology`, `book-g12-chemistry`, `book-g
 **Schedule:** Weekly.
 
 **Daily budget:** Class B (standard): max 5 tasks/day and 8 points/day. Hardest tasks are limited by points, not count (see SCHEDULE.md, Task budget).
+
+### Reuse path for Tier 7 (2026-10-07)
+Where an existing agent can take a Tier 7 role, give it that role's section above as an extra brief instead of creating a new account (`AGENT-ACCOUNTS-2026-10.md`):
+- `stage-lead-*` → `school-curriculum-architect` (reports under `docs/agents/reports/stage-lead-<stage>/`).
+- `lang-story-author` → `lang-culture-stories` (stories under `docs/agents/languages/stories/`).
+- `lang-exam-designer` → `lang-level-mapper` (exam blueprints under `docs/agents/languages/exams/`).
+- `school-mock-exam-author` → `school-assessment-designer` (exams under `docs/agents/books/exams/`).
+- `lang-lead-<xx>` → three **group leads** with the same prompt: `lang-lead-es-fr-de`, `lang-lead-tr-ar-en`, `lang-lead-zh-ja-ko` (one `coverage.md` and `plan.md` per language in the group).
+- `library-curator` → not an agent for now: library maintenance needs scripts run on the server.
+- `book-g12-biology`, `book-g12-chemistry` → `school-lesson-author` keeps stewardship; Grade 12 Physics stays with `books-erydu`.
