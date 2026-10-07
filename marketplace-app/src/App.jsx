@@ -1,5 +1,4 @@
-import { Link, Routes, Route, useLocation } from 'react-router-dom';
-import Reader from './pages/Reader';
+import { Link, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import BottomNav from './components/BottomNav';
 import Home from './pages/Home';
@@ -18,11 +17,6 @@ import TeacherProfile from './pages/TeacherProfile';
 
 export default function App() {
   const { t } = useLocale();
-  const { pathname } = useLocation();
-  // the reader is a full-screen page with its own top bar
-  if (pathname.startsWith('/read/')) {
-    return <Routes><Route path="/read/:bookId/:lessonId?" element={<Reader />} /></Routes>;
-  }
   return (
     <div className="min-h-screen bg-zinc-50 flex flex-col">
       <Header />

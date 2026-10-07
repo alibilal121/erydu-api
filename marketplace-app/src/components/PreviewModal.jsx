@@ -4,11 +4,10 @@ import { getPreview } from '../api/client';
 import BlockPreview from './BlockPreview';
 
 import { tr, lx } from '../contexts/LocaleContext';
-export default function PreviewModal({ bookId, bookTitle, onClose, onBuy, initialLesson = null }) {
+export default function PreviewModal({ bookId, bookTitle, onClose, onBuy }) {
   const [preview, setPreview] = useState(null);
   const [loading, setLoading] = useState(true);
 
-  const [lessonId, setLessonId] = useState(initialLesson);
   useEffect(() => {
     setLoading(true);
     getPreview(bookId).then(setPreview).catch(() => setPreview(null)).finally(() => setLoading(false));
