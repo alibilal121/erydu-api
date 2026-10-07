@@ -1,6 +1,7 @@
 const express = require('express');
 const RewardsConfig = require('../services/economy/rewardsConfig');
 const router = express.Router();
+const { resolveCourseId } = require('../services/learningCourse');
 const db = require('../config/database');
 const auth = require('../middleware/auth');
 
@@ -10,12 +11,7 @@ router.use(auth);
 router.get('/speaking/prompts', async (req, res) => {
   try {
     const userId = req.user.userId;
-    const [active] = await db.query(
-      `SELECT course_id FROM user_courses
-       WHERE user_id = ? AND is_active = TRUE LIMIT 1`,
-      [userId]
-    );
-    const courseId = active[0]?.course_id || 'chinese-basics';
+    const courseId = await resolveCourseId(req);
 
     const [rows] = await db.query(
       `SELECT sp.*, 

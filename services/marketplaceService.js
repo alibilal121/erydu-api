@@ -1,13 +1,31 @@
+const path = require('path');
 const db = require('../config/database');
+// Book files (PDF / EPUB / text) live outside the web root; they are only served through the API after an ownership check.
+const FILES_DIR = process.env.MARKET_FILES_DIR || path.join(__dirname, '..', 'private-books');
+const FILE_KEY_RE = /^[a-f0-9]{8,64}\.(pdf|epub|txt)$/;
+const FILE_TYPES = { pdf: 'application/pdf', epub: 'application/epub+zip', txt: 'text/plain; charset=utf-8' };
+function parseJson(v) { try { return v ? JSON.parse(v) : null; } catch { return null; } }
 const crypto = require('crypto');
 const rid = (p) => p + crypto.randomBytes(12).toString('hex');
 
+const STAGES = ['kg', 'primary', 'middle', 'secondary', 'adult'];
+// what a book offers: a LibriVox-style audio chapter and/or readable text (a PDF/EPUB/TXT file or written chapters)
+const HAS_AUDIO_SQL = "EXISTS(SELECT 1 FROM marketplace_book_lessons al WHERE al.book_id = b.id AND al.status = 'published' AND al.content_json_published LIKE '%\"type\":\"audio\"%')";
+const HAS_TEXT_SQL = "(EXISTS(SELECT 1 FROM marketplace_book_lessons tl WHERE tl.book_id = b.id AND tl.status = 'published' AND tl.content_json_published LIKE '%\"type\":\"file\"%') OR (SELECT COUNT(*) FROM marketplace_book_lessons pl WHERE pl.book_id = b.id AND pl.status = 'published' AND pl.content_json_published LIKE '%\"type\":\"paragraph\"%') > 2)";
+
 const MarketplaceService = {
   async listPublished(opts = {}) {
-    const { gradeId, subjectId, search, sort = 'recent', minPrice, maxPrice, freeOnly, page = 1, limit = 20 } = opts;
+    const { gradeId, subjectId, language, stage, format, search, sort = 'recent', minPrice, maxPrice, freeOnly, page = 1, limit = 20 } = opts;
     const where = ["b.status = 'published'"]; const params = [];
-    if (gradeId) { where.push('b.grade_id = ?'); params.push(gradeId); }
+    // 'general' = books for every age (no school grade), e.g. free open-licence books
+    if (gradeId === 'general') where.push('b.grade_id IS NULL');
+    else if (gradeId) { where.push('b.grade_id = ?'); params.push(gradeId); }
     if (subjectId) { where.push('b.subject_id = ?'); params.push(subjectId); }
+    // language: 'ar', 'en', 'fr'...; stage: kg | primary | middle | secondary | adult
+    if (language && /^[a-z]{2,3}$/.test(language)) { where.push('b.language = ?'); params.push(language); }
+    if (stage && STAGES.includes(stage)) { where.push('b.stage = ?'); params.push(stage); }
+    if (format === 'audio') where.push(HAS_AUDIO_SQL);
+    else if (format === 'text') where.push(HAS_TEXT_SQL);
     if (search) { where.push('(b.title_ar LIKE ? OR b.title_en LIKE ? OR b.title_ku LIKE ? OR b.description_ar LIKE ? OR b.description_en LIKE ?)'); const q='%'+search+'%'; params.push(q,q,q,q,q); }
     if (freeOnly) where.push('b.is_free = 1');
     else if (minPrice != null || maxPrice != null) {
@@ -24,9 +42,10 @@ const MarketplaceService = {
 
     const off = (page - 1) * limit;
     const [rows] = await db.query(
-      'SELECT b.id, b.title_ar, b.title_en, b.title_ku, b.description_ar, b.description_en, b.cover_url, b.price, b.currency, b.is_free, b.grade_id, b.subject_id, b.is_featured, b.rating_avg, b.rating_count, b.wishlist_count, b.approved_at, b.created_at, ' +
+      'SELECT b.id, b.title_ar, b.title_en, b.title_ku, b.description_ar, b.description_en, b.cover_url, b.price, b.currency, b.is_free, b.grade_id, b.subject_id, b.language, b.stage, b.is_featured, b.rating_avg, b.rating_count, b.wishlist_count, b.approved_at, b.created_at, ' +
       'u.username AS creator_name, g.name_en AS grade_name, g.name_ar AS grade_name_ar, s.name_en AS subject_name, s.name_ar AS subject_name_ar, ' +
-      '(SELECT COUNT(*) FROM marketplace_book_views WHERE book_id = b.id) AS view_count, b.total_lessons, b.total_units, b.purchase_count ' +
+      '(SELECT COUNT(*) FROM marketplace_book_views WHERE book_id = b.id) AS view_count, b.total_lessons, b.total_units, b.purchase_count, ' +
+      '(SELECT ' + HAS_AUDIO_SQL + ') AS has_audio, (SELECT ' + HAS_TEXT_SQL + ') AS has_text ' +
       'FROM marketplace_books b JOIN users u ON u.id = b.creator_id ' +
       'LEFT JOIN school_grades g ON g.id = b.grade_id LEFT JOIN school_subjects s ON s.id = b.subject_id ' +
       'WHERE ' + where.join(' AND ') + ' ORDER BY ' + order + ' LIMIT ? OFFSET ?',
@@ -54,6 +73,20 @@ const MarketplaceService = {
         [g.id, g.id]
       );
       g.subjects = subjects;
+    }
+    // Books with no school grade (open-licence library, adult learning) get their own "General" shelf.
+    const [[{ n: generalCount }]] = await db.query(
+      "SELECT COUNT(*) AS n FROM marketplace_books WHERE grade_id IS NULL AND status = 'published'"
+    );
+    if (generalCount > 0) {
+      const [subjects] = await db.query(
+        `SELECT s.id, s.name_ar, s.name_en, s.color, s.icon_url,
+                (SELECT COUNT(*) FROM marketplace_books WHERE grade_id IS NULL AND subject_id = s.id AND status = 'published') AS book_count
+         FROM school_subjects s
+         WHERE EXISTS (SELECT 1 FROM marketplace_books WHERE grade_id IS NULL AND subject_id = s.id AND status = 'published')
+         ORDER BY s.name_en`
+      );
+      grades.push({ id: 'general', name_ar: 'عام (لجميع الأعمار)', name_en: 'General (all ages)', rank_order: 999, book_count: generalCount, subjects });
     }
     return grades;
   },
@@ -114,7 +147,8 @@ const MarketplaceService = {
 
   async getBook(id) {
     const [[book]] = await db.query(
-      'SELECT b.*, u.username AS creator_name, g.name_en AS grade_name, s.name_en AS subject_name ' +
+      'SELECT b.*, u.username AS creator_name, g.name_en AS grade_name, g.name_ar AS grade_name_ar, s.name_en AS subject_name, s.name_ar AS subject_name_ar, ' +
+      '(SELECT ' + HAS_AUDIO_SQL + ') AS has_audio, (SELECT ' + HAS_TEXT_SQL + ') AS has_text ' +
       'FROM marketplace_books b JOIN users u ON u.id = b.creator_id ' +
       'LEFT JOIN school_grades g ON g.id = b.grade_id LEFT JOIN school_subjects s ON s.id = b.subject_id WHERE b.id = ?', [id]
     );
@@ -122,7 +156,7 @@ const MarketplaceService = {
     const [units] = await db.query('SELECT * FROM marketplace_book_units WHERE book_id = ? ORDER BY rank_order', [id]);
     for (const u of units) {
       const [lessons] = await db.query(
-        'SELECT id, unit_id, book_id, code, title_ar, title_en, title_ku, summary_ar, estimated_minutes, game_type, rank_order, status, ' +
+        'SELECT id, unit_id, book_id, code, title_ar, title_en, title_ku, summary_ar, estimated_minutes, game_type, rank_order, status, is_preview, ' +
         'LENGTH(content_json_published) AS content_size FROM marketplace_book_lessons WHERE unit_id = ? ORDER BY rank_order', [u.id]
       );
       u.lessons = lessons;
@@ -224,14 +258,22 @@ const MarketplaceService = {
     return id;
   },
 
-  async listPurchasedForUser(userId) {
+  // The learner's shelf. `hidden` lists the books they removed from it (they still own them and can bring them back).
+  async listPurchasedForUser(userId, hidden = false) {
     const [rows] = await db.query(
-      'SELECT b.*, p.purchased_at, u.username AS creator_name FROM marketplace_purchases p ' +
+      'SELECT b.*, p.purchased_at, u.username AS creator_name, (SELECT ' + HAS_AUDIO_SQL + ') AS has_audio, (SELECT ' + HAS_TEXT_SQL + ') AS has_text FROM marketplace_purchases p ' +
       'JOIN marketplace_books b ON b.id = p.book_id JOIN users u ON u.id = b.creator_id ' +
-      'WHERE p.user_id = ? AND b.status = "published" ORDER BY p.purchased_at DESC', [userId]
+      'WHERE p.user_id = ? AND b.status = "published" AND p.hidden_at IS ' + (hidden ? 'NOT NULL' : 'NULL') + ' ORDER BY p.purchased_at DESC', [userId]
     );
     return rows;
   },
+
+  async setPurchaseHidden(userId, bookId, hidden) {
+    const [r] = await db.query('UPDATE marketplace_purchases SET hidden_at = ' + (hidden ? 'NOW()' : 'NULL') + ' WHERE user_id = ? AND book_id = ?', [userId, bookId]);
+    if (!r.affectedRows) throw new Error('You do not have this book');
+    return { ok: true, hidden: !!hidden };
+  },
+
 
   async onOrderPaid(order) {
     if (!order) return;
@@ -374,9 +416,21 @@ const MarketplaceService = {
   },
 
   // ── Preview (free sample) ───────────────────────────────────────────
-  async getPreview(bookId) {
-    // Prefer an explicitly marked preview lesson; else the first published
-    let [[lesson]] = await db.query(
+  async getPreview(bookId, lessonId = null) {
+    // All lessons the creator marked as preview (the reader can switch between them)
+    const [previewList] = await db.query(
+      `SELECT id, title_ar, title_en, rank_order FROM marketplace_book_lessons
+       WHERE book_id = ? AND status = 'published' AND is_preview = 1 ORDER BY rank_order`,
+      [bookId]
+    );
+    // A specific preview lesson was asked for: only if it really is a preview lesson of this book
+    let [[lesson]] = lessonId && previewList.some((l) => l.id === lessonId)
+      ? await db.query(
+          `SELECT id, title_ar, title_en, content_json_published, game_type, rank_order, unit_id
+           FROM marketplace_book_lessons WHERE id = ? AND book_id = ?`, [lessonId, bookId])
+      : [[null]];
+    // Otherwise prefer an explicitly marked preview lesson; else the first published
+    if (!lesson) [[lesson]] = await db.query(
       `SELECT id, title_ar, title_en, content_json_published, game_type, rank_order, unit_id
        FROM marketplace_book_lessons
        WHERE book_id = ? AND status = 'published' AND is_preview = 1
@@ -409,8 +463,60 @@ const MarketplaceService = {
       lesson: { id: lesson.id, title_ar: lesson.title_ar, title_en: lesson.title_en, game_type: lesson.game_type, rank_order: lesson.rank_order },
       unit,
       content,
+      lessons: previewList.map((l) => ({ id: l.id, title_ar: l.title_ar, title_en: l.title_en, rank_order: l.rank_order })),
       is_sample: true,
     };
+  },
+
+  // A lesson for reading: the owner sees every published lesson, anyone else only the preview lessons.
+  async getReadableLesson(userId, bookId, lessonId) {
+    const [[lesson]] = await db.query(
+      `SELECT l.id, l.unit_id, l.title_ar, l.title_en, l.estimated_minutes, l.rank_order, l.is_preview, l.content_json_published
+       FROM marketplace_book_lessons l JOIN marketplace_books b ON b.id = l.book_id
+       WHERE l.id = ? AND l.book_id = ? AND l.status = 'published' AND b.status = 'published'`,
+      [lessonId, bookId]
+    );
+    if (!lesson) return { error: 'not_found' };
+    const owned = userId ? await this.hasPurchased(userId, bookId) : false;
+    if (!owned && !lesson.is_preview) return { error: 'locked' };
+    // reading order = unit order, then lesson order
+    const [order] = await db.query(
+      `SELECT l.id, l.title_ar, l.title_en, l.is_preview FROM marketplace_book_lessons l
+       JOIN marketplace_book_units u ON u.id = l.unit_id
+       WHERE l.book_id = ? AND l.status = 'published' ORDER BY u.rank_order, l.rank_order`,
+      [bookId]
+    );
+    const i = order.findIndex((x) => x.id === lessonId);
+    const open = (x) => x && (owned || x.is_preview);
+    const nav = (x) => (x ? { id: x.id, title_ar: x.title_ar, title_en: x.title_en, locked: !open(x) } : null);
+    let content = null;
+    try { content = typeof lesson.content_json_published === 'string' ? JSON.parse(lesson.content_json_published) : lesson.content_json_published; } catch { content = null; }
+    let position = null;
+    let progressPct = 0;
+    if (owned && userId) {
+      const [[p]] = await db.query('SELECT position, progress_pct FROM marketplace_book_progress WHERE user_id = ? AND book_id = ? AND lesson_id = ?', [userId, bookId, lessonId]);
+      if (p) { position = parseJson(p.position); progressPct = p.progress_pct; }
+    }
+    return {
+      owned,
+      saved: { position, progress_pct: progressPct },
+      lesson: { id: lesson.id, unit_id: lesson.unit_id, title_ar: lesson.title_ar, title_en: lesson.title_en, estimated_minutes: lesson.estimated_minutes },
+      content,
+      position: { index: i + 1, total: order.length },
+      prev: nav(order[i - 1]),
+      next: nav(order[i + 1]),
+    };
+  },
+
+  // The file behind a lesson's `file` block, if the reader may open this lesson.
+  async getLessonFile(userId, bookId, lessonId) {
+    const r = await this.getReadableLesson(userId, bookId, lessonId);
+    if (r.error) return r;
+    const block = (r.content?.blocks || []).find((b) => b.type === 'file');
+    const key = block?.props?.file;
+    if (!key || !FILE_KEY_RE.test(key)) return { error: 'not_found' };
+    const ext = key.split('.').pop();
+    return { path: path.join(FILES_DIR, key), type: FILE_TYPES[ext], name: String(block.props.name || key).slice(0, 120) };
   },
 
   async setPreviewFlag(userId, lessonId, isPreview) {
@@ -427,16 +533,35 @@ const MarketplaceService = {
   },
 
   // ── Progress ────────────────────────────────────────────────────────
-  async recordProgress(userId, bookId, lessonId, progressPct) {
+  // Only these keys are stored, with bounded values: scroll ratio, PDF page / zoom, EPUB location
+  cleanPosition(pos) {
+    if (!pos || typeof pos !== 'object') return null;
+    const out = {};
+    if (Number.isFinite(pos.scroll)) out.scroll = Math.max(0, Math.min(1, Number(pos.scroll.toFixed(4))));
+    if (Number.isInteger(pos.page) && pos.page >= 1 && pos.page <= 100000) out.page = pos.page;
+    if (Number.isFinite(pos.zoom)) out.zoom = Math.max(0.25, Math.min(5, Number(pos.zoom.toFixed(2))));
+    if (typeof pos.cfi === 'string' && pos.cfi.length <= 300) out.cfi = pos.cfi;
+    // audiobooks: which recording and how many seconds in
+    if (Number.isInteger(pos.track) && pos.track >= 0 && pos.track <= 9999) out.track = pos.track;
+    if (Number.isFinite(pos.time)) out.time = Math.max(0, Math.min(1000000, Math.floor(pos.time)));
+    return Object.keys(out).length ? out : null;
+  },
+
+  async recordProgress(userId, bookId, lessonId, progressPct, position = null) {
     // Must own the book
     const [[own]] = await db.query('SELECT id FROM marketplace_purchases WHERE user_id = ? AND book_id = ? LIMIT 1', [userId, bookId]);
     if (!own) throw new Error('Purchase this book first');
+    // the lesson must belong to this book
+    const [[les]] = await db.query('SELECT id FROM marketplace_book_lessons WHERE id = ? AND book_id = ?', [lessonId, bookId]);
+    if (!les) throw new Error('Lesson not found');
+    const pos = this.cleanPosition(position);
 
     await db.query(
-      `INSERT INTO marketplace_book_progress (user_id, book_id, lesson_id, progress_pct)
-       VALUES (?, ?, ?, ?)
-       ON DUPLICATE KEY UPDATE progress_pct = GREATEST(progress_pct, VALUES(progress_pct)), last_read_at = NOW()`,
-      [userId, bookId, lessonId, Math.max(0, Math.min(100, progressPct | 0))]
+      `INSERT INTO marketplace_book_progress (user_id, book_id, lesson_id, progress_pct, position)
+       VALUES (?, ?, ?, ?, ?)
+       ON DUPLICATE KEY UPDATE progress_pct = GREATEST(progress_pct, VALUES(progress_pct)),
+         position = COALESCE(VALUES(position), position), last_read_at = NOW()`,
+      [userId, bookId, lessonId, Math.max(0, Math.min(100, progressPct | 0)), pos ? JSON.stringify(pos) : null]
     );
     return { ok: true };
   },
@@ -446,7 +571,7 @@ const MarketplaceService = {
     if (!own) return null;
 
     const [[last]] = await db.query(
-      `SELECT p.lesson_id, p.progress_pct, p.last_read_at, l.title_ar, l.title_en, l.rank_order
+      `SELECT p.lesson_id, p.progress_pct, p.last_read_at, p.position, l.title_ar, l.title_en, l.rank_order
        FROM marketplace_book_progress p
        LEFT JOIN marketplace_book_lessons l ON l.id = p.lesson_id
        WHERE p.user_id = ? AND p.book_id = ?
@@ -460,12 +585,15 @@ const MarketplaceService = {
        FROM marketplace_book_progress WHERE user_id = ? AND book_id = ?`,
       [userId, bookId]
     );
+    const [perLesson] = await db.query('SELECT lesson_id, progress_pct FROM marketplace_book_progress WHERE user_id = ? AND book_id = ?', [userId, bookId]);
     const [[totals]] = await db.query('SELECT total_lessons FROM marketplace_books WHERE id = ?', [bookId]);
     const totalLessons = totals ? totals.total_lessons : 0;
     const overallPct = totalLessons > 0 ? Math.round((stats.lessons_completed / totalLessons) * 100) : 0;
 
     return {
       last_lesson_id: last ? last.lesson_id : null,
+      last_position: last ? parseJson(last.position) : null,
+      per_lesson: perLesson,
       last_lesson_title: last ? (last.title_ar || last.title_en) : null,
       last_pct: last ? last.progress_pct : 0,
       last_read_at: last ? last.last_read_at : null,
@@ -488,6 +616,7 @@ const MarketplaceService = {
        JOIN marketplace_books b ON b.id = p.book_id
        JOIN users u ON u.id = b.creator_id
        WHERE p.user_id = ? AND b.status = 'published'
+         AND NOT EXISTS (SELECT 1 FROM marketplace_purchases hp WHERE hp.user_id = p.user_id AND hp.book_id = b.id AND hp.hidden_at IS NOT NULL)
        GROUP BY b.id
        ORDER BY MAX(p.last_read_at) DESC
        LIMIT ?`,

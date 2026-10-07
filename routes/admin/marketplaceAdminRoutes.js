@@ -570,4 +570,15 @@ router.put('/settings/storefront', wrap(async (req, res) => {
   res.json(s);
 }));
 
+// ── Free-book library tool (library account books, Gutenberg search, background importers) ──
+const libAdmin = require('../../services/libraryAdminService');
+const libWrap = fn => (req, res, next) => Promise.resolve(fn(req, res, next)).catch((e) => (e.status ? res.status(e.status).json({ error: e.message }) : next(e)));
+router.get('/library/books', libWrap(async (req, res) => { res.json(await libAdmin.listBooks()); }));
+router.patch('/library/books/:id', libWrap(async (req, res) => { res.json(await libAdmin.updateBook(req.params.id, req.body || {})); }));
+router.get('/library/search', libWrap(async (req, res) => { res.json(await libAdmin.searchGutenberg({ topic: req.query.topic, language: req.query.language || 'en', page: req.query.page })); }));
+router.get('/library/audio-lookup', libWrap(async (req, res) => { res.json({ match: await libAdmin.findAudio(req.query.title, req.query.author) }); }));
+router.post('/library/import', libWrap(async (req, res) => { res.json(libAdmin.startJob('books', req.body || {})); }));
+router.post('/library/audio', libWrap(async (req, res) => { res.json(libAdmin.startJob('audio', req.body || {})); }));
+router.get('/library/jobs/:id', libWrap(async (req, res) => { res.json(libAdmin.jobStatus(req.params.id)); }));
+
 module.exports = router;

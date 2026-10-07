@@ -154,7 +154,7 @@ router.post('/attempts', wrap(async (req, res) => {
 
 // ── My progress ──
 router.get('/me/mastery', wrap(async (req, res) => {
-  res.json(await svc.getMyMastery(req.user.userId, req.query.lang || 'ar'));
+  res.json(await svc.getMyMastery(req.user.userId, req.query.lang || 'ar', { includeUnseen: req.query.all === '1' }));
 }));
 
 router.get('/me/curriculum', wrap(async (req, res) => {
@@ -189,7 +189,7 @@ router.get('/me/mistakes', wrap(async (req, res) => {
     LEFT JOIN translations tt
       ON tt.trans_key = CONCAT('school.lesson.', l.id, '.title') AND tt.lang_code = ?
     LEFT JOIN translations te
-      ON te.trans_key = CONCAT('school.lesson.', l.id, '.title') AND te.lang_code = 'en'
+      ON te.trans_key = CONCAT('school.lesson.', l.id, '.title') AND te.lang_code = '${require('../../services/school/lang').fbLang(lang)}'
     WHERE lba.user_id = ?
       AND lba.is_correct = 0
       AND l.status = 'published'
@@ -646,10 +646,57 @@ router.post('/lessons/:lessonId/finish', wrap(async (req, res) => {
 const assessmentSvc = require('../../services/school/assessmentService');
 
 router.get('/assessments', wrap(async (req, res) => {
-  const list = await assessmentSvc.list({ status: 'published' }, req.query.lang || 'ar');
-  // Only return published assessments for the student's grade
+  const db = require('../../config/database');
+  const lang = req.query.lang || 'ar';
+  const userId = req.user.userId;
+  // Only published assessments, for the student's grade.
+  let list = await assessmentSvc.list({ status: 'published' }, lang);
   const gradeId = req.query.grade_id;
-  res.json(gradeId ? list.filter(a => a.grade_id === gradeId) : list);
+  if (gradeId) list = list.filter(a => a.grade_id === gradeId);
+
+  // Keep subjects that exist for the student's branch (e.g. no Biology mock for the literary branch).
+  const [cur] = await db.query(
+    `SELECT grade_id, branch_id FROM school_student_curriculum WHERE user_id = ? LIMIT 1`, [userId]);
+  if (cur.length) {
+    const [subs] = await db.query(
+      `SELECT DISTINCT subject_id FROM school_terms WHERE grade_id = ? AND (branch_id IS NULL OR branch_id <=> ?)`,
+      [cur[0].grade_id, cur[0].branch_id]);
+    const ok = new Set(subs.map(r => r.subject_id));
+    list = list.filter(a => !a.subject_id || a.grade_id !== cur[0].grade_id || ok.has(a.subject_id));
+  }
+
+  // Per-student numbers (the service counts every student's attempts).
+  const ids = list.map(a => a.id);
+  const mine = {};
+  if (ids.length) {
+    const [rows] = await db.query(
+      `SELECT assessment_id, COUNT(*) AS attempts,
+              SUM(submitted_at IS NOT NULL) AS completed,
+              SUM(submitted_at IS NULL) AS in_progress,
+              MAX(CASE WHEN submitted_at IS NOT NULL AND max_score > 0 THEN ROUND(100 * score / max_score) END) AS best_percent
+       FROM school_assessment_attempts WHERE user_id = ? AND assessment_id IN (?) GROUP BY assessment_id`,
+      [userId, ids]);
+    for (const r of rows) mine[r.assessment_id] = r;
+    const [qc] = await db.query(
+      `SELECT assessment_id, SUM(item_count) AS questions FROM school_assessment_blueprints WHERE assessment_id IN (?) GROUP BY assessment_id`, [ids]);
+    for (const r of qc) (mine[r.assessment_id] ||= {}).questions = Number(r.questions);
+    const [sn] = await db.query(
+      `SELECT a.id, COALESCE(NULLIF(s.name_${['ar', 'ku'].includes(lang) ? lang : 'en'}, ''), s.name_en) AS subject_name
+       FROM school_assessments a JOIN school_subjects s ON s.id = a.subject_id WHERE a.id IN (?)`, [ids]);
+    for (const r of sn) (mine[r.id] ||= {}).subject_name = r.subject_name;
+  }
+  res.json(list.map(a => {
+    const m = mine[a.id] || {};
+    return {
+      ...a,
+      attempt_count: Number(m.attempts) || 0,
+      completed_count: Number(m.completed) || 0,
+      in_progress: Number(m.in_progress) > 0,
+      best_percent: m.best_percent == null ? null : Number(m.best_percent),
+      question_count: m.questions || 0,
+      subject_name: m.subject_name || null,
+    };
+  }));
 }));
 
 router.post('/assessments/:id/start', wrap(async (req, res) => {
@@ -664,8 +711,13 @@ router.get('/assessment-attempts/:id', wrap(async (req, res) => {
 }));
 
 router.post('/assessment-attempts/:id/submit', wrap(async (req, res) => {
-  const result = await assessmentSvc.submitAttempt(req.params.id, req.body.answers || [], req.user.userId);
+  const result = await assessmentSvc.submitAttempt(req.params.id, req.body.answers || [], req.user.userId, req.body.lang || req.query.lang || 'ar');
   res.json(result);
+}));
+
+// Save answers while the exam is running so a refresh or a dropped connection loses nothing.
+router.post('/assessment-attempts/:id/progress', wrap(async (req, res) => {
+  res.json(await assessmentSvc.saveProgress(req.params.id, req.user.userId, req.body.answers || []));
 }));
 
 
@@ -675,7 +727,7 @@ const historySvc = require('../../services/school/userHistoryService');
 
 router.get('/me/assessment-history', wrap(async (req, res) => {
   const limit = parseInt(req.query.limit) || 20;
-  res.json(await historySvc.assessmentHistory(req.user.userId, limit));
+  res.json(await historySvc.assessmentHistory(req.user.userId, limit, req.query.lang || 'ar'));
 }));
 
 router.get('/skills/:skillId/detail', wrap(async (req, res) => {

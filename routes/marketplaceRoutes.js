@@ -13,9 +13,9 @@ const requireCreator = (req, res, next) => {
 };
 
 router.get('/books', wrap(async (req, res) => {
-  const { gradeId, subjectId, search, sort, minPrice, maxPrice, freeOnly, page, limit } = req.query;
+  const { gradeId, subjectId, language, stage, format, search, sort, minPrice, maxPrice, freeOnly, page, limit } = req.query;
   res.json(await svc.listPublished({
-    gradeId, subjectId, search, sort,
+    gradeId, subjectId, language, stage, format, search, sort,
     minPrice: minPrice != null && minPrice !== '' ? Number(minPrice) : undefined,
     maxPrice: maxPrice != null && maxPrice !== '' ? Number(maxPrice) : undefined,
     freeOnly: freeOnly === '1' || freeOnly === 'true',
@@ -135,9 +135,31 @@ router.delete('/books/:id/wishlist', auth, wrap(async (req, res) => {
 
 // ── Preview (public) ────────────────────────────────────────────────
 router.get('/books/:id/preview', wrap(async (req, res) => {
-  const p = await svc.getPreview(req.params.id);
+  const p = await svc.getPreview(req.params.id, typeof req.query.lesson === 'string' ? req.query.lesson.slice(0, 40) : null);
   if (!p) return res.status(404).json({ error: 'No preview available' });
   res.json(p);
+}));
+
+// ── Reader: one lesson's content (owner: any published lesson; others: preview lessons only) ──
+router.get('/books/:id/lessons/:lessonId', auth, wrap(async (req, res) => {
+  const r = await svc.getReadableLesson(req.user.userId, req.params.id, req.params.lessonId);
+  if (r.error === 'not_found') return res.status(404).json({ error: 'Lesson not found' });
+  if (r.error === 'locked') return res.status(403).json({ error: 'Get this book to read this lesson', code: 'BOOK_NOT_OWNED' });
+  res.json(r);
+}));
+
+// ── Reader: the file behind a PDF / EPUB / text lesson (same access rule as the lesson; Range requests work) ──
+router.get('/books/:id/lessons/:lessonId/file', auth, wrap(async (req, res) => {
+  const f = await svc.getLessonFile(req.user.userId, req.params.id, req.params.lessonId);
+  if (f.error === 'locked') return res.status(403).json({ error: 'Get this book to read this lesson', code: 'BOOK_NOT_OWNED' });
+  if (f.error) return res.status(404).json({ error: 'File not found' });
+  res.setHeader('Content-Type', f.type);
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('Cache-Control', 'private, max-age=3600');
+  res.setHeader('Content-Disposition', 'inline');
+  res.sendFile(f.path, { dotfiles: 'deny' }, (err) => {
+    if (err && !res.headersSent) res.status(err.statusCode === 404 || err.code === 'ENOENT' ? 404 : 500).json({ error: 'File not available' });
+  });
 }));
 
 // ── Progress (auth, must own) ──────────────────────────────────────
@@ -146,9 +168,9 @@ router.get('/books/:id/progress', auth, wrap(async (req, res) => {
 }));
 
 router.post('/books/:id/progress', auth, wrap(async (req, res) => {
-  const { lesson_id, progress_pct } = req.body || {};
+  const { lesson_id, progress_pct, position } = req.body || {};
   if (!lesson_id) return res.status(400).json({ error: 'lesson_id required' });
-  res.json(await svc.recordProgress(req.user.userId, req.params.id, lesson_id, Number(progress_pct) || 0));
+  res.json(await svc.recordProgress(req.user.userId, req.params.id, lesson_id, Number(progress_pct) || 0, position));
 }));
 
 router.get('/in-progress', auth, wrap(async (req, res) => {
@@ -401,6 +423,9 @@ router.get('/settings/public', wrap(async (req, res) => {
   res.json(s || {});
 }));
 
-router.get('/my-purchases', auth, wrap(async (req, res) => { res.json(await svc.listPurchasedForUser(req.user.userId)); }));
+router.get('/my-purchases', auth, wrap(async (req, res) => { res.json(await svc.listPurchasedForUser(req.user.userId, req.query.hidden === '1')); }));
+// remove a book from the library shelf (keeps ownership and reading progress) / bring it back
+router.post('/my-purchases/:bookId/hide', auth, wrap(async (req, res) => { res.json(await svc.setPurchaseHidden(req.user.userId, req.params.bookId, true)); }));
+router.post('/my-purchases/:bookId/unhide', auth, wrap(async (req, res) => { res.json(await svc.setPurchaseHidden(req.user.userId, req.params.bookId, false)); }));
 
 module.exports = router;
