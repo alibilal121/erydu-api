@@ -10,6 +10,8 @@ One lesson = **look of lesson A** + **features of lesson B** + **text of the pri
 | Strength | Rich editorial look: hero + figure, chapter nav, numbered sections with cards/comparisons/sequences, video cards, summary cards, terms, source note, footer | Learning features: objectives, animated CSS "video" with subtitles/script/chips, callouts (definition/trap/tip), then a full practice set (fill blanks, categorize, sort, drag words, flashcards, 6 quizzes, 4 true/false, 3 matching, type answer, balloon pop, speed quiz, writing) |
 | Weakness | No practice at all; paraphrased text, outside source, "enrichment" section | Plainer look (single column 44rem, short hero), CSS 68 KB near the 100 KB limit; paraphrased text, "إضافة توضيحية" tags, agent-written objectives |
 
+Files in the repo (exported read-only from the live database, 2026-10-07): `docs/agents/specs/examples/biology-g12-ch1-12-style-model-lesson.json` (A) and `docs/agents/specs/examples/biology-g12-ch1-10-features-model-lesson.json` (B). Open them to copy the layout HTML/CSS and the interactive block props.
+
 Verdict: they are complementary, neither is enough alone. A lesson has A's screen and B's practice. Details of each are in `school-lesson-model-bio-g12-ch1-12.md` (A) and below (B).
 
 ## 1. Order of every lesson (top to bottom)
