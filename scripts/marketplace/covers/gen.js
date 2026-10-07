@@ -6,6 +6,8 @@ const books = [
   { key: 'meditations', en: 'Meditations', sub: 'Marcus Aurelius', ar: 'التأملات', c1: '#0f766e', c2: '#042f2e', art: 'Φ', tag: 'Philosophy', tagAr: 'الفلسفة' },
   { key: 'relativity', en: 'Relativity', sub: 'Albert Einstein', ar: 'النسبية', c1: '#7c3aed', c2: '#172554', art: 'E=mc²', tag: 'Physics', tagAr: 'الفيزياء' },
   { key: 'elementsofstyle', en: 'The Elements of Style', sub: 'William Strunk Jr.', ar: 'عناصر الأسلوب', c1: '#ca8a04', c2: '#422006', art: 'Aa', tag: 'English Language', tagAr: 'اللغة الإنكليزية' },
+  { key: 'ods', en: 'Open Data Structures', sub: 'Pat Morin', ar: 'هياكل البيانات المفتوحة', c1: '#0891b2', c2: '#082f49', art: 'O(n)', tag: 'Computer Science', tagAr: 'علوم الحاسوب' },
+  { key: 'algorithms', en: 'Algorithms', sub: 'Jeff Erickson', ar: 'الخوارزميات', c1: '#4f46e5', c2: '#1e1b4b', art: 'f(n)', tag: 'Computer Science', tagAr: 'علوم الحاسوب' },
 ];
 const html = (b) => `<!doctype html><meta charset=utf-8><style>
 *{box-sizing:border-box;margin:0}body{width:600px;height:800px;font-family:Inter,'DejaVu Sans',sans-serif;color:#fff;overflow:hidden;
