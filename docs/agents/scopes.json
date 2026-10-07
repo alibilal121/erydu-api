@@ -323,7 +323,8 @@
     "routes/school/itemAdminRoutes.js",
     "services/school/assessmentService.js",
     "services/school/itemService.js",
-    "services/school/templateService.js"
+    "services/school/templateService.js",
+    "docs/agents/books/exams/**"
    ]
   },
   "school-curriculum-architect": {
@@ -332,7 +333,8 @@
     "routes/school/curriculumPublicRoutes.js",
     "routes/school/schoolAdminRoutes.js",
     "services/school/curriculumService.js",
-    "services/school/schoolService.js"
+    "services/school/schoolService.js",
+    "docs/agents/reports/stage-lead-*/**"
    ]
   },
   "school-skill-graph": {
@@ -443,7 +445,9 @@
    "allow": []
   },
   "lang-level-mapper": {
-   "allow": []
+   "allow": [
+    "docs/agents/languages/exams/**"
+   ]
   },
   "lang-vocab-curator": {
    "allow": []
@@ -461,7 +465,9 @@
    "allow": []
   },
   "lang-culture-stories": {
-   "allow": []
+   "allow": [
+    "docs/agents/languages/stories/**"
+   ]
   },
   "lang-translation-i18n": {
    "allow": []
@@ -631,6 +637,27 @@
   "library-curator": {
    "allow": [
     "docs/agents/library/**"
+   ]
+  },
+  "lang-lead-es-fr-de": {
+   "allow": [
+    "docs/agents/languages/work/es/**",
+    "docs/agents/languages/work/fr/**",
+    "docs/agents/languages/work/de/**"
+   ]
+  },
+  "lang-lead-tr-ar-en": {
+   "allow": [
+    "docs/agents/languages/work/tr/**",
+    "docs/agents/languages/work/ar/**",
+    "docs/agents/languages/work/en/**"
+   ]
+  },
+  "lang-lead-zh-ja-ko": {
+   "allow": [
+    "docs/agents/languages/work/zh/**",
+    "docs/agents/languages/work/ja/**",
+    "docs/agents/languages/work/ko/**"
    ]
   }
  }

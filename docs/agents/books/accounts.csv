@@ -1,0 +1,149 @@
+wave,agent_id,github_login,email,status,note
+1,books-erydu,(already exists),(already exists),existing,Grade 12 Physics steward; keeps the book
+1,book-g12-arabic,book-g12-arabic,book-g12-arabic@erydu.com,create_now,Grade 12 book with no content yet; needs the owner PDF + rights statement
+1,book-g12-economics,book-g12-economics,book-g12-economics@erydu.com,create_now,Grade 12 book with no content yet; needs the owner PDF + rights statement
+1,book-g12-geography,book-g12-geography,book-g12-geography@erydu.com,create_now,Grade 12 book with no content yet; needs the owner PDF + rights statement
+1,book-g12-history,book-g12-history,book-g12-history@erydu.com,create_now,Grade 12 book with no content yet; needs the owner PDF + rights statement
+1,book-g12-islamic,book-g12-islamic,book-g12-islamic@erydu.com,create_now,Grade 12 book with no content yet; needs the owner PDF + rights statement
+1,book-g12-math,book-g12-math,book-g12-math@erydu.com,create_now,Grade 12 book with no content yet; needs the owner PDF + rights statement
+B,lang-lead-es-fr-de,lang-lead-es-fr-de,lang-lead-es-fr-de@erydu.com,create_now,"Language lead for Spanish, French, German; first task = coverage report"
+B,lang-lead-tr-ar-en,lang-lead-tr-ar-en,lang-lead-tr-ar-en@erydu.com,create_now,"Language lead for Turkish, Arabic, English; first task = coverage report"
+B,lang-lead-zh-ja-ko,lang-lead-zh-ja-ko,lang-lead-zh-ja-ko@erydu.com,create_now,"Language lead for Chinese, Japanese, Korean; first task = coverage report"
+1,book-g12-biology,book-g12-biology,book-g12-biology@erydu.com,optional,Has 85 lessons by school-lesson-author; reuse school-lesson-author until you want a dedicated steward
+1,book-g12-chemistry,book-g12-chemistry,book-g12-chemistry@erydu.com,optional,Has 75 lessons by school-lesson-author; same as above
+B/C,lang-culture-stories-2,lang-culture-stories-2,lang-culture-stories-2@erydu.com,optional,second story author (clone of lang-culture-stories)
+B/C,lang-culture-stories-3,lang-culture-stories-3,lang-culture-stories-3@erydu.com,optional,third story author (clone)
+B/C,lang-exam-designer,lang-exam-designer,lang-exam-designer@erydu.com,optional,only if lang-level-mapper is overloaded
+B/C,school-mock-exam-author,school-mock-exam-author,school-mock-exam-author@erydu.com,optional,only if school-assessment-designer is overloaded
+B/C,library-curator,library-curator,library-curator@erydu.com,optional,"not needed: library work needs scripts on the server, which Claude runs on request"
+later,lang-lead-zh,lang-lead-zh,lang-lead-zh@erydu.com,optional,single-language lead for Chinese; split from the group lead only if it is overloaded
+later,lang-lead-es,lang-lead-es,lang-lead-es@erydu.com,optional,single-language lead for Spanish; split from the group lead only if it is overloaded
+later,lang-lead-tr,lang-lead-tr,lang-lead-tr@erydu.com,optional,single-language lead for Turkish; split from the group lead only if it is overloaded
+later,lang-lead-en,lang-lead-en,lang-lead-en@erydu.com,optional,single-language lead for English; split from the group lead only if it is overloaded
+later,lang-lead-ar,lang-lead-ar,lang-lead-ar@erydu.com,optional,single-language lead for Arabic; split from the group lead only if it is overloaded
+later,lang-lead-fr,lang-lead-fr,lang-lead-fr@erydu.com,optional,single-language lead for French; split from the group lead only if it is overloaded
+later,lang-lead-de,lang-lead-de,lang-lead-de@erydu.com,optional,single-language lead for German; split from the group lead only if it is overloaded
+later,lang-lead-ja,lang-lead-ja,lang-lead-ja@erydu.com,optional,single-language lead for Japanese; split from the group lead only if it is overloaded
+later,lang-lead-ko,lang-lead-ko,lang-lead-ko@erydu.com,optional,single-language lead for Korean; split from the group lead only if it is overloaded
+later,stage-lead-kg,stage-lead-kg,stage-lead-kg@erydu.com,optional,reuse school-curriculum-architect first
+later,stage-lead-primary,stage-lead-primary,stage-lead-primary@erydu.com,optional,reuse school-curriculum-architect first
+later,stage-lead-middle,stage-lead-middle,stage-lead-middle@erydu.com,optional,reuse school-curriculum-architect first
+later,stage-lead-secondary,stage-lead-secondary,stage-lead-secondary@erydu.com,optional,reuse school-curriculum-architect first
+later,stage-lead-vocational,stage-lead-vocational,stage-lead-vocational@erydu.com,optional,reuse school-curriculum-architect first
+7,book-g1-arabic,book-g1-arabic,book-g1-arabic@erydu.com,later,primary · Arabic Language · create when wave 7 starts
+7,book-g1-english,book-g1-english,book-g1-english@erydu.com,later,primary · English Language · create when wave 7 starts
+7,book-g1-islamic,book-g1-islamic,book-g1-islamic@erydu.com,later,primary · Islamic Education · create when wave 7 starts
+7,book-g1-math,book-g1-math,book-g1-math@erydu.com,later,primary · Mathematics · create when wave 7 starts
+7,book-g1-science,book-g1-science,book-g1-science@erydu.com,later,primary · Science · create when wave 7 starts
+7,book-g2-arabic,book-g2-arabic,book-g2-arabic@erydu.com,later,primary · Arabic Language · create when wave 7 starts
+7,book-g2-english,book-g2-english,book-g2-english@erydu.com,later,primary · English Language · create when wave 7 starts
+7,book-g2-islamic,book-g2-islamic,book-g2-islamic@erydu.com,later,primary · Islamic Education · create when wave 7 starts
+7,book-g2-math,book-g2-math,book-g2-math@erydu.com,later,primary · Mathematics · create when wave 7 starts
+7,book-g2-science,book-g2-science,book-g2-science@erydu.com,later,primary · Science · create when wave 7 starts
+7,book-g3-arabic,book-g3-arabic,book-g3-arabic@erydu.com,later,primary · Arabic Language · create when wave 7 starts
+7,book-g3-english,book-g3-english,book-g3-english@erydu.com,later,primary · English Language · create when wave 7 starts
+7,book-g3-islamic,book-g3-islamic,book-g3-islamic@erydu.com,later,primary · Islamic Education · create when wave 7 starts
+7,book-g3-math,book-g3-math,book-g3-math@erydu.com,later,primary · Mathematics · create when wave 7 starts
+7,book-g3-science,book-g3-science,book-g3-science@erydu.com,later,primary · Science · create when wave 7 starts
+8,book-kg1-kg-art,book-kg1-kg-art,book-kg1-kg-art@erydu.com,later,kg · Art & Identity · create when wave 8 starts
+8,book-kg1-kg-explore,book-kg1-kg-explore,book-kg1-kg-explore@erydu.com,later,kg · Exploration & Knowledge · create when wave 8 starts
+8,book-kg1-kg-language,book-kg1-kg-language,book-kg1-kg-language@erydu.com,later,kg · Language & Communication · create when wave 8 starts
+8,book-kg1-kg-math,book-kg1-kg-math,book-kg1-kg-math@erydu.com,later,kg · Early Math Concepts · create when wave 8 starts
+8,book-kg1-kg-motor,book-kg1-kg-motor,book-kg1-kg-motor@erydu.com,later,kg · Physical & Motor Development · create when wave 8 starts
+8,book-kg1-kg-social,book-kg1-kg-social,book-kg1-kg-social@erydu.com,later,kg · Social-Emotional Development · create when wave 8 starts
+8,book-kg2-kg-art,book-kg2-kg-art,book-kg2-kg-art@erydu.com,later,kg · Art & Identity · create when wave 8 starts
+8,book-kg2-kg-explore,book-kg2-kg-explore,book-kg2-kg-explore@erydu.com,later,kg · Exploration & Knowledge · create when wave 8 starts
+8,book-kg2-kg-language,book-kg2-kg-language,book-kg2-kg-language@erydu.com,later,kg · Language & Communication · create when wave 8 starts
+8,book-kg2-kg-math,book-kg2-kg-math,book-kg2-kg-math@erydu.com,later,kg · Early Math Concepts · create when wave 8 starts
+8,book-kg2-kg-motor,book-kg2-kg-motor,book-kg2-kg-motor@erydu.com,later,kg · Physical & Motor Development · create when wave 8 starts
+8,book-kg2-kg-social,book-kg2-kg-social,book-kg2-kg-social@erydu.com,later,kg · Social-Emotional Development · create when wave 8 starts
+9,book-voc1-arabic,book-voc1-arabic,book-voc1-arabic@erydu.com,later,vocational · Arabic Language · create when wave 9 starts
+9,book-voc1-cs,book-voc1-cs,book-voc1-cs@erydu.com,later,vocational · Computer Science · create when wave 9 starts
+9,book-voc1-english,book-voc1-english,book-voc1-english@erydu.com,later,vocational · English Language · create when wave 9 starts
+9,book-voc1-islamic,book-voc1-islamic,book-voc1-islamic@erydu.com,later,vocational · Islamic Education · create when wave 9 starts
+9,book-voc1-math,book-voc1-math,book-voc1-math@erydu.com,later,vocational · Mathematics · create when wave 9 starts
+9,book-voc1-moral,book-voc1-moral,book-voc1-moral@erydu.com,later,vocational · Moral Education · create when wave 9 starts
+9,book-voc2-arabic,book-voc2-arabic,book-voc2-arabic@erydu.com,later,vocational · Arabic Language · create when wave 9 starts
+9,book-voc2-cs,book-voc2-cs,book-voc2-cs@erydu.com,later,vocational · Computer Science · create when wave 9 starts
+9,book-voc2-english,book-voc2-english,book-voc2-english@erydu.com,later,vocational · English Language · create when wave 9 starts
+9,book-voc2-islamic,book-voc2-islamic,book-voc2-islamic@erydu.com,later,vocational · Islamic Education · create when wave 9 starts
+9,book-voc2-math,book-voc2-math,book-voc2-math@erydu.com,later,vocational · Mathematics · create when wave 9 starts
+9,book-voc2-moral,book-voc2-moral,book-voc2-moral@erydu.com,later,vocational · Moral Education · create when wave 9 starts
+9,book-voc3-arabic,book-voc3-arabic,book-voc3-arabic@erydu.com,later,vocational · Arabic Language · create when wave 9 starts
+9,book-voc3-cs,book-voc3-cs,book-voc3-cs@erydu.com,later,vocational · Computer Science · create when wave 9 starts
+9,book-voc3-english,book-voc3-english,book-voc3-english@erydu.com,later,vocational · English Language · create when wave 9 starts
+9,book-voc3-islamic,book-voc3-islamic,book-voc3-islamic@erydu.com,later,vocational · Islamic Education · create when wave 9 starts
+9,book-voc3-math,book-voc3-math,book-voc3-math@erydu.com,later,vocational · Mathematics · create when wave 9 starts
+9,book-voc3-moral,book-voc3-moral,book-voc3-moral@erydu.com,later,vocational · Moral Education · create when wave 9 starts
+6,book-g4-arabic,book-g4-arabic,book-g4-arabic@erydu.com,later,primary · Arabic Language · create when wave 6 starts
+6,book-g4-arabic-grammar,book-g4-arabic-grammar,book-g4-arabic-grammar@erydu.com,later,primary · Arabic Grammar · create when wave 6 starts
+6,book-g4-english,book-g4-english,book-g4-english@erydu.com,later,primary · English Language · create when wave 6 starts
+6,book-g4-islamic,book-g4-islamic,book-g4-islamic@erydu.com,later,primary · Islamic Education · create when wave 6 starts
+6,book-g4-math,book-g4-math,book-g4-math@erydu.com,later,primary · Mathematics · create when wave 6 starts
+6,book-g4-science,book-g4-science,book-g4-science@erydu.com,later,primary · Science · create when wave 6 starts
+6,book-g4-social,book-g4-social,book-g4-social@erydu.com,later,primary · Social Studies · create when wave 6 starts
+6,book-g5-arabic,book-g5-arabic,book-g5-arabic@erydu.com,later,primary · Arabic Language · create when wave 6 starts
+6,book-g5-arabic-grammar,book-g5-arabic-grammar,book-g5-arabic-grammar@erydu.com,later,primary · Arabic Grammar · create when wave 6 starts
+6,book-g5-english,book-g5-english,book-g5-english@erydu.com,later,primary · English Language · create when wave 6 starts
+6,book-g5-islamic,book-g5-islamic,book-g5-islamic@erydu.com,later,primary · Islamic Education · create when wave 6 starts
+6,book-g5-math,book-g5-math,book-g5-math@erydu.com,later,primary · Mathematics · create when wave 6 starts
+6,book-g5-science,book-g5-science,book-g5-science@erydu.com,later,primary · Science · create when wave 6 starts
+6,book-g5-social,book-g5-social,book-g5-social@erydu.com,later,primary · Social Studies · create when wave 6 starts
+3,book-g6-arabic,book-g6-arabic,book-g6-arabic@erydu.com,later,primary · Arabic Language · create when wave 3 starts
+3,book-g6-arabic-grammar,book-g6-arabic-grammar,book-g6-arabic-grammar@erydu.com,later,primary · Arabic Grammar · create when wave 3 starts
+3,book-g6-english,book-g6-english,book-g6-english@erydu.com,later,primary · English Language · create when wave 3 starts
+3,book-g6-islamic,book-g6-islamic,book-g6-islamic@erydu.com,later,primary · Islamic Education · create when wave 3 starts
+3,book-g6-math,book-g6-math,book-g6-math@erydu.com,later,primary · Mathematics · create when wave 3 starts
+3,book-g6-science,book-g6-science,book-g6-science@erydu.com,later,primary · Science · create when wave 3 starts
+3,book-g6-social,book-g6-social,book-g6-social@erydu.com,later,primary · Social Studies · create when wave 3 starts
+5,book-g7-arabic,book-g7-arabic,book-g7-arabic@erydu.com,later,middle · Arabic Language · create when wave 5 starts
+5,book-g7-biology,book-g7-biology,book-g7-biology@erydu.com,later,middle · Biology · create when wave 5 starts
+5,book-g7-chemistry,book-g7-chemistry,book-g7-chemistry@erydu.com,later,middle · Chemistry · create when wave 5 starts
+5,book-g7-cs,book-g7-cs,book-g7-cs@erydu.com,later,middle · Computer Science · create when wave 5 starts
+5,book-g7-english,book-g7-english,book-g7-english@erydu.com,later,middle · English Language · create when wave 5 starts
+5,book-g7-islamic,book-g7-islamic,book-g7-islamic@erydu.com,later,middle · Islamic Education · create when wave 5 starts
+5,book-g7-math,book-g7-math,book-g7-math@erydu.com,later,middle · Mathematics · create when wave 5 starts
+5,book-g7-moral,book-g7-moral,book-g7-moral@erydu.com,later,middle · Moral Education · create when wave 5 starts
+5,book-g7-physics,book-g7-physics,book-g7-physics@erydu.com,later,middle · Physics · create when wave 5 starts
+5,book-g7-social,book-g7-social,book-g7-social@erydu.com,later,middle · Social Studies · create when wave 5 starts
+5,book-g8-arabic,book-g8-arabic,book-g8-arabic@erydu.com,later,middle · Arabic Language · create when wave 5 starts
+5,book-g8-biology,book-g8-biology,book-g8-biology@erydu.com,later,middle · Biology · create when wave 5 starts
+5,book-g8-chemistry,book-g8-chemistry,book-g8-chemistry@erydu.com,later,middle · Chemistry · create when wave 5 starts
+5,book-g8-cs,book-g8-cs,book-g8-cs@erydu.com,later,middle · Computer Science · create when wave 5 starts
+5,book-g8-english,book-g8-english,book-g8-english@erydu.com,later,middle · English Language · create when wave 5 starts
+5,book-g8-islamic,book-g8-islamic,book-g8-islamic@erydu.com,later,middle · Islamic Education · create when wave 5 starts
+5,book-g8-math,book-g8-math,book-g8-math@erydu.com,later,middle · Mathematics · create when wave 5 starts
+5,book-g8-moral,book-g8-moral,book-g8-moral@erydu.com,later,middle · Moral Education · create when wave 5 starts
+5,book-g8-physics,book-g8-physics,book-g8-physics@erydu.com,later,middle · Physics · create when wave 5 starts
+5,book-g8-social,book-g8-social,book-g8-social@erydu.com,later,middle · Social Studies · create when wave 5 starts
+2,book-g9-arabic,book-g9-arabic,book-g9-arabic@erydu.com,later,middle · Arabic Language · create when wave 2 starts
+2,book-g9-biology,book-g9-biology,book-g9-biology@erydu.com,later,middle · Biology · create when wave 2 starts
+2,book-g9-chemistry,book-g9-chemistry,book-g9-chemistry@erydu.com,later,middle · Chemistry · create when wave 2 starts
+2,book-g9-cs,book-g9-cs,book-g9-cs@erydu.com,later,middle · Computer Science · create when wave 2 starts
+2,book-g9-english,book-g9-english,book-g9-english@erydu.com,later,middle · English Language · create when wave 2 starts
+2,book-g9-islamic,book-g9-islamic,book-g9-islamic@erydu.com,later,middle · Islamic Education · create when wave 2 starts
+2,book-g9-math,book-g9-math,book-g9-math@erydu.com,later,middle · Mathematics · create when wave 2 starts
+2,book-g9-moral,book-g9-moral,book-g9-moral@erydu.com,later,middle · Moral Education · create when wave 2 starts
+2,book-g9-physics,book-g9-physics,book-g9-physics@erydu.com,later,middle · Physics · create when wave 2 starts
+2,book-g9-social,book-g9-social,book-g9-social@erydu.com,later,middle · Social Studies · create when wave 2 starts
+4,book-g10-arabic,book-g10-arabic,book-g10-arabic@erydu.com,later,secondary · Arabic Language · create when wave 4 starts
+4,book-g10-biology,book-g10-biology,book-g10-biology@erydu.com,later,secondary · Biology · create when wave 4 starts
+4,book-g10-chemistry,book-g10-chemistry,book-g10-chemistry@erydu.com,later,secondary · Chemistry · create when wave 4 starts
+4,book-g10-english,book-g10-english,book-g10-english@erydu.com,later,secondary · English Language · create when wave 4 starts
+4,book-g10-geography,book-g10-geography,book-g10-geography@erydu.com,later,secondary · Geography · create when wave 4 starts
+4,book-g10-history,book-g10-history,book-g10-history@erydu.com,later,secondary · History · create when wave 4 starts
+4,book-g10-islamic,book-g10-islamic,book-g10-islamic@erydu.com,later,secondary · Islamic Education · create when wave 4 starts
+4,book-g10-math,book-g10-math,book-g10-math@erydu.com,later,secondary · Mathematics · create when wave 4 starts
+4,book-g10-physics,book-g10-physics,book-g10-physics@erydu.com,later,secondary · Physics · create when wave 4 starts
+4,book-g11-arabic,book-g11-arabic,book-g11-arabic@erydu.com,later,secondary · Arabic Language · create when wave 4 starts
+4,book-g11-biology,book-g11-biology,book-g11-biology@erydu.com,later,secondary · Biology · create when wave 4 starts
+4,book-g11-chemistry,book-g11-chemistry,book-g11-chemistry@erydu.com,later,secondary · Chemistry · create when wave 4 starts
+4,book-g11-economics,book-g11-economics,book-g11-economics@erydu.com,later,secondary · Economics · create when wave 4 starts
+4,book-g11-english,book-g11-english,book-g11-english@erydu.com,later,secondary · English Language · create when wave 4 starts
+4,book-g11-geography,book-g11-geography,book-g11-geography@erydu.com,later,secondary · Geography · create when wave 4 starts
+4,book-g11-history,book-g11-history,book-g11-history@erydu.com,later,secondary · History · create when wave 4 starts
+4,book-g11-islamic,book-g11-islamic,book-g11-islamic@erydu.com,later,secondary · Islamic Education · create when wave 4 starts
+4,book-g11-math,book-g11-math,book-g11-math@erydu.com,later,secondary · Mathematics · create when wave 4 starts
+4,book-g11-philosophy,book-g11-philosophy,book-g11-philosophy@erydu.com,later,secondary · Philosophy · create when wave 4 starts
+4,book-g11-physics,book-g11-physics,book-g11-physics@erydu.com,later,secondary · Physics · create when wave 4 starts
+4,book-g11-sociology,book-g11-sociology,book-g11-sociology@erydu.com,later,secondary · Sociology · create when wave 4 starts
