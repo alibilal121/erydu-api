@@ -12,7 +12,7 @@ if (!specFile || !outFile) { console.error('usage: build-lesson.js spec.json out
 const spec = JSON.parse(fs.readFileSync(specFile, 'utf8'));
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fail = (m) => { console.error('SPEC ERROR: ' + m); process.exit(1); };
-for (const k of ['title', 'chapter_label', 'pages', 'minutes', 'sections', 'practice', 'next_title']) if (!spec[k]) fail('missing ' + k);
+for (const k of ['title', 'chapter_label', 'pages', 'minutes', 'sections', 'practice']) if (!spec[k]) fail('missing ' + k);
 if (!Array.isArray(spec.sections) || !spec.sections.length) fail('sections is empty');
 
 const blocks = [];
@@ -30,8 +30,14 @@ spec.sections.forEach((s, si) => {
   html += `  <section class="ph-sec"><div class="ph-sec-head"><span class="ph-num">${String(si + 1).padStart(2, '0')}</span><h2 class="ph-h2">${esc(s.title)}</h2></div></section>\n  `;
   s.blocks.forEach((b, bi) => {
     const id = `s${si + 1}_${bi + 1}`;
+    if (b.kind === 'figure') { // a book figure: caption + its printed labels, no picture (redraw is a separate step)
+      if (!b.caption) fail(`${id} figure needs caption`);
+      html += `<figure class="ph-fig"${b.alt ? ` aria-label="${esc(b.alt)}"` : ''}>${b.labels && b.labels.length ? `<ol class="ph-fig-labels">${b.labels.map((l) => `<li>${esc(l)}</li>`).join('')}</ol>` : ''}<figcaption>${esc(b.caption)}</figcaption></figure>`;
+      return;
+    }
     if (!b.text) fail(`${id} has no text`);
-    if (!b.kind || b.kind === 'paragraph') blocks.push({ id, type: 'paragraph', content: [{ text: b.text }] });
+    if (b.kind === 'heading') blocks.push({ id, type: 'heading', props: { level: b.level || 3 }, content: [{ type: 'text', text: b.text }] });
+    else if (!b.kind || b.kind === 'paragraph') blocks.push({ id, type: 'paragraph', content: [{ text: b.text }] });
     else if (KIND[b.kind]) blocks.push({ id, type: 'custom.callout', props: { kind: KIND[b.kind], text: b.text } });
     else fail(`${id}: unknown kind ${b.kind}`);
     html += slot(id);
@@ -48,7 +54,7 @@ spec.practice.forEach((p) => {
   blocks.push({ id, type: 'custom.' + t, props: p.props });
   html += slot(id);
 });
-html += `\n  <footer class="ph-closing"><b>${esc(spec.closing_title || 'أحسنت! أنهيت درس ' + spec.title)}</b><span>الدرس التالي: ${esc(spec.next_title)}</span></footer>\n</div>`;
+html += `\n  <footer class="ph-closing"><b>${esc(spec.closing_title || 'أحسنت! أنهيت درس ' + spec.title)}</b>${spec.next_title ? `<span>الدرس التالي: ${esc(spec.next_title)}</span>` : ''}</footer>\n</div>`;
 
 // --- CSS: keep only the rules of the model whose classes appear in this lesson ---
 const model = JSON.parse(fs.readFileSync(MODEL, 'utf8'));
@@ -80,7 +86,8 @@ function filterBlock(rule) {
 let kept = splitRules(model.layout.css).map(filterBlock).filter(Boolean);
 const body = kept.filter((r) => !r.startsWith('@keyframes')).join('\n');
 kept = kept.filter((r) => !r.startsWith('@keyframes') || body.includes(r.slice(11, r.indexOf('{')).trim()));
-const css = kept.join('\n');
+const FIG_CSS = '.lesson-custom-scope .ph-fig{margin:1rem 0;padding:1rem;border:1px solid var(--line);border-radius:1.2rem;background:var(--card)}.lesson-custom-scope .ph-fig-labels{margin:0 0 .6rem;padding:0 1.2rem 0 0;display:grid;gap:.15rem;font-size:.95rem;color:var(--muted)}.lesson-custom-scope .ph-fig figcaption{font-weight:700;color:var(--teald)}';
+const css = kept.join('\n') + (html.includes('ph-fig') ? '\n' + FIG_CSS : '');
 
 const lesson = { version: 1, blocks, layout: { html, css } };
 fs.writeFileSync(outFile, JSON.stringify(lesson));
