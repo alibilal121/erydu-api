@@ -8,14 +8,19 @@ function parseJson(v) { try { return v ? JSON.parse(v) : null; } catch { return 
 const crypto = require('crypto');
 const rid = (p) => p + crypto.randomBytes(12).toString('hex');
 
+const STAGES = ['kg', 'primary', 'middle', 'secondary', 'adult'];
+
 const MarketplaceService = {
   async listPublished(opts = {}) {
-    const { gradeId, subjectId, search, sort = 'recent', minPrice, maxPrice, freeOnly, page = 1, limit = 20 } = opts;
+    const { gradeId, subjectId, language, stage, search, sort = 'recent', minPrice, maxPrice, freeOnly, page = 1, limit = 20 } = opts;
     const where = ["b.status = 'published'"]; const params = [];
     // 'general' = books for every age (no school grade), e.g. free open-licence books
     if (gradeId === 'general') where.push('b.grade_id IS NULL');
     else if (gradeId) { where.push('b.grade_id = ?'); params.push(gradeId); }
     if (subjectId) { where.push('b.subject_id = ?'); params.push(subjectId); }
+    // language: 'ar', 'en', 'fr'...; stage: kg | primary | middle | secondary | adult
+    if (language && /^[a-z]{2,3}$/.test(language)) { where.push('b.language = ?'); params.push(language); }
+    if (stage && STAGES.includes(stage)) { where.push('b.stage = ?'); params.push(stage); }
     if (search) { where.push('(b.title_ar LIKE ? OR b.title_en LIKE ? OR b.title_ku LIKE ? OR b.description_ar LIKE ? OR b.description_en LIKE ?)'); const q='%'+search+'%'; params.push(q,q,q,q,q); }
     if (freeOnly) where.push('b.is_free = 1');
     else if (minPrice != null || maxPrice != null) {
@@ -32,7 +37,7 @@ const MarketplaceService = {
 
     const off = (page - 1) * limit;
     const [rows] = await db.query(
-      'SELECT b.id, b.title_ar, b.title_en, b.title_ku, b.description_ar, b.description_en, b.cover_url, b.price, b.currency, b.is_free, b.grade_id, b.subject_id, b.is_featured, b.rating_avg, b.rating_count, b.wishlist_count, b.approved_at, b.created_at, ' +
+      'SELECT b.id, b.title_ar, b.title_en, b.title_ku, b.description_ar, b.description_en, b.cover_url, b.price, b.currency, b.is_free, b.grade_id, b.subject_id, b.language, b.stage, b.is_featured, b.rating_avg, b.rating_count, b.wishlist_count, b.approved_at, b.created_at, ' +
       'u.username AS creator_name, g.name_en AS grade_name, g.name_ar AS grade_name_ar, s.name_en AS subject_name, s.name_ar AS subject_name_ar, ' +
       '(SELECT COUNT(*) FROM marketplace_book_views WHERE book_id = b.id) AS view_count, b.total_lessons, b.total_units, b.purchase_count, ' +
       "(SELECT EXISTS(SELECT 1 FROM marketplace_book_lessons al WHERE al.book_id = b.id AND al.status = 'published' AND al.content_json_published LIKE '%\"type\":\"audio\"%')) AS has_audio " +
