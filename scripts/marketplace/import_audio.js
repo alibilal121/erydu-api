@@ -19,20 +19,35 @@ const UA = { 'User-Agent': 'ErydouLibraryImporter/1.0 (library@erydu.com)' };
 const norm = (t) => (t || '').toLowerCase().replace(/&amp;/g, '&').replace(/\(.*?\)/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const surname = (a) => norm((a || '').split(',')[0].split(' ').pop()).split(' ').pop();
 
+const mainTitle = (t) => (t || '').split(/[;:(]/)[0].trim();
+const stripArticle = (t) => t.replace(/^(the|a|an)\s+/i, '');
+
+async function search(q) {
+  const r = await fetch(`https://librivox.org/api/feed/audiobooks/?title=${encodeURIComponent('^' + q)}&extended=1&format=json&limit=25`, { headers: UA });
+  if (!r.ok) return []; // LibriVox answers 404 when nothing matches
+  const d = await r.json().catch(() => ({}));
+  return d.books || [];
+}
+
 async function find(title, authors) {
-  const q = `https://librivox.org/api/feed/audiobooks/?title=${encodeURIComponent('^' + title.replace(/[^\w\s]/g, ' ').trim())}&extended=1&format=json&limit=10`;
-  const r = await fetch(q, { headers: UA });
-  if (!r.ok) return null; // LibriVox answers 404 when nothing matches
-  const d = await r.json();
-  const want = norm(title);
+  // LibriVox matches titles from the start: try the main title, then without a leading "The"
+  const main = mainTitle(title).replace(/[^\w\s'’]/g, ' ').replace(/\s+/g, ' ').trim();
+  const tries = [...new Set([main, stripArticle(main)])].filter((x) => x.length > 2);
+  const want = norm(mainTitle(title));
   const sn = surname(authors);
-  for (const b of d.books || []) {
-    if (norm(b.title) !== want || b.language !== 'English') continue;
-    const bookAuthors = (b.authors || []).map((a) => norm(`${a.first_name} ${a.last_name}`));
-    if (!sn || !bookAuthors.some((a) => a.includes(sn))) continue;
-    const tracks = (b.sections || []).filter((s) => s.listen_url).map((s) => ({ title: (s.title || '').trim() || `Part ${s.section_number}`, url: s.listen_url.replace(/^http:/, 'https:'), seconds: Number(s.playtime) || 0 }));
-    if (!tracks.length) continue;
-    return { url: b.url_librivox, tracks, readers: [...new Set((b.sections || []).flatMap((s) => (s.readers || []).map((x) => x.display_name)))].slice(0, 6) };
+  for (const q of tries) {
+    const books = await search(q);
+    for (const b of books) {
+      if (b.language !== 'English') continue;
+      const got = norm(mainTitle(b.title));
+      if (got !== want && stripArticle(got) !== stripArticle(want)) continue;
+      const bookAuthors = (b.authors || []).map((a) => norm(`${a.first_name} ${a.last_name}`));
+      if (!sn || !bookAuthors.some((a) => a.includes(sn))) continue;
+      const tracks = (b.sections || []).filter((s) => s.listen_url).map((s) => ({ title: (s.title || '').trim() || `Part ${s.section_number}`, url: s.listen_url.replace(/^http:/, 'https:'), seconds: Number(s.playtime) || 0 }));
+      if (!tracks.length) continue;
+      return { url: b.url_librivox, tracks, readers: [...new Set((b.sections || []).flatMap((s) => (s.readers || []).map((x) => x.display_name)))].slice(0, 6) };
+    }
+    await new Promise((r) => setTimeout(r, 700));
   }
   return null;
 }
