@@ -562,6 +562,7 @@ const MarketplaceService = {
        FROM marketplace_book_progress WHERE user_id = ? AND book_id = ?`,
       [userId, bookId]
     );
+    const [perLesson] = await db.query('SELECT lesson_id, progress_pct FROM marketplace_book_progress WHERE user_id = ? AND book_id = ?', [userId, bookId]);
     const [[totals]] = await db.query('SELECT total_lessons FROM marketplace_books WHERE id = ?', [bookId]);
     const totalLessons = totals ? totals.total_lessons : 0;
     const overallPct = totalLessons > 0 ? Math.round((stats.lessons_completed / totalLessons) * 100) : 0;
@@ -569,6 +570,7 @@ const MarketplaceService = {
     return {
       last_lesson_id: last ? last.lesson_id : null,
       last_position: last ? parseJson(last.position) : null,
+      per_lesson: perLesson,
       last_lesson_title: last ? (last.title_ar || last.title_en) : null,
       last_pct: last ? last.progress_pct : 0,
       last_read_at: last ? last.last_read_at : null,
