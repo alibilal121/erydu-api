@@ -11,8 +11,8 @@ export default function PreviewModal({ bookId, bookTitle, onClose, onBuy, initia
   const [lessonId, setLessonId] = useState(initialLesson);
   useEffect(() => {
     setLoading(true);
-    getPreview(bookId, lessonId).then(setPreview).catch(() => setPreview(null)).finally(() => setLoading(false));
-  }, [bookId, lessonId]);
+    getPreview(bookId).then(setPreview).catch(() => setPreview(null)).finally(() => setLoading(false));
+  }, [bookId]);
 
   useEffect(() => {
     const onKey = (e) => { if (e.key === 'Escape') onClose(); };
@@ -55,16 +55,6 @@ export default function PreviewModal({ bookId, bookTitle, onClose, onBuy, initia
               {preview.unit && (
                 <div className="text-xs text-zinc-500 mb-1">
                   {lx(preview.unit, 'title')}
-                </div>
-              )}
-              {preview.lessons && preview.lessons.length > 1 && (
-                <div className="flex flex-wrap gap-2 mb-4" role="tablist">
-                  {preview.lessons.map(l => (
-                    <button key={l.id} role="tab" aria-selected={preview.lesson.id === l.id} onClick={() => setLessonId(l.id)}
-                      className={`px-3 py-1.5 rounded-full text-xs font-medium border transition ${preview.lesson.id === l.id ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-white text-zinc-600 border-zinc-200 hover:border-emerald-300'}`}>
-                      {lx(l, 'title')}
-                    </button>
-                  ))}
                 </div>
               )}
               <h2 className="text-xl font-bold tracking-tight mb-5">
