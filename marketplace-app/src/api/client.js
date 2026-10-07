@@ -64,7 +64,27 @@ export const getPreview     = (bookId, lessonId) => api.get(`/marketplace/books/
 
 // ── Progress ──
 export const getProgress    = (bookId) => api.get(`/marketplace/books/${bookId}/progress`).then(r => r.data);
-export const saveProgress   = (bookId, lessonId, pct) => api.post(`/marketplace/books/${bookId}/progress`, { lesson_id: lessonId, progress_pct: pct }).then(r => r.data);
+export const saveProgress   = (bookId, lessonId, pct, position) => api.post(`/marketplace/books/${bookId}/progress`, { lesson_id: lessonId, progress_pct: pct, position }).then(r => r.data);
+
+// Same save, but it survives the tab closing: fetch with keepalive (axios requests are cancelled on unload).
+export function saveProgressOnExit(bookId, lessonId, pct, position) {
+  try {
+    const token = localStorage.getItem('market_token');
+    if (!token) return;
+    fetch(`${api.defaults.baseURL}/marketplace/books/${bookId}/progress`, {
+      method: 'POST', keepalive: true,
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+      body: JSON.stringify({ lesson_id: lessonId, progress_pct: pct, position }),
+    }).catch(() => {});
+  } catch { /* nothing more to do while closing */ }
+}
+
+// The file behind a PDF / EPUB / text chapter (needs the sign-in token, so it is fetched, not linked).
+export const fetchLessonFile = (bookId, lessonId, onProgress) =>
+  api.get(`/marketplace/books/${bookId}/lessons/${lessonId}/file`, {
+    responseType: 'arraybuffer',
+    onDownloadProgress: (e) => onProgress && e.total && onProgress(Math.round((e.loaded / e.total) * 100)),
+  }).then(r => r.data);
 export const listInProgress = (limit = 5) => api.get('/marketplace/in-progress', { params: { limit } }).then(r => r.data);
 
 // ── Teacher application ──
