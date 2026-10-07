@@ -423,6 +423,9 @@ router.get('/settings/public', wrap(async (req, res) => {
   res.json(s || {});
 }));
 
-router.get('/my-purchases', auth, wrap(async (req, res) => { res.json(await svc.listPurchasedForUser(req.user.userId)); }));
+router.get('/my-purchases', auth, wrap(async (req, res) => { res.json(await svc.listPurchasedForUser(req.user.userId, req.query.hidden === '1')); }));
+// remove a book from the library shelf (keeps ownership and reading progress) / bring it back
+router.post('/my-purchases/:bookId/hide', auth, wrap(async (req, res) => { res.json(await svc.setPurchaseHidden(req.user.userId, req.params.bookId, true)); }));
+router.post('/my-purchases/:bookId/unhide', auth, wrap(async (req, res) => { res.json(await svc.setPurchaseHidden(req.user.userId, req.params.bookId, false)); }));
 
 module.exports = router;

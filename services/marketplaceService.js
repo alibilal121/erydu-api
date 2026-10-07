@@ -248,14 +248,22 @@ const MarketplaceService = {
     return id;
   },
 
-  async listPurchasedForUser(userId) {
+  // The learner's shelf. `hidden` lists the books they removed from it (they still own them and can bring them back).
+  async listPurchasedForUser(userId, hidden = false) {
     const [rows] = await db.query(
       "SELECT b.*, p.purchased_at, u.username AS creator_name, (SELECT EXISTS(SELECT 1 FROM marketplace_book_lessons al WHERE al.book_id = b.id AND al.status = 'published' AND al.content_json_published LIKE '%\"type\":\"audio\"%')) AS has_audio FROM marketplace_purchases p " +
       'JOIN marketplace_books b ON b.id = p.book_id JOIN users u ON u.id = b.creator_id ' +
-      'WHERE p.user_id = ? AND b.status = "published" ORDER BY p.purchased_at DESC', [userId]
+      'WHERE p.user_id = ? AND b.status = "published" AND p.hidden_at IS ' + (hidden ? 'NOT NULL' : 'NULL') + ' ORDER BY p.purchased_at DESC', [userId]
     );
     return rows;
   },
+
+  async setPurchaseHidden(userId, bookId, hidden) {
+    const [r] = await db.query('UPDATE marketplace_purchases SET hidden_at = ' + (hidden ? 'NOW()' : 'NULL') + ' WHERE user_id = ? AND book_id = ?', [userId, bookId]);
+    if (!r.affectedRows) throw new Error('You do not have this book');
+    return { ok: true, hidden: !!hidden };
+  },
+
 
   async onOrderPaid(order) {
     if (!order) return;
@@ -598,6 +606,7 @@ const MarketplaceService = {
        JOIN marketplace_books b ON b.id = p.book_id
        JOIN users u ON u.id = b.creator_id
        WHERE p.user_id = ? AND b.status = 'published'
+         AND NOT EXISTS (SELECT 1 FROM marketplace_purchases hp WHERE hp.user_id = p.user_id AND hp.book_id = b.id AND hp.hidden_at IS NOT NULL)
        GROUP BY b.id
        ORDER BY MAX(p.last_read_at) DESC
        LIMIT ?`,
