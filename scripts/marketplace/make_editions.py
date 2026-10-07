@@ -2,16 +2,28 @@
 """Build a PDF and an EPUB edition from a book JSON written by fetch_free_books.py.
 
 Usage: make_editions.py BOOK.json OUTDIR [pdf] [epub]
-The PDF is typeset with xelatex (chapters, table of contents, PDF outline); the EPUB is a plain EPUB 3 package.
+The PDF is typeset with Ghostscript (chapters as PDF bookmarks, wrapped text, code, page numbers); the EPUB is a plain EPUB 3 package.
 Both carry the licence and attribution page.
 """
 import html, json, os, re, subprocess, sys, tempfile, uuid, zipfile
 
-TEX_SPECIAL = {'\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '$': r'\$', '#': r'\#', '_': r'\_', '{': r'\{', '}': r'\}', '~': r'\textasciitilde{}', '^': r'\textasciicircum{}'}
+# PostScript (StandardEncoding) codes for typographic characters; anything else non-ASCII is dropped
+PS_CHARS = {'’': 0x27, '‘': 0x60, '“': 0xAA, '”': 0xBA, '–': 0xB1, '—': 0xD0, '…': 0xBC, '•': 0xB7, '«': 0xAB, '»': 0xBB}
 
 
-def tex(s):
-    return ''.join(TEX_SPECIAL.get(c, c) for c in s)
+def ps_str(text):
+    out = []
+    for ch in text:
+        o = ord(ch)
+        if ch in '\\()':
+            out.append('\\' + ch)
+        elif 32 <= o < 127:
+            out.append(ch)
+        elif ch in PS_CHARS:
+            out.append('\\%03o' % PS_CHARS[ch])
+        elif ch == '\t' or ch == ' ':
+            out.append('  ')
+    return '(' + ''.join(out) + ')'
 
 
 def text_of(b):
@@ -22,46 +34,83 @@ def lessons_of(book):
     return [l for l in book['lessons'] if l['title'] != 'License and attribution'], [l for l in book['lessons'] if l['title'] == 'License and attribution']
 
 
+PS_HEAD = r"""%!PS
+/LM 62 def /RM 533 def /TOP 770 def /BOT 62 def
+/pageno 1 def /y TOP def /lh 15 def
+/F { findfont exch scalefont setfont } def
+/Body { 11 /Times-Roman F } def
+/Code { 8.5 /Courier F } def
+/H1 { 20 /Helvetica-Bold F } def
+/H2 { 14 /Helvetica-Bold F } def
+/H3 { 11.5 /Helvetica-Bold F } def
+/Foot { gsave /Helvetica findfont 9 scalefont setfont 0.45 setgray 297 34 moveto pageno 8 string cvs show grestore } def
+/NewPage { Foot showpage /pageno pageno 1 add def /y TOP def } def
+/NL { /y y lh sub def y BOT lt { NewPage /y TOP def } if LM y moveto } def
+/Start { LM y moveto } def
+/Word { dup stringwidth pop currentpoint pop add RM gt { NL } if show ( ) show } def
+/Line { show NL } def
+"""
+
+
 def build_pdf(book, out):
+    """Typeset the book with Ghostscript: title page, chapters with PDF bookmarks, wrapped text, code, page numbers."""
     body, lic = lessons_of(book)
-    parts = [r'''\documentclass[11pt,a4paper]{book}
-\usepackage[margin=25mm]{geometry}
-\usepackage{fontspec}
-\usepackage{fancyvrb}
-\usepackage{enumitem}
-\usepackage[hidelinks,bookmarks=true]{hyperref}
-\setlength{\parindent}{0pt}\setlength{\parskip}{0.8em}
-\sloppy
-''']
-    parts.append(r'\title{%s}\author{%s}\date{}' % (tex(book['title_en']), tex(book['authors'])))
-    parts.append(r'\begin{document}\maketitle' + '\n' + r'\tableofcontents')
-    for l in body:
-        parts.append(r'\chapter{%s}' % tex(l['title']))
+    ps = [PS_HEAD]
+
+    def set_font(name, lh):
+        ps.append('%s /lh %s def' % (name, lh))
+
+    def words(text, lh=15):
+        set_font('Body', lh)
+        ps.append('Start')
+        for w in text.split():
+            ps.append('%s Word' % ps_str(w))
+        ps.append('NL NL')
+
+    # title page
+    ps.append('H1 /lh 26 def /y 600 def Start')
+    for line in re.findall(r'.{1,34}(?:\s+|$)', book['title_en']):
+        ps.append('%s Line' % ps_str(line.strip()))
+    ps.append('Body /lh 18 def NL %s Line %s Line %s Line' % (ps_str('by ' + book['authors']), ps_str('License: ' + book['license']), ps_str(book['source_url'])))
+    for l in body + lic:
+        ps.append('NewPage Start')
+        ps.append('[ /Title %s /OUT pdfmark' % ps_str(l['title']))
+        set_font('H1', 26)
+        for line in re.findall(r'.{1,40}(?:\s+|$)', l['title']):
+            ps.append('%s Line' % ps_str(line.strip()))
+        ps.append('NL')
         for i, b in enumerate(l['blocks']):
             t = b['type']
             if t == 'heading':
                 if i == 0 and text_of(b).strip() == l['title'].strip():
                     continue
                 lvl = int(b.get('props', {}).get('level', 2))
-                parts.append((r'\section*{%s}' if lvl <= 2 else r'\subsection*{%s}') % tex(text_of(b)))
+                ps.append('NL')
+                set_font('H2' if lvl <= 2 else 'H3', 18)
+                ps.append('Start')
+                for w in text_of(b).split():
+                    ps.append('%s Word' % ps_str(w))
+                ps.append('NL NL')
             elif t == 'paragraph':
-                parts.append(tex(text_of(b)) + '\n')
+                words(text_of(b))
             elif t == 'bulletList':
-                parts.append(r'\begin{itemize}[noitemsep]' + ''.join(r'\item ' + tex(x) + '\n' for x in b.get('items', [])) + r'\end{itemize}')
+                for item in b.get('items', []):
+                    words('• ' + item, 15)
             elif t == 'code':
-                code = text_of(b).replace('\\end{Verbatim}', '')
-                parts.append(r'\begin{Verbatim}[fontsize=\footnotesize,breaklines=true,frame=single]' + '\n' + code + '\n' + r'\end{Verbatim}')
-    parts.append(r'\chapter*{License and attribution}\addcontentsline{toc}{chapter}{License and attribution}')
-    parts.append(tex('Title: %s' % book['title_en']) + '\n\n' + tex('Authors: %s' % book['authors']) + '\n\n' + tex('Source: %s' % book['source_url']) + '\n\n' + tex('License: %s (%s)' % (book['license'], book['license_url'])) + '\n\n' + tex('Reformatted for Erydu.'))
-    parts.append(r'\end{document}')
+                set_font('Code', 11)
+                ps.append('Start')
+                for line in text_of(b).split('\n'):
+                    for k in range(0, max(1, len(line)), 88):
+                        ps.append('%s Line' % ps_str(line[k:k + 88]))
+                ps.append('NL')
+    ps.append('Foot showpage')
     with tempfile.TemporaryDirectory() as d:
-        src = os.path.join(d, 'book.tex')
-        open(src, 'w', encoding='utf-8').write('\n'.join(parts))
-        for _ in range(2):
-            r = subprocess.run(['xelatex', '-interaction=nonstopmode', '-halt-on-error', 'book.tex'], cwd=d, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, universal_newlines=True, timeout=600)  # Python 3.6 on the server
-            if r.returncode != 0:
-                print(r.stdout[-1500:]); raise SystemExit('xelatex failed')
-        os.replace(os.path.join(d, 'book.pdf'), out)
+        src = os.path.join(d, 'book.ps')
+        open(src, 'w', encoding='ascii').write('\n'.join(ps))
+        r = subprocess.run(['gs', '-q', '-dBATCH', '-dNOPAUSE', '-dSAFER', '-sDEVICE=pdfwrite', '-dPDFSETTINGS=/ebook', '-sOutputFile=' + out, src],
+                           stdout=subprocess.PIPE, stderr=subprocess.STDOUT, universal_newlines=True, timeout=600)  # Python 3.6 on the server
+        if r.returncode != 0 or not os.path.exists(out):
+            print(r.stdout[-1500:]); raise SystemExit('ghostscript failed')
 
 
 def build_epub(book, out):
