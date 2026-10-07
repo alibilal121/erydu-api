@@ -1,0 +1,26 @@
+PASS G1 JSON has version/blocks/layout
+PASS G1 sizes within limits (1MB json, 200KB html, 100KB css, 500 blocks) -> json=115054 html=16213 css=78735
+PASS G8 block ids unique
+PASS G8 block count == 31
+PASS G8 only allowed block types
+PASS G8 blocks ARRAY order == the subject's fixed array order
+PASS G8 layout SLOT order == the subject's fixed slot order (each block exactly once)
+PASS G8 exercise_block_count == 13
+PASS G8 trueFalse order TFTF
+PASS G8 every quiz: 4 options, explanation, valid answerIndex
+PASS G8 quiz answerIndex uses at least 2 different positions
+PASS G8 matching pairs >= 4
+PASS G3 only allowed tags
+PASS G3 only allowed attributes (no type/dir/lang/style)
+PASS G3 exactly one h1
+PASS G3 root is ph-lesson ph-ar/ph-en
+PASS G3 forbidden tags absent (script/iframe/svg/sup/sub/math)
+PASS G3 no on*= handlers / javascript:
+PASS G1 every CSS rule scoped to .lesson-custom-scope
+PASS G1 keyframe percentages are whole numbers
+PASS G1 forbidden CSS/HTML features absent
+PASS G1 letter-spacing never non-zero
+PASS G7 no Arabic-Indic digits
+PASS G7 Biology: no Latin letters in any lesson text/aria
+PASS G9 no placeholder words (lorem/TODO/TBD/xxx)
+RESULT: ALL GATES PASS
