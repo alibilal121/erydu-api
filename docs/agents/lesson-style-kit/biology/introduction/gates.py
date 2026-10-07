@@ -31,10 +31,6 @@ if SUBJ_N:
     def _ins(lst):
         lst = list(lst); lst.insert(lst.index('c_field') + 1, 'p_example'); lst.insert(lst.index('g_mem'), 'g_est'); return lst
     ORDER = dict(array=_ins(ORDER['array']), slots=_ins(ORDER['slots']))
-# Owner-approved introduction profile (2026-10-08): seven text blocks, no exercises.
-EXPECT = dict(blocks=7, exercises=0, tf=[], quizzes=0, matches=0)
-ORDER = dict(array=['p_intro','p_single','p_many','p_cells','c_definition','p_histology','p_summary'], slots=['p_intro','p_single','p_many','p_cells','c_definition','p_histology','p_summary'])
-ALLOWED_TYPES = {'paragraph','custom.callout'}
 # envelope + sizes
 chk('G1 JSON has version/blocks/layout', all(k in j for k in ('version', 'blocks', 'layout')))
 chk('G1 sizes within limits (1MB json, 200KB html, 100KB css, 500 blocks)', len(json.dumps(j, ensure_ascii=False).encode()) < 1_000_000 and len(html) < 200_000 and len(css) < 100_000 and len(blocks) <= 500,
@@ -54,7 +50,7 @@ tf = [b['props']['answer'] for b in blocks if b['type'] == 'custom.trueFalse']
 chk('G8 trueFalse order %s' % ''.join('T' if x else 'F' for x in EXPECT['tf']), tf == EXPECT['tf'], ''.join('T' if x else 'F' for x in tf))
 qs = [b for b in blocks if b['type'] == 'custom.quiz']
 chk('G8 every quiz: 4 options, explanation, valid answerIndex', all(len(q['props']['options']) == 4 and q['props'].get('explanation') and 0 <= q['props']['answerIndex'] < 4 for q in qs))
-chk('G8 quiz answerIndex uses at least 2 different positions', not qs, str([q['props']['answerIndex'] for q in qs]))
+chk('G8 quiz answerIndex uses at least 2 different positions', len({q['props']['answerIndex'] for q in qs}) >= 2, str([q['props']['answerIndex'] for q in qs]))
 chk('G8 matching pairs >= 4', all(len(b['props']['pairs']) >= 4 for b in blocks if b['type'] == 'custom.matching'))
 # html closed world
 tags = set(re.findall(r'<([a-z0-9]+)[\s>/]', html)); attrs = set(re.findall(r'\s([a-zA-Z-]+)=', html))

@@ -1,17 +1,7 @@
-# Biology Introduction — approved extension
+# Chapter 2 introduction profile
 
-Owner approval on 2026-10-08: “Yes — add an introduction template”.
+This owner-approved topic profile adapts Biology TypeS content for the page 50 introduction. It preserves the original Biology typography, HTML/attribute allowlists, scoped CSS, 50-second six-scene story and captions/chips/progress/pause, three interactive labs, fixed 31-block order, 22 activities and 13 graded blocks. All authored content stays Arabic and book-based.
 
-This is Type I for the page-50 tissues introduction. Existing Type S and the original 36-file kit remain unchanged. Common typography, allowed HTML/attributes, Arabic-only content, own-word book coverage and publishing safeguards apply.
+Do not reduce lessons to lectures only. Use gen.py and run gates.py <lesson.json> bio. The shared chapter2 generator reuses reference/gen.py CSS and control helpers, with content slots adapted for concepts/tissue sites. The definition explorer has five concepts, the function explorer has four book-based concept/role cards, and the third explorer has three organizational/developmental states. These are not four invented meristem types or five organelle labels. Physical-phone and teacher art/science review remain required review items and are not claimed complete.
 
-Fixed order: p_intro, p_single, p_many, p_cells, c_definition, p_histology, p_summary. Six paragraph blocks and one info callout; 0 exercises, 0 labs, 0 videos, 0 new art. Hero, three objectives, four numbered sections. CSS rules are copied from the reference; unused diagram rules are omitted. Mobile title and metadata rules are copied unchanged.
-
-Scope: single-cell examples, specialized cells/tissues/organs, tissue coordination, varied cells, intercellular material, tissue definition, histology. No page-51 plant-tissue content.
-
-Generate: python3 gen.py <output-directory>
-Audit: node audit-introduction.js <lesson.json>
-Mechanical gates: python3 gates.py <lesson.json> bio
-
-The introduction audits replace only the Type-S block/order/exercise expectations and general gold-lesson minimum interaction requirements. They retain safety/schema/style/text checks. The unchanged platform audit reports two expected quality-bar failures (7<12 blocks, 0<6 interactive types); its platform-validator portion reports no errors. This does not claim the original Type-S audit passes.
-
-Before publication: owner reviews the introduction preview and explicitly authorizes this lesson to be published; take a database backup. Teacher review and real phone/app spot-check remain separate.
+The standalone preview demonstrates CSS/HTML diagrams and details controls; React activities are verified using the student renderer and the published reader. See ../chapter2/browser-tests.md. Original common rules and Biology reference remain unchanged.

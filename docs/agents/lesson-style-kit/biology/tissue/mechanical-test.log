@@ -1,12 +1,12 @@
 PASS G1 JSON has version/blocks/layout
-PASS G1 sizes within limits (1MB json, 200KB html, 100KB css, 500 blocks) -> json=18379 html=3576 css=9154
+PASS G1 sizes within limits (1MB json, 200KB html, 100KB css, 500 blocks) -> json=112133 html=13350 css=80638
 PASS G8 block ids unique
-PASS G8 block count == 11
+PASS G8 block count == 31
 PASS G8 only allowed block types
 PASS G8 blocks ARRAY order == the subject's fixed array order
 PASS G8 layout SLOT order == the subject's fixed slot order (each block exactly once)
-PASS G8 exercise_block_count == 0
-PASS G8 trueFalse order 
+PASS G8 exercise_block_count == 13
+PASS G8 trueFalse order TFTF
 PASS G8 every quiz: 4 options, explanation, valid answerIndex
 PASS G8 quiz answerIndex uses at least 2 different positions
 PASS G8 matching pairs >= 4
