@@ -109,6 +109,8 @@ const SUBJECT_HINTS = [
           license: 'Public domain (US)', source_url: `https://www.gutenberg.org/ebooks/${b.id}`, fileUrl: epub, kind: 'epub',
           coverUrl: f['image/jpeg'] || null, subjects: [...(b.subjects || []), ...(b.bookshelves || [])].join('; '),
           desc_en: (b.subjects || []).slice(0, 4).join(' · '),
+          language: (b.languages && b.languages[0]) || LANG,
+          stage: stageFor([...(b.subjects || []), ...(b.bookshelves || [])].join(' ')),
         });
       }
       url = d.next;
@@ -118,6 +120,13 @@ const SUBJECT_HINTS = [
 })().catch((e) => { console.error('FAILED', e.message); process.exit(1); });
 
 // ---------------------------------------------------------------- helpers
+// learner stage from a book's subjects: children's books -> primary, fiction -> secondary, everything else -> adult
+function stageFor(text) {
+  if (/juvenile|children|fairy|nursery/i.test(text)) return 'primary';
+  if (/fiction|novel|stories|poetry|drama|romance|gothic|detective/i.test(text)) return 'secondary';
+  return 'adult';
+}
+const STAGES = ['kg', 'primary', 'middle', 'secondary', 'adult'];
 function slug(t) { return t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || rid('b'); }
 
 function kindOf(buf, want) {
@@ -173,9 +182,9 @@ async function createBook(db, creatorId, b, buf, coverUrl, subjectId) {
   try {
     await db.query(
       `INSERT INTO marketplace_books (id, creator_id, grade_id, subject_id, title_ar, title_en, description_ar, description_en, cover_url,
-         price, currency, is_free, status, submitted_at, approved_at, approved_by, total_units, total_lessons)
-       VALUES (?, ?, NULL, ?, ?, ?, ?, ?, ?, 0, 'IQD', 1, 'published', NOW(), NOW(), 1, 1, 3)`,
-      [bookId, creatorId, subjectId, titleAr, b.title_en, descAr, descEn, coverUrl]
+         price, currency, is_free, status, submitted_at, approved_at, approved_by, total_units, total_lessons, language, stage)
+       VALUES (?, ?, NULL, ?, ?, ?, ?, ?, ?, 0, 'IQD', 1, 'published', NOW(), NOW(), 1, 1, 3, ?, ?)`,
+      [bookId, creatorId, subjectId, titleAr, b.title_en, descAr, descEn, coverUrl, /^[a-z]{2,3}$/.test(b.language || '') ? b.language : null, STAGES.includes(b.stage) ? b.stage : null]
     );
     await db.query('INSERT INTO marketplace_book_units (id, book_id, title_ar, title_en, rank_order) VALUES (?, ?, ?, ?, 1)', [unitId, bookId, 'المحتويات', 'Contents']);
     const P = (t) => ({ type: 'paragraph', content: [{ text: t }] });
