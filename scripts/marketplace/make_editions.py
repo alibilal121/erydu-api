@@ -58,7 +58,7 @@ def build_pdf(book, out):
         src = os.path.join(d, 'book.tex')
         open(src, 'w', encoding='utf-8').write('\n'.join(parts))
         for _ in range(2):
-            r = subprocess.run(['xelatex', '-interaction=nonstopmode', '-halt-on-error', 'book.tex'], cwd=d, capture_output=True, text=True, timeout=600)
+            r = subprocess.run(['xelatex', '-interaction=nonstopmode', '-halt-on-error', 'book.tex'], cwd=d, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, universal_newlines=True, timeout=600)  # Python 3.6 on the server
             if r.returncode != 0:
                 print(r.stdout[-1500:]); raise SystemExit('xelatex failed')
         os.replace(os.path.join(d, 'book.pdf'), out)
