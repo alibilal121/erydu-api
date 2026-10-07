@@ -60,6 +60,7 @@ const SUBJECT_HINTS = [
     for (const b of JSON.parse(fs.readFileSync(opt('catalog'), 'utf8'))) entries.push({ ...b, fileUrl: b.file_url, kind: b.kind || (/\.epub/i.test(b.file_url) ? 'epub' : 'pdf') });
   }
   if (flag('gutenberg')) entries.push(...(await gutenberg()));
+  if (opt('discover')) entries.push(...(await fromDiscover()));
   if (!entries.length) { console.error('Nothing to import. Use --catalog FILE or --gutenberg (--topic WORDS | --ids 1,2,3).'); process.exit(1); }
 
   const stats = { imported: 0, skipped: 0, refused: 0, failed: 0 };
@@ -72,14 +73,17 @@ const SUBJECT_HINTS = [
         const [ex] = await db.query('SELECT id FROM marketplace_books WHERE creator_id = ? AND title_en = ?', [creatorId, e.title_en]);
         if (ex.length) { console.log('skip (exists):', e.title_en); stats.skipped++; continue; }
       }
-      if (DRY) { console.log('would import:', label, '<-', e.fileUrl); stats.imported++; continue; }
-      const buf = await download(e.fileUrl);
-      const kind = kindOf(buf, e.kind);
-      if (!kind) throw new Error('downloaded file is not a valid ' + e.kind);
+      if (DRY) { console.log('would import:', label, '<-', e.fileUrl || '(audio only)', e.audio ? `+ audio ${e.audio.tracks.length} recordings` : ''); stats.imported++; continue; }
+      let buf = null; let kind = null;
+      if (e.fileUrl) {
+        buf = await download(e.fileUrl);
+        kind = kindOf(buf, e.kind);
+        if (!kind) throw new Error('downloaded file is not a valid ' + e.kind);
+      }
       const key = e.key || slug(e.title_en);
       const cover = await getCover(e, key);
       await createBook(db, creatorId, { ...e, key, kind }, buf, cover ? `/media/images/lib-${key}.jpg` : null, pickSubject(`${e.subjects || ''} ${e.title_en}`, e.subject));
-      console.log('imported:', label, `${(buf.length / 1048576).toFixed(1)} MB`);
+      console.log('imported:', label, buf ? `${(buf.length / 1048576).toFixed(1)} MB text` : 'audio only', e.audio ? `+ ${e.audio.tracks.length} recordings` : '');
       stats.imported++;
       await sleep(1000); // be polite to the source
     } catch (err) { console.log('FAILED:', e.title_en, '-', err.message); stats.failed++; }
@@ -88,6 +92,47 @@ const SUBJECT_HINTS = [
   process.exit(stats.failed && !stats.imported ? 1 : 0);
 
   // ---------------------------------------------------------------- sources
+  // Rows written by discover_audio.js: one narrator, long enough, author out of copyright. Pairs each with its Gutenberg text when there is one.
+  async function fromDiscover() {
+    const rows = JSON.parse(fs.readFileSync(opt('discover'), 'utf8'));
+    const iso = opt('lang', 'en');
+    const minMinutes = Number(opt('min-minutes', 20));
+    const out = [];
+    for (const r of rows) {
+      if (out.length >= LIMIT) break;
+      if (r.readers !== 1 || r.minutes < minMinutes || !r.authorDied || r.authorDied > 1954) continue; // quality + safe-rights gate
+      const authors = (r.authors || []).join(', ') || 'Unknown';
+      const text = await pairText(r.title, authors, iso);
+      out.push({
+        key: `lv${r.id}`, title_en: r.title.replace(/\s+/g, ' ').trim(), title_ar: null, authors, license: 'Public domain (US); recording: public domain (LibriVox)',
+        source_url: r.url, language: iso, stage: text ? stageFor(text.subjects) : 'secondary', subjects: text ? text.subjects : '',
+        audio: { url: r.url, readers: r.readerNames || [], tracks: r.tracks },
+        fileUrl: text ? text.epub : null, kind: 'epub', coverUrl: text ? text.cover : null,
+        desc_en: `Audiobook (${Math.round(r.minutes / 60 * 10) / 10} h, read by ${(r.readerNames || ['a LibriVox volunteer'])[0]})${text ? ' with the full text.' : '.'}`,
+      });
+    }
+    return out;
+  }
+
+  // the matching Project Gutenberg edition: same language, title agrees, author surname agrees
+  async function pairText(title, authors, iso) {
+    const norm = (t) => (t || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    const sn = norm((authors.split(',')[0] || '').split(' ').pop());
+    try {
+      const r = await fetch(`https://gutendex.com/books/?languages=${iso}&search=${encodeURIComponent(title.split(/[;:(]/)[0].trim().slice(0, 60))}`, { headers: UA, signal: AbortSignal.timeout(60000) });
+      if (!r.ok) return null;
+      const d = await r.json();
+      const want = norm(title.split(/[;:(]/)[0]);
+      for (const b of d.results || []) {
+        if (b.copyright !== false || !(b.formats || {})['application/epub+zip']) continue;
+        if (norm(b.title.split(/[;:(]/)[0]) !== want) continue;
+        if (sn && !(b.authors || []).some((a) => norm(a.name).includes(sn))) continue;
+        return { epub: b.formats['application/epub+zip'], cover: b.formats['image/jpeg'] || null, subjects: [...(b.subjects || []), ...(b.bookshelves || [])].join('; ') };
+      }
+    } catch { /* no text edition found */ }
+    return null;
+  }
+
   async function gutenberg() {
     const out = [];
     let url = null;
@@ -176,26 +221,33 @@ async function createBook(db, creatorId, b, buf, coverUrl, subjectId) {
   const descAr = (b.desc_ar || `${titleAr} — ${b.authors}.`) + creditAr;
   const bookId = rid('mb_');
   const unitId = rid('mu_');
-  const fileKey = crypto.randomBytes(16).toString('hex') + '.' + b.kind;
-  fs.mkdirSync(FILES_DIR, { recursive: true, mode: 0o750 });
-  fs.writeFileSync(path.join(FILES_DIR, fileKey), buf, { mode: 0o640 });
+  const fileKey = buf ? crypto.randomBytes(16).toString('hex') + '.' + b.kind : null;
+  if (buf) {
+    fs.mkdirSync(FILES_DIR, { recursive: true, mode: 0o750 });
+    fs.writeFileSync(path.join(FILES_DIR, fileKey), buf, { mode: 0o640 });
+  }
+  const lessonCount = 2 + (buf ? 1 : 0) + (b.audio ? 1 : 0);
   try {
     await db.query(
       `INSERT INTO marketplace_books (id, creator_id, grade_id, subject_id, title_ar, title_en, description_ar, description_en, cover_url,
          price, currency, is_free, status, submitted_at, approved_at, approved_by, total_units, total_lessons, language, stage)
-       VALUES (?, ?, NULL, ?, ?, ?, ?, ?, ?, 0, 'IQD', 1, 'published', NOW(), NOW(), 1, 1, 3, ?, ?)`,
+       VALUES (?, ?, NULL, ?, ?, ?, ?, ?, ?, 0, 'IQD', 1, 'published', NOW(), NOW(), 1, 1, ${lessonCount}, ?, ?)`,
       [bookId, creatorId, subjectId, titleAr, b.title_en, descAr, descEn, coverUrl, /^[a-z]{2,3}$/.test(b.language || '') ? b.language : null, STAGES.includes(b.stage) ? b.stage : null]
     );
     await db.query('INSERT INTO marketplace_book_units (id, book_id, title_ar, title_en, rank_order) VALUES (?, ?, ?, ?, 1)', [unitId, bookId, 'المحتويات', 'Contents']);
     const P = (t) => ({ type: 'paragraph', content: [{ text: t }] });
     const H = (t) => ({ type: 'heading', props: { level: 2 }, content: [{ text: t }] });
+    const what = buf && b.audio ? 'The full text and the audiobook are in the next chapters' : b.audio ? 'The audiobook is in the next chapter' : 'The full book is in the next chapter';
     const chapters = [
-      ['About this book', 'عن هذا الكتاب', [H('About this book'), P(`${b.title_en} by ${b.authors}. The full book is in the next chapter; your place is saved automatically.`)], 1, 1],
-      [`${b.title_en} (${b.kind.toUpperCase()})`, `${titleAr} (${b.kind.toUpperCase()})`,
-        [{ id: 'f1', type: 'file', props: { file: fileKey, kind: b.kind, name: path.basename(new URL(b.fileUrl || 'x://x/book').pathname) || 'book.' + b.kind, size: buf.length } }], 2, Math.max(1, Math.round(buf.length / 20000))],
-      ['License and attribution', 'الترخيص والمصدر', [H('License and attribution'), P(`${b.title_en} by ${b.authors}.`), P(`License: ${b.license}.`), P(`Source: ${b.source_url}`),
-        P('This copy is the unmodified original, shared under the licence above. Credit the author if you share or adapt it.')], 3, 1],
+      ['About this book', 'عن هذا الكتاب', [H('About this book'), P(`${b.title_en} by ${b.authors}. ${what}; your place is saved automatically.`)], 1],
     ];
+    if (buf) chapters.push([`${b.title_en} (${b.kind.toUpperCase()})`, `${titleAr} (${b.kind.toUpperCase()})`,
+      [{ id: 'f1', type: 'file', props: { file: fileKey, kind: b.kind, name: path.basename(new URL(b.fileUrl || 'x://x/book').pathname) || 'book.' + b.kind, size: buf.length } }], Math.max(1, Math.round(buf.length / 20000))]);
+    if (b.audio) chapters.push(['Audiobook', 'الكتاب المسموع',
+      [{ id: 'au1', type: 'audio', props: { source: 'LibriVox', url: b.audio.url, readers: b.audio.readers, tracks: b.audio.tracks } }], Math.max(1, Math.round(b.audio.tracks.reduce((n, t) => n + (t.seconds || 0), 0) / 60))]);
+    chapters.push(['License and attribution', 'الترخيص والمصدر', [H('License and attribution'), P(`${b.title_en} by ${b.authors}.`), P(`License: ${b.license}.`), P(`Source: ${b.source_url}`),
+      P('This copy is the unmodified original, shared under the licence above. Credit the author if you share or adapt it.')], 1]);
+    chapters.forEach((c, i) => c.splice(3, 0, i + 1)); // [en, ar, blocks, rank, minutes]
     for (const [en, ar, blocks, rank, mins] of chapters) {
       const json = JSON.stringify({ version: 1, blocks });
       await db.query(
@@ -209,7 +261,7 @@ async function createBook(db, creatorId, b, buf, coverUrl, subjectId) {
     await db.query('DELETE FROM marketplace_book_lessons WHERE book_id = ?', [bookId]).catch(() => {});
     await db.query('DELETE FROM marketplace_book_units WHERE book_id = ?', [bookId]).catch(() => {});
     await db.query('DELETE FROM marketplace_books WHERE id = ?', [bookId]).catch(() => {});
-    try { fs.unlinkSync(path.join(FILES_DIR, fileKey)); } catch { /* not written */ }
+    if (fileKey) { try { fs.unlinkSync(path.join(FILES_DIR, fileKey)); } catch { /* not written */ } }
     throw err;
   }
 }
