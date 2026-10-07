@@ -50,7 +50,7 @@ test('the catalogue can be limited to audio or to text books', async () => {
   expect(db.query.mock.calls[0][0]).toContain('al.content_json_published LIKE');
   db.query.mockClear();
   await svc.listPublished({ format: 'text' });
-  expect(db.query.mock.calls[0][0]).toContain('tl.content_json_published LIKE');
+  expect(db.query.mock.calls[0][0]).toContain('pl.content_json_published LIKE');
   db.query.mockClear();
   await svc.listPublished({ format: 'junk' });
   const q = db.query.mock.calls[0][0];

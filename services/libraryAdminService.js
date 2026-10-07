@@ -17,7 +17,7 @@ const LibraryAdminService = {
     const [rows] = await db.query(
       `SELECT b.id, b.title_en, b.title_ar, b.cover_url, b.status, b.language, b.stage, b.subject_id, s.name_en AS subject_name, b.total_lessons,
               EXISTS(SELECT 1 FROM marketplace_book_lessons l WHERE l.book_id = b.id AND l.content_json_published LIKE '%"type":"audio"%') AS has_audio,
-              EXISTS(SELECT 1 FROM marketplace_book_lessons l WHERE l.book_id = b.id AND (l.content_json_published LIKE '%"type":"file"%' OR l.content_json_published LIKE '%"type":"paragraph"%')) AS has_text
+              (EXISTS(SELECT 1 FROM marketplace_book_lessons l WHERE l.book_id = b.id AND l.content_json_published LIKE '%"type":"file"%') OR (SELECT COUNT(*) FROM marketplace_book_lessons l WHERE l.book_id = b.id AND l.content_json_published LIKE '%"type":"paragraph"%') > 2) AS has_text
        FROM marketplace_books b JOIN users u ON u.id = b.creator_id LEFT JOIN school_subjects s ON s.id = b.subject_id
        WHERE u.username = 'erydu-library' ORDER BY b.created_at DESC`
     );
