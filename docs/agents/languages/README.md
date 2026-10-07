@@ -15,14 +15,19 @@ Status: **approved by delegation on 2026-10-03.** Decisions are recorded in `DEC
 
 ## Languages
 
-| Code | Language | Live on the platform | File |
+| Code | Language | Live on the platform (read-only check of the live database, 2026-10-07) | File |
 |---|---|---|---|
-| ES | Spanish | A1 draft with defects (`spanish-explorer`) | `lang/ES.md` |
-| ZH | Chinese | HSK1 pilot (`chinese-basics`) | `lang/ZH.md` |
-| TR | Turkish | empty course | `lang/TR.md` |
-| EN | English | 10 units / 90 lessons | `lang/EN.md` |
-| AR | Arabic | empty course | `lang/AR.md` |
-| FR, DE, JA, KO | French, German, Japanese, Korean | not created (owner decision D11) | `lang/FR.md`, `DE.md`, `JA.md`, `KO.md` |
+| ES | Spanish | A1: 12 units / 48 lessons / 504 exercises; 0 stories | `lang/ES.md` |
+| ZH | Chinese | HSK1: 11 units / 44 lessons / 713 exercises; 3 stories | `lang/ZH.md` |
+| TR | Turkish | Beginner: 12 units / 48 lessons / 504 exercises; 0 stories | `lang/TR.md` |
+| EN | English | Beginner: 10 units / 90 lessons / 1,711 exercises; 10 stories | `lang/EN.md` |
+| AR | Arabic | Beginner: 12 units / 48 lessons / 504 exercises; 0 stories | `lang/AR.md` |
+| FR | French | A1: 12 units / 48 lessons / 504 exercises; 0 stories | `lang/FR.md` |
+| DE | German | A1: 12 units / 48 lessons / 504 exercises; 0 stories | `lang/DE.md` |
+| JA | Japanese | N5: 12 units / 48 lessons / 504 exercises; 0 stories | `lang/JA.md` |
+| KO | Korean | TOPIK 1: 12 units / 48 lessons / 504 exercises; 0 stories | `lang/KO.md` |
+
+> **State corrected 2026-10-07.** Earlier versions of this table (and `WORK-PACKAGES.md` section 8) said Turkish and Arabic were empty and French, German, Japanese and Korean were not created. The live database has a published course for all nine, none above A1. Quality of these courses is **not** established by this table (they still need the gates in `QUALITY.md`). Per-language coverage is now owned by the `lang-lead-<xx>` agents (`AGENT-AUDIT-2026-10-07.md`); decision D11 (new languages deferred) no longer matches reality and the owner should record a replacement.
 
 ## Related documents
 
