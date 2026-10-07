@@ -96,6 +96,7 @@ router.use('/learning/review', require('./vocabReviewRoutes'));
 // This file existed but was never mounted, so no course choice was ever saved on the server.
 router.use('/enrollment', require('./enrollRoutes'));
 router.use('/onboarding', require('./onboardingRoutes')); // school status, level test, weekly word goal
+router.use('/library', require('./userBooksRoutes')); // a learner's own uploaded books
 router.use('/clips', require('./clipRoutes'));
 router.use('/learning', learningRoutes);
 router.use('/learning', pushRoutes);
