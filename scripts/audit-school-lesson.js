@@ -17,6 +17,7 @@ const PLAIN = new Set(['heading', 'paragraph', 'divider', 'custom.image', 'custo
 function main() {
   const file = process.argv[2];
   if (!file) { console.error('usage: node scripts/audit-school-lesson.js <lesson.json>'); process.exit(2); }
+  const lecture = process.argv.includes('--lecture'); // lecture-only lesson: no practice blocks expected
   const fails = []; const warns = [];
   let j;
   try { j = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { console.log(`FAIL  not valid JSON: ${e.message}`); process.exit(1); }
@@ -26,9 +27,10 @@ function main() {
   const interactive = Object.keys(types).filter((t) => !PLAIN.has(t));
   const L = j.layout || {}; const html = L.html || ''; const css = L.css || '';
   // Quality bar (gold lesson: 19 blocks, 17 interactive types, hero, objectives, closing question)
-  if (blocks.length < 12) fails.push(`only ${blocks.length} blocks (bar: at least 12; gold lesson has 19)`);
-  if (interactive.length < 6) fails.push(`only ${interactive.length} distinct interactive block types (bar: at least 6; gold lesson has 16)`);
-  if (!blocks.some((b) => b.type === 'custom.callout')) warns.push('no callout block (the gold lesson opens with a hook question)');
+  if (lecture) { if (blocks.length < 3) fails.push(`only ${blocks.length} blocks`); }
+  else if (blocks.length < 12) fails.push(`only ${blocks.length} blocks (bar: at least 12; gold lesson has 19)`);
+  if (!lecture && interactive.length < 6) fails.push(`only ${interactive.length} distinct interactive block types (bar: at least 6; gold lesson has 16)`);
+  if (!lecture && !blocks.some((b) => b.type === 'custom.callout')) warns.push('no callout block (the gold lesson opens with a hook question)');
   if (!html) fails.push('no layout.html');
   else {
     if (!/<header\b/i.test(html)) warns.push('layout has no header/hero section');
