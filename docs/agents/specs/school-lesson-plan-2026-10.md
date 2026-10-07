@@ -1,5 +1,7 @@
 # Lesson plan for all upcoming school lessons (owner models, 2026-10-07)
 
+> **Update 2026-10-07 (owner: "use the second lesson as the example to make the task easier"):** the **single working model is lesson B, `lesson-g12-bio-1-1-10`** (it passes the audit and has every feature). Lesson A (`…1-12`) is now only a source of optional visual ideas (hero figure, comparison cards); agents do not need it. Lessons are built with the two tools in section 8 instead of hand-writing layout and CSS.
+
 One lesson = **look of lesson A** + **features of lesson B** + **text of the printed book, word for word**.
 
 | | Lesson A — screen style | Lesson B — features |
@@ -59,3 +61,12 @@ Valid JSON · layout placeholders `data-block` match block ids exactly · descri
 4. Redraw figures; check the caption text.
 5. Run the audit and the coverage count; add one row to the work log (pages from → to, how, coverage numbers, PR).
 6. Open a PR `[SCHOOL-REVIEW]` from `agent/<id>/<topic>`; `school-qa` checks three paragraphs word for word and the coverage numbers; the owner publishes.
+
+## 8. Tools (best practice: the machine does the layout, the agent supplies the book text)
+1. **`node scripts/school/build-lesson.js spec.json lesson.json`** — builds the lesson in model B's structure (hero, optional objectives, numbered sections, practice divider, closing footer). The agent writes only `spec.json`: title, chapter label, pages, minutes, sections with the book's text (`paragraph`, or callouts `info`/`warning`/`tip` for the book's definitions/notes), the practice items (`custom.*` props exactly as in the model), next lesson title. CSS is taken from the model and reduced to the rules the lesson uses (about 3 KB instead of 68 KB), so the CSS size problem in section 6.1 is solved without a platform change. A working example: `scripts/school/example/spec.json`.
+2. **`node scripts/audit-school-lesson.js lesson.json`** — must print `RESULT: PASS`.
+3. **`node scripts/school/check-lesson-coverage.js --source pages.txt --lesson lesson.json`** — `pages.txt` is the book text of the pages (items separated by blank lines, copied from the PDF; never committed). It fails if any source item is missing from the lesson or if a lesson text block contains anything not in the source. It must print `RESULT: COVERAGE OK`; paste its first line (item counts) into the work log's "Text coverage" column.
+
+Bespoke animations and "lab" widgets of lesson B (CSS-drawn figures, predict-then-discover) are optional extras an agent may add later, using only book text; the standard lesson does not need them.
+
+Decision 6.1 (CSS size) is therefore closed. Still open: 6.2 existing lessons, 6.3 quiz wording, 6.4 animated explainer.
