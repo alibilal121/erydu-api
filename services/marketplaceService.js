@@ -34,7 +34,8 @@ const MarketplaceService = {
     const [rows] = await db.query(
       'SELECT b.id, b.title_ar, b.title_en, b.title_ku, b.description_ar, b.description_en, b.cover_url, b.price, b.currency, b.is_free, b.grade_id, b.subject_id, b.is_featured, b.rating_avg, b.rating_count, b.wishlist_count, b.approved_at, b.created_at, ' +
       'u.username AS creator_name, g.name_en AS grade_name, g.name_ar AS grade_name_ar, s.name_en AS subject_name, s.name_ar AS subject_name_ar, ' +
-      '(SELECT COUNT(*) FROM marketplace_book_views WHERE book_id = b.id) AS view_count, b.total_lessons, b.total_units, b.purchase_count ' +
+      '(SELECT COUNT(*) FROM marketplace_book_views WHERE book_id = b.id) AS view_count, b.total_lessons, b.total_units, b.purchase_count, ' +
+      "(SELECT EXISTS(SELECT 1 FROM marketplace_book_lessons al WHERE al.book_id = b.id AND al.status = 'published' AND al.content_json_published LIKE '%\"type\":\"audio\"%')) AS has_audio " +
       'FROM marketplace_books b JOIN users u ON u.id = b.creator_id ' +
       'LEFT JOIN school_grades g ON g.id = b.grade_id LEFT JOIN school_subjects s ON s.id = b.subject_id ' +
       'WHERE ' + where.join(' AND ') + ' ORDER BY ' + order + ' LIMIT ? OFFSET ?',
@@ -136,7 +137,8 @@ const MarketplaceService = {
 
   async getBook(id) {
     const [[book]] = await db.query(
-      'SELECT b.*, u.username AS creator_name, g.name_en AS grade_name, g.name_ar AS grade_name_ar, s.name_en AS subject_name, s.name_ar AS subject_name_ar ' +
+      'SELECT b.*, u.username AS creator_name, g.name_en AS grade_name, g.name_ar AS grade_name_ar, s.name_en AS subject_name, s.name_ar AS subject_name_ar, ' +
+      "(SELECT EXISTS(SELECT 1 FROM marketplace_book_lessons al WHERE al.book_id = b.id AND al.status = 'published' AND al.content_json_published LIKE '%\"type\":\"audio\"%')) AS has_audio " +
       'FROM marketplace_books b JOIN users u ON u.id = b.creator_id ' +
       'LEFT JOIN school_grades g ON g.id = b.grade_id LEFT JOIN school_subjects s ON s.id = b.subject_id WHERE b.id = ?', [id]
     );
@@ -248,7 +250,7 @@ const MarketplaceService = {
 
   async listPurchasedForUser(userId) {
     const [rows] = await db.query(
-      'SELECT b.*, p.purchased_at, u.username AS creator_name FROM marketplace_purchases p ' +
+      "SELECT b.*, p.purchased_at, u.username AS creator_name, (SELECT EXISTS(SELECT 1 FROM marketplace_book_lessons al WHERE al.book_id = b.id AND al.status = 'published' AND al.content_json_published LIKE '%\"type\":\"audio\"%')) AS has_audio FROM marketplace_purchases p " +
       'JOIN marketplace_books b ON b.id = p.book_id JOIN users u ON u.id = b.creator_id ' +
       'WHERE p.user_id = ? AND b.status = "published" ORDER BY p.purchased_at DESC', [userId]
     );
