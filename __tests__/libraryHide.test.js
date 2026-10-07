@@ -30,3 +30,16 @@ test('the shelf excludes hidden books; the hidden list shows only them', async (
   await svc.listPurchasedForUser(5, true);
   expect(db.query.mock.calls[1][0]).toContain('p.hidden_at IS NOT NULL');
 });
+
+test('the catalogue filters by language and stage, ignoring junk values', async () => {
+  db.query.mockResolvedValue([[{ total: 0 }]]);
+  await svc.listPublished({ language: 'ar', stage: 'primary' });
+  let sql = db.query.mock.calls[0][0];
+  expect(sql).toContain('b.language = ?'); expect(sql).toContain('b.stage = ?');
+  expect(db.query.mock.calls[0][1]).toEqual(expect.arrayContaining(['ar', 'primary']));
+  db.query.mockClear();
+  await svc.listPublished({ language: 'ar; DROP', stage: 'wizard' });
+  sql = db.query.mock.calls[0][0];
+  const whereSql = sql.slice(sql.indexOf('WHERE'));
+  expect(whereSql).not.toContain('b.language'); expect(whereSql).not.toContain('b.stage');
+});

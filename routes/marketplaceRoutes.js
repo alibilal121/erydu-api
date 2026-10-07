@@ -13,9 +13,9 @@ const requireCreator = (req, res, next) => {
 };
 
 router.get('/books', wrap(async (req, res) => {
-  const { gradeId, subjectId, search, sort, minPrice, maxPrice, freeOnly, page, limit } = req.query;
+  const { gradeId, subjectId, language, stage, search, sort, minPrice, maxPrice, freeOnly, page, limit } = req.query;
   res.json(await svc.listPublished({
-    gradeId, subjectId, search, sort,
+    gradeId, subjectId, language, stage, search, sort,
     minPrice: minPrice != null && minPrice !== '' ? Number(minPrice) : undefined,
     maxPrice: maxPrice != null && maxPrice !== '' ? Number(maxPrice) : undefined,
     freeOnly: freeOnly === '1' || freeOnly === 'true',
