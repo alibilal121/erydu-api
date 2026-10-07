@@ -41,12 +41,13 @@ function kindOf(buf, name) {
 
   const content = JSON.stringify({ version: 1, blocks: [{ id: 'f1', type: 'file', props: { file: key, kind, name: path.basename(file), size: buf.length } }] });
   const [[{ r }]] = await db.query('SELECT COALESCE(MAX(rank_order), 0) + 1 AS r FROM marketplace_book_lessons WHERE unit_id = ?', [units[0].id]);
-  // before the licence chapter, which stays last
   await db.query(
     `INSERT INTO marketplace_book_lessons (id, unit_id, book_id, title_ar, title_en, content_json, content_json_published, published_at, estimated_minutes, rank_order, status, is_preview)
      VALUES (?, ?, ?, ?, ?, ?, ?, NOW(), ?, ?, 'published', ?)`,
     [rid('ml_'), units[0].id, bookId, titleAr || title, title, content, content, Math.max(1, Math.round(buf.length / 20000)), r, preview ? 1 : 0]
   );
+  // the licence chapter stays last
+  await db.query("UPDATE marketplace_book_lessons SET rank_order = ? WHERE unit_id = ? AND title_en = 'License and attribution'", [r + 1, units[0].id]);
   await db.query('UPDATE marketplace_books SET total_lessons = ? WHERE id = ?', [n + 1, bookId]);
   console.log('added', kind, key, 'as chapter', r);
   process.exit(0);
