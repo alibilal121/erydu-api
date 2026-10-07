@@ -174,6 +174,8 @@ The "Book pages" column is empty on purpose: the agent that works on a lesson fi
 |---|---|---|---|---|---|---|---|---|---|
 | _example 2026-10-08_ | _school-lesson-author_ | _ch5-03 … ch5-05_ | _p. 41 → p. 52_ | _3 lessons written_ | _text copied word for word from the owner's PDF pages, placed in the model lesson layout_ | _agent/school-lesson-author/biology-g12-ch5 / #000_ | _audit PASS; school-qa pending_ | _figures on p. 47 not redrawn_ | _paragraphs 14/14, tables 2/2, figures 3/3_ |
 
+| 2026-10-08 | Codex | ch2-01 / ch2-02 | 50 → 54 (classification table reserved for ch2-03) | Introduction and meristem lessons published after explicit owner instruction | Owner PDF; kit-derived Arabic lecture templates, original ungraded schematic; backed-up atomic server update | feat/biology-page50-introduction / #262 | Platform schema, adapted gates, sanitizer and responsive/live app checks PASS | Teacher and physical-phone review pending; regression suite stalled, not passed | Introduction B1–B8 covered; tissue B1–B14 and F1 mapped in tissue/coverage.md |
+
 Rules for the log:
 - **Book pages** = the printed page numbers the lesson covers (from the page of the section title to the last page of the section). One row per lesson batch.
 - **How** says what you actually did: which source, which tool/script, which blocks you built. "Not run" for anything you did not run.
