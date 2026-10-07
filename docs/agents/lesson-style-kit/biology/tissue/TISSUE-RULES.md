@@ -1,11 +1,7 @@
-# Biology Tissue — approved extension
+# Chapter 2 tissue profile
 
-Owner ordered completion and publication of both lessons on 2026-10-08 after the tissue-template/figure request. Type T represents the meristem lesson, not a Type S cell organelle. Arabic only, lecture only, 11 text blocks (10 paragraphs/one info callout), three objectives, six numbered sections, three ungraded original layer diagrams.
+This owner-approved topic profile adapts Biology TypeS content for meristem tissues on pages 51–54. It preserves the original Biology typography, HTML/attribute allowlists, scoped CSS, 50-second six-scene story and captions/chips/progress/pause, three interactive labs, fixed 31-block order, 22 activities and 13 graded blocks. All authored content stays Arabic and book-based.
 
-Typography, hero, headings, section styles and mobile title/media rules are reused from the approved introduction and original Biology reference. Permitted HTML/attributes and scope restrictions remain enforced. New figure uses SVG as CSS data-URL sprites, as the kit permits, with Arabic HTML labels. No script in lesson, no external art URLs, no assessed questions about للاطلاع.
+Do not reduce lessons to lectures only. Use gen.py and run gates.py <lesson.json> bio. The shared chapter2 generator reuses reference/gen.py CSS and control helpers, with content slots adapted for concepts/tissue sites. The definition explorer has five concepts, the function explorer has four book-based concept/role cards, and the third explorer has three organizational/developmental states. These are not four invented meristem types or five organelle labels. Physical-phone and teacher art/science review remain required review items and are not claimed complete.
 
-Fixed order: p_intro,p_origin,c_definition,p_development,p_growth,p_apical,p_lateral,p_cambium,p_intercalary,p_figure,p_summary.
-
-Generate: python3 gen.py
-Check: python3 gates.py lesson-g12-bio-1-2-02.json bio
-The separate tissue profile changes only count/order/exercise expectations; original kit gates remain untouched. The general interactive gold-lesson audit has incompatible minimums and is not reported as passed.
+The standalone preview demonstrates CSS/HTML diagrams and details controls; React activities are verified using the student renderer and the published reader. See ../chapter2/browser-tests.md. Original common rules and Biology reference remain unchanged.

@@ -191,3 +191,10 @@ Rules for the log:
 | ch3 | 21 | 21 | _check_ | _check_ | 21 |
 | ch4 | 11 | 11 | _check_ | _check_ | 11 |
 | ch5 | 15 | 15 | _check_ | _check_ | 15 |
+
+
+## 2026-10-08 correction: Chapter 2 introduction and meristem lessons
+
+The earlier lecture-only publications were incomplete: required video, labs and games had been removed. Replaced both with 31-block Arabic lessons retaining the kit's fixed block order, 22 activities, 13 graded quiz/true-false/matching blocks, three labs and a 50-second six-scene CSS story. TypeS organelle-only content was adapted to the approved introduction/tissue topics without inventing a fourth meristem type. Original kit files are unchanged.
+
+Original Biology gates pass; student renderer tests and responsive checks are recorded in biology/chapter2/browser-tests.md. Shared reproducible generator and book facts are in biology/chapter2/. Frontend sorting/timed-game fixes: daybook-web PR #30. Content correction: this PR. Both lessons were republished with owner authorization. DB backup: /home/eryducom/lesson-backups/interactive-biology-2026-10-07T22-12-06-120Z. Frontend baseline backup: /home/eryducom/lesson-backups/interactive-web-2026-10-07T22-12-00-771Z. Final frontend update backup: /home/eryducom/lesson-backups/interactive-web-2026-10-07T22-15-06-195Z. No merge/main push or .htaccess changes. Teacher science/art review and physical phone review NOT DONE.
