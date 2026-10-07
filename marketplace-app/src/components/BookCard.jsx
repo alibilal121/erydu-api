@@ -43,6 +43,9 @@ export default function BookCard({ book, showViewCount = false }) {
           <span className="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-semibold">{tr('Free','مجاني')}</span>
         )}
 
+        {book.language ? (
+          <span className="absolute bottom-2 right-2 px-1.5 py-0.5 rounded bg-white/90 text-zinc-700 text-[10px] font-bold uppercase">{book.language}</span>
+        ) : null}
         {book.has_audio ? (
           <span className="absolute bottom-2 left-2 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-zinc-900/85 text-white text-[10px] font-semibold"><Headphones size={11} /> {tr('Audiobook','كتاب مسموع')}</span>
         ) : null}

@@ -5,6 +5,10 @@ import { listBooks, listCategories } from '../api/client';
 import BookCard from '../components/BookCard';
 import { useLocale, tr, lx } from '../contexts/LocaleContext';
 
+const LANGS = [['ar', 'Arabic', 'العربية'], ['en', 'English', 'الإنكليزية'], ['fr', 'French', 'الفرنسية'], ['es', 'Spanish', 'الإسبانية'], ['de', 'German', 'الألمانية'], ['tr', 'Turkish', 'التركية'], ['zh', 'Chinese', 'الصينية'], ['ja', 'Japanese', 'اليابانية'], ['ko', 'Korean', 'الكورية'], ['ku', 'Kurdish', 'الكردية']];
+const FORMATS = [['audio', tr('Audiobooks', 'كتب مسموعة')], ['text', tr('Text (PDF / EPUB)', 'نص (PDF / EPUB)')]];
+const STAGES = [['kg', tr('Kindergarten', 'روضة')], ['primary', tr('Primary', 'ابتدائي')], ['middle', tr('Middle', 'متوسط')], ['secondary', tr('Secondary', 'إعدادي')], ['adult', tr('Adult / university', 'بالغون / جامعي')]];
+
 const SORTS = [
   { id: 'recent',     label: tr('Newest','الأحدث') },
   { id: 'popular',    label: tr('Popular','الأكثر شيوعًا') },
@@ -26,15 +30,18 @@ export default function Search() {
   const subject = params.get('subject') || '';
   const sort = params.get('sort') || 'recent';
   const freeOnly = params.get('free') === '1';
+  const language = params.get('lang') || '';
+  const format = params.get('format') || '';
+  const stage = params.get('stage') || '';
 
   useEffect(() => { listCategories().then(setCategories); }, []);
 
   useEffect(() => {
     setLoading(true);
-    listBooks({ search: q, gradeId: grade, subjectId: subject, sort, freeOnly, limit: 60 })
+    listBooks({ search: q, gradeId: grade, subjectId: subject, language, format, stage, sort, freeOnly, limit: 60 })
       .then(setResult)
       .finally(() => setLoading(false));
-  }, [q, grade, subject, sort, freeOnly]);
+  }, [q, grade, subject, sort, freeOnly, language, format, stage]);
 
   const set = (key, val) => {
     const p = new URLSearchParams(params);
@@ -43,7 +50,7 @@ export default function Search() {
   };
 
   const reset = () => setParams(new URLSearchParams());
-  const hasFilters = q || grade || subject || freeOnly;
+  const hasFilters = q || grade || subject || freeOnly || language || format || stage;
 
   const activeGrade = categories.find(g => g.id === grade);
   const activeSubject = activeGrade?.subjects.find(s => s.id === subject);
@@ -55,6 +62,27 @@ export default function Search() {
   // ── Filter content (shared between sidebar + mobile sheet) ──
   const FilterContent = () => (
     <>
+      <div className="mb-4">
+        <div className="text-xs font-medium text-zinc-600 mb-2">{tr('Language', 'اللغة')}</div>
+        <select value={language} onChange={e => set('lang', e.target.value)} className="w-full border border-zinc-200 rounded-lg p-2.5 text-sm bg-white">
+          <option value="">{tr('All languages', 'كل اللغات')}</option>
+          {LANGS.map(([c, en, a]) => <option key={c} value={c}>{tr(en, a)}</option>)}
+        </select>
+      </div>
+      <div className="mb-4">
+        <div className="text-xs font-medium text-zinc-600 mb-2">{tr('Type', 'النوع')}</div>
+        <select value={format} onChange={e => set('format', e.target.value)} className="w-full border border-zinc-200 rounded-lg p-2.5 text-sm bg-white">
+          <option value="">{tr('Audio and text', 'صوت ونص')}</option>
+          {FORMATS.map(([c, l]) => <option key={c} value={c}>{l}</option>)}
+        </select>
+      </div>
+      <div className="mb-4">
+        <div className="text-xs font-medium text-zinc-600 mb-2">{tr('Stage', 'المرحلة')}</div>
+        <select value={stage} onChange={e => set('stage', e.target.value)} className="w-full border border-zinc-200 rounded-lg p-2.5 text-sm bg-white">
+          <option value="">{tr('All stages', 'كل المراحل')}</option>
+          {STAGES.map(([c, l]) => <option key={c} value={c}>{l}</option>)}
+        </select>
+      </div>
       <div className="mb-4">
         <div className="text-xs font-medium text-zinc-600 mb-2">{t('search.grade')}</div>
         <select value={grade} onChange={e => { set('grade', e.target.value); set('subject', ''); }}
@@ -82,7 +110,7 @@ export default function Search() {
         <div className="text-xs font-medium text-zinc-600 mb-2">{t('search.sortBy')}</div>
         <select value={sort} onChange={e => set('sort', e.target.value)}
           className="w-full border border-zinc-200 rounded-lg p-2.5 text-sm bg-white">
-          {SORTS.map(s => <option key={s.id} value={s.id}>{t(s.labelKey)}</option>)}
+          {SORTS.map(s => <option key={s.id} value={s.id}>{s.label}</option>)}
         </select>
       </div>
     </>
