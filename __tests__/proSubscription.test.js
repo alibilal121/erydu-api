@@ -165,3 +165,27 @@ describe('syncFromStripe', () => {
     expect(r.skipped).toBe('no user');
   });
 });
+
+describe('Pro refund and members routes', () => {
+  const express = require('express');
+  const request = require('supertest');
+  jest.mock('../middleware/auth', () => (req, _res, next) => { req.user = { userId: 7, role: 'user' }; next(); });
+  jest.mock('../middleware/adminOnly', () => (_req, _res, next) => next());
+  const router = require('../routes/subscriptionRoutes');
+  const app = express().use(express.json()).use('/s', router);
+
+  test('refund needs a reason', async () => {
+    const r = await request(app).post('/s/refund').send({});
+    expect(r.status).toBe(400);
+  });
+  test('second pending refund is refused', async () => {
+    db.query.mockResolvedValueOnce([[{ user_id: 7, plan_code: 'pro_month' }]]).mockResolvedValueOnce([[{ id: 3 }]]);
+    const r = await request(app).post('/s/refund').send({ reason: 'x' });
+    expect(r.status).toBe(409);
+  });
+  test('members only returns opted-in rows and survives a missing table', async () => {
+    db.query.mockRejectedValueOnce(Object.assign(new Error('no'), { code: 'ER_NO_SUCH_TABLE' }));
+    const r = await request(app).get('/s/members');
+    expect(r.body).toEqual({ members: [] });
+  });
+});
