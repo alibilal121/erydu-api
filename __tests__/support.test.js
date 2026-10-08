@@ -105,3 +105,28 @@ describe('replyAs', () => {
     expect(r.learnerId).toBe(9);
   });
 });
+
+describe('assistant (ask)', () => {
+  const SCREEN = { bot_enabled: 1, bot_name: 'Bot', bot_daily_limit: 2, app_name: 'Erydu', faq_json: JSON.stringify([{ q_en: 'How do I reset my password?', a_en: 'Use Forgot password.' }]) };
+  test('refuses while switched off', async () => {
+    db.query.mockResolvedValueOnce([[{ ...SCREEN, bot_enabled: 0 }]]);
+    await expect(S.ask(1, 'hello')).rejects.toThrow('not available');
+  });
+  test('stops at the daily limit', async () => {
+    db.query.mockResolvedValueOnce([[SCREEN]]).mockResolvedValueOnce([[{ n: 2 }]]);
+    const r = await S.ask(1, 'hello');
+    expect(r.limited).toBe(true);
+  });
+  test('falls back to the FAQ when the AI is not set up', async () => {
+    db.query.mockResolvedValueOnce([[SCREEN]]).mockResolvedValueOnce([[{ n: 0 }]]).mockResolvedValueOnce([[ON]]).mockResolvedValue([[]]);
+    jest.doMock('../services/aiChat', () => ({ chat: jest.fn().mockRejectedValue(new Error('No AI provider configured')) }));
+    const r = await S.ask(1, 'how do I reset my password');
+    expect(r.source).toBe('faq');
+    expect(r.answer).toBe('Use Forgot password.');
+  });
+  test('hands over to the team when nothing matches', async () => {
+    db.query.mockResolvedValueOnce([[SCREEN]]).mockResolvedValueOnce([[{ n: 0 }]]).mockResolvedValueOnce([[ON]]).mockResolvedValue([[]]);
+    const r = await S.ask(1, 'something unrelated entirely');
+    expect(r.source).toBe('none');
+  });
+});

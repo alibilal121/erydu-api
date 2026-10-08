@@ -27,11 +27,50 @@ async function getSettings() {
   }
 }
 
+const SCREEN_DEFAULTS = { app_name: 'Erydu', bot_enabled: 0, bot_name: 'Erydu Assistant', bot_daily_limit: 20 };
+
+/** The extra Support-screen settings (logo, links, FAQ, AI helper). Missing table or row = defaults. */
+async function getScreen() {
+  try {
+    const [[r]] = await db.query('SELECT * FROM support_screen WHERE id = 1');
+    return { ...SCREEN_DEFAULTS, ...(r || {}) };
+  } catch (e) {
+    return { ...SCREEN_DEFAULTS };
+  }
+}
+
+function parseFaq(raw) {
+  try {
+    const a = typeof raw === 'string' ? JSON.parse(raw) : raw;
+    return Array.isArray(a) ? a.filter((x) => x && (x.q_en || x.q_ar)).slice(0, 30) : [];
+  } catch (e) { return []; }
+}
+
+const cleanUrl = (u) => {
+  const v = String(u || '').trim();
+  if (!v) return null;
+  return /^https?:\/\//i.test(v) ? v.slice(0, 300) : null;
+};
+
 /** What the apps need to draw the support icon and contact card. Never includes internal ids. */
 async function publicInfo() {
   const s = await getSettings();
   if (!s) return { enabled: false, chat_enabled: false };
+  const x = await getScreen();
   return {
+    app_name: x.app_name || 'Erydu',
+    tagline_en: x.tagline_en || null,
+    tagline_ar: x.tagline_ar || null,
+    logo_url: x.logo_url || null,
+    website_url: x.website_url || null,
+    telegram_url: x.telegram_url || null,
+    instagram_url: x.instagram_url || null,
+    facebook_url: x.facebook_url || null,
+    address_en: x.address_en || null,
+    address_ar: x.address_ar || null,
+    faq: parseFaq(x.faq_json),
+    bot_enabled: !!x.bot_enabled,
+    bot_name: x.bot_name || 'Erydu Assistant',
     enabled: !!s.is_enabled,
     chat_enabled: !!s.is_enabled && !!s.support_user_id,
     email: s.email || null,
@@ -163,4 +202,75 @@ async function setStatus(convId, status) {
   return { ok: true };
 }
 
-module.exports = { waDigits, getSettings, publicInfo, openThread, onMessage, listThreads, threadMessages, replyAs, setStatus };
+const BOT_HANDOFF = {
+  en: 'I am not sure about that. Please press "Chat with our team" and a person will help you.',
+  ar: 'لست متأكدًا من ذلك. اضغط على "الدردشة مع الفريق" وسيساعدك أحد أفراد الفريق.',
+};
+
+function faqMatch(faq, text, lang) {
+  const words = String(text).toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2);
+  let best = null; let score = 0;
+  for (const f of faq) {
+    const q = String(lang === 'ar' ? f.q_ar || f.q_en : f.q_en || f.q_ar).toLowerCase();
+    const n = words.filter((w) => q.includes(w)).length;
+    if (n > score) { score = n; best = f; }
+  }
+  if (!best || score < 2) return null;
+  return lang === 'ar' ? best.a_ar || best.a_en : best.a_en || best.a_ar;
+}
+
+function botSystemPrompt(x, s, lang, faq) {
+  const lines = [
+    `You are ${x.bot_name || 'Erydu Assistant'}, the friendly help assistant of the ${x.app_name || 'Erydu'} app (language learning and school).`,
+    `Reply in ${lang === 'ar' ? 'Arabic' : 'the language the person writes in (English if unsure)'}. Keep answers under 80 words. Never invent prices, features or policies.`,
+    x.bot_instructions || '',
+    s && s.email ? `Support email: ${s.email}.` : '',
+    s && s.whatsapp_number ? `WhatsApp: ${waDigits(s.whatsapp_number)}.` : '',
+    s && (lang === 'ar' ? s.hours_ar || s.hours_en : s.hours_en || s.hours_ar) ? `Support hours: ${lang === 'ar' ? s.hours_ar || s.hours_en : s.hours_en || s.hours_ar}.` : '',
+    faq.length ? 'Known answers:\n' + faq.map((f) => `Q: ${f.q_en || f.q_ar}\nA: ${f.a_en || f.a_ar}`).join('\n') : '',
+    'If you cannot answer, or the person wants a human, tell them to press "Chat with our team".',
+  ];
+  return lines.filter(Boolean).join('\n');
+}
+
+/** AI helper reply. Falls back to the FAQ, then to "talk to the team", so it never fails the person. */
+async function ask(userId, message, history = [], lang = 'en') {
+  const text = String(message || '').trim().slice(0, 500);
+  if (!text) throw new Error('Write a question first');
+  lang = lang === 'ar' ? 'ar' : 'en';
+  const x = await getScreen();
+  if (!x.bot_enabled) throw new Error('The assistant is not available right now');
+  const limit = Number(x.bot_daily_limit) || 20;
+  try {
+    const [[c]] = await db.query('SELECT COUNT(*) AS n FROM support_bot_log WHERE user_id = ? AND created_at > (NOW() - INTERVAL 1 DAY)', [userId]);
+    if (c && Number(c.n) >= limit) {
+      return { answer: lang === 'ar' ? 'وصلت إلى حد الأسئلة لهذا اليوم. تحدث مع فريقنا مباشرة.' : 'You reached today\'s question limit. Please chat with our team.', limited: true };
+    }
+  } catch (e) { if (!isNoTable(e)) throw e; }
+  const s = await getSettings();
+  const faq = parseFaq(x.faq_json);
+  const past = (Array.isArray(history) ? history : []).slice(-6)
+    .filter((m) => m && (m.role === 'user' || m.role === 'assistant') && typeof m.content === 'string')
+    .map((m) => ({ role: m.role, content: m.content.slice(0, 500) }));
+  let answer = null; let source = 'ai';
+  try {
+    answer = await require('./aiChat').chat([{ role: 'system', content: botSystemPrompt(x, s, lang, faq) }, ...past, { role: 'user', content: text }], { maxTokens: 300 });
+  } catch (e) { console.error('[support] bot AI failed:', e.message); }
+  if (!answer) {
+    answer = faqMatch(faq, text, lang); source = 'faq';
+    if (!answer) { answer = BOT_HANDOFF[lang]; source = 'none'; }
+  }
+  try { await db.query('INSERT INTO support_bot_log (user_id, question, answer, source) VALUES (?, ?, ?, ?)', [userId, text, answer, source]); }
+  catch (e) { if (!isNoTable(e)) console.error('[support] bot log failed:', e.message); }
+  return { answer, source };
+}
+
+async function botLog(limit = 100) {
+  const [rows] = await db.query(
+    `SELECT l.id, l.question, l.answer, l.source, l.created_at, u.username
+     FROM support_bot_log l LEFT JOIN users u ON u.id = l.user_id ORDER BY l.id DESC LIMIT ?`,
+    [Math.min(Math.max(Number(limit) || 100, 1), 300)]);
+  return rows;
+}
+
+module.exports = { getScreen, parseFaq, cleanUrl, ask, botLog, botSystemPrompt, faqMatch, waDigits, getSettings, publicInfo, openThread, onMessage, listThreads, threadMessages, replyAs, setStatus };
