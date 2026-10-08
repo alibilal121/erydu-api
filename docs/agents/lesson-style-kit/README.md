@@ -1,4 +1,4 @@
-# Lesson Style Kit — Biology and Physics (Grade 12)
+# Lesson Style Kit — Biology, Physics, Mathematics, Arabic language, English, Islamic education
 
 **Owner's order (2026-10-03):** every future lesson must look and behave **exactly** like the reference lessons built in the style chat. The agent building a lesson **must not decide anything about design, structure, counts, wording style or technique.** Where this kit does not give an answer, the agent **STOPS and asks the owner** (see `00-COMMON-RULES.md` section 12).
 
@@ -41,7 +41,10 @@ physics/PHYSICS-INTAKE.md          book page -> spec -> art check
 physics/reference/section-2-1/     compat-safe reference generator (css.py, lay.py, gen.py) + JSON
 physics/reference/legacy/          older lessons (components only; see PHYSICS-RULES §9)
 physics/generated/                 facts, component catalogues, type scale (script-made)
-tools/                             audit_local.js, gates.py (mechanical gates: bio | phy | phyn) and the Chrome test scripts
+core/                              shared engine for the four NEW kits (core.py, core.css.tpl)
+math/ arabic/ english/ islamic/    the four NEW kits: <SUBJECT>-RULES.md, <SUBJECT>-INTAKE.md, gen.py (reference generator), checks.json, reference/<subject>.json (+ islamic/sources.json)
+NEW-KITS-COMMON-RULES.md           video rules V1–V8, fixed timeline, themes, learned rules, commands, gaps for the four NEW kits
+tools/                             audit_local.js, gates.py (bio | phy | phyn), gates2.py (math | arabic | english | islamic), Chrome test scripts (bio_test*, phy_test, kit_test)
 ```
 
 ## 4. Which lessons are the standard
@@ -61,3 +64,15 @@ tools/                             audit_local.js, gates.py (mechanical gates: b
 5. **Physics language.** The reference is Arabic + English (`i18n`). The owner said "only Arabic" about Biology. Default here: **Biology = Arabic only; Physics = Arabic + English as in the reference.** The owner may change Physics to Arabic only.
 6. **Not seen in the real app.** All tests were run in desktop Chrome. The mobile app has not been checked.
 7. **Art library is small.** Biology has one organelle's worth of sprites; Physics has only the capacitor drawings. New topics need new art (Art Request).
+
+## 7. The four new subject kits (added 2026-10-03)
+
+| Subject | Standard lesson (copy this) | Type | Video | Status |
+|---|---|---|---|---|
+| Mathematics | `math/gen.py` — the parabola y = a(x − h)² + k | G (function family) | 50 s graph story | built, 28 browser checks PASS (390 and 1000 px) |
+| Arabic language | `arabic/gen.py` — الفاعل | N-grammar | 50 s sentence story, role-coloured chips | built, 20 checks PASS |
+| English | `english/gen.py` — present perfect | G-grammar (LTR) | 50 s timeline story | built, 22 checks PASS |
+| Islamic education | `islamic/gen.py` — الصدق | V (value: verse + hadith) | 50 s geometric story, no figures | built, 21 checks PASS; **texts NOT VERIFIED, never publish the reference** |
+
+**The video is essential for every lesson in every subject** (`NEW-KITS-COMMON-RULES.md` §1; gates V1–V8). The new kits follow the same order of authority as §1 above, with their own `<SUBJECT>-RULES.md` in place of item 3, and `gates2.py` in place of `gates.py`.
+Read `NEW-KITS-COMMON-RULES.md` §7 for the known gaps: the references are style demonstrations (illustrative page numbers, content not checked by a teacher or against the books), only one lesson type per subject exists, and nothing has been seen in the real app.

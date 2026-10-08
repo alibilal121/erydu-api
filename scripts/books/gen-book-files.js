@@ -29,6 +29,12 @@ const DEFECTS = {
   physics: ['Plan and pilot lessons live in `docs/agents/books/physics-g12/` (agent `books-erydu`). Lessons `front-*` and `back-*` are book front/back matter (no quiz needed). All lessons currently have 0 interactive blocks: upgrade to the gold-lesson standard.'],
 };
 
+const KIT = { biology: 'biology/BIOLOGY-RULES.md', physics: 'physics/PHYSICS-RULES.md', math: 'math/MATH-RULES.md', arabic: 'arabic/ARABIC-RULES.md', 'arabic-grammar': 'arabic/ARABIC-RULES.md', english: 'english/ENGLISH-RULES.md', islamic: 'islamic/ISLAMIC-RULES.md' };
+function kitLine(subject) {
+  if (KIT[subject]) return "0b. **Style kit for this subject (owner's rules, wins over everything below): `docs/agents/lesson-style-kit/README.md`, then `docs/agents/lesson-style-kit/" + KIT[subject] + "`** (and `NEW-KITS-COMMON-RULES.md` for math/arabic/english/islamic). If this file and the kit disagree: STOP and report.";
+  return "0b. **Style kit:** none yet for this subject (`docs/agents/lesson-style-kit/README.md` lists the subjects with a kit). Do not invent a style: STOP and ask the owner.";
+}
+
 function structure(b) {
   const k = b.grade === 'g12' && known[b.subject];
   if (!k) {
@@ -103,6 +109,7 @@ A **book** = this subject in this grade (2 terms). A **unit** = one chapter of t
 Read these before you write anything:
 
 0. **\`docs/agents/specs/school-lesson-plan-2026-10.md\` (the lesson plan: look of lesson A + features of lesson B) and \`docs/agents/specs/school-book-text-rules.md\` — OWNER RULES: lesson text is the book's own text, word for word; nothing from any other source; every paragraph of the page range is included (nothing cut); images are redrawn to look similar. Read first; it overrides any "own words" wording below.**
+${kitLine(b.subject)}
 1. **\`docs/agents/specs/school-lesson-model-bio-g12-ch1-12.md\` — the owner's model lesson (Biology ch1-12, \`lesson-g12-bio-1-1-12\`): every lesson must look and be structured exactly like it.**
 2. \`docs/agents/specs/school-lesson-style-standard.md\` and \`examples/chemistry-g12-gold-lesson-1-1-04.json\` — older standard (interactive blocks); where it conflicts with item 1, see section 8 of the model document.
 3. Tools: \`scripts/school/build-lesson.js\` (builds the lesson from your spec; lectures only, with the cinematic explainer), \`scripts/audit-school-lesson.js <lesson.json> --lecture\`, \`scripts/school/check-lesson-coverage.js\` (verbatim + completeness check). Model lesson to copy: \`docs/agents/specs/examples/biology-g12-ch1-10-features-model-lesson.json\`.
@@ -126,7 +133,7 @@ ${known12 ? `### 4.2 Known defects to fix (found 2026-10-07)\n\n${DEFECTS[b.subj
 
 | Date | Agent | Unit / lessons | Book pages (from → to) | What was done | How (source + method) | Branch / PR | Audit + review | Not done / not verified | Text coverage (items in book pages vs in lesson) |
 |---|---|---|---|---|---|---|---|---|---|
-| _example 2026-10-08_ | _school-lesson-author_ | _ch5-03 … ch5-05_ | _p. 41 → p. 52_ | _3 lessons written_ | _read pages from the owner's PDF, text copied word for word, placed in the model lesson layout_ | _agent/school-lesson-author/${b.subject}-${b.grade}-ch5 / #000_ | _audit PASS; school-qa pending_ | _figures on p. 47 not redrawn_ | _paragraphs 14/14, tables 2/2, figures 3/3_ |
+| _example 2026-10-08_ | _school-lesson-author_ | _ch5-03 … ch5-05_ | _p. 41 → p. 52_ | _3 lessons written_ | _read pages from the owner's PDF, text copied word for word from the owner's PDF pages, placed in the model lesson layout_ | _agent/school-lesson-author/${b.subject}-${b.grade}-ch5 / #000_ | _audit PASS; school-qa pending_ | _figures on p. 47 not redrawn_ | _paragraphs 14/14, tables 2/2, figures 3/3_ |
 
 Rules for the log:
 - **Book pages** = the printed page numbers the lesson covers (from the page of the section title to the last page of the section). One row per lesson batch.
