@@ -140,6 +140,20 @@ async function dailyStatus(user) {
  * Express middleware (after `auth`). `resolveLessonId(req)` returns the lesson
  * being opened. Course resolution reuses the same lesson → course lookup.
  */
+/** True when the learner already completed this lesson (replays are never "new lessons"). */
+async function hasCompletedLesson(userId, lessonId) {
+  try {
+    const [[row]] = await db.query('SELECT completed_lessons FROM learning_progress WHERE user_id = ?', [userId]);
+    if (!row || row.completed_lessons == null) return false;
+    let list = row.completed_lessons;
+    if (typeof list === 'string') { try { list = JSON.parse(list); } catch { return false; } }
+    return Array.isArray(list) && list.map(String).includes(String(lessonId));
+  } catch (e) {
+    if (e.code === 'ER_NO_SUCH_TABLE') return false;
+    throw e;
+  }
+}
+
 function requireDailyLessonSlot(resolveLessonId) {
   return async (req, res, next) => {
     try {
@@ -151,6 +165,8 @@ function requireDailyLessonSlot(resolveLessonId) {
       const lessonId = await resolveLessonId(req);
       if (!lessonId) return next();
       if (await SubscriptionService.isPro(user.userId)) return next();
+      // The allowance is for NEW lessons: replaying a finished lesson (or one the level setup opened past) is free.
+      if (await hasCompletedLesson(user.userId, lessonId)) return next();
       // Lessons of a course the learner bought are not part of the free allowance.
       const courseId = await courseIdForLesson(lessonId);
       if (courseId && !(await isCourseFree(courseId)) && (await PaymentService.userHasAccess(user.userId, courseId))) return next();
@@ -196,6 +212,7 @@ const lessonFromParam = (name = 'lessonId') => (req) => req.params[name];
 const lessonFromExerciseParam = (name = 'id') => (req) => lessonIdForExercise(req.params[name]);
 
 module.exports = {
+  hasCompletedLesson,
   isEnforced,
   isCourseFree,
   hasCourseAccess,
