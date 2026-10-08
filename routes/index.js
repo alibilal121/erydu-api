@@ -101,6 +101,7 @@ router.use('/enrollment', require('./enrollRoutes'));
 router.use('/onboarding', require('./onboardingRoutes')); // school status, level test, weekly word goal
 router.use('/library', require('./userBooksRoutes')); // a learner's own uploaded books
 router.use('/clips', require('./clipRoutes'));
+router.use('/learning', require('./unitStoryRoutes'));
 router.use('/learning', learningRoutes);
 router.use('/learning', pushRoutes);
 router.use('/learning', require('./learning-aliases'));
