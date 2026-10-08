@@ -20,7 +20,7 @@ function mailHtml(username, link) {
   <p>Hi ${String(username).replace(/[<>&]/g, '')}, tap the button to confirm your email for Erydu.</p>
   <p><a href="${link}" style="background:#059669;color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:bold">Confirm email</a></p>
   <p style="color:#666;font-size:13px">The link works for 48 hours. If you did not create an account, ignore this email.</p>
-  <hr><div dir="rtl" style="text-align:right"><h3>أكّد بريدك الإلكتروني</h3><p>اضغط على الزر لتأكيد بريدك في إيريدو. الرابط صالح 48 ساعة.</p></div></div>`;
+  <hr><div dir="rtl" style="text-align:right"><h3>أكّد بريدك الإلكتروني</h3><p>اضغط على الزر لتأكيد بريدك في اريدو. الرابط صالح 48 ساعة.</p></div></div>`;
 }
 
 /** Creates (or refreshes) the token and mails it. Never throws. */
