@@ -82,6 +82,7 @@ describe('requireDailyLessonSlot', () => {
     getGameSettings.mockResolvedValue(settings());
     db.query
       .mockResolvedValueOnce([[]])                                  // no subscription row
+      .mockResolvedValueOnce([[]])                                  // no progress row
       .mockResolvedValueOnce([[{ course_id: 'c1' }]])               // lesson → course
       .mockResolvedValueOnce([[{ is_free: 1, price: 0 }]])          // course is free
       .mockResolvedValueOnce([{ affectedRows: 1 }]);                // slot claimed
@@ -92,6 +93,7 @@ describe('requireDailyLessonSlot', () => {
   test('second different lesson the same day is refused with a clear code', async () => {
     getGameSettings.mockResolvedValue(settings());
     db.query
+      .mockResolvedValueOnce([[]])
       .mockResolvedValueOnce([[]])
       .mockResolvedValueOnce([[{ course_id: 'c1' }]])
       .mockResolvedValueOnce([[{ is_free: 1, price: 0 }]])
@@ -109,6 +111,7 @@ describe('requireDailyLessonSlot', () => {
     getGameSettings.mockResolvedValue(settings());
     db.query
       .mockResolvedValueOnce([[]])
+      .mockResolvedValueOnce([[]])
       .mockResolvedValueOnce([[{ course_id: 'c1' }]])
       .mockResolvedValueOnce([[{ is_free: 1, price: 0 }]])
       .mockResolvedValueOnce([{ affectedRows: 0 }])
@@ -116,10 +119,20 @@ describe('requireDailyLessonSlot', () => {
     expect((await run({ user: { userId: 1, role: 'user' } })).status).toBe('next');
   });
 
+  test('replaying a lesson the learner already completed is free and uses no slot', async () => {
+    getGameSettings.mockResolvedValue(settings());
+    db.query
+      .mockResolvedValueOnce([[]])                                  // no subscription
+      .mockResolvedValueOnce([[{ completed_lessons: JSON.stringify(['L2', 'L1']) }]]);
+    expect((await run({ user: { userId: 1, role: 'user' } })).status).toBe('next');
+    expect(sqls().some((q) => q.includes('lesson_daily_unlocks'))).toBe(false);
+  });
+
   test('a lesson of a purchased course is outside the free allowance', async () => {
     getGameSettings.mockResolvedValue(settings());
     PaymentService.userHasAccess.mockResolvedValue(true);
     db.query
+      .mockResolvedValueOnce([[]])
       .mockResolvedValueOnce([[]])
       .mockResolvedValueOnce([[{ course_id: 'c9' }]])
       .mockResolvedValueOnce([[{ is_free: 0, price: 20 }]]);
@@ -130,6 +143,7 @@ describe('requireDailyLessonSlot', () => {
   test('does not block learners before the migration is applied', async () => {
     getGameSettings.mockResolvedValue(settings());
     db.query
+      .mockResolvedValueOnce([[]])
       .mockResolvedValueOnce([[]])
       .mockResolvedValueOnce([[{ course_id: 'c1' }]])
       .mockResolvedValueOnce([[{ is_free: 1, price: 0 }]])
