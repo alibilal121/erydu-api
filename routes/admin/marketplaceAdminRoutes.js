@@ -244,17 +244,14 @@ router.post('/orders/:orderId/refund', wrap(async (req, res) => {
   if (!order.book_id) return res.status(400).json({ error: 'Order is not a marketplace book' });
   if (order.status === 'refunded') return res.status(400).json({ error: 'Already refunded' });
 
-  const [[book]] = await db.query('SELECT id, creator_id FROM marketplace_books WHERE id = ?', [order.book_id]);
-  if (!book) return res.status(404).json({ error: 'Book not found' });
-
-  const id = 'rf_' + require('crypto').randomBytes(10).toString('hex');
-  await db.query(
-    `INSERT INTO marketplace_refunds (id, order_id, book_id, buyer_id, creator_id, amount, currency, reason, refunded_by)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-    [id, order.id, order.book_id, order.user_id, book.creator_id, order.amount, order.currency, reason || null, req.user.userId]
-  );
-  await db.query('UPDATE orders SET status = "refunded" WHERE id = ?', [order.id]);
-  await db.query('DELETE FROM marketplace_purchases WHERE user_id = ? AND book_id = ?', [order.user_id, order.book_id]);
+  // One shared refund path: Stripe money back first, then status, purchase and earning.
+  let id = null;
+  try {
+    const out = await require('../../services/paymentService').refundOrder(order.id, reason || null, req.user.userId);
+    id = out && out.refund_id;
+  } catch (e) {
+    return res.status(400).json({ error: e.message });
+  }
 
   // Notify buyer + creator
   try {

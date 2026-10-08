@@ -139,3 +139,27 @@ describe('refundOrder', () => {
     expect(mockRefundsCreate).toHaveBeenCalledWith({ payment_intent: 'pi_1' }, { idempotencyKey: 'refund_ord_1' });
   });
 });
+
+describe('refund of a marketplace book order', () => {
+  const bookOrder = { id: 'ord_bk_1', user_id: 7, course_id: null, book_id: 'b1', bundle_id: null, amount: '5.00', currency: 'USD', status: 'paid' };
+
+  test('takes the book back and cancels the unpaid creator earning', async () => {
+    db.query.mockImplementation(async (sql) => {
+      if (String(sql).includes('SELECT creator_id FROM marketplace_books')) return [[{ creator_id: 3 }]];
+      if (String(sql).includes('COUNT(*) AS n FROM creator_earnings')) return [[{ n: 0 }]];
+      return [{ affectedRows: 1 }];
+    });
+    const r = await PaymentService._applyRefund(bookOrder, 'test', 1);
+    const q = db.query.mock.calls.map((c) => String(c[0]));
+    expect(r.refund_id).toMatch(/^rf_/);
+    expect(q.some((x) => x.includes('DELETE FROM marketplace_purchases WHERE user_id'))).toBe(true);
+    expect(q.some((x) => x.includes('DELETE FROM creator_earnings WHERE order_id = ? AND paid_at IS NULL'))).toBe(true);
+    expect(q.some((x) => x.includes('INSERT INTO marketplace_refunds'))).toBe(true);
+  });
+
+  test('a second refund of the same order does nothing', async () => {
+    db.query.mockResolvedValueOnce([{ affectedRows: 0 }]);
+    expect((await PaymentService._applyRefund(bookOrder, 'again', 1)).message).toBe('Already refunded');
+    expect(db.query).toHaveBeenCalledTimes(1);
+  });
+});
