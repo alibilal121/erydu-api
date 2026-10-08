@@ -1,4 +1,4 @@
-"""ch2-05: full kit structure, book text and owner-authorized real photography."""
+"""ch2-05: full kit structure, book text and original HTML/CSS kit visuals."""
 import pathlib, json, sys
 ROOT = pathlib.Path(__file__).resolve().parent
 base = (ROOT / 'base-template.py').read_text()
@@ -8,11 +8,18 @@ src = json.loads((ROOT / 'source-arabic.json').read_text())
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'generated'
 OUT.mkdir(parents=True, exist_ok=True)
 para, call, game, quiz, match = [n[x] for x in ['para', 'call', 'game', 'quiz', 'match']]
-def photo(kind, caption):
-    return '<div class="ep-photo ep-' + kind + '" role="img" aria-label="' + caption + '"></div>'
-sem = photo('sem', 'صورة مجهر إلكتروني لبشرة ورقة نبات التبغ الزيني')
-stoma = photo('stoma', 'صورة مجهرية لبشرة ورقة نبات الزيبرينا تظهر الثغور')
-root = photo('root', 'صورة مجهرية فلورية للشعيرات الجذرية في نبات الأرابيدوبسيس')
+def diagram(kind, label):
+    cells=''.join('<i class="ep-cell"><i class="ep-nucleus"></i></i>' for _ in range(6))
+    if kind == 'row':
+        inside='<div class="ep-row">'+cells+'</div><span class="ep-label">صف واحد من الخلايا المتاخمة</span>'
+    elif kind == 'guard':
+        inside='<div class="ep-row ep-surround">'+cells+'</div><i class="ep-guard ep-left"></i><i class="ep-guard ep-right"></i><i class="ep-gas ep-gas1"></i><i class="ep-gas ep-gas2"></i><span class="ep-label">أزواج من الخلايا الحارسة</span>'
+    else:
+        inside='<div class="ep-root-body">'+cells+'</div><i class="ep-water ep-water1"></i><i class="ep-water ep-water2"></i><i class="ep-water ep-water3"></i><span class="ep-label">امتصاص الماء والأملاح المذابة في الجذور</span>'
+    return '<div class="ep-diagram ep-kind-'+kind+'" role="img" aria-label="'+label+'">'+inside+'</div>'
+sem = diagram('row', 'رسم تخطيطي لصف واحد من خلايا البشرة المتاخمة')
+stoma = diagram('guard', 'رسم تخطيطي لزوج من الخلايا الحارسة وتبادل الغازات')
+root = diagram('water', 'رسم تخطيطي لامتصاص الماء في الجذر')
 terms = [
     ('نسيج البشرة', 'هو النسيج الذي يغطي النبات.'),
     ('البشرة المستديمة', 'تتكون البشرة عادة من صف واحد من الخلايا المتاخمة.'),
@@ -64,35 +71,40 @@ c = dict(title=src['title'],nexttitle='النسيج الوعائي — الخش�
     pred=['ص 56: كيف تكون خلايا البشرة؟','متباعدة','مسطحة ومتراصة','منعدمة','تكون خلايا البشرة مسطحة ومتراصة حيث تنعدم المسافات البينية.'])
 j = n['build'](c)
 h = j['layout']['html'].replace('استكشف مستويات التنظيم','قارن مواقع نسيج البشرة').replace('مراحل التنظيم والتجدد','مقارنة الساق والأوراق والجذور').replace('افتح المرحلة الثانية ثم الثالثة وراقب تغير الرسم؛ المرحلة الأخيرة المفتوحة لها الأولوية.','افتح الموقع الثاني ثم الثالث للمقارنة؛ الموقع الأخير المفتوح له الأولوية. ليست هذه مراحل زمنية.')
-h = h.replace('اضغط على المصطلح ليضيء موضعه. الرسوم تخطيطية وليست مقياسًا لأحجام الخلايا.','اضغط على المصطلح لتضيء صورته. الصور مجهرية حقيقية؛ الألوان والتكبير تختلف باختلاف طريقة التصوير.').replace('افتح كل بطاقة لتشاهد الرسم. تبدأ الحركة عند فتح البطاقة.','افتح كل بطاقة لتشاهد الصورة. تبدأ الحركة عند فتح البطاقة.')
 old = '<div class="bc-chips">' + ''.join('<span>'+x+'</span>' for x in ['الأجزاء','الخلايا','التنظيم','الوظيفة','التخصص','الدراسة']) + '</div>'
 h = h.replace(old,'<div class="bc-chips">'+''.join('<span>'+x+'</span>' for x in ['البشرة','صف واحد','التراص','الحماية','الغازات','الماء'])+'</div>')
-# Real photography occupies the existing hero artwork and lab/video visual slots.
+# Native kit artwork only: no external images, image URLs or photograph gallery.
 hero = '<div class="ho" aria-hidden="true"><div class="hc"></div><div class="hn"></div><div class="hl hl1"></div><div class="hl hl2"></div><div class="hl hl3"></div></div>'
 h = h.replace(hero, '<div class="ep-hero">'+sem+'</div>')
-gallery = '<section class="ep-gallery"><h2>صور مجهرية حقيقية — للاطلاع</h2>' + ''.join('<div class="ep-card">'+a+'<p>'+t+'</p></div>' for a,t in [(sem,'بشرة ورقة نبات التبغ الزيني — تصوير بالمجهر الإلكتروني.'),(stoma,'بشرة ورقة نبات الزيبرينا — تصوير بالمجهر الضوئي، وتظهر الثغور.'),(root,'الشعيرات الجذرية في نبات الأرابيدوبسيس — تصوير مجهري فلوري.')]) + '<p>الصور أمثلة توضيحية، وليست صور الكتاب أو مقياسًا ثابتًا للأحجام. لا توجد أسئلة مقوّمة عن التعرف إلى هذه الصور.</p><p class="ep-credit">المصدر: ويكيميديا كومنز. صورة البشرة: لويزا هوارد، مرفق المجهر الإلكتروني بدارتموث، ملكية عامة. صورة الثغور: آيو أوف ذا ستورم، إهداء للملكية العامة. صورة الجذر: جي لنس ميكروسكوبيست، ميغان غيربر، المشاع الإبداعي نسبة المصنف 4.0. الصور الأصلية محفوظة دون تعديل.</p></section>'
-h = h.replace('<section class="ph-practice">',gallery+'<section class="ph-practice">')
 j['layout']['html'] = h
-j['layout']['css'] += '''
-.lesson-custom-scope .ep-photo{background-size:contain;background-repeat:no-repeat;background-position:center;width:100%;height:100%;min-height:8rem;border-radius:.8rem}
-.lesson-custom-scope .ep-sem{background-image:url("/school-media/biology/ch2-05/leaf-epidermis.jpg")}
-.lesson-custom-scope .ep-stoma{background-image:url("/school-media/biology/ch2-05/zebrina-stomata.jpeg")}
-.lesson-custom-scope .ep-root{background-image:url("/school-media/biology/ch2-05/arabidopsis-root-hairs.jpg")}
-.lesson-custom-scope .ep-hero{width:12rem;height:9rem;margin:1rem auto}
-.lesson-custom-scope .story-scene>.ep-photo{width:88%;height:70%;min-height:0;flex:1;animation:ep-zoom 10s ease-in-out infinite alternate}
-.lesson-custom-scope .concept-part>.ep-photo{width:100%;height:7rem;min-height:0}
-.lesson-custom-scope .concept-state>.ep-photo{width:100%;height:9rem;min-height:0}
-.lesson-custom-scope .mini>.ep-photo{height:10rem;width:100%;min-height:0}
-.lesson-custom-scope .ep-gallery{padding:1.2rem;background:var(--card);border:1px solid var(--line);border-radius:1rem;margin:1rem 0}
-.lesson-custom-scope .ep-card{margin:1rem 0;border:1px solid var(--line);border-radius:1rem;padding:1rem}
-.lesson-custom-scope .ep-card>.ep-photo{height:16rem}
-.lesson-custom-scope .ep-gallery p{line-height:2}
-.lesson-custom-scope .ep-credit{font-size:.9rem}
-.lesson-custom-scope .bc-pause[open]~.bs .ep-photo{animation-play-state:paused}
-@keyframes ep-zoom{0%{transform:scale(1)}100%{transform:scale(1.06)}}
-@media(max-width:600px){.lesson-custom-scope .ep-card>.ep-photo{height:12rem}.lesson-custom-scope .concept-part>.ep-photo{height:6rem}.lesson-custom-scope .story-scene>.ep-photo{width:96%}}
-@media(prefers-reduced-motion:reduce){.lesson-custom-scope .ep-photo{animation:none!important}}
-'''
+j['layout']['css'] += """
+.lesson-custom-scope .ep-diagram{position:relative;width:26em;height:16em;flex:none;box-sizing:border-box;direction:ltr}
+.lesson-custom-scope .ep-row{position:absolute;left:1em;right:1em;top:5em;height:5em;display:flex;gap:0;overflow:hidden;border-radius:.6em}
+.lesson-custom-scope .ep-cell{position:relative;display:block;flex:1;background:linear-gradient(135deg,#ecfccb,#bef264);border:.18em solid #166534;box-sizing:border-box}
+.lesson-custom-scope .ep-nucleus{position:absolute;left:40%;top:40%;width:.8em;height:.8em;border-radius:50%;background:#6a55c7}
+.lesson-custom-scope .ep-label{position:absolute;left:0;right:0;bottom:.4em;text-align:center;direction:rtl;font-size:1.2em;color:#fde7b0;line-height:1.6}
+.lesson-custom-scope .ep-surround{top:3em;height:8em;opacity:.45}
+.lesson-custom-scope .ep-guard{position:absolute;top:4em;width:3.4em;height:6em;border:.3em solid #166534;background:linear-gradient(135deg,#a3e635,#65a30d);border-radius:55%;box-sizing:border-box}
+.lesson-custom-scope .ep-left{left:8.5em;transform:rotate(15deg)}
+.lesson-custom-scope .ep-right{right:8.5em;transform:rotate(-15deg)}
+.lesson-custom-scope .ep-gas{position:absolute;left:12em;top:1em;width:.8em;height:.8em;border-radius:50%;background:#fbbf24;animation:ep-gas-flow 4s ease-in-out infinite}
+.lesson-custom-scope .ep-gas2{animation-delay:2s}
+.lesson-custom-scope .ep-root-body{position:absolute;left:9em;top:1em;width:8em;height:10em;display:flex;flex-direction:column;border-radius:0 0 50% 50%;overflow:hidden;border:.3em solid #166534;box-sizing:border-box}
+.lesson-custom-scope .ep-water{position:absolute;left:2em;top:3em;width:1em;height:1em;border-radius:50% 50% 50% 0;background:#38bdf8;border:.12em solid #0284c7;animation:ep-water-flow 4s ease-in-out infinite}
+.lesson-custom-scope .ep-water2{top:6em;animation-delay:1s}
+.lesson-custom-scope .ep-water3{top:9em;animation-delay:2s}
+.lesson-custom-scope .ep-hero{font-size:.48rem;width:26em;margin:1rem auto}
+.lesson-custom-scope .ep-hero .ep-label{color:#fff}
+.lesson-custom-scope .concept-part .ep-diagram{font-size:.3rem}
+.lesson-custom-scope .concept-state .ep-diagram{font-size:.45rem}
+.lesson-custom-scope .mini .ep-diagram{font-size:.6rem}
+.lesson-custom-scope .ep-diagram .ep-gas,.lesson-custom-scope .ep-diagram .ep-water{animation-play-state:paused}
+.lesson-custom-scope .story-scene .ep-gas,.lesson-custom-scope .story-scene .ep-water,.lesson-custom-scope .pt[open] .ep-gas,.lesson-custom-scope .pt[open] .ep-water{animation-play-state:running}
+@keyframes ep-gas-flow{0%{transform:translateY(0);opacity:0}20%{opacity:1}80%{opacity:1}100%{transform:translateY(8em);opacity:0}}
+@keyframes ep-water-flow{0%{transform:translateX(0);opacity:0}20%{opacity:1}80%{opacity:1}100%{transform:translateX(7em);opacity:0}}
+@media(max-width:600px){.lesson-custom-scope .mini .ep-diagram{font-size:.5rem}.lesson-custom-scope .concept-state .ep-diagram{font-size:.32rem}}
+@media(prefers-reduced-motion:reduce){.lesson-custom-scope .ep-gas,.lesson-custom-scope .ep-water{animation:none!important}}
+"""
 name='lesson-g12-bio-1-2-05'
 (OUT/(name+'.json')).write_text(json.dumps(j,ensure_ascii=False,indent=2))
 # Text/visual preview: games must additionally be tested in the real React renderer.

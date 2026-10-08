@@ -86,9 +86,9 @@ Short form of the rules:
 | ch2-03 | 3 | تصنيف الأنسجة النباتية | | |
 | ch2-04 | 4 | النسيج الأساس | | |
 | ch2-05 | 5 | نسيج البشرة | 56; epidermis rows 52, 58 | [epidermis publication](../../lesson-style-kit/biology/epidermis/publication.md) |
-| ch2-06 | 6 | النسيج الوعائي — الخشب | | |
-| ch2-07 | 7 | النسيج الوعائي — اللحاء | | |
-| ch2-08 | 8 | الأنسجة الحيوانية — مقدمة | | |
+| ch2-06 | 6 | النسيج الوعائي — الخشب | 56–57; tables 52/58 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
+| ch2-07 | 7 | النسيج الوعائي — اللحاء | 57–58 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
+| ch2-08 | 8 | الأنسجة الحيوانية — مقدمة | 59 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
 | ch2-09 | 9 | النسيج الظهاري البسيط | | |
 | ch2-10 | 10 | النسيج الظهاري المطبق | | |
 | ch2-11 | 11 | النسيج الضام — الخلايا والآلياف | | |
@@ -174,7 +174,7 @@ The "Book pages" column is empty on purpose: the agent that works on a lesson fi
 |---|---|---|---|---|---|---|---|---|---|
 | _example 2026-10-08_ | _school-lesson-author_ | _ch5-03 … ch5-05_ | _p. 41 → p. 52_ | _3 lessons written_ | _text copied word for word from the owner's PDF pages, placed in the model lesson layout_ | _agent/school-lesson-author/biology-g12-ch5 / #000_ | _audit PASS; school-qa pending_ | _figures on p. 47 not redrawn_ | _paragraphs 14/14, tables 2/2, figures 3/3_ |
 
-| 2026-10-08 | Codex | ch2-05 نسيج البشرة | p56; epidermis rows p52/p58 | Full kit lesson published, 31 blocks / 22 activities / 13 graded / 3 labs / 50s video; real microscopy | Owner PDF verbatim teaching text; topic generator and licensed original images | feat/biology-ch2-05-epidermis | gates/audit PASS; 13 graded paths PASS; 487 API tests PASS; live reader verified | teacher/school-qa/physical phone pending | 5/5 non-title source units verified |
+| 2026-10-08 | Codex | ch2-05 نسيج البشرة | p56; epidermis rows p52/p58 | Full kit lesson published, 31 blocks / 22 activities / 13 graded / 3 labs / 50s video; native HTML/CSS visuals (photo version superseded) | Owner PDF verbatim teaching text; topic generator and native CSS diagrams | feat/biology-ch2-05-epidermis | gates/audit PASS; 13 graded paths PASS; 487 API tests PASS; live reader verified | teacher/school-qa/physical phone pending | 5/5 non-title source units verified |
 
 Rules for the log:
 - **Book pages** = the printed page numbers the lesson covers (from the page of the section title to the last page of the section). One row per lesson batch.
@@ -194,5 +194,5 @@ Rules for the log:
 
 ### Interactive kit handoff — 2026-10-08
 
-ch2-01–04 were completed previously in PR #262 and skipped at the owner's request. ch2-05 is now published with the full kit and real images. Existing published placeholders elsewhere are not completed kit lessons. **Next: ch2-06 النسيج الوعائي — الخشب, printed pages 56–57 before phloem.** See [NEXT-LESSON.md](NEXT-LESSON.md) for the exact continuation, source branch, publication evidence and checks.
+ch2-01–04 were completed previously in PR #262 and skipped at the owner's request. ch2-05 now uses native HTML/CSS visuals; ch2-06–08 are also published with the full kit. Existing published placeholders elsewhere are not completed kit lessons. **Next: ch2-09 النسيج الظهاري البسيط, printed pages 59–62.** See [NEXT-LESSON.md](NEXT-LESSON.md) for the exact continuation, source branch, publication evidence and checks.
 
