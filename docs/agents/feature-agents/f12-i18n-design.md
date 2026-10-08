@@ -46,3 +46,11 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Audit status (2026-10-08)
+- Safety: not frozen; no open issue or PR labeled freeze was returned for the four repositories.
+- Selected task: issue #101, audit which languages and keys are incomplete.
+- API verification: services/translateService.js is readable on main; it returns an empty string for blank input, joins Google Translate segments on a valid array response, returns the source text for an unexpected response shape, and returns null after logging on request failure.
+- Client audit blocker: GitHub code search returned no readable results for i18n, locale, LocaleContext, LocaleProvider, rtl, tailwind.config.js, or tokens.dart in the client repositories. Exact locale file paths and contents were therefore not verified; missing-key counts, untranslated-value examples, and non-Arabic RTL findings are not claimed.
+- Checks: repository/issue/PR/file reads completed; npm, flutter, builds, tests, and CI were not run.
