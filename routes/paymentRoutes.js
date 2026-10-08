@@ -79,7 +79,7 @@ router.put('/admin/settings', async (req, res) => {
       await db.query(`UPDATE payment_settings SET ${updates.join(', ')} WHERE id = 1`, params);
     }
     const [rows] = await db.query('SELECT * FROM payment_settings WHERE id = 1');
-    res.json({ ...rows[0], stripe_secret_key: rows[0].stripe_secret_key ? '***' : null });
+    res.json({ ...rows[0], stripe_secret_key: rows[0].stripe_secret_key ? '***' : null, stripe_webhook_secret: rows[0].stripe_webhook_secret ? '***' : null });
   } catch (err) { res.status(500).json({ error: err.message }); }
 });
 
@@ -94,7 +94,8 @@ router.get('/admin/revenue', async (req, res) => {
 // Orders list
 router.get('/admin/orders', async (req, res) => {
   try {
-    const { status, course_id, search, limit = 100 } = req.query;
+    const { status, course_id, search } = req.query;
+    const limit = Math.min(Math.max(parseInt(req.query.limit, 10) || 100, 1), 500);
     let q = `
       SELECT o.*, u.username, u.email, c.name AS course_name, c.icon AS course_icon
       FROM orders o
@@ -110,7 +111,7 @@ router.get('/admin/orders', async (req, res) => {
       params.push(`%${search}%`, `%${search}%`, `%${search}%`);
     }
     q += ' ORDER BY o.created_at DESC LIMIT ?';
-    params.push(parseInt(limit));
+    params.push(limit);
     const [rows] = await db.query(q, params);
     res.json(rows);
   } catch (err) { res.status(500).json({ error: err.message }); }
@@ -205,16 +206,7 @@ router.post('/webhook/stripe', express.raw({ type: 'application/json' }), async 
       return res.status(400).send(`Webhook Error: ${err.message}`);
     }
 
-    if (event.type === 'checkout.session.completed') {
-      const session = event.data.object;
-      const orderId = session.client_reference_id || session.metadata?.order_id;
-      if (orderId) {
-        await PaymentService.markOrderPaid(orderId, {
-          stripePaymentIntent: session.payment_intent,
-          method: 'stripe',
-        });
-      }
-    }
+    await PaymentService.handleStripeEvent(event);
 
     res.json({ received: true });
   } catch (err) {
