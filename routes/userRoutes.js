@@ -19,6 +19,33 @@ router.post('/login', authLimiter, recaptcha({ protect: 'login' }), userControll
 router.post('/login/verify-2fa', authLimiter, userController.verify2FA);
 router.get('/profile', auth, userController.getProfile);
 
+// ── Email verification (new accounts only; never blocks the learner) ──
+router.get('/verify-email', async (req, res) => {
+  const ok = await require('../services/emailVerificationService').verify(String(req.query.token || ''));
+  res.status(ok ? 200 : 400).type('html').send(
+    `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+     <body style="font-family:Arial,sans-serif;text-align:center;padding:48px 20px">
+     <h2>${ok ? 'Email confirmed ✅' : 'This link is not valid or has expired'}</h2>
+     <p dir="rtl">${ok ? 'تم تأكيد بريدك الإلكتروني ✅' : 'الرابط غير صالح أو انتهت صلاحيته'}</p>
+     <p><a href="https://erydu.com">erydu.com</a></p></body>`
+  );
+});
+
+router.get('/me/email-status', auth, async (req, res) => {
+  try { res.json({ verified: await require('../services/emailVerificationService').isVerified(req.user.userId) }); }
+  catch (e) { res.status(500).json({ error: e.message }); }
+});
+
+router.post('/resend-verification', authLimiter, auth, async (req, res) => {
+  try {
+    const V = require('../services/emailVerificationService');
+    if (await V.isVerified(req.user.userId)) return res.json({ verified: true });
+    const [[u]] = await db.query('SELECT email, username FROM users WHERE id = ?', [req.user.userId]);
+    const r = await V.sendFor(req.user.userId, u.email, u.username);
+    res.json({ sent: !!r.sent, too_soon: !!r.tooSoon });
+  } catch (e) { res.status(500).json({ error: e.message }); }
+});
+
 // ── GET /users/me ──
 router.get('/me', auth, async (req, res) => {
   try {

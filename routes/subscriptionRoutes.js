@@ -3,6 +3,8 @@
 //   GET  /api/subscriptions/me               my Pro status + today's free-lesson counter
 //   POST /api/subscriptions/checkout         { plan_code } → Stripe Checkout url
 //   POST /api/subscriptions/portal           → Stripe billing portal url
+//   POST /api/subscriptions/apple/transaction  iPhone app sends the signed Apple purchase
+//   POST /api/subscriptions/apple/notifications  Apple server notifications (no login; signature checked)
 //   GET  /api/subscriptions/members          Pro members who chose to be shown (opt-in)
 //   GET|PUT /api/subscriptions/me/public     my "show me in Pro members" choice
 //   GET|POST /api/subscriptions/refund       my latest refund request / ask for a refund
@@ -13,13 +15,18 @@ const db = require('../config/database');
 const auth = require('../middleware/auth');
 const adminOnly = require('../middleware/adminOnly');
 const Subs = require('../services/subscriptionService');
+const Apple = require('../services/appleIapService');
 const { dailyStatus } = require('../services/entitlementService');
 const { getGameSettings } = require('../utils/gameSettings');
 
 router.get('/plans', async (req, res) => {
   try {
-    const [plans, s] = await Promise.all([Subs.listPlans(), getGameSettings()]);
-    res.json({ plans, free_daily_lessons: s.free_daily_lessons });
+    const [plans, s, prods, apple] = await Promise.all([Subs.listPlans(), getGameSettings(), Apple.listProducts(), Apple.getSettings()]);
+    const withApple = plans.map((p) => {
+      const ap = prods.find((x) => x.plan_code === p.code);
+      return { ...p, apple_product_id: apple && apple.is_enabled && ap ? ap.product_id : null };
+    });
+    res.json({ plans: withApple, free_daily_lessons: s.free_daily_lessons });
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
@@ -41,6 +48,25 @@ router.post('/checkout', auth, async (req, res) => {
 router.post('/portal', auth, async (req, res) => {
   try { res.json(await Subs.createPortal(req.user.userId)); }
   catch (e) { res.status(400).json({ error: e.message }); }
+});
+
+// ── Apple in-app purchase ───────────────────────────────────
+router.post('/apple/transaction', auth, async (req, res) => {
+  try {
+    const jws = String((req.body && req.body.signed_transaction) || '');
+    if (!jws) return res.status(400).json({ error: 'signed_transaction required' });
+    res.json(await Apple.claimTransaction(req.user.userId, jws));
+  } catch (e) { res.status(400).json({ error: e.message }); }
+});
+
+router.post('/apple/notifications', async (req, res) => {
+  try {
+    await Apple.handleNotification(req.body && req.body.signedPayload);
+    res.json({ ok: true });
+  } catch (e) {
+    console.warn('[apple] notification rejected:', e.message);
+    res.status(400).json({ error: 'rejected' });
+  }
 });
 
 // ── Pro members strip (opt-in) ──────────────────────────────
@@ -186,6 +212,37 @@ router.post('/admin/revoke', async (req, res) => {
     const userId = Number(req.body && req.body.user_id);
     if (!userId) return res.status(400).json({ error: 'user_id required' });
     res.json(await Subs.revokeManual(userId));
+  } catch (e) { res.status(500).json({ error: e.message }); }
+});
+
+router.get('/admin/apple', async (req, res) => {
+  try {
+    const [settings, products] = await Promise.all([Apple.getSettings(), Apple.listProducts()]);
+    res.json({ settings: settings || { is_enabled: 0, bundle_id: '', app_apple_id: null }, products });
+  } catch (e) { res.status(500).json({ error: e.message }); }
+});
+
+router.put('/admin/apple', async (req, res) => {
+  try {
+    const b = req.body || {};
+    const bundle = String(b.bundle_id || '').trim();
+    if (b.is_enabled && !/^[A-Za-z0-9.-]{3,150}$/.test(bundle)) return res.status(400).json({ error: 'Enter the app bundle id, for example com.erydu.app' });
+    const appId = b.app_apple_id ? Number(b.app_apple_id) : null;
+    if (b.app_apple_id && !Number.isInteger(appId)) return res.status(400).json({ error: 'App Apple ID must be a number' });
+    await db.query(
+      `INSERT INTO apple_iap_settings (id, is_enabled, bundle_id, app_apple_id) VALUES (1, ?, ?, ?)
+       ON DUPLICATE KEY UPDATE is_enabled = VALUES(is_enabled), bundle_id = VALUES(bundle_id), app_apple_id = VALUES(app_apple_id)`,
+      [b.is_enabled ? 1 : 0, bundle || null, appId]
+    );
+    if (Array.isArray(b.products)) {
+      await db.query('DELETE FROM apple_products');
+      for (const p of b.products.slice(0, 20)) {
+        const pid = String(p.product_id || '').trim();
+        const plan = String(p.plan_code || '').trim();
+        if (pid && plan) await db.query('INSERT INTO apple_products (product_id, plan_code) VALUES (?, ?)', [pid, plan]);
+      }
+    }
+    res.json({ ok: true });
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
