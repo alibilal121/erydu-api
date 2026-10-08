@@ -31,6 +31,14 @@ ARTCSS='''
 @S .nk-pseudo .nk-cell{height:9em}
 @S .nk-pseudo .nk-cell:nth-child(2n){height:6em}
 @S .nk-pseudo .nk-cell:nth-child(3n){height:4em}
+@S .nk-flat .nk-nucleus{height:.55em;width:1.4em}
+@S .nk-column:not(.nk-layered) .nk-nucleus{position:absolute;bottom:1em;height:1.4em;width:.8em}
+@S .nk-pseudo .nk-cell:first-child .nk-nucleus{position:absolute;bottom:2em}
+@S .nk-pseudo .nk-cell:nth-child(2n) .nk-nucleus{position:absolute;bottom:1em}
+@S .nk-pseudo .nk-cell:nth-child(3n) .nk-nucleus{position:absolute;bottom:.5em}
+@S .nk-column:not(.nk-layered) .nk-cell:before,@S .nk-pseudo .nk-cell:before{content:'';position:absolute;left:0;right:0;top:-.9em;height:.8em;background:repeating-linear-gradient(90deg,#a85591 0,#a85591 .1em,transparent .1em,transparent .4em)}
+@S .nk-layered .nk-cell:nth-child(n+6){height:2.6em}
+@S .nk-layered.nk-flat .nk-cell:nth-child(n+11){height:3em}
 @S .nk-basement{position:absolute;left:1em;right:1em;bottom:3.5em;height:.5em;background:#fbbf24;border:.1em solid #b45309}
 @S .nk-layered .nk-cells{flex-wrap:wrap;align-content:flex-end;gap:.15em}
 @S .nk-layered .nk-cell{flex:0 0 18%;height:2.7em}
@@ -47,6 +55,24 @@ ARTCSS='''
 @S .nk-dense .nk-fibre.f3{top:8em}
 @S .nk-dense .nk-fibre.f4{top:11em}
 @S .nk-fat .nk-cell{border-radius:50%;background:#fef08a;width:4em;height:4em;flex:none}
+@S .nk-fibro .nk-cells,@S .nk-macro .nk-cells,@S .nk-plasma .nk-cells,@S .nk-mast .nk-cells,@S .nk-mesench .nk-cells{align-items:center;justify-content:center}
+@S .nk-fibro .nk-cell,@S .nk-macro .nk-cell,@S .nk-plasma .nk-cell,@S .nk-mast .nk-cell,@S .nk-mesench .nk-cell{flex:none;width:11em;height:8em}
+@S .nk-fibro .nk-cell{border-radius:100%;width:21em;height:5em}
+@S .nk-fibro .nk-nucleus,@S .nk-mesench .nk-nucleus{width:2em;height:1.3em}
+@S .nk-macro .nk-cell{border-radius:30% 60% 35% 65%;box-shadow:2em .5em 0 -1em #f9a8d4,-2em -1em 0 -1em #f9a8d4}
+@S .nk-macro .nk-nucleus,@S .nk-plasma .nk-nucleus,@S .nk-mast .nk-nucleus{position:absolute;left:2em;bottom:2em}
+@S .nk-plasma .nk-cell,@S .nk-mast .nk-cell{border-radius:50%}
+@S .nk-plasma .nk-nucleus{width:2em;height:2em;background:repeating-conic-gradient(#4c1d95 0 15deg,#c4b5fd 15deg 45deg)}
+@S .nk-mast .nk-cell{background:radial-gradient(circle,#a85591 .12em,transparent .17em),#fce7f3;background-size:.7em .7em}
+@S .nk-mesench .nk-cell{border-radius:25%;transform:rotate(45deg)}
+@S .nk-fat .nk-cells{align-items:center;justify-content:center}
+@S .nk-fat .nk-cell .nk-nucleus{position:absolute;left:.1em;bottom:1em;width:.35em;height:1.2em}
+@S .nk-reticular .nk-cells,@S .nk-mucoid .nk-cells{flex-wrap:wrap;align-items:center;justify-content:space-around;gap:2em}
+@S .nk-reticular .nk-cell,@S .nk-mucoid .nk-cell{flex:none;width:3em;height:3em;border-radius:25%;transform:rotate(45deg)}
+@S .nk-reticular{background-image:repeating-linear-gradient(35deg,transparent 0,transparent 2em,#a85591 2.1em,transparent 2.2em),repeating-linear-gradient(-35deg,transparent 0,transparent 2em,#a85591 2.1em,transparent 2.2em);border-radius:1em}
+@S .nk-mucoid{background:radial-gradient(ellipse,#fef3c7 0,#fef3c7 40%,transparent 75%)}
+@S .nk-mesench .nk-cell:before,@S .nk-reticular .nk-cell:before,@S .nk-mucoid .nk-cell:before{content:'';position:absolute;width:150%;height:.3em;background:#a85591;left:-25%;top:50%}
+@S .nk-mesench .nk-cell:after,@S .nk-reticular .nk-cell:after,@S .nk-mucoid .nk-cell:after{content:'';position:absolute;height:150%;width:.3em;background:#a85591;top:-25%;left:50%}
 @S .nk-blood .nk-cell{border-radius:50%;background:radial-gradient(circle,#fecaca 25%,#dc2626 70%);border-color:#b91c1c;flex:none;width:3em;height:3em}
 @S .nk-blood .nk-cell .nk-nucleus{display:none}
 @S .nk-blood .nk-cell:nth-child(3n){width:4em;height:4em;background:#e9d5ff;border-color:#7e22ce}
@@ -85,6 +111,8 @@ def art(kind,label):
         inside='<div class="nk-vessels"><div class="nk-tube '+('nk-sieve' if kind=='phloem' else '')+'">'+segments+'<i class="nk-dot"></i></div><div class="nk-tube nk-tracheid">'+segments+'</div></div>'
         if kind=='phloem':
             inside='<div class="nk-vessels"><div class="nk-tube nk-sieve">'+segments+'<i class="nk-dot"></i></div></div><div class="nk-companion">'+ '<i class="nk-nucleus"></i>'*3+'</div>'
+    elif kind in ['fibro','macro','plasma','mast','mesench']:
+        inside='<div class="nk-cells"><i class="nk-cell"><i class="nk-nucleus"></i></i></div>'
     elif kind=='neuron':
         inside='<i class="nk-dendrite"></i><i class="nk-dendrite d2"></i><div class="nk-neuron-body"><i class="nk-nucleus"></i></div><i class="nk-axon"></i><i class="nk-myelin"></i><i class="nk-dot"></i>'
     else:

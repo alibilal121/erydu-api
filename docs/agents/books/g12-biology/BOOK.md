@@ -89,10 +89,10 @@ Short form of the rules:
 | ch2-06 | 6 | النسيج الوعائي — الخشب | 56–57; tables 52/58 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
 | ch2-07 | 7 | النسيج الوعائي — اللحاء | 57–58 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
 | ch2-08 | 8 | الأنسجة الحيوانية — مقدمة | 59 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
-| ch2-09 | 9 | النسيج الظهاري البسيط | | |
-| ch2-10 | 10 | النسيج الظهاري المطبق | | |
-| ch2-11 | 11 | النسيج الضام — الخلايا والآلياف | | |
-| ch2-12 | 12 | النسيج الضام الرخو (المفكك) | | |
+| ch2-09 | 9 | النسيج الظهاري البسيط | ص 59–62 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
+| ch2-10 | 10 | النسيج الظهاري المطبق | ص 62–65 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
+| ch2-11 | 11 | النسيج الضام — الخلايا والآلياف | ص 65–68 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
+| ch2-12 | 12 | النسيج الضام الرخو (المفكك) | ص 68–70 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
 | ch2-13 | 13 | النسيج الضام الكثيف | | |
 | ch2-14 | 14 | الدم | | |
 | ch2-15 | 15 | النسيج العضلي | | |
@@ -194,5 +194,5 @@ Rules for the log:
 
 ### Interactive kit handoff — 2026-10-08
 
-ch2-01–04 were completed previously in PR #262 and skipped at the owner's request. ch2-05 now uses native HTML/CSS visuals; ch2-06–08 are also published with the full kit. Existing published placeholders elsewhere are not completed kit lessons. **Next: ch2-09 النسيج الظهاري البسيط, printed pages 59–62.** See [NEXT-LESSON.md](NEXT-LESSON.md) for the exact continuation, source branch, publication evidence and checks.
+ch2-01–04 were completed previously in PR #262 and skipped at the owner's request. ch2-05 now uses native HTML/CSS visuals; ch2-06–12 are also published with the full kit. Existing published placeholders elsewhere are not completed kit lessons. **Next: ch2-13 النسيج الضام الكثيف, printed pages 71–74 before blood.** See [NEXT-LESSON.md](NEXT-LESSON.md) for the exact continuation, source branch, publication evidence and checks.
 
