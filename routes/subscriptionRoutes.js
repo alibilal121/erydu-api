@@ -3,6 +3,9 @@
 //   GET  /api/subscriptions/me               my Pro status + today's free-lesson counter
 //   POST /api/subscriptions/checkout         { plan_code } → Stripe Checkout url
 //   POST /api/subscriptions/portal           → Stripe billing portal url
+//   GET  /api/subscriptions/members          Pro members who chose to be shown (opt-in)
+//   GET|PUT /api/subscriptions/me/public     my "show me in Pro members" choice
+//   GET|POST /api/subscriptions/refund       my latest refund request / ask for a refund
 //   /api/subscriptions/admin/*               plans, subscribers, manual grant / revoke
 const express = require('express');
 const router = express.Router();
@@ -38,6 +41,76 @@ router.post('/checkout', auth, async (req, res) => {
 router.post('/portal', auth, async (req, res) => {
   try { res.json(await Subs.createPortal(req.user.userId)); }
   catch (e) { res.status(400).json({ error: e.message }); }
+});
+
+// ── Pro members strip (opt-in) ──────────────────────────────
+router.get('/members', auth, async (req, res) => {
+  try {
+    const [rows] = await db.query(
+      `SELECT u.id, u.username AS name, u.avatar
+         FROM user_subscriptions s
+         JOIN pro_member_prefs p ON p.user_id = s.user_id AND p.show_public = 1
+         JOIN users u ON u.id = s.user_id
+        WHERE s.status IN ('active','trialing') AND (s.current_period_end IS NULL OR s.current_period_end > NOW())
+        ORDER BY s.updated_at DESC LIMIT 20`
+    );
+    res.json({ members: rows });
+  } catch (e) {
+    if (e && (e.code === 'ER_NO_SUCH_TABLE' || e.errno === 1146)) return res.json({ members: [] });
+    res.status(500).json({ error: e.message });
+  }
+});
+
+router.get('/me/public', auth, async (req, res) => {
+  try {
+    const [[r]] = await db.query('SELECT show_public FROM pro_member_prefs WHERE user_id = ?', [req.user.userId]);
+    res.json({ show_public: !!(r && r.show_public) });
+  } catch (e) {
+    if (e && (e.code === 'ER_NO_SUCH_TABLE' || e.errno === 1146)) return res.json({ show_public: false });
+    res.status(500).json({ error: e.message });
+  }
+});
+
+router.put('/me/public', auth, async (req, res) => {
+  try {
+    if (!(await Subs.isPro(req.user.userId))) return res.status(403).json({ error: 'Pro members only' });
+    const show = req.body && req.body.show_public ? 1 : 0;
+    await db.query(
+      'INSERT INTO pro_member_prefs (user_id, show_public) VALUES (?, ?) ON DUPLICATE KEY UPDATE show_public = VALUES(show_public)',
+      [req.user.userId, show]
+    );
+    res.json({ show_public: !!show });
+  } catch (e) { res.status(500).json({ error: e.message }); }
+});
+
+// ── Refund requests ─────────────────────────────────────────
+router.get('/refund', auth, async (req, res) => {
+  try {
+    const [[r]] = await db.query(
+      'SELECT id, status, reason, admin_note, created_at, decided_at FROM pro_refund_requests WHERE user_id = ? ORDER BY id DESC LIMIT 1',
+      [req.user.userId]
+    );
+    res.json({ request: r || null });
+  } catch (e) {
+    if (e && (e.code === 'ER_NO_SUCH_TABLE' || e.errno === 1146)) return res.json({ request: null });
+    res.status(500).json({ error: e.message });
+  }
+});
+
+router.post('/refund', auth, async (req, res) => {
+  try {
+    const reason = String((req.body && req.body.reason) || '').trim().slice(0, 500);
+    if (!reason) return res.status(400).json({ error: 'reason required' });
+    const row = await Subs.getRow(req.user.userId);
+    if (!row) return res.status(400).json({ error: 'No membership to refund' });
+    const [[open]] = await db.query("SELECT id FROM pro_refund_requests WHERE user_id = ? AND status = 'pending' LIMIT 1", [req.user.userId]);
+    if (open) return res.status(409).json({ error: 'You already have a pending request', code: 'PENDING' });
+    const [r] = await db.query(
+      'INSERT INTO pro_refund_requests (user_id, plan_code, reason) VALUES (?, ?, ?)',
+      [req.user.userId, row.plan_code || null, reason]
+    );
+    res.json({ ok: true, id: r.insertId });
+  } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
 // ── Admin controller ────────────────────────────────────────
@@ -113,6 +186,40 @@ router.post('/admin/revoke', async (req, res) => {
     const userId = Number(req.body && req.body.user_id);
     if (!userId) return res.status(400).json({ error: 'user_id required' });
     res.json(await Subs.revokeManual(userId));
+  } catch (e) { res.status(500).json({ error: e.message }); }
+});
+
+router.get('/admin/refunds', async (req, res) => {
+  try {
+    const status = String(req.query.status || 'pending');
+    const params = [];
+    let q = `SELECT r.*, u.username, u.email, s.source, s.status AS sub_status
+               FROM pro_refund_requests r JOIN users u ON u.id = r.user_id
+               LEFT JOIN user_subscriptions s ON s.user_id = r.user_id WHERE 1=1`;
+    if (status !== 'all') { q += ' AND r.status = ?'; params.push(status); }
+    q += ' ORDER BY r.id DESC LIMIT 200';
+    const [rows] = await db.query(q, params);
+    res.json({ requests: rows });
+  } catch (e) { res.status(500).json({ error: e.message }); }
+});
+
+// Records the decision. The money itself is returned in the Stripe dashboard (or by hand for
+// manual payments); approving also ends a manual membership so access matches the refund.
+router.post('/admin/refunds/:id/decide', async (req, res) => {
+  try {
+    const status = req.body && req.body.status;
+    if (!['approved', 'rejected'].includes(status)) return res.status(400).json({ error: 'status must be approved or rejected' });
+    const note = String((req.body && req.body.note) || '').slice(0, 500) || null;
+    const [r] = await db.query(
+      "UPDATE pro_refund_requests SET status = ?, admin_note = ?, decided_by = ?, decided_at = NOW() WHERE id = ? AND status = 'pending'",
+      [status, note, req.user.userId, req.params.id]
+    );
+    if (!r.affectedRows) return res.status(404).json({ error: 'Request not found or already decided' });
+    if (status === 'approved') {
+      const [[row]] = await db.query('SELECT user_id FROM pro_refund_requests WHERE id = ?', [req.params.id]);
+      if (row) await Subs.revokeManual(row.user_id);
+    }
+    res.json({ ok: true });
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
