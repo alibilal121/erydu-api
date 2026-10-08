@@ -175,6 +175,8 @@ The "Book pages" column is empty on purpose: the agent that works on a lesson fi
 |---|---|---|---|---|---|---|---|---|---|
 | _example 2026-10-08_ | _school-lesson-author_ | _ch5-03 … ch5-05_ | _p. 41 → p. 52_ | _3 lessons written_ | _text copied word for word from the owner's PDF pages, placed in the model lesson layout_ | _agent/school-lesson-author/biology-g12-ch5 / #000_ | _audit PASS; school-qa pending_ | _figures on p. 47 not redrawn_ | _paragraphs 14/14, tables 2/2, figures 3/3_ |
 
+| 2026-10-08 | Codex | ch2-01 / ch2-02 | 50 → 54 (classification table reserved for ch2-03) | Introduction and meristem lessons published after explicit owner instruction | Owner PDF; kit-derived Arabic lecture templates, original ungraded schematic; backed-up atomic server update | feat/biology-page50-introduction / #262 | Platform schema, adapted gates, sanitizer and responsive/live app checks PASS | Teacher and physical-phone review pending; regression suite stalled, not passed | Introduction B1–B8 covered; tissue B1–B14 and F1 mapped in tissue/coverage.md |
+
 Rules for the log:
 - **Book pages** = the printed page numbers the lesson covers (from the page of the section title to the last page of the section). One row per lesson batch.
 - **How** says what you actually did: which source, which tool/script, which blocks you built. "Not run" for anything you did not run.
@@ -190,3 +192,14 @@ Rules for the log:
 | ch3 | 21 | 21 | _check_ | _check_ | 21 |
 | ch4 | 11 | 11 | _check_ | _check_ | 11 |
 | ch5 | 15 | 15 | _check_ | _check_ | 15 |
+
+
+## 2026-10-08 correction: Chapter 2 introduction and meristem lessons
+
+The earlier lecture-only publications were incomplete: required video, labs and games had been removed. Replaced both with 31-block Arabic lessons retaining the kit's fixed block order, 22 activities, 13 graded quiz/true-false/matching blocks, three labs and a 50-second six-scene CSS story. TypeS organelle-only content was adapted to the approved introduction/tissue topics without inventing a fourth meristem type. Original kit files are unchanged.
+
+Original Biology gates pass; student renderer tests and responsive checks are recorded in biology/chapter2/browser-tests.md. Shared reproducible generator and book facts are in biology/chapter2/. Frontend sorting/timed-game fixes: daybook-web PR #30. Content correction: this PR. Both lessons were republished with owner authorization. DB backup: /home/eryducom/lesson-backups/interactive-biology-2026-10-07T22-12-06-120Z. Frontend baseline backup: /home/eryducom/lesson-backups/interactive-web-2026-10-07T22-12-00-771Z. Final frontend update backup: /home/eryducom/lesson-backups/interactive-web-2026-10-07T22-15-06-195Z. No merge/main push or .htaccess changes. Teacher science/art review and physical phone review NOT DONE.
+
+Final responsive correction retained the previous interactive versions in /home/eryducom/lesson-backups/interactive-biology-2026-10-07T22-24-13-746Z. At 390px, the introduction cell row now has equal scroll/client widths (281px). Both timed activities require explicit start; balloon timeout and duplicate scores are corrected.
+
+| 2026-10-08 | Codex | ch2-03 / ch2-04 | 52; 55–56 + relevant table row58 | Classification and ground tissue lessons created and published after owner-approved topic extension; each31 blocks/22 activities/13 graded | Owner PDF Arabic transcription; fixed kit timeline/typography and approved chapter2 profile, three labs and redrawn ungraded ground-tissue figures | feat/biology-page50-introduction / #262; student scoring fix daybook-web #30 | Original gates and actual live schema PASS; all graded answer keys tested in isolated reader; no scroll at390 and desktop; frontend build PASS | Teacher science/art, physical phone and Flutter review pending; local API suite22/191 PASS on existing older checkout | Classification1 paragraph +1 table/caption/4 rows/12 cells; ground7 prose +2 list items +3 figures/captions +1 referenced table row, all mapped |

@@ -1,0 +1,1 @@
+const fs=require('fs'),cp=require('child_process'),path=require('path');const file=process.argv[2]||path.join(__dirname,'lesson-g12-bio-1-2-01.json');const r=cp.spawnSync('python3',[path.join(__dirname,'gates.py'),file,'bio'],{stdio:'inherit'});process.exit(r.status||0);
