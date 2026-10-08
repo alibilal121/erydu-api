@@ -189,3 +189,10 @@ describe('Pro refund and members routes', () => {
     expect(r.body).toEqual({ members: [] });
   });
 });
+
+describe('IQD plans', () => {
+  test('Iraqi dinar plans are not sent to Stripe', () => {
+    expect(Subs.stripeOk({ currency: 'IQD' })).toBe(false);
+    expect(Subs.stripeOk({ currency: 'usd' })).toBe(true);
+  });
+});
