@@ -1,0 +1,59 @@
+@keyframes dep-focus-1 {0%,19.95%{opacity:1;transform:scale(1.08);filter:brightness(1.2) drop-shadow(0 0 9px #f2e1aa55)}20%,99.99%{opacity:.48;transform:scale(1);filter:brightness(.8)}100%{opacity:1;transform:scale(1.08);filter:brightness(1.2)}}
+@keyframes dep-focus-1-alt {0%,19.95%{opacity:1;transform:scale(1.08);filter:brightness(1.2) drop-shadow(0 0 9px #f2e1aa55)}20%,99.99%{opacity:.48;transform:scale(1);filter:brightness(.8)}100%{opacity:1;transform:scale(1.08);filter:brightness(1.2)}}
+@keyframes dep-caption-1 {0%,19.95%{opacity:1}20%,99.99%{opacity:0}100%{opacity:1}}
+@keyframes dep-caption-1-alt {0%,19.95%{opacity:1}20%,99.99%{opacity:0}100%{opacity:1}}
+.lesson-custom-scope .story-replay[open] ~ .story-canvas .sample-1 {animation-name:dep-focus-1-alt}
+.lesson-custom-scope .story-replay[open] ~ .story-captions .caption-1 {animation-name:dep-caption-1-alt}
+@keyframes dep-focus-2 {0%,19.95%{opacity:.48;transform:scale(1);filter:brightness(.8)}20%,39.95%{opacity:1;transform:scale(1.08);filter:brightness(1.2) drop-shadow(0 0 9px #f2e1aa55)}40%,99.99%{opacity:.48;transform:scale(1);filter:brightness(.8)}100%{opacity:.48;transform:scale(1);filter:brightness(.8)}}
+@keyframes dep-focus-2-alt {0%,19.95%{opacity:.48;transform:scale(1);filter:brightness(.8)}20%,39.95%{opacity:1;transform:scale(1.08);filter:brightness(1.2) drop-shadow(0 0 9px #f2e1aa55)}40%,99.99%{opacity:.48;transform:scale(1);filter:brightness(.8)}100%{opacity:.48;transform:scale(1);filter:brightness(.8)}}
+@keyframes dep-caption-2 {0%,19.95%{opacity:0}20%,39.95%{opacity:1}40%,99.99%{opacity:0}100%{opacity:0}}
+@keyframes dep-caption-2-alt {0%,19.95%{opacity:0}20%,39.95%{opacity:1}40%,99.99%{opacity:0}100%{opacity:0}}
+.lesson-custom-scope .story-replay[open] ~ .story-canvas .sample-2 {animation-name:dep-focus-2-alt}
+.lesson-custom-scope .story-replay[open] ~ .story-captions .caption-2 {animation-name:dep-caption-2-alt}
+@keyframes dep-focus-3 {0%,39.95%{opacity:.48;transform:scale(1);filter:brightness(.8)}40%,59.95%{opacity:1;transform:scale(1.08);filter:brightness(1.2) drop-shadow(0 0 9px #f2e1aa55)}60%,99.99%{opacity:.48;transform:scale(1);filter:brightness(.8)}100%{opacity:.48;transform:scale(1);filter:brightness(.8)}}
+@keyframes dep-focus-3-alt {0%,39.95%{opacity:.48;transform:scale(1);filter:brightness(.8)}40%,59.95%{opacity:1;transform:scale(1.08);filter:brightness(1.2) drop-shadow(0 0 9px #f2e1aa55)}60%,99.99%{opacity:.48;transform:scale(1);filter:brightness(.8)}100%{opacity:.48;transform:scale(1);filter:brightness(.8)}}
+@keyframes dep-caption-3 {0%,39.95%{opacity:0}40%,59.95%{opacity:1}60%,99.99%{opacity:0}100%{opacity:0}}
+@keyframes dep-caption-3-alt {0%,39.95%{opacity:0}40%,59.95%{opacity:1}60%,99.99%{opacity:0}100%{opacity:0}}
+.lesson-custom-scope .story-replay[open] ~ .story-canvas .sample-3 {animation-name:dep-focus-3-alt}
+.lesson-custom-scope .story-replay[open] ~ .story-captions .caption-3 {animation-name:dep-caption-3-alt}
+@keyframes dep-focus-4 {0%,59.95%{opacity:.48;transform:scale(1);filter:brightness(.8)}60%,79.95%{opacity:1;transform:scale(1.08);filter:brightness(1.2) drop-shadow(0 0 9px #f2e1aa55)}80%,99.99%{opacity:.48;transform:scale(1);filter:brightness(.8)}100%{opacity:.48;transform:scale(1);filter:brightness(.8)}}
+@keyframes dep-focus-4-alt {0%,59.95%{opacity:.48;transform:scale(1);filter:brightness(.8)}60%,79.95%{opacity:1;transform:scale(1.08);filter:brightness(1.2) drop-shadow(0 0 9px #f2e1aa55)}80%,99.99%{opacity:.48;transform:scale(1);filter:brightness(.8)}100%{opacity:.48;transform:scale(1);filter:brightness(.8)}}
+@keyframes dep-caption-4 {0%,59.95%{opacity:0}60%,79.95%{opacity:1}80%,99.99%{opacity:0}100%{opacity:0}}
+@keyframes dep-caption-4-alt {0%,59.95%{opacity:0}60%,79.95%{opacity:1}80%,99.99%{opacity:0}100%{opacity:0}}
+.lesson-custom-scope .story-replay[open] ~ .story-canvas .sample-4 {animation-name:dep-focus-4-alt}
+.lesson-custom-scope .story-replay[open] ~ .story-captions .caption-4 {animation-name:dep-caption-4-alt}
+@keyframes dep-focus-5 {0%,79.95%{opacity:.48;transform:scale(1);filter:brightness(.8)}80%,99.95%{opacity:1;transform:scale(1.08);filter:brightness(1.2) drop-shadow(0 0 9px #f2e1aa55)}100%{opacity:.48;transform:scale(1);filter:brightness(.8)}}
+@keyframes dep-focus-5-alt {0%,79.95%{opacity:.48;transform:scale(1);filter:brightness(.8)}80%,99.95%{opacity:1;transform:scale(1.08);filter:brightness(1.2) drop-shadow(0 0 9px #f2e1aa55)}100%{opacity:.48;transform:scale(1);filter:brightness(.8)}}
+@keyframes dep-caption-5 {0%,79.95%{opacity:0}80%,99.95%{opacity:1}100%{opacity:0}}
+@keyframes dep-caption-5-alt {0%,79.95%{opacity:0}80%,99.95%{opacity:1}100%{opacity:0}}
+.lesson-custom-scope .story-replay[open] ~ .story-canvas .sample-5 {animation-name:dep-focus-5-alt}
+.lesson-custom-scope .story-replay[open] ~ .story-captions .caption-5 {animation-name:dep-caption-5-alt}
+@keyframes dep-progress {0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@keyframes dep-progress-alt {0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@keyframes dep-scene-1 {0.000%,33.253%{opacity:1}33.333%,99.99%{opacity:0}100%{opacity:1}}
+@keyframes dep-scene-1-alt {0.000%,33.253%{opacity:1}33.333%,99.99%{opacity:0}100%{opacity:1}}
+.lesson-custom-scope .secretion-replay[open] ~ .secretion-stage .frame-1 {animation-name:dep-scene-1-alt}
+.lesson-custom-scope .secretion-replay[open] ~ .secretion-captions .scap-1 {animation-name:dep-scene-1-alt}
+@keyframes dep-scene-2 {0%,33.253%{opacity:0}33.333%,66.587%{opacity:1}66.667%,99.99%{opacity:0}100%{opacity:0}}
+@keyframes dep-scene-2-alt {0%,33.253%{opacity:0}33.333%,66.587%{opacity:1}66.667%,99.99%{opacity:0}100%{opacity:0}}
+.lesson-custom-scope .secretion-replay[open] ~ .secretion-stage .frame-2 {animation-name:dep-scene-2-alt}
+.lesson-custom-scope .secretion-replay[open] ~ .secretion-captions .scap-2 {animation-name:dep-scene-2-alt}
+@keyframes dep-scene-3 {0%,66.587%{opacity:0}66.667%,99.920%{opacity:1}100%{opacity:0}}
+@keyframes dep-scene-3-alt {0%,66.587%{opacity:0}66.667%,99.920%{opacity:1}100%{opacity:0}}
+.lesson-custom-scope .secretion-replay[open] ~ .secretion-stage .frame-3 {animation-name:dep-scene-3-alt}
+.lesson-custom-scope .secretion-replay[open] ~ .secretion-captions .scap-3 {animation-name:dep-scene-3-alt}
+.lesson-custom-scope .story-replay[open] ~ .story-progress i,.lesson-custom-scope .secretion-replay[open] ~ .secretion-progress i {animation-name:dep-progress-alt}
+@keyframes dep-cargo {0%,33.3%{left:28%}61%,100%{left:51%}}
+@keyframes dep-cargo-alt {0%,33.3%{left:28%}61%,100%{left:51%}}
+@keyframes dep-release {0%,66.6%{left:59%;opacity:0}67%{left:59%;opacity:1}97%{left:84%;opacity:1}100%{left:84%;opacity:0}}
+@keyframes dep-release-alt {0%,66.6%{left:59%;opacity:0}67%{left:59%;opacity:1}97%{left:84%;opacity:1}100%{left:84%;opacity:0}}
+.lesson-custom-scope .moving-cargo {position:absolute;left:28%;top:49.5%;width:12%;aspect-ratio:1;border:3px solid #edaeb4;border-radius:50%;background:#284853;transform:translateY(-50%);animation:dep-cargo 15s linear infinite paused}
+.lesson-custom-scope .moving-cargo i,.lesson-custom-scope .moving-cargo b,.lesson-custom-scope .moving-cargo em {position:absolute;width:14%;aspect-ratio:1;border-radius:50%;background:#f1b4bd;left:25%;top:25%}
+.lesson-custom-scope .moving-cargo b {left:59%;top:31%}
+.lesson-custom-scope .moving-cargo em {left:43%;top:65%}
+.lesson-custom-scope .released-dot {position:absolute;width:2.4%;aspect-ratio:1;border-radius:50%;background:#f1b4bd;left:59%;animation:dep-release 15s linear infinite paused;opacity:0}
+.lesson-custom-scope .rd1 {top:42%}
+.lesson-custom-scope .rd2 {top:51%}
+.lesson-custom-scope .rd3 {top:60%}
+.lesson-custom-scope .secretion-replay[open] ~ .secretion-stage .moving-cargo {animation-name:dep-cargo-alt}
+.lesson-custom-scope .secretion-replay[open] ~ .secretion-stage .released-dot {animation-name:dep-release-alt}
