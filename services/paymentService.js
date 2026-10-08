@@ -455,6 +455,19 @@ class PaymentService {
       const obj = event.data && event.data.object;
       if (!obj) { await finish('rejected', 'no object'); return 'rejected'; }
 
+      // Pro memberships: the subscription object is the source of truth.
+      if (/^customer\.subscription\.(created|updated|deleted)$/.test(event.type)) {
+        const r = await require('./subscriptionService').syncFromStripe(obj, event.created);
+        await finish('done', r.skipped || r.status);
+        return 'subscription';
+      }
+      if (event.type.startsWith('checkout.session.') && obj.mode === 'subscription') {
+        // Nothing to grant here: access follows customer.subscription.* events.
+        // An expired / unfinished subscription checkout has no order to close.
+        await finish('done', 'subscription checkout');
+        return 'subscription';
+      }
+
       if (event.type === 'checkout.session.completed' || event.type === 'checkout.session.async_payment_succeeded') {
         const orderId = obj.client_reference_id || (obj.metadata && obj.metadata.order_id);
         if (!orderId) { await finish('rejected', 'no order id'); return 'rejected'; }
