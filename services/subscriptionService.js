@@ -147,7 +147,7 @@ async function createCheckout(userId, planCode, { successUrl, cancelUrl } = {}) 
   if (!plan || !plan.is_active) throw new Error('Plan not available');
   if (await isPro(userId)) throw new Error('You already have Pro');
 
-  const { stripe, config } = await stripeClient();
+  const { stripe } = await stripeClient();
   const [[user]] = await db.query('SELECT id, email FROM users WHERE id = ?', [userId]);
   if (!user) throw new Error('User not found');
   const row = await getRow(userId);
@@ -164,7 +164,7 @@ async function createCheckout(userId, planCode, { successUrl, cancelUrl } = {}) 
         quantity: 1,
       };
   const meta = { user_id: String(userId), plan_code: plan.code };
-  const base = config.success_url || 'https://erydu.com/?paid=1';
+  const site = process.env.WEB_APP_URL || 'https://erydu.com';
   const session = await stripe.checkout.sessions.create({
     mode: 'subscription',
     line_items: [lineItem],
@@ -172,8 +172,8 @@ async function createCheckout(userId, planCode, { successUrl, cancelUrl } = {}) 
     client_reference_id: 'sub_' + userId,
     metadata: meta,
     subscription_data: { metadata: meta },
-    success_url: successUrl || (base + (base.includes('?') ? '&' : '?') + 'pro=1'),
-    cancel_url: cancelUrl || config.cancel_url || 'https://erydu.com/pro',
+    success_url: successUrl || (site + '/pro?pro=1'),
+    cancel_url: cancelUrl || (site + '/pro'),
   }, { idempotencyKey: `subco_${userId}_${plan.code}_${Math.floor(Date.now() / 60000)}` });
   return { url: session.url, session_id: session.id };
 }

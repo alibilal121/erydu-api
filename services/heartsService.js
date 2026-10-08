@@ -103,6 +103,11 @@ async function loseHeart(userId, amount = 1) {
   // Interval 0 = hearts disabled; never let the learner get locked out.
   if (settings.hearts_refill_minutes === 0) return current;
 
+  // Pro perk: unlimited hearts.
+  try {
+    if (await require('./subscriptionService').isPro(userId)) return current;
+  } catch (_) { /* never block a learner because of the Pro lookup */ }
+
   const next = Math.max(0, current.hearts - Math.max(1, Number(amount) || 1));
 
   const [result] = await db.query(

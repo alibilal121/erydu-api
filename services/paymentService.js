@@ -434,13 +434,44 @@ class PaymentService {
       [order.id, order.amount, reason || null, adminUserId || null]
     );
 
-    // Revoke access
-    await db.query(
-      'DELETE FROM course_access WHERE user_id = ? AND course_id = ? AND access_type != "admin"',
-      [order.user_id, order.course_id]
-    );
+    let refundId = null;
+    if (order.course_id) {
+      // Revoke access
+      await db.query(
+        'DELETE FROM course_access WHERE user_id = ? AND course_id = ? AND access_type != "admin"',
+        [order.user_id, order.course_id]
+      );
+    }
 
-    return { message: 'Refund processed' };
+    // Marketplace book / bundle: take the book back and stop the creator's earning.
+    if (order.book_id || order.bundle_id) {
+      try {
+        if (order.book_id) {
+          const [[book]] = await db.query('SELECT creator_id FROM marketplace_books WHERE id = ?', [order.book_id]);
+          refundId = 'rf_' + require('crypto').randomBytes(10).toString('hex');
+          await db.query(
+            `INSERT INTO marketplace_refunds (id, order_id, book_id, buyer_id, creator_id, amount, currency, reason, refunded_by)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+            [refundId, order.id, order.book_id, order.user_id, book ? book.creator_id : 0, order.amount,
+             order.currency || 'USD', reason || null, adminUserId || 0]
+          );
+          await db.query('DELETE FROM marketplace_purchases WHERE user_id = ? AND book_id = ?', [order.user_id, order.book_id]);
+        }
+        if (order.bundle_id) {
+          await db.query('DELETE FROM marketplace_bundle_purchases WHERE order_id = ?', [order.id]);
+          await db.query('DELETE FROM marketplace_purchases WHERE order_id = ?', [order.id]);
+        }
+        // An earning that was not paid out yet is cancelled; a paid-out one stays and needs a manual clawback.
+        const [del] = await db.query('DELETE FROM creator_earnings WHERE order_id = ? AND paid_at IS NULL', [order.id]);
+        const [[paid]] = await db.query('SELECT COUNT(*) AS n FROM creator_earnings WHERE order_id = ? AND paid_at IS NOT NULL', [order.id]);
+        if (paid && Number(paid.n) > 0) console.warn('[refund] order', order.id, 'was already paid out to the creator: manual clawback needed');
+        void del;
+      } catch (e) {
+        console.error('[refund] marketplace cleanup failed for', order.id, e.message);
+      }
+    }
+
+    return { message: 'Refund processed', refund_id: refundId };
   }
 
   /**
