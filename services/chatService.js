@@ -398,6 +398,10 @@ class ChatService {
     );
 
     const msg = await ChatService.getMessage(messageId, senderId);
+    // Support chat bookkeeping + team email (never blocks the response)
+    setImmediate(() => {
+      require('./supportService').onMessage(convId, senderId, msg).catch((e) => console.error('support hook:', e.message));
+    });
     // Fire-and-forget push (never blocks the response)
     setImmediate(() => {
       ChatService._pushToRecipients(convId, senderId, msg).catch(e =>
