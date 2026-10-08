@@ -33,6 +33,12 @@ exports.register = async (req, res, next) => {
       }
 
       try {
+        await require('../services/emailVerificationService').sendFor(newUserId, email, username, { force: true });
+      } catch (e) {
+        console.error('verify email:', e.message);
+      }
+
+      try {
         const MailService = require('../services/mailService');
         await MailService.sendWelcome(email, username, newUserId);
       } catch (e) {
