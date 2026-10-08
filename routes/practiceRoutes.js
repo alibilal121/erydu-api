@@ -3,7 +3,7 @@ const router = express.Router();
 const db = require('../config/database');
 const auth = require('../middleware/auth');
 const { localizeRows, getLang, serializeGuidebook } = require('../helpers/i18nContent');
-const { requireCourseAccess, fromLessonParam } = require('../services/entitlementService');
+const { requireCourseAccess, fromLessonParam, requireDailyLessonSlot, lessonFromParam } = require('../services/entitlementService');
 
 router.use(auth);
 
@@ -175,7 +175,7 @@ router.get('/guidebook/:unitId', async (req, res) => {
 // ═══════════════════════════════════════════════════════
 // LEGENDARY — status for a lesson
 // ═══════════════════════════════════════════════════════
-router.get('/legendary/:lessonId', requireCourseAccess(fromLessonParam()), async (req, res) => {
+router.get('/legendary/:lessonId', requireCourseAccess(fromLessonParam()), requireDailyLessonSlot(lessonFromParam()), async (req, res) => {
   try {
     const userId = req.user.userId;
     const [rows] = await db.query(
@@ -202,7 +202,7 @@ router.get('/legendary/:lessonId', requireCourseAccess(fromLessonParam()), async
 // ═══════════════════════════════════════════════════════
 // LEGENDARY — record attempt
 // ═══════════════════════════════════════════════════════
-router.post('/legendary/:lessonId/complete', requireCourseAccess(fromLessonParam()), async (req, res) => {
+router.post('/legendary/:lessonId/complete', requireCourseAccess(fromLessonParam()), requireDailyLessonSlot(lessonFromParam()), async (req, res) => {
   try {
     const userId = req.user.userId;
     const { lessonId } = req.params;

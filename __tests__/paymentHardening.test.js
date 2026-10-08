@@ -11,7 +11,8 @@ const ORDER = { id: 'ord_1', user_id: 7, course_id: 'c1', amount: '9.99', curren
 const sqls = () => db.query.mock.calls.map((c) => String(c[0]));
 const ok = (affectedRows = 1) => [{ affectedRows }];
 
-beforeEach(() => { jest.resetAllMocks(); });
+beforeEach(() => { jest.resetAllMocks(); jest.spyOn(global, 'setImmediate').mockImplementation(() => {}); });
+afterEach(() => jest.restoreAllMocks());
 
 describe('markOrderPaid', () => {
   test('grants access once when it wins the status flip', async () => {
