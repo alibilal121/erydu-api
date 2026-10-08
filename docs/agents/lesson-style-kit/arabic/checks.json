@@ -1,0 +1,5 @@
+[
+ {"name":"irab: opening the subject row lights its chip","click":[".li .r2 summary"],"expect":[[".li .c2","boxShadow","rgba|rgb"],[".li .c1","boxShadow","^none$"],[".li .c2 .rl","opacity","^1$"]],"shot":[".li","ar_li"]},
+ {"name":"types: row 2 shows strip 2 bright, strip 1 dim","click":[".lt .t2 summary"],"expect":[[".lt .st2","opacity","^1$"],[".lt .st1","opacity","^0\\.28"]],"shot":[".lt","ar_lt"]},
+ {"name":"signs: row 3 shows strip 3","click":[".lz .t3 summary"],"expect":[[".lz .st3","opacity","^1$"]],"shot":[".lz","ar_lz"]}
+]
