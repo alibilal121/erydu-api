@@ -19,6 +19,10 @@ const STRIPE_STATUS = {
   unpaid: 'unpaid', incomplete: 'incomplete', incomplete_expired: 'expired', paused: 'canceled',
 };
 
+// Stripe cannot charge Iraqi dinar, so those plans are paid by Iraqi methods only (one payment, 365 days).
+const STRIPE_UNSUPPORTED = new Set(['IQD']);
+function stripeOk(plan) { return !STRIPE_UNSUPPORTED.has(String(plan.currency || 'USD').toUpperCase()); }
+
 function isNoTable(e) { return e && (e.code === 'ER_NO_SUCH_TABLE' || e.errno === 1146); }
 
 /** Pure rule: does this membership row give Pro right now? */
@@ -61,7 +65,7 @@ async function listPlans({ onlyActive = true } = {}) {
     const [rows] = await db.query(
       `SELECT * FROM subscription_plans ${onlyActive ? 'WHERE is_active = 1' : ''} ORDER BY sort_order, price`
     );
-    return rows.map((p) => ({ ...p, features: parseFeatures(p.features) }));
+    return rows.map((p) => ({ ...p, features: parseFeatures(p.features), stripe_ok: stripeOk(p) }));
   } catch (e) {
     if (isNoTable(e)) return [];
     throw e;
@@ -145,6 +149,7 @@ async function stripeClient() {
 async function createCheckout(userId, planCode, { successUrl, cancelUrl } = {}) {
   const plan = await getPlan(planCode);
   if (!plan || !plan.is_active) throw new Error('Plan not available');
+  if (!stripeOk(plan)) throw new Error('This plan is paid with an Iraqi payment method');
   if (await isPro(userId)) throw new Error('You already have Pro');
 
   const { stripe } = await stripeClient();
@@ -213,6 +218,6 @@ async function revokeManual(userId) {
 }
 
 module.exports = {
-  rowIsPro, isPro, getRow, getPlan, listPlans, describe,
+  stripeOk, rowIsPro, isPro, getRow, getPlan, listPlans, describe,
   syncFromStripe, createCheckout, createPortal, grantManual, revokeManual, parseFeatures,
 };
