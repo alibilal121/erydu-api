@@ -50,18 +50,9 @@ async function checkUserAccess(userId) {
   );
 
   // Check subscription
+  // One answer for "is Pro" everywhere: the subscription service.
   let hasSubscription = false;
-  try {
-    const [subs] = await db.query(
-      `SELECT stripe_current_period_end FROM user_subscription
-       WHERE user_id = ? LIMIT 1`,
-      [userId]
-    );
-    if (subs[0]?.stripe_current_period_end) {
-      const end = new Date(subs[0].stripe_current_period_end);
-      hasSubscription = end > new Date();
-    }
-  } catch {}
+  try { hasSubscription = await require('../services/subscriptionService').isPro(userId); } catch {}
 
   const userState = {
     totalXp: Number(progress?.total_xp) || 0,

@@ -10,7 +10,7 @@ const { getMaxHearts } = require('../utils/gameSettings');
 const auth = require('../middleware/auth');
 const LeagueService = require('../services/leagueService');
 const { resolveCourseId } = require('../services/learningCourse');
-const { requireCourseAccess, fromLessonParam, fromExerciseParam } = require('../services/entitlementService');
+const { requireCourseAccess, fromLessonParam, fromExerciseParam, requireDailyLessonSlot, lessonFromParam, lessonFromExerciseParam } = require('../services/entitlementService');
 const { localizeRows, localizeRow, localizeLearningRow, localizeLearningRows, getLang, localizeExercise } = require('../helpers/i18nContent');
 // Social activity is optional — safe to skip if missing
 let socialRecord = null;
@@ -125,7 +125,7 @@ router.get('/lessons/:id', async (req, res) => {
 
 // Exercises carry correct_answer (the apps grade on the device), so they are
 // only served to signed-in users.
-router.get('/lessons/:lessonId/exercises', auth, requireCourseAccess(fromLessonParam()), async (req, res) => {
+router.get('/lessons/:lessonId/exercises', auth, requireCourseAccess(fromLessonParam()), requireDailyLessonSlot(lessonFromParam()), async (req, res) => {
   try {
     const [rows] = await db.query(
       'SELECT * FROM exercises WHERE lesson_id = ? ORDER BY difficulty',
@@ -138,7 +138,7 @@ router.get('/lessons/:lessonId/exercises', auth, requireCourseAccess(fromLessonP
   }
 });
 
-router.get('/exercises/:id', auth, requireCourseAccess(fromExerciseParam()), async (req, res) => {
+router.get('/exercises/:id', auth, requireCourseAccess(fromExerciseParam()), requireDailyLessonSlot(lessonFromExerciseParam()), async (req, res) => {
   try {
     const [rows] = await db.query('SELECT * FROM exercises WHERE id = ?', [req.params.id]);
     if (rows.length === 0) {
@@ -151,7 +151,7 @@ router.get('/exercises/:id', auth, requireCourseAccess(fromExerciseParam()), asy
   }
 });
 
-router.post('/exercises/:id/submit', auth, requireCourseAccess(fromExerciseParam()), async (req, res) => {
+router.post('/exercises/:id/submit', auth, requireCourseAccess(fromExerciseParam()), requireDailyLessonSlot(lessonFromExerciseParam()), async (req, res) => {
   try {
     const { answer } = req.body;
     const [rows] = await db.query('SELECT * FROM exercises WHERE id = ?', [req.params.id]);
@@ -270,7 +270,7 @@ async function checkAchievements(conn, userId) {
 }
 
 // ── Save partial lesson progress (called after each answer) ──
-router.post('/progress/attempt/:lessonId', auth, requireCourseAccess(fromLessonParam()), async (req, res) => {
+router.post('/progress/attempt/:lessonId', auth, requireCourseAccess(fromLessonParam()), requireDailyLessonSlot(lessonFromParam()), async (req, res) => {
   try {
     const { lessonId } = req.params;
     const {
@@ -374,7 +374,7 @@ router.post('/progress/hearts/refill', auth, async (req, res) => {
 });
 
 // ── POST /progress/lesson/:lessonId (enhanced) ────
-router.post('/progress/lesson/:lessonId', auth, requireCourseAccess(fromLessonParam()), async (req, res) => {
+router.post('/progress/lesson/:lessonId', auth, requireCourseAccess(fromLessonParam()), requireDailyLessonSlot(lessonFromParam()), async (req, res) => {
   const conn = await db.getConnection();
   try {
     await conn.beginTransaction();
