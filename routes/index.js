@@ -58,6 +58,7 @@ const aiRoutes = require('./aiRoutes');
 const paymentRoutes = require('./paymentRoutes');
 const subscriptionRoutes = require('./subscriptionRoutes');
 const manualPaymentRoutes = require('./manualPaymentRoutes');
+const supportRoutes = require('./supportRoutes');
 const marketplaceRoutes = require('./marketplaceRoutes');
 const marketplaceAdminRoutes = require('./admin/marketplaceAdminRoutes');
 const marketplaceLessonRoutes = require('./admin/marketplaceLessonRoutes');
@@ -155,6 +156,7 @@ router.use('/admin/dashboard', dashboardRoutes);
 router.use('/payments', paymentRoutes);
 router.use('/subscriptions', subscriptionRoutes);
 router.use('/payment-methods', manualPaymentRoutes);
+router.use('/support', supportRoutes);
 router.use('/marketplace', marketplaceRoutes);
 // Lesson + creator routes first so teachers pass the soft creator middleware,
 // then admin-only routes (approve / settings / earnings) behind strict adminOnly.
