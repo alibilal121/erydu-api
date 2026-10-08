@@ -6,8 +6,6 @@
 // (renewals, expiry, refunds) arrive at POST /api/subscriptions/apple/notifications.
 // A learner who already paid on the website keeps Pro from our database: Apple is not involved.
 // ───────────────────────────────────────────────────────────
-const fs = require('fs');
-const path = require('path');
 const db = require('../config/database');
 const Subs = require('./subscriptionService');
 
@@ -30,9 +28,7 @@ async function listProducts() {
 let rootCerts = null;
 function loadRoots() {
   if (!rootCerts) {
-    const pem = fs.readFileSync(path.join(__dirname, '..', 'certs', 'AppleRootCA-G3.pem'), 'utf8');
-    const der = Buffer.from(pem.replace(/-----[A-Z ]+-----/g, '').replace(/\s+/g, ''), 'base64');
-    rootCerts = [der];
+    rootCerts = [Buffer.from(require('../certs/appleRootCaG3'), 'base64')];
   }
   return rootCerts;
 }
