@@ -133,7 +133,7 @@ ${known12 ? `### 4.2 Known defects to fix (found 2026-10-07)\n\n${DEFECTS[b.subj
 
 | Date | Agent | Unit / lessons | Book pages (from → to) | What was done | How (source + method) | Branch / PR | Audit + review | Not done / not verified | Text coverage (items in book pages vs in lesson) |
 |---|---|---|---|---|---|---|---|---|---|
-| _example 2026-10-08_ | _school-lesson-author_ | _ch5-03 … ch5-05_ | _p. 41 → p. 52_ | _3 lessons written_ | _read pages from the owner's PDF, text copied word for word from the owner's PDF pages, placed in the model lesson layout_ | _agent/school-lesson-author/${b.subject}-${b.grade}-ch5 / #000_ | _audit PASS; school-qa pending_ | _figures on p. 47 not redrawn_ | _paragraphs 14/14, tables 2/2, figures 3/3_ |
+| _example 2026-10-08_ | _school-lesson-author_ | _ch5-03 … ch5-05_ | _p. 41 → p. 52_ | _3 lessons written_ | _text copied word for word from the owner's PDF pages, placed in the model lesson layout_ | _agent/school-lesson-author/${b.subject}-${b.grade}-ch5 / #000_ | _audit PASS; school-qa pending_ | _figures on p. 47 not redrawn_ | _paragraphs 14/14, tables 2/2, figures 3/3_ |
 
 Rules for the log:
 - **Book pages** = the printed page numbers the lesson covers (from the page of the section title to the last page of the section). One row per lesson batch.
