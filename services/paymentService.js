@@ -12,7 +12,7 @@ class PaymentService {
   /**
    * Create an order and (if Stripe enabled) a checkout session.
    */
-  static async createCheckout(userId, courseId) {
+  static async createCheckout(userId, courseId, opts = {}) {
     // Verify course
     const [cRows] = await db.query(
       'SELECT id, name, price, currency, is_free FROM courses WHERE id = ?',
@@ -45,7 +45,7 @@ class PaymentService {
     );
 
     // If Stripe is disabled → return manual URL
-    if (config.provider !== 'stripe' || !config.stripe_secret_key) {
+    if (opts.forceManual || config.provider !== 'stripe' || !config.stripe_secret_key) {
       return {
         order_id: orderId,
         method: 'manual',
@@ -155,7 +155,7 @@ class PaymentService {
       [orderId, userId, bookId, discountedPrice, book.currency, coupon ? coupon.coupon_id : null, coupon ? coupon.discount : null, config.provider === 'stripe' ? 'stripe' : 'manual']
     );
 
-    if (config.provider !== 'stripe' || !config.stripe_secret_key) {
+    if (opts.forceManual || config.provider !== 'stripe' || !config.stripe_secret_key) {
       return {
         order_id: orderId,
         method: 'manual',
@@ -264,7 +264,7 @@ class PaymentService {
        config.provider === 'stripe' ? 'stripe' : 'manual']
     );
 
-    if (config.provider !== 'stripe' || !config.stripe_secret_key) {
+    if (opts.forceManual || config.provider !== 'stripe' || !config.stripe_secret_key) {
       return {
         order_id: orderId,
         method: 'manual',
