@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "id": "b1",
+      "type": "heading",
+      "props": { "level": 1 },
+      "content": [
+        { "type": "text", "text": "1-1 المتسعة — Capacitor" }
+      ]
+    },
+    {
+      "id": "b2",
+      "type": "paragraph",
+      "content": [
+        { "type": "text", "text": "الهدف: بعد هذا الدرس يستطيع الطالب أن يعرّف المتسعة، ويربط بين الشحنة وفرق الجهد، ويحسب السعة بوحداتها المناسبة." }
+      ]
+    },
+    {
+      "id": "b3",
+      "type": "paragraph",
+      "content": [
+        { "type": "text", "text": "اقتراح المسودة: المتسعة نظام كهربائي يفصل بين موصلين بواسطة عازل، ويُستعمل لتخزين الشحنة والطاقة الكهربائية. في هذا الدرس نركز على الفكرة الأساسية للسعة قبل الانتقال إلى تفاصيل المتسعة ذات الصفحتين المتوازيتين." }
+      ]
+    },
+    {
+      "id": "b4",
+      "type": "custom.callout",
+      "props": {
+        "kind": "info",
+        "text": "الفكرة الرئيسة: السعة هي نسبة الشحنة المختزنة إلى فرق الجهد بين الموصلين: C = Q/ΔV. كلما احتاج النظام إلى شحنة أكبر عند فرق جهد معين كانت سعته أكبر."
+      }
+    },
+    {
+      "id": "b5",
+      "type": "paragraph",
+      "content": [
+        { "type": "text", "text": "مثال محلول
+المعطيات: Q = 24 μC ، ΔV = 6 V.
+المطلوب: السعة C.
+القانون: C = Q/ΔV.
+التعويض مع الوحدات: C = 24 μC / 6 V = 4 μF.
+الجواب: C = 4 μF.
+التحقق: 4 μF × 6 V = 24 μC، لذلك الوحدة والنتيجة متسقتان." }
+      ]
+    },
+    {
+      "id": "b6",
+      "type": "custom.quiz",
+      "props": {
+        "question": "متسعة خزنت شحنة مقدارها 18 μC عند فرق جهد 9 V. ما سعتها؟",
+        "options": ["2 μF", "27 μF", "0.5 μF", "162 μF"],
+        "answerIndex": 0,
+        "explanation": "نستخدم C = Q/ΔV، لذلك C = 18 μC / 9 V = 2 μF. الخيار 27 μF ناتج عن جمع الكميتين، و0.5 μF يعكس القسمة، و162 μF ناتج عن الضرب."
+      }
+    },
+    {
+      "id": "b7",
+      "type": "custom.trueFalse",
+      "props": {
+        "question": "إذا تضاعفت الشحنة وبقي فرق الجهد ثابتًا، فإن السعة تتضاعف.",
+        "answer": true,
+        "explanation": "من العلاقة C = Q/ΔV، ومع ثبات ΔV تكون السعة متناسبة طرديًا مع الشحنة Q."
+      }
+    },
+    {
+      "id": "b8",
+      "type": "custom.matching",
+      "props": {
+        "title": "طابق الكمية مع وحدتها",
+        "pairs": [
+          { "left": "السعة C", "right": "F" },
+          { "left": "الشحنة Q", "right": "C" },
+          { "left": "فرق الجهد ΔV", "right": "V" }
+        ]
+      }
+    },
+    {
+      "id": "b9",
+      "type": "paragraph",
+      "content": [
+        { "type": "text", "text": "الخلاصة: 1) المتسعة تخزن شحنة وطاقة كهربائية. 2) السعة C = Q/ΔV وتُقاس بالفاراد F. 3) عند ثبات فرق الجهد، زيادة الشحنة تعني زيادة السعة في نموذج العلاقة الأساسية." }
+      ]
+    }
+  ],
+  "layout": {
+    "html": "<article class="ph-lesson" dir="rtl" lang="ar"><header class="ph-head"><div data-block="b1"></div><div data-block="b2"></div><div data-block="b3"></div></header><section class="ph-section"><div data-block="b4"></div></section><section class="ph-section ph-example"><div data-block="b5"></div></section><section class="ph-section ph-practice"><div data-block="b6"></div><div data-block="b7"></div><div data-block="b8"></div></section><footer class="ph-summary"><div data-block="b9"></div></footer></article>",
+    "css": ".lesson-custom-scope .ph-lesson{max-width:760px;margin:0 auto;padding:16px;line-height:1.6;direction:rtl}.lesson-custom-scope .ph-head{padding-inline:0 0;border-bottom:3px solid #444;margin-bottom:16px}.lesson-custom-scope .ph-section{margin:16px 0}.lesson-custom-scope .ph-example{border-inline-start:4px solid #444;padding-inline-start:16px}.lesson-custom-scope .ph-practice>*{margin-bottom:16px}.lesson-custom-scope .ph-summary{margin-top:24px;padding-inline:16px;padding-block:12px;border-top:2px solid #444}@media (max-width:600px){.lesson-custom-scope .ph-lesson{padding:10px;font-size:16px}}@media (prefers-reduced-motion:reduce){.lesson-custom-scope *{scroll-behavior:auto}}"
+  }
+}
