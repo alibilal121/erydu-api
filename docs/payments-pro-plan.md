@@ -83,3 +83,24 @@ Related: `docs/ws1-economy-audit.md` (XP / rewards), `services/entitlementServic
 ## 7. Rules for this work
 
 Work only on branches; owner merges. Nothing touches the live server, live database or live Stripe keys without the owner's explicit go and a backup. Stripe test mode first.
+
+## 8. Built so far (branch `claude/modest-sagan-loi480` in all four repos)
+
+| Phase | Status |
+|---|---|
+| 1. Safe hardening (API) | built and tested |
+| 3. Pro account: API and admin controller | built and tested (API); admin builds |
+| 4. Pro on web and Flutter | web builds; Flutter written, **`flutter analyze` / `flutter test` not run** (no SDK in the build environment) |
+| 2. Refund / creator consistency, separate Connect secret | not started |
+| 5. Turn on | waits for the owner's go |
+
+**Decisions taken as best practice (owner can override):**
+- Free plan: **N new lessons per learner-day**, setting `free_daily_lessons`, default **0 = off**, so deploying changes nothing until the owner sets it (admin → Settings → Game settings). Suggested start: 1.
+- A lesson opened today stays open all day (resume is never blocked). The day starts at midnight at `daily_reset_utc_offset` (default 3 = Baghdad). Reset time is shown to the learner.
+- Exempt from the limit: Pro members, staff (admin, developer, teacher) and lessons of a course the learner bought.
+- Limit is enforced on the server for opening a lesson, fetching or submitting its exercises, starting an attempt, completing it, and the legendary practice endpoints, so a modified client cannot skip it.
+- Pro: monthly / yearly plans created by the owner in admin → Payments → Pro plans (hidden until switched on, price entered there, nothing hard-coded). Access follows Stripe webhooks only; cancel keeps Pro to the end of the paid period; failed renewal keeps Pro for `pro_grace_days` (default 3).
+- Pro feature keys are free text on the plan (ideas listed in the admin form). Today the code enforces **unlimited daily lessons** and the **roleplay subscription rule**; other perks (hearts, offline, reports) need their own small changes before they are advertised.
+- Mobile: the app opens Stripe in the browser (decision D-P3 option c: web first). Apple / Google billing is not built.
+
+**Before going live (owner actions):** apply `migrations/2026-10-13-payment-events.sql` and `2026-10-14-pro-subscriptions.sql` after a database backup; in the Stripe dashboard add the events `customer.subscription.created|updated|deleted`, `checkout.session.expired`, `checkout.session.async_payment_succeeded|failed`, `charge.refunded` to the existing webhook; test in Stripe test mode; create the plans; then set `free_daily_lessons`.
