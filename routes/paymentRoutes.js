@@ -54,6 +54,7 @@ router.get('/admin/settings', async (req, res) => {
       `SELECT id, provider, stripe_publishable_key,
         LENGTH(stripe_secret_key) AS secret_key_length,
         LENGTH(stripe_webhook_secret) AS webhook_length,
+        LENGTH(stripe_connect_webhook_secret) AS connect_webhook_length,
         success_url, cancel_url, is_live_mode, updated_at
        FROM payment_settings WHERE id = 1`
     );
@@ -61,9 +62,28 @@ router.get('/admin/settings', async (req, res) => {
   } catch (err) { res.status(500).json({ error: err.message }); }
 });
 
+const KEY_RULES = [
+  ['publishable_key', /^pk_(test|live)_[A-Za-z0-9]+$/, 'Publishable key must start with pk_test_ or pk_live_'],
+  ['secret_key', /^(sk|rk)_(test|live)_[A-Za-z0-9]+$/, 'Secret key must start with sk_test_ or sk_live_'],
+  ['webhook_secret', /^whsec_[A-Za-z0-9]+$/, 'Webhook secret must start with whsec_'],
+  ['connect_webhook_secret', /^whsec_[A-Za-z0-9]+$/, 'Connect webhook secret must start with whsec_'],
+];
+
 router.put('/admin/settings', async (req, res) => {
   try {
-    const { provider, publishable_key, secret_key, webhook_secret, success_url, cancel_url, is_live_mode } = req.body;
+    const body = { ...req.body };
+    // Pasted keys often carry spaces or a line break.
+    for (const [k] of KEY_RULES) if (typeof body[k] === 'string') body[k] = body[k].trim();
+    for (const [k, re, msg] of KEY_RULES) {
+      if (body[k] && !re.test(body[k])) return res.status(400).json({ error: msg });
+    }
+    // A live key with test mode switched on (or the reverse) is almost always a mistake.
+    const live = body.is_live_mode;
+    if (live !== undefined && body.secret_key) {
+      const isLiveKey = body.secret_key.includes('_live_');
+      if (!!live !== isLiveKey) return res.status(400).json({ error: 'The secret key and the Live mode switch do not match' });
+    }
+    const { provider, publishable_key, secret_key, webhook_secret, connect_webhook_secret, success_url, cancel_url, is_live_mode } = body;
     // Only overwrite keys if non-empty
     const updates = [];
     const params = [];
@@ -71,16 +91,50 @@ router.put('/admin/settings', async (req, res) => {
     if (publishable_key) { updates.push('stripe_publishable_key = ?'); params.push(publishable_key); }
     if (secret_key) { updates.push('stripe_secret_key = ?'); params.push(secret_key); }
     if (webhook_secret) { updates.push('stripe_webhook_secret = ?'); params.push(webhook_secret); }
+    if (connect_webhook_secret) { updates.push('stripe_connect_webhook_secret = ?'); params.push(connect_webhook_secret); }
     if (success_url) { updates.push('success_url = ?'); params.push(success_url); }
     if (cancel_url) { updates.push('cancel_url = ?'); params.push(cancel_url); }
-    if (is_live_mode !== undefined) { updates.push('is_live_mode = ?'); params.push(is_live_mode); }
+    if (is_live_mode !== undefined) { updates.push('is_live_mode = ?'); params.push(is_live_mode ? 1 : 0); }
 
     if (updates.length > 0) {
       await db.query(`UPDATE payment_settings SET ${updates.join(', ')} WHERE id = 1`, params);
     }
     const [rows] = await db.query('SELECT * FROM payment_settings WHERE id = 1');
-    res.json({ ...rows[0], stripe_secret_key: rows[0].stripe_secret_key ? '***' : null, stripe_webhook_secret: rows[0].stripe_webhook_secret ? '***' : null });
-  } catch (err) { res.status(500).json({ error: err.message }); }
+    const r = rows[0] || {};
+    res.json({
+      ...r,
+      stripe_secret_key: r.stripe_secret_key ? '***' : null,
+      stripe_webhook_secret: r.stripe_webhook_secret ? '***' : null,
+      stripe_connect_webhook_secret: r.stripe_connect_webhook_secret ? '***' : null,
+    });
+  } catch (err) {
+    // Column missing until migration 2026-10-15 is applied: say so instead of a bare SQL error.
+    if (err && err.code === 'ER_BAD_FIELD_ERROR') return res.status(500).json({ error: 'Database update needed: apply migration 2026-10-15-connect-webhook-secret.sql' });
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// Ask Stripe who we are with the saved key: proves the key works and shows test vs live.
+router.post('/admin/settings/test', async (req, res) => {
+  try {
+    const config = await PaymentService.getConfig();
+    if (!config.stripe_secret_key) return res.status(400).json({ ok: false, error: 'No secret key saved yet' });
+    const stripe = require('stripe')(config.stripe_secret_key);
+    const bal = await stripe.balance.retrieve();
+    let account = null;
+    try { account = await stripe.accounts.retrieve(); } catch (_) { /* restricted keys cannot read the account */ }
+    res.json({
+      ok: true,
+      livemode: !!bal.livemode,
+      matches_switch: !!bal.livemode === !!config.is_live_mode,
+      account_id: account ? account.id : null,
+      country: account ? account.country : null,
+      has_webhook_secret: !!config.stripe_webhook_secret,
+      has_connect_webhook_secret: !!config.stripe_connect_webhook_secret,
+    });
+  } catch (err) {
+    res.status(400).json({ ok: false, error: err.message });
+  }
 });
 
 // Revenue dashboard
@@ -222,14 +276,15 @@ router.post('/webhook/stripe', express.raw({ type: 'application/json' }), async 
 router.post('/webhook/connect', express.raw({ type: 'application/json' }), async (req, res) => {
   try {
     const config = await PaymentService.getConfig();
-    if (config.provider !== 'stripe' || !config.stripe_webhook_secret) {
+    const connectSecret = config.stripe_connect_webhook_secret || config.stripe_webhook_secret;
+    if (config.provider !== 'stripe' || !connectSecret) {
       return res.status(400).send('Webhook not configured');
     }
     const stripe = require('stripe')(config.stripe_secret_key);
     const sig = req.headers['stripe-signature'];
     let event;
     try {
-      event = stripe.webhooks.constructEvent(req.body, sig, config.stripe_webhook_secret);
+      event = stripe.webhooks.constructEvent(req.body, sig, connectSecret);
     } catch (err) {
       return res.status(400).send('Webhook Error: ' + err.message);
     }
