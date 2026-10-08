@@ -325,14 +325,18 @@ class PaymentService {
     const order = oRows[0];
 
     if (order.status === 'paid') return { message: 'Already paid' };
+    if (order.status === 'refunded') throw new Error('Order was refunded');
 
-    await db.query(
+    // One winner: only the call that flips the status goes on to grant access,
+    // so two webhook deliveries at the same moment cannot both pay it out.
+    const [upd] = await db.query(
       `UPDATE orders SET status = 'paid', paid_at = NOW(),
         stripe_payment_intent = COALESCE(?, stripe_payment_intent),
         payment_method = COALESCE(?, payment_method)
-       WHERE id = ?`,
+       WHERE id = ? AND status IN ('pending','failed','cancelled')`,
       [stripePaymentIntent, method, orderId]
     );
+    if (!upd || upd.affectedRows === 0) return { message: 'Already paid' };
 
     await PaymentService._grantAccess(order.user_id, order.course_id, 'paid', orderId);
 
@@ -399,24 +403,35 @@ class PaymentService {
     if (order.status !== 'paid') throw new Error('Only paid orders can be refunded');
 
     const config = await PaymentService.getConfig();
-    // If Stripe, attempt real refund
+    // Real Stripe money goes back first. If that fails the order stays paid,
+    // so the database never says "refunded" while the customer still has paid.
     if (config.provider === 'stripe' && order.stripe_payment_intent && config.stripe_secret_key) {
       try {
         const stripe = require('stripe')(config.stripe_secret_key);
-        await stripe.refunds.create({ payment_intent: order.stripe_payment_intent });
+        await stripe.refunds.create(
+          { payment_intent: order.stripe_payment_intent },
+          { idempotencyKey: 'refund_' + orderId }
+        );
       } catch (err) {
-        console.warn('Stripe refund failed:', err.message);
+        console.error('Stripe refund failed:', err.message);
+        throw new Error('Stripe refund failed: ' + err.message);
       }
     }
 
-    await db.query(
-      "UPDATE orders SET status = 'refunded' WHERE id = ?",
-      [orderId]
+    return PaymentService._applyRefund(order, reason, adminUserId);
+  }
+
+  /** Local side of a refund (status, refunds row, access). Runs once per order. */
+  static async _applyRefund(order, reason, adminUserId) {
+    const [upd] = await db.query(
+      "UPDATE orders SET status = 'refunded' WHERE id = ? AND status = 'paid'",
+      [order.id]
     );
+    if (!upd || upd.affectedRows === 0) return { message: 'Already refunded' };
 
     await db.query(
       'INSERT INTO refunds (order_id, amount, reason, refunded_by) VALUES (?, ?, ?, ?)',
-      [orderId, order.amount, reason || null, adminUserId]
+      [order.id, order.amount, reason || null, adminUserId || null]
     );
 
     // Revoke access
@@ -426,6 +441,92 @@ class PaymentService {
     );
 
     return { message: 'Refund processed' };
+  }
+
+  /**
+   * Stripe webhook events, de-duplicated by event id. Returns a short status
+   * string for logs / tests. Safe to call twice with the same event.
+   */
+  static async handleStripeEvent(event) {
+    const fresh = await PaymentService._recordEvent(event);
+    if (!fresh) return 'duplicate';
+    const finish = (status, detail) => PaymentService._finishEvent(event.id, status, detail);
+    try {
+      const obj = event.data && event.data.object;
+      if (!obj) { await finish('rejected', 'no object'); return 'rejected'; }
+
+      if (event.type === 'checkout.session.completed' || event.type === 'checkout.session.async_payment_succeeded') {
+        const orderId = obj.client_reference_id || (obj.metadata && obj.metadata.order_id);
+        if (!orderId) { await finish('rejected', 'no order id'); return 'rejected'; }
+        // Delayed payment methods complete the session before the money arrives.
+        if (obj.payment_status && obj.payment_status !== 'paid') { await finish('done', 'waiting: ' + obj.payment_status); return 'waiting'; }
+        const [[order]] = await db.query('SELECT id, amount, currency FROM orders WHERE id = ?', [orderId]);
+        if (!order) { await finish('rejected', 'order not found'); return 'rejected'; }
+        if (obj.amount_total != null &&
+            (obj.amount_total !== Math.round(Number(order.amount) * 100) ||
+             String(obj.currency || '').toLowerCase() !== String(order.currency || '').toLowerCase())) {
+          console.error('[stripe webhook] amount mismatch for', orderId, obj.amount_total, obj.currency);
+          await finish('rejected', 'amount or currency mismatch');
+          return 'rejected';
+        }
+        await PaymentService.markOrderPaid(orderId, { stripePaymentIntent: obj.payment_intent, method: 'stripe' });
+        await finish('done');
+        return 'paid';
+      }
+
+      if (event.type === 'checkout.session.async_payment_failed' || event.type === 'checkout.session.expired') {
+        const orderId = obj.client_reference_id || (obj.metadata && obj.metadata.order_id);
+        if (orderId) {
+          const next = event.type === 'checkout.session.expired' ? 'cancelled' : 'failed';
+          await db.query("UPDATE orders SET status = ? WHERE id = ? AND status = 'pending'", [next, orderId]);
+        }
+        await finish('done');
+        return 'closed';
+      }
+
+      if (event.type === 'charge.refunded') {
+        // Refund made in the Stripe dashboard: mirror it here (full refunds only).
+        const full = obj.amount_refunded != null && obj.amount != null && obj.amount_refunded >= obj.amount;
+        if (obj.payment_intent && full) {
+          const [[order]] = await db.query('SELECT * FROM orders WHERE stripe_payment_intent = ? LIMIT 1', [obj.payment_intent]);
+          if (order) await PaymentService._applyRefund(order, 'Refunded in Stripe', null);
+        }
+        await finish('done', full ? null : 'partial refund ignored');
+        return 'refunded';
+      }
+
+      await finish('done', 'ignored');
+      return 'ignored';
+    } catch (err) {
+      // Forget the event so Stripe's retry is processed instead of skipped.
+      try { await db.query('DELETE FROM payment_events WHERE event_id = ?', [event.id]); } catch (_) { /* table missing */ }
+      throw err;
+    }
+  }
+
+  // payment_events may not exist until the migration is applied: then behave as before.
+  static async _recordEvent(event) {
+    if (!event || !event.id) return true;
+    try {
+      const [res] = await db.query(
+        'INSERT IGNORE INTO payment_events (event_id, type) VALUES (?, ?)',
+        [event.id, String(event.type || '').slice(0, 100)]
+      );
+      return !res || res.affectedRows > 0;
+    } catch (e) {
+      if (e && (e.code === 'ER_NO_SUCH_TABLE' || e.errno === 1146)) return true;
+      throw e;
+    }
+  }
+
+  static async _finishEvent(eventId, status, detail) {
+    if (!eventId) return;
+    try {
+      await db.query(
+        'UPDATE payment_events SET status = ?, detail = ?, processed_at = NOW() WHERE event_id = ?',
+        [status, detail || null, eventId]
+      );
+    } catch (_) { /* table missing or transient: the order state is already correct */ }
   }
 
   static async _grantAccess(userId, courseId, accessType, orderId) {
