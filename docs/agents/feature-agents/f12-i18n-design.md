@@ -46,3 +46,22 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Scheduled audit — 2026-10-10
+
+Verified on `main` during the unattended run:
+
+| Area | Verified source | Finding |
+|---|---|---|
+| Web | `src/contexts/LocaleContext.jsx` | Missing translations fall back to the raw key after the provider-level fallback merge; caller fallback behavior should still be verified in the consuming components. RTL language list includes `ar`, `ku`, `fa`, `ur`, and `he`. |
+| Admin | `src/contexts/LocaleContext.jsx` | Missing translations return the raw key. RTL language list is limited to `ar` and `ku`. |
+| App | `lib/providers/locale_provider.dart` | Cached-start direction is hard-coded to `ar` and `ku`; runtime direction follows `Language.isRtl`. |
+| API | `services/translateService.js` | External translation response is accepted only when it is an array; otherwise source text is returned. Request failures return `null`. |
+
+Per-language missing-key and untranslated-value counts are **not verified** in this run because the client providers consume API translation data and no complete locale-key maps were confirmed in the inspected repository tree.
+
+Follow-up owners:
+- `owner-admin`: review Admin RTL coverage and missing-key behavior.
+- `owner-app`: review cached-start RTL parity against `Language.isRtl`.
+- `owner-web`: review Web translation fallback semantics in callers and keep locale direction behavior aligned.
