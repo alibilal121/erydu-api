@@ -1,4 +1,4 @@
-# Curriculum tree integrity rules — repository review (2026-10-09)
+# Curriculum tree integrity rules — repository review (updated 2026-10-10)
 
 Agent: school-curriculum-architect  
 Task: #105 — validate the curriculum tree for gaps and orphans  
@@ -21,7 +21,8 @@ Status: repository-only report; no SQL or seed/import script was executed.
 | Subjects are assigned to grades through terms | `school_subjects` is a shared catalogue; `school_terms` links a grade and subject. | There is no direct grade FK on subjects. A subject with no terms may be unused rather than an orphan; report it for owner interpretation. |
 | Every term has a grade and subject | Baseline schema: `school_terms.grade_id` and `subject_id` are NOT NULL FKs with ON DELETE CASCADE. Unique key `(grade_id, subject_id, code)`. | Structural references and duplicate term codes are constrained by the baseline schema. Live rows and applied-schema parity are not verified. |
 | Every unit has a term | Baseline schema: `school_units.term_id` is NOT NULL and FK `fk_units_term` uses ON DELETE CASCADE. | The FK should prevent orphan units. There is no UNIQUE key on `(term_id, code)`, so duplicate unit codes within a term are possible. |
-| A lesson belongs to a unit or is explicitly supported as a direct-term lesson | Baseline schema permits nullable `school_lessons.unit_id`; it also requires `term_id` but does not define an FK for `school_lessons.term_id`. The unit FK uses ON DELETE CASCADE. | **Important inconsistency.** The learner `studentService.subjectTree` explicitly supports direct-term lessons when `unit_id IS NULL`. The admin `curriculumService.getGradeTree` and filtered `Lessons.list` traverse lessons through units, so direct-term lessons can be omitted from those views. |
+| A lesson belongs to a unit or is explicitly supported as a direct-term lesson | Baseline schema permits nullable `school_lessons.unit_id`; it requires `term_id` but defines no FK for `school_lessons.term_id`. The unit FK uses ON DELETE CASCADE. | **Important inconsistency.** Learner `studentService.subjectTree` supports direct-term lessons when `unit_id IS NULL`; admin `curriculumService.getGradeTree` and filtered `Lessons.list` traverse through units, so direct-term lessons can be omitted from admin views. |
+| Admin lesson creation satisfies required schema columns | `curriculumService.Lessons.create` inserts `id`, `unit_id`, `code`, `estimated_minutes`, `rank_order`, and `status`, but omits `term_id` and `title_ar`. The baseline `school_lessons` table requires both as NOT NULL and gives neither a default. | **Potential write-path/schema mismatch.** The create call may fail against a database matching the baseline. Applied/live schema parity is not verified; no API call or write was attempted. |
 | A lesson's term agrees with its unit's term | `studentService.subjectTree` selects by `school_lessons.term_id` and separately loads units by `school_units.term_id`; admin tree traversal follows the unit's term. | No FK or service invariant ties `school_lessons.term_id` to `school_units.term_id`. A mismatch can make a lesson appear in one path and disappear from another. |
 | Lesson term references stay valid on term deletion | `school_terms` cascades to units; units cascade to unit-attached lessons. | Because `school_lessons.term_id` has no FK in the baseline schema, direct-term lessons are not protected by that cascade chain and can remain after their term is deleted. Do not run destructive seed or delete scripts to test this. |
 | Node codes are unique at their intended scope | Grades have a unique `code`; subjects have a unique `code`; terms have unique `(grade_id, subject_id, code)`. | Units have no unique `(term_id, code)`; lessons have no unique `(unit_id, code)` or global unique `code`. Application-level conventions do not replace a database constraint. |
@@ -34,7 +35,8 @@ Status: repository-only report; no SQL or seed/import script was executed.
 - `seed/school/01_core_curriculum.sql` declares the core stage/grade/branch/subject structure, including 12 grades. It is an upsert-style seed, not evidence of current live contents.
 - `seed/school/03_iraq_curriculum.js` inserts stages, grades, subjects, terms, and units; it generates two terms per grade/subject and four units per term in its generic generation path. This script writes to the database and was **not run**.
 - `seed/school/04_correct_units.js` deletes existing units for the terms it processes and inserts replacement units. Because unit deletion cascades to attached lessons in the baseline schema, this script is destructive and was **not run**.
-- `seed-all-grades.js` and `seed-g1-all-subjects.js` insert and publish starter lessons; neither was run. No live counts or seed effects are claimed.
+- `seed-all-grades.js` and `seed-g1-all-subjects.js` insert and publish starter lessons but omit `school_lessons.term_id`; the baseline schema requires it with no default. They do include `title_ar`. Against a database matching the baseline, the insert is expected to fail on the missing required `term_id`. Neither script was run, and applied/live schema parity is not verified.
+- `curriculumService.Lessons.create` also omits both required baseline columns `term_id` and `title_ar`. Treat this as a high-priority source/schema compatibility issue for the API owner to verify; this report-only task made no code or schema change.
 - The Grade 7 Science draft on an agent branch uses a Markdown table whose rows are marked `proposal`; it is a planning representation, not a verified machine-importable curriculum-tree bundle. The inspected admin routes expose CRUD endpoints. The available `bulkImportService.js` is for assessment/item-bank CSV rows, not for the school grade/subject/term/unit tree. Do not pass the proposal table to an importer without an owner-approved format.
 
 ## Proposed read-only SQL checks
@@ -121,6 +123,16 @@ FROM school_terms t
 LEFT JOIN school_units u ON u.term_id = t.id
 WHERE u.id IS NULL;
 
+-- Terms with no lessons through either a unit or the supported direct-term path
+SELECT t.id, t.grade_id, t.subject_id, t.code
+FROM school_terms t
+LEFT JOIN school_units u ON u.term_id = t.id
+LEFT JOIN school_lessons direct_l
+  ON direct_l.term_id = t.id AND direct_l.unit_id IS NULL
+LEFT JOIN school_lessons unit_l
+  ON unit_l.unit_id = u.id
+WHERE direct_l.id IS NULL AND unit_l.id IS NULL;
+
 -- Units with no lessons
 SELECT u.id, u.term_id, u.code
 FROM school_units u
@@ -141,6 +153,12 @@ FROM school_lessons
 WHERE unit_id IS NOT NULL
 GROUP BY unit_id, code
 HAVING COUNT(*) > 1;
+
+SELECT term_id, code, COUNT(*) AS n
+FROM school_lessons
+WHERE unit_id IS NULL
+GROUP BY term_id, code
+HAVING COUNT(*) > 1;
 ```
 
 ### 9. Duplicate ranks within parents
@@ -159,11 +177,22 @@ UNION ALL
 SELECT 'unit', term_id, rank_order, COUNT(*)
 FROM school_units
 GROUP BY term_id, rank_order
+HAVING COUNT(*) > 1;
+```
+
+Lesson ranks need separate parent keys: a unit-attached lesson's parent is its unit, while a legacy direct-term lesson's parent is its term. This avoids splitting the same unit's lessons into separate groups when a bad `term_id` mismatch exists.
+
+```sql
+SELECT 'unit-lesson' AS node_type, unit_id AS parent_id, rank_order, COUNT(*) AS n
+FROM school_lessons
+WHERE unit_id IS NOT NULL
+GROUP BY unit_id, rank_order
 HAVING COUNT(*) > 1
 UNION ALL
-SELECT 'lesson', COALESCE(unit_id, CONCAT('term:', term_id)), rank_order, COUNT(*)
+SELECT 'direct-term-lesson', CONCAT('term:', term_id), rank_order, COUNT(*)
 FROM school_lessons
-GROUP BY unit_id, term_id, rank_order
+WHERE unit_id IS NULL
+GROUP BY term_id, rank_order
 HAVING COUNT(*) > 1;
 ```
 
@@ -218,8 +247,8 @@ The second query compares stored text and can produce formatting-only difference
 
 ## Verification limits
 
-- Repository source and baseline schema were inspected on `main`; existing proposal draft was read from its agent branch.
+- Repository source and baseline schema were rechecked on `main` on 2026-10-10; the report is on `agent/school-curriculum-architect/tree-rules-2026-10-09`.
 - Live database rows, exact live counts, applied-schema parity, and live API behavior: **not verified**.
-- SQL checks, seed scripts, importer, CI, and tests: **not run**.
+- SQL checks, seed scripts, importer, CI, and tests: **not run**. The lesson create/seed column mismatch is a source-level inference against the baseline schema, not a reproduced runtime failure.
 - Production state and student/user data: **not accessed**.
 - No code, schema, curriculum content, or published data was changed.
