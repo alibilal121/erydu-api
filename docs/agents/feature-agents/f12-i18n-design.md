@@ -46,3 +46,19 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## 2026-10-11 audit (main)
+
+Verified source files and current findings:
+
+| Surface | File | Verified finding |
+|---|---|---|
+| Web | `daybook-web/src/contexts/LocaleContext.jsx` | Current `main` already merges bundled/server fallbacks before `t()` and returns the raw key only when no fallback exists. RTL set includes `ar`, `ku`, `fa`, `ur`, `he`, but the selectable UI language list is still only `ar` and `en`. |
+| Admin | `daybook-admin/src/contexts/LocaleContext.jsx` | Missing translations return the raw key. RTL is only `ar` and `ku`. |
+| App | `daybook-app/lib/providers/locale_provider.dart` | Runtime direction follows the server language metadata; cached cold-start direction is hard-coded to `ar` and `ku`, so other RTL languages can render with the wrong direction while offline. |
+| API | `erydu-api/services/translateService.js` | Auto-translate returns the source text for an unexpected provider response and `null` on request failure; batch translation preserves those values. |
+
+Exact per-language missing-key and untranslated-value counts were **not verified** because the client locale maps are served by the API and no complete locale-key export was available in the inspected repository paths.
+
+Next run: inspect the API language/translation route payloads and compare the returned key sets against the Web/Admin/App consumers before proposing any client handoff.
