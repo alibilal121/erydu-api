@@ -297,44 +297,24 @@ async function getLesson(lessonId, lang = 'en', opts = {}) {
   if (!lessonRows.length) return null;
   const lesson = lessonRows[0];
 
-  // ── Language-aware content picker ──
-  // content_json / content_json_published may carry an "i18n" map:
-  //   { version, blocks, layout, i18n: { en: {blocks,layout}, ku: {...} } }
-  // If i18n[lang] exists → use it.  Else fall back to i18n['ar'].
-  // Else use top-level blocks/layout as-is (backward compatible).
-  function pickLangContent(raw, lang) {
+  // School lessons have one canonical content body. The UI locale must not
+  // select an alternative translated lesson. Preserve stored legacy i18n.
+  function canonicalContent(raw) {
     if (!raw) return raw;
     let obj;
     try { obj = typeof raw === 'string' ? JSON.parse(raw) : raw; }
     catch { return raw; }
     if (!obj || typeof obj !== 'object') return raw;
-    if (!obj.i18n || typeof obj.i18n !== 'object') return obj;
-
-    const tryOrder = [lang, 'ar', 'en'];
-    for (const L of tryOrder) {
-      const hit = obj.i18n[L];
-      if (hit && typeof hit === 'object') {
-        return {
-          version: obj.version || 1,
-          blocks: Array.isArray(hit.blocks) ? hit.blocks : (obj.blocks || []),
-          layout: hit.layout || obj.layout || null,
-        };
-      }
-    }
-    // No matching lang — return top-level
-    return obj;
+    const ar = obj.i18n && obj.i18n.ar;
+    const blocks = Array.isArray(obj.blocks) && obj.blocks.length
+      ? obj.blocks : (Array.isArray(ar?.blocks) ? ar.blocks : (obj.blocks || []));
+    const layout = obj.layout || ar?.layout || null;
+    return JSON.stringify({ ...obj, blocks, layout });
   }
-
-  if (lesson.content_json_published) {
-    lesson.content_json_published = JSON.stringify(
-      pickLangContent(lesson.content_json_published, lang)
-    );
-  }
-  if (lesson.content_json) {
-    lesson.content_json = JSON.stringify(
-      pickLangContent(lesson.content_json, lang)
-    );
-  }
+  if (lesson.content_json_published) lesson.content_json_published =
+    canonicalContent(lesson.content_json_published);
+  if (lesson.content_json) lesson.content_json =
+    canonicalContent(lesson.content_json);
 
   if (lesson.status !== 'published') {
     return { ...lesson, items: [], not_published: true };
