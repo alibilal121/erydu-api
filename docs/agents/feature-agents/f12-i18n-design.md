@@ -46,3 +46,16 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Audit snapshot — 2026-10-13
+
+Selected work item: issue #101 (oldest open `agent:f12-i18n-design`).
+
+Verified from repository source/docs on `main`:
+- Web and Admin follow their repository AGENTS.md i18n guidance; the current F12 feature note names Web `LocaleContext` and App `LocaleProvider` as the client integration points.
+- API scope is limited to `routes/adminLegalRoutes.js`, `routes/legalRoutes.js`, `services/translateService.js`, and this feature note.
+- The exact per-language translation-key inventory is not exposed by the inspected API docs/source paths, so missing-key and untranslated-value counts remain **not verified** in this run.
+- Client runtime/build behavior, CI status, and live translation payloads remain **not verified**.
+
+Required follow-up handoffs remain outside the erydu-api F12 allow-list: owner-admin, owner-web, and owner-app should inspect their client locale providers and locale payload consumers before any client code change is proposed.
