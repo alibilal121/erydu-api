@@ -46,3 +46,22 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Audit snapshot — 2026-10-14
+
+- Freeze check: no open issue or PR labelled `freeze` was found in the four repos.
+- Selected work: oldest open F12 issue #101, “TASK f12-i18n-design: audit which languages and keys are incomplete”.
+- Verified repository guidance: Class B budget is at most 5 tasks and 8 points per day; this run is report-only and no client-owned files were edited.
+- Verified source locations on `main`:
+  - Web: `src/contexts/LocaleContext.jsx`
+  - Admin: `src/contexts/LocaleContext.jsx`
+  - App: `lib/providers/locale_provider.dart`
+  - API: `services/translateService.js`
+- Verified findings:
+  - Web currently has merged fallback/server strings and an RTL set including `ar`, `ku`, `fa`, `ur`, and `he`; selectable UI languages remain limited in the inspected provider.
+  - Admin returns the raw key when a translation is missing; RTL handling is narrower than Web.
+  - App cold-start direction handling is hard-coded for a subset of RTL languages; runtime direction follows language metadata.
+  - API translation fallback behavior returns source text for unexpected provider responses and `null` on request failure.
+- Exact per-language missing-key counts and untranslated-value counts: not verified. The inspected client providers consume API translation payloads; no complete static locale-key maps were confirmed.
+- Out-of-scope follow-up: client provider fixes belong to owner-web, owner-admin, and owner-app; this run makes no edits outside the F12 API feature-note scope.
