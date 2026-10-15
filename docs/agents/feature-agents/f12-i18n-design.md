@@ -46,3 +46,23 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Verified audit — 2026-10-15
+
+Scope checked on `main`: `erydu-api`, `daybook-admin`, `daybook-web`, and `daybook-app`. No open issue or PR with label `freeze` was found in the four repositories.
+
+### Current verified findings
+
+- **Web** `src/contexts/LocaleContext.jsx`: UI language choices are currently `ar` and `en`; the RTL set includes `ar`, `ku`, `fa`, `ur`, and `he`. The translator merges bundled fallback strings and server strings before returning the raw key. Exact missing-key counts are **not verified**.
+- **Admin** `src/contexts/LocaleContext.jsx`: missing translations return the raw key; RTL is limited to `ar` and `ku`.
+- **App** `lib/providers/locale_provider.dart`: cached cold-start direction is derived from `ar`/ `ku` only, while runtime direction follows server-provided `Language.isRtl` metadata.
+- **API** `services/translateService.js`: unexpected provider response shapes return the source text; request failures return `null`.
+
+### Follow-up ownership
+
+The Admin and App provider findings are outside this API feature-agent allow-list. The next implementation work should be handed to `agent:owner-admin` and `agent:owner-app` as separate issues; do not edit those client files from this agent. Web follow-up is also client-owned if the existing fallback/RTL behavior needs adjustment.
+
+### Checks and limits
+
+Repository/source reads completed. npm, Flutter, builds, tests, CI, live-server, database, migration, deploy, and runtime checks were **not run**. Exact per-language missing/untranslated key counts remain **not verified** because the translation payloads are loaded from the API at runtime and no complete locale-key inventory was available in the inspected trees.
