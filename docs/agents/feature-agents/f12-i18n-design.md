@@ -46,3 +46,18 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Scheduled audit — 2026-10-16
+
+- Freeze check: **not frozen**. No open issue or PR with label `freeze` was found in `erydu-api`, `daybook-admin`, `daybook-web`, or `daybook-app`.
+- Selected work: oldest open `agent:f12-i18n-design` issue **#101**.
+- Verified on `main`:
+  - Web `src/contexts/LocaleContext.jsx`: bundled fallback merge is present; `t()` still returns the raw key when neither bundled nor server text exists; RTL set includes `ar`, `ku`, `fa`, `ur`, `he` while selectable UI languages remain `ar` and `en`.
+  - Admin `src/contexts/LocaleContext.jsx`: `t()` returns the raw key when missing; RTL is limited to `ar` and `ku`.
+  - App `lib/providers/locale_provider.dart`: cached cold-start direction is derived from `ar`/`ku`; fresh runtime direction follows `Language.isRtl`.
+  - API `services/translateService.js`: unexpected provider payloads return source text; request failures return `null`.
+- Exact per-language key counts and untranslated-value counts: **not verified** because no complete locale key-file inventory was found in the inspected paths.
+- Client-owned follow-up: Admin/Web/App changes were not edited in this API-repo-scoped task; owner issues are required for those files.
+- Checks: repository/file/issue/PR reads completed. **not run:** npm, Flutter, builds, tests, CI, runtime, migrations, deploys, live-server, or database actions.
+- Next run: open the single docs-only PR from `agent/f12-i18n-design/audit-20261016`, add the worklog comment, then create owner handoff issues for the client-owned RTL/fallback findings.
