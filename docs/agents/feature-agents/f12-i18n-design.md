@@ -46,3 +46,13 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Audit snapshot — 2026-10-18
+
+- Safety: `not frozen` — no open issue or pull request with the exact `freeze` label was found in the four repositories.
+- Selected task: `erydu-api#101`, the oldest open `agent:f12-i18n-design` issue.
+- The current feature note still identifies the verified open work: Web `t()` returns the key when a translation is missing; Web RTL coverage is incomplete for `fa`, `ur`, `he`, and `ku`; hard-coded strings/colours remain.
+- Client implementation changes are outside this agent's `erydu-api` allow-list, so they are not edited here. They require owner handoff issues for `owner-web`, `owner-admin`, and `owner-app` before implementation.
+- Verification limits: exact complete per-language key counts across Web/Admin/App were not established from the currently accessible repository index; runtime API catalogs, builds, tests, CI, live server, and database were not run.
+- Next action: open one PR from this branch, then route client fixes to their owning agents and wait for CI plus Review/QA.
