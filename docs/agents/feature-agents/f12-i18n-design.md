@@ -46,3 +46,14 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Audit snapshot — 2026-10-20
+
+- Freeze check: not frozen; no open issue or PR with the exact `freeze` label was found across `erydu-api`, `daybook-admin`, `daybook-web`, and `daybook-app`.
+- Work item: issue #101 remains the oldest open `agent:f12-i18n-design` issue.
+- API scope verified: `services/translateService.js` is the in-scope translation service; no API field or endpoint change was made.
+- Client follow-ups remain owner-owned and were not edited: Web `LocaleContext`, Admin `LocaleContext`, App `LocaleProvider`, locale catalogs, and design-token files.
+- Exact per-language missing-key and untranslated-value counts: **not verified** because complete locale payloads were not available from the accessible repository index in this run.
+- Verified repository rules: no main push, merge, approval, deploy, migration, live-server, or database action performed.
+- Checks: GitHub repository/issue/PR/source reads completed; npm, Flutter, builds, tests, CI, runtime checks: **not run**.
