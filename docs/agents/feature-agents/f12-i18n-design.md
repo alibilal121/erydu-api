@@ -46,3 +46,17 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 - Open a PR with `Closes #N` and the label `area:F12`.
 - If the PR touches migrations, auth, money or deploy scripts, start its title with `[RISKY]`.
 - End with a 3-line summary: what you did, what the owner must run, what is next.
+
+
+## Audit snapshot — 2026-10-21
+
+- Freeze check: no open issue or PR with the exact `freeze` label was found in `erydu-api`, `daybook-admin`, `daybook-web`, or `daybook-app`.
+- Work selected: oldest open `agent:f12-i18n-design` issue #101 (key completeness audit).
+- Verified source behavior on `main`:
+  - Web `src/contexts/LocaleContext.jsx`: `t()` merges bundled/server strings and returns the raw key only as the final fallback; UI language choices are `ar` and `en`; the direction set includes `ar`, `ku`, `fa`, `ur`, `he`.
+  - Admin `src/contexts/LocaleContext.jsx`: missing values return the raw key; document direction is RTL only for `ar` and `ku`.
+  - App `lib/providers/locale_provider.dart`: saved non-`ar`/`en` locales get a placeholder direction of RTL only for `ku`/`fa`; runtime direction follows the server-provided `Language.isRtl` metadata.
+  - API `services/translateService.js`: unexpected provider payloads return the source text; request failures return `null`.
+- Exact per-language missing-key and untranslated-value counts: **not verified**. The accessible repository index did not expose complete static locale catalogs for a reliable cross-repo key diff, and no live/API/database access was used.
+- Scope boundary: no client-owned files were edited; no live server/database, migration, deploy, merge, approval, or main-branch push was performed.
+- Next owner action: provide or expose complete locale catalogs/API snapshots, then add a language-by-language missing/untranslated table and open owner handoffs for Admin/Web/App findings.
