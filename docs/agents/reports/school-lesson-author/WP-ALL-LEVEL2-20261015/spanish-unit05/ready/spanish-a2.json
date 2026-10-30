@@ -1,0 +1,3495 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-ES-A2-U02",
+  "code": "ES",
+  "course": {
+    "id": "spanish-a2",
+    "language": "Spanish",
+    "name": "Spanish A2 — Elementary",
+    "name_ar": "الإسبانية ⁨A2⁩ — المستوى الثاني",
+    "name_target": "Español A2",
+    "description": "Continue learning with everyday situations. Units 1–5 are available; later units are in preparation.",
+    "description_ar": "الوحدات من 1 إلى 5 متاحة، وبقيّة الوحدات قيد الإعداد.",
+    "icon": "🇬🇧",
+    "level": "A2",
+    "language_ar": "الإسبانية",
+    "level_ar": "⁨A2⁩ · المستوى الثاني",
+    "is_published": 1,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "spanish-a2",
+  "locale": "es-ES",
+  "units": [
+    {
+      "id": "spa-a2-u05",
+      "course_id": "spanish-a2",
+      "title": "Food, Cooking and Habits",
+      "title_ar": "الطعام والطبخ والعادات",
+      "title_target": "Food, Cooking and Habits",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 5,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "spa-a2-u05-cd1",
+          "en": "Understand the unit forms in a familiar situation.",
+          "ar": "فهم تراكيب الوحدة في موقف مألوف."
+        },
+        {
+          "id": "spa-a2-u05-cd2",
+          "en": "Build a short statement or question with the unit pattern.",
+          "ar": "تكوين جملة أو سؤال قصير بتركيب الوحدة."
+        },
+        {
+          "id": "spa-a2-u05-cd3",
+          "en": "Follow and take part in a short polite exchange.",
+          "ar": "فهم حوار قصير مهذّب والمشاركة فيه."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "spa-a2-u05-l01",
+          "unit_id": "spa-a2-u05",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "Descubrir — Food, Cooking and Habits",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Use antes de or después de + infinitive when the subject remains the same. Quantities such as un kilo and un poco take de before the noun. Se puede + infinitive gives an impersonal possibility or permission. In se + verb statements, keep agreement: se sirve arroz but se sirven verduras.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. استخدم ⁨antes de⁩ أو ⁨despu⁩é⁨s de⁩ مع المصدر عندما يبقى الفاعل نفسه. تأتي ⁨de⁩ بعد تعبيرات الكمّيّة مثل ⁨un kilo⁩ و⁨un poco.⁩ تعبّر ⁨se puede⁩ مع المصدر عن إمكان أو إذن عامّ. حافظ على التوافق: ⁨se sirve arroz⁩ ولكن ⁨se sirven verduras.⁩",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "spa-a2-v0061",
+            "spa-a2-v0062",
+            "spa-a2-v0063",
+            "spa-a2-v0064",
+            "spa-a2-v0065",
+            "spa-a2-v0066",
+            "spa-a2-v0067",
+            "spa-a2-v0068"
+          ],
+          "exercises": [
+            {
+              "id": "spa-a2-u05-l01-ex01",
+              "lesson_id": "spa-a2-u05-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: What are we going to cook?",
+              "options": [
+                "Vamos a preparar arroz con verduras.",
+                "Lávate las manos antes de empezar.",
+                "Bebo agua después de comer.",
+                "¿Qué vamos a cocinar?"
+              ],
+              "correct_answer": "¿Qué vamos a cocinar?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0061"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "The expression matches the situation: What are we going to cook?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: ماذا سنطبخ؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ¿⁨Qu⁩é ⁨vamos a cocinar?⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "Vamos a preparar arroz con verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e02005f48416c7eee43612feb057647d8d2169409dd7b107f1e34eccdb09af7a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c6e701c782bcece12af091902ee6b5f7ba5a4472223988b1e30c8276c941bf28.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Lávate las manos antes de empezar.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c3de12cb82256d93399fe03151719f4899d69c50a57f4eee686572221d36466.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbac0323aa29dd2252ece6dc5f5d15a47230c2e61e2e9fc2986e3d2b49f6746b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Bebo agua después de comer.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ec80cd1f9a39b0cec99f2126834d08fdd427f7a4ff3a12a7ef98f118d816d11d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c5cb96b485219f9e4ddfbb8230b762478770b8123cbe5977114a446c44edf685.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "¿Qué vamos a cocinar?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66db84c1214cdda5848abe0791206b5c67700d905b131ab44f149224eda0677.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/871908eb44af11312a6d957aaa30c20de359aa0fbae0bcb01a6681918ead0cb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l01-ex02",
+              "lesson_id": "spa-a2-u05-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "¿Qué hago antes de cocinar?",
+                "Vamos a preparar arroz con verduras.",
+                "Quiero medio kilo de tomates."
+              ],
+              "correct_answer": "Vamos a preparar arroz con verduras.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e02005f48416c7eee43612feb057647d8d2169409dd7b107f1e34eccdb09af7a.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0062"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "The recording says: Vamos a preparar arroz con verduras.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨Vamos a preparar arroz con verduras.⁩"
+                },
+                "audio_text": "Vamos a preparar arroz con verduras.",
+                "transcript": "Vamos a preparar arroz con verduras.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c6e701c782bcece12af091902ee6b5f7ba5a4472223988b1e30c8276c941bf28.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Vamos a preparar arroz con verduras.",
+                  "voice": "SDVJaMLoJa7wc3s2sn7d",
+                  "locale": "es-ES",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "¿Qué hago antes de cocinar?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8d1ec02fa58d3ba65f9a0ab0c67dda0f83d187d8e92896d430ccb127d84db0ce.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/aff60beffdb0352b237594ce0cac162e553755f4710f52f5284c5a8791171546.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Vamos a preparar arroz con verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e02005f48416c7eee43612feb057647d8d2169409dd7b107f1e34eccdb09af7a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c6e701c782bcece12af091902ee6b5f7ba5a4472223988b1e30c8276c941bf28.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Quiero medio kilo de tomates.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab799e3f6270189e277df382914f50e15fca7c9dc02eb7f12332494d89a5ba36.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/45b9c87a40103cf828b1b1afa311838690d6f0122dd259e9c10a1d85a7bdd2ca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l01-ex03",
+              "lesson_id": "spa-a2-u05-l01",
+              "type": "fill-blank",
+              "question": "Complete: Necesitamos un kilo ___ verduras.",
+              "options": [
+                "de",
+                "a",
+                "por"
+              ],
+              "correct_answer": "de",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0061"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "Correct sentence: Necesitamos un kilo de verduras.",
+                "ar": {
+                  "question": "أكمل: ⁨Necesitamos un kilo⁩ ___ ⁨verduras.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Necesitamos un kilo de verduras.⁩"
+                }
+              }
+            },
+            {
+              "id": "spa-a2-u05-l01-ex04",
+              "lesson_id": "spa-a2-u05-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: How many vegetables do we need?",
+              "options": [
+                "Necesitamos un kilo de verduras.",
+                "¿Se puede añadir limón?",
+                "¿Cuántas verduras necesitamos?"
+              ],
+              "correct_answer": "¿Cuántas verduras necesitamos?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0063"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "This sentence expresses: How many vegetables do we need?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: كم من الخضروات نحتاج؟",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: كم من الخضروات نحتاج؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Necesitamos un kilo de verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3c0d0eb97d7bf7cb473e475880bbec9c4908d00049db5c475987942a94b90e21.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8a7d9542e7e6ed4546a255bf50e7412e1cd5b4fa8c272a3ff81bcf5bbc470de.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "¿Se puede añadir limón?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/07f133e6e7bd4331d4278f26373aa83ca4777e34a935517725b50c8d2f16fa8e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1741dad89675aa91c0302c0f70557714f47b15c69de98185d83ff285f7c883ca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "¿Cuántas verduras necesitamos?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d84da6a925c6c89506f47bbf139501bbbdf6a46346ca352e3ec0b1ac5d07e394.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab8f4a6d202221b931a5ac1056c2c7791092939595c4812e37c73072d8410a6a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l01-ex05",
+              "lesson_id": "spa-a2-u05-l01",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "¿Qué vamos a cocinar?",
+                "ماذا سنطبخ؟",
+                "Vamos a preparar arroz con verduras.",
+                "سنعدّ الأرزّ مع الخضروات.",
+                "¿Cuántas verduras necesitamos?",
+                "كم من الخضروات نحتاج؟",
+                "Necesitamos un kilo de verduras.",
+                "نحتاج إلى كيلوغرام من الخضروات."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0061",
+                  "spa-a2-v0062",
+                  "spa-a2-v0063",
+                  "spa-a2-v0064"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "¿Qué vamos a cocinar?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66db84c1214cdda5848abe0791206b5c67700d905b131ab44f149224eda0677.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/871908eb44af11312a6d957aaa30c20de359aa0fbae0bcb01a6681918ead0cb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Vamos a preparar arroz con verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e02005f48416c7eee43612feb057647d8d2169409dd7b107f1e34eccdb09af7a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c6e701c782bcece12af091902ee6b5f7ba5a4472223988b1e30c8276c941bf28.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "¿Cuántas verduras necesitamos?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d84da6a925c6c89506f47bbf139501bbbdf6a46346ca352e3ec0b1ac5d07e394.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab8f4a6d202221b931a5ac1056c2c7791092939595c4812e37c73072d8410a6a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Necesitamos un kilo de verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3c0d0eb97d7bf7cb473e475880bbec9c4908d00049db5c475987942a94b90e21.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8a7d9542e7e6ed4546a255bf50e7412e1cd5b4fa8c272a3ff81bcf5bbc470de.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l01-ex06",
+              "lesson_id": "spa-a2-u05-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Quiero medio kilo de tomates.",
+                "Necesitamos una botella de aceite.",
+                "Necesitamos un kilo de verduras."
+              ],
+              "correct_answer": "Necesitamos un kilo de verduras.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3c0d0eb97d7bf7cb473e475880bbec9c4908d00049db5c475987942a94b90e21.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0064"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "The speaker uses: Necesitamos un kilo de verduras.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨Necesitamos un kilo de verduras.⁩"
+                },
+                "audio_text": "Necesitamos un kilo de verduras.",
+                "transcript": "Necesitamos un kilo de verduras.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8a7d9542e7e6ed4546a255bf50e7412e1cd5b4fa8c272a3ff81bcf5bbc470de.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Necesitamos un kilo de verduras.",
+                  "voice": "SDVJaMLoJa7wc3s2sn7d",
+                  "locale": "es-ES",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Quiero medio kilo de tomates.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab799e3f6270189e277df382914f50e15fca7c9dc02eb7f12332494d89a5ba36.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/45b9c87a40103cf828b1b1afa311838690d6f0122dd259e9c10a1d85a7bdd2ca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Necesitamos una botella de aceite.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8902511eb1ada32ebd745376ee7500d1a09657d2c9e68e261d6dce914ab9256.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9129685d015077f77c70eabda2a1079745cbf3fba9bb4fa84f84e85f5c33bf60.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Necesitamos un kilo de verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3c0d0eb97d7bf7cb473e475880bbec9c4908d00049db5c475987942a94b90e21.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8a7d9542e7e6ed4546a255bf50e7412e1cd5b4fa8c272a3ff81bcf5bbc470de.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l01-ex07",
+              "lesson_id": "spa-a2-u05-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Bebo agua después de ___.",
+              "options": [
+                "comemos",
+                "como",
+                "comer"
+              ],
+              "correct_answer": "comer",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0062"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "Correct sentence: Bebo agua después de comer.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨Bebo agua despu⁩é⁨s de⁩ ___.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Bebo agua después de comer.⁩"
+                }
+              }
+            },
+            {
+              "id": "spa-a2-u05-l01-ex08",
+              "lesson_id": "spa-a2-u05-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Vamos",
+              "options": [
+                "a",
+                "preparar",
+                "arroz",
+                "con",
+                "verduras",
+                "Vamos"
+              ],
+              "correct_answer": "Vamos a preparar arroz con verduras",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0062"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "The completed sentence is: Vamos a preparar arroz con verduras.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Vamos⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨Vamos a preparar arroz con verduras.⁩"
+                },
+                "word_order_tokens": [
+                  "Vamos",
+                  "a",
+                  "preparar",
+                  "arroz",
+                  "con",
+                  "verduras"
+                ],
+                "accepted": [
+                  "Vamos a preparar arroz con verduras."
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l01-ex09",
+              "lesson_id": "spa-a2-u05-l01",
+              "type": "true-false",
+              "question": "Read “¿Qué vamos a cocinar?”. It means: What are we going to cook?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0061"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "The target sentence means: What are we going to cook?",
+                "ar": {
+                  "question": "اقرأ «¿⁨Qu⁩é ⁨vamos a cocinar?⁩». معناها: ماذا سنطبخ؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: ماذا سنطبخ؟"
+                }
+              }
+            },
+            {
+              "id": "spa-a2-u05-l01-ex10",
+              "lesson_id": "spa-a2-u05-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I would like to change my appointment.",
+              "options": [
+                "Claro. ¿Prefiere el jueves?",
+                "Sí. ¿Puede darme el formulario?",
+                "Sí, aquí lo tiene.",
+                "Quisiera cambiar mi cita."
+              ],
+              "correct_answer": "Quisiera cambiar mi cita.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0046"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "The expression means: I would like to change my appointment.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أودّ تغيير موعدي.",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: أودّ تغيير موعدي."
+                },
+                "prerequisite_course_id": "spanish-a2"
+              }
+            },
+            {
+              "id": "spa-a2-u05-l01-ex11",
+              "lesson_id": "spa-a2-u05-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Of course. Do you prefer Thursday?",
+              "options": [
+                "Sí. ¿Puede darme el formulario?",
+                "Sí, aquí lo tiene.",
+                "Quisiera cambiar mi cita.",
+                "Claro. ¿Prefiere el jueves?"
+              ],
+              "correct_answer": "Claro. ¿Prefiere el jueves?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0047"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "The expression means: Of course. Do you prefer Thursday?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: بالطبع. هل تفضّل الخميس؟",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: بالطبع. هل تفضّل الخميس؟"
+                },
+                "prerequisite_course_id": "spanish-a2"
+              }
+            },
+            {
+              "id": "spa-a2-u05-l01-ex12",
+              "lesson_id": "spa-a2-u05-l01",
+              "type": "speak",
+              "question": "Say: Sí, añade un poco después de cocinar.",
+              "options": [
+                "Sí, añade un poco después de cocinar."
+              ],
+              "correct_answer": "Sí, añade un poco después de cocinar.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8f8a04225daa5153a517036f800a2659520cbc99992376e69c05f6f3d9acaff4.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0068"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨S⁩í, ⁨a⁩ñ⁨ade un poco despu⁩é⁨s de cocinar.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Sí, añade un poco después de cocinar.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4e47f2fd400c310178470844f8ca00e4eacff0a758f8f2eab63b8869f5a5b866.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Sí, añade un poco después de cocinar.",
+                  "voice": "SDVJaMLoJa7wc3s2sn7d",
+                  "locale": "es-ES",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "spa-a2-u05-l02",
+          "unit_id": "spa-a2-u05",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "Practicar — Food, Cooking and Habits",
+          "description": "Build statements and questions and compare the forms. Use antes de or después de + infinitive when the subject remains the same. Quantities such as un kilo and un poco take de before the noun. Se puede + infinitive gives an impersonal possibility or permission. In se + verb statements, keep agreement: se sirve arroz but se sirven verduras.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. استخدم ⁨antes de⁩ أو ⁨despu⁩é⁨s de⁩ مع المصدر عندما يبقى الفاعل نفسه. تأتي ⁨de⁩ بعد تعبيرات الكمّيّة مثل ⁨un kilo⁩ و⁨un poco.⁩ تعبّر ⁨se puede⁩ مع المصدر عن إمكان أو إذن عامّ. حافظ على التوافق: ⁨se sirve arroz⁩ ولكن ⁨se sirven verduras.⁩",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "spa-a2-v0069",
+            "spa-a2-v0070",
+            "spa-a2-v0071",
+            "spa-a2-v0072"
+          ],
+          "exercises": [
+            {
+              "id": "spa-a2-u05-l02-ex01",
+              "lesson_id": "spa-a2-u05-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I want half a kilo of tomatoes.",
+              "options": [
+                "No queda mucha leche.",
+                "¿Cuántas verduras necesitamos?",
+                "Quiero medio kilo de tomates.",
+                "Bebo agua después de comer."
+              ],
+              "correct_answer": "Quiero medio kilo de tomates.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0069"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "The expression matches the situation: I want half a kilo of tomatoes.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أريد نصف كيلوغرام من الطماطم.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨Quiero medio kilo de tomates.⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "No queda mucha leche.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e19c1b038ee61740202a35388b10d7399f867490a9c43fb5d8989de29e627103.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/eb3581616ba62ad47df3ecedf5cbfb8d25ff30784b00b6b799e8aa13202eab38.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "¿Cuántas verduras necesitamos?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d84da6a925c6c89506f47bbf139501bbbdf6a46346ca352e3ec0b1ac5d07e394.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab8f4a6d202221b931a5ac1056c2c7791092939595c4812e37c73072d8410a6a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Quiero medio kilo de tomates.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab799e3f6270189e277df382914f50e15fca7c9dc02eb7f12332494d89a5ba36.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/45b9c87a40103cf828b1b1afa311838690d6f0122dd259e9c10a1d85a7bdd2ca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Bebo agua después de comer.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ec80cd1f9a39b0cec99f2126834d08fdd427f7a4ff3a12a7ef98f118d816d11d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c5cb96b485219f9e4ddfbb8230b762478770b8123cbe5977114a446c44edf685.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l02-ex02",
+              "lesson_id": "spa-a2-u05-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Necesitamos una botella de aceite.",
+                "Bebo agua después de comer.",
+                "Vamos a preparar arroz con verduras."
+              ],
+              "correct_answer": "Bebo agua después de comer.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ec80cd1f9a39b0cec99f2126834d08fdd427f7a4ff3a12a7ef98f118d816d11d.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0070"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "The recording says: Bebo agua después de comer.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨Bebo agua despu⁩é⁨s de comer.⁩"
+                },
+                "audio_text": "Bebo agua después de comer.",
+                "transcript": "Bebo agua después de comer.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c5cb96b485219f9e4ddfbb8230b762478770b8123cbe5977114a446c44edf685.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Bebo agua después de comer.",
+                  "voice": "SDVJaMLoJa7wc3s2sn7d",
+                  "locale": "es-ES",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Necesitamos una botella de aceite.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8902511eb1ada32ebd745376ee7500d1a09657d2c9e68e261d6dce914ab9256.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9129685d015077f77c70eabda2a1079745cbf3fba9bb4fa84f84e85f5c33bf60.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Bebo agua después de comer.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ec80cd1f9a39b0cec99f2126834d08fdd427f7a4ff3a12a7ef98f118d816d11d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c5cb96b485219f9e4ddfbb8230b762478770b8123cbe5977114a446c44edf685.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Vamos a preparar arroz con verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e02005f48416c7eee43612feb057647d8d2169409dd7b107f1e34eccdb09af7a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c6e701c782bcece12af091902ee6b5f7ba5a4472223988b1e30c8276c941bf28.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l02-ex03",
+              "lesson_id": "spa-a2-u05-l02",
+              "type": "fill-blank",
+              "question": "Complete: Bebo agua después de ___.",
+              "options": [
+                "comer",
+                "como",
+                "comemos"
+              ],
+              "correct_answer": "comer",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0069"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "Correct sentence: Bebo agua después de comer.",
+                "ar": {
+                  "question": "أكمل: ⁨Bebo agua despu⁩é⁨s de⁩ ___.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Bebo agua después de comer.⁩"
+                }
+              }
+            },
+            {
+              "id": "spa-a2-u05-l02-ex04",
+              "lesson_id": "spa-a2-u05-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Home-cooked food is served here.",
+              "options": [
+                "En este restaurante se sirven verduras.",
+                "Compro pan antes de volver a casa.",
+                "Aquí se sirve comida casera."
+              ],
+              "correct_answer": "Aquí se sirve comida casera.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0071"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "This sentence expresses: Home-cooked food is served here.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: يُقدَّم هنا طعام منزليّ.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: يُقدَّم هنا طعام منزليّ."
+                },
+                "option_audio": [
+                  {
+                    "text": "En este restaurante se sirven verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/50911c6cd1c90eeae05637499ff3265334e0cd91bd11794574e31e9df4a7b32b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/265a0583d2433031f052d458fead34d5c4c453f30bcf173c7ca6ca5bcd8a9978.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Compro pan antes de volver a casa.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/479c052f3e7ed2fb8c502615173f2b511f57c6d227e6e6087bbaa5ca6b5c0452.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/112fffa9eef9568bc938aea9994474511af66c3313ac0ff518ab54867cfb7579.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Aquí se sirve comida casera.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58c54a3effa684790cb1328ec27dc4463ae0df6bd4251ca01b2dd500625c4d97.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a96ca646ee0eb8efebeb3cbb4bcba27f6379f8d7f26ad410aa07f31e4a939561.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l02-ex05",
+              "lesson_id": "spa-a2-u05-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Quiero medio kilo de tomates.",
+                "أريد نصف كيلوغرام من الطماطم.",
+                "Bebo agua después de comer.",
+                "أشرب الماء بعد الأكل.",
+                "Aquí se sirve comida casera.",
+                "يُقدَّم هنا طعام منزليّ.",
+                "En este restaurante se sirven verduras.",
+                "تُقدَّم الخضروات في هذا المطعم."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0069",
+                  "spa-a2-v0070",
+                  "spa-a2-v0071",
+                  "spa-a2-v0072"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Quiero medio kilo de tomates.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab799e3f6270189e277df382914f50e15fca7c9dc02eb7f12332494d89a5ba36.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/45b9c87a40103cf828b1b1afa311838690d6f0122dd259e9c10a1d85a7bdd2ca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Bebo agua después de comer.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ec80cd1f9a39b0cec99f2126834d08fdd427f7a4ff3a12a7ef98f118d816d11d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c5cb96b485219f9e4ddfbb8230b762478770b8123cbe5977114a446c44edf685.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Aquí se sirve comida casera.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58c54a3effa684790cb1328ec27dc4463ae0df6bd4251ca01b2dd500625c4d97.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a96ca646ee0eb8efebeb3cbb4bcba27f6379f8d7f26ad410aa07f31e4a939561.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "En este restaurante se sirven verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/50911c6cd1c90eeae05637499ff3265334e0cd91bd11794574e31e9df4a7b32b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/265a0583d2433031f052d458fead34d5c4c453f30bcf173c7ca6ca5bcd8a9978.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l02-ex06",
+              "lesson_id": "spa-a2-u05-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Vamos a preparar arroz con verduras.",
+                "Lávate las manos antes de empezar.",
+                "En este restaurante se sirven verduras."
+              ],
+              "correct_answer": "En este restaurante se sirven verduras.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/50911c6cd1c90eeae05637499ff3265334e0cd91bd11794574e31e9df4a7b32b.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0072"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "The speaker uses: En este restaurante se sirven verduras.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨En este restaurante se sirven verduras.⁩"
+                },
+                "audio_text": "En este restaurante se sirven verduras.",
+                "transcript": "En este restaurante se sirven verduras.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/265a0583d2433031f052d458fead34d5c4c453f30bcf173c7ca6ca5bcd8a9978.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "En este restaurante se sirven verduras.",
+                  "voice": "SDVJaMLoJa7wc3s2sn7d",
+                  "locale": "es-ES",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Vamos a preparar arroz con verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e02005f48416c7eee43612feb057647d8d2169409dd7b107f1e34eccdb09af7a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c6e701c782bcece12af091902ee6b5f7ba5a4472223988b1e30c8276c941bf28.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Lávate las manos antes de empezar.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c3de12cb82256d93399fe03151719f4899d69c50a57f4eee686572221d36466.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbac0323aa29dd2252ece6dc5f5d15a47230c2e61e2e9fc2986e3d2b49f6746b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "En este restaurante se sirven verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/50911c6cd1c90eeae05637499ff3265334e0cd91bd11794574e31e9df4a7b32b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/265a0583d2433031f052d458fead34d5c4c453f30bcf173c7ca6ca5bcd8a9978.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l02-ex07",
+              "lesson_id": "spa-a2-u05-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Aquí se ___ verduras.",
+              "options": [
+                "sirvo",
+                "sirve",
+                "sirven"
+              ],
+              "correct_answer": "sirven",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0070"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "Correct sentence: Aquí se sirven verduras.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨Aqu⁩í ⁨se⁩ ___ ⁨verduras.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Aquí se sirven verduras.⁩"
+                }
+              }
+            },
+            {
+              "id": "spa-a2-u05-l02-ex08",
+              "lesson_id": "spa-a2-u05-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Bebo",
+              "options": [
+                "agua",
+                "después",
+                "de",
+                "comer",
+                "Bebo"
+              ],
+              "correct_answer": "Bebo agua después de comer",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0070"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "The completed sentence is: Bebo agua después de comer.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Bebo⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨Bebo agua despu⁩é⁨s de comer.⁩"
+                },
+                "word_order_tokens": [
+                  "Bebo",
+                  "agua",
+                  "después",
+                  "de",
+                  "comer"
+                ],
+                "accepted": [
+                  "Bebo agua después de comer."
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l02-ex09",
+              "lesson_id": "spa-a2-u05-l02",
+              "type": "true-false",
+              "question": "Read “Quiero medio kilo de tomates.”. It means: We are going to prepare rice with vegetables.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0069"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "The target sentence means: I want half a kilo of tomatoes.",
+                "ar": {
+                  "question": "اقرأ «⁨Quiero medio kilo de tomates.⁩». معناها: سنعدّ الأرزّ مع الخضروات.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: أريد نصف كيلوغرام من الطماطم."
+                }
+              }
+            },
+            {
+              "id": "spa-a2-u05-l02-ex10",
+              "lesson_id": "spa-a2-u05-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes. Can you give me the form?",
+              "options": [
+                "Sí, aquí lo tiene.",
+                "Quisiera cambiar mi cita.",
+                "Claro. ¿Prefiere el jueves?",
+                "Sí. ¿Puede darme el formulario?"
+              ],
+              "correct_answer": "Sí. ¿Puede darme el formulario?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0048"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "The expression means: Yes. Can you give me the form?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم. هل يمكنك إعطائي الاستمارة؟",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: نعم. هل يمكنك إعطائي الاستمارة؟"
+                },
+                "prerequisite_course_id": "spanish-a2"
+              }
+            },
+            {
+              "id": "spa-a2-u05-l02-ex11",
+              "lesson_id": "spa-a2-u05-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, here it is.",
+              "options": [
+                "Quisiera cambiar mi cita.",
+                "Claro. ¿Prefiere el jueves?",
+                "Sí. ¿Puede darme el formulario?",
+                "Sí, aquí lo tiene."
+              ],
+              "correct_answer": "Sí, aquí lo tiene.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0049"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "The expression means: Yes, here it is.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، ها هي.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: نعم، ها هي."
+                },
+                "prerequisite_course_id": "spanish-a2"
+              }
+            },
+            {
+              "id": "spa-a2-u05-l02-ex12",
+              "lesson_id": "spa-a2-u05-l02",
+              "type": "speak",
+              "question": "Say: Necesitamos un kilo de verduras.",
+              "options": [
+                "Necesitamos un kilo de verduras."
+              ],
+              "correct_answer": "Necesitamos un kilo de verduras.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3c0d0eb97d7bf7cb473e475880bbec9c4908d00049db5c475987942a94b90e21.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0064"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Necesitamos un kilo de verduras.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Necesitamos un kilo de verduras.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8a7d9542e7e6ed4546a255bf50e7412e1cd5b4fa8c272a3ff81bcf5bbc470de.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Necesitamos un kilo de verduras.",
+                  "voice": "SDVJaMLoJa7wc3s2sn7d",
+                  "locale": "es-ES",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "spa-a2-u05-l03",
+          "unit_id": "spa-a2-u05",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "Usar — Food, Cooking and Habits",
+          "description": "Use the expressions in a short polite conversation. Use antes de or después de + infinitive when the subject remains the same. Quantities such as un kilo and un poco take de before the noun. Se puede + infinitive gives an impersonal possibility or permission. In se + verb statements, keep agreement: se sirve arroz but se sirven verduras.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. استخدم ⁨antes de⁩ أو ⁨despu⁩é⁨s de⁩ مع المصدر عندما يبقى الفاعل نفسه. تأتي ⁨de⁩ بعد تعبيرات الكمّيّة مثل ⁨un kilo⁩ و⁨un poco.⁩ تعبّر ⁨se puede⁩ مع المصدر عن إمكان أو إذن عامّ. حافظ على التوافق: ⁨se sirve arroz⁩ ولكن ⁨se sirven verduras.⁩",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "spa-a2-v0073",
+            "spa-a2-v0074",
+            "spa-a2-v0075"
+          ],
+          "exercises": [
+            {
+              "id": "spa-a2-u05-l03-ex01",
+              "lesson_id": "spa-a2-u05-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: We need a bottle of oil.",
+              "options": [
+                "¿Se puede añadir limón?",
+                "Necesitamos una botella de aceite.",
+                "No queda mucha leche.",
+                "¿Cuántas verduras necesitamos?"
+              ],
+              "correct_answer": "Necesitamos una botella de aceite.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0073"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "The expression matches the situation: We need a bottle of oil.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: نحتاج إلى زجاجة زيت.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨Necesitamos una botella de aceite.⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "¿Se puede añadir limón?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/07f133e6e7bd4331d4278f26373aa83ca4777e34a935517725b50c8d2f16fa8e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1741dad89675aa91c0302c0f70557714f47b15c69de98185d83ff285f7c883ca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Necesitamos una botella de aceite.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8902511eb1ada32ebd745376ee7500d1a09657d2c9e68e261d6dce914ab9256.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9129685d015077f77c70eabda2a1079745cbf3fba9bb4fa84f84e85f5c33bf60.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No queda mucha leche.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e19c1b038ee61740202a35388b10d7399f867490a9c43fb5d8989de29e627103.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/eb3581616ba62ad47df3ecedf5cbfb8d25ff30784b00b6b799e8aa13202eab38.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "¿Cuántas verduras necesitamos?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d84da6a925c6c89506f47bbf139501bbbdf6a46346ca352e3ec0b1ac5d07e394.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab8f4a6d202221b931a5ac1056c2c7791092939595c4812e37c73072d8410a6a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l03-ex02",
+              "lesson_id": "spa-a2-u05-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Vamos a preparar arroz con verduras.",
+                "No queda mucha leche.",
+                "Lávate las manos antes de empezar."
+              ],
+              "correct_answer": "No queda mucha leche.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e19c1b038ee61740202a35388b10d7399f867490a9c43fb5d8989de29e627103.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0074"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "The recording says: No queda mucha leche.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨No queda mucha leche.⁩"
+                },
+                "audio_text": "No queda mucha leche.",
+                "transcript": "No queda mucha leche.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/eb3581616ba62ad47df3ecedf5cbfb8d25ff30784b00b6b799e8aa13202eab38.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "No queda mucha leche.",
+                  "voice": "SDVJaMLoJa7wc3s2sn7d",
+                  "locale": "es-ES",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Vamos a preparar arroz con verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e02005f48416c7eee43612feb057647d8d2169409dd7b107f1e34eccdb09af7a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c6e701c782bcece12af091902ee6b5f7ba5a4472223988b1e30c8276c941bf28.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No queda mucha leche.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e19c1b038ee61740202a35388b10d7399f867490a9c43fb5d8989de29e627103.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/eb3581616ba62ad47df3ecedf5cbfb8d25ff30784b00b6b799e8aa13202eab38.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Lávate las manos antes de empezar.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c3de12cb82256d93399fe03151719f4899d69c50a57f4eee686572221d36466.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbac0323aa29dd2252ece6dc5f5d15a47230c2e61e2e9fc2986e3d2b49f6746b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l03-ex03",
+              "lesson_id": "spa-a2-u05-l03",
+              "type": "fill-blank",
+              "question": "Complete: Aquí se ___ verduras.",
+              "options": [
+                "sirven",
+                "sirve",
+                "sirvo"
+              ],
+              "correct_answer": "sirven",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0073"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "Correct sentence: Aquí se sirven verduras.",
+                "ar": {
+                  "question": "أكمل: ⁨Aqu⁩í ⁨se⁩ ___ ⁨verduras.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Aquí se sirven verduras.⁩"
+                }
+              }
+            },
+            {
+              "id": "spa-a2-u05-l03-ex04",
+              "lesson_id": "spa-a2-u05-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I buy bread before returning home.",
+              "options": [
+                "¿Qué vamos a cocinar?",
+                "Necesitamos un kilo de verduras.",
+                "Compro pan antes de volver a casa."
+              ],
+              "correct_answer": "Compro pan antes de volver a casa.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0075"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "This sentence expresses: I buy bread before returning home.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أشتري الخبز قبل العودة إلى البيت.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: أشتري الخبز قبل العودة إلى البيت."
+                },
+                "option_audio": [
+                  {
+                    "text": "¿Qué vamos a cocinar?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66db84c1214cdda5848abe0791206b5c67700d905b131ab44f149224eda0677.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/871908eb44af11312a6d957aaa30c20de359aa0fbae0bcb01a6681918ead0cb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Necesitamos un kilo de verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3c0d0eb97d7bf7cb473e475880bbec9c4908d00049db5c475987942a94b90e21.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8a7d9542e7e6ed4546a255bf50e7412e1cd5b4fa8c272a3ff81bcf5bbc470de.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Compro pan antes de volver a casa.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/479c052f3e7ed2fb8c502615173f2b511f57c6d227e6e6087bbaa5ca6b5c0452.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/112fffa9eef9568bc938aea9994474511af66c3313ac0ff518ab54867cfb7579.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l03-ex05",
+              "lesson_id": "spa-a2-u05-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Necesitamos una botella de aceite.",
+                "نحتاج إلى زجاجة زيت.",
+                "No queda mucha leche.",
+                "لم يتبقَّ كثير من الحليب.",
+                "Compro pan antes de volver a casa.",
+                "أشتري الخبز قبل العودة إلى البيت.",
+                "¿Qué vamos a cocinar?",
+                "ماذا سنطبخ؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0073",
+                  "spa-a2-v0074",
+                  "spa-a2-v0075",
+                  "spa-a2-v0061"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Necesitamos una botella de aceite.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8902511eb1ada32ebd745376ee7500d1a09657d2c9e68e261d6dce914ab9256.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9129685d015077f77c70eabda2a1079745cbf3fba9bb4fa84f84e85f5c33bf60.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No queda mucha leche.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e19c1b038ee61740202a35388b10d7399f867490a9c43fb5d8989de29e627103.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/eb3581616ba62ad47df3ecedf5cbfb8d25ff30784b00b6b799e8aa13202eab38.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Compro pan antes de volver a casa.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/479c052f3e7ed2fb8c502615173f2b511f57c6d227e6e6087bbaa5ca6b5c0452.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/112fffa9eef9568bc938aea9994474511af66c3313ac0ff518ab54867cfb7579.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "¿Qué vamos a cocinar?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66db84c1214cdda5848abe0791206b5c67700d905b131ab44f149224eda0677.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/871908eb44af11312a6d957aaa30c20de359aa0fbae0bcb01a6681918ead0cb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l03-ex06",
+              "lesson_id": "spa-a2-u05-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Lávate las manos antes de empezar.",
+                "Bebo agua después de comer.",
+                "¿Qué vamos a cocinar?"
+              ],
+              "correct_answer": "¿Qué vamos a cocinar?",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66db84c1214cdda5848abe0791206b5c67700d905b131ab44f149224eda0677.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0061"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "The speaker uses: ¿Qué vamos a cocinar?",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ¿⁨Qu⁩é ⁨vamos a cocinar?⁩"
+                },
+                "audio_text": "¿Qué vamos a cocinar?",
+                "transcript": "¿Qué vamos a cocinar?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/871908eb44af11312a6d957aaa30c20de359aa0fbae0bcb01a6681918ead0cb8.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "¿Qué vamos a cocinar?",
+                  "voice": "SDVJaMLoJa7wc3s2sn7d",
+                  "locale": "es-ES",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Lávate las manos antes de empezar.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c3de12cb82256d93399fe03151719f4899d69c50a57f4eee686572221d36466.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbac0323aa29dd2252ece6dc5f5d15a47230c2e61e2e9fc2986e3d2b49f6746b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Bebo agua después de comer.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ec80cd1f9a39b0cec99f2126834d08fdd427f7a4ff3a12a7ef98f118d816d11d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c5cb96b485219f9e4ddfbb8230b762478770b8123cbe5977114a446c44edf685.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "¿Qué vamos a cocinar?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66db84c1214cdda5848abe0791206b5c67700d905b131ab44f149224eda0677.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/871908eb44af11312a6d957aaa30c20de359aa0fbae0bcb01a6681918ead0cb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l03-ex07",
+              "lesson_id": "spa-a2-u05-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Antes de ___, lávate las manos.",
+              "options": [
+                "cocinas",
+                "cocino",
+                "cocinar"
+              ],
+              "correct_answer": "cocinar",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0074"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "Correct sentence: Antes de cocinar, lávate las manos.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨Antes de⁩ ___, ⁨l⁩á⁨vate las manos.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Antes de cocinar, lávate las manos.⁩"
+                }
+              }
+            },
+            {
+              "id": "spa-a2-u05-l03-ex08",
+              "lesson_id": "spa-a2-u05-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: No",
+              "options": [
+                "queda",
+                "mucha",
+                "leche",
+                "No"
+              ],
+              "correct_answer": "No queda mucha leche",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0074"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "The completed sentence is: No queda mucha leche.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨No⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨No queda mucha leche.⁩"
+                },
+                "word_order_tokens": [
+                  "No",
+                  "queda",
+                  "mucha",
+                  "leche"
+                ],
+                "accepted": [
+                  "No queda mucha leche."
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l03-ex09",
+              "lesson_id": "spa-a2-u05-l03",
+              "type": "true-false",
+              "question": "Read “Necesitamos una botella de aceite.”. It means: We need a bottle of oil.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0073"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "The target sentence means: We need a bottle of oil.",
+                "ar": {
+                  "question": "اقرأ «⁨Necesitamos una botella de aceite.⁩». معناها: نحتاج إلى زجاجة زيت.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: نحتاج إلى زجاجة زيت."
+                }
+              }
+            },
+            {
+              "id": "spa-a2-u05-l03-ex10",
+              "lesson_id": "spa-a2-u05-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I would like to change my appointment.",
+              "options": [
+                "Claro. ¿Prefiere el jueves?",
+                "Sí. ¿Puede darme el formulario?",
+                "Sí, aquí lo tiene.",
+                "Quisiera cambiar mi cita."
+              ],
+              "correct_answer": "Quisiera cambiar mi cita.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0046"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "The expression means: I would like to change my appointment.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أودّ تغيير موعدي.",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: أودّ تغيير موعدي."
+                },
+                "prerequisite_course_id": "spanish-a2"
+              }
+            },
+            {
+              "id": "spa-a2-u05-l03-ex11",
+              "lesson_id": "spa-a2-u05-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Of course. Do you prefer Thursday?",
+              "options": [
+                "Sí. ¿Puede darme el formulario?",
+                "Sí, aquí lo tiene.",
+                "Quisiera cambiar mi cita.",
+                "Claro. ¿Prefiere el jueves?"
+              ],
+              "correct_answer": "Claro. ¿Prefiere el jueves?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0047"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "The expression means: Of course. Do you prefer Thursday?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: بالطبع. هل تفضّل الخميس؟",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: بالطبع. هل تفضّل الخميس؟"
+                },
+                "prerequisite_course_id": "spanish-a2"
+              }
+            },
+            {
+              "id": "spa-a2-u05-l03-ex12",
+              "lesson_id": "spa-a2-u05-l03",
+              "type": "speak",
+              "question": "Say: Sí, añade un poco después de cocinar.",
+              "options": [
+                "Sí, añade un poco después de cocinar."
+              ],
+              "correct_answer": "Sí, añade un poco después de cocinar.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8f8a04225daa5153a517036f800a2659520cbc99992376e69c05f6f3d9acaff4.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0068"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨S⁩í, ⁨a⁩ñ⁨ade un poco despu⁩é⁨s de cocinar.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Sí, añade un poco después de cocinar.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4e47f2fd400c310178470844f8ca00e4eacff0a758f8f2eab63b8869f5a5b866.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Sí, añade un poco después de cocinar.",
+                  "voice": "SDVJaMLoJa7wc3s2sn7d",
+                  "locale": "es-ES",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "spa-a2-u05-l04",
+          "unit_id": "spa-a2-u05",
+          "title": "Unit 5 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "Repaso — Food, Cooking and Habits",
+          "description": "Use the unit language in a mixed practical check. Use antes de or después de + infinitive when the subject remains the same. Quantities such as un kilo and un poco take de before the noun. Se puede + infinitive gives an impersonal possibility or permission. In se + verb statements, keep agreement: se sirve arroz but se sirven verduras.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. استخدم ⁨antes de⁩ أو ⁨despu⁩é⁨s de⁩ مع المصدر عندما يبقى الفاعل نفسه. تأتي ⁨de⁩ بعد تعبيرات الكمّيّة مثل ⁨un kilo⁩ و⁨un poco.⁩ تعبّر ⁨se puede⁩ مع المصدر عن إمكان أو إذن عامّ. حافظ على التوافق: ⁨se sirve arroz⁩ ولكن ⁨se sirven verduras.⁩",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "spa-a2-u05-l04-ex01",
+              "lesson_id": "spa-a2-u05-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: What are we going to cook?",
+              "options": [
+                "¿Qué vamos a cocinar?",
+                "Vamos a preparar arroz con verduras.",
+                "Lávate las manos antes de empezar.",
+                "Bebo agua después de comer."
+              ],
+              "correct_answer": "¿Qué vamos a cocinar?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0061"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "The expression matches the situation: What are we going to cook?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: ماذا سنطبخ؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ¿⁨Qu⁩é ⁨vamos a cocinar?⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "¿Qué vamos a cocinar?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66db84c1214cdda5848abe0791206b5c67700d905b131ab44f149224eda0677.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/871908eb44af11312a6d957aaa30c20de359aa0fbae0bcb01a6681918ead0cb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Vamos a preparar arroz con verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e02005f48416c7eee43612feb057647d8d2169409dd7b107f1e34eccdb09af7a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c6e701c782bcece12af091902ee6b5f7ba5a4472223988b1e30c8276c941bf28.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Lávate las manos antes de empezar.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c3de12cb82256d93399fe03151719f4899d69c50a57f4eee686572221d36466.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbac0323aa29dd2252ece6dc5f5d15a47230c2e61e2e9fc2986e3d2b49f6746b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Bebo agua después de comer.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ec80cd1f9a39b0cec99f2126834d08fdd427f7a4ff3a12a7ef98f118d816d11d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c5cb96b485219f9e4ddfbb8230b762478770b8123cbe5977114a446c44edf685.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l04-ex02",
+              "lesson_id": "spa-a2-u05-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "¿Se puede añadir limón?",
+                "Necesitamos un kilo de verduras.",
+                "Aquí se sirve comida casera."
+              ],
+              "correct_answer": "Necesitamos un kilo de verduras.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3c0d0eb97d7bf7cb473e475880bbec9c4908d00049db5c475987942a94b90e21.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0064"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "The recording says: Necesitamos un kilo de verduras.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨Necesitamos un kilo de verduras.⁩"
+                },
+                "audio_text": "Necesitamos un kilo de verduras.",
+                "transcript": "Necesitamos un kilo de verduras.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8a7d9542e7e6ed4546a255bf50e7412e1cd5b4fa8c272a3ff81bcf5bbc470de.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Necesitamos un kilo de verduras.",
+                  "voice": "SDVJaMLoJa7wc3s2sn7d",
+                  "locale": "es-ES",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "¿Se puede añadir limón?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/07f133e6e7bd4331d4278f26373aa83ca4777e34a935517725b50c8d2f16fa8e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1741dad89675aa91c0302c0f70557714f47b15c69de98185d83ff285f7c883ca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Necesitamos un kilo de verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3c0d0eb97d7bf7cb473e475880bbec9c4908d00049db5c475987942a94b90e21.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8a7d9542e7e6ed4546a255bf50e7412e1cd5b4fa8c272a3ff81bcf5bbc470de.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Aquí se sirve comida casera.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58c54a3effa684790cb1328ec27dc4463ae0df6bd4251ca01b2dd500625c4d97.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a96ca646ee0eb8efebeb3cbb4bcba27f6379f8d7f26ad410aa07f31e4a939561.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l04-ex03",
+              "lesson_id": "spa-a2-u05-l04",
+              "type": "fill-blank",
+              "question": "Complete: Antes de ___, lávate las manos.",
+              "options": [
+                "cocinar",
+                "cocino",
+                "cocinas"
+              ],
+              "correct_answer": "cocinar",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0061"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "Correct sentence: Antes de cocinar, lávate las manos.",
+                "ar": {
+                  "question": "أكمل: ⁨Antes de⁩ ___, ⁨l⁩á⁨vate las manos.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Antes de cocinar, lávate las manos.⁩"
+                }
+              }
+            },
+            {
+              "id": "spa-a2-u05-l04-ex04",
+              "lesson_id": "spa-a2-u05-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Wash your hands before starting.",
+              "options": [
+                "¿Se puede añadir limón?",
+                "Bebo agua después de comer.",
+                "Lávate las manos antes de empezar."
+              ],
+              "correct_answer": "Lávate las manos antes de empezar.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0066"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "This sentence expresses: Wash your hands before starting.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: اغسل يديك قبل البدء.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: اغسل يديك قبل البدء."
+                },
+                "option_audio": [
+                  {
+                    "text": "¿Se puede añadir limón?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/07f133e6e7bd4331d4278f26373aa83ca4777e34a935517725b50c8d2f16fa8e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1741dad89675aa91c0302c0f70557714f47b15c69de98185d83ff285f7c883ca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Bebo agua después de comer.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ec80cd1f9a39b0cec99f2126834d08fdd427f7a4ff3a12a7ef98f118d816d11d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c5cb96b485219f9e4ddfbb8230b762478770b8123cbe5977114a446c44edf685.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Lávate las manos antes de empezar.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c3de12cb82256d93399fe03151719f4899d69c50a57f4eee686572221d36466.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbac0323aa29dd2252ece6dc5f5d15a47230c2e61e2e9fc2986e3d2b49f6746b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l04-ex05",
+              "lesson_id": "spa-a2-u05-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "¿Qué vamos a cocinar?",
+                "ماذا سنطبخ؟",
+                "Necesitamos un kilo de verduras.",
+                "نحتاج إلى كيلوغرام من الخضروات.",
+                "Lávate las manos antes de empezar.",
+                "اغسل يديك قبل البدء.",
+                "Quiero medio kilo de tomates.",
+                "أريد نصف كيلوغرام من الطماطم."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0061",
+                  "spa-a2-v0064",
+                  "spa-a2-v0066",
+                  "spa-a2-v0069"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "¿Qué vamos a cocinar?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66db84c1214cdda5848abe0791206b5c67700d905b131ab44f149224eda0677.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/871908eb44af11312a6d957aaa30c20de359aa0fbae0bcb01a6681918ead0cb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Necesitamos un kilo de verduras.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3c0d0eb97d7bf7cb473e475880bbec9c4908d00049db5c475987942a94b90e21.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8a7d9542e7e6ed4546a255bf50e7412e1cd5b4fa8c272a3ff81bcf5bbc470de.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Lávate las manos antes de empezar.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c3de12cb82256d93399fe03151719f4899d69c50a57f4eee686572221d36466.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbac0323aa29dd2252ece6dc5f5d15a47230c2e61e2e9fc2986e3d2b49f6746b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Quiero medio kilo de tomates.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab799e3f6270189e277df382914f50e15fca7c9dc02eb7f12332494d89a5ba36.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/45b9c87a40103cf828b1b1afa311838690d6f0122dd259e9c10a1d85a7bdd2ca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l04-ex06",
+              "lesson_id": "spa-a2-u05-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "No queda mucha leche.",
+                "¿Cuántas verduras necesitamos?",
+                "Quiero medio kilo de tomates."
+              ],
+              "correct_answer": "Quiero medio kilo de tomates.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab799e3f6270189e277df382914f50e15fca7c9dc02eb7f12332494d89a5ba36.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0069"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "The speaker uses: Quiero medio kilo de tomates.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨Quiero medio kilo de tomates.⁩"
+                },
+                "audio_text": "Quiero medio kilo de tomates.",
+                "transcript": "Quiero medio kilo de tomates.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/45b9c87a40103cf828b1b1afa311838690d6f0122dd259e9c10a1d85a7bdd2ca.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Quiero medio kilo de tomates.",
+                  "voice": "SDVJaMLoJa7wc3s2sn7d",
+                  "locale": "es-ES",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "No queda mucha leche.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e19c1b038ee61740202a35388b10d7399f867490a9c43fb5d8989de29e627103.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/eb3581616ba62ad47df3ecedf5cbfb8d25ff30784b00b6b799e8aa13202eab38.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "¿Cuántas verduras necesitamos?",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d84da6a925c6c89506f47bbf139501bbbdf6a46346ca352e3ec0b1ac5d07e394.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab8f4a6d202221b931a5ac1056c2c7791092939595c4812e37c73072d8410a6a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Quiero medio kilo de tomates.",
+                    "lang": "es-ES",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab799e3f6270189e277df382914f50e15fca7c9dc02eb7f12332494d89a5ba36.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/45b9c87a40103cf828b1b1afa311838690d6f0122dd259e9c10a1d85a7bdd2ca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l04-ex07",
+              "lesson_id": "spa-a2-u05-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Necesitamos un kilo ___ verduras.",
+              "options": [
+                "por",
+                "a",
+                "de"
+              ],
+              "correct_answer": "de",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0064"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "Correct sentence: Necesitamos un kilo de verduras.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨Necesitamos un kilo⁩ ___ ⁨verduras.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Necesitamos un kilo de verduras.⁩"
+                }
+              }
+            },
+            {
+              "id": "spa-a2-u05-l04-ex08",
+              "lesson_id": "spa-a2-u05-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Compro",
+              "options": [
+                "pan",
+                "antes",
+                "de",
+                "volver",
+                "a",
+                "casa",
+                "Compro"
+              ],
+              "correct_answer": "Compro pan antes de volver a casa",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0075"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "The completed sentence is: Compro pan antes de volver a casa.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Compro⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨Compro pan antes de volver a casa.⁩"
+                },
+                "word_order_tokens": [
+                  "Compro",
+                  "pan",
+                  "antes",
+                  "de",
+                  "volver",
+                  "a",
+                  "casa"
+                ],
+                "accepted": [
+                  "Compro pan antes de volver a casa."
+                ]
+              }
+            },
+            {
+              "id": "spa-a2-u05-l04-ex09",
+              "lesson_id": "spa-a2-u05-l04",
+              "type": "true-false",
+              "question": "Read “¿Qué vamos a cocinar?”. It means: I want half a kilo of tomatoes.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0061"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "The target sentence means: What are we going to cook?",
+                "ar": {
+                  "question": "اقرأ «¿⁨Qu⁩é ⁨vamos a cocinar?⁩». معناها: أريد نصف كيلوغرام من الطماطم.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: ماذا سنطبخ؟"
+                }
+              }
+            },
+            {
+              "id": "spa-a2-u05-l04-ex10",
+              "lesson_id": "spa-a2-u05-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes. Can you give me the form?",
+              "options": [
+                "Sí, aquí lo tiene.",
+                "Quisiera cambiar mi cita.",
+                "Claro. ¿Prefiere el jueves?",
+                "Sí. ¿Puede darme el formulario?"
+              ],
+              "correct_answer": "Sí. ¿Puede darme el formulario?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0048"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd2",
+                "feedback": "The expression means: Yes. Can you give me the form?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم. هل يمكنك إعطائي الاستمارة؟",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: نعم. هل يمكنك إعطائي الاستمارة؟"
+                },
+                "prerequisite_course_id": "spanish-a2"
+              }
+            },
+            {
+              "id": "spa-a2-u05-l04-ex11",
+              "lesson_id": "spa-a2-u05-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, here it is.",
+              "options": [
+                "Quisiera cambiar mi cita.",
+                "Claro. ¿Prefiere el jueves?",
+                "Sí. ¿Puede darme el formulario?",
+                "Sí, aquí lo tiene."
+              ],
+              "correct_answer": "Sí, aquí lo tiene.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0049"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "spa-a2-u05-cd3",
+                "feedback": "The expression means: Yes, here it is.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، ها هي.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: نعم، ها هي."
+                },
+                "prerequisite_course_id": "spanish-a2"
+              }
+            },
+            {
+              "id": "spa-a2-u05-l04-ex12",
+              "lesson_id": "spa-a2-u05-l04",
+              "type": "speak",
+              "question": "Say: Compro pan antes de volver a casa.",
+              "options": [
+                "Compro pan antes de volver a casa."
+              ],
+              "correct_answer": "Compro pan antes de volver a casa.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/479c052f3e7ed2fb8c502615173f2b511f57c6d227e6e6087bbaa5ca6b5c0452.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "es-ES",
+                "vocab_ids": [
+                  "spa-a2-v0075"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "spa-a2-u05-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Compro pan antes de volver a casa.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Compro pan antes de volver a casa.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/112fffa9eef9568bc938aea9994474511af66c3313ac0ff518ab54867cfb7579.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Compro pan antes de volver a casa.",
+                  "voice": "SDVJaMLoJa7wc3s2sn7d",
+                  "locale": "es-ES",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "spa-a2-v0046",
+        "spa-a2-v0047",
+        "spa-a2-v0048",
+        "spa-a2-v0049"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "spa-a2-v0061",
+      "course_id": "spanish-a2",
+      "word": "¿Qué vamos a cocinar?",
+      "translation": "What are we going to cook?",
+      "translation_ar": "ماذا سنطبخ؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Qué vamos a cocinar?",
+      "example_translation": "What are we going to cook?",
+      "example_translation_ar": "ماذا سنطبخ؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66db84c1214cdda5848abe0791206b5c67700d905b131ab44f149224eda0677.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 61,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/871908eb44af11312a6d957aaa30c20de359aa0fbae0bcb01a6681918ead0cb8.mp3"
+    },
+    {
+      "id": "spa-a2-v0062",
+      "course_id": "spanish-a2",
+      "word": "Vamos a preparar arroz con verduras.",
+      "translation": "We are going to prepare rice with vegetables.",
+      "translation_ar": "سنعدّ الأرزّ مع الخضروات.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Vamos a preparar arroz con verduras.",
+      "example_translation": "We are going to prepare rice with vegetables.",
+      "example_translation_ar": "سنعدّ الأرزّ مع الخضروات.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e02005f48416c7eee43612feb057647d8d2169409dd7b107f1e34eccdb09af7a.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 62,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c6e701c782bcece12af091902ee6b5f7ba5a4472223988b1e30c8276c941bf28.mp3"
+    },
+    {
+      "id": "spa-a2-v0063",
+      "course_id": "spanish-a2",
+      "word": "¿Cuántas verduras necesitamos?",
+      "translation": "How many vegetables do we need?",
+      "translation_ar": "كم من الخضروات نحتاج؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Cuántas verduras necesitamos?",
+      "example_translation": "How many vegetables do we need?",
+      "example_translation_ar": "كم من الخضروات نحتاج؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d84da6a925c6c89506f47bbf139501bbbdf6a46346ca352e3ec0b1ac5d07e394.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 63,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab8f4a6d202221b931a5ac1056c2c7791092939595c4812e37c73072d8410a6a.mp3"
+    },
+    {
+      "id": "spa-a2-v0064",
+      "course_id": "spanish-a2",
+      "word": "Necesitamos un kilo de verduras.",
+      "translation": "We need a kilo of vegetables.",
+      "translation_ar": "نحتاج إلى كيلوغرام من الخضروات.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Necesitamos un kilo de verduras.",
+      "example_translation": "We need a kilo of vegetables.",
+      "example_translation_ar": "نحتاج إلى كيلوغرام من الخضروات.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3c0d0eb97d7bf7cb473e475880bbec9c4908d00049db5c475987942a94b90e21.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 64,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8a7d9542e7e6ed4546a255bf50e7412e1cd5b4fa8c272a3ff81bcf5bbc470de.mp3"
+    },
+    {
+      "id": "spa-a2-v0065",
+      "course_id": "spanish-a2",
+      "word": "¿Qué hago antes de cocinar?",
+      "translation": "What do I do before cooking?",
+      "translation_ar": "ماذا أفعل قبل الطبخ؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Qué hago antes de cocinar?",
+      "example_translation": "What do I do before cooking?",
+      "example_translation_ar": "ماذا أفعل قبل الطبخ؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8d1ec02fa58d3ba65f9a0ab0c67dda0f83d187d8e92896d430ccb127d84db0ce.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 65,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/aff60beffdb0352b237594ce0cac162e553755f4710f52f5284c5a8791171546.mp3"
+    },
+    {
+      "id": "spa-a2-v0066",
+      "course_id": "spanish-a2",
+      "word": "Lávate las manos antes de empezar.",
+      "translation": "Wash your hands before starting.",
+      "translation_ar": "اغسل يديك قبل البدء.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Lávate las manos antes de empezar.",
+      "example_translation": "Wash your hands before starting.",
+      "example_translation_ar": "اغسل يديك قبل البدء.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c3de12cb82256d93399fe03151719f4899d69c50a57f4eee686572221d36466.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 66,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbac0323aa29dd2252ece6dc5f5d15a47230c2e61e2e9fc2986e3d2b49f6746b.mp3"
+    },
+    {
+      "id": "spa-a2-v0067",
+      "course_id": "spanish-a2",
+      "word": "¿Se puede añadir limón?",
+      "translation": "Can lemon be added?",
+      "translation_ar": "هل يمكن إضافة الليمون؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Se puede añadir limón?",
+      "example_translation": "Can lemon be added?",
+      "example_translation_ar": "هل يمكن إضافة الليمون؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/07f133e6e7bd4331d4278f26373aa83ca4777e34a935517725b50c8d2f16fa8e.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 67,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1741dad89675aa91c0302c0f70557714f47b15c69de98185d83ff285f7c883ca.mp3"
+    },
+    {
+      "id": "spa-a2-v0068",
+      "course_id": "spanish-a2",
+      "word": "Sí, añade un poco después de cocinar.",
+      "translation": "Yes, add a little after cooking.",
+      "translation_ar": "نعم، أضف قليلًا بعد الطبخ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sí, añade un poco después de cocinar.",
+      "example_translation": "Yes, add a little after cooking.",
+      "example_translation_ar": "نعم، أضف قليلًا بعد الطبخ.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8f8a04225daa5153a517036f800a2659520cbc99992376e69c05f6f3d9acaff4.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 68,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4e47f2fd400c310178470844f8ca00e4eacff0a758f8f2eab63b8869f5a5b866.mp3"
+    },
+    {
+      "id": "spa-a2-v0069",
+      "course_id": "spanish-a2",
+      "word": "Quiero medio kilo de tomates.",
+      "translation": "I want half a kilo of tomatoes.",
+      "translation_ar": "أريد نصف كيلوغرام من الطماطم.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Quiero medio kilo de tomates.",
+      "example_translation": "I want half a kilo of tomatoes.",
+      "example_translation_ar": "أريد نصف كيلوغرام من الطماطم.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab799e3f6270189e277df382914f50e15fca7c9dc02eb7f12332494d89a5ba36.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 69,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/45b9c87a40103cf828b1b1afa311838690d6f0122dd259e9c10a1d85a7bdd2ca.mp3"
+    },
+    {
+      "id": "spa-a2-v0070",
+      "course_id": "spanish-a2",
+      "word": "Bebo agua después de comer.",
+      "translation": "I drink water after eating.",
+      "translation_ar": "أشرب الماء بعد الأكل.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Bebo agua después de comer.",
+      "example_translation": "I drink water after eating.",
+      "example_translation_ar": "أشرب الماء بعد الأكل.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ec80cd1f9a39b0cec99f2126834d08fdd427f7a4ff3a12a7ef98f118d816d11d.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 70,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c5cb96b485219f9e4ddfbb8230b762478770b8123cbe5977114a446c44edf685.mp3"
+    },
+    {
+      "id": "spa-a2-v0071",
+      "course_id": "spanish-a2",
+      "word": "Aquí se sirve comida casera.",
+      "translation": "Home-cooked food is served here.",
+      "translation_ar": "يُقدَّم هنا طعام منزليّ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Aquí se sirve comida casera.",
+      "example_translation": "Home-cooked food is served here.",
+      "example_translation_ar": "يُقدَّم هنا طعام منزليّ.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58c54a3effa684790cb1328ec27dc4463ae0df6bd4251ca01b2dd500625c4d97.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 71,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a96ca646ee0eb8efebeb3cbb4bcba27f6379f8d7f26ad410aa07f31e4a939561.mp3"
+    },
+    {
+      "id": "spa-a2-v0072",
+      "course_id": "spanish-a2",
+      "word": "En este restaurante se sirven verduras.",
+      "translation": "Vegetables are served in this restaurant.",
+      "translation_ar": "تُقدَّم الخضروات في هذا المطعم.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "En este restaurante se sirven verduras.",
+      "example_translation": "Vegetables are served in this restaurant.",
+      "example_translation_ar": "تُقدَّم الخضروات في هذا المطعم.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/50911c6cd1c90eeae05637499ff3265334e0cd91bd11794574e31e9df4a7b32b.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 72,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/265a0583d2433031f052d458fead34d5c4c453f30bcf173c7ca6ca5bcd8a9978.mp3"
+    },
+    {
+      "id": "spa-a2-v0073",
+      "course_id": "spanish-a2",
+      "word": "Necesitamos una botella de aceite.",
+      "translation": "We need a bottle of oil.",
+      "translation_ar": "نحتاج إلى زجاجة زيت.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Necesitamos una botella de aceite.",
+      "example_translation": "We need a bottle of oil.",
+      "example_translation_ar": "نحتاج إلى زجاجة زيت.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8902511eb1ada32ebd745376ee7500d1a09657d2c9e68e261d6dce914ab9256.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 73,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9129685d015077f77c70eabda2a1079745cbf3fba9bb4fa84f84e85f5c33bf60.mp3"
+    },
+    {
+      "id": "spa-a2-v0074",
+      "course_id": "spanish-a2",
+      "word": "No queda mucha leche.",
+      "translation": "There is not much milk left.",
+      "translation_ar": "لم يتبقَّ كثير من الحليب.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "No queda mucha leche.",
+      "example_translation": "There is not much milk left.",
+      "example_translation_ar": "لم يتبقَّ كثير من الحليب.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e19c1b038ee61740202a35388b10d7399f867490a9c43fb5d8989de29e627103.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 74,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/eb3581616ba62ad47df3ecedf5cbfb8d25ff30784b00b6b799e8aa13202eab38.mp3"
+    },
+    {
+      "id": "spa-a2-v0075",
+      "course_id": "spanish-a2",
+      "word": "Compro pan antes de volver a casa.",
+      "translation": "I buy bread before returning home.",
+      "translation_ar": "أشتري الخبز قبل العودة إلى البيت.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Compro pan antes de volver a casa.",
+      "example_translation": "I buy bread before returning home.",
+      "example_translation_ar": "أشتري الخبز قبل العودة إلى البيت.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/479c052f3e7ed2fb8c502615173f2b511f57c6d227e6e6087bbaa5ca6b5c0452.mp3",
+      "tags": [
+        "a2",
+        "unit05",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 75,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/112fffa9eef9568bc938aea9994474511af66c3313ac0ff518ab54867cfb7579.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "spa-a2-u05-gb",
+    "unit_id": "spa-a2-u05",
+    "title": "Food, Cooking and Habits — A2",
+    "title_ar": "الطعام والطبخ والعادات — A2",
+    "grammar_notes": "Use antes de or después de + infinitive when the subject remains the same. Quantities such as un kilo and un poco take de before the noun. Se puede + infinitive gives an impersonal possibility or permission. In se + verb statements, keep agreement: se sirve arroz but se sirven verduras.\n\nExamples\nVamos a preparar arroz con verduras. — We are going to prepare rice with vegetables. — سنعدّ الأرزّ مع الخضروات.\nNecesitamos un kilo de verduras. — We need a kilo of vegetables. — نحتاج إلى كيلوغرام من الخضروات.\nQuiero medio kilo de tomates. — I want half a kilo of tomatoes. — أريد نصف كيلوغرام من الطماطم.\nBebo agua después de comer. — I drink water after eating. — أشرب الماء بعد الأكل.\nNecesitamos una botella de aceite. — We need a bottle of oil. — نحتاج إلى زجاجة زيت.\nCompro pan antes de volver a casa. — I buy bread before returning home. — أشتري الخبز قبل العودة إلى البيت.\n\nPractice tip\nUse the situation and the speaker’s intention to choose the form. Read the complete sentence before answering.",
+    "grammar_notes_ar": "استخدم ⁨antes de⁩ أو ⁨despu⁩é⁨s de⁩ مع المصدر عندما يبقى الفاعل نفسه. تأتي ⁨de⁩ بعد تعبيرات الكمّيّة مثل ⁨un kilo⁩ و⁨un poco.⁩ تعبّر ⁨se puede⁩ مع المصدر عن إمكان أو إذن عامّ. حافظ على التوافق: ⁨se sirve arroz⁩ ولكن ⁨se sirven verduras.⁩\n\nأمثلة\n⁨Vamos a preparar arroz con verduras.⁩ — سنعدّ الأرزّ مع الخضروات.\n⁨Necesitamos un kilo de verduras.⁩ — نحتاج إلى كيلوغرام من الخضروات.\n⁨Quiero medio kilo de tomates.⁩ — أريد نصف كيلوغرام من الطماطم.\n⁨Bebo agua despu⁩é⁨s de comer.⁩ — أشرب الماء بعد الأكل.\n⁨Necesitamos una botella de aceite.⁩ — نحتاج إلى زجاجة زيت.\n⁨Compro pan antes de volver a casa.⁩ — أشتري الخبز قبل العودة إلى البيت.\n\nللتدرّب\nاستعن بالموقف وقصد المتحدّث لاختيار الصيغة. اقرأ الجملة كاملة قبل الإجابة.",
+    "key_phrases": [
+      {
+        "phrase": "¿Qué vamos a cocinar?",
+        "translation": "What are we going to cook?",
+        "translation_ar": "ماذا سنطبخ؟",
+        "lang": "es-ES",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66db84c1214cdda5848abe0791206b5c67700d905b131ab44f149224eda0677.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/871908eb44af11312a6d957aaa30c20de359aa0fbae0bcb01a6681918ead0cb8.mp3"
+      },
+      {
+        "phrase": "Vamos a preparar arroz con verduras.",
+        "translation": "We are going to prepare rice with vegetables.",
+        "translation_ar": "سنعدّ الأرزّ مع الخضروات.",
+        "lang": "es-ES",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e02005f48416c7eee43612feb057647d8d2169409dd7b107f1e34eccdb09af7a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c6e701c782bcece12af091902ee6b5f7ba5a4472223988b1e30c8276c941bf28.mp3"
+      },
+      {
+        "phrase": "¿Cuántas verduras necesitamos?",
+        "translation": "How many vegetables do we need?",
+        "translation_ar": "كم من الخضروات نحتاج؟",
+        "lang": "es-ES",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d84da6a925c6c89506f47bbf139501bbbdf6a46346ca352e3ec0b1ac5d07e394.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab8f4a6d202221b931a5ac1056c2c7791092939595c4812e37c73072d8410a6a.mp3"
+      },
+      {
+        "phrase": "Necesitamos un kilo de verduras.",
+        "translation": "We need a kilo of vegetables.",
+        "translation_ar": "نحتاج إلى كيلوغرام من الخضروات.",
+        "lang": "es-ES",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3c0d0eb97d7bf7cb473e475880bbec9c4908d00049db5c475987942a94b90e21.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8a7d9542e7e6ed4546a255bf50e7412e1cd5b4fa8c272a3ff81bcf5bbc470de.mp3"
+      },
+      {
+        "phrase": "¿Qué hago antes de cocinar?",
+        "translation": "What do I do before cooking?",
+        "translation_ar": "ماذا أفعل قبل الطبخ؟",
+        "lang": "es-ES",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8d1ec02fa58d3ba65f9a0ab0c67dda0f83d187d8e92896d430ccb127d84db0ce.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/aff60beffdb0352b237594ce0cac162e553755f4710f52f5284c5a8791171546.mp3"
+      },
+      {
+        "phrase": "Lávate las manos antes de empezar.",
+        "translation": "Wash your hands before starting.",
+        "translation_ar": "اغسل يديك قبل البدء.",
+        "lang": "es-ES",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c3de12cb82256d93399fe03151719f4899d69c50a57f4eee686572221d36466.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbac0323aa29dd2252ece6dc5f5d15a47230c2e61e2e9fc2986e3d2b49f6746b.mp3"
+      },
+      {
+        "phrase": "¿Se puede añadir limón?",
+        "translation": "Can lemon be added?",
+        "translation_ar": "هل يمكن إضافة الليمون؟",
+        "lang": "es-ES",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/07f133e6e7bd4331d4278f26373aa83ca4777e34a935517725b50c8d2f16fa8e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1741dad89675aa91c0302c0f70557714f47b15c69de98185d83ff285f7c883ca.mp3"
+      },
+      {
+        "phrase": "Sí, añade un poco después de cocinar.",
+        "translation": "Yes, add a little after cooking.",
+        "translation_ar": "نعم، أضف قليلًا بعد الطبخ.",
+        "lang": "es-ES",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8f8a04225daa5153a517036f800a2659520cbc99992376e69c05f6f3d9acaff4.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4e47f2fd400c310178470844f8ca00e4eacff0a758f8f2eab63b8869f5a5b866.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "¿Qué vamos a cocinar?",
+        "translation": "ماذا سنطبخ؟",
+        "translation_ar": "ماذا سنطبخ؟",
+        "lang": "es-ES",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66db84c1214cdda5848abe0791206b5c67700d905b131ab44f149224eda0677.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/871908eb44af11312a6d957aaa30c20de359aa0fbae0bcb01a6681918ead0cb8.mp3"
+      },
+      {
+        "phrase": "Vamos a preparar arroz con verduras.",
+        "translation": "سنعدّ الأرزّ مع الخضروات.",
+        "translation_ar": "سنعدّ الأرزّ مع الخضروات.",
+        "lang": "es-ES",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e02005f48416c7eee43612feb057647d8d2169409dd7b107f1e34eccdb09af7a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c6e701c782bcece12af091902ee6b5f7ba5a4472223988b1e30c8276c941bf28.mp3"
+      },
+      {
+        "phrase": "¿Cuántas verduras necesitamos?",
+        "translation": "كم من الخضروات نحتاج؟",
+        "translation_ar": "كم من الخضروات نحتاج؟",
+        "lang": "es-ES",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d84da6a925c6c89506f47bbf139501bbbdf6a46346ca352e3ec0b1ac5d07e394.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab8f4a6d202221b931a5ac1056c2c7791092939595c4812e37c73072d8410a6a.mp3"
+      },
+      {
+        "phrase": "Necesitamos un kilo de verduras.",
+        "translation": "نحتاج إلى كيلوغرام من الخضروات.",
+        "translation_ar": "نحتاج إلى كيلوغرام من الخضروات.",
+        "lang": "es-ES",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3c0d0eb97d7bf7cb473e475880bbec9c4908d00049db5c475987942a94b90e21.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b8a7d9542e7e6ed4546a255bf50e7412e1cd5b4fa8c272a3ff81bcf5bbc470de.mp3"
+      },
+      {
+        "phrase": "¿Qué hago antes de cocinar?",
+        "translation": "ماذا أفعل قبل الطبخ؟",
+        "translation_ar": "ماذا أفعل قبل الطبخ؟",
+        "lang": "es-ES",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8d1ec02fa58d3ba65f9a0ab0c67dda0f83d187d8e92896d430ccb127d84db0ce.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/aff60beffdb0352b237594ce0cac162e553755f4710f52f5284c5a8791171546.mp3"
+      },
+      {
+        "phrase": "Lávate las manos antes de empezar.",
+        "translation": "اغسل يديك قبل البدء.",
+        "translation_ar": "اغسل يديك قبل البدء.",
+        "lang": "es-ES",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c3de12cb82256d93399fe03151719f4899d69c50a57f4eee686572221d36466.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbac0323aa29dd2252ece6dc5f5d15a47230c2e61e2e9fc2986e3d2b49f6746b.mp3"
+      },
+      {
+        "phrase": "¿Se puede añadir limón?",
+        "translation": "هل يمكن إضافة الليمون؟",
+        "translation_ar": "هل يمكن إضافة الليمون؟",
+        "lang": "es-ES",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/07f133e6e7bd4331d4278f26373aa83ca4777e34a935517725b50c8d2f16fa8e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1741dad89675aa91c0302c0f70557714f47b15c69de98185d83ff285f7c883ca.mp3"
+      },
+      {
+        "phrase": "Sí, añade un poco después de cocinar.",
+        "translation": "نعم، أضف قليلًا بعد الطبخ.",
+        "translation_ar": "نعم، أضف قليلًا بعد الطبخ.",
+        "lang": "es-ES",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8f8a04225daa5153a517036f800a2659520cbc99992376e69c05f6f3d9acaff4.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4e47f2fd400c310178470844f8ca00e4eacff0a758f8f2eab63b8869f5a5b866.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+        "title": "Food, Cooking and Habits",
+        "text": "Connect the new pattern with familiar everyday language."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+        "title": "الطعام والطبخ والعادات",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ]
+  },
+  "story": {
+    "id": "read-spa-a2-u05-01",
+    "title": "Food, Cooking and Habits: A Practical Conversation",
+    "title_ar": "الطعام والطبخ والعادات: حوار عمليّ",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+    "cast": [
+      {
+        "name": "Lucía",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "SDVJaMLoJa7wc3s2sn7d"
+      },
+      {
+        "name": "Diego",
+        "age": 28,
+        "voice_index": 1,
+        "voice_id": "Nh2zY9kknu6z4pZy6FhD"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-spa-a2-u05-01-ln01",
+        "speaker": "Lucía",
+        "text": "¿Qué vamos a cocinar?",
+        "translation": "ماذا سنطبخ؟",
+        "translation_en": "What are we going to cook?",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66db84c1214cdda5848abe0791206b5c67700d905b131ab44f149224eda0677.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/871908eb44af11312a6d957aaa30c20de359aa0fbae0bcb01a6681918ead0cb8.mp3",
+        "voice_id": "SDVJaMLoJa7wc3s2sn7d"
+      },
+      {
+        "id": "read-spa-a2-u05-01-ln02",
+        "speaker": "Diego",
+        "text": "Vamos a preparar arroz con verduras.",
+        "translation": "سنعدّ الأرزّ مع الخضروات.",
+        "translation_en": "We are going to prepare rice with vegetables.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/e02005f48416c7eee43612feb057647d8d2169409dd7b107f1e34eccdb09af7a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/c6e701c782bcece12af091902ee6b5f7ba5a4472223988b1e30c8276c941bf28.mp3",
+        "voice_id": "Nh2zY9kknu6z4pZy6FhD"
+      },
+      {
+        "id": "read-spa-a2-u05-01-ln03",
+        "speaker": "Lucía",
+        "text": "¿Cuántas verduras necesitamos?",
+        "translation": "كم من الخضروات نحتاج؟",
+        "translation_en": "How many vegetables do we need?",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d84da6a925c6c89506f47bbf139501bbbdf6a46346ca352e3ec0b1ac5d07e394.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ab8f4a6d202221b931a5ac1056c2c7791092939595c4812e37c73072d8410a6a.mp3",
+        "voice_id": "SDVJaMLoJa7wc3s2sn7d"
+      },
+      {
+        "id": "read-spa-a2-u05-01-ln04",
+        "speaker": "Diego",
+        "text": "Necesitamos un kilo de verduras.",
+        "translation": "نحتاج إلى كيلوغرام من الخضروات.",
+        "translation_en": "We need a kilo of vegetables.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/3c0d0eb97d7bf7cb473e475880bbec9c4908d00049db5c475987942a94b90e21.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/b8a7d9542e7e6ed4546a255bf50e7412e1cd5b4fa8c272a3ff81bcf5bbc470de.mp3",
+        "voice_id": "Nh2zY9kknu6z4pZy6FhD"
+      },
+      {
+        "id": "read-spa-a2-u05-01-ln05",
+        "speaker": "Lucía",
+        "text": "¿Qué hago antes de cocinar?",
+        "translation": "ماذا أفعل قبل الطبخ؟",
+        "translation_en": "What do I do before cooking?",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8d1ec02fa58d3ba65f9a0ab0c67dda0f83d187d8e92896d430ccb127d84db0ce.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/aff60beffdb0352b237594ce0cac162e553755f4710f52f5284c5a8791171546.mp3",
+        "voice_id": "SDVJaMLoJa7wc3s2sn7d"
+      },
+      {
+        "id": "read-spa-a2-u05-01-ln06",
+        "speaker": "Diego",
+        "text": "Lávate las manos antes de empezar.",
+        "translation": "اغسل يديك قبل البدء.",
+        "translation_en": "Wash your hands before starting.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/0c3de12cb82256d93399fe03151719f4899d69c50a57f4eee686572221d36466.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/bbac0323aa29dd2252ece6dc5f5d15a47230c2e61e2e9fc2986e3d2b49f6746b.mp3",
+        "voice_id": "Nh2zY9kknu6z4pZy6FhD"
+      },
+      {
+        "id": "read-spa-a2-u05-01-ln07",
+        "speaker": "Lucía",
+        "text": "¿Se puede añadir limón?",
+        "translation": "هل يمكن إضافة الليمون؟",
+        "translation_en": "Can lemon be added?",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/07f133e6e7bd4331d4278f26373aa83ca4777e34a935517725b50c8d2f16fa8e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1741dad89675aa91c0302c0f70557714f47b15c69de98185d83ff285f7c883ca.mp3",
+        "voice_id": "SDVJaMLoJa7wc3s2sn7d"
+      },
+      {
+        "id": "read-spa-a2-u05-01-ln08",
+        "speaker": "Diego",
+        "text": "Sí, añade un poco después de cocinar.",
+        "translation": "نعم، أضف قليلًا بعد الطبخ.",
+        "translation_en": "Yes, add a little after cooking.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/8f8a04225daa5153a517036f800a2659520cbc99992376e69c05f6f3d9acaff4.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/4e47f2fd400c310178470844f8ca00e4eacff0a758f8f2eab63b8869f5a5b866.mp3",
+        "voice_id": "Nh2zY9kknu6z4pZy6FhD"
+      }
+    ],
+    "questions": [
+      {
+        "en": "What does Diego say in line 2?",
+        "ar": "ماذا يقول Diego في السطر 2؟",
+        "options_en": [
+          "We are going to prepare rice with vegetables.",
+          "We need a kilo of vegetables.",
+          "Wash your hands before starting."
+        ],
+        "options_ar": [
+          "سنعدّ الأرزّ مع الخضروات.",
+          "نحتاج إلى كيلوغرام من الخضروات.",
+          "اغسل يديك قبل البدء."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "What does Diego say in line 4?",
+        "ar": "ماذا يقول Diego في السطر 4؟",
+        "options_en": [
+          "Wash your hands before starting.",
+          "Yes, add a little after cooking.",
+          "We need a kilo of vegetables."
+        ],
+        "options_ar": [
+          "اغسل يديك قبل البدء.",
+          "نعم، أضف قليلًا بعد الطبخ.",
+          "نحتاج إلى كيلوغرام من الخضروات."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "What does Diego say in line 8?",
+        "ar": "ماذا يقول Diego في السطر 8؟",
+        "options_en": [
+          "We need a kilo of vegetables.",
+          "Yes, add a little after cooking.",
+          "We are going to prepare rice with vegetables."
+        ],
+        "options_ar": [
+          "نحتاج إلى كيلوغرام من الخضروات.",
+          "نعم، أضف قليلًا بعد الطبخ.",
+          "سنعدّ الأرزّ مع الخضروات."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 5 full lesson sequence",
+    "planned_units": 12,
+    "published_units_after_release": 5,
+    "full_level_complete": false,
+    "planned_unit_sequence_complete": false,
+    "completion_scope": "Planned Daybook curriculum; not an external proficiency certification",
+    "review_gates_pending": [
+      "independent language and level review",
+      "native Arabic review",
+      "human pronunciation review",
+      "complete device walkthrough"
+    ]
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false
+  },
+  "audio_policy": {
+    "primary_voice": "SDVJaMLoJa7wc3s2sn7d",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

@@ -1,0 +1,2874 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-EN-A2-U01",
+  "code": "EN",
+  "course": {
+    "id": "english-a2",
+    "language": "English",
+    "name": "English A2 — Elementary",
+    "name_ar": "الإنجليزية ⁨A2⁩ — المستوى الثاني",
+    "name_target": "English A2",
+    "description": "Continue your learning with everyday English. Unit 1 is available; later units are in preparation.",
+    "description_ar": "واصل التعلّم مع مواقف الحياة اليومية. الوحدة 1 متاحة، وبقيّة الوحدات قيد الإعداد.",
+    "icon": "🇬🇧",
+    "level": "A2",
+    "language_ar": "الإنجليزية",
+    "level_ar": "⁨A2⁩ · المستوى الثاني",
+    "is_published": 1,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "english-a2",
+  "locale": "en-US",
+  "units": [
+    {
+      "id": "eng-a2-u01",
+      "course_id": "english-a2",
+      "title": "My Life and Experiences",
+      "title_ar": "حياتي وتجاربي",
+      "title_target": "My Life and Experiences",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 1,
+      "vocab_count": 23,
+      "can_do": [
+        {
+          "id": "eng-a2-u01-cd1",
+          "en": "Understand the unit forms in a familiar situation.",
+          "ar": "فهم تراكيب الوحدة في موقف مألوف."
+        },
+        {
+          "id": "eng-a2-u01-cd2",
+          "en": "Build a short statement or question with the unit pattern.",
+          "ar": "تكوين جملة أو سؤال قصير بتركيب الوحدة."
+        },
+        {
+          "id": "eng-a2-u01-cd3",
+          "en": "Follow and take part in a short polite exchange.",
+          "ar": "فهم حوار قصير مهذّب والمشاركة فيه."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "eng-a2-u01-l02",
+          "unit_id": "eng-a2-u01",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "Practice — My Life and Experiences",
+          "description": "Build statements and questions and compare the forms. Present perfect experiences, irregular participles, ever/never and short answers; then already/yet/just. Contrast an experience with a finished past time.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. التجارب في المضارع التام، والتصريف الثالث غير المنتظم، والسؤال عن التجربة والإجابة المختصرة، ثمّ ما أُنجز وما لم يُنجز بعد. التمييز بين التجربة ووقت ماضٍ منتهٍ.",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "eng-a2-v0017",
+            "eng-a2-v0018",
+            "eng-a2-v0019",
+            "eng-a2-v0020"
+          ],
+          "exercises": [
+            {
+              "id": "eng-a2-u01-l02-ex01",
+              "lesson_id": "eng-a2-u01-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Ask whether the work is complete.",
+              "options": [
+                "I go to the museum every month.",
+                "Have you ever seen a whale?",
+                "Have you finished your work?",
+                "I haven't finished it yet."
+              ],
+              "correct_answer": "Have you finished your work?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0017"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd2",
+                "feedback": "The expression matches the situation: Have you finished your work?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل أنهيت عملك؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨Have you finished your work?⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "I go to the museum every month.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a24f4b2b3afb513c82c5e7970f2fd160aee9a3fb17e477208fb636819a23f7da.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/22db318bef2c20710f6858c5c9d9b27335e3f1171ccf79b14ef0672687c9582b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Have you ever seen a whale?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/377ac787feb1c82d87e6a5e8e80067b156f26d91a3e4c4fe715ccbb608e3ca85.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/737056cefde516891a4ca71c815296c085b26d09574d22b23e97a4d869bd351d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Have you finished your work?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de2d802efe5bb5be9944365ba6a646004f14326a11889e4fc52b9686f9cb9292.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/79d6007f0f8de367c82103e6eda7ee737c88b0c6ed757e8df4f13b9091fef5d4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I haven't finished it yet.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4117c796c3533f962bf70aff9d57214c4d20a8b0800730c2aba933a99c8cce23.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9493b3c59e87d33a5a004600b33d8891ad4e17f16d06bd1a2bd683891151a49d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l02-ex02",
+              "lesson_id": "eng-a2-u01-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "I visited the museum yesterday.",
+                "I haven't finished it yet.",
+                "Yes, I have. I have been to a museum."
+              ],
+              "correct_answer": "I haven't finished it yet.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4117c796c3533f962bf70aff9d57214c4d20a8b0800730c2aba933a99c8cce23.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0018"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u01-cd3",
+                "feedback": "The recording says: I haven't finished it yet.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨I haven't finished it yet.⁩"
+                },
+                "audio_text": "I haven't finished it yet.",
+                "transcript": "I haven't finished it yet.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9493b3c59e87d33a5a004600b33d8891ad4e17f16d06bd1a2bd683891151a49d.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "I haven't finished it yet.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "I visited the museum yesterday.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5542422414b468e18ac4900ed27d3bfbdc5af741a18888e441d20f50b6d2a036.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d7a00a1aab0ccfa2fdebdda49e046521079f471e060065178b812058c6b4bb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I haven't finished it yet.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4117c796c3533f962bf70aff9d57214c4d20a8b0800730c2aba933a99c8cce23.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9493b3c59e87d33a5a004600b33d8891ad4e17f16d06bd1a2bd683891151a49d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I have. I have been to a museum.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a651aa8fa81fa660643f29bdd2133e0abe335b50a024f0c34a4f71bc14e8c822.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b5454830b52ad3103b2967687c5c7466de0090086ae0717faced7002395899c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l02-ex03",
+              "lesson_id": "eng-a2-u01-l02",
+              "type": "fill-blank",
+              "question": "Complete: I haven't finished it ___.",
+              "options": [
+                "yet",
+                "already",
+                "ever"
+              ],
+              "correct_answer": "yet",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0017"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd1",
+                "feedback": "The completed form uses yet.",
+                "ar": {
+                  "question": "أكمل: ⁨I haven't finished it⁩ ___.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي ⁨yet.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l02-ex04",
+              "lesson_id": "eng-a2-u01-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Say that the work was completed earlier than now.",
+              "options": [
+                "She has just arrived.",
+                "Let's visit the museum together.",
+                "I have already finished my work."
+              ],
+              "correct_answer": "I have already finished my work.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0019"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd2",
+                "feedback": "This sentence expresses: I have already finished my work.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أنهيت عملي بالفعل.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: أنهيت عملي بالفعل."
+                },
+                "option_audio": [
+                  {
+                    "text": "She has just arrived.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/11451580df911c712d0e055ced7f13db94bbee322b92496942ffb7f60a875f36.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bb75021a56b5fa0422e72c7c9ed97f0e3155109a97837722524ba4da6ef1a428.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Let's visit the museum together.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6aacca368920aad3d2e771a718c0425df44f6fb8da211587a40909da28d852e4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/231a00814f362b54036a0223c1e42c613c91f7e12ca76413251c918c0e6065aa.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I have already finished my work.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5589e7b4c59d4020025ea669e8a6407b5b5dffd15d6823d7d870c2be9331fec9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2478139a5a52665f2dcc09e5631c229ea4f0815460c298b831b70c36576e7f3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l02-ex05",
+              "lesson_id": "eng-a2-u01-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Have you finished your work?",
+                "هل أنهيت عملك؟",
+                "I haven't finished it yet.",
+                "لم أنهِه بعد.",
+                "I have already finished my work.",
+                "أنهيت عملي بالفعل.",
+                "She has just arrived.",
+                "وصلت للتوّ."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0017",
+                  "eng-a2-v0018",
+                  "eng-a2-v0019",
+                  "eng-a2-v0020"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Have you finished your work?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de2d802efe5bb5be9944365ba6a646004f14326a11889e4fc52b9686f9cb9292.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/79d6007f0f8de367c82103e6eda7ee737c88b0c6ed757e8df4f13b9091fef5d4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I haven't finished it yet.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4117c796c3533f962bf70aff9d57214c4d20a8b0800730c2aba933a99c8cce23.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9493b3c59e87d33a5a004600b33d8891ad4e17f16d06bd1a2bd683891151a49d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I have already finished my work.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5589e7b4c59d4020025ea669e8a6407b5b5dffd15d6823d7d870c2be9331fec9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2478139a5a52665f2dcc09e5631c229ea4f0815460c298b831b70c36576e7f3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "She has just arrived.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/11451580df911c712d0e055ced7f13db94bbee322b92496942ffb7f60a875f36.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bb75021a56b5fa0422e72c7c9ed97f0e3155109a97837722524ba4da6ef1a428.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l02-ex06",
+              "lesson_id": "eng-a2-u01-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Yes, I have. I have been to a museum.",
+                "I have cooked lunch.",
+                "She has just arrived."
+              ],
+              "correct_answer": "She has just arrived.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/11451580df911c712d0e055ced7f13db94bbee322b92496942ffb7f60a875f36.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0020"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u01-cd1",
+                "feedback": "The speaker uses: She has just arrived.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨She has just arrived.⁩"
+                },
+                "audio_text": "She has just arrived.",
+                "transcript": "She has just arrived.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bb75021a56b5fa0422e72c7c9ed97f0e3155109a97837722524ba4da6ef1a428.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "She has just arrived.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Yes, I have. I have been to a museum.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a651aa8fa81fa660643f29bdd2133e0abe335b50a024f0c34a4f71bc14e8c822.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b5454830b52ad3103b2967687c5c7466de0090086ae0717faced7002395899c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I have cooked lunch.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e6bf167f31ab23f30cd1f00421bd9ed805b9d769558d05850c3478e147d42709.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/270ed2b4ec8291cde021cc7c20b38f5ec21f371fb8b045c0ce50433fd8b732d0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "She has just arrived.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/11451580df911c712d0e055ced7f13db94bbee322b92496942ffb7f60a875f36.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bb75021a56b5fa0422e72c7c9ed97f0e3155109a97837722524ba4da6ef1a428.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l02-ex07",
+              "lesson_id": "eng-a2-u01-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: She has just ___.",
+              "options": [
+                "arriving",
+                "arrive",
+                "arrived"
+              ],
+              "correct_answer": "arrived",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0018"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd2",
+                "feedback": "Use arrived in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨She has just⁩ ___.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم ⁨arrived⁩ في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l02-ex08",
+              "lesson_id": "eng-a2-u01-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: I",
+              "options": [
+                "have",
+                "cooked",
+                "lunch",
+                "I"
+              ],
+              "correct_answer": "I have cooked lunch.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0014"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd3",
+                "feedback": "The completed sentence is: I have cooked lunch.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨I⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨I have cooked lunch.⁩"
+                },
+                "word_order_tokens": [
+                  "I",
+                  "have",
+                  "cooked",
+                  "lunch"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l02-ex09",
+              "lesson_id": "eng-a2-u01-l02",
+              "type": "true-false",
+              "question": "Read “Have you finished your work?”. It means: Yes, I have. I have been to a museum.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0017"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd1",
+                "feedback": "The target sentence means: Have you finished your work?",
+                "ar": {
+                  "question": "اقرأ «⁨Have you finished your work?⁩». معناها: نعم، سبق أن زرت متحفًا.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل أنهيت عملك؟"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l02-ex10",
+              "lesson_id": "eng-a2-u01-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: يذهب",
+              "options": [
+                "go",
+                "park",
+                "cook",
+                "visit"
+              ],
+              "correct_answer": "go",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a1-v134"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd2",
+                "feedback": "This familiar expression means: يذهب",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: يذهب",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: يذهب"
+                },
+                "prerequisite_course_id": "english-essentials"
+              }
+            },
+            {
+              "id": "eng-a2-u01-l02-ex11",
+              "lesson_id": "eng-a2-u01-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: حديقة عامة",
+              "options": [
+                "go",
+                "park",
+                "cook",
+                "visit"
+              ],
+              "correct_answer": "park",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a1-v382"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd3",
+                "feedback": "This familiar expression means: حديقة عامة",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: حديقة عامة",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: حديقة عامة"
+                },
+                "prerequisite_course_id": "english-essentials"
+              }
+            },
+            {
+              "id": "eng-a2-u01-l02-ex12",
+              "lesson_id": "eng-a2-u01-l02",
+              "type": "speak",
+              "question": "Say: No, I haven't. I have never seen a whale.",
+              "options": [
+                "No, I haven't. I have never seen a whale."
+              ],
+              "correct_answer": "No, I haven't. I have never seen a whale.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d11be17e8865ce280e673367b520bfa22d85cceb171008f1c3e9b1af7e0b2b31.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0012"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u01-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨No, I haven't. I have never seen a whale.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "No, I haven't. I have never seen a whale.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a312fd2a2b7725faaa93c2ed57c8a1025648679076b1576614dcb61387fe3c48.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "No, I haven't. I have never seen a whale.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "eng-a2-u01-l03",
+          "unit_id": "eng-a2-u01",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "Use — My Life and Experiences",
+          "description": "Use the expressions in a short polite conversation. Present perfect experiences, irregular participles, ever/never and short answers; then already/yet/just. Contrast an experience with a finished past time.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. التجارب في المضارع التام، والتصريف الثالث غير المنتظم، والسؤال عن التجربة والإجابة المختصرة، ثمّ ما أُنجز وما لم يُنجز بعد. التمييز بين التجربة ووقت ماضٍ منتهٍ.",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "eng-a2-v0021",
+            "eng-a2-v0022",
+            "eng-a2-v0023"
+          ],
+          "exercises": [
+            {
+              "id": "eng-a2-u01-l03-ex01",
+              "lesson_id": "eng-a2-u01-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Describe a museum visit at a specified finished time.",
+              "options": [
+                "Have you tried this soup?",
+                "I visited the museum yesterday.",
+                "I go to the museum every month.",
+                "Have you ever seen a whale?"
+              ],
+              "correct_answer": "I visited the museum yesterday.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0021"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd2",
+                "feedback": "The expression matches the situation: I visited the museum yesterday.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: زرت المتحف أمس.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨I visited the museum yesterday.⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "Have you tried this soup?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d9f101452e6556938e8384a34cd4ccb997799b11ba198ff68d2db338e03a0539.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ad82d4797ce06847db21cabf0d9d7e0bac40b40727722cee7989b3495bde1365.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I visited the museum yesterday.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5542422414b468e18ac4900ed27d3bfbdc5af741a18888e441d20f50b6d2a036.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d7a00a1aab0ccfa2fdebdda49e046521079f471e060065178b812058c6b4bb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I go to the museum every month.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a24f4b2b3afb513c82c5e7970f2fd160aee9a3fb17e477208fb636819a23f7da.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/22db318bef2c20710f6858c5c9d9b27335e3f1171ccf79b14ef0672687c9582b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Have you ever seen a whale?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/377ac787feb1c82d87e6a5e8e80067b156f26d91a3e4c4fe715ccbb608e3ca85.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/737056cefde516891a4ca71c815296c085b26d09574d22b23e97a4d869bd351d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l03-ex02",
+              "lesson_id": "eng-a2-u01-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Yes, I have. I have been to a museum.",
+                "I go to the museum every month.",
+                "I have cooked lunch."
+              ],
+              "correct_answer": "I go to the museum every month.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a24f4b2b3afb513c82c5e7970f2fd160aee9a3fb17e477208fb636819a23f7da.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0022"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u01-cd3",
+                "feedback": "The recording says: I go to the museum every month.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨I go to the museum every month.⁩"
+                },
+                "audio_text": "I go to the museum every month.",
+                "transcript": "I go to the museum every month.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/22db318bef2c20710f6858c5c9d9b27335e3f1171ccf79b14ef0672687c9582b.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "I go to the museum every month.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Yes, I have. I have been to a museum.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a651aa8fa81fa660643f29bdd2133e0abe335b50a024f0c34a4f71bc14e8c822.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b5454830b52ad3103b2967687c5c7466de0090086ae0717faced7002395899c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I go to the museum every month.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a24f4b2b3afb513c82c5e7970f2fd160aee9a3fb17e477208fb636819a23f7da.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/22db318bef2c20710f6858c5c9d9b27335e3f1171ccf79b14ef0672687c9582b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I have cooked lunch.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e6bf167f31ab23f30cd1f00421bd9ed805b9d769558d05850c3478e147d42709.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/270ed2b4ec8291cde021cc7c20b38f5ec21f371fb8b045c0ce50433fd8b732d0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l03-ex03",
+              "lesson_id": "eng-a2-u01-l03",
+              "type": "fill-blank",
+              "question": "Complete: She has just ___.",
+              "options": [
+                "arrived",
+                "arrive",
+                "arriving"
+              ],
+              "correct_answer": "arrived",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0021"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd1",
+                "feedback": "The completed form uses arrived.",
+                "ar": {
+                  "question": "أكمل: ⁨She has just⁩ ___.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي ⁨arrived.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l03-ex04",
+              "lesson_id": "eng-a2-u01-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Suggest a joint visit to a museum.",
+              "options": [
+                "Have you ever been to a museum?",
+                "No, I haven't. I have never seen a whale.",
+                "Let's visit the museum together."
+              ],
+              "correct_answer": "Let's visit the museum together.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0023"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd2",
+                "feedback": "This sentence expresses: Let's visit the museum together.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: لنزر المتحف معًا.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: لنزر المتحف معًا."
+                },
+                "option_audio": [
+                  {
+                    "text": "Have you ever been to a museum?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9058cef56ce5856a07d4e693b2b7ecf0a1d9e01bf775a5b14d4a7ad1c6b94cfd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2764a304ab383400b379724ec5425e67a8c0ef5c3be0c0c74286bf1481f0203c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, I haven't. I have never seen a whale.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d11be17e8865ce280e673367b520bfa22d85cceb171008f1c3e9b1af7e0b2b31.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a312fd2a2b7725faaa93c2ed57c8a1025648679076b1576614dcb61387fe3c48.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Let's visit the museum together.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6aacca368920aad3d2e771a718c0425df44f6fb8da211587a40909da28d852e4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/231a00814f362b54036a0223c1e42c613c91f7e12ca76413251c918c0e6065aa.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l03-ex05",
+              "lesson_id": "eng-a2-u01-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "I visited the museum yesterday.",
+                "زرت المتحف أمس.",
+                "I go to the museum every month.",
+                "أذهب إلى المتحف كلّ شهر.",
+                "Let's visit the museum together.",
+                "لنزر المتحف معًا.",
+                "Have you ever been to a museum?",
+                "هل سبق أن زرت متحفًا؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0021",
+                  "eng-a2-v0022",
+                  "eng-a2-v0023",
+                  "eng-a2-v0009"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "I visited the museum yesterday.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5542422414b468e18ac4900ed27d3bfbdc5af741a18888e441d20f50b6d2a036.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d7a00a1aab0ccfa2fdebdda49e046521079f471e060065178b812058c6b4bb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I go to the museum every month.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a24f4b2b3afb513c82c5e7970f2fd160aee9a3fb17e477208fb636819a23f7da.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/22db318bef2c20710f6858c5c9d9b27335e3f1171ccf79b14ef0672687c9582b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Let's visit the museum together.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6aacca368920aad3d2e771a718c0425df44f6fb8da211587a40909da28d852e4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/231a00814f362b54036a0223c1e42c613c91f7e12ca76413251c918c0e6065aa.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Have you ever been to a museum?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9058cef56ce5856a07d4e693b2b7ecf0a1d9e01bf775a5b14d4a7ad1c6b94cfd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2764a304ab383400b379724ec5425e67a8c0ef5c3be0c0c74286bf1481f0203c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l03-ex06",
+              "lesson_id": "eng-a2-u01-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "I have cooked lunch.",
+                "I haven't finished it yet.",
+                "Have you ever been to a museum?"
+              ],
+              "correct_answer": "Have you ever been to a museum?",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9058cef56ce5856a07d4e693b2b7ecf0a1d9e01bf775a5b14d4a7ad1c6b94cfd.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0009"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u01-cd1",
+                "feedback": "The speaker uses: Have you ever been to a museum?",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨Have you ever been to a museum?⁩"
+                },
+                "audio_text": "Have you ever been to a museum?",
+                "transcript": "Have you ever been to a museum?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2764a304ab383400b379724ec5425e67a8c0ef5c3be0c0c74286bf1481f0203c.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Have you ever been to a museum?",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "I have cooked lunch.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e6bf167f31ab23f30cd1f00421bd9ed805b9d769558d05850c3478e147d42709.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/270ed2b4ec8291cde021cc7c20b38f5ec21f371fb8b045c0ce50433fd8b732d0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I haven't finished it yet.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4117c796c3533f962bf70aff9d57214c4d20a8b0800730c2aba933a99c8cce23.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9493b3c59e87d33a5a004600b33d8891ad4e17f16d06bd1a2bd683891151a49d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Have you ever been to a museum?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9058cef56ce5856a07d4e693b2b7ecf0a1d9e01bf775a5b14d4a7ad1c6b94cfd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2764a304ab383400b379724ec5425e67a8c0ef5c3be0c0c74286bf1481f0203c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l03-ex07",
+              "lesson_id": "eng-a2-u01-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: I ___ the museum yesterday.",
+              "options": [
+                "visiting",
+                "have visited",
+                "visited"
+              ],
+              "correct_answer": "visited",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0022"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd2",
+                "feedback": "Use visited in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨I⁩ ___ ⁨the museum yesterday.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم ⁨visited⁩ في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l03-ex08",
+              "lesson_id": "eng-a2-u01-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Have",
+              "options": [
+                "you",
+                "finished",
+                "your",
+                "work",
+                "Have"
+              ],
+              "correct_answer": "Have you finished your work?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0017"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd3",
+                "feedback": "The completed sentence is: Have you finished your work?",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Have⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨Have you finished your work?⁩"
+                },
+                "word_order_tokens": [
+                  "Have",
+                  "you",
+                  "finished",
+                  "your",
+                  "work"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l03-ex09",
+              "lesson_id": "eng-a2-u01-l03",
+              "type": "true-false",
+              "question": "Read “I visited the museum yesterday.”. It means: I visited the museum yesterday.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0021"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd1",
+                "feedback": "The target sentence means: I visited the museum yesterday.",
+                "ar": {
+                  "question": "اقرأ «⁨I visited the museum yesterday.⁩». معناها: زرت المتحف أمس.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: زرت المتحف أمس."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l03-ex10",
+              "lesson_id": "eng-a2-u01-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: يذهب",
+              "options": [
+                "go",
+                "park",
+                "cook",
+                "visit"
+              ],
+              "correct_answer": "go",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a1-v134"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd2",
+                "feedback": "This familiar expression means: يذهب",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: يذهب",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: يذهب"
+                },
+                "prerequisite_course_id": "english-essentials"
+              }
+            },
+            {
+              "id": "eng-a2-u01-l03-ex11",
+              "lesson_id": "eng-a2-u01-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: حديقة عامة",
+              "options": [
+                "go",
+                "park",
+                "cook",
+                "visit"
+              ],
+              "correct_answer": "park",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a1-v382"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd3",
+                "feedback": "This familiar expression means: حديقة عامة",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: حديقة عامة",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: حديقة عامة"
+                },
+                "prerequisite_course_id": "english-essentials"
+              }
+            },
+            {
+              "id": "eng-a2-u01-l03-ex12",
+              "lesson_id": "eng-a2-u01-l03",
+              "type": "speak",
+              "question": "Say: Yes, I have. It tastes good.",
+              "options": [
+                "Yes, I have. It tastes good."
+              ],
+              "correct_answer": "Yes, I have. It tastes good.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/506025b295323e4ca361ee584affdced6c94c8c5c63ca7d7bf6bd8edd3d7056a.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0016"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u01-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Yes, I have. It tastes good.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Yes, I have. It tastes good.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/31ba767dae3d2487505fc5fa35901cc7dac2353ad8d7b5baebd7dff20a45cd6c.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Yes, I have. It tastes good.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "eng-a2-u01-l04",
+          "unit_id": "eng-a2-u01",
+          "title": "Unit 1 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 1",
+          "title_target": "Checkpoint — My Life and Experiences",
+          "description": "Use the unit language in a mixed practical check. Present perfect experiences, irregular participles, ever/never and short answers; then already/yet/just. Contrast an experience with a finished past time.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. التجارب في المضارع التام، والتصريف الثالث غير المنتظم، والسؤال عن التجربة والإجابة المختصرة، ثمّ ما أُنجز وما لم يُنجز بعد. التمييز بين التجربة ووقت ماضٍ منتهٍ.",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "eng-a2-u01-l04-ex01",
+              "lesson_id": "eng-a2-u01-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Ask about a museum visit at any time before now.",
+              "options": [
+                "Have you ever been to a museum?",
+                "Yes, I have. I have been to a museum.",
+                "I have cooked lunch.",
+                "I haven't finished it yet."
+              ],
+              "correct_answer": "Have you ever been to a museum?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0009"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd2",
+                "feedback": "The expression matches the situation: Have you ever been to a museum?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل سبق أن زرت متحفًا؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨Have you ever been to a museum?⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "Have you ever been to a museum?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9058cef56ce5856a07d4e693b2b7ecf0a1d9e01bf775a5b14d4a7ad1c6b94cfd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2764a304ab383400b379724ec5425e67a8c0ef5c3be0c0c74286bf1481f0203c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I have. I have been to a museum.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a651aa8fa81fa660643f29bdd2133e0abe335b50a024f0c34a4f71bc14e8c822.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b5454830b52ad3103b2967687c5c7466de0090086ae0717faced7002395899c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I have cooked lunch.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e6bf167f31ab23f30cd1f00421bd9ed805b9d769558d05850c3478e147d42709.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/270ed2b4ec8291cde021cc7c20b38f5ec21f371fb8b045c0ce50433fd8b732d0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I haven't finished it yet.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4117c796c3533f962bf70aff9d57214c4d20a8b0800730c2aba933a99c8cce23.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9493b3c59e87d33a5a004600b33d8891ad4e17f16d06bd1a2bd683891151a49d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l04-ex02",
+              "lesson_id": "eng-a2-u01-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Have you tried this soup?",
+                "No, I haven't. I have never seen a whale.",
+                "I have already finished my work."
+              ],
+              "correct_answer": "No, I haven't. I have never seen a whale.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d11be17e8865ce280e673367b520bfa22d85cceb171008f1c3e9b1af7e0b2b31.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0012"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u01-cd3",
+                "feedback": "The recording says: No, I haven't. I have never seen a whale.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨No, I haven't. I have never seen a whale.⁩"
+                },
+                "audio_text": "No, I haven't. I have never seen a whale.",
+                "transcript": "No, I haven't. I have never seen a whale.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a312fd2a2b7725faaa93c2ed57c8a1025648679076b1576614dcb61387fe3c48.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "No, I haven't. I have never seen a whale.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Have you tried this soup?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d9f101452e6556938e8384a34cd4ccb997799b11ba198ff68d2db338e03a0539.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ad82d4797ce06847db21cabf0d9d7e0bac40b40727722cee7989b3495bde1365.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, I haven't. I have never seen a whale.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d11be17e8865ce280e673367b520bfa22d85cceb171008f1c3e9b1af7e0b2b31.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a312fd2a2b7725faaa93c2ed57c8a1025648679076b1576614dcb61387fe3c48.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I have already finished my work.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5589e7b4c59d4020025ea669e8a6407b5b5dffd15d6823d7d870c2be9331fec9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2478139a5a52665f2dcc09e5631c229ea4f0815460c298b831b70c36576e7f3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l04-ex03",
+              "lesson_id": "eng-a2-u01-l04",
+              "type": "fill-blank",
+              "question": "Complete: I ___ the museum yesterday.",
+              "options": [
+                "visited",
+                "have visited",
+                "visiting"
+              ],
+              "correct_answer": "visited",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0009"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd1",
+                "feedback": "The completed form uses visited.",
+                "ar": {
+                  "question": "أكمل: ⁨I⁩ ___ ⁨the museum yesterday.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي ⁨visited.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l04-ex04",
+              "lesson_id": "eng-a2-u01-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Say that preparing the midday meal is complete.",
+              "options": [
+                "Have you tried this soup?",
+                "I haven't finished it yet.",
+                "I have cooked lunch."
+              ],
+              "correct_answer": "I have cooked lunch.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0014"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd2",
+                "feedback": "This sentence expresses: I have cooked lunch.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: طبخت الغداء.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: طبخت الغداء."
+                },
+                "option_audio": [
+                  {
+                    "text": "Have you tried this soup?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d9f101452e6556938e8384a34cd4ccb997799b11ba198ff68d2db338e03a0539.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ad82d4797ce06847db21cabf0d9d7e0bac40b40727722cee7989b3495bde1365.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I haven't finished it yet.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4117c796c3533f962bf70aff9d57214c4d20a8b0800730c2aba933a99c8cce23.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9493b3c59e87d33a5a004600b33d8891ad4e17f16d06bd1a2bd683891151a49d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I have cooked lunch.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e6bf167f31ab23f30cd1f00421bd9ed805b9d769558d05850c3478e147d42709.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/270ed2b4ec8291cde021cc7c20b38f5ec21f371fb8b045c0ce50433fd8b732d0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l04-ex05",
+              "lesson_id": "eng-a2-u01-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Have you ever been to a museum?",
+                "هل سبق أن زرت متحفًا؟",
+                "No, I haven't. I have never seen a whale.",
+                "لا، لم أرَ حوتًا قطّ.",
+                "I have cooked lunch.",
+                "طبخت الغداء.",
+                "Have you finished your work?",
+                "هل أنهيت عملك؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0009",
+                  "eng-a2-v0012",
+                  "eng-a2-v0014",
+                  "eng-a2-v0017"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Have you ever been to a museum?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9058cef56ce5856a07d4e693b2b7ecf0a1d9e01bf775a5b14d4a7ad1c6b94cfd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2764a304ab383400b379724ec5425e67a8c0ef5c3be0c0c74286bf1481f0203c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, I haven't. I have never seen a whale.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d11be17e8865ce280e673367b520bfa22d85cceb171008f1c3e9b1af7e0b2b31.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a312fd2a2b7725faaa93c2ed57c8a1025648679076b1576614dcb61387fe3c48.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I have cooked lunch.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e6bf167f31ab23f30cd1f00421bd9ed805b9d769558d05850c3478e147d42709.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/270ed2b4ec8291cde021cc7c20b38f5ec21f371fb8b045c0ce50433fd8b732d0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Have you finished your work?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de2d802efe5bb5be9944365ba6a646004f14326a11889e4fc52b9686f9cb9292.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/79d6007f0f8de367c82103e6eda7ee737c88b0c6ed757e8df4f13b9091fef5d4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l04-ex06",
+              "lesson_id": "eng-a2-u01-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "I go to the museum every month.",
+                "Have you ever seen a whale?",
+                "Have you finished your work?"
+              ],
+              "correct_answer": "Have you finished your work?",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de2d802efe5bb5be9944365ba6a646004f14326a11889e4fc52b9686f9cb9292.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0017"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u01-cd1",
+                "feedback": "The speaker uses: Have you finished your work?",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨Have you finished your work?⁩"
+                },
+                "audio_text": "Have you finished your work?",
+                "transcript": "Have you finished your work?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/79d6007f0f8de367c82103e6eda7ee737c88b0c6ed757e8df4f13b9091fef5d4.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Have you finished your work?",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "I go to the museum every month.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a24f4b2b3afb513c82c5e7970f2fd160aee9a3fb17e477208fb636819a23f7da.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/22db318bef2c20710f6858c5c9d9b27335e3f1171ccf79b14ef0672687c9582b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Have you ever seen a whale?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/377ac787feb1c82d87e6a5e8e80067b156f26d91a3e4c4fe715ccbb608e3ca85.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/737056cefde516891a4ca71c815296c085b26d09574d22b23e97a4d869bd351d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Have you finished your work?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de2d802efe5bb5be9944365ba6a646004f14326a11889e4fc52b9686f9cb9292.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/79d6007f0f8de367c82103e6eda7ee737c88b0c6ed757e8df4f13b9091fef5d4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l04-ex07",
+              "lesson_id": "eng-a2-u01-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: I have ___ to a museum.",
+              "options": [
+                "being",
+                "be",
+                "been"
+              ],
+              "correct_answer": "been",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0012"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd2",
+                "feedback": "Use been in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨I have⁩ ___ ⁨to a museum.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم ⁨been⁩ في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l04-ex08",
+              "lesson_id": "eng-a2-u01-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Let's",
+              "options": [
+                "visit",
+                "the",
+                "museum",
+                "together",
+                "Let's"
+              ],
+              "correct_answer": "Let's visit the museum together.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0023"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd3",
+                "feedback": "The completed sentence is: Let's visit the museum together.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Let's⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨Let's visit the museum together.⁩"
+                },
+                "word_order_tokens": [
+                  "Let's",
+                  "visit",
+                  "the",
+                  "museum",
+                  "together"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l04-ex09",
+              "lesson_id": "eng-a2-u01-l04",
+              "type": "true-false",
+              "question": "Read “Have you ever been to a museum?”. It means: Have you finished your work?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0009"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd1",
+                "feedback": "The target sentence means: Have you ever been to a museum?",
+                "ar": {
+                  "question": "اقرأ «⁨Have you ever been to a museum?⁩». معناها: هل أنهيت عملك؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل سبق أن زرت متحفًا؟"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l04-ex10",
+              "lesson_id": "eng-a2-u01-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: يذهب",
+              "options": [
+                "go",
+                "park",
+                "cook",
+                "visit"
+              ],
+              "correct_answer": "go",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a1-v134"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd2",
+                "feedback": "This familiar expression means: يذهب",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: يذهب",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: يذهب"
+                },
+                "prerequisite_course_id": "english-essentials"
+              }
+            },
+            {
+              "id": "eng-a2-u01-l04-ex11",
+              "lesson_id": "eng-a2-u01-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: حديقة عامة",
+              "options": [
+                "go",
+                "park",
+                "cook",
+                "visit"
+              ],
+              "correct_answer": "park",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a1-v382"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u01-cd3",
+                "feedback": "This familiar expression means: حديقة عامة",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: حديقة عامة",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: حديقة عامة"
+                },
+                "prerequisite_course_id": "english-essentials"
+              }
+            },
+            {
+              "id": "eng-a2-u01-l04-ex12",
+              "lesson_id": "eng-a2-u01-l04",
+              "type": "speak",
+              "question": "Say: Let's visit the museum together.",
+              "options": [
+                "Let's visit the museum together."
+              ],
+              "correct_answer": "Let's visit the museum together.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6aacca368920aad3d2e771a718c0425df44f6fb8da211587a40909da28d852e4.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0023"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u01-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Let's visit the museum together.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Let's visit the museum together.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/231a00814f362b54036a0223c1e42c613c91f7e12ca76413251c918c0e6065aa.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Let's visit the museum together.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "eng-a1-v134",
+        "eng-a1-v382"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "eng-a2-v0009",
+      "course_id": "english-a2",
+      "word": "Have you ever been to a museum?",
+      "translation": "Ask about a museum visit at any time before now.",
+      "translation_ar": "هل سبق أن زرت متحفًا؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Have you ever been to a museum?",
+      "example_translation": "Have you ever been to a museum?",
+      "example_translation_ar": "هل سبق أن زرت متحفًا؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9058cef56ce5856a07d4e693b2b7ecf0a1d9e01bf775a5b14d4a7ad1c6b94cfd.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 9,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2764a304ab383400b379724ec5425e67a8c0ef5c3be0c0c74286bf1481f0203c.mp3"
+    },
+    {
+      "id": "eng-a2-v0010",
+      "course_id": "english-a2",
+      "word": "Yes, I have. I have been to a museum.",
+      "translation": "Confirm a museum visit without giving its date.",
+      "translation_ar": "نعم، سبق أن زرت متحفًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes, I have. I have been to a museum.",
+      "example_translation": "Yes, I have. I have been to a museum.",
+      "example_translation_ar": "نعم، سبق أن زرت متحفًا.",
+      "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a651aa8fa81fa660643f29bdd2133e0abe335b50a024f0c34a4f71bc14e8c822.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 10,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b5454830b52ad3103b2967687c5c7466de0090086ae0717faced7002395899c.mp3"
+    },
+    {
+      "id": "eng-a2-v0011",
+      "course_id": "english-a2",
+      "word": "Have you ever seen a whale?",
+      "translation": "Ask about seeing a very large sea animal.",
+      "translation_ar": "هل سبق أن رأيت حوتًا؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Have you ever seen a whale?",
+      "example_translation": "Have you ever seen a whale?",
+      "example_translation_ar": "هل سبق أن رأيت حوتًا؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/377ac787feb1c82d87e6a5e8e80067b156f26d91a3e4c4fe715ccbb608e3ca85.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 11,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/737056cefde516891a4ca71c815296c085b26d09574d22b23e97a4d869bd351d.mp3"
+    },
+    {
+      "id": "eng-a2-v0012",
+      "course_id": "english-a2",
+      "word": "No, I haven't. I have never seen a whale.",
+      "translation": "Say that seeing a whale has not happened in your life.",
+      "translation_ar": "لا، لم أرَ حوتًا قطّ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "No, I haven't. I have never seen a whale.",
+      "example_translation": "No, I haven't. I have never seen a whale.",
+      "example_translation_ar": "لا، لم أرَ حوتًا قطّ.",
+      "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d11be17e8865ce280e673367b520bfa22d85cceb171008f1c3e9b1af7e0b2b31.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 12,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a312fd2a2b7725faaa93c2ed57c8a1025648679076b1576614dcb61387fe3c48.mp3"
+    },
+    {
+      "id": "eng-a2-v0013",
+      "course_id": "english-a2",
+      "word": "What have you done today?",
+      "translation": "Ask about actions completed so far today.",
+      "translation_ar": "ماذا أنجزت اليوم؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "What have you done today?",
+      "example_translation": "What have you done today?",
+      "example_translation_ar": "ماذا أنجزت اليوم؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/75061425a0191ce0c79ec2ba7aa8bd8a71523984bbcca2d7b2508e599e0ff4f9.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 13,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c9845c34950ed87da08f4befd1775a2cbc57010304abfa61503e7311a62542ac.mp3"
+    },
+    {
+      "id": "eng-a2-v0014",
+      "course_id": "english-a2",
+      "word": "I have cooked lunch.",
+      "translation": "Say that preparing the midday meal is complete.",
+      "translation_ar": "طبخت الغداء.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I have cooked lunch.",
+      "example_translation": "I have cooked lunch.",
+      "example_translation_ar": "طبخت الغداء.",
+      "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e6bf167f31ab23f30cd1f00421bd9ed805b9d769558d05850c3478e147d42709.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 14,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/270ed2b4ec8291cde021cc7c20b38f5ec21f371fb8b045c0ce50433fd8b732d0.mp3"
+    },
+    {
+      "id": "eng-a2-v0015",
+      "course_id": "english-a2",
+      "word": "Have you tried this soup?",
+      "translation": "Ask whether the listener has tasted this soup.",
+      "translation_ar": "هل جرّبت هذا الحساء؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Have you tried this soup?",
+      "example_translation": "Have you tried this soup?",
+      "example_translation_ar": "هل جرّبت هذا الحساء؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d9f101452e6556938e8384a34cd4ccb997799b11ba198ff68d2db338e03a0539.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 15,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ad82d4797ce06847db21cabf0d9d7e0bac40b40727722cee7989b3495bde1365.mp3"
+    },
+    {
+      "id": "eng-a2-v0016",
+      "course_id": "english-a2",
+      "word": "Yes, I have. It tastes good.",
+      "translation": "Confirm tasting it and give a positive opinion.",
+      "translation_ar": "نعم، جرّبته. طعمه لذيذ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes, I have. It tastes good.",
+      "example_translation": "Yes, I have. It tastes good.",
+      "example_translation_ar": "نعم، جرّبته. طعمه لذيذ.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/506025b295323e4ca361ee584affdced6c94c8c5c63ca7d7bf6bd8edd3d7056a.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 16,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/31ba767dae3d2487505fc5fa35901cc7dac2353ad8d7b5baebd7dff20a45cd6c.mp3"
+    },
+    {
+      "id": "eng-a2-v0017",
+      "course_id": "english-a2",
+      "word": "Have you finished your work?",
+      "translation": "Ask whether the work is complete.",
+      "translation_ar": "هل أنهيت عملك؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Have you finished your work?",
+      "example_translation": "Have you finished your work?",
+      "example_translation_ar": "هل أنهيت عملك؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de2d802efe5bb5be9944365ba6a646004f14326a11889e4fc52b9686f9cb9292.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 17,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/79d6007f0f8de367c82103e6eda7ee737c88b0c6ed757e8df4f13b9091fef5d4.mp3"
+    },
+    {
+      "id": "eng-a2-v0018",
+      "course_id": "english-a2",
+      "word": "I haven't finished it yet.",
+      "translation": "Say that the work is still incomplete.",
+      "translation_ar": "لم أنهِه بعد.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I haven't finished it yet.",
+      "example_translation": "I haven't finished it yet.",
+      "example_translation_ar": "لم أنهِه بعد.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4117c796c3533f962bf70aff9d57214c4d20a8b0800730c2aba933a99c8cce23.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 18,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9493b3c59e87d33a5a004600b33d8891ad4e17f16d06bd1a2bd683891151a49d.mp3"
+    },
+    {
+      "id": "eng-a2-v0019",
+      "course_id": "english-a2",
+      "word": "I have already finished my work.",
+      "translation": "Say that the work was completed earlier than now.",
+      "translation_ar": "أنهيت عملي بالفعل.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I have already finished my work.",
+      "example_translation": "I have already finished my work.",
+      "example_translation_ar": "أنهيت عملي بالفعل.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5589e7b4c59d4020025ea669e8a6407b5b5dffd15d6823d7d870c2be9331fec9.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 19,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2478139a5a52665f2dcc09e5631c229ea4f0815460c298b831b70c36576e7f3b.mp3"
+    },
+    {
+      "id": "eng-a2-v0020",
+      "course_id": "english-a2",
+      "word": "She has just arrived.",
+      "translation": "Say that a woman arrived a moment ago.",
+      "translation_ar": "وصلت للتوّ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "She has just arrived.",
+      "example_translation": "She has just arrived.",
+      "example_translation_ar": "وصلت للتوّ.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/11451580df911c712d0e055ced7f13db94bbee322b92496942ffb7f60a875f36.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 20,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bb75021a56b5fa0422e72c7c9ed97f0e3155109a97837722524ba4da6ef1a428.mp3"
+    },
+    {
+      "id": "eng-a2-v0021",
+      "course_id": "english-a2",
+      "word": "I visited the museum yesterday.",
+      "translation": "Describe a museum visit at a specified finished time.",
+      "translation_ar": "زرت المتحف أمس.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I visited the museum yesterday.",
+      "example_translation": "I visited the museum yesterday.",
+      "example_translation_ar": "زرت المتحف أمس.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5542422414b468e18ac4900ed27d3bfbdc5af741a18888e441d20f50b6d2a036.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 21,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d7a00a1aab0ccfa2fdebdda49e046521079f471e060065178b812058c6b4bb.mp3"
+    },
+    {
+      "id": "eng-a2-v0022",
+      "course_id": "english-a2",
+      "word": "I go to the museum every month.",
+      "translation": "Describe a regular monthly habit.",
+      "translation_ar": "أذهب إلى المتحف كلّ شهر.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I go to the museum every month.",
+      "example_translation": "I go to the museum every month.",
+      "example_translation_ar": "أذهب إلى المتحف كلّ شهر.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a24f4b2b3afb513c82c5e7970f2fd160aee9a3fb17e477208fb636819a23f7da.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 22,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/22db318bef2c20710f6858c5c9d9b27335e3f1171ccf79b14ef0672687c9582b.mp3"
+    },
+    {
+      "id": "eng-a2-v0023",
+      "course_id": "english-a2",
+      "word": "Let's visit the museum together.",
+      "translation": "Suggest a joint visit to a museum.",
+      "translation_ar": "لنزر المتحف معًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Let's visit the museum together.",
+      "example_translation": "Let's visit the museum together.",
+      "example_translation_ar": "لنزر المتحف معًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6aacca368920aad3d2e771a718c0425df44f6fb8da211587a40909da28d852e4.mp3",
+      "tags": [
+        "a2",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 23,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/231a00814f362b54036a0223c1e42c613c91f7e12ca76413251c918c0e6065aa.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "eng-a2-u01-gb",
+    "unit_id": "eng-a2-u01",
+    "title": "English A2 — My Life and Experiences",
+    "title_ar": "الإنجليزية ⁨A2⁩ — حياتي وتجاربي",
+    "grammar_notes": "1. Talk about experiences\nUse have/has + the past participle to say an experience has happened before now, without naming an exact finished time.\nI have visited this park before. — سبق أن زرت هذه الحديقة.\nShe has tried this food. — سبق أن جرّبت هذا الطعام.\nUse have with I/you/we/they; has with he/she/it. Here, have is a helper verb, not possession.\nCommon mistake: She have visited → She has visited.\n\n2. Three familiar verbs, one new pattern\nvisit → visited; try → tried; cook → cooked. These are the past participles used here. For these regular verbs, the participle looks like the past-simple form.\nI have cooked rice before. — سبق أن طبخت الأرز.\nI have tried this food before. — سبق أن جرّبت هذا الطعام.\nCommon mistake: I have cook → I have cooked.\n\n3. Ask with ever; answer briefly\nHave you ever cooked rice? — هل سبق أن طبخت الأرز؟\nYes, I have. — نعم، سبق أن فعلت ذلك.\nNo, I haven't. — لا، لم أفعل ذلك من قبل.\nEver asks about any time up to now. Begin the question with Have, then you.\nCommon mistake: Do you ever cooked…? → Have you ever cooked…?\n\n4. Say an experience has not happened\nPut never between have/has and the participle. Never already gives a negative meaning.\nI have never tried this food. — لم أجرّب هذا الطعام قطّ.\nI have never cooked rice. — لم أطبخ الأرز قطّ.\nCommon mistake: I haven't never tried → I have never tried.\n\n5. Experience or routine?\nI have visited this park once. — زرت هذه الحديقة مرّة واحدة.\nI go to the park every day. — أذهب إلى الحديقة كلّ يوم.\nThe first is an experience; the second is a routine. Once means one time. Before means at an earlier time. With an exact finished time, use the past simple: I visited the park yesterday.\nCommon mistake: I have visited yesterday → I visited yesterday.\n\nMore experiences\nPresent perfect experiences, irregular participles, ever/never and short answers; then already/yet/just. Contrast an experience with a finished past time.\n\nExamples\nYes, I have. I have been to a museum. — Yes, I have. I have been to a museum. — نعم، سبق أن زرت متحفًا.\nNo, I haven't. I have never seen a whale. — No, I haven't. I have never seen a whale. — لا، لم أرَ حوتًا قطّ.\nHave you finished your work? — Have you finished your work? — هل أنهيت عملك؟\nI haven't finished it yet. — I haven't finished it yet. — لم أنهِه بعد.\nI visited the museum yesterday. — I visited the museum yesterday. — زرت المتحف أمس.\nLet's visit the museum together. — Let's visit the museum together. — لنزر المتحف معًا.\n\nPractice tip\nChange one person or time at a time. Do not substitute a first-level routine form when the task asks about a completed event or an action happening now.",
+    "grammar_notes_ar": "1. الحديث عن التجارب\nاستخدم ⁨have⁩ أو ⁨has⁩ ثمّ التصريف الثالث للفعل لتقول إنّ تجربة حدثت قبل الآن، دون ذكر وقت ماضٍ محدّد ومنتهٍ.\n⁨I have visited this park before.⁩ — سبق أن زرت هذه الحديقة.\n⁨She has tried this food.⁩ — سبق أن جرّبت هذا الطعام.\nنستخدم ⁨have⁩ مع ⁨I⁩ و⁨you⁩ و⁨we⁩ و⁨they⁩، و⁨has⁩ مع ⁨he⁩ و⁨she⁩ و⁨it.⁩ هنا ⁨have⁩ فعل مساعد، ولا يدلّ على الملكية.\nخطأ شائع: ⁨She have visited⁩ والصواب ⁨She has visited.⁩\n\n2. ثلاثة أفعال مألوفة في تركيب جديد\n⁨visit⁩ → ⁨visited⁩؛ ⁨try⁩ → ⁨tried⁩؛ ⁨cook⁩ → ⁨cooked.⁩ هذه صيغ التصريف الثالث المستخدمة هنا، وهي تشبه صيغة الماضي البسيط في هذه الأفعال المنتظمة.\n⁨I have cooked rice before.⁩ — سبق أن طبخت الأرز.\n⁨I have tried this food before.⁩ — سبق أن جرّبت هذا الطعام.\nخطأ شائع: ⁨I have cook⁩ والصواب ⁨I have cooked.⁩\n\n3. السؤال باستخدام ⁨ever⁩ والإجابة المختصرة\n⁨Have you ever cooked rice?⁩ — هل سبق أن طبخت الأرز؟\n⁨Yes, I have.⁩ — نعم، سبق أن فعلت ذلك.\n⁨No, I haven't.⁩ — لا، لم أفعل ذلك من قبل.\nتدلّ ⁨ever⁩ في السؤال على أيّ وقت قبل الآن. ابدأ السؤال بالفعل ⁨Have⁩ ثمّ الضمير ⁨you.⁩\nخطأ شائع: ⁨Do you ever cooked…?⁩ والصواب ⁨Have you ever cooked…?⁩\n\n4. التعبير عن تجربة لم تحدث\nضع ⁨never⁩ بين ⁨have⁩ أو ⁨has⁩ والتصريف الثالث. تحمل ⁨never⁩ معنى النفي، فلا تضف نفيًا آخر معها.\n⁨I have never tried this food.⁩ — لم أجرّب هذا الطعام قطّ.\n⁨I have never cooked rice.⁩ — لم أطبخ الأرز قطّ.\nخطأ شائع: ⁨I haven't never tried⁩ والصواب ⁨I have never tried.⁩\n\n5. تجربة أم عادة؟\n⁨I have visited this park once.⁩ — زرت هذه الحديقة مرّة واحدة.\n⁨I go to the park every day.⁩ — أذهب إلى الحديقة كلّ يوم.\nالأولى تجربة، والثانية عادة. تعني ⁨once⁩ مرّة واحدة، وتعني ⁨before⁩ من قبل. مع وقت ماضٍ محدّد ومنتهٍ نستخدم الماضي البسيط: ⁨I visited the park yesterday.⁩\nخطأ شائع: ⁨I have visited yesterday⁩ والصواب ⁨I visited yesterday.⁩\n\nتجارب أخرى\nالتجارب في المضارع التام، والتصريف الثالث غير المنتظم، والسؤال عن التجربة والإجابة المختصرة، ثمّ ما أُنجز وما لم يُنجز بعد. التمييز بين التجربة ووقت ماضٍ منتهٍ.\n\nأمثلة\n⁨Yes, I have. I have been to a museum.⁩ — نعم، سبق أن زرت متحفًا.\n⁨No, I haven't. I have never seen a whale.⁩ — لا، لم أرَ حوتًا قطّ.\n⁨Have you finished your work?⁩ — هل أنهيت عملك؟\n⁨I haven't finished it yet.⁩ — لم أنهِه بعد.\n⁨I visited the museum yesterday.⁩ — زرت المتحف أمس.\n⁨Let's visit the museum together.⁩ — لنزر المتحف معًا.\n\nللتدرّب\nغيّر الشخص أو الزمن خطوةً خطوة. لا تستخدم صيغة العادة إذا كان المطلوب حدثًا مكتملًا أو فعلًا يحدث الآن.",
+    "key_phrases": [
+      {
+        "phrase": "I have visited this park before.",
+        "translation": "I have visited this park before.",
+        "translation_ar": "سبق أن زرت هذه الحديقة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "An illustration of the experience",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0ba6ef5583fb6a9d98b94c78e0ac4be0f551ea3e99973f1d0b1471591859b71b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/12b3483f407f84ae2c4fe751c094bf3f4632ee34e928f3f8d55a6173492672e9.mp3"
+      },
+      {
+        "phrase": "She has visited this park before.",
+        "translation": "She has visited this park before.",
+        "translation_ar": "سبق أن زارت هذه الحديقة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "An illustration of the experience",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cd1fd0e3c34b099260a9b3fb9c982b08bd266540f7d600489c7a7f67e880f126.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ba9e07279fd971fa65f729d42be09bbe0f52a85635d87b46a675a00373370aa7.mp3"
+      },
+      {
+        "phrase": "I have tried this food before.",
+        "translation": "I have tried this food before.",
+        "translation_ar": "سبق أن جرّبت هذا الطعام.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+        "image_alt": "An illustration of the experience",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b467059c8c368f1382bd40b47672edea9bb121e1a51553494c99d59be6a16f32.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40951c4d1d0c3c437c67849d5facfe9f879fa7b7b0133e0f223c21d169e9f721.mp3"
+      },
+      {
+        "phrase": "I have never tried this food.",
+        "translation": "I have never tried this food.",
+        "translation_ar": "لم أجرّب هذا الطعام قطّ.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+        "image_alt": "An illustration of the experience",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a4be4009e3a55901676776849786ae4dd2b85240b50d8bdbe3358fa5b86343cc.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/da84ef3ff433c3965166cbf44fe877ab5e12618db8d8f0f78a92b5767e06ebd1.mp3"
+      },
+      {
+        "phrase": "Have you ever cooked rice?",
+        "translation": "Have you ever cooked rice?",
+        "translation_ar": "هل سبق أن طبخت الأرز؟",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+        "image_alt": "An illustration of the experience",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8d2b2af0a1cc4569662ce80489aaee6c980db74d7db1ea2674f0549c52b3763a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5445f0d64f88f7b5e0ab149a2f0bb29f9b86334c88147af7ec042509bc29df84.mp3"
+      },
+      {
+        "phrase": "Yes, I have.",
+        "translation": "Yes, I have.",
+        "translation_ar": "نعم، سبق أن فعلت ذلك.",
+        "lang": "en-US",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/83f5d08eacd9bc1117c2a02a3b73cd9f72c7fddf9e48ff2e2bdd72291b2c39be.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bd5c3c88e9864c3baa6a351e73bd61c1a84583464489308cde56d95b156ef4d1.mp3"
+      },
+      {
+        "phrase": "No, I haven't.",
+        "translation": "No, I haven't.",
+        "translation_ar": "لا، لم أفعل ذلك من قبل.",
+        "lang": "en-US",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/78b6dc658cd10f5b1cfee82a8ccff4395cbb1088521b383d43d03f372b714e10.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/599796258aa185b43ef474c1d5915d00e995b6e2ea7f4d3e8b25ed9b79ea34bc.mp3"
+      },
+      {
+        "phrase": "I have visited this park once.",
+        "translation": "I have visited this park once.",
+        "translation_ar": "زرت هذه الحديقة مرّة واحدة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "An illustration of the experience",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cfb98577d38aa5d646a118a032dd3bede41ba9b16ab2f1497ab017f401cc4023.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5d6c686c84e759d6d252a55e1f5ef786b12c00568fc4ad76712abb7f17bb748f.mp3"
+      },
+      {
+        "phrase": "Have you ever been to a museum?",
+        "translation": "Have you ever been to a museum?",
+        "translation_ar": "هل سبق أن زرت متحفًا؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9058cef56ce5856a07d4e693b2b7ecf0a1d9e01bf775a5b14d4a7ad1c6b94cfd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2764a304ab383400b379724ec5425e67a8c0ef5c3be0c0c74286bf1481f0203c.mp3"
+      },
+      {
+        "phrase": "Have you ever seen a whale?",
+        "translation": "Have you ever seen a whale?",
+        "translation_ar": "هل سبق أن رأيت حوتًا؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/377ac787feb1c82d87e6a5e8e80067b156f26d91a3e4c4fe715ccbb608e3ca85.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/737056cefde516891a4ca71c815296c085b26d09574d22b23e97a4d869bd351d.mp3"
+      },
+      {
+        "phrase": "I haven't finished it yet.",
+        "translation": "Say that the work is still incomplete.",
+        "translation_ar": "لم أنهِه بعد.",
+        "lang": "en-US",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4117c796c3533f962bf70aff9d57214c4d20a8b0800730c2aba933a99c8cce23.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9493b3c59e87d33a5a004600b33d8891ad4e17f16d06bd1a2bd683891151a49d.mp3"
+      },
+      {
+        "phrase": "I have already finished my work.",
+        "translation": "Say that the work was completed earlier than now.",
+        "translation_ar": "أنهيت عملي بالفعل.",
+        "lang": "en-US",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5589e7b4c59d4020025ea669e8a6407b5b5dffd15d6823d7d870c2be9331fec9.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2478139a5a52665f2dcc09e5631c229ea4f0815460c298b831b70c36576e7f3b.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "I have visited this park before.",
+        "translation": "سبق أن زرت هذه الحديقة.",
+        "translation_ar": "سبق أن زرت هذه الحديقة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "An illustration of the experience",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0ba6ef5583fb6a9d98b94c78e0ac4be0f551ea3e99973f1d0b1471591859b71b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/12b3483f407f84ae2c4fe751c094bf3f4632ee34e928f3f8d55a6173492672e9.mp3"
+      },
+      {
+        "phrase": "She has visited this park before.",
+        "translation": "سبق أن زارت هذه الحديقة.",
+        "translation_ar": "سبق أن زارت هذه الحديقة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "An illustration of the experience",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cd1fd0e3c34b099260a9b3fb9c982b08bd266540f7d600489c7a7f67e880f126.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ba9e07279fd971fa65f729d42be09bbe0f52a85635d87b46a675a00373370aa7.mp3"
+      },
+      {
+        "phrase": "I have tried this food before.",
+        "translation": "سبق أن جرّبت هذا الطعام.",
+        "translation_ar": "سبق أن جرّبت هذا الطعام.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+        "image_alt": "An illustration of the experience",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b467059c8c368f1382bd40b47672edea9bb121e1a51553494c99d59be6a16f32.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40951c4d1d0c3c437c67849d5facfe9f879fa7b7b0133e0f223c21d169e9f721.mp3"
+      },
+      {
+        "phrase": "I have never tried this food.",
+        "translation": "لم أجرّب هذا الطعام قطّ.",
+        "translation_ar": "لم أجرّب هذا الطعام قطّ.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+        "image_alt": "An illustration of the experience",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a4be4009e3a55901676776849786ae4dd2b85240b50d8bdbe3358fa5b86343cc.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/da84ef3ff433c3965166cbf44fe877ab5e12618db8d8f0f78a92b5767e06ebd1.mp3"
+      },
+      {
+        "phrase": "Have you ever cooked rice?",
+        "translation": "هل سبق أن طبخت الأرز؟",
+        "translation_ar": "هل سبق أن طبخت الأرز؟",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+        "image_alt": "An illustration of the experience",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8d2b2af0a1cc4569662ce80489aaee6c980db74d7db1ea2674f0549c52b3763a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5445f0d64f88f7b5e0ab149a2f0bb29f9b86334c88147af7ec042509bc29df84.mp3"
+      },
+      {
+        "phrase": "Yes, I have.",
+        "translation": "نعم، سبق أن فعلت ذلك.",
+        "translation_ar": "نعم، سبق أن فعلت ذلك.",
+        "lang": "en-US",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/83f5d08eacd9bc1117c2a02a3b73cd9f72c7fddf9e48ff2e2bdd72291b2c39be.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bd5c3c88e9864c3baa6a351e73bd61c1a84583464489308cde56d95b156ef4d1.mp3"
+      },
+      {
+        "phrase": "No, I haven't.",
+        "translation": "لا، لم أفعل ذلك من قبل.",
+        "translation_ar": "لا، لم أفعل ذلك من قبل.",
+        "lang": "en-US",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/78b6dc658cd10f5b1cfee82a8ccff4395cbb1088521b383d43d03f372b714e10.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/599796258aa185b43ef474c1d5915d00e995b6e2ea7f4d3e8b25ed9b79ea34bc.mp3"
+      },
+      {
+        "phrase": "I have visited this park once.",
+        "translation": "زرت هذه الحديقة مرّة واحدة.",
+        "translation_ar": "زرت هذه الحديقة مرّة واحدة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "An illustration of the experience",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cfb98577d38aa5d646a118a032dd3bede41ba9b16ab2f1497ab017f401cc4023.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5d6c686c84e759d6d252a55e1f5ef786b12c00568fc4ad76712abb7f17bb748f.mp3"
+      },
+      {
+        "phrase": "Have you ever been to a museum?",
+        "translation": "هل سبق أن زرت متحفًا؟",
+        "translation_ar": "هل سبق أن زرت متحفًا؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9058cef56ce5856a07d4e693b2b7ecf0a1d9e01bf775a5b14d4a7ad1c6b94cfd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2764a304ab383400b379724ec5425e67a8c0ef5c3be0c0c74286bf1481f0203c.mp3"
+      },
+      {
+        "phrase": "Have you ever seen a whale?",
+        "translation": "هل سبق أن رأيت حوتًا؟",
+        "translation_ar": "هل سبق أن رأيت حوتًا؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/377ac787feb1c82d87e6a5e8e80067b156f26d91a3e4c4fe715ccbb608e3ca85.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/737056cefde516891a4ca71c815296c085b26d09574d22b23e97a4d869bd351d.mp3"
+      },
+      {
+        "phrase": "I haven't finished it yet.",
+        "translation": "لم أنهِه بعد.",
+        "translation_ar": "لم أنهِه بعد.",
+        "lang": "en-US",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4117c796c3533f962bf70aff9d57214c4d20a8b0800730c2aba933a99c8cce23.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9493b3c59e87d33a5a004600b33d8891ad4e17f16d06bd1a2bd683891151a49d.mp3"
+      },
+      {
+        "phrase": "I have already finished my work.",
+        "translation": "أنهيت عملي بالفعل.",
+        "translation_ar": "أنهيت عملي بالفعل.",
+        "lang": "en-US",
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5589e7b4c59d4020025ea669e8a6407b5b5dffd15d6823d7d870c2be9331fec9.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2478139a5a52665f2dcc09e5631c229ea4f0815460c298b831b70c36576e7f3b.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "A map for talking about places you have visited",
+        "title": "My Life and Experiences",
+        "text": "Ask about a familiar experience, then listen to the answer."
+      },
+      {
+        "title": "Listen to the ending",
+        "text": "Visited has an extra final syllable: vis-it-id. Tried and cooked have different -ed endings. Listen to the recordings and repeat."
+      },
+      {
+        "title": "Be interested, not judgmental",
+        "text": "An experience question starts a friendly conversation. A short yes or no answer is enough; people have different opportunities."
+      },
+      {
+        "title": "Arabic and English",
+        "text": "Arabic can express the same idea with سبق أن or من قبل. In English, keep both the helper have/has and the participle."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "خريطة للحديث عن الأماكن التي زرتها",
+        "title": "حياتي وتجاربي",
+        "text": "اسأل عن تجربة مألوفة، ثمّ استمع إلى الإجابة."
+      },
+      {
+        "title": "استمع إلى نهاية الفعل",
+        "text": "تضيف نهاية ⁨visited⁩ مقطعًا صوتيًا، بينما تختلف نهاية ⁨tried⁩ عن نهاية ⁨cooked.⁩ استمع إلى التسجيلات وكرّر."
+      },
+      {
+        "title": "اهتمام دون أحكام",
+        "text": "يفتح السؤال عن التجارب حديثًا ودّيًا. تكفي إجابة قصيرة بنعم أو لا، ففرص الناس وتجاربهم تختلف."
+      },
+      {
+        "title": "العربية والإنجليزية",
+        "text": "نعبّر بالعربية عن الفكرة باستخدام «سبق أن» أو «من قبل». أمّا بالإنجليزية، فحافظ على الفعل المساعد ⁨have⁩ أو ⁨has⁩ والتصريف الثالث معًا."
+      }
+    ]
+  },
+  "story": {
+    "id": "read-eng-a2-u01-02",
+    "title": "A Conversation About Everyday Life",
+    "title_ar": "حديث عن الحياة اليومية",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+    "cast": [
+      {
+        "name": "Sara",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "name": "Alex",
+        "age": 45,
+        "voice_index": 1,
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-eng-a2-u01-02-ln01",
+        "speaker": "Sara",
+        "text": "Have you ever been to a museum?",
+        "translation": "هل سبق أن زرت متحفًا؟",
+        "translation_en": "Have you ever been to a museum?",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9058cef56ce5856a07d4e693b2b7ecf0a1d9e01bf775a5b14d4a7ad1c6b94cfd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2764a304ab383400b379724ec5425e67a8c0ef5c3be0c0c74286bf1481f0203c.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u01-02-ln02",
+        "speaker": "Alex",
+        "text": "Yes, I have. I have been to a museum.",
+        "translation": "نعم، سبق أن زرت متحفًا.",
+        "translation_en": "Yes, I have. I have been to a museum.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/a651aa8fa81fa660643f29bdd2133e0abe335b50a024f0c34a4f71bc14e8c822.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/6b5454830b52ad3103b2967687c5c7466de0090086ae0717faced7002395899c.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      },
+      {
+        "id": "read-eng-a2-u01-02-ln03",
+        "speaker": "Sara",
+        "text": "Have you ever seen a whale?",
+        "translation": "هل سبق أن رأيت حوتًا؟",
+        "translation_en": "Have you ever seen a whale?",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/377ac787feb1c82d87e6a5e8e80067b156f26d91a3e4c4fe715ccbb608e3ca85.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/737056cefde516891a4ca71c815296c085b26d09574d22b23e97a4d869bd351d.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u01-02-ln04",
+        "speaker": "Alex",
+        "text": "No, I haven't. I have never seen a whale.",
+        "translation": "لا، لم أرَ حوتًا قطّ.",
+        "translation_en": "No, I haven't. I have never seen a whale.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/d11be17e8865ce280e673367b520bfa22d85cceb171008f1c3e9b1af7e0b2b31.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/a312fd2a2b7725faaa93c2ed57c8a1025648679076b1576614dcb61387fe3c48.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      },
+      {
+        "id": "read-eng-a2-u01-02-ln05",
+        "speaker": "Sara",
+        "text": "What have you done today?",
+        "translation": "ماذا أنجزت اليوم؟",
+        "translation_en": "What have you done today?",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/75061425a0191ce0c79ec2ba7aa8bd8a71523984bbcca2d7b2508e599e0ff4f9.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c9845c34950ed87da08f4befd1775a2cbc57010304abfa61503e7311a62542ac.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u01-02-ln06",
+        "speaker": "Alex",
+        "text": "I have cooked lunch.",
+        "translation": "طبخت الغداء.",
+        "translation_en": "I have cooked lunch.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/e6bf167f31ab23f30cd1f00421bd9ed805b9d769558d05850c3478e147d42709.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/270ed2b4ec8291cde021cc7c20b38f5ec21f371fb8b045c0ce50433fd8b732d0.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      },
+      {
+        "id": "read-eng-a2-u01-02-ln07",
+        "speaker": "Sara",
+        "text": "Have you tried this soup?",
+        "translation": "هل جرّبت هذا الحساء؟",
+        "translation_en": "Have you tried this soup?",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d9f101452e6556938e8384a34cd4ccb997799b11ba198ff68d2db338e03a0539.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ad82d4797ce06847db21cabf0d9d7e0bac40b40727722cee7989b3495bde1365.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u01-02-ln08",
+        "speaker": "Alex",
+        "text": "Yes, I have. It tastes good.",
+        "translation": "نعم، جرّبته. طعمه لذيذ.",
+        "translation_en": "Yes, I have. It tastes good.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/506025b295323e4ca361ee584affdced6c94c8c5c63ca7d7bf6bd8edd3d7056a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/31ba767dae3d2487505fc5fa35901cc7dac2353ad8d7b5baebd7dff20a45cd6c.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      }
+    ],
+    "questions": [
+      {
+        "en": "What does Alex say in line 2?",
+        "ar": "ماذا يقول Alex في السطر 2؟",
+        "options_en": [
+          "Yes, I have. I have been to a museum.",
+          "No, I haven't. I have never seen a whale.",
+          "I have cooked lunch."
+        ],
+        "options_ar": [
+          "نعم، سبق أن زرت متحفًا.",
+          "لا، لم أرَ حوتًا قطّ.",
+          "طبخت الغداء."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "What does Alex say in line 4?",
+        "ar": "ماذا يقول Alex في السطر 4؟",
+        "options_en": [
+          "I have cooked lunch.",
+          "Yes, I have. It tastes good.",
+          "No, I haven't. I have never seen a whale."
+        ],
+        "options_ar": [
+          "طبخت الغداء.",
+          "نعم، جرّبته. طعمه لذيذ.",
+          "لا، لم أرَ حوتًا قطّ."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "What does Alex say in line 8?",
+        "ar": "ماذا يقول Alex في السطر 8؟",
+        "options_en": [
+          "No, I haven't. I have never seen a whale.",
+          "Yes, I have. It tastes good.",
+          "Yes, I have. I have been to a museum."
+        ],
+        "options_ar": [
+          "لا، لم أرَ حوتًا قطّ.",
+          "نعم، جرّبته. طعمه لذيذ.",
+          "نعم، سبق أن زرت متحفًا."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 1 full lesson sequence; English retains existing Lesson 1",
+    "planned_units": 12,
+    "published_units_after_release": 1,
+    "full_level_complete": false
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false
+  },
+  "audio_policy": {
+    "primary_voice": "XrExE9yKIg1WjnnlVkGX",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

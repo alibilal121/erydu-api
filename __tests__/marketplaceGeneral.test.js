@@ -1,3 +1,4 @@
+jest.mock('../services/subscriptionService', () => ({ isPro: jest.fn().mockResolvedValue(false) }));
 jest.mock('../config/database', () => ({ query: jest.fn() }));
 const db = require('../config/database');
 const svc = require('../services/marketplaceService');
@@ -89,7 +90,7 @@ describe('reader progress and files', () => {
     await expect(svc.recordProgress(5, 'b1', 'other', 10)).rejects.toThrow('Lesson not found');
     db.query.mockReset();
     db.query.mockResolvedValueOnce([[]]);
-    await expect(svc.recordProgress(5, 'b1', 'l1', 10)).rejects.toThrow('Purchase this book first');
+    await expect(svc.recordProgress(5, 'b1', 'l1', 10)).rejects.toThrow('Get this book or upgrade to Pro first');
   });
 
   test('a lesson file is served only for a valid key from a readable lesson', async () => {

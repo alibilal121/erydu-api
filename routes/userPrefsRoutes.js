@@ -2,6 +2,7 @@ const express = require('express');
 const router = express.Router();
 const db = require('../config/database');
 const auth = require('../middleware/auth');
+const onboardingService = require('../services/onboardingService');
 
 router.use(auth);
 
@@ -16,9 +17,14 @@ router.get('/prefs', async (req, res) => {
     );
     if (rows.length === 0) return res.status(404).json({ error: 'User not found' });
     const u = rows[0];
+    // Older learners can have enrollments/progress even when their legacy
+    // users.onboarding_complete flag was never set. Use the same established
+    // account-aware decision as GET /onboarding/status.
+    const completed = u.onboarding_complete === 1 || u.onboarding_complete === true;
+    const status = completed ? null : await onboardingService.status(userId);
     res.json({
       dailyGoalMinutes: u.daily_goal_minutes || 10,
-      onboardingComplete: u.onboarding_complete === 1 || u.onboarding_complete === true,
+      onboardingComplete: completed || status?.setupComplete === true,
       gems: u.gems || 0,
       streakFreezes: u.streak_freezes || 0,
       schoolMode: u.school_mode || null,

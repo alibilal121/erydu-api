@@ -66,7 +66,7 @@ router.get('/users/:id/progress', async (req, res) => {
     const userId = req.params.id;
 
     const [userRows] = await db.query(
-      'SELECT id, username, email, role, created_at FROM users WHERE id = ?',
+      'SELECT id, username, email, avatar, role, created_at FROM users WHERE id = ?',
       [userId]
     );
     if (userRows.length === 0) return res.status(404).json({ error: 'User not found' });
@@ -95,7 +95,7 @@ router.get('/users/:id/progress', async (req, res) => {
 
     // Recent activity
     const [recent] = await db.query(`
-      SELECT le.*, sp.target_text AS exercise_question, NULL AS lesson_title
+      SELECT le.*, e.question AS exercise_question, l.title AS lesson_title
       FROM learning_events le
       LEFT JOIN exercises e ON le.exercise_id = e.id
       LEFT JOIN lessons l ON le.lesson_id = l.id
@@ -121,9 +121,14 @@ router.get('/users/:id/progress', async (req, res) => {
       LIMIT 20
     `, [userId]);
 
+    const progress = progressRows[0] || null;
+    if (progress && typeof progress.completed_lessons === 'string') {
+      try { progress.completed_lessons = JSON.parse(progress.completed_lessons); }
+      catch { progress.completed_lessons = []; }
+    }
     res.json({
       user: userRows[0],
-      progress: progressRows[0] || null,
+      progress,
       courses: courseProgress,
       recent_activity: recent,
       achievements,
@@ -141,7 +146,7 @@ router.get('/users/:id/accuracy', async (req, res) => {
     const [rows] = await db.query(`
       SELECT 
         l.id AS lesson_id,
-        NULL AS lesson_title,
+        l.title AS lesson_title,
         u.title AS unit_title,
         c.name AS course_name,
         COUNT(CASE WHEN le.event_type = 'exercise_correct' THEN 1 END) AS correct_count,
@@ -154,7 +159,7 @@ router.get('/users/:id/accuracy', async (req, res) => {
       JOIN courses c ON u.course_id = c.id
       WHERE le.user_id = ?
         AND le.event_type IN ('exercise_correct','exercise_wrong')
-      GROUP BY l.id
+      GROUP BY l.id, l.title, u.title, c.name
       ORDER BY accuracy ASC
     `, [req.params.id]);
     res.json(rows);

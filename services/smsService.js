@@ -98,7 +98,7 @@ class SmsService {
 
   /** Normalize a phone to E.164-ish (keeps leading +). */
   static normalize(phone) {
-    let p = String(phone || '').replace(/[\s\-()]/g, '');
+    let p = String(phone || '').replace(/[٠-٩]/g, c => String(c.charCodeAt(0)-1632)).replace(/[۰-۹]/g, c => String(c.charCodeAt(0)-1776)).replace(/[\s\-()]/g, '');
     if (!p.startsWith('+')) {
       if (p.startsWith('00')) p = '+' + p.slice(2);
       else if (p.startsWith('0')) p = '+964' + p.slice(1);  // default Iraq
@@ -136,59 +136,43 @@ class SmsService {
   /** Send test SMS to a number. */
   static async test(phone) {
     const normalized = this.normalize(phone);
-    return this.send(normalized, 'Daybook SMS test - if you got this, your Twilio config works.', 'test');
+    return this.send(normalized, 'Erydu SMS test - if you got this, your Twilio config works.', 'test');
   }
 
-  /** Generate + store an OTP for a phone. */
-  static async sendOtp(phone, purpose = 'verify') {
-    const s = await getSettings();
-    if (!s.otpEnabled) return { skipped: true, reason: 'otp_disabled' };
-    const normalized = this.normalize(phone);
-
-    // Rate limit: max 3 OTPs per phone per 5 min
-    const [[{ recent }]] = await db.query(
-      "SELECT COUNT(*) AS recent FROM sms_otps WHERE phone = ? AND created_at > DATE_SUB(NOW(), INTERVAL 5 MINUTE)",
-      [normalized]
-    );
-    if (recent >= 3) return { skipped: true, reason: 'rate_limited' };
-
-    const code = String(Math.floor(Math.random() * Math.pow(10, s.otpLength))).padStart(s.otpLength, '0');
-    const expires = new Date(Date.now() + s.otpTtlMinutes * 60000);
-
-    await db.query(
-      'INSERT INTO sms_otps (phone, code, purpose, expires_at) VALUES (?, ?, ?, ?)',
-      [normalized, code, purpose, expires]
-    );
-
-    const body = 'Your Daybook code: ' + code + ' (expires in ' + s.otpTtlMinutes + ' min)';
-    const r = await this.send(normalized, body, purpose);
-    return { ...r, phone: normalized, expiresAt: expires };
+  /** OTPs are account-bound, cryptographically random, hashed and single-use. */
+  static otpHash(phone,code,purpose,userId) {
+    return require('node:crypto').createHmac('sha256',process.env.JWT_SECRET).update([phone,code,purpose,userId].join('|')).digest('hex');
+  }
+  static async sendOtp(phone,purpose='verify',userId) {
+    if(!Number.isInteger(Number(userId)) || Number(userId)<=0 || purpose!=='verify') throw new Error('Authenticated verification required');
+    const s=await getSettings();
+    if(!s.enabled || !s.otpEnabled || !s.accountSid || !s.authToken || !s.fromNumber) return {skipped:true,reason:'disabled'};
+    const normalized=this.normalize(phone);
+    const [[{recent}]]=await db.query("SELECT COUNT(*) AS recent FROM sms_otps WHERE (phone=? OR user_id=?) AND created_at>DATE_SUB(NOW(),INTERVAL 5 MINUTE)",[normalized,userId]);
+    if(recent>=3)return {skipped:true,reason:'rate_limited'};
+    const length=Math.min(8,Math.max(6,Number(s.otpLength)||6));
+    const code=String(require('node:crypto').randomInt(0,10**length)).padStart(length,'0');
+    const expiresAt=new Date(Date.now()+Math.min(15,Math.max(1,s.otpTtlMinutes))*60000);
+    const [insert]=await db.query('INSERT INTO sms_otps (phone,code,code_hash,purpose,user_id,expires_at) VALUES (?,?,?,?,?,?)',[normalized,'',this.otpHash(normalized,code,purpose,userId),purpose,userId,expiresAt]);
+    const r=await this.send(normalized,'Erydu verification code: '+code+'. Do not share it with anyone.',purpose);
+    if(!r.sent)await db.query('UPDATE sms_otps SET used=1 WHERE id=?',[insert.insertId]);
+    return {...r,phone:normalized,expiresAt};
+  }
+  static async verifyOtp(phone,code,purpose='verify',userId) {
+    if(!Number.isInteger(Number(userId)) || Number(userId)<=0 || purpose!=='verify')return {ok:false};
+    const normalized=this.normalize(phone), connection=await db.getConnection();
+    try {
+      await connection.beginTransaction();
+      const [[row]]=await connection.query("SELECT id,attempts,code_hash FROM sms_otps WHERE phone=? AND purpose=? AND user_id=? AND used=0 AND expires_at>NOW() ORDER BY id DESC LIMIT 1 FOR UPDATE",[normalized,purpose,userId]);
+      if(!row || row.attempts>=5 || !row.code_hash) {await connection.commit();return {ok:false};}
+      const candidate=this.otpHash(normalized,String(code).trim(),purpose,userId);
+      if(!require('node:crypto').timingSafeEqual(Buffer.from(candidate,'hex'),Buffer.from(row.code_hash,'hex'))) {
+        await connection.query('UPDATE sms_otps SET attempts=attempts+1 WHERE id=?',[row.id]);await connection.commit();return {ok:false};
+      }
+      await connection.query('UPDATE sms_otps SET used=1 WHERE id=?',[row.id]);await connection.commit();return {ok:true,phone:normalized};
+    }catch(e){await connection.rollback();throw e;}finally{connection.release();}
   }
 
-  /** Verify an OTP. Returns { ok, error }. */
-  static async verifyOtp(phone, code, purpose = 'verify') {
-    const normalized = this.normalize(phone);
-    const [rows] = await db.query(
-      `SELECT id, attempts FROM sms_otps
-       WHERE phone = ? AND purpose = ? AND used = 0 AND expires_at > NOW()
-       ORDER BY id DESC LIMIT 1`,
-      [normalized, purpose]
-    );
-    if (rows.length === 0) return { ok: false, error: 'No active code' };
-    const row = rows[0];
-    if (row.attempts >= 5) return { ok: false, error: 'Too many attempts' };
-
-    const [matches] = await db.query(
-      'SELECT id FROM sms_otps WHERE id = ? AND code = ?',
-      [row.id, String(code).trim()]
-    );
-    if (matches.length === 0) {
-      await db.query('UPDATE sms_otps SET attempts = attempts + 1 WHERE id = ?', [row.id]);
-      return { ok: false, error: 'Invalid code' };
-    }
-    await db.query('UPDATE sms_otps SET used = 1 WHERE id = ?', [row.id]);
-    return { ok: true, phone: normalized };
-  }
 }
 
 module.exports = SmsService;

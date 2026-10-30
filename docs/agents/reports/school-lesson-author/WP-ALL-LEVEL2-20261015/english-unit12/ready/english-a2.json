@@ -1,0 +1,3504 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-EN-A2-U02",
+  "code": "EN",
+  "course": {
+    "id": "english-a2",
+    "language": "English",
+    "name": "English A2 — Elementary",
+    "name_ar": "الإنجليزية ⁨A2⁩ — المستوى الثاني",
+    "name_target": "English A2 — Elementary",
+    "description": "All 12 planned units are available. Practise everyday A2 communication through lessons, stories and guidebooks.",
+    "description_ar": "الوحدات الاثنتا عشرة المخطّطة متاحة. تدرّب على التواصل اليوميّ في المستوى A2 عبر الدروس والقصص والأدلّة.",
+    "icon": "🇬🇧",
+    "level": "A2",
+    "language_ar": "الإنجليزية",
+    "level_ar": "⁨A2⁩ · المستوى الثاني",
+    "is_published": 1,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "english-a2",
+  "locale": "en-US",
+  "units": [
+    {
+      "id": "eng-a2-u12",
+      "course_id": "english-a2",
+      "title": "Everyday Independence",
+      "title_ar": "الاعتماد على النفس في الحياة اليومية",
+      "title_target": "Everyday Independence",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 12,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "eng-a2-u12-cd1",
+          "en": "Understand the unit forms in a familiar situation.",
+          "ar": "فهم تراكيب الوحدة في موقف مألوف."
+        },
+        {
+          "id": "eng-a2-u12-cd2",
+          "en": "Build a short statement or question with the unit pattern.",
+          "ar": "تكوين جملة أو سؤال قصير بتركيب الوحدة."
+        },
+        {
+          "id": "eng-a2-u12-cd3",
+          "en": "Follow and take part in a short polite exchange.",
+          "ar": "فهم حوار قصير مهذّب والمشاركة فيه."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "eng-a2-u12-l01",
+          "unit_id": "eng-a2-u12",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "Discover — Everyday Independence",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Combine the level's skills: explain a problem, ask politely for help, compare choices, describe a past event and make a plan. Check tense, subject agreement, question order and pronoun reference. Use because for a reason and so for a result. The checkpoint revisits earlier units rather than introducing a new tense.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. اجمع مهارات المستوى: شرح مشكلة، وطلب المساعدة بأدب، ومقارنة الخيارات، ووصف حدث ماضٍ، ووضع خطّة. راجع الزمن وتوافق الفعل مع الفاعل وترتيب السؤال ومرجع الضمير. استخدم ⁨because⁩ للسبب و⁨so⁩ للنتيجة. يراجع الاختبار النهائيّ الوحدات السابقة ولا يقدّم زمنًا جديدًا.",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "eng-a2-v0174",
+            "eng-a2-v0175",
+            "eng-a2-v0176",
+            "eng-a2-v0177",
+            "eng-a2-v0178",
+            "eng-a2-v0179",
+            "eng-a2-v0180",
+            "eng-a2-v0181"
+          ],
+          "exercises": [
+            {
+              "id": "eng-a2-u12-l01-ex01",
+              "lesson_id": "eng-a2-u12-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Explain that you failed to catch your train.",
+              "options": [
+                "Don't worry. When did it leave?",
+                "No, you can use the same ticket.",
+                "We have already checked the address.",
+                "Excuse me, I missed my train."
+              ],
+              "correct_answer": "Excuse me, I missed my train.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0174"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "The expression matches the situation: Explain that you failed to catch your train.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: عذرًا، فاتني قطاري.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨Excuse me, I missed my train.⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "Don't worry. When did it leave?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/286750f89ec20bd51996cfc58d16a8e3167a1cfe517712c714c462c000cfd676.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/43d44e25090a373bf67fc7aba1ef22c276a282bbdf797103d0a4a5d68e6d1469.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, you can use the same ticket.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d99ac567da9ef09657cb099a4f33b48d87a851f1d9e2a64d6bf7c1bfb8ad2542.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9104dc48f92f7c7f38b47b22526e787ce60dcb5a2391e32cb888bcf36ab7b1f1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We have already checked the address.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f40b027fea644579e9141e4cb6279361bd40947fbdbbea858f4915b6a7a4084e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/27e62bb90a6aca1aa538643e7dec37da7db30b753e48b44dfbb8434cda085df8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Excuse me, I missed my train.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a04dd2bbba3855a2e9c8b65e826b677b17940c79d9e43d0f512f8259285fbc98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f0561cde26c23cc3aeb54cdb3b222349ff612d2c13fcfc6955c84faa974f6308.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l01-ex02",
+              "lesson_id": "eng-a2-u12-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Yes. Is it more expensive?",
+                "Don't worry. When did it leave?",
+                "I was waiting outside when you called."
+              ],
+              "correct_answer": "Don't worry. When did it leave?",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/286750f89ec20bd51996cfc58d16a8e3167a1cfe517712c714c462c000cfd676.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0175"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "The recording says: Don't worry. When did it leave?",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨Don't worry. When did it leave?⁩"
+                },
+                "audio_text": "Don't worry. When did it leave?",
+                "transcript": "Don't worry. When did it leave?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/43d44e25090a373bf67fc7aba1ef22c276a282bbdf797103d0a4a5d68e6d1469.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Don't worry. When did it leave?",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Yes. Is it more expensive?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b05180090a635f3b22cc28307a0ccd741cce8b88c8c24ebd06ef7009217d46ea.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/64e603ba97471bb268041ef64f0edbb244386f04f2bd3a1c5e5ce3e571c6a806.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Don't worry. When did it leave?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/286750f89ec20bd51996cfc58d16a8e3167a1cfe517712c714c462c000cfd676.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/43d44e25090a373bf67fc7aba1ef22c276a282bbdf797103d0a4a5d68e6d1469.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I was waiting outside when you called.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/34ae089b7e58d14605be2bd6670fd795406b03180df5a6467b7150180fa459db.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dd98b93fe42edc3ef2ddfbb4806d5f13278ad1b0449106a324a3513795f0abae.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l01-ex03",
+              "lesson_id": "eng-a2-u12-l01",
+              "type": "fill-blank",
+              "question": "Complete: When did it ___?",
+              "options": [
+                "leave",
+                "left",
+                "leaving"
+              ],
+              "correct_answer": "leave",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0174"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "Correct sentence: When did it leave?",
+                "ar": {
+                  "question": "أكمل: ⁨When did it⁩ ___?",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨When did it leave?⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u12-l01-ex04",
+              "lesson_id": "eng-a2-u12-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: State how long ago the train departed.",
+              "options": [
+                "Would you like to take the next one?",
+                "Could you show me the right platform?",
+                "It left ten minutes ago."
+              ],
+              "correct_answer": "It left ten minutes ago.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0176"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "This sentence expresses: State how long ago the train departed.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: غادر قبل عشر دقائق.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: غادر قبل عشر دقائق."
+                },
+                "option_audio": [
+                  {
+                    "text": "Would you like to take the next one?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1db99e3a28763e4ac40c332984aa2f898f2e97b9c8d51b44d8c3dab2ade7efdb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d5b1c5f0d3607ff9f2aa6495eb5ab4f43363b62eea3f79cedeabafe0b60370f9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Could you show me the right platform?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ec0f7a51eac1dfa1fc3fd78a95969506d9faf8a6ae17ec4973d2369b508d0b5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fd0b2c3a658ef13af479e1160e4890682390a7c61309d9032f9e2459482bfc89.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "It left ten minutes ago.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/530813190f762dba282478f76c7aeade8801453ffec5e5cbf13f5138f846a8f1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e241521d3d31e70f213c012ff984a6340192960949fcaa7c5bebf35918876413.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l01-ex05",
+              "lesson_id": "eng-a2-u12-l01",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Excuse me, I missed my train.",
+                "عذرًا، فاتني قطاري.",
+                "Don't worry. When did it leave?",
+                "لا تقلق. متى غادر؟",
+                "It left ten minutes ago.",
+                "غادر قبل عشر دقائق.",
+                "Would you like to take the next one?",
+                "هل تودّ أن تستقلّ القطار التالي؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0174",
+                  "eng-a2-v0175",
+                  "eng-a2-v0176",
+                  "eng-a2-v0177"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Excuse me, I missed my train.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a04dd2bbba3855a2e9c8b65e826b677b17940c79d9e43d0f512f8259285fbc98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f0561cde26c23cc3aeb54cdb3b222349ff612d2c13fcfc6955c84faa974f6308.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Don't worry. When did it leave?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/286750f89ec20bd51996cfc58d16a8e3167a1cfe517712c714c462c000cfd676.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/43d44e25090a373bf67fc7aba1ef22c276a282bbdf797103d0a4a5d68e6d1469.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "It left ten minutes ago.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/530813190f762dba282478f76c7aeade8801453ffec5e5cbf13f5138f846a8f1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e241521d3d31e70f213c012ff984a6340192960949fcaa7c5bebf35918876413.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Would you like to take the next one?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1db99e3a28763e4ac40c332984aa2f898f2e97b9c8d51b44d8c3dab2ade7efdb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d5b1c5f0d3607ff9f2aa6495eb5ab4f43363b62eea3f79cedeabafe0b60370f9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l01-ex06",
+              "lesson_id": "eng-a2-u12-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "I was waiting outside when you called.",
+                "I'm going to call my family.",
+                "Would you like to take the next one?"
+              ],
+              "correct_answer": "Would you like to take the next one?",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1db99e3a28763e4ac40c332984aa2f898f2e97b9c8d51b44d8c3dab2ade7efdb.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0177"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "The speaker uses: Would you like to take the next one?",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨Would you like to take the next one?⁩"
+                },
+                "audio_text": "Would you like to take the next one?",
+                "transcript": "Would you like to take the next one?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d5b1c5f0d3607ff9f2aa6495eb5ab4f43363b62eea3f79cedeabafe0b60370f9.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Would you like to take the next one?",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "I was waiting outside when you called.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/34ae089b7e58d14605be2bd6670fd795406b03180df5a6467b7150180fa459db.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dd98b93fe42edc3ef2ddfbb4806d5f13278ad1b0449106a324a3513795f0abae.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I'm going to call my family.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c5689497f4ce7e50f7f887df5fb8118327601e30aa0f7e48fcdf4fc24c193556.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8391a13c870cee6fb9c8f595ca98d7c17b3a468b117f152483a6895215ab57dd.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Would you like to take the next one?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1db99e3a28763e4ac40c332984aa2f898f2e97b9c8d51b44d8c3dab2ade7efdb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d5b1c5f0d3607ff9f2aa6495eb5ab4f43363b62eea3f79cedeabafe0b60370f9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l01-ex07",
+              "lesson_id": "eng-a2-u12-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Is it more expensive ___ the other ticket?",
+              "options": [
+                "then",
+                "as",
+                "than"
+              ],
+              "correct_answer": "than",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0175"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "Correct sentence: Is it more expensive than the other ticket?",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨Is it more expensive⁩ ___ ⁨the other ticket?⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Is it more expensive than the other ticket?⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u12-l01-ex08",
+              "lesson_id": "eng-a2-u12-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Excuse",
+              "options": [
+                "me",
+                "I",
+                "missed",
+                "my",
+                "train",
+                "Excuse"
+              ],
+              "correct_answer": "Excuse me, I missed my train.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0174"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "The completed sentence is: Excuse me, I missed my train.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Excuse⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨Excuse me, I missed my train.⁩"
+                },
+                "word_order_tokens": [
+                  "Excuse",
+                  "me",
+                  "I",
+                  "missed",
+                  "my",
+                  "train"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l01-ex09",
+              "lesson_id": "eng-a2-u12-l01",
+              "type": "true-false",
+              "question": "Read “Excuse me, I missed my train.”. It means: Explain that you failed to catch your train.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0174"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "The target sentence means: Explain that you failed to catch your train.",
+                "ar": {
+                  "question": "اقرأ «⁨Excuse me, I missed my train.⁩». معناها: عذرًا، فاتني قطاري.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: عذرًا، فاتني قطاري."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u12-l01-ex10",
+              "lesson_id": "eng-a2-u12-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Ask about a museum visit at any time before now.",
+              "options": [
+                "Yes, I have. I have been to a museum.",
+                "Do we have to finish today?",
+                "Yes, we have to finish by five.",
+                "Have you ever been to a museum?"
+              ],
+              "correct_answer": "Have you ever been to a museum?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0009"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "The expression means: Ask about a museum visit at any time before now.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل سبق أن زرت متحفًا؟",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: هل سبق أن زرت متحفًا؟"
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u12-l01-ex11",
+              "lesson_id": "eng-a2-u12-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Confirm a museum visit without giving its date.",
+              "options": [
+                "Do we have to finish today?",
+                "Yes, we have to finish by five.",
+                "How many eggs do we need?",
+                "Yes, I have. I have been to a museum."
+              ],
+              "correct_answer": "Yes, I have. I have been to a museum.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0010"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "The expression means: Confirm a museum visit without giving its date.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، سبق أن زرت متحفًا.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: نعم، سبق أن زرت متحفًا."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u12-l01-ex12",
+              "lesson_id": "eng-a2-u12-l01",
+              "type": "speak",
+              "question": "Say: Of course. I'll walk there with you.",
+              "options": [
+                "Of course. I'll walk there with you."
+              ],
+              "correct_answer": "Of course. I'll walk there with you.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca9799f3badef9d7f9581e05a4bb8ddd050aa95cfe95f19da777fea0fd7f28b1.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0181"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Of course. I'll walk there with you.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Of course. I'll walk there with you.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/68fe768e344070491569d2e0f38877f6c91ebf8b832b3ab6dd012a5bb1926d10.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Of course. I'll walk there with you.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "eng-a2-u12-l02",
+          "unit_id": "eng-a2-u12",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "Practice — Everyday Independence",
+          "description": "Build statements and questions and compare the forms. Combine the level's skills: explain a problem, ask politely for help, compare choices, describe a past event and make a plan. Check tense, subject agreement, question order and pronoun reference. Use because for a reason and so for a result. The checkpoint revisits earlier units rather than introducing a new tense.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. اجمع مهارات المستوى: شرح مشكلة، وطلب المساعدة بأدب، ومقارنة الخيارات، ووصف حدث ماضٍ، ووضع خطّة. راجع الزمن وتوافق الفعل مع الفاعل وترتيب السؤال ومرجع الضمير. استخدم ⁨because⁩ للسبب و⁨so⁩ للنتيجة. يراجع الاختبار النهائيّ الوحدات السابقة ولا يقدّم زمنًا جديدًا.",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "eng-a2-v0182",
+            "eng-a2-v0183",
+            "eng-a2-v0184",
+            "eng-a2-v0185"
+          ],
+          "exercises": [
+            {
+              "id": "eng-a2-u12-l02-ex01",
+              "lesson_id": "eng-a2-u12-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Describe an activity in progress when a call arrived.",
+              "options": [
+                "I prefer this route because it's shorter.",
+                "It left ten minutes ago.",
+                "I was waiting outside when you called.",
+                "We have already checked the address."
+              ],
+              "correct_answer": "I was waiting outside when you called.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0182"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "The expression matches the situation: Describe an activity in progress when a call arrived.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: كنت أنتظر في الخارج عندما اتّصلت.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨I was waiting outside when you called.⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "I prefer this route because it's shorter.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5ad08e05f3ffc15a14b99284c71fdb5020b66d98d3d38f12e2e85f95dabeacd8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/05c159d1f7467f0b9fd0762c2a18e693edd0cac0f688bf52daf091f611c106b5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "It left ten minutes ago.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/530813190f762dba282478f76c7aeade8801453ffec5e5cbf13f5138f846a8f1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e241521d3d31e70f213c012ff984a6340192960949fcaa7c5bebf35918876413.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I was waiting outside when you called.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/34ae089b7e58d14605be2bd6670fd795406b03180df5a6467b7150180fa459db.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dd98b93fe42edc3ef2ddfbb4806d5f13278ad1b0449106a324a3513795f0abae.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We have already checked the address.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f40b027fea644579e9141e4cb6279361bd40947fbdbbea858f4915b6a7a4084e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/27e62bb90a6aca1aa538643e7dec37da7db30b753e48b44dfbb8434cda085df8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l02-ex02",
+              "lesson_id": "eng-a2-u12-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "I'm going to call my family.",
+                "We have already checked the address.",
+                "Don't worry. When did it leave?"
+              ],
+              "correct_answer": "We have already checked the address.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f40b027fea644579e9141e4cb6279361bd40947fbdbbea858f4915b6a7a4084e.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0183"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "The recording says: We have already checked the address.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨We have already checked the address.⁩"
+                },
+                "audio_text": "We have already checked the address.",
+                "transcript": "We have already checked the address.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/27e62bb90a6aca1aa538643e7dec37da7db30b753e48b44dfbb8434cda085df8.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "We have already checked the address.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "I'm going to call my family.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c5689497f4ce7e50f7f887df5fb8118327601e30aa0f7e48fcdf4fc24c193556.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8391a13c870cee6fb9c8f595ca98d7c17b3a468b117f152483a6895215ab57dd.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We have already checked the address.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f40b027fea644579e9141e4cb6279361bd40947fbdbbea858f4915b6a7a4084e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/27e62bb90a6aca1aa538643e7dec37da7db30b753e48b44dfbb8434cda085df8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Don't worry. When did it leave?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/286750f89ec20bd51996cfc58d16a8e3167a1cfe517712c714c462c000cfd676.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/43d44e25090a373bf67fc7aba1ef22c276a282bbdf797103d0a4a5d68e6d1469.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l02-ex03",
+              "lesson_id": "eng-a2-u12-l02",
+              "type": "fill-blank",
+              "question": "Complete: Is it more expensive ___ the other ticket?",
+              "options": [
+                "than",
+                "as",
+                "then"
+              ],
+              "correct_answer": "than",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0182"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "Correct sentence: Is it more expensive than the other ticket?",
+                "ar": {
+                  "question": "أكمل: ⁨Is it more expensive⁩ ___ ⁨the other ticket?⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Is it more expensive than the other ticket?⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u12-l02-ex04",
+              "lesson_id": "eng-a2-u12-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Advise someone to retain their ticket.",
+              "options": [
+                "There aren't many seats left.",
+                "Thank you for helping me find my way.",
+                "You should keep your ticket with you."
+              ],
+              "correct_answer": "You should keep your ticket with you.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0184"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "This sentence expresses: Advise someone to retain their ticket.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: ينبغي أن تحتفظ بتذكرتك معك.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: ينبغي أن تحتفظ بتذكرتك معك."
+                },
+                "option_audio": [
+                  {
+                    "text": "There aren't many seats left.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2daad7ccb3e1648269e788ed06687cb267b873f5c1a6380c72ffb2ec703ddd4f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/384ba6b966b2f45f133757a7033981241b5341c06d4b4d7132a5aea4def6b660.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Thank you for helping me find my way.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/02dfc0d294fb2a6a6180dd175637a3ff18661dea3945ccddc847d79aec7e8a01.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/06396ea943c4eb77a54cfe633cf3425a873f110e9d92afbb4c8eaeca91d98974.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "You should keep your ticket with you.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/98b3623c3c5aa933eb04c61f91104ca8a04f345c10c8733ed990018749fe4833.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/37a195df50747108f19c4d13841ff74e30e2d2b599e32604a63076611b820832.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l02-ex05",
+              "lesson_id": "eng-a2-u12-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "I was waiting outside when you called.",
+                "كنت أنتظر في الخارج عندما اتّصلت.",
+                "We have already checked the address.",
+                "لقد تحقّقنا من العنوان بالفعل.",
+                "You should keep your ticket with you.",
+                "ينبغي أن تحتفظ بتذكرتك معك.",
+                "There aren't many seats left.",
+                "لم يتبقَّ كثير من المقاعد."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0182",
+                  "eng-a2-v0183",
+                  "eng-a2-v0184",
+                  "eng-a2-v0185"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "I was waiting outside when you called.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/34ae089b7e58d14605be2bd6670fd795406b03180df5a6467b7150180fa459db.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dd98b93fe42edc3ef2ddfbb4806d5f13278ad1b0449106a324a3513795f0abae.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We have already checked the address.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f40b027fea644579e9141e4cb6279361bd40947fbdbbea858f4915b6a7a4084e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/27e62bb90a6aca1aa538643e7dec37da7db30b753e48b44dfbb8434cda085df8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "You should keep your ticket with you.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/98b3623c3c5aa933eb04c61f91104ca8a04f345c10c8733ed990018749fe4833.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/37a195df50747108f19c4d13841ff74e30e2d2b599e32604a63076611b820832.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "There aren't many seats left.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2daad7ccb3e1648269e788ed06687cb267b873f5c1a6380c72ffb2ec703ddd4f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/384ba6b966b2f45f133757a7033981241b5341c06d4b4d7132a5aea4def6b660.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l02-ex06",
+              "lesson_id": "eng-a2-u12-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Don't worry. When did it leave?",
+                "No, you can use the same ticket.",
+                "There aren't many seats left."
+              ],
+              "correct_answer": "There aren't many seats left.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2daad7ccb3e1648269e788ed06687cb267b873f5c1a6380c72ffb2ec703ddd4f.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0185"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "The speaker uses: There aren't many seats left.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨There aren't many seats left.⁩"
+                },
+                "audio_text": "There aren't many seats left.",
+                "transcript": "There aren't many seats left.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/384ba6b966b2f45f133757a7033981241b5341c06d4b4d7132a5aea4def6b660.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "There aren't many seats left.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Don't worry. When did it leave?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/286750f89ec20bd51996cfc58d16a8e3167a1cfe517712c714c462c000cfd676.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/43d44e25090a373bf67fc7aba1ef22c276a282bbdf797103d0a4a5d68e6d1469.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, you can use the same ticket.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d99ac567da9ef09657cb099a4f33b48d87a851f1d9e2a64d6bf7c1bfb8ad2542.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9104dc48f92f7c7f38b47b22526e787ce60dcb5a2391e32cb888bcf36ab7b1f1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "There aren't many seats left.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2daad7ccb3e1648269e788ed06687cb267b873f5c1a6380c72ffb2ec703ddd4f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/384ba6b966b2f45f133757a7033981241b5341c06d4b4d7132a5aea4def6b660.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l02-ex07",
+              "lesson_id": "eng-a2-u12-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: I was ___ outside when you called.",
+              "options": [
+                "waited",
+                "wait",
+                "waiting"
+              ],
+              "correct_answer": "waiting",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0183"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "Correct sentence: I was waiting outside when you called.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨I was⁩ ___ ⁨outside when you called.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨I was waiting outside when you called.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u12-l02-ex08",
+              "lesson_id": "eng-a2-u12-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: No",
+              "options": [
+                "you",
+                "can",
+                "use",
+                "the",
+                "same",
+                "ticket",
+                "No"
+              ],
+              "correct_answer": "No, you can use the same ticket.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0179"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "The completed sentence is: No, you can use the same ticket.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨No⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨No, you can use the same ticket.⁩"
+                },
+                "word_order_tokens": [
+                  "No",
+                  "you",
+                  "can",
+                  "use",
+                  "the",
+                  "same",
+                  "ticket"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l02-ex09",
+              "lesson_id": "eng-a2-u12-l02",
+              "type": "true-false",
+              "question": "Read “I was waiting outside when you called.”. It means: Reassure someone and ask about the departure time.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0182"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "The target sentence means: Describe an activity in progress when a call arrived.",
+                "ar": {
+                  "question": "اقرأ «⁨I was waiting outside when you called.⁩». معناها: لا تقلق. متى غادر؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: كنت أنتظر في الخارج عندما اتّصلت."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u12-l02-ex10",
+              "lesson_id": "eng-a2-u12-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Ask whether today's deadline is compulsory.",
+              "options": [
+                "Yes, we have to finish by five.",
+                "How many eggs do we need?",
+                "We need a few eggs.",
+                "Do we have to finish today?"
+              ],
+              "correct_answer": "Do we have to finish today?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0039"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "The expression means: Ask whether today's deadline is compulsory.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل علينا أن ننتهي اليوم؟",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: هل علينا أن ننتهي اليوم؟"
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u12-l02-ex11",
+              "lesson_id": "eng-a2-u12-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Confirm that the deadline is five o'clock.",
+              "options": [
+                "How many eggs do we need?",
+                "We need a few eggs.",
+                "Do you enjoy visiting museums?",
+                "Yes, we have to finish by five."
+              ],
+              "correct_answer": "Yes, we have to finish by five.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0040"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "The expression means: Confirm that the deadline is five o'clock.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، علينا أن ننتهي بحلول الخامسة.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: نعم، علينا أن ننتهي بحلول الخامسة."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u12-l02-ex12",
+              "lesson_id": "eng-a2-u12-l02",
+              "type": "speak",
+              "question": "Say: Would you like to take the next one?",
+              "options": [
+                "Would you like to take the next one?"
+              ],
+              "correct_answer": "Would you like to take the next one?",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1db99e3a28763e4ac40c332984aa2f898f2e97b9c8d51b44d8c3dab2ade7efdb.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0177"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Would you like to take the next one?⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Would you like to take the next one?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d5b1c5f0d3607ff9f2aa6495eb5ab4f43363b62eea3f79cedeabafe0b60370f9.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Would you like to take the next one?",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "eng-a2-u12-l03",
+          "unit_id": "eng-a2-u12",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "Use — Everyday Independence",
+          "description": "Use the expressions in a short polite conversation. Combine the level's skills: explain a problem, ask politely for help, compare choices, describe a past event and make a plan. Check tense, subject agreement, question order and pronoun reference. Use because for a reason and so for a result. The checkpoint revisits earlier units rather than introducing a new tense.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. اجمع مهارات المستوى: شرح مشكلة، وطلب المساعدة بأدب، ومقارنة الخيارات، ووصف حدث ماضٍ، ووضع خطّة. راجع الزمن وتوافق الفعل مع الفاعل وترتيب السؤال ومرجع الضمير. استخدم ⁨because⁩ للسبب و⁨so⁩ للنتيجة. يراجع الاختبار النهائيّ الوحدات السابقة ولا يقدّم زمنًا جديدًا.",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "eng-a2-v0186",
+            "eng-a2-v0187",
+            "eng-a2-v0188"
+          ],
+          "exercises": [
+            {
+              "id": "eng-a2-u12-l03-ex01",
+              "lesson_id": "eng-a2-u12-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: State an intention to call family.",
+              "options": [
+                "Could you show me the right platform?",
+                "I'm going to call my family.",
+                "I prefer this route because it's shorter.",
+                "It left ten minutes ago."
+              ],
+              "correct_answer": "I'm going to call my family.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0186"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "The expression matches the situation: State an intention to call family.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أنوي الاتّصال بعائلتي.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨I'm going to call my family.⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "Could you show me the right platform?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ec0f7a51eac1dfa1fc3fd78a95969506d9faf8a6ae17ec4973d2369b508d0b5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fd0b2c3a658ef13af479e1160e4890682390a7c61309d9032f9e2459482bfc89.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I'm going to call my family.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c5689497f4ce7e50f7f887df5fb8118327601e30aa0f7e48fcdf4fc24c193556.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8391a13c870cee6fb9c8f595ca98d7c17b3a468b117f152483a6895215ab57dd.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I prefer this route because it's shorter.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5ad08e05f3ffc15a14b99284c71fdb5020b66d98d3d38f12e2e85f95dabeacd8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/05c159d1f7467f0b9fd0762c2a18e693edd0cac0f688bf52daf091f611c106b5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "It left ten minutes ago.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/530813190f762dba282478f76c7aeade8801453ffec5e5cbf13f5138f846a8f1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e241521d3d31e70f213c012ff984a6340192960949fcaa7c5bebf35918876413.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l03-ex02",
+              "lesson_id": "eng-a2-u12-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Don't worry. When did it leave?",
+                "I prefer this route because it's shorter.",
+                "No, you can use the same ticket."
+              ],
+              "correct_answer": "I prefer this route because it's shorter.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5ad08e05f3ffc15a14b99284c71fdb5020b66d98d3d38f12e2e85f95dabeacd8.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0187"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "The recording says: I prefer this route because it's shorter.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨I prefer this route because it's shorter.⁩"
+                },
+                "audio_text": "I prefer this route because it's shorter.",
+                "transcript": "I prefer this route because it's shorter.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/05c159d1f7467f0b9fd0762c2a18e693edd0cac0f688bf52daf091f611c106b5.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "I prefer this route because it's shorter.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Don't worry. When did it leave?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/286750f89ec20bd51996cfc58d16a8e3167a1cfe517712c714c462c000cfd676.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/43d44e25090a373bf67fc7aba1ef22c276a282bbdf797103d0a4a5d68e6d1469.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I prefer this route because it's shorter.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5ad08e05f3ffc15a14b99284c71fdb5020b66d98d3d38f12e2e85f95dabeacd8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/05c159d1f7467f0b9fd0762c2a18e693edd0cac0f688bf52daf091f611c106b5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, you can use the same ticket.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d99ac567da9ef09657cb099a4f33b48d87a851f1d9e2a64d6bf7c1bfb8ad2542.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9104dc48f92f7c7f38b47b22526e787ce60dcb5a2391e32cb888bcf36ab7b1f1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l03-ex03",
+              "lesson_id": "eng-a2-u12-l03",
+              "type": "fill-blank",
+              "question": "Complete: I was ___ outside when you called.",
+              "options": [
+                "waiting",
+                "wait",
+                "waited"
+              ],
+              "correct_answer": "waiting",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0186"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "Correct sentence: I was waiting outside when you called.",
+                "ar": {
+                  "question": "أكمل: ⁨I was⁩ ___ ⁨outside when you called.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨I was waiting outside when you called.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u12-l03-ex04",
+              "lesson_id": "eng-a2-u12-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Thank someone for directions.",
+              "options": [
+                "Excuse me, I missed my train.",
+                "Would you like to take the next one?",
+                "Thank you for helping me find my way."
+              ],
+              "correct_answer": "Thank you for helping me find my way.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0188"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "This sentence expresses: Thank someone for directions.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: شكرًا لمساعدتي في العثور على طريقي.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: شكرًا لمساعدتي في العثور على طريقي."
+                },
+                "option_audio": [
+                  {
+                    "text": "Excuse me, I missed my train.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a04dd2bbba3855a2e9c8b65e826b677b17940c79d9e43d0f512f8259285fbc98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f0561cde26c23cc3aeb54cdb3b222349ff612d2c13fcfc6955c84faa974f6308.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Would you like to take the next one?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1db99e3a28763e4ac40c332984aa2f898f2e97b9c8d51b44d8c3dab2ade7efdb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d5b1c5f0d3607ff9f2aa6495eb5ab4f43363b62eea3f79cedeabafe0b60370f9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Thank you for helping me find my way.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/02dfc0d294fb2a6a6180dd175637a3ff18661dea3945ccddc847d79aec7e8a01.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/06396ea943c4eb77a54cfe633cf3425a873f110e9d92afbb4c8eaeca91d98974.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l03-ex05",
+              "lesson_id": "eng-a2-u12-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "I'm going to call my family.",
+                "أنوي الاتّصال بعائلتي.",
+                "I prefer this route because it's shorter.",
+                "أفضّل هذا الطريق لأنّه أقصر.",
+                "Thank you for helping me find my way.",
+                "شكرًا لمساعدتي في العثور على طريقي.",
+                "Excuse me, I missed my train.",
+                "عذرًا، فاتني قطاري."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0186",
+                  "eng-a2-v0187",
+                  "eng-a2-v0188",
+                  "eng-a2-v0174"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "I'm going to call my family.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c5689497f4ce7e50f7f887df5fb8118327601e30aa0f7e48fcdf4fc24c193556.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8391a13c870cee6fb9c8f595ca98d7c17b3a468b117f152483a6895215ab57dd.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I prefer this route because it's shorter.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5ad08e05f3ffc15a14b99284c71fdb5020b66d98d3d38f12e2e85f95dabeacd8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/05c159d1f7467f0b9fd0762c2a18e693edd0cac0f688bf52daf091f611c106b5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Thank you for helping me find my way.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/02dfc0d294fb2a6a6180dd175637a3ff18661dea3945ccddc847d79aec7e8a01.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/06396ea943c4eb77a54cfe633cf3425a873f110e9d92afbb4c8eaeca91d98974.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Excuse me, I missed my train.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a04dd2bbba3855a2e9c8b65e826b677b17940c79d9e43d0f512f8259285fbc98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f0561cde26c23cc3aeb54cdb3b222349ff612d2c13fcfc6955c84faa974f6308.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l03-ex06",
+              "lesson_id": "eng-a2-u12-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "No, you can use the same ticket.",
+                "We have already checked the address.",
+                "Excuse me, I missed my train."
+              ],
+              "correct_answer": "Excuse me, I missed my train.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a04dd2bbba3855a2e9c8b65e826b677b17940c79d9e43d0f512f8259285fbc98.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0174"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "The speaker uses: Excuse me, I missed my train.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨Excuse me, I missed my train.⁩"
+                },
+                "audio_text": "Excuse me, I missed my train.",
+                "transcript": "Excuse me, I missed my train.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f0561cde26c23cc3aeb54cdb3b222349ff612d2c13fcfc6955c84faa974f6308.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Excuse me, I missed my train.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "No, you can use the same ticket.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d99ac567da9ef09657cb099a4f33b48d87a851f1d9e2a64d6bf7c1bfb8ad2542.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9104dc48f92f7c7f38b47b22526e787ce60dcb5a2391e32cb888bcf36ab7b1f1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We have already checked the address.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f40b027fea644579e9141e4cb6279361bd40947fbdbbea858f4915b6a7a4084e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/27e62bb90a6aca1aa538643e7dec37da7db30b753e48b44dfbb8434cda085df8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Excuse me, I missed my train.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a04dd2bbba3855a2e9c8b65e826b677b17940c79d9e43d0f512f8259285fbc98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f0561cde26c23cc3aeb54cdb3b222349ff612d2c13fcfc6955c84faa974f6308.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l03-ex07",
+              "lesson_id": "eng-a2-u12-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: We have already ___ the address.",
+              "options": [
+                "checking",
+                "check",
+                "checked"
+              ],
+              "correct_answer": "checked",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0187"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "Correct sentence: We have already checked the address.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨We have already⁩ ___ ⁨the address.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨We have already checked the address.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u12-l03-ex08",
+              "lesson_id": "eng-a2-u12-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: I",
+              "options": [
+                "was",
+                "waiting",
+                "outside",
+                "when",
+                "you",
+                "called",
+                "I"
+              ],
+              "correct_answer": "I was waiting outside when you called.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0182"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "The completed sentence is: I was waiting outside when you called.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨I⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨I was waiting outside when you called.⁩"
+                },
+                "word_order_tokens": [
+                  "I",
+                  "was",
+                  "waiting",
+                  "outside",
+                  "when",
+                  "you",
+                  "called"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l03-ex09",
+              "lesson_id": "eng-a2-u12-l03",
+              "type": "true-false",
+              "question": "Read “I'm going to call my family.”. It means: State an intention to call family.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0186"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "The target sentence means: State an intention to call family.",
+                "ar": {
+                  "question": "اقرأ «⁨I'm going to call my family.⁩». معناها: أنوي الاتّصال بعائلتي.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: أنوي الاتّصال بعائلتي."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u12-l03-ex10",
+              "lesson_id": "eng-a2-u12-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Ask for the number of eggs.",
+              "options": [
+                "We need a few eggs.",
+                "Do you enjoy visiting museums?",
+                "Yes, I enjoy learning about history.",
+                "How many eggs do we need?"
+              ],
+              "correct_answer": "How many eggs do we need?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0069"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "The expression means: Ask for the number of eggs.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: كم بيضة نحتاج؟",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: كم بيضة نحتاج؟"
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u12-l03-ex11",
+              "lesson_id": "eng-a2-u12-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Say that a small number of eggs is needed.",
+              "options": [
+                "Do you enjoy visiting museums?",
+                "Yes, I enjoy learning about history.",
+                "Have you ever been to a museum?",
+                "We need a few eggs."
+              ],
+              "correct_answer": "We need a few eggs.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0070"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "The expression means: Say that a small number of eggs is needed.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نحتاج إلى بضع بيضات.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: نحتاج إلى بضع بيضات."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u12-l03-ex12",
+              "lesson_id": "eng-a2-u12-l03",
+              "type": "speak",
+              "question": "Say: Of course. I'll walk there with you.",
+              "options": [
+                "Of course. I'll walk there with you."
+              ],
+              "correct_answer": "Of course. I'll walk there with you.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca9799f3badef9d7f9581e05a4bb8ddd050aa95cfe95f19da777fea0fd7f28b1.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0181"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Of course. I'll walk there with you.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Of course. I'll walk there with you.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/68fe768e344070491569d2e0f38877f6c91ebf8b832b3ab6dd012a5bb1926d10.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Of course. I'll walk there with you.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "eng-a2-u12-l04",
+          "unit_id": "eng-a2-u12",
+          "title": "Unit 12 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "Checkpoint — Everyday Independence",
+          "description": "Use the unit language in a mixed practical check. Combine the level's skills: explain a problem, ask politely for help, compare choices, describe a past event and make a plan. Check tense, subject agreement, question order and pronoun reference. Use because for a reason and so for a result. The checkpoint revisits earlier units rather than introducing a new tense.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. اجمع مهارات المستوى: شرح مشكلة، وطلب المساعدة بأدب، ومقارنة الخيارات، ووصف حدث ماضٍ، ووضع خطّة. راجع الزمن وتوافق الفعل مع الفاعل وترتيب السؤال ومرجع الضمير. استخدم ⁨because⁩ للسبب و⁨so⁩ للنتيجة. يراجع الاختبار النهائيّ الوحدات السابقة ولا يقدّم زمنًا جديدًا.",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "eng-a2-u12-l04-ex01",
+              "lesson_id": "eng-a2-u12-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Explain that you failed to catch your train.",
+              "options": [
+                "Excuse me, I missed my train.",
+                "Don't worry. When did it leave?",
+                "No, you can use the same ticket.",
+                "We have already checked the address."
+              ],
+              "correct_answer": "Excuse me, I missed my train.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0174"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "The expression matches the situation: Explain that you failed to catch your train.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: عذرًا، فاتني قطاري.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨Excuse me, I missed my train.⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "Excuse me, I missed my train.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a04dd2bbba3855a2e9c8b65e826b677b17940c79d9e43d0f512f8259285fbc98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f0561cde26c23cc3aeb54cdb3b222349ff612d2c13fcfc6955c84faa974f6308.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Don't worry. When did it leave?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/286750f89ec20bd51996cfc58d16a8e3167a1cfe517712c714c462c000cfd676.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/43d44e25090a373bf67fc7aba1ef22c276a282bbdf797103d0a4a5d68e6d1469.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, you can use the same ticket.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d99ac567da9ef09657cb099a4f33b48d87a851f1d9e2a64d6bf7c1bfb8ad2542.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9104dc48f92f7c7f38b47b22526e787ce60dcb5a2391e32cb888bcf36ab7b1f1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We have already checked the address.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f40b027fea644579e9141e4cb6279361bd40947fbdbbea858f4915b6a7a4084e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/27e62bb90a6aca1aa538643e7dec37da7db30b753e48b44dfbb8434cda085df8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l04-ex02",
+              "lesson_id": "eng-a2-u12-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Could you show me the right platform?",
+                "Would you like to take the next one?",
+                "You should keep your ticket with you."
+              ],
+              "correct_answer": "Would you like to take the next one?",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1db99e3a28763e4ac40c332984aa2f898f2e97b9c8d51b44d8c3dab2ade7efdb.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0177"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "The recording says: Would you like to take the next one?",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨Would you like to take the next one?⁩"
+                },
+                "audio_text": "Would you like to take the next one?",
+                "transcript": "Would you like to take the next one?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d5b1c5f0d3607ff9f2aa6495eb5ab4f43363b62eea3f79cedeabafe0b60370f9.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Would you like to take the next one?",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Could you show me the right platform?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ec0f7a51eac1dfa1fc3fd78a95969506d9faf8a6ae17ec4973d2369b508d0b5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fd0b2c3a658ef13af479e1160e4890682390a7c61309d9032f9e2459482bfc89.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Would you like to take the next one?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1db99e3a28763e4ac40c332984aa2f898f2e97b9c8d51b44d8c3dab2ade7efdb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d5b1c5f0d3607ff9f2aa6495eb5ab4f43363b62eea3f79cedeabafe0b60370f9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "You should keep your ticket with you.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/98b3623c3c5aa933eb04c61f91104ca8a04f345c10c8733ed990018749fe4833.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/37a195df50747108f19c4d13841ff74e30e2d2b599e32604a63076611b820832.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l04-ex03",
+              "lesson_id": "eng-a2-u12-l04",
+              "type": "fill-blank",
+              "question": "Complete: We have already ___ the address.",
+              "options": [
+                "checked",
+                "check",
+                "checking"
+              ],
+              "correct_answer": "checked",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0174"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "Correct sentence: We have already checked the address.",
+                "ar": {
+                  "question": "أكمل: ⁨We have already⁩ ___ ⁨the address.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨We have already checked the address.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u12-l04-ex04",
+              "lesson_id": "eng-a2-u12-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Explain that the existing ticket is valid.",
+              "options": [
+                "Could you show me the right platform?",
+                "We have already checked the address.",
+                "No, you can use the same ticket."
+              ],
+              "correct_answer": "No, you can use the same ticket.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0179"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "This sentence expresses: Explain that the existing ticket is valid.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: لا، يمكنك استخدام التذكرة نفسها.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: لا، يمكنك استخدام التذكرة نفسها."
+                },
+                "option_audio": [
+                  {
+                    "text": "Could you show me the right platform?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ec0f7a51eac1dfa1fc3fd78a95969506d9faf8a6ae17ec4973d2369b508d0b5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fd0b2c3a658ef13af479e1160e4890682390a7c61309d9032f9e2459482bfc89.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We have already checked the address.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f40b027fea644579e9141e4cb6279361bd40947fbdbbea858f4915b6a7a4084e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/27e62bb90a6aca1aa538643e7dec37da7db30b753e48b44dfbb8434cda085df8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, you can use the same ticket.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d99ac567da9ef09657cb099a4f33b48d87a851f1d9e2a64d6bf7c1bfb8ad2542.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9104dc48f92f7c7f38b47b22526e787ce60dcb5a2391e32cb888bcf36ab7b1f1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l04-ex05",
+              "lesson_id": "eng-a2-u12-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Excuse me, I missed my train.",
+                "عذرًا، فاتني قطاري.",
+                "Would you like to take the next one?",
+                "هل تودّ أن تستقلّ القطار التالي؟",
+                "No, you can use the same ticket.",
+                "لا، يمكنك استخدام التذكرة نفسها.",
+                "I was waiting outside when you called.",
+                "كنت أنتظر في الخارج عندما اتّصلت."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0174",
+                  "eng-a2-v0177",
+                  "eng-a2-v0179",
+                  "eng-a2-v0182"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Excuse me, I missed my train.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a04dd2bbba3855a2e9c8b65e826b677b17940c79d9e43d0f512f8259285fbc98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f0561cde26c23cc3aeb54cdb3b222349ff612d2c13fcfc6955c84faa974f6308.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Would you like to take the next one?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1db99e3a28763e4ac40c332984aa2f898f2e97b9c8d51b44d8c3dab2ade7efdb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d5b1c5f0d3607ff9f2aa6495eb5ab4f43363b62eea3f79cedeabafe0b60370f9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, you can use the same ticket.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d99ac567da9ef09657cb099a4f33b48d87a851f1d9e2a64d6bf7c1bfb8ad2542.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9104dc48f92f7c7f38b47b22526e787ce60dcb5a2391e32cb888bcf36ab7b1f1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I was waiting outside when you called.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/34ae089b7e58d14605be2bd6670fd795406b03180df5a6467b7150180fa459db.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dd98b93fe42edc3ef2ddfbb4806d5f13278ad1b0449106a324a3513795f0abae.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l04-ex06",
+              "lesson_id": "eng-a2-u12-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "I prefer this route because it's shorter.",
+                "It left ten minutes ago.",
+                "I was waiting outside when you called."
+              ],
+              "correct_answer": "I was waiting outside when you called.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/34ae089b7e58d14605be2bd6670fd795406b03180df5a6467b7150180fa459db.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0182"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "The speaker uses: I was waiting outside when you called.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨I was waiting outside when you called.⁩"
+                },
+                "audio_text": "I was waiting outside when you called.",
+                "transcript": "I was waiting outside when you called.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dd98b93fe42edc3ef2ddfbb4806d5f13278ad1b0449106a324a3513795f0abae.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "I was waiting outside when you called.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "I prefer this route because it's shorter.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5ad08e05f3ffc15a14b99284c71fdb5020b66d98d3d38f12e2e85f95dabeacd8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/05c159d1f7467f0b9fd0762c2a18e693edd0cac0f688bf52daf091f611c106b5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "It left ten minutes ago.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/530813190f762dba282478f76c7aeade8801453ffec5e5cbf13f5138f846a8f1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e241521d3d31e70f213c012ff984a6340192960949fcaa7c5bebf35918876413.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I was waiting outside when you called.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/34ae089b7e58d14605be2bd6670fd795406b03180df5a6467b7150180fa459db.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dd98b93fe42edc3ef2ddfbb4806d5f13278ad1b0449106a324a3513795f0abae.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l04-ex07",
+              "lesson_id": "eng-a2-u12-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: When did it ___?",
+              "options": [
+                "leaving",
+                "left",
+                "leave"
+              ],
+              "correct_answer": "leave",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0177"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "Correct sentence: When did it leave?",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨When did it⁩ ___?",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨When did it leave?⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u12-l04-ex08",
+              "lesson_id": "eng-a2-u12-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Thank",
+              "options": [
+                "you",
+                "for",
+                "helping",
+                "me",
+                "find",
+                "my",
+                "way",
+                "Thank"
+              ],
+              "correct_answer": "Thank you for helping me find my way.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0188"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "The completed sentence is: Thank you for helping me find my way.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Thank⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨Thank you for helping me find my way.⁩"
+                },
+                "word_order_tokens": [
+                  "Thank",
+                  "you",
+                  "for",
+                  "helping",
+                  "me",
+                  "find",
+                  "my",
+                  "way"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u12-l04-ex09",
+              "lesson_id": "eng-a2-u12-l04",
+              "type": "true-false",
+              "question": "Read “Excuse me, I missed my train.”. It means: Describe an activity in progress when a call arrived.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0174"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "The target sentence means: Explain that you failed to catch your train.",
+                "ar": {
+                  "question": "اقرأ «⁨Excuse me, I missed my train.⁩». معناها: كنت أنتظر في الخارج عندما اتّصلت.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: عذرًا، فاتني قطاري."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u12-l04-ex10",
+              "lesson_id": "eng-a2-u12-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Ask about enjoyment of museum visits.",
+              "options": [
+                "Yes, I enjoy learning about history.",
+                "Have you ever been to a museum?",
+                "Yes, I have. I have been to a museum.",
+                "Do you enjoy visiting museums?"
+              ],
+              "correct_answer": "Do you enjoy visiting museums?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0114"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd1",
+                "feedback": "The expression means: Ask about enjoyment of museum visits.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل تستمتع بزيارة المتاحف؟",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: هل تستمتع بزيارة المتاحف؟"
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u12-l04-ex11",
+              "lesson_id": "eng-a2-u12-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Describe enjoyment of learning history.",
+              "options": [
+                "Have you ever been to a museum?",
+                "Yes, I have. I have been to a museum.",
+                "Do we have to finish today?",
+                "Yes, I enjoy learning about history."
+              ],
+              "correct_answer": "Yes, I enjoy learning about history.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0115"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u12-cd2",
+                "feedback": "The expression means: Describe enjoyment of learning history.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، أستمتع بالتعلّم عن التاريخ.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: نعم، أستمتع بالتعلّم عن التاريخ."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u12-l04-ex12",
+              "lesson_id": "eng-a2-u12-l04",
+              "type": "speak",
+              "question": "Say: Thank you for helping me find my way.",
+              "options": [
+                "Thank you for helping me find my way."
+              ],
+              "correct_answer": "Thank you for helping me find my way.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/02dfc0d294fb2a6a6180dd175637a3ff18661dea3945ccddc847d79aec7e8a01.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0188"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u12-cd3",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Thank you for helping me find my way.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Thank you for helping me find my way.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/06396ea943c4eb77a54cfe633cf3425a873f110e9d92afbb4c8eaeca91d98974.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Thank you for helping me find my way.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "eng-a2-v0009",
+        "eng-a2-v0010",
+        "eng-a2-v0039",
+        "eng-a2-v0040",
+        "eng-a2-v0069",
+        "eng-a2-v0070",
+        "eng-a2-v0114",
+        "eng-a2-v0115"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "eng-a2-v0174",
+      "course_id": "english-a2",
+      "word": "Excuse me, I missed my train.",
+      "translation": "Explain that you failed to catch your train.",
+      "translation_ar": "عذرًا، فاتني قطاري.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Excuse me, I missed my train.",
+      "example_translation": "Explain that you failed to catch your train.",
+      "example_translation_ar": "عذرًا، فاتني قطاري.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a04dd2bbba3855a2e9c8b65e826b677b17940c79d9e43d0f512f8259285fbc98.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 174,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f0561cde26c23cc3aeb54cdb3b222349ff612d2c13fcfc6955c84faa974f6308.mp3"
+    },
+    {
+      "id": "eng-a2-v0175",
+      "course_id": "english-a2",
+      "word": "Don't worry. When did it leave?",
+      "translation": "Reassure someone and ask about the departure time.",
+      "translation_ar": "لا تقلق. متى غادر؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Don't worry. When did it leave?",
+      "example_translation": "Reassure someone and ask about the departure time.",
+      "example_translation_ar": "لا تقلق. متى غادر؟",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/286750f89ec20bd51996cfc58d16a8e3167a1cfe517712c714c462c000cfd676.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 175,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/43d44e25090a373bf67fc7aba1ef22c276a282bbdf797103d0a4a5d68e6d1469.mp3"
+    },
+    {
+      "id": "eng-a2-v0176",
+      "course_id": "english-a2",
+      "word": "It left ten minutes ago.",
+      "translation": "State how long ago the train departed.",
+      "translation_ar": "غادر قبل عشر دقائق.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "It left ten minutes ago.",
+      "example_translation": "State how long ago the train departed.",
+      "example_translation_ar": "غادر قبل عشر دقائق.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/530813190f762dba282478f76c7aeade8801453ffec5e5cbf13f5138f846a8f1.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 176,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e241521d3d31e70f213c012ff984a6340192960949fcaa7c5bebf35918876413.mp3"
+    },
+    {
+      "id": "eng-a2-v0177",
+      "course_id": "english-a2",
+      "word": "Would you like to take the next one?",
+      "translation": "Offer the next train as an alternative.",
+      "translation_ar": "هل تودّ أن تستقلّ القطار التالي؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Would you like to take the next one?",
+      "example_translation": "Offer the next train as an alternative.",
+      "example_translation_ar": "هل تودّ أن تستقلّ القطار التالي؟",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1db99e3a28763e4ac40c332984aa2f898f2e97b9c8d51b44d8c3dab2ade7efdb.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 177,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d5b1c5f0d3607ff9f2aa6495eb5ab4f43363b62eea3f79cedeabafe0b60370f9.mp3"
+    },
+    {
+      "id": "eng-a2-v0178",
+      "course_id": "english-a2",
+      "word": "Yes. Is it more expensive?",
+      "translation": "Accept the alternative and ask about a price difference.",
+      "translation_ar": "نعم. هل هو أغلى؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes. Is it more expensive?",
+      "example_translation": "Accept the alternative and ask about a price difference.",
+      "example_translation_ar": "نعم. هل هو أغلى؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b05180090a635f3b22cc28307a0ccd741cce8b88c8c24ebd06ef7009217d46ea.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 178,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/64e603ba97471bb268041ef64f0edbb244386f04f2bd3a1c5e5ce3e571c6a806.mp3"
+    },
+    {
+      "id": "eng-a2-v0179",
+      "course_id": "english-a2",
+      "word": "No, you can use the same ticket.",
+      "translation": "Explain that the existing ticket is valid.",
+      "translation_ar": "لا، يمكنك استخدام التذكرة نفسها.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "No, you can use the same ticket.",
+      "example_translation": "Explain that the existing ticket is valid.",
+      "example_translation_ar": "لا، يمكنك استخدام التذكرة نفسها.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d99ac567da9ef09657cb099a4f33b48d87a851f1d9e2a64d6bf7c1bfb8ad2542.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 179,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9104dc48f92f7c7f38b47b22526e787ce60dcb5a2391e32cb888bcf36ab7b1f1.mp3"
+    },
+    {
+      "id": "eng-a2-v0180",
+      "course_id": "english-a2",
+      "word": "Could you show me the right platform?",
+      "translation": "Politely ask for help finding the platform.",
+      "translation_ar": "هل يمكنك إرشادي إلى الرصيف الصحيح؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Could you show me the right platform?",
+      "example_translation": "Politely ask for help finding the platform.",
+      "example_translation_ar": "هل يمكنك إرشادي إلى الرصيف الصحيح؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ec0f7a51eac1dfa1fc3fd78a95969506d9faf8a6ae17ec4973d2369b508d0b5.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 180,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fd0b2c3a658ef13af479e1160e4890682390a7c61309d9032f9e2459482bfc89.mp3"
+    },
+    {
+      "id": "eng-a2-v0181",
+      "course_id": "english-a2",
+      "word": "Of course. I'll walk there with you.",
+      "translation": "Offer to accompany someone immediately.",
+      "translation_ar": "بالطبع. سأمشي إلى هناك معك.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Of course. I'll walk there with you.",
+      "example_translation": "Offer to accompany someone immediately.",
+      "example_translation_ar": "بالطبع. سأمشي إلى هناك معك.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca9799f3badef9d7f9581e05a4bb8ddd050aa95cfe95f19da777fea0fd7f28b1.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 181,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/68fe768e344070491569d2e0f38877f6c91ebf8b832b3ab6dd012a5bb1926d10.mp3"
+    },
+    {
+      "id": "eng-a2-v0182",
+      "course_id": "english-a2",
+      "word": "I was waiting outside when you called.",
+      "translation": "Describe an activity in progress when a call arrived.",
+      "translation_ar": "كنت أنتظر في الخارج عندما اتّصلت.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I was waiting outside when you called.",
+      "example_translation": "Describe an activity in progress when a call arrived.",
+      "example_translation_ar": "كنت أنتظر في الخارج عندما اتّصلت.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/34ae089b7e58d14605be2bd6670fd795406b03180df5a6467b7150180fa459db.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 182,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dd98b93fe42edc3ef2ddfbb4806d5f13278ad1b0449106a324a3513795f0abae.mp3"
+    },
+    {
+      "id": "eng-a2-v0183",
+      "course_id": "english-a2",
+      "word": "We have already checked the address.",
+      "translation": "Report a completed address check.",
+      "translation_ar": "لقد تحقّقنا من العنوان بالفعل.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "We have already checked the address.",
+      "example_translation": "Report a completed address check.",
+      "example_translation_ar": "لقد تحقّقنا من العنوان بالفعل.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f40b027fea644579e9141e4cb6279361bd40947fbdbbea858f4915b6a7a4084e.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 183,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/27e62bb90a6aca1aa538643e7dec37da7db30b753e48b44dfbb8434cda085df8.mp3"
+    },
+    {
+      "id": "eng-a2-v0184",
+      "course_id": "english-a2",
+      "word": "You should keep your ticket with you.",
+      "translation": "Advise someone to retain their ticket.",
+      "translation_ar": "ينبغي أن تحتفظ بتذكرتك معك.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "You should keep your ticket with you.",
+      "example_translation": "Advise someone to retain their ticket.",
+      "example_translation_ar": "ينبغي أن تحتفظ بتذكرتك معك.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/98b3623c3c5aa933eb04c61f91104ca8a04f345c10c8733ed990018749fe4833.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 184,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/37a195df50747108f19c4d13841ff74e30e2d2b599e32604a63076611b820832.mp3"
+    },
+    {
+      "id": "eng-a2-v0185",
+      "course_id": "english-a2",
+      "word": "There aren't many seats left.",
+      "translation": "Report limited remaining seating.",
+      "translation_ar": "لم يتبقَّ كثير من المقاعد.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "There aren't many seats left.",
+      "example_translation": "Report limited remaining seating.",
+      "example_translation_ar": "لم يتبقَّ كثير من المقاعد.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2daad7ccb3e1648269e788ed06687cb267b873f5c1a6380c72ffb2ec703ddd4f.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 185,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/384ba6b966b2f45f133757a7033981241b5341c06d4b4d7132a5aea4def6b660.mp3"
+    },
+    {
+      "id": "eng-a2-v0186",
+      "course_id": "english-a2",
+      "word": "I'm going to call my family.",
+      "translation": "State an intention to call family.",
+      "translation_ar": "أنوي الاتّصال بعائلتي.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I'm going to call my family.",
+      "example_translation": "State an intention to call family.",
+      "example_translation_ar": "أنوي الاتّصال بعائلتي.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c5689497f4ce7e50f7f887df5fb8118327601e30aa0f7e48fcdf4fc24c193556.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 186,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8391a13c870cee6fb9c8f595ca98d7c17b3a468b117f152483a6895215ab57dd.mp3"
+    },
+    {
+      "id": "eng-a2-v0187",
+      "course_id": "english-a2",
+      "word": "I prefer this route because it's shorter.",
+      "translation": "Give a reason for preferring a route.",
+      "translation_ar": "أفضّل هذا الطريق لأنّه أقصر.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I prefer this route because it's shorter.",
+      "example_translation": "Give a reason for preferring a route.",
+      "example_translation_ar": "أفضّل هذا الطريق لأنّه أقصر.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5ad08e05f3ffc15a14b99284c71fdb5020b66d98d3d38f12e2e85f95dabeacd8.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 187,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/05c159d1f7467f0b9fd0762c2a18e693edd0cac0f688bf52daf091f611c106b5.mp3"
+    },
+    {
+      "id": "eng-a2-v0188",
+      "course_id": "english-a2",
+      "word": "Thank you for helping me find my way.",
+      "translation": "Thank someone for directions.",
+      "translation_ar": "شكرًا لمساعدتي في العثور على طريقي.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Thank you for helping me find my way.",
+      "example_translation": "Thank someone for directions.",
+      "example_translation_ar": "شكرًا لمساعدتي في العثور على طريقي.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/02dfc0d294fb2a6a6180dd175637a3ff18661dea3945ccddc847d79aec7e8a01.mp3",
+      "tags": [
+        "a2",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 188,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/06396ea943c4eb77a54cfe633cf3425a873f110e9d92afbb4c8eaeca91d98974.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "eng-a2-u12-gb",
+    "unit_id": "eng-a2-u12",
+    "title": "Everyday Independence — A2",
+    "title_ar": "الاعتماد على النفس في الحياة اليومية — A2",
+    "grammar_notes": "Combine the level's skills: explain a problem, ask politely for help, compare choices, describe a past event and make a plan. Check tense, subject agreement, question order and pronoun reference. Use because for a reason and so for a result. The checkpoint revisits earlier units rather than introducing a new tense.\n\nExamples\nDon't worry. When did it leave? — Reassure someone and ask about the departure time. — لا تقلق. متى غادر؟\nWould you like to take the next one? — Offer the next train as an alternative. — هل تودّ أن تستقلّ القطار التالي؟\nI was waiting outside when you called. — Describe an activity in progress when a call arrived. — كنت أنتظر في الخارج عندما اتّصلت.\nWe have already checked the address. — Report a completed address check. — لقد تحقّقنا من العنوان بالفعل.\nI'm going to call my family. — State an intention to call family. — أنوي الاتّصال بعائلتي.\nThank you for helping me find my way. — Thank someone for directions. — شكرًا لمساعدتي في العثور على طريقي.\n\nPractice tip\nUse the situation and the speaker’s intention to choose the form. Read the complete sentence before answering.",
+    "grammar_notes_ar": "اجمع مهارات المستوى: شرح مشكلة، وطلب المساعدة بأدب، ومقارنة الخيارات، ووصف حدث ماضٍ، ووضع خطّة. راجع الزمن وتوافق الفعل مع الفاعل وترتيب السؤال ومرجع الضمير. استخدم ⁨because⁩ للسبب و⁨so⁩ للنتيجة. يراجع الاختبار النهائيّ الوحدات السابقة ولا يقدّم زمنًا جديدًا.\n\nأمثلة\n⁨Don't worry. When did it leave?⁩ — لا تقلق. متى غادر؟\n⁨Would you like to take the next one?⁩ — هل تودّ أن تستقلّ القطار التالي؟\n⁨I was waiting outside when you called.⁩ — كنت أنتظر في الخارج عندما اتّصلت.\n⁨We have already checked the address.⁩ — لقد تحقّقنا من العنوان بالفعل.\n⁨I'm going to call my family.⁩ — أنوي الاتّصال بعائلتي.\n⁨Thank you for helping me find my way.⁩ — شكرًا لمساعدتي في العثور على طريقي.\n\nللتدرّب\nاستعن بالموقف وقصد المتحدّث لاختيار الصيغة. اقرأ الجملة كاملة قبل الإجابة.",
+    "key_phrases": [
+      {
+        "phrase": "Excuse me, I missed my train.",
+        "translation": "Explain that you failed to catch your train.",
+        "translation_ar": "عذرًا، فاتني قطاري.",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a04dd2bbba3855a2e9c8b65e826b677b17940c79d9e43d0f512f8259285fbc98.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f0561cde26c23cc3aeb54cdb3b222349ff612d2c13fcfc6955c84faa974f6308.mp3"
+      },
+      {
+        "phrase": "Don't worry. When did it leave?",
+        "translation": "Reassure someone and ask about the departure time.",
+        "translation_ar": "لا تقلق. متى غادر؟",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/286750f89ec20bd51996cfc58d16a8e3167a1cfe517712c714c462c000cfd676.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/43d44e25090a373bf67fc7aba1ef22c276a282bbdf797103d0a4a5d68e6d1469.mp3"
+      },
+      {
+        "phrase": "It left ten minutes ago.",
+        "translation": "State how long ago the train departed.",
+        "translation_ar": "غادر قبل عشر دقائق.",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/530813190f762dba282478f76c7aeade8801453ffec5e5cbf13f5138f846a8f1.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e241521d3d31e70f213c012ff984a6340192960949fcaa7c5bebf35918876413.mp3"
+      },
+      {
+        "phrase": "Would you like to take the next one?",
+        "translation": "Offer the next train as an alternative.",
+        "translation_ar": "هل تودّ أن تستقلّ القطار التالي؟",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1db99e3a28763e4ac40c332984aa2f898f2e97b9c8d51b44d8c3dab2ade7efdb.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d5b1c5f0d3607ff9f2aa6495eb5ab4f43363b62eea3f79cedeabafe0b60370f9.mp3"
+      },
+      {
+        "phrase": "Yes. Is it more expensive?",
+        "translation": "Accept the alternative and ask about a price difference.",
+        "translation_ar": "نعم. هل هو أغلى؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b05180090a635f3b22cc28307a0ccd741cce8b88c8c24ebd06ef7009217d46ea.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/64e603ba97471bb268041ef64f0edbb244386f04f2bd3a1c5e5ce3e571c6a806.mp3"
+      },
+      {
+        "phrase": "No, you can use the same ticket.",
+        "translation": "Explain that the existing ticket is valid.",
+        "translation_ar": "لا، يمكنك استخدام التذكرة نفسها.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d99ac567da9ef09657cb099a4f33b48d87a851f1d9e2a64d6bf7c1bfb8ad2542.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9104dc48f92f7c7f38b47b22526e787ce60dcb5a2391e32cb888bcf36ab7b1f1.mp3"
+      },
+      {
+        "phrase": "Could you show me the right platform?",
+        "translation": "Politely ask for help finding the platform.",
+        "translation_ar": "هل يمكنك إرشادي إلى الرصيف الصحيح؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ec0f7a51eac1dfa1fc3fd78a95969506d9faf8a6ae17ec4973d2369b508d0b5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fd0b2c3a658ef13af479e1160e4890682390a7c61309d9032f9e2459482bfc89.mp3"
+      },
+      {
+        "phrase": "Of course. I'll walk there with you.",
+        "translation": "Offer to accompany someone immediately.",
+        "translation_ar": "بالطبع. سأمشي إلى هناك معك.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca9799f3badef9d7f9581e05a4bb8ddd050aa95cfe95f19da777fea0fd7f28b1.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/68fe768e344070491569d2e0f38877f6c91ebf8b832b3ab6dd012a5bb1926d10.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "Excuse me, I missed my train.",
+        "translation": "عذرًا، فاتني قطاري.",
+        "translation_ar": "عذرًا، فاتني قطاري.",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a04dd2bbba3855a2e9c8b65e826b677b17940c79d9e43d0f512f8259285fbc98.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f0561cde26c23cc3aeb54cdb3b222349ff612d2c13fcfc6955c84faa974f6308.mp3"
+      },
+      {
+        "phrase": "Don't worry. When did it leave?",
+        "translation": "لا تقلق. متى غادر؟",
+        "translation_ar": "لا تقلق. متى غادر؟",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/286750f89ec20bd51996cfc58d16a8e3167a1cfe517712c714c462c000cfd676.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/43d44e25090a373bf67fc7aba1ef22c276a282bbdf797103d0a4a5d68e6d1469.mp3"
+      },
+      {
+        "phrase": "It left ten minutes ago.",
+        "translation": "غادر قبل عشر دقائق.",
+        "translation_ar": "غادر قبل عشر دقائق.",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/530813190f762dba282478f76c7aeade8801453ffec5e5cbf13f5138f846a8f1.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e241521d3d31e70f213c012ff984a6340192960949fcaa7c5bebf35918876413.mp3"
+      },
+      {
+        "phrase": "Would you like to take the next one?",
+        "translation": "هل تودّ أن تستقلّ القطار التالي؟",
+        "translation_ar": "هل تودّ أن تستقلّ القطار التالي؟",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1db99e3a28763e4ac40c332984aa2f898f2e97b9c8d51b44d8c3dab2ade7efdb.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d5b1c5f0d3607ff9f2aa6495eb5ab4f43363b62eea3f79cedeabafe0b60370f9.mp3"
+      },
+      {
+        "phrase": "Yes. Is it more expensive?",
+        "translation": "نعم. هل هو أغلى؟",
+        "translation_ar": "نعم. هل هو أغلى؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b05180090a635f3b22cc28307a0ccd741cce8b88c8c24ebd06ef7009217d46ea.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/64e603ba97471bb268041ef64f0edbb244386f04f2bd3a1c5e5ce3e571c6a806.mp3"
+      },
+      {
+        "phrase": "No, you can use the same ticket.",
+        "translation": "لا، يمكنك استخدام التذكرة نفسها.",
+        "translation_ar": "لا، يمكنك استخدام التذكرة نفسها.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d99ac567da9ef09657cb099a4f33b48d87a851f1d9e2a64d6bf7c1bfb8ad2542.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9104dc48f92f7c7f38b47b22526e787ce60dcb5a2391e32cb888bcf36ab7b1f1.mp3"
+      },
+      {
+        "phrase": "Could you show me the right platform?",
+        "translation": "هل يمكنك إرشادي إلى الرصيف الصحيح؟",
+        "translation_ar": "هل يمكنك إرشادي إلى الرصيف الصحيح؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ec0f7a51eac1dfa1fc3fd78a95969506d9faf8a6ae17ec4973d2369b508d0b5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fd0b2c3a658ef13af479e1160e4890682390a7c61309d9032f9e2459482bfc89.mp3"
+      },
+      {
+        "phrase": "Of course. I'll walk there with you.",
+        "translation": "بالطبع. سأمشي إلى هناك معك.",
+        "translation_ar": "بالطبع. سأمشي إلى هناك معك.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca9799f3badef9d7f9581e05a4bb8ddd050aa95cfe95f19da777fea0fd7f28b1.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/68fe768e344070491569d2e0f38877f6c91ebf8b832b3ab6dd012a5bb1926d10.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "title": "Everyday Independence",
+        "text": "Connect the new pattern with familiar everyday language."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "title": "الاعتماد على النفس في الحياة اليومية",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ],
+    "asset_attribution": {
+      "provider": "Microsoft Corporation — Fluent UI Emoji",
+      "licence": "MIT",
+      "source": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Ticket/3D/ticket_3d.png"
+    }
+  },
+  "story": {
+    "id": "read-eng-a2-u12-01",
+    "title": "Everyday Independence: A Practical Conversation",
+    "title_ar": "الاعتماد على النفس في الحياة اليومية: حوار عمليّ",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+    "cast": [
+      {
+        "name": "Sara",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "name": "Alex",
+        "age": 45,
+        "voice_index": 1,
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-eng-a2-u12-01-ln01",
+        "speaker": "Sara",
+        "text": "Excuse me, I missed my train.",
+        "translation": "عذرًا، فاتني قطاري.",
+        "translation_en": "Explain that you failed to catch your train.",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a04dd2bbba3855a2e9c8b65e826b677b17940c79d9e43d0f512f8259285fbc98.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f0561cde26c23cc3aeb54cdb3b222349ff612d2c13fcfc6955c84faa974f6308.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u12-01-ln02",
+        "speaker": "Alex",
+        "text": "Don't worry. When did it leave?",
+        "translation": "لا تقلق. متى غادر؟",
+        "translation_en": "Reassure someone and ask about the departure time.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/286750f89ec20bd51996cfc58d16a8e3167a1cfe517712c714c462c000cfd676.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/43d44e25090a373bf67fc7aba1ef22c276a282bbdf797103d0a4a5d68e6d1469.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      },
+      {
+        "id": "read-eng-a2-u12-01-ln03",
+        "speaker": "Sara",
+        "text": "It left ten minutes ago.",
+        "translation": "غادر قبل عشر دقائق.",
+        "translation_en": "State how long ago the train departed.",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/530813190f762dba282478f76c7aeade8801453ffec5e5cbf13f5138f846a8f1.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e241521d3d31e70f213c012ff984a6340192960949fcaa7c5bebf35918876413.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u12-01-ln04",
+        "speaker": "Alex",
+        "text": "Would you like to take the next one?",
+        "translation": "هل تودّ أن تستقلّ القطار التالي؟",
+        "translation_en": "Offer the next train as an alternative.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/1db99e3a28763e4ac40c332984aa2f898f2e97b9c8d51b44d8c3dab2ade7efdb.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/d5b1c5f0d3607ff9f2aa6495eb5ab4f43363b62eea3f79cedeabafe0b60370f9.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      },
+      {
+        "id": "read-eng-a2-u12-01-ln05",
+        "speaker": "Sara",
+        "text": "Yes. Is it more expensive?",
+        "translation": "نعم. هل هو أغلى؟",
+        "translation_en": "Accept the alternative and ask about a price difference.",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b05180090a635f3b22cc28307a0ccd741cce8b88c8c24ebd06ef7009217d46ea.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/64e603ba97471bb268041ef64f0edbb244386f04f2bd3a1c5e5ce3e571c6a806.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u12-01-ln06",
+        "speaker": "Alex",
+        "text": "No, you can use the same ticket.",
+        "translation": "لا، يمكنك استخدام التذكرة نفسها.",
+        "translation_en": "Explain that the existing ticket is valid.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/d99ac567da9ef09657cb099a4f33b48d87a851f1d9e2a64d6bf7c1bfb8ad2542.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/9104dc48f92f7c7f38b47b22526e787ce60dcb5a2391e32cb888bcf36ab7b1f1.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      },
+      {
+        "id": "read-eng-a2-u12-01-ln07",
+        "speaker": "Sara",
+        "text": "Could you show me the right platform?",
+        "translation": "هل يمكنك إرشادي إلى الرصيف الصحيح؟",
+        "translation_en": "Politely ask for help finding the platform.",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ec0f7a51eac1dfa1fc3fd78a95969506d9faf8a6ae17ec4973d2369b508d0b5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fd0b2c3a658ef13af479e1160e4890682390a7c61309d9032f9e2459482bfc89.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u12-01-ln08",
+        "speaker": "Alex",
+        "text": "Of course. I'll walk there with you.",
+        "translation": "بالطبع. سأمشي إلى هناك معك.",
+        "translation_en": "Offer to accompany someone immediately.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/ca9799f3badef9d7f9581e05a4bb8ddd050aa95cfe95f19da777fea0fd7f28b1.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/68fe768e344070491569d2e0f38877f6c91ebf8b832b3ab6dd012a5bb1926d10.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      }
+    ],
+    "questions": [
+      {
+        "en": "What does Alex say in line 2?",
+        "ar": "ماذا يقول Alex في السطر 2؟",
+        "options_en": [
+          "Reassure someone and ask about the departure time.",
+          "Offer the next train as an alternative.",
+          "Explain that the existing ticket is valid."
+        ],
+        "options_ar": [
+          "لا تقلق. متى غادر؟",
+          "هل تودّ أن تستقلّ القطار التالي؟",
+          "لا، يمكنك استخدام التذكرة نفسها."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "What does Alex say in line 4?",
+        "ar": "ماذا يقول Alex في السطر 4؟",
+        "options_en": [
+          "Explain that the existing ticket is valid.",
+          "Offer to accompany someone immediately.",
+          "Offer the next train as an alternative."
+        ],
+        "options_ar": [
+          "لا، يمكنك استخدام التذكرة نفسها.",
+          "بالطبع. سأمشي إلى هناك معك.",
+          "هل تودّ أن تستقلّ القطار التالي؟"
+        ],
+        "correct": 2
+      },
+      {
+        "en": "What does Alex say in line 8?",
+        "ar": "ماذا يقول Alex في السطر 8؟",
+        "options_en": [
+          "Offer the next train as an alternative.",
+          "Offer to accompany someone immediately.",
+          "Reassure someone and ask about the departure time."
+        ],
+        "options_ar": [
+          "هل تودّ أن تستقلّ القطار التالي؟",
+          "بالطبع. سأمشي إلى هناك معك.",
+          "لا تقلق. متى غادر؟"
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 12 full lesson sequence",
+    "planned_units": 12,
+    "published_units_after_release": 12,
+    "full_level_complete": false,
+    "completion_scope": "Planned Daybook curriculum; not an external proficiency certification",
+    "planned_unit_sequence_complete": true,
+    "review_gates_pending": [
+      "independent language and level review",
+      "native Arabic review",
+      "human pronunciation review",
+      "complete device walkthrough"
+    ]
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false
+  },
+  "audio_policy": {
+    "primary_voice": "XrExE9yKIg1WjnnlVkGX",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

@@ -1,5 +1,4 @@
-// Email verification for new accounts. Gentle by design: learners are NOT locked out while
-// unverified; clients show a "verify your email" banner with a resend button.
+// Email verification is required before learner access.
 const crypto = require('crypto');
 const db = require('../config/database');
 
@@ -20,7 +19,7 @@ function mailHtml(username, link) {
   <p>Hi ${String(username).replace(/[<>&]/g, '')}, tap the button to confirm your email for Erydu.</p>
   <p><a href="${link}" style="background:#059669;color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:bold">Confirm email</a></p>
   <p style="color:#666;font-size:13px">The link works for 48 hours. If you did not create an account, ignore this email.</p>
-  <hr><div dir="rtl" style="text-align:right"><h3>أكّد بريدك الإلكتروني</h3><p>اضغط على الزر لتأكيد بريدك في إيريدو. الرابط صالح 48 ساعة.</p></div></div>`;
+  <hr><div dir="rtl" style="text-align:right"><h3>أكّد بريدك الإلكتروني</h3><p>اضغط على الزر لتأكيد بريدك في اريدو. الرابط صالح 48 ساعة.</p></div></div>`;
 }
 
 /** Creates (or refreshes) the token and mails it. Never throws. */
@@ -53,12 +52,9 @@ async function verify(token) {
   return r.affectedRows > 0;
 }
 
-/** Existing accounts (no row) count as verified. */
+// Missing records are unverified. Google identity is accepted only after verified-email OAuth.
 async function isVerified(userId) {
-  try {
-    const [[row]] = await db.query('SELECT verified_at FROM email_verifications WHERE user_id = ?', [userId]);
-    return !row || !!row.verified_at;
-  } catch (e) { if (isNoTable(e)) return true; throw e; }
+  const [[row]] = await db.query('SELECT u.google_id, v.verified_at FROM users u LEFT JOIN email_verifications v ON v.user_id=u.id WHERE u.id=?', [userId]);
+  return !!(row && (row.google_id || row.verified_at));
 }
-
 module.exports = { sendFor, verify, isVerified, linkFor };

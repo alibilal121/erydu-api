@@ -1,0 +1,10 @@
+UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u05-01/read-eng-a1-u05-01-l01.mp3' WHERE id='read-eng-a1-u05-01-l01' AND line_text='Hello! What would you like?';
+UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u05-01/read-eng-a1-u05-01-l02.mp3' WHERE id='read-eng-a1-u05-01-l02' AND line_text='A tea and a bowl of water, please.';
+UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u05-01/read-eng-a1-u05-01-l03.mp3' WHERE id='read-eng-a1-u05-01-l03' AND line_text='Do you want milk in your tea?';
+UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u05-01/read-eng-a1-u05-01-l04.mp3' WHERE id='read-eng-a1-u05-01-l04' AND line_text='No, thank you. I like tea without milk.';
+UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u05-01/read-eng-a1-u05-01-l05.mp3' WHERE id='read-eng-a1-u05-01-l05' AND line_text='And the water?';
+UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u05-01/read-eng-a1-u05-01-l06.mp3' WHERE id='read-eng-a1-u05-01-l06' AND line_text='It is for my friend.';
+UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u05-01/read-eng-a1-u05-01-l07.mp3' WHERE id='read-eng-a1-u05-01-l07' AND line_text='Where is your friend?';
+UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u05-01/read-eng-a1-u05-01-l08.mp3' WHERE id='read-eng-a1-u05-01-l08' AND line_text='Here! Mimi is my cat.';
+UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u05-01/read-eng-a1-u05-01-l09.mp3' WHERE id='read-eng-a1-u05-01-l09' AND line_text='A bowl for a cat! Now I understand.';
+UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u05-01/read-eng-a1-u05-01-l10.mp3' WHERE id='read-eng-a1-u05-01-l10' AND line_text='Yes. And the tea is for me!';

@@ -1,3 +1,4 @@
+jest.mock('../services/subscriptionService', () => ({ isPro: jest.fn() }));
 jest.mock('../config/database', () => ({ query: jest.fn() }));
 jest.mock('../utils/gameSettings', () => ({ getGameSettings: jest.fn() }));
 jest.mock('../services/paymentService', () => ({ userHasAccess: jest.fn() }));
@@ -5,6 +6,7 @@ jest.mock('../services/paymentService', () => ({ userHasAccess: jest.fn() }));
 const db = require('../config/database');
 const { getGameSettings } = require('../utils/gameSettings');
 const PaymentService = require('../services/paymentService');
+const SubscriptionService = require('../services/subscriptionService');
 const { requireCourseAccess, hasCourseAccess } = require('../services/entitlementService');
 
 function run(mw, req = {}) {
@@ -21,7 +23,7 @@ function run(mw, req = {}) {
 const paidCourse = () => db.query.mockResolvedValueOnce([[{ is_free: 0, price: 9.99 }]]);
 const freeCourse = () => db.query.mockResolvedValueOnce([[{ is_free: 1, price: 0 }]]);
 
-beforeEach(() => jest.resetAllMocks());
+beforeEach(() => { jest.resetAllMocks(); SubscriptionService.isPro.mockResolvedValue(false); });
 
 describe('requireCourseAccess', () => {
   test('passes through when enforcement is off', async () => {
@@ -65,6 +67,13 @@ describe('hasCourseAccess', () => {
     paidCourse();
     PaymentService.userHasAccess.mockResolvedValue(false);
     await expect(hasCourseAccess({ userId: 7, role: 'user' }, 'c1')).resolves.toBe(false);
+  });
+
+  test('Pro membership includes paid courses without a separate purchase', async () => {
+    paidCourse();
+    SubscriptionService.isPro.mockResolvedValue(true);
+    await expect(hasCourseAccess({ userId: 7, role: 'user' }, 'c1')).resolves.toBe(true);
+    expect(PaymentService.userHasAccess).not.toHaveBeenCalled();
   });
 
   test('admins bypass without a lookup', async () => {

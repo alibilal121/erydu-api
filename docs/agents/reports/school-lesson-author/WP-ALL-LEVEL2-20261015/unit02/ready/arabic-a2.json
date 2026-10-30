@@ -1,0 +1,3463 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-AR-A2-U02",
+  "code": "AR",
+  "course": {
+    "id": "arabic-a2",
+    "language": "Arabic",
+    "name": "Arabic A2 — Elementary",
+    "name_ar": "العربية ⁨A2⁩ — المستوى الثاني",
+    "name_target": "العربية A2",
+    "description": "Continue learning with everyday situations. Units 1–2 are available; later units are in preparation.",
+    "description_ar": "واصل التعلّم مع مواقف الحياة اليومية. الوحدتان 1 و2 متاحتان، وبقيّة الوحدات قيد الإعداد.",
+    "icon": "🇸🇦",
+    "level": "A2",
+    "language_ar": "العربية",
+    "level_ar": "⁨A2⁩ · المستوى الثاني",
+    "is_published": 1,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "arabic-a2",
+  "locale": "ar",
+  "units": [
+    {
+      "id": "ara-a2-u02",
+      "course_id": "arabic-a2",
+      "title": "Home and Neighborhood",
+      "title_ar": "البيت والحيّ",
+      "title_target": "البيت والحيّ",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 2,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "ara-a2-u02-cd1",
+          "en": "Understand the unit forms in a familiar situation.",
+          "ar": "فهم تراكيب الوحدة في موقف مألوف."
+        },
+        {
+          "id": "ara-a2-u02-cd2",
+          "en": "Build a short statement or question with the unit pattern.",
+          "ar": "تكوين جملة أو سؤال قصير بتركيب الوحدة."
+        },
+        {
+          "id": "ara-a2-u02-cd3",
+          "en": "Follow and take part in a short polite exchange.",
+          "ar": "فهم حوار قصير مهذّب والمشاركة فيه."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ara-a2-u02-l01",
+          "unit_id": "ara-a2-u02",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "اكتشف — البيت والحيّ",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Use أَفْعَلُ + مِنْ for comparison: أَكْبَرُ مِنْ. For a definite superlative, use forms such as الْأَكْبَرُ or an idafa such as أَفْضَلُ مَكَانٍ. In these comparative examples, the أَفْعَل form before مِنْ stays masculine singular even when describing a feminine noun.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. استخدم اسم التفضيل على وزن أَفْعَل ثمّ مِنْ للمقارنة، مثل أَكْبَرُ مِنْ. للتفضيل بين مجموعة نستخدم الصيغة المعرّفة أو الإضافة، مثل الْأَكْبَرُ أو أَفْضَلُ مَكَانٍ. يبقى اسم التفضيل مع مِنْ في هذه الأمثلة بصيغة المفرد المذكّر، ولو كان الاسم الموصوف مؤنّثًا.",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "ara-a2-v0016",
+            "ara-a2-v0017",
+            "ara-a2-v0018",
+            "ara-a2-v0019",
+            "ara-a2-v0020",
+            "ara-a2-v0021",
+            "ara-a2-v0022",
+            "ara-a2-v0023"
+          ],
+          "exercises": [
+            {
+              "id": "ara-a2-u02-l01-ex01",
+              "lesson_id": "ara-a2-u02-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Which of the two apartments is bigger?",
+              "options": [
+                "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+                "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟"
+              ],
+              "correct_answer": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "The expression matches the situation: Which of the two apartments is bigger?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: سؤال عن الشقّة الأكبر بين شقّتين.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/75a4dfaac7040acf44c267b2eec8312f2868805638bdb2d2e147b8b4b78fe646.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/76d53aff7e1f0e2a46029dd9efe41eefa91deeb959651fd22e3f2f58a2afff20.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/901c0cb66d696fc0719752a0d2a80a87757660b8b9712f26272bf6a6d53f80c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eec5ddee93e7d2fa644f1cdf590843e2a60656fa3a3fbc9a6b253e236e5f2fa2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eaf7c74687bd8f22e9afd9d25fff6a42d78a365a5eb2226314142741e635e74d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f9fc0b27a80995f30d7afdc7d840ef416064c841e076226f2d36b9c0e6700fb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8fea2a9d153692ea19b2f9606db450c31720591e2ab7e5c85e3ef077087ef9c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fa362936cb4c01d042232b508e7c80eefae3e5c507903f7d12de7121b3d95c27.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l01-ex02",
+              "lesson_id": "ara-a2-u02-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "هَلْ حَيُّهَا أَهْدَأُ؟",
+                "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ."
+              ],
+              "correct_answer": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/75a4dfaac7040acf44c267b2eec8312f2868805638bdb2d2e147b8b4b78fe646.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0017"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "The recording says: هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ."
+                },
+                "audio_text": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                "transcript": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/76d53aff7e1f0e2a46029dd9efe41eefa91deeb959651fd22e3f2f58a2afff20.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "هَلْ حَيُّهَا أَهْدَأُ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/047bb926a18bf14d92bbfee854ca51f8935fc9a4900799f7246393a19c11ac48.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ff4a0effc4c599c4d80da1dbb42caefb471a50c04e640fb80b3229182f6c6331.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/75a4dfaac7040acf44c267b2eec8312f2868805638bdb2d2e147b8b4b78fe646.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/76d53aff7e1f0e2a46029dd9efe41eefa91deeb959651fd22e3f2f58a2afff20.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ec71ba08af63125816fa12b101a54e7f0e47f5c257dabf62d8103d02966e6640.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98b65c0e8357e0538ae8f09964dde9d9e2a9addab6f9c8ff216b3faab0a6400b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l01-ex03",
+              "lesson_id": "ara-a2-u02-l01",
+              "type": "fill-blank",
+              "question": "Complete: هَذِهِ الشَّقَّةُ أَكْبَرُ ___ تِلْكَ.",
+              "options": [
+                "مِنْ",
+                "فِي",
+                "عَلَى"
+              ],
+              "correct_answer": "مِنْ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "The completed form uses مِنْ.",
+                "ar": {
+                  "question": "أكمل: هَذِهِ الشَّقَّةُ أَكْبَرُ ___ تِلْكَ.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي مِنْ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u02-l01-ex04",
+              "lesson_id": "ara-a2-u02-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Is its rent cheaper?",
+              "options": [
+                "لَا، إِيجَارُهَا أَغْلَى.",
+                "هَلْ هِيَ قَرِيبَةٌ مِنَ الْمَحَطَّةِ؟",
+                "هَلْ إِيجَارُهَا أَرْخَصُ؟"
+              ],
+              "correct_answer": "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0018"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "This sentence expresses: Is its rent cheaper?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: سؤال عن انخفاض ثمن الإيجار.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: سؤال عن انخفاض ثمن الإيجار."
+                },
+                "option_audio": [
+                  {
+                    "text": "لَا، إِيجَارُهَا أَغْلَى.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/182388bdb74b6548532cba8f7ccccfde3632b8b5162d96a2320564e8f3b696d5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/12ae7de21a72cebda050e672f14cae3ae0f36a5f33a8843e7a1e1091ef30614c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَلْ هِيَ قَرِيبَةٌ مِنَ الْمَحَطَّةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6f895ddb9c0e54b694e94073e1a199002914f435434ce1b12f5144bf24b954a0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/54c8e9d40a58f319c59ef9b0fbcb920de964bf706e0b78af7c817c4dcefbe54a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/be1173ab4a18a2d149197cf5c1c941bbd01df8f20ecb999c40fdfb77fc5d65d2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/50ae589e8937a0e69845676b18981d5b3dac90f473c744d9b5a49ebb1228d5a8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l01-ex05",
+              "lesson_id": "ara-a2-u02-l01",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                "سؤال عن الشقّة الأكبر بين شقّتين.",
+                "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                "مقارنة الشقّتين وبيان أنّ هذه أكبر.",
+                "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+                "سؤال عن انخفاض ثمن الإيجار.",
+                "لَا، إِيجَارُهَا أَغْلَى.",
+                "الإجابة بأنّ ثمن الإيجار أعلى."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0016",
+                  "ara-a2-v0017",
+                  "ara-a2-v0018",
+                  "ara-a2-v0019"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8fea2a9d153692ea19b2f9606db450c31720591e2ab7e5c85e3ef077087ef9c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fa362936cb4c01d042232b508e7c80eefae3e5c507903f7d12de7121b3d95c27.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/75a4dfaac7040acf44c267b2eec8312f2868805638bdb2d2e147b8b4b78fe646.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/76d53aff7e1f0e2a46029dd9efe41eefa91deeb959651fd22e3f2f58a2afff20.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/be1173ab4a18a2d149197cf5c1c941bbd01df8f20ecb999c40fdfb77fc5d65d2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/50ae589e8937a0e69845676b18981d5b3dac90f473c744d9b5a49ebb1228d5a8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَا، إِيجَارُهَا أَغْلَى.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/182388bdb74b6548532cba8f7ccccfde3632b8b5162d96a2320564e8f3b696d5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/12ae7de21a72cebda050e672f14cae3ae0f36a5f33a8843e7a1e1091ef30614c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l01-ex06",
+              "lesson_id": "ara-a2-u02-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                "هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.",
+                "لَا، إِيجَارُهَا أَغْلَى."
+              ],
+              "correct_answer": "لَا، إِيجَارُهَا أَغْلَى.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/182388bdb74b6548532cba8f7ccccfde3632b8b5162d96a2320564e8f3b696d5.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0019"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "The speaker uses: لَا، إِيجَارُهَا أَغْلَى.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: لَا، إِيجَارُهَا أَغْلَى."
+                },
+                "audio_text": "لَا، إِيجَارُهَا أَغْلَى.",
+                "transcript": "لَا، إِيجَارُهَا أَغْلَى.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/12ae7de21a72cebda050e672f14cae3ae0f36a5f33a8843e7a1e1091ef30614c.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "لَا، إِيجَارُهَا أَغْلَى.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ec71ba08af63125816fa12b101a54e7f0e47f5c257dabf62d8103d02966e6640.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98b65c0e8357e0538ae8f09964dde9d9e2a9addab6f9c8ff216b3faab0a6400b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4c15549921b4370ce1adc64b98cbfc74b7ece7aea6b641133dd4a7b6ffd8343e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8280241fbe6641ce39d3fb8d0b114494673cde77730d65dd249767128e4b9e7b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَا، إِيجَارُهَا أَغْلَى.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/182388bdb74b6548532cba8f7ccccfde3632b8b5162d96a2320564e8f3b696d5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/12ae7de21a72cebda050e672f14cae3ae0f36a5f33a8843e7a1e1091ef30614c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l01-ex07",
+              "lesson_id": "ara-a2-u02-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: هَذَا ___ مَكَانٍ لَنَا.",
+              "options": [
+                "فَضَلَ",
+                "يَفْضُلُ",
+                "أَفْضَلُ"
+              ],
+              "correct_answer": "أَفْضَلُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0017"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "Use أَفْضَلُ in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: هَذَا ___ مَكَانٍ لَنَا.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم أَفْضَلُ في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u02-l01-ex08",
+              "lesson_id": "ara-a2-u02-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: هَذِهِ",
+              "options": [
+                "الشَّقَّةُ",
+                "أَكْبَرُ",
+                "مِنْ",
+                "تِلْكَ",
+                "هَذِهِ"
+              ],
+              "correct_answer": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0017"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "The completed sentence is: هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ هَذِهِ",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ."
+                },
+                "word_order_tokens": [
+                  "هَذِهِ",
+                  "الشَّقَّةُ",
+                  "أَكْبَرُ",
+                  "مِنْ",
+                  "تِلْكَ"
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l01-ex09",
+              "lesson_id": "ara-a2-u02-l01",
+              "type": "true-false",
+              "question": "Read “أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟”. It means: Which of the two apartments is bigger?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "The target sentence means: Which of the two apartments is bigger?",
+                "ar": {
+                  "question": "اقرأ «أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟». معناها: سؤال عن الشقّة الأكبر بين شقّتين.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: سؤال عن الشقّة الأكبر بين شقّتين."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u02-l01-ex10",
+              "lesson_id": "ara-a2-u02-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: Where did you go yesterday? (to a woman)",
+              "options": [
+                "أَيْنَ ذَهَبْتِ أَمْسِ؟",
+                "ذَهَبْتُ إِلَى الْحَدِيقَةِ.",
+                "هَلْ ذَهَبْتِ بِالْحَافِلَةِ؟",
+                "لَا، ذَهَبْتُ مَشْيًا."
+              ],
+              "correct_answer": "أَيْنَ ذَهَبْتِ أَمْسِ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0001"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "The earlier expression means: Where did you go yesterday? (to a woman)",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: سؤال امرأة عن المكان الذي ذهبت إليه أمس.",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: سؤال امرأة عن المكان الذي ذهبت إليه أمس."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u02-l01-ex11",
+              "lesson_id": "ara-a2-u02-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: I went to the park.",
+              "options": [
+                "أَيْنَ ذَهَبْتِ أَمْسِ؟",
+                "ذَهَبْتُ إِلَى الْحَدِيقَةِ.",
+                "هَلْ ذَهَبْتِ بِالْحَافِلَةِ؟",
+                "لَا، ذَهَبْتُ مَشْيًا."
+              ],
+              "correct_answer": "ذَهَبْتُ إِلَى الْحَدِيقَةِ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0002"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "The earlier expression means: I went to the park.",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: المتحدّثة تخبر أنّها ذهبت إلى الحديقة.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: المتحدّثة تخبر أنّها ذهبت إلى الحديقة."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u02-l01-ex12",
+              "lesson_id": "ara-a2-u02-l01",
+              "type": "speak",
+              "question": "Say: هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+              "options": [
+                "هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي."
+              ],
+              "correct_answer": "هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5d7562298320d785684f6c1676600ae569ed2c06a40d1787b2c768ad4f6ec9ca.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0023"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/3c90fc49820b9d735a0a6a16433020d3a1f9d2b6b6b045f14c5aa93a601c2b9c.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ara-a2-u02-l02",
+          "unit_id": "ara-a2-u02",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "تدرّب — البيت والحيّ",
+          "description": "Build statements and questions and compare the forms. Use أَفْعَلُ + مِنْ for comparison: أَكْبَرُ مِنْ. For a definite superlative, use forms such as الْأَكْبَرُ or an idafa such as أَفْضَلُ مَكَانٍ. In these comparative examples, the أَفْعَل form before مِنْ stays masculine singular even when describing a feminine noun.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. استخدم اسم التفضيل على وزن أَفْعَل ثمّ مِنْ للمقارنة، مثل أَكْبَرُ مِنْ. للتفضيل بين مجموعة نستخدم الصيغة المعرّفة أو الإضافة، مثل الْأَكْبَرُ أو أَفْضَلُ مَكَانٍ. يبقى اسم التفضيل مع مِنْ في هذه الأمثلة بصيغة المفرد المذكّر، ولو كان الاسم الموصوف مؤنّثًا.",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "ara-a2-v0024",
+            "ara-a2-v0025",
+            "ara-a2-v0026",
+            "ara-a2-v0027"
+          ],
+          "exercises": [
+            {
+              "id": "ara-a2-u02-l02-ex01",
+              "lesson_id": "ara-a2-u02-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: My room is smaller than your room. (to a man)",
+              "options": [
+                "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+                "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                "هَذَا أَفْضَلُ مَكَانٍ لَنَا."
+              ],
+              "correct_answer": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0024"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "The expression matches the situation: My room is smaller than your room. (to a man)",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: مقارنة الغرفتين والحديث إلى رجل.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ."
+                },
+                "option_audio": [
+                  {
+                    "text": "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a716f64d1f256e804f215b64425764a208345dbc8e6edc6beb55488add770a9c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4695237d23a198e6ad93cb2f5c91c88608d57d3334d9449598d0a1c5931c821e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/be1173ab4a18a2d149197cf5c1c941bbd01df8f20ecb999c40fdfb77fc5d65d2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/50ae589e8937a0e69845676b18981d5b3dac90f473c744d9b5a49ebb1228d5a8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ec71ba08af63125816fa12b101a54e7f0e47f5c257dabf62d8103d02966e6640.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98b65c0e8357e0538ae8f09964dde9d9e2a9addab6f9c8ff216b3faab0a6400b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eaf7c74687bd8f22e9afd9d25fff6a42d78a365a5eb2226314142741e635e74d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f9fc0b27a80995f30d7afdc7d840ef416064c841e076226f2d36b9c0e6700fb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l02-ex02",
+              "lesson_id": "ara-a2-u02-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.",
+                "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ."
+              ],
+              "correct_answer": "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eaf7c74687bd8f22e9afd9d25fff6a42d78a365a5eb2226314142741e635e74d.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0025"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "The recording says: هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: هَذَا أَفْضَلُ مَكَانٍ لَنَا."
+                },
+                "audio_text": "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                "transcript": "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f9fc0b27a80995f30d7afdc7d840ef416064c841e076226f2d36b9c0e6700fb8.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4c15549921b4370ce1adc64b98cbfc74b7ece7aea6b641133dd4a7b6ffd8343e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8280241fbe6641ce39d3fb8d0b114494673cde77730d65dd249767128e4b9e7b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eaf7c74687bd8f22e9afd9d25fff6a42d78a365a5eb2226314142741e635e74d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f9fc0b27a80995f30d7afdc7d840ef416064c841e076226f2d36b9c0e6700fb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/75a4dfaac7040acf44c267b2eec8312f2868805638bdb2d2e147b8b4b78fe646.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/76d53aff7e1f0e2a46029dd9efe41eefa91deeb959651fd22e3f2f58a2afff20.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l02-ex03",
+              "lesson_id": "ara-a2-u02-l02",
+              "type": "fill-blank",
+              "question": "Complete: هَذَا ___ مَكَانٍ لَنَا.",
+              "options": [
+                "أَفْضَلُ",
+                "يَفْضُلُ",
+                "فَضَلَ"
+              ],
+              "correct_answer": "أَفْضَلُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0024"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "The completed form uses أَفْضَلُ.",
+                "ar": {
+                  "question": "أكمل: هَذَا ___ مَكَانٍ لَنَا.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي أَفْضَلُ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u02-l02-ex04",
+              "lesson_id": "ara-a2-u02-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: This building is the tallest.",
+              "options": [
+                "الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ.",
+                "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+                "هَذَا الْمَبْنَى هُوَ الْأَطْوَلُ."
+              ],
+              "correct_answer": "هَذَا الْمَبْنَى هُوَ الْأَطْوَلُ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0026"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "This sentence expresses: This building is the tallest.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: تحديد المبنى الأطول بين المباني.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: تحديد المبنى الأطول بين المباني."
+                },
+                "option_audio": [
+                  {
+                    "text": "الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8501d134e7b7b0f016de857a5da87b9ecfacce704b181105720d5aaa5447510d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/aa899a05352ec10dea5a7f2e542c3a7a3354b6c2acd565f8cae9b0eadce429d5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a5ca3ab3bf125c159c34758a2258b583008029ea4a20a8f8e3a77dd94ebbce9a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ff0125fb09b8e9a0be734c389e9a66e35c32158ef9a6d529649b0f0774f41748.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا الْمَبْنَى هُوَ الْأَطْوَلُ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ab6049197cd7753ff90319b49b6a0e580c6e62227ed58d4887b8eb932a9d5f03.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/527e7b4127587376098705bedcb58134dba63f16845c9dc643373987e3aaeb67.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l02-ex05",
+              "lesson_id": "ara-a2-u02-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                "مقارنة الغرفتين والحديث إلى رجل.",
+                "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                "اختيار المكان الأنسب لنا.",
+                "هَذَا الْمَبْنَى هُوَ الْأَطْوَلُ.",
+                "تحديد المبنى الأطول بين المباني.",
+                "الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ.",
+                "بيان أنّ المتجر أبعد من الحديقة."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0024",
+                  "ara-a2-v0025",
+                  "ara-a2-v0026",
+                  "ara-a2-v0027"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ec71ba08af63125816fa12b101a54e7f0e47f5c257dabf62d8103d02966e6640.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98b65c0e8357e0538ae8f09964dde9d9e2a9addab6f9c8ff216b3faab0a6400b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eaf7c74687bd8f22e9afd9d25fff6a42d78a365a5eb2226314142741e635e74d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f9fc0b27a80995f30d7afdc7d840ef416064c841e076226f2d36b9c0e6700fb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا الْمَبْنَى هُوَ الْأَطْوَلُ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ab6049197cd7753ff90319b49b6a0e580c6e62227ed58d4887b8eb932a9d5f03.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/527e7b4127587376098705bedcb58134dba63f16845c9dc643373987e3aaeb67.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8501d134e7b7b0f016de857a5da87b9ecfacce704b181105720d5aaa5447510d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/aa899a05352ec10dea5a7f2e542c3a7a3354b6c2acd565f8cae9b0eadce429d5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l02-ex06",
+              "lesson_id": "ara-a2-u02-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+                "الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ."
+              ],
+              "correct_answer": "الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8501d134e7b7b0f016de857a5da87b9ecfacce704b181105720d5aaa5447510d.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0027"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "The speaker uses: الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ."
+                },
+                "audio_text": "الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ.",
+                "transcript": "الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/aa899a05352ec10dea5a7f2e542c3a7a3354b6c2acd565f8cae9b0eadce429d5.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/75a4dfaac7040acf44c267b2eec8312f2868805638bdb2d2e147b8b4b78fe646.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/76d53aff7e1f0e2a46029dd9efe41eefa91deeb959651fd22e3f2f58a2afff20.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/901c0cb66d696fc0719752a0d2a80a87757660b8b9712f26272bf6a6d53f80c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eec5ddee93e7d2fa644f1cdf590843e2a60656fa3a3fbc9a6b253e236e5f2fa2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8501d134e7b7b0f016de857a5da87b9ecfacce704b181105720d5aaa5447510d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/aa899a05352ec10dea5a7f2e542c3a7a3354b6c2acd565f8cae9b0eadce429d5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l02-ex07",
+              "lesson_id": "ara-a2-u02-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: هَذَا الْمَبْنَى هُوَ ___.",
+              "options": [
+                "طَوِيلًا",
+                "أَطْوَلَ",
+                "الْأَطْوَلُ"
+              ],
+              "correct_answer": "الْأَطْوَلُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0025"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "Use الْأَطْوَلُ in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: هَذَا الْمَبْنَى هُوَ ___.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم الْأَطْوَلُ في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u02-l02-ex08",
+              "lesson_id": "ara-a2-u02-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: غُرْفَتِي",
+              "options": [
+                "أَصْغَرُ",
+                "مِنْ",
+                "غُرْفَتِكَ",
+                "غُرْفَتِي"
+              ],
+              "correct_answer": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0024"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "The completed sentence is: غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ غُرْفَتِي",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ."
+                },
+                "word_order_tokens": [
+                  "غُرْفَتِي",
+                  "أَصْغَرُ",
+                  "مِنْ",
+                  "غُرْفَتِكَ"
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l02-ex09",
+              "lesson_id": "ara-a2-u02-l02",
+              "type": "true-false",
+              "question": "Read “غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.”. It means: This apartment is bigger than that one.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0024"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "The target sentence means: My room is smaller than your room. (to a man)",
+                "ar": {
+                  "question": "اقرأ «غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.». معناها: مقارنة الشقّتين وبيان أنّ هذه أكبر.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: مقارنة الغرفتين والحديث إلى رجل."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u02-l02-ex10",
+              "lesson_id": "ara-a2-u02-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: Where did you go yesterday? (to a woman)",
+              "options": [
+                "أَيْنَ ذَهَبْتِ أَمْسِ؟",
+                "ذَهَبْتُ إِلَى الْحَدِيقَةِ.",
+                "هَلْ ذَهَبْتِ بِالْحَافِلَةِ؟",
+                "لَا، ذَهَبْتُ مَشْيًا."
+              ],
+              "correct_answer": "أَيْنَ ذَهَبْتِ أَمْسِ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0001"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "The earlier expression means: Where did you go yesterday? (to a woman)",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: سؤال امرأة عن المكان الذي ذهبت إليه أمس.",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: سؤال امرأة عن المكان الذي ذهبت إليه أمس."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u02-l02-ex11",
+              "lesson_id": "ara-a2-u02-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: I went to the park.",
+              "options": [
+                "أَيْنَ ذَهَبْتِ أَمْسِ؟",
+                "ذَهَبْتُ إِلَى الْحَدِيقَةِ.",
+                "هَلْ ذَهَبْتِ بِالْحَافِلَةِ؟",
+                "لَا، ذَهَبْتُ مَشْيًا."
+              ],
+              "correct_answer": "ذَهَبْتُ إِلَى الْحَدِيقَةِ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0002"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "The earlier expression means: I went to the park.",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: المتحدّثة تخبر أنّها ذهبت إلى الحديقة.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: المتحدّثة تخبر أنّها ذهبت إلى الحديقة."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u02-l02-ex12",
+              "lesson_id": "ara-a2-u02-l02",
+              "type": "speak",
+              "question": "Say: لَا، إِيجَارُهَا أَغْلَى.",
+              "options": [
+                "لَا، إِيجَارُهَا أَغْلَى."
+              ],
+              "correct_answer": "لَا، إِيجَارُهَا أَغْلَى.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/182388bdb74b6548532cba8f7ccccfde3632b8b5162d96a2320564e8f3b696d5.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0019"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: لَا، إِيجَارُهَا أَغْلَى.",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "لَا، إِيجَارُهَا أَغْلَى.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/12ae7de21a72cebda050e672f14cae3ae0f36a5f33a8843e7a1e1091ef30614c.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "لَا، إِيجَارُهَا أَغْلَى.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ara-a2-u02-l03",
+          "unit_id": "ara-a2-u02",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "استخدم — البيت والحيّ",
+          "description": "Use the expressions in a short polite conversation. Use أَفْعَلُ + مِنْ for comparison: أَكْبَرُ مِنْ. For a definite superlative, use forms such as الْأَكْبَرُ or an idafa such as أَفْضَلُ مَكَانٍ. In these comparative examples, the أَفْعَل form before مِنْ stays masculine singular even when describing a feminine noun.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. استخدم اسم التفضيل على وزن أَفْعَل ثمّ مِنْ للمقارنة، مثل أَكْبَرُ مِنْ. للتفضيل بين مجموعة نستخدم الصيغة المعرّفة أو الإضافة، مثل الْأَكْبَرُ أو أَفْضَلُ مَكَانٍ. يبقى اسم التفضيل مع مِنْ في هذه الأمثلة بصيغة المفرد المذكّر، ولو كان الاسم الموصوف مؤنّثًا.",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "ara-a2-v0028",
+            "ara-a2-v0029",
+            "ara-a2-v0030"
+          ],
+          "exercises": [
+            {
+              "id": "ara-a2-u02-l03-ex01",
+              "lesson_id": "ara-a2-u02-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: This house has a lower price.",
+              "options": [
+                "هَلْ هِيَ قَرِيبَةٌ مِنَ الْمَحَطَّةِ؟",
+                "هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.",
+                "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                "هَلْ إِيجَارُهَا أَرْخَصُ؟"
+              ],
+              "correct_answer": "هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0028"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "The expression matches the situation: This house has a lower price.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: وصف البيت بأنّ سعره أقلّ.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا."
+                },
+                "option_audio": [
+                  {
+                    "text": "هَلْ هِيَ قَرِيبَةٌ مِنَ الْمَحَطَّةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6f895ddb9c0e54b694e94073e1a199002914f435434ce1b12f5144bf24b954a0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/54c8e9d40a58f319c59ef9b0fbcb920de964bf706e0b78af7c817c4dcefbe54a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4c15549921b4370ce1adc64b98cbfc74b7ece7aea6b641133dd4a7b6ffd8343e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8280241fbe6641ce39d3fb8d0b114494673cde77730d65dd249767128e4b9e7b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a716f64d1f256e804f215b64425764a208345dbc8e6edc6beb55488add770a9c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4695237d23a198e6ad93cb2f5c91c88608d57d3334d9449598d0a1c5931c821e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/be1173ab4a18a2d149197cf5c1c941bbd01df8f20ecb999c40fdfb77fc5d65d2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/50ae589e8937a0e69845676b18981d5b3dac90f473c744d9b5a49ebb1228d5a8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l03-ex02",
+              "lesson_id": "ara-a2-u02-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                "نَعَمْ، حَيُّهَا أَهْدَأُ."
+              ],
+              "correct_answer": "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a716f64d1f256e804f215b64425764a208345dbc8e6edc6beb55488add770a9c.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0029"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "The recording says: الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: الْمَطْبَخُ أَكْثَرُ إِضَاءَةً."
+                },
+                "audio_text": "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                "transcript": "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4695237d23a198e6ad93cb2f5c91c88608d57d3334d9449598d0a1c5931c821e.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/75a4dfaac7040acf44c267b2eec8312f2868805638bdb2d2e147b8b4b78fe646.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/76d53aff7e1f0e2a46029dd9efe41eefa91deeb959651fd22e3f2f58a2afff20.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a716f64d1f256e804f215b64425764a208345dbc8e6edc6beb55488add770a9c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4695237d23a198e6ad93cb2f5c91c88608d57d3334d9449598d0a1c5931c821e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/901c0cb66d696fc0719752a0d2a80a87757660b8b9712f26272bf6a6d53f80c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eec5ddee93e7d2fa644f1cdf590843e2a60656fa3a3fbc9a6b253e236e5f2fa2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l03-ex03",
+              "lesson_id": "ara-a2-u02-l03",
+              "type": "fill-blank",
+              "question": "Complete: هَذَا الْمَبْنَى هُوَ ___.",
+              "options": [
+                "الْأَطْوَلُ",
+                "أَطْوَلَ",
+                "طَوِيلًا"
+              ],
+              "correct_answer": "الْأَطْوَلُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0028"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "The completed form uses الْأَطْوَلُ.",
+                "ar": {
+                  "question": "أكمل: هَذَا الْمَبْنَى هُوَ ___.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي الْأَطْوَلُ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u02-l03-ex04",
+              "lesson_id": "ara-a2-u02-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: This chair is more comfortable.",
+              "options": [
+                "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                "لَا، إِيجَارُهَا أَغْلَى.",
+                "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً."
+              ],
+              "correct_answer": "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0030"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "This sentence expresses: This chair is more comfortable.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: وصف الكرسيّ بأنّه يمنح راحة أكبر.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: وصف الكرسيّ بأنّه يمنح راحة أكبر."
+                },
+                "option_audio": [
+                  {
+                    "text": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8fea2a9d153692ea19b2f9606db450c31720591e2ab7e5c85e3ef077087ef9c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fa362936cb4c01d042232b508e7c80eefae3e5c507903f7d12de7121b3d95c27.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَا، إِيجَارُهَا أَغْلَى.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/182388bdb74b6548532cba8f7ccccfde3632b8b5162d96a2320564e8f3b696d5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/12ae7de21a72cebda050e672f14cae3ae0f36a5f33a8843e7a1e1091ef30614c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a5ca3ab3bf125c159c34758a2258b583008029ea4a20a8f8e3a77dd94ebbce9a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ff0125fb09b8e9a0be734c389e9a66e35c32158ef9a6d529649b0f0774f41748.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l03-ex05",
+              "lesson_id": "ara-a2-u02-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.",
+                "وصف البيت بأنّ سعره أقلّ.",
+                "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                "وصف المطبخ بأنّ الضوء فيه أكثر.",
+                "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+                "وصف الكرسيّ بأنّه يمنح راحة أكبر.",
+                "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                "سؤال عن الشقّة الأكبر بين شقّتين."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0028",
+                  "ara-a2-v0029",
+                  "ara-a2-v0030",
+                  "ara-a2-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4c15549921b4370ce1adc64b98cbfc74b7ece7aea6b641133dd4a7b6ffd8343e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8280241fbe6641ce39d3fb8d0b114494673cde77730d65dd249767128e4b9e7b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a716f64d1f256e804f215b64425764a208345dbc8e6edc6beb55488add770a9c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4695237d23a198e6ad93cb2f5c91c88608d57d3334d9449598d0a1c5931c821e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a5ca3ab3bf125c159c34758a2258b583008029ea4a20a8f8e3a77dd94ebbce9a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ff0125fb09b8e9a0be734c389e9a66e35c32158ef9a6d529649b0f0774f41748.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8fea2a9d153692ea19b2f9606db450c31720591e2ab7e5c85e3ef077087ef9c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fa362936cb4c01d042232b508e7c80eefae3e5c507903f7d12de7121b3d95c27.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l03-ex06",
+              "lesson_id": "ara-a2-u02-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+                "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟"
+              ],
+              "correct_answer": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8fea2a9d153692ea19b2f9606db450c31720591e2ab7e5c85e3ef077087ef9c.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0016"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "The speaker uses: أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟"
+                },
+                "audio_text": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                "transcript": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fa362936cb4c01d042232b508e7c80eefae3e5c507903f7d12de7121b3d95c27.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/901c0cb66d696fc0719752a0d2a80a87757660b8b9712f26272bf6a6d53f80c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eec5ddee93e7d2fa644f1cdf590843e2a60656fa3a3fbc9a6b253e236e5f2fa2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eaf7c74687bd8f22e9afd9d25fff6a42d78a365a5eb2226314142741e635e74d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f9fc0b27a80995f30d7afdc7d840ef416064c841e076226f2d36b9c0e6700fb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8fea2a9d153692ea19b2f9606db450c31720591e2ab7e5c85e3ef077087ef9c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fa362936cb4c01d042232b508e7c80eefae3e5c507903f7d12de7121b3d95c27.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l03-ex07",
+              "lesson_id": "ara-a2-u02-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: هَذَا الْبَيْتُ أَقَلُّ ___.",
+              "options": [
+                "ثَمَنٍ",
+                "ثَمَنٌ",
+                "ثَمَنًا"
+              ],
+              "correct_answer": "ثَمَنًا",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0029"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "Use ثَمَنًا in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: هَذَا الْبَيْتُ أَقَلُّ ___.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم ثَمَنًا في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u02-l03-ex08",
+              "lesson_id": "ara-a2-u02-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: هَذَا",
+              "options": [
+                "الْبَيْتُ",
+                "أَقَلُّ",
+                "ثَمَنًا",
+                "هَذَا"
+              ],
+              "correct_answer": "هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0028"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "The completed sentence is: هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ هَذَا",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا."
+                },
+                "word_order_tokens": [
+                  "هَذَا",
+                  "الْبَيْتُ",
+                  "أَقَلُّ",
+                  "ثَمَنًا"
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l03-ex09",
+              "lesson_id": "ara-a2-u02-l03",
+              "type": "true-false",
+              "question": "Read “هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.”. It means: This house has a lower price.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0028"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "The target sentence means: This house has a lower price.",
+                "ar": {
+                  "question": "اقرأ «هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.». معناها: وصف البيت بأنّ سعره أقلّ.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: وصف البيت بأنّ سعره أقلّ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u02-l03-ex10",
+              "lesson_id": "ara-a2-u02-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: Where did you go yesterday? (to a woman)",
+              "options": [
+                "أَيْنَ ذَهَبْتِ أَمْسِ؟",
+                "ذَهَبْتُ إِلَى الْحَدِيقَةِ.",
+                "هَلْ ذَهَبْتِ بِالْحَافِلَةِ؟",
+                "لَا، ذَهَبْتُ مَشْيًا."
+              ],
+              "correct_answer": "أَيْنَ ذَهَبْتِ أَمْسِ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0001"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "The earlier expression means: Where did you go yesterday? (to a woman)",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: سؤال امرأة عن المكان الذي ذهبت إليه أمس.",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: سؤال امرأة عن المكان الذي ذهبت إليه أمس."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u02-l03-ex11",
+              "lesson_id": "ara-a2-u02-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: I went to the park.",
+              "options": [
+                "أَيْنَ ذَهَبْتِ أَمْسِ؟",
+                "ذَهَبْتُ إِلَى الْحَدِيقَةِ.",
+                "هَلْ ذَهَبْتِ بِالْحَافِلَةِ؟",
+                "لَا، ذَهَبْتُ مَشْيًا."
+              ],
+              "correct_answer": "ذَهَبْتُ إِلَى الْحَدِيقَةِ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0002"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "The earlier expression means: I went to the park.",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: المتحدّثة تخبر أنّها ذهبت إلى الحديقة.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: المتحدّثة تخبر أنّها ذهبت إلى الحديقة."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u02-l03-ex12",
+              "lesson_id": "ara-a2-u02-l03",
+              "type": "speak",
+              "question": "Say: هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+              "options": [
+                "هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي."
+              ],
+              "correct_answer": "هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5d7562298320d785684f6c1676600ae569ed2c06a40d1787b2c768ad4f6ec9ca.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0023"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/3c90fc49820b9d735a0a6a16433020d3a1f9d2b6b6b045f14c5aa93a601c2b9c.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ara-a2-u02-l04",
+          "unit_id": "ara-a2-u02",
+          "title": "Unit 2 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "اختبر — البيت والحيّ",
+          "description": "Use the unit language in a mixed practical check. Use أَفْعَلُ + مِنْ for comparison: أَكْبَرُ مِنْ. For a definite superlative, use forms such as الْأَكْبَرُ or an idafa such as أَفْضَلُ مَكَانٍ. In these comparative examples, the أَفْعَل form before مِنْ stays masculine singular even when describing a feminine noun.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. استخدم اسم التفضيل على وزن أَفْعَل ثمّ مِنْ للمقارنة، مثل أَكْبَرُ مِنْ. للتفضيل بين مجموعة نستخدم الصيغة المعرّفة أو الإضافة، مثل الْأَكْبَرُ أو أَفْضَلُ مَكَانٍ. يبقى اسم التفضيل مع مِنْ في هذه الأمثلة بصيغة المفرد المذكّر، ولو كان الاسم الموصوف مؤنّثًا.",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "ara-a2-u02-l04-ex01",
+              "lesson_id": "ara-a2-u02-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Which of the two apartments is bigger?",
+              "options": [
+                "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+                "هَذَا أَفْضَلُ مَكَانٍ لَنَا."
+              ],
+              "correct_answer": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "The expression matches the situation: Which of the two apartments is bigger?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: سؤال عن الشقّة الأكبر بين شقّتين.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8fea2a9d153692ea19b2f9606db450c31720591e2ab7e5c85e3ef077087ef9c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fa362936cb4c01d042232b508e7c80eefae3e5c507903f7d12de7121b3d95c27.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/75a4dfaac7040acf44c267b2eec8312f2868805638bdb2d2e147b8b4b78fe646.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/76d53aff7e1f0e2a46029dd9efe41eefa91deeb959651fd22e3f2f58a2afff20.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/901c0cb66d696fc0719752a0d2a80a87757660b8b9712f26272bf6a6d53f80c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eec5ddee93e7d2fa644f1cdf590843e2a60656fa3a3fbc9a6b253e236e5f2fa2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eaf7c74687bd8f22e9afd9d25fff6a42d78a365a5eb2226314142741e635e74d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f9fc0b27a80995f30d7afdc7d840ef416064c841e076226f2d36b9c0e6700fb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l04-ex02",
+              "lesson_id": "ara-a2-u02-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "هَلْ هِيَ قَرِيبَةٌ مِنَ الْمَحَطَّةِ؟",
+                "لَا، إِيجَارُهَا أَغْلَى.",
+                "هَذَا الْمَبْنَى هُوَ الْأَطْوَلُ."
+              ],
+              "correct_answer": "لَا، إِيجَارُهَا أَغْلَى.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/182388bdb74b6548532cba8f7ccccfde3632b8b5162d96a2320564e8f3b696d5.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0019"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "The recording says: لَا، إِيجَارُهَا أَغْلَى.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: لَا، إِيجَارُهَا أَغْلَى."
+                },
+                "audio_text": "لَا، إِيجَارُهَا أَغْلَى.",
+                "transcript": "لَا، إِيجَارُهَا أَغْلَى.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/12ae7de21a72cebda050e672f14cae3ae0f36a5f33a8843e7a1e1091ef30614c.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "لَا، إِيجَارُهَا أَغْلَى.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "هَلْ هِيَ قَرِيبَةٌ مِنَ الْمَحَطَّةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6f895ddb9c0e54b694e94073e1a199002914f435434ce1b12f5144bf24b954a0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/54c8e9d40a58f319c59ef9b0fbcb920de964bf706e0b78af7c817c4dcefbe54a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَا، إِيجَارُهَا أَغْلَى.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/182388bdb74b6548532cba8f7ccccfde3632b8b5162d96a2320564e8f3b696d5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/12ae7de21a72cebda050e672f14cae3ae0f36a5f33a8843e7a1e1091ef30614c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا الْمَبْنَى هُوَ الْأَطْوَلُ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ab6049197cd7753ff90319b49b6a0e580c6e62227ed58d4887b8eb932a9d5f03.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/527e7b4127587376098705bedcb58134dba63f16845c9dc643373987e3aaeb67.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l04-ex03",
+              "lesson_id": "ara-a2-u02-l04",
+              "type": "fill-blank",
+              "question": "Complete: هَذَا الْبَيْتُ أَقَلُّ ___.",
+              "options": [
+                "ثَمَنًا",
+                "ثَمَنٌ",
+                "ثَمَنٍ"
+              ],
+              "correct_answer": "ثَمَنًا",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "The completed form uses ثَمَنًا.",
+                "ar": {
+                  "question": "أكمل: هَذَا الْبَيْتُ أَقَلُّ ___.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي ثَمَنًا."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u02-l04-ex04",
+              "lesson_id": "ara-a2-u02-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Yes, its neighborhood is quieter.",
+              "options": [
+                "هَلْ هِيَ قَرِيبَةٌ مِنَ الْمَحَطَّةِ؟",
+                "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                "نَعَمْ، حَيُّهَا أَهْدَأُ."
+              ],
+              "correct_answer": "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0021"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "This sentence expresses: Yes, its neighborhood is quieter.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: تأكيد أنّ الحيّ أكثر هدوءًا.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: تأكيد أنّ الحيّ أكثر هدوءًا."
+                },
+                "option_audio": [
+                  {
+                    "text": "هَلْ هِيَ قَرِيبَةٌ مِنَ الْمَحَطَّةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6f895ddb9c0e54b694e94073e1a199002914f435434ce1b12f5144bf24b954a0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/54c8e9d40a58f319c59ef9b0fbcb920de964bf706e0b78af7c817c4dcefbe54a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eaf7c74687bd8f22e9afd9d25fff6a42d78a365a5eb2226314142741e635e74d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f9fc0b27a80995f30d7afdc7d840ef416064c841e076226f2d36b9c0e6700fb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/901c0cb66d696fc0719752a0d2a80a87757660b8b9712f26272bf6a6d53f80c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eec5ddee93e7d2fa644f1cdf590843e2a60656fa3a3fbc9a6b253e236e5f2fa2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l04-ex05",
+              "lesson_id": "ara-a2-u02-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                "سؤال عن الشقّة الأكبر بين شقّتين.",
+                "لَا، إِيجَارُهَا أَغْلَى.",
+                "الإجابة بأنّ ثمن الإيجار أعلى.",
+                "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+                "تأكيد أنّ الحيّ أكثر هدوءًا.",
+                "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                "مقارنة الغرفتين والحديث إلى رجل."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0016",
+                  "ara-a2-v0019",
+                  "ara-a2-v0021",
+                  "ara-a2-v0024"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8fea2a9d153692ea19b2f9606db450c31720591e2ab7e5c85e3ef077087ef9c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fa362936cb4c01d042232b508e7c80eefae3e5c507903f7d12de7121b3d95c27.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَا، إِيجَارُهَا أَغْلَى.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/182388bdb74b6548532cba8f7ccccfde3632b8b5162d96a2320564e8f3b696d5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/12ae7de21a72cebda050e672f14cae3ae0f36a5f33a8843e7a1e1091ef30614c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/901c0cb66d696fc0719752a0d2a80a87757660b8b9712f26272bf6a6d53f80c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eec5ddee93e7d2fa644f1cdf590843e2a60656fa3a3fbc9a6b253e236e5f2fa2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ec71ba08af63125816fa12b101a54e7f0e47f5c257dabf62d8103d02966e6640.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98b65c0e8357e0538ae8f09964dde9d9e2a9addab6f9c8ff216b3faab0a6400b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l04-ex06",
+              "lesson_id": "ara-a2-u02-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+                "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ."
+              ],
+              "correct_answer": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ec71ba08af63125816fa12b101a54e7f0e47f5c257dabf62d8103d02966e6640.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0024"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "The speaker uses: غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ."
+                },
+                "audio_text": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                "transcript": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98b65c0e8357e0538ae8f09964dde9d9e2a9addab6f9c8ff216b3faab0a6400b.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a716f64d1f256e804f215b64425764a208345dbc8e6edc6beb55488add770a9c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4695237d23a198e6ad93cb2f5c91c88608d57d3334d9449598d0a1c5931c821e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/be1173ab4a18a2d149197cf5c1c941bbd01df8f20ecb999c40fdfb77fc5d65d2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/50ae589e8937a0e69845676b18981d5b3dac90f473c744d9b5a49ebb1228d5a8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ec71ba08af63125816fa12b101a54e7f0e47f5c257dabf62d8103d02966e6640.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98b65c0e8357e0538ae8f09964dde9d9e2a9addab6f9c8ff216b3faab0a6400b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l04-ex07",
+              "lesson_id": "ara-a2-u02-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: هَذِهِ الشَّقَّةُ أَكْبَرُ ___ تِلْكَ.",
+              "options": [
+                "عَلَى",
+                "فِي",
+                "مِنْ"
+              ],
+              "correct_answer": "مِنْ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0019"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "Use مِنْ in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: هَذِهِ الشَّقَّةُ أَكْبَرُ ___ تِلْكَ.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم مِنْ في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u02-l04-ex08",
+              "lesson_id": "ara-a2-u02-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: هَذَا",
+              "options": [
+                "الْكُرْسِيُّ",
+                "أَكْثَرُ",
+                "رَاحَةً",
+                "هَذَا"
+              ],
+              "correct_answer": "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0030"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "The completed sentence is: هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ هَذَا",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً."
+                },
+                "word_order_tokens": [
+                  "هَذَا",
+                  "الْكُرْسِيُّ",
+                  "أَكْثَرُ",
+                  "رَاحَةً"
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u02-l04-ex09",
+              "lesson_id": "ara-a2-u02-l04",
+              "type": "true-false",
+              "question": "Read “أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟”. It means: My room is smaller than your room. (to a man)",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "The target sentence means: Which of the two apartments is bigger?",
+                "ar": {
+                  "question": "اقرأ «أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟». معناها: مقارنة الغرفتين والحديث إلى رجل.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: سؤال عن الشقّة الأكبر بين شقّتين."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u02-l04-ex10",
+              "lesson_id": "ara-a2-u02-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: Where did you go yesterday? (to a woman)",
+              "options": [
+                "أَيْنَ ذَهَبْتِ أَمْسِ؟",
+                "ذَهَبْتُ إِلَى الْحَدِيقَةِ.",
+                "هَلْ ذَهَبْتِ بِالْحَافِلَةِ؟",
+                "لَا، ذَهَبْتُ مَشْيًا."
+              ],
+              "correct_answer": "أَيْنَ ذَهَبْتِ أَمْسِ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0001"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd2",
+                "feedback": "The earlier expression means: Where did you go yesterday? (to a woman)",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: سؤال امرأة عن المكان الذي ذهبت إليه أمس.",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: سؤال امرأة عن المكان الذي ذهبت إليه أمس."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u02-l04-ex11",
+              "lesson_id": "ara-a2-u02-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: I went to the park.",
+              "options": [
+                "أَيْنَ ذَهَبْتِ أَمْسِ؟",
+                "ذَهَبْتُ إِلَى الْحَدِيقَةِ.",
+                "هَلْ ذَهَبْتِ بِالْحَافِلَةِ؟",
+                "لَا، ذَهَبْتُ مَشْيًا."
+              ],
+              "correct_answer": "ذَهَبْتُ إِلَى الْحَدِيقَةِ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0002"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u02-cd3",
+                "feedback": "The earlier expression means: I went to the park.",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: المتحدّثة تخبر أنّها ذهبت إلى الحديقة.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: المتحدّثة تخبر أنّها ذهبت إلى الحديقة."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u02-l04-ex12",
+              "lesson_id": "ara-a2-u02-l04",
+              "type": "speak",
+              "question": "Say: هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+              "options": [
+                "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً."
+              ],
+              "correct_answer": "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a5ca3ab3bf125c159c34758a2258b583008029ea4a20a8f8e3a77dd94ebbce9a.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0030"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "ara-a2-u02-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ff0125fb09b8e9a0be734c389e9a66e35c32158ef9a6d529649b0f0774f41748.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "ara-a2-v0001",
+        "ara-a2-v0002"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "ara-a2-v0016",
+      "course_id": "arabic-a2",
+      "word": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+      "translation": "Which of the two apartments is bigger?",
+      "translation_ar": "سؤال عن الشقّة الأكبر بين شقّتين.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+      "example_translation": "Which of the two apartments is bigger?",
+      "example_translation_ar": "سؤال عن الشقّة الأكبر بين شقّتين.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8fea2a9d153692ea19b2f9606db450c31720591e2ab7e5c85e3ef077087ef9c.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 16,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fa362936cb4c01d042232b508e7c80eefae3e5c507903f7d12de7121b3d95c27.mp3"
+    },
+    {
+      "id": "ara-a2-v0017",
+      "course_id": "arabic-a2",
+      "word": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+      "translation": "This apartment is bigger than that one.",
+      "translation_ar": "مقارنة الشقّتين وبيان أنّ هذه أكبر.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+      "example_translation": "This apartment is bigger than that one.",
+      "example_translation_ar": "مقارنة الشقّتين وبيان أنّ هذه أكبر.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/75a4dfaac7040acf44c267b2eec8312f2868805638bdb2d2e147b8b4b78fe646.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 17,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/76d53aff7e1f0e2a46029dd9efe41eefa91deeb959651fd22e3f2f58a2afff20.mp3"
+    },
+    {
+      "id": "ara-a2-v0018",
+      "course_id": "arabic-a2",
+      "word": "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+      "translation": "Is its rent cheaper?",
+      "translation_ar": "سؤال عن انخفاض ثمن الإيجار.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+      "example_translation": "Is its rent cheaper?",
+      "example_translation_ar": "سؤال عن انخفاض ثمن الإيجار.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/be1173ab4a18a2d149197cf5c1c941bbd01df8f20ecb999c40fdfb77fc5d65d2.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 18,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/50ae589e8937a0e69845676b18981d5b3dac90f473c744d9b5a49ebb1228d5a8.mp3"
+    },
+    {
+      "id": "ara-a2-v0019",
+      "course_id": "arabic-a2",
+      "word": "لَا، إِيجَارُهَا أَغْلَى.",
+      "translation": "No, its rent is more expensive.",
+      "translation_ar": "الإجابة بأنّ ثمن الإيجار أعلى.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "لَا، إِيجَارُهَا أَغْلَى.",
+      "example_translation": "No, its rent is more expensive.",
+      "example_translation_ar": "الإجابة بأنّ ثمن الإيجار أعلى.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/182388bdb74b6548532cba8f7ccccfde3632b8b5162d96a2320564e8f3b696d5.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 19,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/12ae7de21a72cebda050e672f14cae3ae0f36a5f33a8843e7a1e1091ef30614c.mp3"
+    },
+    {
+      "id": "ara-a2-v0020",
+      "course_id": "arabic-a2",
+      "word": "هَلْ حَيُّهَا أَهْدَأُ؟",
+      "translation": "Is its neighborhood quieter?",
+      "translation_ar": "سؤال عن هدوء الحيّ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هَلْ حَيُّهَا أَهْدَأُ؟",
+      "example_translation": "Is its neighborhood quieter?",
+      "example_translation_ar": "سؤال عن هدوء الحيّ.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/047bb926a18bf14d92bbfee854ca51f8935fc9a4900799f7246393a19c11ac48.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 20,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ff4a0effc4c599c4d80da1dbb42caefb471a50c04e640fb80b3229182f6c6331.mp3"
+    },
+    {
+      "id": "ara-a2-v0021",
+      "course_id": "arabic-a2",
+      "word": "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+      "translation": "Yes, its neighborhood is quieter.",
+      "translation_ar": "تأكيد أنّ الحيّ أكثر هدوءًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+      "example_translation": "Yes, its neighborhood is quieter.",
+      "example_translation_ar": "تأكيد أنّ الحيّ أكثر هدوءًا.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/901c0cb66d696fc0719752a0d2a80a87757660b8b9712f26272bf6a6d53f80c1.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 21,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eec5ddee93e7d2fa644f1cdf590843e2a60656fa3a3fbc9a6b253e236e5f2fa2.mp3"
+    },
+    {
+      "id": "ara-a2-v0022",
+      "course_id": "arabic-a2",
+      "word": "هَلْ هِيَ قَرِيبَةٌ مِنَ الْمَحَطَّةِ؟",
+      "translation": "Is it near the station?",
+      "translation_ar": "سؤال عن القرب من المحطّة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هَلْ هِيَ قَرِيبَةٌ مِنَ الْمَحَطَّةِ؟",
+      "example_translation": "Is it near the station?",
+      "example_translation_ar": "سؤال عن القرب من المحطّة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6f895ddb9c0e54b694e94073e1a199002914f435434ce1b12f5144bf24b954a0.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 22,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/54c8e9d40a58f319c59ef9b0fbcb920de964bf706e0b78af7c817c4dcefbe54a.mp3"
+    },
+    {
+      "id": "ara-a2-v0023",
+      "course_id": "arabic-a2",
+      "word": "هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+      "translation": "It is closer to the station than my home.",
+      "translation_ar": "بيان أنّ الشقّة أقرب إلى المحطّة من بيت المتكلّمة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+      "example_translation": "It is closer to the station than my home.",
+      "example_translation_ar": "بيان أنّ الشقّة أقرب إلى المحطّة من بيت المتكلّمة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5d7562298320d785684f6c1676600ae569ed2c06a40d1787b2c768ad4f6ec9ca.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 23,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/3c90fc49820b9d735a0a6a16433020d3a1f9d2b6b6b045f14c5aa93a601c2b9c.mp3"
+    },
+    {
+      "id": "ara-a2-v0024",
+      "course_id": "arabic-a2",
+      "word": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+      "translation": "My room is smaller than your room. (to a man)",
+      "translation_ar": "مقارنة الغرفتين والحديث إلى رجل.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "غُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ.",
+      "example_translation": "My room is smaller than your room. (to a man)",
+      "example_translation_ar": "مقارنة الغرفتين والحديث إلى رجل.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ec71ba08af63125816fa12b101a54e7f0e47f5c257dabf62d8103d02966e6640.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 24,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98b65c0e8357e0538ae8f09964dde9d9e2a9addab6f9c8ff216b3faab0a6400b.mp3"
+    },
+    {
+      "id": "ara-a2-v0025",
+      "course_id": "arabic-a2",
+      "word": "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+      "translation": "This is the best place for us.",
+      "translation_ar": "اختيار المكان الأنسب لنا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هَذَا أَفْضَلُ مَكَانٍ لَنَا.",
+      "example_translation": "This is the best place for us.",
+      "example_translation_ar": "اختيار المكان الأنسب لنا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eaf7c74687bd8f22e9afd9d25fff6a42d78a365a5eb2226314142741e635e74d.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 25,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f9fc0b27a80995f30d7afdc7d840ef416064c841e076226f2d36b9c0e6700fb8.mp3"
+    },
+    {
+      "id": "ara-a2-v0026",
+      "course_id": "arabic-a2",
+      "word": "هَذَا الْمَبْنَى هُوَ الْأَطْوَلُ.",
+      "translation": "This building is the tallest.",
+      "translation_ar": "تحديد المبنى الأطول بين المباني.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هَذَا الْمَبْنَى هُوَ الْأَطْوَلُ.",
+      "example_translation": "This building is the tallest.",
+      "example_translation_ar": "تحديد المبنى الأطول بين المباني.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ab6049197cd7753ff90319b49b6a0e580c6e62227ed58d4887b8eb932a9d5f03.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 26,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/527e7b4127587376098705bedcb58134dba63f16845c9dc643373987e3aaeb67.mp3"
+    },
+    {
+      "id": "ara-a2-v0027",
+      "course_id": "arabic-a2",
+      "word": "الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ.",
+      "translation": "The shop is farther away than the park.",
+      "translation_ar": "بيان أنّ المتجر أبعد من الحديقة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "الْمَتْجَرُ أَبْعَدُ مِنَ الْحَدِيقَةِ.",
+      "example_translation": "The shop is farther away than the park.",
+      "example_translation_ar": "بيان أنّ المتجر أبعد من الحديقة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8501d134e7b7b0f016de857a5da87b9ecfacce704b181105720d5aaa5447510d.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 27,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/aa899a05352ec10dea5a7f2e542c3a7a3354b6c2acd565f8cae9b0eadce429d5.mp3"
+    },
+    {
+      "id": "ara-a2-v0028",
+      "course_id": "arabic-a2",
+      "word": "هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.",
+      "translation": "This house has a lower price.",
+      "translation_ar": "وصف البيت بأنّ سعره أقلّ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هَذَا الْبَيْتُ أَقَلُّ ثَمَنًا.",
+      "example_translation": "This house has a lower price.",
+      "example_translation_ar": "وصف البيت بأنّ سعره أقلّ.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4c15549921b4370ce1adc64b98cbfc74b7ece7aea6b641133dd4a7b6ffd8343e.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 28,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8280241fbe6641ce39d3fb8d0b114494673cde77730d65dd249767128e4b9e7b.mp3"
+    },
+    {
+      "id": "ara-a2-v0029",
+      "course_id": "arabic-a2",
+      "word": "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+      "translation": "The kitchen is brighter.",
+      "translation_ar": "وصف المطبخ بأنّ الضوء فيه أكثر.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "الْمَطْبَخُ أَكْثَرُ إِضَاءَةً.",
+      "example_translation": "The kitchen is brighter.",
+      "example_translation_ar": "وصف المطبخ بأنّ الضوء فيه أكثر.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a716f64d1f256e804f215b64425764a208345dbc8e6edc6beb55488add770a9c.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 29,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4695237d23a198e6ad93cb2f5c91c88608d57d3334d9449598d0a1c5931c821e.mp3"
+    },
+    {
+      "id": "ara-a2-v0030",
+      "course_id": "arabic-a2",
+      "word": "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+      "translation": "This chair is more comfortable.",
+      "translation_ar": "وصف الكرسيّ بأنّه يمنح راحة أكبر.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً.",
+      "example_translation": "This chair is more comfortable.",
+      "example_translation_ar": "وصف الكرسيّ بأنّه يمنح راحة أكبر.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a5ca3ab3bf125c159c34758a2258b583008029ea4a20a8f8e3a77dd94ebbce9a.mp3",
+      "tags": [
+        "a2",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 30,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ff0125fb09b8e9a0be734c389e9a66e35c32158ef9a6d529649b0f0774f41748.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "ara-a2-u02-gb",
+    "unit_id": "ara-a2-u02",
+    "title": "Home and Neighborhood — A2",
+    "title_ar": "البيت والحيّ — ⁨A2⁩",
+    "grammar_notes": "Use أَفْعَلُ + مِنْ for comparison: أَكْبَرُ مِنْ. For a definite superlative, use forms such as الْأَكْبَرُ or an idafa such as أَفْضَلُ مَكَانٍ. In these comparative examples, the أَفْعَل form before مِنْ stays masculine singular even when describing a feminine noun.\n\nExamples\nهَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ. — This apartment is bigger than that one. — مقارنة الشقّتين وبيان أنّ هذه أكبر.\nلَا، إِيجَارُهَا أَغْلَى. — No, its rent is more expensive. — الإجابة بأنّ ثمن الإيجار أعلى.\nغُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ. — My room is smaller than your room. (to a man) — مقارنة الغرفتين والحديث إلى رجل.\nهَذَا أَفْضَلُ مَكَانٍ لَنَا. — This is the best place for us. — اختيار المكان الأنسب لنا.\nهَذَا الْبَيْتُ أَقَلُّ ثَمَنًا. — This house has a lower price. — وصف البيت بأنّ سعره أقلّ.\nهَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً. — This chair is more comfortable. — وصف الكرسيّ بأنّه يمنح راحة أكبر.\n\nPractice tip\nChange one feature at a time. Compare the form and meaning with the examples before building your own sentence.",
+    "grammar_notes_ar": "استخدم اسم التفضيل على وزن أَفْعَل ثمّ مِنْ للمقارنة، مثل أَكْبَرُ مِنْ. للتفضيل بين مجموعة نستخدم الصيغة المعرّفة أو الإضافة، مثل الْأَكْبَرُ أو أَفْضَلُ مَكَانٍ. يبقى اسم التفضيل مع مِنْ في هذه الأمثلة بصيغة المفرد المذكّر، ولو كان الاسم الموصوف مؤنّثًا.\n\nأمثلة\nهَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ. — مقارنة الشقّتين وبيان أنّ هذه أكبر.\nلَا، إِيجَارُهَا أَغْلَى. — الإجابة بأنّ ثمن الإيجار أعلى.\nغُرْفَتِي أَصْغَرُ مِنْ غُرْفَتِكَ. — مقارنة الغرفتين والحديث إلى رجل.\nهَذَا أَفْضَلُ مَكَانٍ لَنَا. — اختيار المكان الأنسب لنا.\nهَذَا الْبَيْتُ أَقَلُّ ثَمَنًا. — وصف البيت بأنّ سعره أقلّ.\nهَذَا الْكُرْسِيُّ أَكْثَرُ رَاحَةً. — وصف الكرسيّ بأنّه يمنح راحة أكبر.\n\nللتدرّب\nغيّر عنصرًا واحدًا في كلّ مرّة. قارن الصيغة والمعنى بالأمثلة قبل تكوين جملتك.",
+    "key_phrases": [
+      {
+        "phrase": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+        "translation": "Which of the two apartments is bigger?",
+        "translation_ar": "سؤال عن الشقّة الأكبر بين شقّتين.",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8fea2a9d153692ea19b2f9606db450c31720591e2ab7e5c85e3ef077087ef9c.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fa362936cb4c01d042232b508e7c80eefae3e5c507903f7d12de7121b3d95c27.mp3"
+      },
+      {
+        "phrase": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+        "translation": "This apartment is bigger than that one.",
+        "translation_ar": "مقارنة الشقّتين وبيان أنّ هذه أكبر.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/75a4dfaac7040acf44c267b2eec8312f2868805638bdb2d2e147b8b4b78fe646.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/76d53aff7e1f0e2a46029dd9efe41eefa91deeb959651fd22e3f2f58a2afff20.mp3"
+      },
+      {
+        "phrase": "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+        "translation": "Is its rent cheaper?",
+        "translation_ar": "سؤال عن انخفاض ثمن الإيجار.",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/be1173ab4a18a2d149197cf5c1c941bbd01df8f20ecb999c40fdfb77fc5d65d2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/50ae589e8937a0e69845676b18981d5b3dac90f473c744d9b5a49ebb1228d5a8.mp3"
+      },
+      {
+        "phrase": "لَا، إِيجَارُهَا أَغْلَى.",
+        "translation": "No, its rent is more expensive.",
+        "translation_ar": "الإجابة بأنّ ثمن الإيجار أعلى.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/182388bdb74b6548532cba8f7ccccfde3632b8b5162d96a2320564e8f3b696d5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/12ae7de21a72cebda050e672f14cae3ae0f36a5f33a8843e7a1e1091ef30614c.mp3"
+      },
+      {
+        "phrase": "هَلْ حَيُّهَا أَهْدَأُ؟",
+        "translation": "Is its neighborhood quieter?",
+        "translation_ar": "سؤال عن هدوء الحيّ.",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/047bb926a18bf14d92bbfee854ca51f8935fc9a4900799f7246393a19c11ac48.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ff4a0effc4c599c4d80da1dbb42caefb471a50c04e640fb80b3229182f6c6331.mp3"
+      },
+      {
+        "phrase": "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+        "translation": "Yes, its neighborhood is quieter.",
+        "translation_ar": "تأكيد أنّ الحيّ أكثر هدوءًا.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/901c0cb66d696fc0719752a0d2a80a87757660b8b9712f26272bf6a6d53f80c1.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eec5ddee93e7d2fa644f1cdf590843e2a60656fa3a3fbc9a6b253e236e5f2fa2.mp3"
+      },
+      {
+        "phrase": "هَلْ هِيَ قَرِيبَةٌ مِنَ الْمَحَطَّةِ؟",
+        "translation": "Is it near the station?",
+        "translation_ar": "سؤال عن القرب من المحطّة.",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6f895ddb9c0e54b694e94073e1a199002914f435434ce1b12f5144bf24b954a0.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/54c8e9d40a58f319c59ef9b0fbcb920de964bf706e0b78af7c817c4dcefbe54a.mp3"
+      },
+      {
+        "phrase": "هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+        "translation": "It is closer to the station than my home.",
+        "translation_ar": "بيان أنّ الشقّة أقرب إلى المحطّة من بيت المتكلّمة.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5d7562298320d785684f6c1676600ae569ed2c06a40d1787b2c768ad4f6ec9ca.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/3c90fc49820b9d735a0a6a16433020d3a1f9d2b6b6b045f14c5aa93a601c2b9c.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+        "translation": "سؤال عن الشقّة الأكبر بين شقّتين.",
+        "translation_ar": "سؤال عن الشقّة الأكبر بين شقّتين.",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8fea2a9d153692ea19b2f9606db450c31720591e2ab7e5c85e3ef077087ef9c.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fa362936cb4c01d042232b508e7c80eefae3e5c507903f7d12de7121b3d95c27.mp3"
+      },
+      {
+        "phrase": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+        "translation": "مقارنة الشقّتين وبيان أنّ هذه أكبر.",
+        "translation_ar": "مقارنة الشقّتين وبيان أنّ هذه أكبر.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/75a4dfaac7040acf44c267b2eec8312f2868805638bdb2d2e147b8b4b78fe646.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/76d53aff7e1f0e2a46029dd9efe41eefa91deeb959651fd22e3f2f58a2afff20.mp3"
+      },
+      {
+        "phrase": "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+        "translation": "سؤال عن انخفاض ثمن الإيجار.",
+        "translation_ar": "سؤال عن انخفاض ثمن الإيجار.",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/be1173ab4a18a2d149197cf5c1c941bbd01df8f20ecb999c40fdfb77fc5d65d2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/50ae589e8937a0e69845676b18981d5b3dac90f473c744d9b5a49ebb1228d5a8.mp3"
+      },
+      {
+        "phrase": "لَا، إِيجَارُهَا أَغْلَى.",
+        "translation": "الإجابة بأنّ ثمن الإيجار أعلى.",
+        "translation_ar": "الإجابة بأنّ ثمن الإيجار أعلى.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/182388bdb74b6548532cba8f7ccccfde3632b8b5162d96a2320564e8f3b696d5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/12ae7de21a72cebda050e672f14cae3ae0f36a5f33a8843e7a1e1091ef30614c.mp3"
+      },
+      {
+        "phrase": "هَلْ حَيُّهَا أَهْدَأُ؟",
+        "translation": "سؤال عن هدوء الحيّ.",
+        "translation_ar": "سؤال عن هدوء الحيّ.",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/047bb926a18bf14d92bbfee854ca51f8935fc9a4900799f7246393a19c11ac48.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ff4a0effc4c599c4d80da1dbb42caefb471a50c04e640fb80b3229182f6c6331.mp3"
+      },
+      {
+        "phrase": "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+        "translation": "تأكيد أنّ الحيّ أكثر هدوءًا.",
+        "translation_ar": "تأكيد أنّ الحيّ أكثر هدوءًا.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/901c0cb66d696fc0719752a0d2a80a87757660b8b9712f26272bf6a6d53f80c1.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/eec5ddee93e7d2fa644f1cdf590843e2a60656fa3a3fbc9a6b253e236e5f2fa2.mp3"
+      },
+      {
+        "phrase": "هَلْ هِيَ قَرِيبَةٌ مِنَ الْمَحَطَّةِ؟",
+        "translation": "سؤال عن القرب من المحطّة.",
+        "translation_ar": "سؤال عن القرب من المحطّة.",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6f895ddb9c0e54b694e94073e1a199002914f435434ce1b12f5144bf24b954a0.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/54c8e9d40a58f319c59ef9b0fbcb920de964bf706e0b78af7c817c4dcefbe54a.mp3"
+      },
+      {
+        "phrase": "هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+        "translation": "بيان أنّ الشقّة أقرب إلى المحطّة من بيت المتكلّمة.",
+        "translation_ar": "بيان أنّ الشقّة أقرب إلى المحطّة من بيت المتكلّمة.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5d7562298320d785684f6c1676600ae569ed2c06a40d1787b2c768ad4f6ec9ca.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/3c90fc49820b9d735a0a6a16433020d3a1f9d2b6b6b045f14c5aa93a601c2b9c.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "title": "Home and Neighborhood",
+        "text": "Connect the new pattern with familiar everyday language."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "title": "البيت والحيّ",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ]
+  },
+  "story": {
+    "id": "read-ara-a2-u02-01",
+    "title": "A Quieter Neighborhood",
+    "title_ar": "حيّ أهدأ",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+    "cast": [
+      {
+        "name": "مازن",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "name": "ليلى",
+        "age": 28,
+        "voice_index": 1,
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-ara-a2-u02-01-ln01",
+        "speaker": "مازن",
+        "text": "أَيُّ الشَّقَّتَيْنِ أَكْبَرُ؟",
+        "translation": "سؤال عن الشقّة الأكبر بين شقّتين.",
+        "translation_en": "Which of the two apartments is bigger?",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8fea2a9d153692ea19b2f9606db450c31720591e2ab7e5c85e3ef077087ef9c.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fa362936cb4c01d042232b508e7c80eefae3e5c507903f7d12de7121b3d95c27.mp3",
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "id": "read-ara-a2-u02-01-ln02",
+        "speaker": "ليلى",
+        "text": "هَذِهِ الشَّقَّةُ أَكْبَرُ مِنْ تِلْكَ.",
+        "translation": "مقارنة الشقّتين وبيان أنّ هذه أكبر.",
+        "translation_en": "This apartment is bigger than that one.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/75a4dfaac7040acf44c267b2eec8312f2868805638bdb2d2e147b8b4b78fe646.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/76d53aff7e1f0e2a46029dd9efe41eefa91deeb959651fd22e3f2f58a2afff20.mp3",
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      },
+      {
+        "id": "read-ara-a2-u02-01-ln03",
+        "speaker": "مازن",
+        "text": "هَلْ إِيجَارُهَا أَرْخَصُ؟",
+        "translation": "سؤال عن انخفاض ثمن الإيجار.",
+        "translation_en": "Is its rent cheaper?",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/be1173ab4a18a2d149197cf5c1c941bbd01df8f20ecb999c40fdfb77fc5d65d2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/50ae589e8937a0e69845676b18981d5b3dac90f473c744d9b5a49ebb1228d5a8.mp3",
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "id": "read-ara-a2-u02-01-ln04",
+        "speaker": "ليلى",
+        "text": "لَا، إِيجَارُهَا أَغْلَى.",
+        "translation": "الإجابة بأنّ ثمن الإيجار أعلى.",
+        "translation_en": "No, its rent is more expensive.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/182388bdb74b6548532cba8f7ccccfde3632b8b5162d96a2320564e8f3b696d5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/12ae7de21a72cebda050e672f14cae3ae0f36a5f33a8843e7a1e1091ef30614c.mp3",
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      },
+      {
+        "id": "read-ara-a2-u02-01-ln05",
+        "speaker": "مازن",
+        "text": "هَلْ حَيُّهَا أَهْدَأُ؟",
+        "translation": "سؤال عن هدوء الحيّ.",
+        "translation_en": "Is its neighborhood quieter?",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/047bb926a18bf14d92bbfee854ca51f8935fc9a4900799f7246393a19c11ac48.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ff4a0effc4c599c4d80da1dbb42caefb471a50c04e640fb80b3229182f6c6331.mp3",
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "id": "read-ara-a2-u02-01-ln06",
+        "speaker": "ليلى",
+        "text": "نَعَمْ، حَيُّهَا أَهْدَأُ.",
+        "translation": "تأكيد أنّ الحيّ أكثر هدوءًا.",
+        "translation_en": "Yes, its neighborhood is quieter.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/901c0cb66d696fc0719752a0d2a80a87757660b8b9712f26272bf6a6d53f80c1.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/eec5ddee93e7d2fa644f1cdf590843e2a60656fa3a3fbc9a6b253e236e5f2fa2.mp3",
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      },
+      {
+        "id": "read-ara-a2-u02-01-ln07",
+        "speaker": "مازن",
+        "text": "هَلْ هِيَ قَرِيبَةٌ مِنَ الْمَحَطَّةِ؟",
+        "translation": "سؤال عن القرب من المحطّة.",
+        "translation_en": "Is it near the station?",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6f895ddb9c0e54b694e94073e1a199002914f435434ce1b12f5144bf24b954a0.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/54c8e9d40a58f319c59ef9b0fbcb920de964bf706e0b78af7c817c4dcefbe54a.mp3",
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "id": "read-ara-a2-u02-01-ln08",
+        "speaker": "ليلى",
+        "text": "هِيَ أَقْرَبُ إِلَى الْمَحَطَّةِ مِنْ بَيْتِي.",
+        "translation": "بيان أنّ الشقّة أقرب إلى المحطّة من بيت المتكلّمة.",
+        "translation_en": "It is closer to the station than my home.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/5d7562298320d785684f6c1676600ae569ed2c06a40d1787b2c768ad4f6ec9ca.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/3c90fc49820b9d735a0a6a16433020d3a1f9d2b6b6b045f14c5aa93a601c2b9c.mp3",
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      }
+    ],
+    "questions": [
+      {
+        "en": "What does ليلى say in line 2?",
+        "ar": "ماذا يقول ليلى في السطر 2؟",
+        "options_en": [
+          "This apartment is bigger than that one.",
+          "No, its rent is more expensive.",
+          "Yes, its neighborhood is quieter."
+        ],
+        "options_ar": [
+          "مقارنة الشقّتين وبيان أنّ هذه أكبر.",
+          "الإجابة بأنّ ثمن الإيجار أعلى.",
+          "تأكيد أنّ الحيّ أكثر هدوءًا."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "What does ليلى say in line 4?",
+        "ar": "ماذا يقول ليلى في السطر 4؟",
+        "options_en": [
+          "Yes, its neighborhood is quieter.",
+          "It is closer to the station than my home.",
+          "No, its rent is more expensive."
+        ],
+        "options_ar": [
+          "تأكيد أنّ الحيّ أكثر هدوءًا.",
+          "بيان أنّ الشقّة أقرب إلى المحطّة من بيت المتكلّمة.",
+          "الإجابة بأنّ ثمن الإيجار أعلى."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "What does ليلى say in line 8?",
+        "ar": "ماذا يقول ليلى في السطر 8؟",
+        "options_en": [
+          "No, its rent is more expensive.",
+          "It is closer to the station than my home.",
+          "This apartment is bigger than that one."
+        ],
+        "options_ar": [
+          "الإجابة بأنّ ثمن الإيجار أعلى.",
+          "بيان أنّ الشقّة أقرب إلى المحطّة من بيت المتكلّمة.",
+          "مقارنة الشقّتين وبيان أنّ هذه أكبر."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 2: four new lessons; earlier unit preserved",
+    "planned_units": 12,
+    "published_units_after_release": 2,
+    "full_level_complete": false
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false
+  },
+  "audio_policy": {
+    "primary_voice": "rPNcQ53R703tTmtue1AT",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

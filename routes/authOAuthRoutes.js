@@ -28,13 +28,7 @@ async function twoFactorChallenge(user) {
   const User2FA = require('../services/user2faService');
   const { enabled } = await User2FA.status(user.id);
   if (!enabled) return null;
-  const jwt = require('jsonwebtoken');
-  const tempToken = jwt.sign(
-    { userId: user.id, pending2FA: true },
-    process.env.JWT_SECRET,
-    { expiresIn: '10m' }
-  );
-  return { requires2FA: true, tempToken, username: user.username };
+  return require('../services/sessionTokens').challenge(user);
 }
 
 // ── Google: verify ID token ──────────────────────
@@ -48,7 +42,7 @@ router.post('/google', oauthLimiter, async (req, res) => {
     // Accounts with 2FA still need the second factor after Google/Apple.
     const challenge = await twoFactorChallenge(user);
     if (challenge) return res.status(202).json(challenge);
-    const token = Google.issueToken(user);
+    const token = await Google.issueToken(user);
 
     // Welcome notification + email for brand-new signups
     setImmediate(async () => {
@@ -86,7 +80,7 @@ router.post('/apple', oauthLimiter, async (req, res) => {
     // Accounts with 2FA still need the second factor after Google/Apple.
     const challenge = await twoFactorChallenge(user);
     if (challenge) return res.status(202).json(challenge);
-    const token = Apple.issueToken(user);
+    const token = await Apple.issueToken(user);
 
     setImmediate(async () => {
       try {
@@ -120,7 +114,7 @@ router.get('/providers', async (req, res) => {
     ]);
     res.json({
       google: { enabled: g.enabled && !!g.clientId },
-      apple: { enabled: a.enabled && !!a.serviceId },
+      apple: { enabled: a.enabled && !!a.serviceId && !!a.redirectUri },
       recaptcha: { enabled: r.enabled, siteKey: r.siteKey },
     });
   } catch (e) { res.status(500).json({ error: e.message }); }
@@ -141,9 +135,22 @@ router.get('/apple/client-id', async (req, res) => {
     res.json({
       clientId: s.serviceId || null,
       redirectUri: s.redirectUri || null,
-      enabled: s.enabled && !!s.serviceId,
+      mobileRedirectUri: 'https://realtime.erydu.com/api/auth/apple/mobile-callback',
+      nativeBundleId: 'com.erydu.book',
+      enabled: s.enabled && !!s.serviceId && !!s.redirectUri,
     });
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
+// Android Apple SDK returns through a fixed, app-specific intent. Never log credentials.
+router.post('/apple/mobile-callback', express.urlencoded({ extended: false, limit: '16kb' }), (req, res) => {
+  const fields = ['code', 'id_token', 'state', 'user', 'error', 'error_description'];
+  const query = new URLSearchParams();
+  for (const key of fields) {
+    if (typeof req.body?.[key] === 'string') query.set(key, req.body[key]);
+  }
+  res.set('Cache-Control', 'no-store');
+  res.set('Referrer-Policy', 'no-referrer');
+  return res.redirect(303, 'intent://callback?' + query.toString() + '#Intent;package=com.erydu.book;scheme=signinwithapple;end');
+});
 module.exports = router;

@@ -1,0 +1,41 @@
+[
+  {
+    "signature": "[\"ja-JP\",\"3JDquces8E8bkmvbh6Bc\",\"病院に電話をしますか。\"]",
+    "key": "9ead740b5ea347c6fea88c8f7f11d8969da52f251306ec0ceb057ce87599477e",
+    "locale": "ja-JP",
+    "text": "病院に電話をしますか。",
+    "voice": "3JDquces8E8bkmvbh6Bc",
+    "raw_file": "/home/eryducom/audio-work/all-level2-20261015/japanese-unit07/audio/430f10660abb82371bf386b799b0a1af73784e70dd4392de97c87e5306dd1f12.mp3",
+    "reused": false,
+    "dest": "/home/eryducom/realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9ead740b5ea347c6fea88c8f7f11d8969da52f251306ec0ceb057ce87599477e.mp3",
+    "url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9ead740b5ea347c6fea88c8f7f11d8969da52f251306ec0ceb057ce87599477e.mp3",
+    "variant": "3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1",
+    "rate": 1,
+    "provider": "ElevenLabs",
+    "model_id": "eleven_multilingual_v2",
+    "licence": "Existing paid ElevenLabs plan",
+    "source_sha256": "a9d4ebaec817928d34dd5934fc663248061ef79654f46e48eeb1e2a01d2de570",
+    "sha256": "f406262c444a4ec47e934cd6d83eb94b6e20ba5d0e87059b49436660f1ffdb72",
+    "processing": "mono 44.1kHz 128kbps MP3; loudnorm -18 LUFS / -1.5dBTP",
+    "human_pronunciation_review": false
+  },
+  {
+    "signature": "[\"ja-JP\",\"3JDquces8E8bkmvbh6Bc\",\"病院に電話をしますか。\"]:slow",
+    "key": "6f53e7dc1ba762576d8e97c988e7a4729dc9e48440c7ab8c5eb8bf8dd8c08cc0",
+    "locale": "ja-JP",
+    "text": "病院に電話をしますか。",
+    "voice": "3JDquces8E8bkmvbh6Bc",
+    "source": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9ead740b5ea347c6fea88c8f7f11d8969da52f251306ec0ceb057ce87599477e.mp3",
+    "dest": "/home/eryducom/realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/6f53e7dc1ba762576d8e97c988e7a4729dc9e48440c7ab8c5eb8bf8dd8c08cc0.mp3",
+    "url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/6f53e7dc1ba762576d8e97c988e7a4729dc9e48440c7ab8c5eb8bf8dd8c08cc0.mp3",
+    "variant": "3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1",
+    "rate": 0.75,
+    "derived": true,
+    "provider": "ElevenLabs source; locally derived slow version",
+    "model_id": "eleven_multilingual_v2",
+    "licence": "Existing paid ElevenLabs plan",
+    "sha256": "ad30912e5823200e8f8510ec7d6ad7a432fba5827f9b946bc115c3c905257336",
+    "processing": "ffmpeg atempo=0.75, pitch preserved",
+    "human_pronunciation_review": false
+  }
+]

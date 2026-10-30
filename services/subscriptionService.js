@@ -47,7 +47,9 @@ async function getRow(userId) {
 async function isPro(userId) {
   if (!userId) return false;
   const [row, settings] = await Promise.all([getRow(userId), getGameSettings()]);
-  return rowIsPro(row, settings.pro_grace_days);
+  if (rowIsPro(row, settings.pro_grace_days)) return true;
+  const bonus = await require('./contributionBonusService').status(userId, false, r => rowIsPro(r, settings.pro_grace_days));
+  return bonus.active;
 }
 
 async function getPlan(code) {
@@ -75,21 +77,25 @@ async function listPlans({ onlyActive = true } = {}) {
 /** What every client needs to draw "Pro" UI. */
 async function describe(userId) {
   const [row, settings] = await Promise.all([getRow(userId), getGameSettings()]);
-  const pro = rowIsPro(row, settings.pro_grace_days);
+  const basePro = rowIsPro(row, settings.pro_grace_days);
+  const bonus = await require('./contributionBonusService').status(userId, basePro, r => rowIsPro(r, settings.pro_grace_days));
+  const pro = basePro || bonus.active;
   let plan = null;
   if (row && row.plan_code) {
     try { plan = await getPlan(row.plan_code); } catch (_) { /* table missing */ }
   }
   return {
     is_pro: pro,
-    status: row ? row.status : 'none',
-    source: row ? row.source : null,
+    reward_days_pending: bonus.pending_days,
+    reward_expires_at: bonus.expires_at,
+    status: !basePro && bonus.active ? 'active' : row ? row.status : 'none',
+    source: !basePro && bonus.active ? 'contribution_reward' : row ? row.source : null,
     plan_code: row ? row.plan_code : null,
     plan_name_en: plan ? plan.name_en : null,
     plan_name_ar: plan ? plan.name_ar : null,
-    current_period_end: row && row.current_period_end ? new Date(row.current_period_end).toISOString() : null,
+    current_period_end: !basePro && bonus.active ? bonus.expires_at : row && row.current_period_end ? new Date(row.current_period_end).toISOString() : null,
     cancel_at_period_end: !!(row && row.cancel_at_period_end),
-    past_due: !!(row && row.status === 'past_due'),
+    past_due: basePro && !!(row && row.status === 'past_due'),
     features: plan ? parseFeatures(plan.features) : [],
   };
 }

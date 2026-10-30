@@ -1,0 +1,3501 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-DE-LEVEL2-U11",
+  "code": "DE",
+  "course": {
+    "id": "german-a2",
+    "language": "German",
+    "name": "German A2 — Elementary",
+    "name_ar": "الألمانية ⁨A2⁩ — المستوى الثاني",
+    "name_target": "Deutsch A2",
+    "description": "Unpublished curriculum draft. Audio and independent language review are pending.",
+    "description_ar": "مسودة منهج غير منشورة؛ التسجيلات والمراجعة اللغوية المستقلة قيد الإعداد.",
+    "icon": "🇩🇪",
+    "level": "A2",
+    "language_ar": "الألمانية",
+    "level_ar": "⁨A2⁩ · المستوى الثاني",
+    "is_published": 0,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "german-a2",
+  "locale": "de-DE",
+  "units": [
+    {
+      "id": "deu-a2-u11",
+      "course_id": "german-a2",
+      "title": "Opinions and Choices",
+      "title_ar": "الآراء والاختيارات",
+      "title_target": "Meinungen und Entscheidungen",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 11,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "deu-a2-u11-cd1",
+          "en": "Compare two everyday choices.",
+          "ar": "المقارنة بين خيارين من الحياة اليومية."
+        },
+        {
+          "id": "deu-a2-u11-cd2",
+          "en": "Express an opinion or preference politely.",
+          "ar": "التعبير عن رأي أو تفضيل بأسلوب مهذّب."
+        },
+        {
+          "id": "deu-a2-u11-cd3",
+          "en": "Discuss an option and agree on a next step.",
+          "ar": "مناقشة خيار والاتفاق على خطوة تالية."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "deu-a2-u11-l01",
+          "unit_id": "deu-a2-u11",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "Entdecken — Meinungen und Entscheidungen",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Express opinions with Ich finde, dass or Ich denke, dass. Put the conjugated verb at the end of the dass clause. Compare choices with comparative + als, and give reasons with weil.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. عبّر عن الرأي باستخدام ⁨Ich finde, dass⁩ أو ⁨Ich denke, dass.⁩ يأتي الفعل المصرف في نهاية جملة ⁨dass.⁩ قارن الخيارات بصيغة المقارنة ثم ⁨als⁩، وعلّل باستخدام ⁨weil.⁩",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "deu-a2-v0151",
+            "deu-a2-v0152",
+            "deu-a2-v0153",
+            "deu-a2-v0154",
+            "deu-a2-v0155",
+            "deu-a2-v0156",
+            "deu-a2-v0157",
+            "deu-a2-v0158"
+          ],
+          "exercises": [
+            {
+              "id": "deu-a2-u11-l01-ex01",
+              "lesson_id": "deu-a2-u11-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Which flat do you like better?",
+              "options": [
+                "Ich finde, dass die kleine Wohnung praktischer ist.",
+                "Das stimmt, aber sie ist teurer als die kleine.",
+                "Dieser Weg ist kürzer als der andere.",
+                "Welche Wohnung gefällt dir besser?"
+              ],
+              "correct_answer": "Welche Wohnung gefällt dir besser?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "The expression matches the situation: Which flat do you like better?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أي شقة تعجبك أكثر؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Welche Wohnung gefällt dir besser?⁩ — أي شقة تعجبك أكثر؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Ich finde, dass die kleine Wohnung praktischer ist.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/82c1051f7a39421a606127be2acddff97546a786c135e11f0c2beb5bb2e251c8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/cbb5a35a1db9a541c397c21241601b7029f02678e8c4afebfe26b1d41c0a702a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Das stimmt, aber sie ist teurer als die kleine.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f38c60a01188f0d042bd529205803a7be7dad588e80b3042b1fe86288524af17.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/da87335193684c026155fba508443e0ed5816d6696e0d19a350f2e2b3cc9add8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Dieser Weg ist kürzer als der andere.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/9091eba14b500e3b474f45068cfc78a375f43adb75be4ef1eb2544aa0c5f8c02.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/08037acc71cd4391c9dc471aa182cef9eab14a84707bef5c6ddfad2593abfb31.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Welche Wohnung gefällt dir besser?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8a36e9c939a2d61d335630a8fab94d21d54bcbf829418983cd0cc1464b9de45d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/004c188cef2c41a5cf0851825b00ffd14030dc6f042354b0a1d907dcb4aac901.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l01-ex02",
+              "lesson_id": "deu-a2-u11-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Aber die große Wohnung hat einen Balkon.",
+                "Ich finde, dass die kleine Wohnung praktischer ist.",
+                "Ich finde, dass der Preis zu hoch ist."
+              ],
+              "correct_answer": "Ich finde, dass die kleine Wohnung praktischer ist.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/82c1051f7a39421a606127be2acddff97546a786c135e11f0c2beb5bb2e251c8.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0152"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "The recording says: Ich finde, dass die kleine Wohnung praktischer ist.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Ich finde, dass die kleine Wohnung praktischer ist.⁩ — أرى أن الشقة الصغيرة عملية أكثر."
+                },
+                "audio_text": "Ich finde, dass die kleine Wohnung praktischer ist.",
+                "transcript": "Ich finde, dass die kleine Wohnung praktischer ist.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/cbb5a35a1db9a541c397c21241601b7029f02678e8c4afebfe26b1d41c0a702a.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Ich finde, dass die kleine Wohnung praktischer ist.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Aber die große Wohnung hat einen Balkon.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6c1059f0b954f84ec7cb3e21d983a822d4cb7f68df604b76d6a4c2a315b61a0d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/06f1df5d2a590bbfe0cdf318a9d41f715657e00c998c9c3a08cffa4a81190683.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich finde, dass die kleine Wohnung praktischer ist.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/82c1051f7a39421a606127be2acddff97546a786c135e11f0c2beb5bb2e251c8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/cbb5a35a1db9a541c397c21241601b7029f02678e8c4afebfe26b1d41c0a702a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich finde, dass der Preis zu hoch ist.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/760f6fe373f3dfa5ee487e9e03c5464f091313e38adfb0126c5c0d75c6fe428c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/be039d49d32d935629e6d5ae64efbb2eecf12fa07db6e035407a11cf067f7fdc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l01-ex03",
+              "lesson_id": "deu-a2-u11-l01",
+              "type": "fill-blank",
+              "question": "Complete: Ich finde, ___ der Preis zu hoch ist.",
+              "options": [
+                "dass",
+                "wenn",
+                "ob"
+              ],
+              "correct_answer": "dass",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "Correct sentence: Ich finde, dass der Preis zu hoch ist.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Ich finde, ___ der Preis zu hoch ist.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Ich finde, dass der Preis zu hoch ist.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u11-l01-ex04",
+              "lesson_id": "deu-a2-u11-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Why do you find it more practical?",
+              "options": [
+                "Weil sie näher an meinem Arbeitsplatz liegt.",
+                "Ich denke, dass wir beide noch einmal ansehen sollten.",
+                "Warum findest du sie praktischer?"
+              ],
+              "correct_answer": "Warum findest du sie praktischer?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0153"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "This sentence expresses: Why do you find it more practical?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: لماذا تراها عملية أكثر؟",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Warum findest du sie praktischer?⁩ — لماذا تراها عملية أكثر؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d5a4f350b5c6a6f904eefaac333663528479692a8a6d309a16f78b2acf484dd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a5bbfea22ce2269125f9dbf7abb48d5e9f48fdaf617f0bb16aadf15aa262f17f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich denke, dass wir beide noch einmal ansehen sollten.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/e25e6150ddf4166837e112cc987d71c4bc0df45b68e2a147dc4d681b2ef87c9d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a09e0891d0cc18d681f44346e4c60a395ddec4f0b43c064bcc19c3b272148c66.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Warum findest du sie praktischer?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f47e5baa8d34d50677debd847a7ac039fe3f6dd9dd5dda068767dc7b16c715a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/00828588b38e02053ebe16c7c1f6637c674b191f03fc45caff3f2411f1b29ef0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l01-ex05",
+              "lesson_id": "deu-a2-u11-l01",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Welche Wohnung gefällt dir besser?",
+                "أي شقة تعجبك أكثر؟",
+                "Ich finde, dass die kleine Wohnung praktischer ist.",
+                "أرى أن الشقة الصغيرة عملية أكثر.",
+                "Warum findest du sie praktischer?",
+                "لماذا تراها عملية أكثر؟",
+                "Weil sie näher an meinem Arbeitsplatz liegt.",
+                "لأنها أقرب إلى مكان عملي."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0151",
+                  "deu-a2-v0152",
+                  "deu-a2-v0153",
+                  "deu-a2-v0154"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Welche Wohnung gefällt dir besser?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8a36e9c939a2d61d335630a8fab94d21d54bcbf829418983cd0cc1464b9de45d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/004c188cef2c41a5cf0851825b00ffd14030dc6f042354b0a1d907dcb4aac901.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich finde, dass die kleine Wohnung praktischer ist.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/82c1051f7a39421a606127be2acddff97546a786c135e11f0c2beb5bb2e251c8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/cbb5a35a1db9a541c397c21241601b7029f02678e8c4afebfe26b1d41c0a702a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Warum findest du sie praktischer?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f47e5baa8d34d50677debd847a7ac039fe3f6dd9dd5dda068767dc7b16c715a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/00828588b38e02053ebe16c7c1f6637c674b191f03fc45caff3f2411f1b29ef0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d5a4f350b5c6a6f904eefaac333663528479692a8a6d309a16f78b2acf484dd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a5bbfea22ce2269125f9dbf7abb48d5e9f48fdaf617f0bb16aadf15aa262f17f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l01-ex06",
+              "lesson_id": "deu-a2-u11-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Ich finde, dass der Preis zu hoch ist.",
+                "Ich sehe das anders.",
+                "Weil sie näher an meinem Arbeitsplatz liegt."
+              ],
+              "correct_answer": "Weil sie näher an meinem Arbeitsplatz liegt.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d5a4f350b5c6a6f904eefaac333663528479692a8a6d309a16f78b2acf484dd.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0154"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "The speaker uses: Weil sie näher an meinem Arbeitsplatz liegt.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Weil sie näher an meinem Arbeitsplatz liegt.⁩ — لأنها أقرب إلى مكان عملي."
+                },
+                "audio_text": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                "transcript": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a5bbfea22ce2269125f9dbf7abb48d5e9f48fdaf617f0bb16aadf15aa262f17f.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Ich finde, dass der Preis zu hoch ist.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/760f6fe373f3dfa5ee487e9e03c5464f091313e38adfb0126c5c0d75c6fe428c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/be039d49d32d935629e6d5ae64efbb2eecf12fa07db6e035407a11cf067f7fdc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich sehe das anders.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/294cb286605459dcdba869534102485cbaf92467d0dccf76a57ea2ed6ed92339.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8eb9dfc459eef7f614b3d46996ab0deb363d900eddedad54d825be6ac16b29d1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d5a4f350b5c6a6f904eefaac333663528479692a8a6d309a16f78b2acf484dd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a5bbfea22ce2269125f9dbf7abb48d5e9f48fdaf617f0bb16aadf15aa262f17f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l01-ex07",
+              "lesson_id": "deu-a2-u11-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Dieser Weg ist kürzer ___ der andere.",
+              "options": [
+                "von",
+                "wie",
+                "als"
+              ],
+              "correct_answer": "als",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0152"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "Correct sentence: Dieser Weg ist kürzer als der andere.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Dieser Weg ist kürzer ___ der andere.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Dieser Weg ist kürzer als der andere.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u11-l01-ex08",
+              "lesson_id": "deu-a2-u11-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Ich",
+              "options": [
+                "finde",
+                "dass",
+                "die",
+                "kleine",
+                "Wohnung",
+                "praktischer",
+                "ist",
+                "Ich"
+              ],
+              "correct_answer": "Ich finde dass die kleine Wohnung praktischer ist",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0152"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "The completed sentence is: Ich finde, dass die kleine Wohnung praktischer ist.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Ich⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Ich finde, dass die kleine Wohnung praktischer ist.⁩"
+                },
+                "word_order_tokens": [
+                  "Ich",
+                  "finde",
+                  "dass",
+                  "die",
+                  "kleine",
+                  "Wohnung",
+                  "praktischer",
+                  "ist"
+                ],
+                "accepted": [
+                  "Ich finde, dass die kleine Wohnung praktischer ist."
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l01-ex09",
+              "lesson_id": "deu-a2-u11-l01",
+              "type": "true-false",
+              "question": "Read “Welche Wohnung gefällt dir besser?”. It means: Which flat do you like better?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "The target sentence means: Which flat do you like better?",
+                "ar": {
+                  "question": "اقرأ «⁨Welche Wohnung gef⁩ä⁨llt dir besser?⁩». معناها: أي شقة تعجبك أكثر؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: أي شقة تعجبك أكثر؟"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u11-l01-ex10",
+              "lesson_id": "deu-a2-u11-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: What will you do at the weekend?",
+              "options": [
+                "Ich werde meine Eltern besuchen.",
+                "Wirst du mit dem Zug fahren?",
+                "Ja, wenn ich ein günstiges Ticket finde.",
+                "Was wirst du am Wochenende machen?"
+              ],
+              "correct_answer": "Was wirst du am Wochenende machen?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0136"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "The expression means: What will you do at the weekend?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: ماذا ستفعل في عطلة نهاية الأسبوع؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Was wirst du am Wochenende machen?⁩ — ماذا ستفعل في عطلة نهاية الأسبوع؟"
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u11-l01-ex11",
+              "lesson_id": "deu-a2-u11-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I will visit my parents.",
+              "options": [
+                "Wirst du mit dem Zug fahren?",
+                "Ja, wenn ich ein günstiges Ticket finde.",
+                "Was wirst du am Wochenende machen?",
+                "Ich werde meine Eltern besuchen."
+              ],
+              "correct_answer": "Ich werde meine Eltern besuchen.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0137"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "The expression means: I will visit my parents.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: سأزور والديّ.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ich werde meine Eltern besuchen.⁩ — سأزور والديّ."
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u11-l01-ex12",
+              "lesson_id": "deu-a2-u11-l01",
+              "type": "speak",
+              "question": "Say: Gute Idee, dann können wir besser vergleichen.",
+              "options": [
+                "Gute Idee, dann können wir besser vergleichen."
+              ],
+              "correct_answer": "Gute Idee, dann können wir besser vergleichen.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b33bf69ee0fb45ada16810758747ef2ef4fad7bcec3e8b8e1f9722a5c7b15d06.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0158"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Gute Idee, dann können wir besser vergleichen.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Gute Idee, dann können wir besser vergleichen.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/c6fd75b27e2d5c8b1bfe56e335279719d7d13254cf5dc59f157956c896457720.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Gute Idee, dann können wir besser vergleichen.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "deu-a2-u11-l02",
+          "unit_id": "deu-a2-u11",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "Üben — Meinungen und Entscheidungen",
+          "description": "Build statements and questions and compare the forms. Express opinions with Ich finde, dass or Ich denke, dass. Put the conjugated verb at the end of the dass clause. Compare choices with comparative + als, and give reasons with weil.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. عبّر عن الرأي باستخدام ⁨Ich finde, dass⁩ أو ⁨Ich denke, dass.⁩ يأتي الفعل المصرف في نهاية جملة ⁨dass.⁩ قارن الخيارات بصيغة المقارنة ثم ⁨als⁩، وعلّل باستخدام ⁨weil.⁩",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "deu-a2-v0159",
+            "deu-a2-v0160",
+            "deu-a2-v0161",
+            "deu-a2-v0162"
+          ],
+          "exercises": [
+            {
+              "id": "deu-a2-u11-l02-ex01",
+              "lesson_id": "deu-a2-u11-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I think the price is too high.",
+              "options": [
+                "Denkst du, dass wir genug Zeit haben?",
+                "Warum findest du sie praktischer?",
+                "Ich finde, dass der Preis zu hoch ist.",
+                "Dieser Weg ist kürzer als der andere."
+              ],
+              "correct_answer": "Ich finde, dass der Preis zu hoch ist.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0159"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "The expression matches the situation: I think the price is too high.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أرى أن السعر مرتفع جدًا.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ich finde, dass der Preis zu hoch ist.⁩ — أرى أن السعر مرتفع جدًا."
+                },
+                "option_audio": [
+                  {
+                    "text": "Denkst du, dass wir genug Zeit haben?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/4771f193ef3fdc71041a66c54d00ce4f5f5ab7c5b9f6e938b48872023c7bf552.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2f576e5e02a2c9a2f016f48b3828d2a598b39060b24c50e8985b00ce1206d6dd.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Warum findest du sie praktischer?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f47e5baa8d34d50677debd847a7ac039fe3f6dd9dd5dda068767dc7b16c715a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/00828588b38e02053ebe16c7c1f6637c674b191f03fc45caff3f2411f1b29ef0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich finde, dass der Preis zu hoch ist.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/760f6fe373f3dfa5ee487e9e03c5464f091313e38adfb0126c5c0d75c6fe428c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/be039d49d32d935629e6d5ae64efbb2eecf12fa07db6e035407a11cf067f7fdc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Dieser Weg ist kürzer als der andere.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/9091eba14b500e3b474f45068cfc78a375f43adb75be4ef1eb2544aa0c5f8c02.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/08037acc71cd4391c9dc471aa182cef9eab14a84707bef5c6ddfad2593abfb31.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l02-ex02",
+              "lesson_id": "deu-a2-u11-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Ich sehe das anders.",
+                "Dieser Weg ist kürzer als der andere.",
+                "Ich finde, dass die kleine Wohnung praktischer ist."
+              ],
+              "correct_answer": "Dieser Weg ist kürzer als der andere.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/9091eba14b500e3b474f45068cfc78a375f43adb75be4ef1eb2544aa0c5f8c02.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0160"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "The recording says: Dieser Weg ist kürzer als der andere.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Dieser Weg ist kürzer als der andere.⁩ — هذا الطريق أقصر من الطريق الآخر."
+                },
+                "audio_text": "Dieser Weg ist kürzer als der andere.",
+                "transcript": "Dieser Weg ist kürzer als der andere.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/08037acc71cd4391c9dc471aa182cef9eab14a84707bef5c6ddfad2593abfb31.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Dieser Weg ist kürzer als der andere.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Ich sehe das anders.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/294cb286605459dcdba869534102485cbaf92467d0dccf76a57ea2ed6ed92339.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8eb9dfc459eef7f614b3d46996ab0deb363d900eddedad54d825be6ac16b29d1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Dieser Weg ist kürzer als der andere.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/9091eba14b500e3b474f45068cfc78a375f43adb75be4ef1eb2544aa0c5f8c02.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/08037acc71cd4391c9dc471aa182cef9eab14a84707bef5c6ddfad2593abfb31.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich finde, dass die kleine Wohnung praktischer ist.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/82c1051f7a39421a606127be2acddff97546a786c135e11f0c2beb5bb2e251c8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/cbb5a35a1db9a541c397c21241601b7029f02678e8c4afebfe26b1d41c0a702a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l02-ex03",
+              "lesson_id": "deu-a2-u11-l02",
+              "type": "fill-blank",
+              "question": "Complete: Dieser Weg ist kürzer ___ der andere.",
+              "options": [
+                "als",
+                "wie",
+                "von"
+              ],
+              "correct_answer": "als",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0159"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "Correct sentence: Dieser Weg ist kürzer als der andere.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Dieser Weg ist kürzer ___ der andere.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Dieser Weg ist kürzer als der andere.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u11-l02-ex04",
+              "lesson_id": "deu-a2-u11-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: In my opinion, the bus is more comfortable.",
+              "options": [
+                "Ich bin mit diesem Vorschlag einverstanden.",
+                "Wir wählen die günstigere Möglichkeit.",
+                "Meiner Meinung nach ist der Bus bequemer."
+              ],
+              "correct_answer": "Meiner Meinung nach ist der Bus bequemer.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0161"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "This sentence expresses: In my opinion, the bus is more comfortable.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: في رأيي، الحافلة أكثر راحة.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Meiner Meinung nach ist der Bus bequemer.⁩ — في رأيي، الحافلة أكثر راحة."
+                },
+                "option_audio": [
+                  {
+                    "text": "Ich bin mit diesem Vorschlag einverstanden.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f65df5a1ffe2822a3f4cb94ba61166be0815643c403ed597625cdf575e080638.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/7222d7aa66141184186027ed37996fa6716ef7d8bf454106cfbae4df60d41c5f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Wir wählen die günstigere Möglichkeit.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b1dfbd2f33cfbc581eaf1b2769d28f49c8d5e7557161bb72194e6948f848becf.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6d5b5e733d64d730352bb8442c484504064c754dd8d8cc12a76b198590fb140a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Meiner Meinung nach ist der Bus bequemer.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2a92745fc32e567253aa9f8a0bb4cac94496f426c557b6facd15d6a9a045ac24.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/76e8687cb6893c399b4afa2518bfbc195f0514a52598d67d958415597033e475.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l02-ex05",
+              "lesson_id": "deu-a2-u11-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Ich finde, dass der Preis zu hoch ist.",
+                "أرى أن السعر مرتفع جدًا.",
+                "Dieser Weg ist kürzer als der andere.",
+                "هذا الطريق أقصر من الطريق الآخر.",
+                "Meiner Meinung nach ist der Bus bequemer.",
+                "في رأيي، الحافلة أكثر راحة.",
+                "Ich bin mit diesem Vorschlag einverstanden.",
+                "أوافق على هذا الاقتراح."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0159",
+                  "deu-a2-v0160",
+                  "deu-a2-v0161",
+                  "deu-a2-v0162"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Ich finde, dass der Preis zu hoch ist.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/760f6fe373f3dfa5ee487e9e03c5464f091313e38adfb0126c5c0d75c6fe428c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/be039d49d32d935629e6d5ae64efbb2eecf12fa07db6e035407a11cf067f7fdc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Dieser Weg ist kürzer als der andere.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/9091eba14b500e3b474f45068cfc78a375f43adb75be4ef1eb2544aa0c5f8c02.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/08037acc71cd4391c9dc471aa182cef9eab14a84707bef5c6ddfad2593abfb31.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Meiner Meinung nach ist der Bus bequemer.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2a92745fc32e567253aa9f8a0bb4cac94496f426c557b6facd15d6a9a045ac24.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/76e8687cb6893c399b4afa2518bfbc195f0514a52598d67d958415597033e475.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich bin mit diesem Vorschlag einverstanden.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f65df5a1ffe2822a3f4cb94ba61166be0815643c403ed597625cdf575e080638.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/7222d7aa66141184186027ed37996fa6716ef7d8bf454106cfbae4df60d41c5f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l02-ex06",
+              "lesson_id": "deu-a2-u11-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Ich finde, dass die kleine Wohnung praktischer ist.",
+                "Das stimmt, aber sie ist teurer als die kleine.",
+                "Ich bin mit diesem Vorschlag einverstanden."
+              ],
+              "correct_answer": "Ich bin mit diesem Vorschlag einverstanden.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f65df5a1ffe2822a3f4cb94ba61166be0815643c403ed597625cdf575e080638.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0162"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "The speaker uses: Ich bin mit diesem Vorschlag einverstanden.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Ich bin mit diesem Vorschlag einverstanden.⁩ — أوافق على هذا الاقتراح."
+                },
+                "audio_text": "Ich bin mit diesem Vorschlag einverstanden.",
+                "transcript": "Ich bin mit diesem Vorschlag einverstanden.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/7222d7aa66141184186027ed37996fa6716ef7d8bf454106cfbae4df60d41c5f.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Ich bin mit diesem Vorschlag einverstanden.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Ich finde, dass die kleine Wohnung praktischer ist.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/82c1051f7a39421a606127be2acddff97546a786c135e11f0c2beb5bb2e251c8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/cbb5a35a1db9a541c397c21241601b7029f02678e8c4afebfe26b1d41c0a702a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Das stimmt, aber sie ist teurer als die kleine.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f38c60a01188f0d042bd529205803a7be7dad588e80b3042b1fe86288524af17.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/da87335193684c026155fba508443e0ed5816d6696e0d19a350f2e2b3cc9add8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich bin mit diesem Vorschlag einverstanden.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f65df5a1ffe2822a3f4cb94ba61166be0815643c403ed597625cdf575e080638.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/7222d7aa66141184186027ed37996fa6716ef7d8bf454106cfbae4df60d41c5f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l02-ex07",
+              "lesson_id": "deu-a2-u11-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Denkst du, dass wir genug Zeit ___?",
+              "options": [
+                "habt",
+                "hat",
+                "haben"
+              ],
+              "correct_answer": "haben",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0160"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "Correct sentence: Denkst du, dass wir genug Zeit haben?",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Denkst du, dass wir genug Zeit ___?⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Denkst du, dass wir genug Zeit haben?⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u11-l02-ex08",
+              "lesson_id": "deu-a2-u11-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Dieser",
+              "options": [
+                "Weg",
+                "ist",
+                "kürzer",
+                "als",
+                "der",
+                "andere",
+                "Dieser"
+              ],
+              "correct_answer": "Dieser Weg ist kürzer als der andere",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0160"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "The completed sentence is: Dieser Weg ist kürzer als der andere.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Dieser⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Dieser Weg ist kürzer als der andere.⁩"
+                },
+                "word_order_tokens": [
+                  "Dieser",
+                  "Weg",
+                  "ist",
+                  "kürzer",
+                  "als",
+                  "der",
+                  "andere"
+                ],
+                "accepted": [
+                  "Dieser Weg ist kürzer als der andere."
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l02-ex09",
+              "lesson_id": "deu-a2-u11-l02",
+              "type": "true-false",
+              "question": "Read “Ich finde, dass der Preis zu hoch ist.”. It means: I think the small flat is more practical.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0159"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "The target sentence means: I think the price is too high.",
+                "ar": {
+                  "question": "اقرأ «⁨Ich finde, dass der Preis zu hoch ist.⁩». معناها: أرى أن الشقة الصغيرة عملية أكثر.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: أرى أن السعر مرتفع جدًا."
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u11-l02-ex10",
+              "lesson_id": "deu-a2-u11-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Will you travel by train?",
+              "options": [
+                "Ja, wenn ich ein günstiges Ticket finde.",
+                "Was wirst du am Wochenende machen?",
+                "Ich werde meine Eltern besuchen.",
+                "Wirst du mit dem Zug fahren?"
+              ],
+              "correct_answer": "Wirst du mit dem Zug fahren?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0138"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "The expression means: Will you travel by train?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل ستسافر بالقطار؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Wirst du mit dem Zug fahren?⁩ — هل ستسافر بالقطار؟"
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u11-l02-ex11",
+              "lesson_id": "deu-a2-u11-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, if I find an inexpensive ticket.",
+              "options": [
+                "Was wirst du am Wochenende machen?",
+                "Ich werde meine Eltern besuchen.",
+                "Wirst du mit dem Zug fahren?",
+                "Ja, wenn ich ein günstiges Ticket finde."
+              ],
+              "correct_answer": "Ja, wenn ich ein günstiges Ticket finde.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0139"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "The expression means: Yes, if I find an inexpensive ticket.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، إذا وجدت تذكرة بسعر مناسب.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ja, wenn ich ein günstiges Ticket finde.⁩ — نعم، إذا وجدت تذكرة بسعر مناسب."
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u11-l02-ex12",
+              "lesson_id": "deu-a2-u11-l02",
+              "type": "speak",
+              "question": "Say: Weil sie näher an meinem Arbeitsplatz liegt.",
+              "options": [
+                "Weil sie näher an meinem Arbeitsplatz liegt."
+              ],
+              "correct_answer": "Weil sie näher an meinem Arbeitsplatz liegt.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d5a4f350b5c6a6f904eefaac333663528479692a8a6d309a16f78b2acf484dd.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0154"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Weil sie näher an meinem Arbeitsplatz liegt.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a5bbfea22ce2269125f9dbf7abb48d5e9f48fdaf617f0bb16aadf15aa262f17f.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "deu-a2-u11-l03",
+          "unit_id": "deu-a2-u11",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "Anwenden — Meinungen und Entscheidungen",
+          "description": "Use the expressions in a short polite conversation. Express opinions with Ich finde, dass or Ich denke, dass. Put the conjugated verb at the end of the dass clause. Compare choices with comparative + als, and give reasons with weil.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. عبّر عن الرأي باستخدام ⁨Ich finde, dass⁩ أو ⁨Ich denke, dass.⁩ يأتي الفعل المصرف في نهاية جملة ⁨dass.⁩ قارن الخيارات بصيغة المقارنة ثم ⁨als⁩، وعلّل باستخدام ⁨weil.⁩",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "deu-a2-v0163",
+            "deu-a2-v0164",
+            "deu-a2-v0165"
+          ],
+          "exercises": [
+            {
+              "id": "deu-a2-u11-l03-ex01",
+              "lesson_id": "deu-a2-u11-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I see it differently.",
+              "options": [
+                "Ich denke, dass wir beide noch einmal ansehen sollten.",
+                "Ich sehe das anders.",
+                "Denkst du, dass wir genug Zeit haben?",
+                "Warum findest du sie praktischer?"
+              ],
+              "correct_answer": "Ich sehe das anders.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0163"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "The expression matches the situation: I see it differently.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أرى الأمر بصورة مختلفة.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ich sehe das anders.⁩ — أرى الأمر بصورة مختلفة."
+                },
+                "option_audio": [
+                  {
+                    "text": "Ich denke, dass wir beide noch einmal ansehen sollten.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/e25e6150ddf4166837e112cc987d71c4bc0df45b68e2a147dc4d681b2ef87c9d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a09e0891d0cc18d681f44346e4c60a395ddec4f0b43c064bcc19c3b272148c66.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich sehe das anders.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/294cb286605459dcdba869534102485cbaf92467d0dccf76a57ea2ed6ed92339.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8eb9dfc459eef7f614b3d46996ab0deb363d900eddedad54d825be6ac16b29d1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Denkst du, dass wir genug Zeit haben?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/4771f193ef3fdc71041a66c54d00ce4f5f5ab7c5b9f6e938b48872023c7bf552.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2f576e5e02a2c9a2f016f48b3828d2a598b39060b24c50e8985b00ce1206d6dd.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Warum findest du sie praktischer?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f47e5baa8d34d50677debd847a7ac039fe3f6dd9dd5dda068767dc7b16c715a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/00828588b38e02053ebe16c7c1f6637c674b191f03fc45caff3f2411f1b29ef0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l03-ex02",
+              "lesson_id": "deu-a2-u11-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Ich finde, dass die kleine Wohnung praktischer ist.",
+                "Denkst du, dass wir genug Zeit haben?",
+                "Das stimmt, aber sie ist teurer als die kleine."
+              ],
+              "correct_answer": "Denkst du, dass wir genug Zeit haben?",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/4771f193ef3fdc71041a66c54d00ce4f5f5ab7c5b9f6e938b48872023c7bf552.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0164"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "The recording says: Denkst du, dass wir genug Zeit haben?",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Denkst du, dass wir genug Zeit haben?⁩ — هل تعتقد أن لدينا وقتًا كافيًا؟"
+                },
+                "audio_text": "Denkst du, dass wir genug Zeit haben?",
+                "transcript": "Denkst du, dass wir genug Zeit haben?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2f576e5e02a2c9a2f016f48b3828d2a598b39060b24c50e8985b00ce1206d6dd.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Denkst du, dass wir genug Zeit haben?",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Ich finde, dass die kleine Wohnung praktischer ist.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/82c1051f7a39421a606127be2acddff97546a786c135e11f0c2beb5bb2e251c8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/cbb5a35a1db9a541c397c21241601b7029f02678e8c4afebfe26b1d41c0a702a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Denkst du, dass wir genug Zeit haben?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/4771f193ef3fdc71041a66c54d00ce4f5f5ab7c5b9f6e938b48872023c7bf552.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2f576e5e02a2c9a2f016f48b3828d2a598b39060b24c50e8985b00ce1206d6dd.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Das stimmt, aber sie ist teurer als die kleine.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f38c60a01188f0d042bd529205803a7be7dad588e80b3042b1fe86288524af17.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/da87335193684c026155fba508443e0ed5816d6696e0d19a350f2e2b3cc9add8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l03-ex03",
+              "lesson_id": "deu-a2-u11-l03",
+              "type": "fill-blank",
+              "question": "Complete: Denkst du, dass wir genug Zeit ___?",
+              "options": [
+                "haben",
+                "hat",
+                "habt"
+              ],
+              "correct_answer": "haben",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0163"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "Correct sentence: Denkst du, dass wir genug Zeit haben?",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Denkst du, dass wir genug Zeit ___?⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Denkst du, dass wir genug Zeit haben?⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u11-l03-ex04",
+              "lesson_id": "deu-a2-u11-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: We will choose the less expensive option.",
+              "options": [
+                "Welche Wohnung gefällt dir besser?",
+                "Weil sie näher an meinem Arbeitsplatz liegt.",
+                "Wir wählen die günstigere Möglichkeit."
+              ],
+              "correct_answer": "Wir wählen die günstigere Möglichkeit.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0165"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "This sentence expresses: We will choose the less expensive option.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: سنختار الخيار الأقل تكلفة.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Wir wählen die günstigere Möglichkeit.⁩ — سنختار الخيار الأقل تكلفة."
+                },
+                "option_audio": [
+                  {
+                    "text": "Welche Wohnung gefällt dir besser?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8a36e9c939a2d61d335630a8fab94d21d54bcbf829418983cd0cc1464b9de45d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/004c188cef2c41a5cf0851825b00ffd14030dc6f042354b0a1d907dcb4aac901.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d5a4f350b5c6a6f904eefaac333663528479692a8a6d309a16f78b2acf484dd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a5bbfea22ce2269125f9dbf7abb48d5e9f48fdaf617f0bb16aadf15aa262f17f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Wir wählen die günstigere Möglichkeit.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b1dfbd2f33cfbc581eaf1b2769d28f49c8d5e7557161bb72194e6948f848becf.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6d5b5e733d64d730352bb8442c484504064c754dd8d8cc12a76b198590fb140a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l03-ex05",
+              "lesson_id": "deu-a2-u11-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Ich sehe das anders.",
+                "أرى الأمر بصورة مختلفة.",
+                "Denkst du, dass wir genug Zeit haben?",
+                "هل تعتقد أن لدينا وقتًا كافيًا؟",
+                "Wir wählen die günstigere Möglichkeit.",
+                "سنختار الخيار الأقل تكلفة.",
+                "Welche Wohnung gefällt dir besser?",
+                "أي شقة تعجبك أكثر؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0163",
+                  "deu-a2-v0164",
+                  "deu-a2-v0165",
+                  "deu-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Ich sehe das anders.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/294cb286605459dcdba869534102485cbaf92467d0dccf76a57ea2ed6ed92339.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8eb9dfc459eef7f614b3d46996ab0deb363d900eddedad54d825be6ac16b29d1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Denkst du, dass wir genug Zeit haben?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/4771f193ef3fdc71041a66c54d00ce4f5f5ab7c5b9f6e938b48872023c7bf552.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2f576e5e02a2c9a2f016f48b3828d2a598b39060b24c50e8985b00ce1206d6dd.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Wir wählen die günstigere Möglichkeit.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b1dfbd2f33cfbc581eaf1b2769d28f49c8d5e7557161bb72194e6948f848becf.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6d5b5e733d64d730352bb8442c484504064c754dd8d8cc12a76b198590fb140a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Welche Wohnung gefällt dir besser?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8a36e9c939a2d61d335630a8fab94d21d54bcbf829418983cd0cc1464b9de45d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/004c188cef2c41a5cf0851825b00ffd14030dc6f042354b0a1d907dcb4aac901.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l03-ex06",
+              "lesson_id": "deu-a2-u11-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Das stimmt, aber sie ist teurer als die kleine.",
+                "Dieser Weg ist kürzer als der andere.",
+                "Welche Wohnung gefällt dir besser?"
+              ],
+              "correct_answer": "Welche Wohnung gefällt dir besser?",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8a36e9c939a2d61d335630a8fab94d21d54bcbf829418983cd0cc1464b9de45d.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "The speaker uses: Welche Wohnung gefällt dir besser?",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Welche Wohnung gefällt dir besser?⁩ — أي شقة تعجبك أكثر؟"
+                },
+                "audio_text": "Welche Wohnung gefällt dir besser?",
+                "transcript": "Welche Wohnung gefällt dir besser?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/004c188cef2c41a5cf0851825b00ffd14030dc6f042354b0a1d907dcb4aac901.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Welche Wohnung gefällt dir besser?",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Das stimmt, aber sie ist teurer als die kleine.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f38c60a01188f0d042bd529205803a7be7dad588e80b3042b1fe86288524af17.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/da87335193684c026155fba508443e0ed5816d6696e0d19a350f2e2b3cc9add8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Dieser Weg ist kürzer als der andere.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/9091eba14b500e3b474f45068cfc78a375f43adb75be4ef1eb2544aa0c5f8c02.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/08037acc71cd4391c9dc471aa182cef9eab14a84707bef5c6ddfad2593abfb31.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Welche Wohnung gefällt dir besser?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8a36e9c939a2d61d335630a8fab94d21d54bcbf829418983cd0cc1464b9de45d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/004c188cef2c41a5cf0851825b00ffd14030dc6f042354b0a1d907dcb4aac901.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l03-ex07",
+              "lesson_id": "deu-a2-u11-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Die Wohnung ist praktisch, weil sie nah am Bahnhof ___.",
+              "options": [
+                "liegst",
+                "liegen",
+                "liegt"
+              ],
+              "correct_answer": "liegt",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0164"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "Correct sentence: Die Wohnung ist praktisch, weil sie nah am Bahnhof liegt.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Die Wohnung ist praktisch, weil sie nah am Bahnhof ___.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Die Wohnung ist praktisch, weil sie nah am Bahnhof liegt.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u11-l03-ex08",
+              "lesson_id": "deu-a2-u11-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Denkst",
+              "options": [
+                "du",
+                "dass",
+                "wir",
+                "genug",
+                "Zeit",
+                "haben",
+                "Denkst"
+              ],
+              "correct_answer": "Denkst du dass wir genug Zeit haben",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0164"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "The completed sentence is: Denkst du, dass wir genug Zeit haben?",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Denkst⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Denkst du, dass wir genug Zeit haben?⁩"
+                },
+                "word_order_tokens": [
+                  "Denkst",
+                  "du",
+                  "dass",
+                  "wir",
+                  "genug",
+                  "Zeit",
+                  "haben"
+                ],
+                "accepted": [
+                  "Denkst du, dass wir genug Zeit haben?"
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l03-ex09",
+              "lesson_id": "deu-a2-u11-l03",
+              "type": "true-false",
+              "question": "Read “Ich sehe das anders.”. It means: I see it differently.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0163"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "The target sentence means: I see it differently.",
+                "ar": {
+                  "question": "اقرأ «⁨Ich sehe das anders.⁩». معناها: أرى الأمر بصورة مختلفة.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: أرى الأمر بصورة مختلفة."
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u11-l03-ex10",
+              "lesson_id": "deu-a2-u11-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: What will you do at the weekend?",
+              "options": [
+                "Ich werde meine Eltern besuchen.",
+                "Wirst du mit dem Zug fahren?",
+                "Ja, wenn ich ein günstiges Ticket finde.",
+                "Was wirst du am Wochenende machen?"
+              ],
+              "correct_answer": "Was wirst du am Wochenende machen?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0136"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "The expression means: What will you do at the weekend?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: ماذا ستفعل في عطلة نهاية الأسبوع؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Was wirst du am Wochenende machen?⁩ — ماذا ستفعل في عطلة نهاية الأسبوع؟"
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u11-l03-ex11",
+              "lesson_id": "deu-a2-u11-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I will visit my parents.",
+              "options": [
+                "Wirst du mit dem Zug fahren?",
+                "Ja, wenn ich ein günstiges Ticket finde.",
+                "Was wirst du am Wochenende machen?",
+                "Ich werde meine Eltern besuchen."
+              ],
+              "correct_answer": "Ich werde meine Eltern besuchen.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0137"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "The expression means: I will visit my parents.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: سأزور والديّ.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ich werde meine Eltern besuchen.⁩ — سأزور والديّ."
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u11-l03-ex12",
+              "lesson_id": "deu-a2-u11-l03",
+              "type": "speak",
+              "question": "Say: Gute Idee, dann können wir besser vergleichen.",
+              "options": [
+                "Gute Idee, dann können wir besser vergleichen."
+              ],
+              "correct_answer": "Gute Idee, dann können wir besser vergleichen.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b33bf69ee0fb45ada16810758747ef2ef4fad7bcec3e8b8e1f9722a5c7b15d06.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0158"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Gute Idee, dann können wir besser vergleichen.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Gute Idee, dann können wir besser vergleichen.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/c6fd75b27e2d5c8b1bfe56e335279719d7d13254cf5dc59f157956c896457720.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Gute Idee, dann können wir besser vergleichen.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "deu-a2-u11-l04",
+          "unit_id": "deu-a2-u11",
+          "title": "Unit 11 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "Lernkontrolle — Meinungen und Entscheidungen",
+          "description": "Use the unit language in a mixed practical check. Express opinions with Ich finde, dass or Ich denke, dass. Put the conjugated verb at the end of the dass clause. Compare choices with comparative + als, and give reasons with weil.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. عبّر عن الرأي باستخدام ⁨Ich finde, dass⁩ أو ⁨Ich denke, dass.⁩ يأتي الفعل المصرف في نهاية جملة ⁨dass.⁩ قارن الخيارات بصيغة المقارنة ثم ⁨als⁩، وعلّل باستخدام ⁨weil.⁩",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "deu-a2-u11-l04-ex01",
+              "lesson_id": "deu-a2-u11-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Which flat do you like better?",
+              "options": [
+                "Welche Wohnung gefällt dir besser?",
+                "Ich finde, dass die kleine Wohnung praktischer ist.",
+                "Das stimmt, aber sie ist teurer als die kleine.",
+                "Dieser Weg ist kürzer als der andere."
+              ],
+              "correct_answer": "Welche Wohnung gefällt dir besser?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "The expression matches the situation: Which flat do you like better?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أي شقة تعجبك أكثر؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Welche Wohnung gefällt dir besser?⁩ — أي شقة تعجبك أكثر؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Welche Wohnung gefällt dir besser?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8a36e9c939a2d61d335630a8fab94d21d54bcbf829418983cd0cc1464b9de45d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/004c188cef2c41a5cf0851825b00ffd14030dc6f042354b0a1d907dcb4aac901.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich finde, dass die kleine Wohnung praktischer ist.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/82c1051f7a39421a606127be2acddff97546a786c135e11f0c2beb5bb2e251c8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/cbb5a35a1db9a541c397c21241601b7029f02678e8c4afebfe26b1d41c0a702a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Das stimmt, aber sie ist teurer als die kleine.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f38c60a01188f0d042bd529205803a7be7dad588e80b3042b1fe86288524af17.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/da87335193684c026155fba508443e0ed5816d6696e0d19a350f2e2b3cc9add8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Dieser Weg ist kürzer als der andere.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/9091eba14b500e3b474f45068cfc78a375f43adb75be4ef1eb2544aa0c5f8c02.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/08037acc71cd4391c9dc471aa182cef9eab14a84707bef5c6ddfad2593abfb31.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l04-ex02",
+              "lesson_id": "deu-a2-u11-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Ich denke, dass wir beide noch einmal ansehen sollten.",
+                "Weil sie näher an meinem Arbeitsplatz liegt.",
+                "Meiner Meinung nach ist der Bus bequemer."
+              ],
+              "correct_answer": "Weil sie näher an meinem Arbeitsplatz liegt.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d5a4f350b5c6a6f904eefaac333663528479692a8a6d309a16f78b2acf484dd.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0154"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "The recording says: Weil sie näher an meinem Arbeitsplatz liegt.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Weil sie näher an meinem Arbeitsplatz liegt.⁩ — لأنها أقرب إلى مكان عملي."
+                },
+                "audio_text": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                "transcript": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a5bbfea22ce2269125f9dbf7abb48d5e9f48fdaf617f0bb16aadf15aa262f17f.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Ich denke, dass wir beide noch einmal ansehen sollten.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/e25e6150ddf4166837e112cc987d71c4bc0df45b68e2a147dc4d681b2ef87c9d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a09e0891d0cc18d681f44346e4c60a395ddec4f0b43c064bcc19c3b272148c66.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d5a4f350b5c6a6f904eefaac333663528479692a8a6d309a16f78b2acf484dd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a5bbfea22ce2269125f9dbf7abb48d5e9f48fdaf617f0bb16aadf15aa262f17f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Meiner Meinung nach ist der Bus bequemer.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2a92745fc32e567253aa9f8a0bb4cac94496f426c557b6facd15d6a9a045ac24.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/76e8687cb6893c399b4afa2518bfbc195f0514a52598d67d958415597033e475.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l04-ex03",
+              "lesson_id": "deu-a2-u11-l04",
+              "type": "fill-blank",
+              "question": "Complete: Die Wohnung ist praktisch, weil sie nah am Bahnhof ___.",
+              "options": [
+                "liegt",
+                "liegen",
+                "liegst"
+              ],
+              "correct_answer": "liegt",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "Correct sentence: Die Wohnung ist praktisch, weil sie nah am Bahnhof liegt.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Die Wohnung ist praktisch, weil sie nah am Bahnhof ___.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Die Wohnung ist praktisch, weil sie nah am Bahnhof liegt.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u11-l04-ex04",
+              "lesson_id": "deu-a2-u11-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: That's true, but it is more expensive than the small one.",
+              "options": [
+                "Ich denke, dass wir beide noch einmal ansehen sollten.",
+                "Dieser Weg ist kürzer als der andere.",
+                "Das stimmt, aber sie ist teurer als die kleine."
+              ],
+              "correct_answer": "Das stimmt, aber sie ist teurer als die kleine.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0156"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "This sentence expresses: That's true, but it is more expensive than the small one.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هذا صحيح، لكنها أغلى من الصغيرة.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Das stimmt, aber sie ist teurer als die kleine.⁩ — هذا صحيح، لكنها أغلى من الصغيرة."
+                },
+                "option_audio": [
+                  {
+                    "text": "Ich denke, dass wir beide noch einmal ansehen sollten.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/e25e6150ddf4166837e112cc987d71c4bc0df45b68e2a147dc4d681b2ef87c9d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a09e0891d0cc18d681f44346e4c60a395ddec4f0b43c064bcc19c3b272148c66.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Dieser Weg ist kürzer als der andere.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/9091eba14b500e3b474f45068cfc78a375f43adb75be4ef1eb2544aa0c5f8c02.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/08037acc71cd4391c9dc471aa182cef9eab14a84707bef5c6ddfad2593abfb31.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Das stimmt, aber sie ist teurer als die kleine.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f38c60a01188f0d042bd529205803a7be7dad588e80b3042b1fe86288524af17.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/da87335193684c026155fba508443e0ed5816d6696e0d19a350f2e2b3cc9add8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l04-ex05",
+              "lesson_id": "deu-a2-u11-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Welche Wohnung gefällt dir besser?",
+                "أي شقة تعجبك أكثر؟",
+                "Weil sie näher an meinem Arbeitsplatz liegt.",
+                "لأنها أقرب إلى مكان عملي.",
+                "Das stimmt, aber sie ist teurer als die kleine.",
+                "هذا صحيح، لكنها أغلى من الصغيرة.",
+                "Ich finde, dass der Preis zu hoch ist.",
+                "أرى أن السعر مرتفع جدًا."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0151",
+                  "deu-a2-v0154",
+                  "deu-a2-v0156",
+                  "deu-a2-v0159"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Welche Wohnung gefällt dir besser?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8a36e9c939a2d61d335630a8fab94d21d54bcbf829418983cd0cc1464b9de45d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/004c188cef2c41a5cf0851825b00ffd14030dc6f042354b0a1d907dcb4aac901.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Weil sie näher an meinem Arbeitsplatz liegt.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d5a4f350b5c6a6f904eefaac333663528479692a8a6d309a16f78b2acf484dd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a5bbfea22ce2269125f9dbf7abb48d5e9f48fdaf617f0bb16aadf15aa262f17f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Das stimmt, aber sie ist teurer als die kleine.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f38c60a01188f0d042bd529205803a7be7dad588e80b3042b1fe86288524af17.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/da87335193684c026155fba508443e0ed5816d6696e0d19a350f2e2b3cc9add8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich finde, dass der Preis zu hoch ist.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/760f6fe373f3dfa5ee487e9e03c5464f091313e38adfb0126c5c0d75c6fe428c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/be039d49d32d935629e6d5ae64efbb2eecf12fa07db6e035407a11cf067f7fdc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l04-ex06",
+              "lesson_id": "deu-a2-u11-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Denkst du, dass wir genug Zeit haben?",
+                "Warum findest du sie praktischer?",
+                "Ich finde, dass der Preis zu hoch ist."
+              ],
+              "correct_answer": "Ich finde, dass der Preis zu hoch ist.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/760f6fe373f3dfa5ee487e9e03c5464f091313e38adfb0126c5c0d75c6fe428c.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0159"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "The speaker uses: Ich finde, dass der Preis zu hoch ist.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Ich finde, dass der Preis zu hoch ist.⁩ — أرى أن السعر مرتفع جدًا."
+                },
+                "audio_text": "Ich finde, dass der Preis zu hoch ist.",
+                "transcript": "Ich finde, dass der Preis zu hoch ist.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/be039d49d32d935629e6d5ae64efbb2eecf12fa07db6e035407a11cf067f7fdc.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Ich finde, dass der Preis zu hoch ist.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Denkst du, dass wir genug Zeit haben?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/4771f193ef3fdc71041a66c54d00ce4f5f5ab7c5b9f6e938b48872023c7bf552.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2f576e5e02a2c9a2f016f48b3828d2a598b39060b24c50e8985b00ce1206d6dd.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Warum findest du sie praktischer?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f47e5baa8d34d50677debd847a7ac039fe3f6dd9dd5dda068767dc7b16c715a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/00828588b38e02053ebe16c7c1f6637c674b191f03fc45caff3f2411f1b29ef0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich finde, dass der Preis zu hoch ist.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/760f6fe373f3dfa5ee487e9e03c5464f091313e38adfb0126c5c0d75c6fe428c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/be039d49d32d935629e6d5ae64efbb2eecf12fa07db6e035407a11cf067f7fdc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l04-ex07",
+              "lesson_id": "deu-a2-u11-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Ich finde, ___ der Preis zu hoch ist.",
+              "options": [
+                "ob",
+                "wenn",
+                "dass"
+              ],
+              "correct_answer": "dass",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0154"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "Correct sentence: Ich finde, dass der Preis zu hoch ist.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Ich finde, ___ der Preis zu hoch ist.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Ich finde, dass der Preis zu hoch ist.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u11-l04-ex08",
+              "lesson_id": "deu-a2-u11-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Wir",
+              "options": [
+                "wählen",
+                "die",
+                "günstigere",
+                "Möglichkeit",
+                "Wir"
+              ],
+              "correct_answer": "Wir wählen die günstigere Möglichkeit",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0165"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "The completed sentence is: Wir wählen die günstigere Möglichkeit.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Wir⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Wir wählen die günstigere Möglichkeit.⁩"
+                },
+                "word_order_tokens": [
+                  "Wir",
+                  "wählen",
+                  "die",
+                  "günstigere",
+                  "Möglichkeit"
+                ],
+                "accepted": [
+                  "Wir wählen die günstigere Möglichkeit."
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u11-l04-ex09",
+              "lesson_id": "deu-a2-u11-l04",
+              "type": "true-false",
+              "question": "Read “Welche Wohnung gefällt dir besser?”. It means: I think the price is too high.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "The target sentence means: Which flat do you like better?",
+                "ar": {
+                  "question": "اقرأ «⁨Welche Wohnung gef⁩ä⁨llt dir besser?⁩». معناها: أرى أن السعر مرتفع جدًا.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: أي شقة تعجبك أكثر؟"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u11-l04-ex10",
+              "lesson_id": "deu-a2-u11-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Will you travel by train?",
+              "options": [
+                "Ja, wenn ich ein günstiges Ticket finde.",
+                "Was wirst du am Wochenende machen?",
+                "Ich werde meine Eltern besuchen.",
+                "Wirst du mit dem Zug fahren?"
+              ],
+              "correct_answer": "Wirst du mit dem Zug fahren?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0138"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd2",
+                "feedback": "The expression means: Will you travel by train?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل ستسافر بالقطار؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Wirst du mit dem Zug fahren?⁩ — هل ستسافر بالقطار؟"
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u11-l04-ex11",
+              "lesson_id": "deu-a2-u11-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, if I find an inexpensive ticket.",
+              "options": [
+                "Was wirst du am Wochenende machen?",
+                "Ich werde meine Eltern besuchen.",
+                "Wirst du mit dem Zug fahren?",
+                "Ja, wenn ich ein günstiges Ticket finde."
+              ],
+              "correct_answer": "Ja, wenn ich ein günstiges Ticket finde.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0139"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u11-cd3",
+                "feedback": "The expression means: Yes, if I find an inexpensive ticket.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، إذا وجدت تذكرة بسعر مناسب.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ja, wenn ich ein günstiges Ticket finde.⁩ — نعم، إذا وجدت تذكرة بسعر مناسب."
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u11-l04-ex12",
+              "lesson_id": "deu-a2-u11-l04",
+              "type": "speak",
+              "question": "Say: Wir wählen die günstigere Möglichkeit.",
+              "options": [
+                "Wir wählen die günstigere Möglichkeit."
+              ],
+              "correct_answer": "Wir wählen die günstigere Möglichkeit.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b1dfbd2f33cfbc581eaf1b2769d28f49c8d5e7557161bb72194e6948f848becf.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0165"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "deu-a2-u11-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Wir wählen die günstigere Möglichkeit.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Wir wählen die günstigere Möglichkeit.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6d5b5e733d64d730352bb8442c484504064c754dd8d8cc12a76b198590fb140a.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Wir wählen die günstigere Möglichkeit.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "deu-a2-v0136",
+        "deu-a2-v0137",
+        "deu-a2-v0138",
+        "deu-a2-v0139"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "deu-a2-v0151",
+      "course_id": "german-a2",
+      "word": "Welche Wohnung gefällt dir besser?",
+      "translation": "Which flat do you like better?",
+      "translation_ar": "أي شقة تعجبك أكثر؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Welche Wohnung gefällt dir besser?",
+      "example_translation": "Which flat do you like better?",
+      "example_translation_ar": "أي شقة تعجبك أكثر؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8a36e9c939a2d61d335630a8fab94d21d54bcbf829418983cd0cc1464b9de45d.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 151,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/004c188cef2c41a5cf0851825b00ffd14030dc6f042354b0a1d907dcb4aac901.mp3"
+    },
+    {
+      "id": "deu-a2-v0152",
+      "course_id": "german-a2",
+      "word": "Ich finde, dass die kleine Wohnung praktischer ist.",
+      "translation": "I think the small flat is more practical.",
+      "translation_ar": "أرى أن الشقة الصغيرة عملية أكثر.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ich finde, dass die kleine Wohnung praktischer ist.",
+      "example_translation": "I think the small flat is more practical.",
+      "example_translation_ar": "أرى أن الشقة الصغيرة عملية أكثر.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/82c1051f7a39421a606127be2acddff97546a786c135e11f0c2beb5bb2e251c8.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 152,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/cbb5a35a1db9a541c397c21241601b7029f02678e8c4afebfe26b1d41c0a702a.mp3"
+    },
+    {
+      "id": "deu-a2-v0153",
+      "course_id": "german-a2",
+      "word": "Warum findest du sie praktischer?",
+      "translation": "Why do you find it more practical?",
+      "translation_ar": "لماذا تراها عملية أكثر؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Warum findest du sie praktischer?",
+      "example_translation": "Why do you find it more practical?",
+      "example_translation_ar": "لماذا تراها عملية أكثر؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f47e5baa8d34d50677debd847a7ac039fe3f6dd9dd5dda068767dc7b16c715a.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 153,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/00828588b38e02053ebe16c7c1f6637c674b191f03fc45caff3f2411f1b29ef0.mp3"
+    },
+    {
+      "id": "deu-a2-v0154",
+      "course_id": "german-a2",
+      "word": "Weil sie näher an meinem Arbeitsplatz liegt.",
+      "translation": "Because it is closer to my workplace.",
+      "translation_ar": "لأنها أقرب إلى مكان عملي.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Weil sie näher an meinem Arbeitsplatz liegt.",
+      "example_translation": "Because it is closer to my workplace.",
+      "example_translation_ar": "لأنها أقرب إلى مكان عملي.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d5a4f350b5c6a6f904eefaac333663528479692a8a6d309a16f78b2acf484dd.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 154,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a5bbfea22ce2269125f9dbf7abb48d5e9f48fdaf617f0bb16aadf15aa262f17f.mp3"
+    },
+    {
+      "id": "deu-a2-v0155",
+      "course_id": "german-a2",
+      "word": "Aber die große Wohnung hat einen Balkon.",
+      "translation": "But the large flat has a balcony.",
+      "translation_ar": "لكن الشقة الكبيرة فيها شرفة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Aber die große Wohnung hat einen Balkon.",
+      "example_translation": "But the large flat has a balcony.",
+      "example_translation_ar": "لكن الشقة الكبيرة فيها شرفة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6c1059f0b954f84ec7cb3e21d983a822d4cb7f68df604b76d6a4c2a315b61a0d.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 155,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/06f1df5d2a590bbfe0cdf318a9d41f715657e00c998c9c3a08cffa4a81190683.mp3"
+    },
+    {
+      "id": "deu-a2-v0156",
+      "course_id": "german-a2",
+      "word": "Das stimmt, aber sie ist teurer als die kleine.",
+      "translation": "That's true, but it is more expensive than the small one.",
+      "translation_ar": "هذا صحيح، لكنها أغلى من الصغيرة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Das stimmt, aber sie ist teurer als die kleine.",
+      "example_translation": "That's true, but it is more expensive than the small one.",
+      "example_translation_ar": "هذا صحيح، لكنها أغلى من الصغيرة.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f38c60a01188f0d042bd529205803a7be7dad588e80b3042b1fe86288524af17.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 156,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/da87335193684c026155fba508443e0ed5816d6696e0d19a350f2e2b3cc9add8.mp3"
+    },
+    {
+      "id": "deu-a2-v0157",
+      "course_id": "german-a2",
+      "word": "Ich denke, dass wir beide noch einmal ansehen sollten.",
+      "translation": "I think we should look at both again.",
+      "translation_ar": "أعتقد أنه ينبغي أن نعاين الشقتين مرة أخرى.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ich denke, dass wir beide noch einmal ansehen sollten.",
+      "example_translation": "I think we should look at both again.",
+      "example_translation_ar": "أعتقد أنه ينبغي أن نعاين الشقتين مرة أخرى.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/e25e6150ddf4166837e112cc987d71c4bc0df45b68e2a147dc4d681b2ef87c9d.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 157,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a09e0891d0cc18d681f44346e4c60a395ddec4f0b43c064bcc19c3b272148c66.mp3"
+    },
+    {
+      "id": "deu-a2-v0158",
+      "course_id": "german-a2",
+      "word": "Gute Idee, dann können wir besser vergleichen.",
+      "translation": "Good idea, then we can compare them better.",
+      "translation_ar": "فكرة جيدة، عندئذ يمكننا المقارنة بشكل أفضل.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Gute Idee, dann können wir besser vergleichen.",
+      "example_translation": "Good idea, then we can compare them better.",
+      "example_translation_ar": "فكرة جيدة، عندئذ يمكننا المقارنة بشكل أفضل.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b33bf69ee0fb45ada16810758747ef2ef4fad7bcec3e8b8e1f9722a5c7b15d06.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 158,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/c6fd75b27e2d5c8b1bfe56e335279719d7d13254cf5dc59f157956c896457720.mp3"
+    },
+    {
+      "id": "deu-a2-v0159",
+      "course_id": "german-a2",
+      "word": "Ich finde, dass der Preis zu hoch ist.",
+      "translation": "I think the price is too high.",
+      "translation_ar": "أرى أن السعر مرتفع جدًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ich finde, dass der Preis zu hoch ist.",
+      "example_translation": "I think the price is too high.",
+      "example_translation_ar": "أرى أن السعر مرتفع جدًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/760f6fe373f3dfa5ee487e9e03c5464f091313e38adfb0126c5c0d75c6fe428c.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 159,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/be039d49d32d935629e6d5ae64efbb2eecf12fa07db6e035407a11cf067f7fdc.mp3"
+    },
+    {
+      "id": "deu-a2-v0160",
+      "course_id": "german-a2",
+      "word": "Dieser Weg ist kürzer als der andere.",
+      "translation": "This route is shorter than the other one.",
+      "translation_ar": "هذا الطريق أقصر من الطريق الآخر.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Dieser Weg ist kürzer als der andere.",
+      "example_translation": "This route is shorter than the other one.",
+      "example_translation_ar": "هذا الطريق أقصر من الطريق الآخر.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/9091eba14b500e3b474f45068cfc78a375f43adb75be4ef1eb2544aa0c5f8c02.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 160,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/08037acc71cd4391c9dc471aa182cef9eab14a84707bef5c6ddfad2593abfb31.mp3"
+    },
+    {
+      "id": "deu-a2-v0161",
+      "course_id": "german-a2",
+      "word": "Meiner Meinung nach ist der Bus bequemer.",
+      "translation": "In my opinion, the bus is more comfortable.",
+      "translation_ar": "في رأيي، الحافلة أكثر راحة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Meiner Meinung nach ist der Bus bequemer.",
+      "example_translation": "In my opinion, the bus is more comfortable.",
+      "example_translation_ar": "في رأيي، الحافلة أكثر راحة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2a92745fc32e567253aa9f8a0bb4cac94496f426c557b6facd15d6a9a045ac24.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 161,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/76e8687cb6893c399b4afa2518bfbc195f0514a52598d67d958415597033e475.mp3"
+    },
+    {
+      "id": "deu-a2-v0162",
+      "course_id": "german-a2",
+      "word": "Ich bin mit diesem Vorschlag einverstanden.",
+      "translation": "I agree with this suggestion.",
+      "translation_ar": "أوافق على هذا الاقتراح.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ich bin mit diesem Vorschlag einverstanden.",
+      "example_translation": "I agree with this suggestion.",
+      "example_translation_ar": "أوافق على هذا الاقتراح.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f65df5a1ffe2822a3f4cb94ba61166be0815643c403ed597625cdf575e080638.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 162,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/7222d7aa66141184186027ed37996fa6716ef7d8bf454106cfbae4df60d41c5f.mp3"
+    },
+    {
+      "id": "deu-a2-v0163",
+      "course_id": "german-a2",
+      "word": "Ich sehe das anders.",
+      "translation": "I see it differently.",
+      "translation_ar": "أرى الأمر بصورة مختلفة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ich sehe das anders.",
+      "example_translation": "I see it differently.",
+      "example_translation_ar": "أرى الأمر بصورة مختلفة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/294cb286605459dcdba869534102485cbaf92467d0dccf76a57ea2ed6ed92339.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 163,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8eb9dfc459eef7f614b3d46996ab0deb363d900eddedad54d825be6ac16b29d1.mp3"
+    },
+    {
+      "id": "deu-a2-v0164",
+      "course_id": "german-a2",
+      "word": "Denkst du, dass wir genug Zeit haben?",
+      "translation": "Do you think we have enough time?",
+      "translation_ar": "هل تعتقد أن لدينا وقتًا كافيًا؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Denkst du, dass wir genug Zeit haben?",
+      "example_translation": "Do you think we have enough time?",
+      "example_translation_ar": "هل تعتقد أن لدينا وقتًا كافيًا؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/4771f193ef3fdc71041a66c54d00ce4f5f5ab7c5b9f6e938b48872023c7bf552.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 164,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2f576e5e02a2c9a2f016f48b3828d2a598b39060b24c50e8985b00ce1206d6dd.mp3"
+    },
+    {
+      "id": "deu-a2-v0165",
+      "course_id": "german-a2",
+      "word": "Wir wählen die günstigere Möglichkeit.",
+      "translation": "We will choose the less expensive option.",
+      "translation_ar": "سنختار الخيار الأقل تكلفة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Wir wählen die günstigere Möglichkeit.",
+      "example_translation": "We will choose the less expensive option.",
+      "example_translation_ar": "سنختار الخيار الأقل تكلفة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b1dfbd2f33cfbc581eaf1b2769d28f49c8d5e7557161bb72194e6948f848becf.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 165,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6d5b5e733d64d730352bb8442c484504064c754dd8d8cc12a76b198590fb140a.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "deu-a2-u11-gb",
+    "unit_id": "deu-a2-u11",
+    "title": "Opinions and Choices — A2",
+    "title_ar": "الآراء والاختيارات — A2",
+    "grammar_notes": "Express opinions with Ich finde, dass or Ich denke, dass. Put the conjugated verb at the end of the dass clause. Compare choices with comparative + als, and give reasons with weil.\n\nExamples\nIch finde, dass die kleine Wohnung praktischer ist. — I think the small flat is more practical. — أرى أن الشقة الصغيرة عملية أكثر.\nWeil sie näher an meinem Arbeitsplatz liegt. — Because it is closer to my workplace. — لأنها أقرب إلى مكان عملي.\nIch finde, dass der Preis zu hoch ist. — I think the price is too high. — أرى أن السعر مرتفع جدًا.\nDieser Weg ist kürzer als der andere. — This route is shorter than the other one. — هذا الطريق أقصر من الطريق الآخر.\nIch sehe das anders. — I see it differently. — أرى الأمر بصورة مختلفة.\nWir wählen die günstigere Möglichkeit. — We will choose the less expensive option. — سنختار الخيار الأقل تكلفة.\n\nPractice\nRead the situation, identify the speaker and time, then select the form. Practise the dialogue with a partner and change one detail.",
+    "grammar_notes_ar": "عبّر عن الرأي باستخدام ⁨Ich finde, dass⁩ أو ⁨Ich denke, dass.⁩ يأتي الفعل المصرف في نهاية جملة ⁨dass.⁩ قارن الخيارات بصيغة المقارنة ثم ⁨als⁩، وعلّل باستخدام ⁨weil.⁩\n\nأمثلة\n⁨Ich finde, dass die kleine Wohnung praktischer ist.⁩ — أرى أن الشقة الصغيرة عملية أكثر.\n⁨Weil sie n⁩ä⁨her an meinem Arbeitsplatz liegt.⁩ — لأنها أقرب إلى مكان عملي.\n⁨Ich finde, dass der Preis zu hoch ist.⁩ — أرى أن السعر مرتفع جدًا.\n⁨Dieser Weg ist k⁩ü⁨rzer als der andere.⁩ — هذا الطريق أقصر من الطريق الآخر.\n⁨Ich sehe das anders.⁩ — أرى الأمر بصورة مختلفة.\n⁨Wir w⁩ä⁨hlen die g⁩ü⁨nstigere M⁩ö⁨glichkeit.⁩ — سنختار الخيار الأقل تكلفة.\n\nللتدرّب\nاقرأ الموقف وحدّد المتحدّث والزمن ثم اختر الصيغة. تدرّب على الحوار مع زميل وغيّر تفصيلًا واحدًا.",
+    "key_phrases": [
+      {
+        "phrase": "Welche Wohnung gefällt dir besser?",
+        "translation": "Which flat do you like better?",
+        "translation_ar": "أي شقة تعجبك أكثر؟",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8a36e9c939a2d61d335630a8fab94d21d54bcbf829418983cd0cc1464b9de45d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/004c188cef2c41a5cf0851825b00ffd14030dc6f042354b0a1d907dcb4aac901.mp3"
+      },
+      {
+        "phrase": "Ich finde, dass die kleine Wohnung praktischer ist.",
+        "translation": "I think the small flat is more practical.",
+        "translation_ar": "أرى أن الشقة الصغيرة عملية أكثر.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "A speech balloon representing discussion.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/82c1051f7a39421a606127be2acddff97546a786c135e11f0c2beb5bb2e251c8.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/cbb5a35a1db9a541c397c21241601b7029f02678e8c4afebfe26b1d41c0a702a.mp3"
+      },
+      {
+        "phrase": "Warum findest du sie praktischer?",
+        "translation": "Why do you find it more practical?",
+        "translation_ar": "لماذا تراها عملية أكثر؟",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f47e5baa8d34d50677debd847a7ac039fe3f6dd9dd5dda068767dc7b16c715a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/00828588b38e02053ebe16c7c1f6637c674b191f03fc45caff3f2411f1b29ef0.mp3"
+      },
+      {
+        "phrase": "Weil sie näher an meinem Arbeitsplatz liegt.",
+        "translation": "Because it is closer to my workplace.",
+        "translation_ar": "لأنها أقرب إلى مكان عملي.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "A speech balloon representing discussion.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d5a4f350b5c6a6f904eefaac333663528479692a8a6d309a16f78b2acf484dd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a5bbfea22ce2269125f9dbf7abb48d5e9f48fdaf617f0bb16aadf15aa262f17f.mp3"
+      },
+      {
+        "phrase": "Aber die große Wohnung hat einen Balkon.",
+        "translation": "But the large flat has a balcony.",
+        "translation_ar": "لكن الشقة الكبيرة فيها شرفة.",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6c1059f0b954f84ec7cb3e21d983a822d4cb7f68df604b76d6a4c2a315b61a0d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/06f1df5d2a590bbfe0cdf318a9d41f715657e00c998c9c3a08cffa4a81190683.mp3"
+      },
+      {
+        "phrase": "Das stimmt, aber sie ist teurer als die kleine.",
+        "translation": "That's true, but it is more expensive than the small one.",
+        "translation_ar": "هذا صحيح، لكنها أغلى من الصغيرة.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "A speech balloon representing discussion.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f38c60a01188f0d042bd529205803a7be7dad588e80b3042b1fe86288524af17.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/da87335193684c026155fba508443e0ed5816d6696e0d19a350f2e2b3cc9add8.mp3"
+      },
+      {
+        "phrase": "Ich denke, dass wir beide noch einmal ansehen sollten.",
+        "translation": "I think we should look at both again.",
+        "translation_ar": "أعتقد أنه ينبغي أن نعاين الشقتين مرة أخرى.",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/e25e6150ddf4166837e112cc987d71c4bc0df45b68e2a147dc4d681b2ef87c9d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a09e0891d0cc18d681f44346e4c60a395ddec4f0b43c064bcc19c3b272148c66.mp3"
+      },
+      {
+        "phrase": "Gute Idee, dann können wir besser vergleichen.",
+        "translation": "Good idea, then we can compare them better.",
+        "translation_ar": "فكرة جيدة، عندئذ يمكننا المقارنة بشكل أفضل.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "A speech balloon representing discussion.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b33bf69ee0fb45ada16810758747ef2ef4fad7bcec3e8b8e1f9722a5c7b15d06.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/c6fd75b27e2d5c8b1bfe56e335279719d7d13254cf5dc59f157956c896457720.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "Welche Wohnung gefällt dir besser?",
+        "translation": "أي شقة تعجبك أكثر؟",
+        "translation_ar": "أي شقة تعجبك أكثر؟",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8a36e9c939a2d61d335630a8fab94d21d54bcbf829418983cd0cc1464b9de45d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/004c188cef2c41a5cf0851825b00ffd14030dc6f042354b0a1d907dcb4aac901.mp3"
+      },
+      {
+        "phrase": "Ich finde, dass die kleine Wohnung praktischer ist.",
+        "translation": "أرى أن الشقة الصغيرة عملية أكثر.",
+        "translation_ar": "أرى أن الشقة الصغيرة عملية أكثر.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "فقاعة حوار ترمز إلى النقاش.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/82c1051f7a39421a606127be2acddff97546a786c135e11f0c2beb5bb2e251c8.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/cbb5a35a1db9a541c397c21241601b7029f02678e8c4afebfe26b1d41c0a702a.mp3"
+      },
+      {
+        "phrase": "Warum findest du sie praktischer?",
+        "translation": "لماذا تراها عملية أكثر؟",
+        "translation_ar": "لماذا تراها عملية أكثر؟",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f47e5baa8d34d50677debd847a7ac039fe3f6dd9dd5dda068767dc7b16c715a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/00828588b38e02053ebe16c7c1f6637c674b191f03fc45caff3f2411f1b29ef0.mp3"
+      },
+      {
+        "phrase": "Weil sie näher an meinem Arbeitsplatz liegt.",
+        "translation": "لأنها أقرب إلى مكان عملي.",
+        "translation_ar": "لأنها أقرب إلى مكان عملي.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "فقاعة حوار ترمز إلى النقاش.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d5a4f350b5c6a6f904eefaac333663528479692a8a6d309a16f78b2acf484dd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a5bbfea22ce2269125f9dbf7abb48d5e9f48fdaf617f0bb16aadf15aa262f17f.mp3"
+      },
+      {
+        "phrase": "Aber die große Wohnung hat einen Balkon.",
+        "translation": "لكن الشقة الكبيرة فيها شرفة.",
+        "translation_ar": "لكن الشقة الكبيرة فيها شرفة.",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6c1059f0b954f84ec7cb3e21d983a822d4cb7f68df604b76d6a4c2a315b61a0d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/06f1df5d2a590bbfe0cdf318a9d41f715657e00c998c9c3a08cffa4a81190683.mp3"
+      },
+      {
+        "phrase": "Das stimmt, aber sie ist teurer als die kleine.",
+        "translation": "هذا صحيح، لكنها أغلى من الصغيرة.",
+        "translation_ar": "هذا صحيح، لكنها أغلى من الصغيرة.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "فقاعة حوار ترمز إلى النقاش.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f38c60a01188f0d042bd529205803a7be7dad588e80b3042b1fe86288524af17.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/da87335193684c026155fba508443e0ed5816d6696e0d19a350f2e2b3cc9add8.mp3"
+      },
+      {
+        "phrase": "Ich denke, dass wir beide noch einmal ansehen sollten.",
+        "translation": "أعتقد أنه ينبغي أن نعاين الشقتين مرة أخرى.",
+        "translation_ar": "أعتقد أنه ينبغي أن نعاين الشقتين مرة أخرى.",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/e25e6150ddf4166837e112cc987d71c4bc0df45b68e2a147dc4d681b2ef87c9d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a09e0891d0cc18d681f44346e4c60a395ddec4f0b43c064bcc19c3b272148c66.mp3"
+      },
+      {
+        "phrase": "Gute Idee, dann können wir besser vergleichen.",
+        "translation": "فكرة جيدة، عندئذ يمكننا المقارنة بشكل أفضل.",
+        "translation_ar": "فكرة جيدة، عندئذ يمكننا المقارنة بشكل أفضل.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "فقاعة حوار ترمز إلى النقاش.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b33bf69ee0fb45ada16810758747ef2ef4fad7bcec3e8b8e1f9722a5c7b15d06.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/c6fd75b27e2d5c8b1bfe56e335279719d7d13254cf5dc59f157956c896457720.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "title": "Opinions and Choices",
+        "text": "Connect the new pattern with familiar everyday language.",
+        "image_alt": "A speech balloon representing discussion."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "title": "الآراء والاختيارات",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.",
+        "image_alt": "فقاعة حوار ترمز إلى النقاش."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ]
+  },
+  "story": {
+    "id": "read-deu-a2-u11-01",
+    "title": "Opinions and Choices: A Practical Conversation",
+    "title_ar": "الآراء والاختيارات: حوار عملي",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+    "cast": [
+      {
+        "name": "Carola",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "K75lPKuh15SyVhQC1LrE"
+      },
+      {
+        "name": "Otto",
+        "age": 45,
+        "voice_index": 1,
+        "voice_id": "FTNCalFNG5bRnkkaP5Ug"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-deu-a2-u11-01-ln01",
+        "speaker": "Carola",
+        "text": "Welche Wohnung gefällt dir besser?",
+        "translation": "أي شقة تعجبك أكثر؟",
+        "translation_en": "Which flat do you like better?",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8a36e9c939a2d61d335630a8fab94d21d54bcbf829418983cd0cc1464b9de45d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/004c188cef2c41a5cf0851825b00ffd14030dc6f042354b0a1d907dcb4aac901.mp3",
+        "voice_id": "K75lPKuh15SyVhQC1LrE"
+      },
+      {
+        "id": "read-deu-a2-u11-01-ln02",
+        "speaker": "Otto",
+        "text": "Ich finde, dass die kleine Wohnung praktischer ist.",
+        "translation": "أرى أن الشقة الصغيرة عملية أكثر.",
+        "translation_en": "I think the small flat is more practical.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/82c1051f7a39421a606127be2acddff97546a786c135e11f0c2beb5bb2e251c8.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/cbb5a35a1db9a541c397c21241601b7029f02678e8c4afebfe26b1d41c0a702a.mp3",
+        "voice_id": "FTNCalFNG5bRnkkaP5Ug"
+      },
+      {
+        "id": "read-deu-a2-u11-01-ln03",
+        "speaker": "Carola",
+        "text": "Warum findest du sie praktischer?",
+        "translation": "لماذا تراها عملية أكثر؟",
+        "translation_en": "Why do you find it more practical?",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f47e5baa8d34d50677debd847a7ac039fe3f6dd9dd5dda068767dc7b16c715a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/00828588b38e02053ebe16c7c1f6637c674b191f03fc45caff3f2411f1b29ef0.mp3",
+        "voice_id": "K75lPKuh15SyVhQC1LrE"
+      },
+      {
+        "id": "read-deu-a2-u11-01-ln04",
+        "speaker": "Otto",
+        "text": "Weil sie näher an meinem Arbeitsplatz liegt.",
+        "translation": "لأنها أقرب إلى مكان عملي.",
+        "translation_en": "Because it is closer to my workplace.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/1d5a4f350b5c6a6f904eefaac333663528479692a8a6d309a16f78b2acf484dd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/a5bbfea22ce2269125f9dbf7abb48d5e9f48fdaf617f0bb16aadf15aa262f17f.mp3",
+        "voice_id": "FTNCalFNG5bRnkkaP5Ug"
+      },
+      {
+        "id": "read-deu-a2-u11-01-ln05",
+        "speaker": "Carola",
+        "text": "Aber die große Wohnung hat einen Balkon.",
+        "translation": "لكن الشقة الكبيرة فيها شرفة.",
+        "translation_en": "But the large flat has a balcony.",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6c1059f0b954f84ec7cb3e21d983a822d4cb7f68df604b76d6a4c2a315b61a0d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/06f1df5d2a590bbfe0cdf318a9d41f715657e00c998c9c3a08cffa4a81190683.mp3",
+        "voice_id": "K75lPKuh15SyVhQC1LrE"
+      },
+      {
+        "id": "read-deu-a2-u11-01-ln06",
+        "speaker": "Otto",
+        "text": "Das stimmt, aber sie ist teurer als die kleine.",
+        "translation": "هذا صحيح، لكنها أغلى من الصغيرة.",
+        "translation_en": "That's true, but it is more expensive than the small one.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/f38c60a01188f0d042bd529205803a7be7dad588e80b3042b1fe86288524af17.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/da87335193684c026155fba508443e0ed5816d6696e0d19a350f2e2b3cc9add8.mp3",
+        "voice_id": "FTNCalFNG5bRnkkaP5Ug"
+      },
+      {
+        "id": "read-deu-a2-u11-01-ln07",
+        "speaker": "Carola",
+        "text": "Ich denke, dass wir beide noch einmal ansehen sollten.",
+        "translation": "أعتقد أنه ينبغي أن نعاين الشقتين مرة أخرى.",
+        "translation_en": "I think we should look at both again.",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/e25e6150ddf4166837e112cc987d71c4bc0df45b68e2a147dc4d681b2ef87c9d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/a09e0891d0cc18d681f44346e4c60a395ddec4f0b43c064bcc19c3b272148c66.mp3",
+        "voice_id": "K75lPKuh15SyVhQC1LrE"
+      },
+      {
+        "id": "read-deu-a2-u11-01-ln08",
+        "speaker": "Otto",
+        "text": "Gute Idee, dann können wir besser vergleichen.",
+        "translation": "فكرة جيدة، عندئذ يمكننا المقارنة بشكل أفضل.",
+        "translation_en": "Good idea, then we can compare them better.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/b33bf69ee0fb45ada16810758747ef2ef4fad7bcec3e8b8e1f9722a5c7b15d06.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/c6fd75b27e2d5c8b1bfe56e335279719d7d13254cf5dc59f157956c896457720.mp3",
+        "voice_id": "FTNCalFNG5bRnkkaP5Ug"
+      }
+    ],
+    "questions": [
+      {
+        "en": "Which flat do you like better?",
+        "ar": "أي شقة تعجبك أكثر؟",
+        "options_en": [
+          "I think the small flat is more practical.",
+          "Because it is closer to my workplace.",
+          "That's true, but it is more expensive than the small one."
+        ],
+        "options_ar": [
+          "أرى أن الشقة الصغيرة عملية أكثر.",
+          "لأنها أقرب إلى مكان عملي.",
+          "هذا صحيح، لكنها أغلى من الصغيرة."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "Why do you find it more practical?",
+        "ar": "لماذا تراها عملية أكثر؟",
+        "options_en": [
+          "That's true, but it is more expensive than the small one.",
+          "Good idea, then we can compare them better.",
+          "Because it is closer to my workplace."
+        ],
+        "options_ar": [
+          "هذا صحيح، لكنها أغلى من الصغيرة.",
+          "فكرة جيدة، عندئذ يمكننا المقارنة بشكل أفضل.",
+          "لأنها أقرب إلى مكان عملي."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "What does Otto say in line 8?",
+        "ar": "ماذا يقول Otto في السطر 8؟",
+        "options_en": [
+          "Because it is closer to my workplace.",
+          "Good idea, then we can compare them better.",
+          "I think the small flat is more practical."
+        ],
+        "options_ar": [
+          "لأنها أقرب إلى مكان عملي.",
+          "فكرة جيدة، عندئذ يمكننا المقارنة بشكل أفضل.",
+          "أرى أن الشقة الصغيرة عملية أكثر."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 11 draft",
+    "planned_units": 12,
+    "published": false,
+    "full_level_complete": false,
+    "media_status": "planned URLs only; recordings pending"
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false,
+    "audio": false
+  },
+  "audio_policy": {
+    "primary_voice": "K75lPKuh15SyVhQC1LrE",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

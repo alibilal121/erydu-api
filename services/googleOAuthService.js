@@ -119,10 +119,10 @@ class GoogleOAuthService {
   }
 
   /** Issue a JWT for a user record. */
-  static issueToken(user) {
-    return jwt.sign(
+  static async issueToken(user) {
+    return await require('./sessionTokens').issue(
       { userId: user.id, username: user.username, role: user.role },
-      process.env.JWT_SECRET,
+      
       { expiresIn: process.env.JWT_EXPIRES_IN || '7d' }
     );
   }

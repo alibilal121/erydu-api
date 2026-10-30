@@ -11,6 +11,8 @@ const Svc = require('../services/user2faService');
 const User = require('../services/userService');
 
 router.use(auth);
+const verifyLimit=require('express-rate-limit')({windowMs:10*60000,max:10,keyGenerator:req=>String(req.user.userId),standardHeaders:true,legacyHeaders:false});
+router.use((req,res,next)=>req.method==='POST'?verifyLimit(req,res,next):next());
 
 router.get('/status', async (req, res) => {
   try {

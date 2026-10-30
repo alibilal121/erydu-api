@@ -37,8 +37,8 @@ class User2FAService {
     }
 
     const secret = speakeasy.generateSecret({
-      name: `Daybook (${username || 'user'})`,
-      issuer: 'Daybook',
+      name: `Erydu (${username || 'user'})`,
+      issuer: 'Erydu',
       length: 20,
     });
 
@@ -79,45 +79,27 @@ class User2FAService {
     return { backupCodes: codes };
   }
 
-  static async verify(userId, code) {
-    const [rows] = await db.query(
-      'SELECT secret, enabled FROM user_2fa WHERE user_id = ?',
-      [userId]
-    );
-    if (rows.length === 0 || rows[0].enabled !== 1) {
-      throw new Error('2FA not enabled');
-    }
-
-    const verified = speakeasy.totp.verify({
-      secret: rows[0].secret,
-      encoding: 'base32',
-      token: String(code).trim(),
-      window: 1,
-    });
-    if (!verified) throw new Error('Invalid code');
-
-    await db.query('UPDATE user_2fa SET last_used = NOW() WHERE user_id = ?', [userId]);
+  static async verify(userId,code) {
+    if(!await require('./totpReplay')('user_2fa',userId,String(code).trim()))throw new Error('Invalid or already used code');
     return true;
   }
 
   static async verifyBackup(userId, code) {
-    const [rows] = await db.query(
-      'SELECT backup_codes, enabled FROM user_2fa WHERE user_id = ?',
-      [userId]
-    );
-    if (rows.length === 0 || rows[0].enabled !== 1) throw new Error('2FA not enabled');
-
-    const hashes = JSON.parse(rows[0].backup_codes || '[]');
-    const normalized = String(code).trim().toUpperCase();
-    for (let i = 0; i < hashes.length; i++) {
-      if (await bcrypt.compare(normalized, hashes[i])) {
-        hashes.splice(i, 1);
-        await db.query('UPDATE user_2fa SET backup_codes = ? WHERE user_id = ?',
-          [JSON.stringify(hashes), userId]);
-        return true;
+    const connection=await db.getConnection();
+    try {
+      await connection.beginTransaction();
+      const [[row]]=await connection.query('SELECT backup_codes, enabled FROM user_2fa WHERE user_id = ? FOR UPDATE',[userId]);
+      if(!row || row.enabled!==1) throw new Error('2FA not enabled');
+      const hashes=JSON.parse(row.backup_codes||'[]'), normalized=String(code).trim().toUpperCase();
+      for(let i=0;i<hashes.length;i++) {
+        if(await bcrypt.compare(normalized,hashes[i])) {
+          hashes.splice(i,1);
+          await connection.query('UPDATE user_2fa SET backup_codes=? WHERE user_id=?',[JSON.stringify(hashes),userId]);
+          await connection.commit();return true;
+        }
       }
-    }
-    throw new Error('Invalid backup code');
+      throw new Error('Invalid backup code');
+    }catch(e){await connection.rollback();throw e;}finally{connection.release();}
   }
 
   static async disable(userId) {

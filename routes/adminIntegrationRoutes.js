@@ -56,6 +56,14 @@ router.put('/apple', async (req, res) => {
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
+// QR browser linking is controlled here and never grants admin access.
+router.get('/qr-login', async (req,res) => {
+  try { res.json(await require('../services/qrLoginService').settings()); } catch(e) { res.status(503).json({error:'Could not load QR settings'}); }
+});
+router.put('/qr-login', async (req,res) => {
+  if(typeof req.body?.enabled !== 'boolean') return res.status(400).json({error:'enabled must be boolean'});
+  try { res.json(await require('../services/qrLoginService').setEnabled(req.body.enabled)); } catch(e) { res.status(503).json({error:'Could not save QR settings'}); }
+});
 // ── SMS ───────────────────────────────────────────
 router.get('/sms', async (req, res) => {
   try { res.json(await Sms.getSafe()); }
@@ -96,8 +104,8 @@ router.get('/status', async (req, res) => {
     ]);
     res.json({
       recaptcha: { enabled: r.enabled, configured: !!r.siteKey && !!r.secretKey },
-      google:    { enabled: g.enabled, configured: !!g.clientId && !!g.clientSecret },
-      apple:     { enabled: a.enabled, configured: !!a.serviceId && !!a.privateKey },
+      google:    { enabled: g.enabled, configured: !!g.clientId },
+      apple:     { enabled: a.enabled, configured: !!a.serviceId && !!a.redirectUri },
       sms:       { enabled: s.enabled, configured: !!s.accountSid && !!s.authToken },
     });
   } catch (e) { res.status(500).json({ error: e.message }); }
