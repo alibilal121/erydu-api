@@ -75,6 +75,15 @@ const adventureRoutes = require('./adventure');
 // MOUNT ROUTES
 // ═══════════════════════════════════════════════════════
 
+// Private Level 2 development content and authenticated media.
+const developmentLearning = require('../middleware/developmentLearning').createDevelopmentLearning({
+  config: require('../config/developmentLearning.json'),
+  tokenGuard: require('../services/tokenGuard'),
+  jwt: require('jsonwebtoken'), secret: process.env.JWT_SECRET,
+});
+router.use(['/learning', '/practice', '/guidebook', '/legendary'], developmentLearning.middleware);
+router.get('/learning/development-audio/:variant/:key.mp3', developmentLearning.audio);
+
 // Widgets & marketplace
 router.use('/widgets', widgetRoutes);
 router.use('/submissions', submissionRoutes);
@@ -99,8 +108,8 @@ router.use('/learning/review', require('./vocabReviewRoutes'));
 // This file existed but was never mounted, so no course choice was ever saved on the server.
 router.use('/enrollment', require('./enrollRoutes'));
 router.use('/onboarding', require('./onboardingRoutes')); // school status, level test, weekly word goal
-router.use('/library', require('./userBooksRoutes')); // a learner's own uploaded books
 router.use('/clips', require('./clipRoutes'));
+router.use('/learning', require('./unitStoryRoutes'));
 router.use('/learning', learningRoutes);
 router.use('/learning', pushRoutes);
 router.use('/learning', require('./learning-aliases'));
@@ -130,10 +139,14 @@ router.use('/admin/gamification-config', adminGamificationConfigRoutes);
 router.use('/admin/notifications', adminNotificationRoutes);
 router.use('/admin/email', adminEmailRoutes);
 router.use('/admin/integrations', adminIntegrationRoutes);
+router.use('/auth/qr', require('./qrLoginRoutes'));
 router.use('/auth', authOAuthRoutes);
 router.use('/auth/sms', authSmsRoutes);
 router.use('/2fa', user2faRoutes);
 router.use('/admin/notifications', notificationRoutes);   // legacy alias if any
+// Staff inbox: retain the staff role/2FA gate and the same per-user ownership checks.
+router.use('/admin/me/profile', require('./adminProfileRoutes'));
+router.use('/admin/me/notifications', require('../middleware/auth'), require('../middleware/admin'), userNotificationRoutes);
 router.use('/notifications', userNotificationRoutes);     // user inbox (bell)
 router.use('/users', blockRoutes);                        // block / unblock
 
@@ -148,6 +161,8 @@ router.use('/social', socialRoutes);
 router.use('/admin/2fa', admin2faRoutes);
 
 // AI Content Assist
+// Roleplay provider keys/models use the encrypted configuration API, separate from legacy generators.
+router.use('/admin/ai/providers', require('./aiSettingsRoutes'));
 router.use('/admin/ai', aiRoutes);
 router.use('/admin/upload', uploadRoutes);
 router.use('/admin/dashboard', dashboardRoutes);
@@ -158,6 +173,7 @@ router.use('/subscriptions', subscriptionRoutes);
 router.use('/payment-methods', manualPaymentRoutes);
 router.use('/support', supportRoutes);
 router.use('/marketplace', marketplaceRoutes);
+router.use("/library", require("./userBooksRoutes")); // a learner own uploaded books
 // Lesson + creator routes first so teachers pass the soft creator middleware,
 // then admin-only routes (approve / settings / earnings) behind strict adminOnly.
 router.use('/admin/marketplace', marketplaceLessonRoutes);

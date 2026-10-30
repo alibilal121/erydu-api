@@ -1,0 +1,1555 @@
+[
+  {
+    "type": "update",
+    "table": "courses",
+    "id": "english-a2",
+    "row": {
+      "description": "Continue learning with everyday situations. Units 1–5 are available; later units are in preparation.",
+      "description_ar": "الوحدات من 1 إلى 5 متاحة، وبقيّة الوحدات قيد الإعداد."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "units",
+    "row": {
+      "id": "eng-a2-u05",
+      "course_id": "english-a2",
+      "title": "Food, Cooking and Habits",
+      "title_ar": "الطعام والطبخ والعادات",
+      "title_target": "Food, Cooking and Habits",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 5,
+      "vocab_count": 15
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0069",
+      "course_id": "english-a2",
+      "word": "How many eggs do we need?",
+      "translation": "Ask for the number of eggs.",
+      "translation_ar": "كم بيضة نحتاج؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "How many eggs do we need?",
+      "example_translation": "Ask for the number of eggs.",
+      "example_translation_ar": "كم بيضة نحتاج؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/657df2ba371d5a5649beb1ba03fdb7fc3aea65c0890ba4fcb9c02333ac86d1d7.mp3",
+      "order_number": 69,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0070",
+      "course_id": "english-a2",
+      "word": "We need a few eggs.",
+      "translation": "Say that a small number of eggs is needed.",
+      "translation_ar": "نحتاج إلى بضع بيضات.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "We need a few eggs.",
+      "example_translation": "Say that a small number of eggs is needed.",
+      "example_translation_ar": "نحتاج إلى بضع بيضات.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0f55cbb380b74274b6b6f40aec6489d7ebcb3c78129e469de2c3994947af3fc1.mp3",
+      "order_number": 70,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0071",
+      "course_id": "english-a2",
+      "word": "How much milk is there?",
+      "translation": "Ask about the quantity of milk.",
+      "translation_ar": "كم من الحليب يوجد؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "How much milk is there?",
+      "example_translation": "Ask about the quantity of milk.",
+      "example_translation_ar": "كم من الحليب يوجد؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2bf632ad0834c9a24a331b9f2095af754d3712915cabe38831e92120f403e9be.mp3",
+      "order_number": 71,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0072",
+      "course_id": "english-a2",
+      "word": "There is only a little milk.",
+      "translation": "Report a small amount of milk.",
+      "translation_ar": "يوجد قليل من الحليب فقط.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "There is only a little milk.",
+      "example_translation": "Report a small amount of milk.",
+      "example_translation_ar": "يوجد قليل من الحليب فقط.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d5301ea294d3852af8105fc55b3c34423b5b2c452ad090131be02cc9ae9c26.mp3",
+      "order_number": 72,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0073",
+      "course_id": "english-a2",
+      "word": "Do we have any rice?",
+      "translation": "Ask whether rice is available.",
+      "translation_ar": "هل لدينا أيّ أرزّ؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Do we have any rice?",
+      "example_translation": "Ask whether rice is available.",
+      "example_translation_ar": "هل لدينا أيّ أرزّ؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/074837302f950a25556a4ce3e99df2920fa2dcd9549403d12179fdcdfa04721b.mp3",
+      "order_number": 73,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0074",
+      "course_id": "english-a2",
+      "word": "Yes, we have a lot of rice.",
+      "translation": "Confirm a large supply of rice.",
+      "translation_ar": "نعم، لدينا كثير من الأرزّ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes, we have a lot of rice.",
+      "example_translation": "Confirm a large supply of rice.",
+      "example_translation_ar": "نعم، لدينا كثير من الأرزّ.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d6a5a7f73c65d4315f4e25e3f6b7561943a936ebf36fbab91684eb8af0e46ae9.mp3",
+      "order_number": 74,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0075",
+      "course_id": "english-a2",
+      "word": "Shall I buy some vegetables?",
+      "translation": "Offer to buy vegetables.",
+      "translation_ar": "هل أشتري بعض الخضروات؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Shall I buy some vegetables?",
+      "example_translation": "Offer to buy vegetables.",
+      "example_translation_ar": "هل أشتري بعض الخضروات؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a2a2ded2074ebc03f1a7a4eb53fc75d1b8010850c8ea353ba881e2b41b9f128f.mp3",
+      "order_number": 75,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0076",
+      "course_id": "english-a2",
+      "word": "Yes, but don't buy too many.",
+      "translation": "Accept the offer but limit the quantity.",
+      "translation_ar": "نعم، لكن لا تشترِ عددًا كبيرًا منها.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes, but don't buy too many.",
+      "example_translation": "Accept the offer but limit the quantity.",
+      "example_translation_ar": "نعم، لكن لا تشترِ عددًا كبيرًا منها.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7bec4de9fe5df2183f5f11e1cf7801f785d40d015e7b2706b902be7a073ce8bc.mp3",
+      "order_number": 76,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0077",
+      "course_id": "english-a2",
+      "word": "There isn't much sugar left.",
+      "translation": "Report a low remaining quantity of sugar.",
+      "translation_ar": "لم يتبقَّ كثير من السكّر.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "There isn't much sugar left.",
+      "example_translation": "Report a low remaining quantity of sugar.",
+      "example_translation_ar": "لم يتبقَّ كثير من السكّر.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/386de86e8859d860b8f990e37c0aa4ba685518c6a0deab536344ec9376949c0f.mp3",
+      "order_number": 77,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0078",
+      "course_id": "english-a2",
+      "word": "We have too much bread.",
+      "translation": "Say the bread quantity is excessive.",
+      "translation_ar": "لدينا خبز أكثر من حاجتنا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "We have too much bread.",
+      "example_translation": "Say the bread quantity is excessive.",
+      "example_translation_ar": "لدينا خبز أكثر من حاجتنا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/26852a9d98820f6ba2b8863e52c35e8628bf553a88c73a4a3860f725fa47c475.mp3",
+      "order_number": 78,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0079",
+      "course_id": "english-a2",
+      "word": "Could I have some water?",
+      "translation": "Politely request water.",
+      "translation_ar": "هل يمكنني الحصول على بعض الماء؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Could I have some water?",
+      "example_translation": "Politely request water.",
+      "example_translation_ar": "هل يمكنني الحصول على بعض الماء؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/58b5ba76c1d2118db339de856dfbc1bfbac27a7bfe6eb83e8eb72c0e40a0dbe5.mp3",
+      "order_number": 79,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0080",
+      "course_id": "english-a2",
+      "word": "There are a few apples in the bowl.",
+      "translation": "Describe a small number of apples in a bowl.",
+      "translation_ar": "توجد بضع تفّاحات في الوعاء.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "There are a few apples in the bowl.",
+      "example_translation": "Describe a small number of apples in a bowl.",
+      "example_translation_ar": "توجد بضع تفّاحات في الوعاء.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7e8c44dac7eedd946ae830a5f783b2e294b45967ab56289f26c1de15d4ff2ee6.mp3",
+      "order_number": 80,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0081",
+      "course_id": "english-a2",
+      "word": "Add a little salt to the soup.",
+      "translation": "Give a small-quantity cooking instruction.",
+      "translation_ar": "أضف قليلًا من الملح إلى الحساء.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Add a little salt to the soup.",
+      "example_translation": "Give a small-quantity cooking instruction.",
+      "example_translation_ar": "أضف قليلًا من الملح إلى الحساء.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cac96dfa6f5ce39a986c059cc6e0e1239e110653a059b821637147e7dba9af83.mp3",
+      "order_number": 81,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0082",
+      "course_id": "english-a2",
+      "word": "How many people are coming?",
+      "translation": "Ask for the expected number of guests.",
+      "translation_ar": "كم شخصًا سيأتي؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "How many people are coming?",
+      "example_translation": "Ask for the expected number of guests.",
+      "example_translation_ar": "كم شخصًا سيأتي؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/859536e5aac2cee1ac17e1b36325aa9d1bfeae530e5a185399e79ead83bd8697.mp3",
+      "order_number": 82,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0083",
+      "course_id": "english-a2",
+      "word": "We don't have any potatoes.",
+      "translation": "Say that no potatoes are available.",
+      "translation_ar": "ليست لدينا أيّ بطاطا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "We don't have any potatoes.",
+      "example_translation": "Say that no potatoes are available.",
+      "example_translation_ar": "ليست لدينا أيّ بطاطا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ef576fca47f973fe2dc47c68c9d2f124cbe617676bb0317dd07f12818e0132d.mp3",
+      "order_number": 83,
+      "tags": "[\"a2\",\"unit05\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "eng-a2-u05-l01",
+      "unit_id": "eng-a2-u05",
+      "title": "Discover the Pattern",
+      "title_ar": "اكتشف التركيب",
+      "title_target": "Discover — Food, Cooking and Habits",
+      "description": "Recognize the new pattern and listen to it in short exchanges. Use many and a few with plural countable nouns, and much and a little with uncountable nouns. A lot of works with both. Use how many for items you can count and how much for quantities. Some is common in offers and requests; any is common in questions and negatives.",
+      "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. نستخدم ⁨many⁩ و⁨a few⁩ مع الأسماء المعدودة في الجمع، و⁨much⁩ و⁨a little⁩ مع غير المعدود. يمكن استخدام ⁨a lot of⁩ مع النوعين. نسأل بـ⁨how many⁩ عن العدد وبـ⁨how much⁩ عن الكميّة. تُستعمل ⁨some⁩ كثيرًا في العروض والطلبات، و⁨any⁩ في الأسئلة والنفي.",
+      "order_number": 1,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l01-ex01",
+      "lesson_id": "eng-a2-u05-l01",
+      "question": "Choose the expression for: Ask for the number of eggs.",
+      "correct_answer": "How many eggs do we need?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"We need a few eggs.\",\"Yes, we have a lot of rice.\",\"We have too much bread.\",\"How many eggs do we need?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0069\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"The expression matches the situation: Ask for the number of eggs.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: كم بيضة نحتاج؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨How many eggs do we need?⁩\"},\"option_audio\":[{\"text\":\"We need a few eggs.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0f55cbb380b74274b6b6f40aec6489d7ebcb3c78129e469de2c3994947af3fc1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b36baeac077427e31900d374d813b784d07f502df67ee45751e7ab6ddd001169.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, we have a lot of rice.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d6a5a7f73c65d4315f4e25e3f6b7561943a936ebf36fbab91684eb8af0e46ae9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b44e4701df0761a45b3ac254eb46e31503551abb39f6b061170425c882137268.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We have too much bread.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/26852a9d98820f6ba2b8863e52c35e8628bf553a88c73a4a3860f725fa47c475.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/417e141854f1da99ee0bc1958dfc118e4195385b4cd5c0a637d8c18ec9d7acb2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"How many eggs do we need?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/657df2ba371d5a5649beb1ba03fdb7fc3aea65c0890ba4fcb9c02333ac86d1d7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d6f1221305d7c5f7032ba0aefc85d70b6449ed20fa78b5ac527a472e55c6fcf.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l01-ex02",
+      "lesson_id": "eng-a2-u05-l01",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "We need a few eggs.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0f55cbb380b74274b6b6f40aec6489d7ebcb3c78129e469de2c3994947af3fc1.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Do we have any rice?\",\"We need a few eggs.\",\"There isn't much sugar left.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0070\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"The recording says: We need a few eggs.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨We need a few eggs.⁩\"},\"audio_text\":\"We need a few eggs.\",\"transcript\":\"We need a few eggs.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b36baeac077427e31900d374d813b784d07f502df67ee45751e7ab6ddd001169.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"We need a few eggs.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Do we have any rice?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/074837302f950a25556a4ce3e99df2920fa2dcd9549403d12179fdcdfa04721b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/221be5e570dee09592938baecc571a72364d9b526accf2cfe5c52c855e86371f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We need a few eggs.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0f55cbb380b74274b6b6f40aec6489d7ebcb3c78129e469de2c3994947af3fc1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b36baeac077427e31900d374d813b784d07f502df67ee45751e7ab6ddd001169.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"There isn't much sugar left.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/386de86e8859d860b8f990e37c0aa4ba685518c6a0deab536344ec9376949c0f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/363b056b3b10b03fffdb823edb9ac6913b6697ced6c09fb71efb6f4c0bc6a1ac.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l01-ex03",
+      "lesson_id": "eng-a2-u05-l01",
+      "question": "Complete: How ___ eggs do we need?",
+      "correct_answer": "many",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"many\",\"much\",\"little\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0069\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"Correct sentence: How many eggs do we need?\",\"ar\":{\"question\":\"أكمل: ⁨How⁩ ___ ⁨eggs do we need?⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: How many eggs do we need?\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l01-ex04",
+      "lesson_id": "eng-a2-u05-l01",
+      "question": "Choose the expression for: Ask about the quantity of milk.",
+      "correct_answer": "How much milk is there?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"There is only a little milk.\",\"Shall I buy some vegetables?\",\"How much milk is there?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0071\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"This sentence expresses: Ask about the quantity of milk.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: كم من الحليب يوجد؟\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: كم من الحليب يوجد؟\"},\"option_audio\":[{\"text\":\"There is only a little milk.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d5301ea294d3852af8105fc55b3c34423b5b2c452ad090131be02cc9ae9c26.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1b9af70657c6139bb3273aa4614e36ddbe7bebee19f66cb5c5968dff9f1c38ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Shall I buy some vegetables?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a2a2ded2074ebc03f1a7a4eb53fc75d1b8010850c8ea353ba881e2b41b9f128f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f445433fbaeb3ec658930d8fa7e3cc4f5f199fd323f116d14341392a5d2fcaec.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"How much milk is there?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2bf632ad0834c9a24a331b9f2095af754d3712915cabe38831e92120f403e9be.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b23b17a0b38af007081b3cfb0c72b1562ec479215ef21c484c22f669de86df7b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l01-ex05",
+      "lesson_id": "eng-a2-u05-l01",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"How many eggs do we need?\",\"كم بيضة نحتاج؟\",\"We need a few eggs.\",\"نحتاج إلى بضع بيضات.\",\"How much milk is there?\",\"كم من الحليب يوجد؟\",\"There is only a little milk.\",\"يوجد قليل من الحليب فقط.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0069\",\"eng-a2-v0070\",\"eng-a2-v0071\",\"eng-a2-v0072\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"How many eggs do we need?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/657df2ba371d5a5649beb1ba03fdb7fc3aea65c0890ba4fcb9c02333ac86d1d7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d6f1221305d7c5f7032ba0aefc85d70b6449ed20fa78b5ac527a472e55c6fcf.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We need a few eggs.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0f55cbb380b74274b6b6f40aec6489d7ebcb3c78129e469de2c3994947af3fc1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b36baeac077427e31900d374d813b784d07f502df67ee45751e7ab6ddd001169.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"How much milk is there?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2bf632ad0834c9a24a331b9f2095af754d3712915cabe38831e92120f403e9be.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b23b17a0b38af007081b3cfb0c72b1562ec479215ef21c484c22f669de86df7b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"There is only a little milk.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d5301ea294d3852af8105fc55b3c34423b5b2c452ad090131be02cc9ae9c26.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1b9af70657c6139bb3273aa4614e36ddbe7bebee19f66cb5c5968dff9f1c38ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l01-ex06",
+      "lesson_id": "eng-a2-u05-l01",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "There is only a little milk.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d5301ea294d3852af8105fc55b3c34423b5b2c452ad090131be02cc9ae9c26.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"There isn't much sugar left.\",\"Add a little salt to the soup.\",\"There is only a little milk.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0072\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"The speaker uses: There is only a little milk.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨There is only a little milk.⁩\"},\"audio_text\":\"There is only a little milk.\",\"transcript\":\"There is only a little milk.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1b9af70657c6139bb3273aa4614e36ddbe7bebee19f66cb5c5968dff9f1c38ee.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"There is only a little milk.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"There isn't much sugar left.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/386de86e8859d860b8f990e37c0aa4ba685518c6a0deab536344ec9376949c0f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/363b056b3b10b03fffdb823edb9ac6913b6697ced6c09fb71efb6f4c0bc6a1ac.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Add a little salt to the soup.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cac96dfa6f5ce39a986c059cc6e0e1239e110653a059b821637147e7dba9af83.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/47c52493f152f0f3acd44bacf3df180392783b3163820c3aa21d4d094de02b54.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"There is only a little milk.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d5301ea294d3852af8105fc55b3c34423b5b2c452ad090131be02cc9ae9c26.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1b9af70657c6139bb3273aa4614e36ddbe7bebee19f66cb5c5968dff9f1c38ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l01-ex07",
+      "lesson_id": "eng-a2-u05-l01",
+      "question": "Choose the missing form: How ___ milk is there?",
+      "correct_answer": "much",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"few\",\"many\",\"much\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0070\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"Correct sentence: How much milk is there?\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨How⁩ ___ ⁨milk is there?⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: How much milk is there?\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l01-ex08",
+      "lesson_id": "eng-a2-u05-l01",
+      "question": "Build the sentence. Start with: How",
+      "correct_answer": "How many eggs do we need?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"many\",\"eggs\",\"do\",\"we\",\"need\",\"How\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0069\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"The completed sentence is: How many eggs do we need?\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨How⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨How many eggs do we need?⁩\"},\"word_order_tokens\":[\"How\",\"many\",\"eggs\",\"do\",\"we\",\"need\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l01-ex09",
+      "lesson_id": "eng-a2-u05-l01",
+      "question": "Read “How many eggs do we need?”. It means: Ask for the number of eggs.",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0069\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"The target sentence means: Ask for the number of eggs.\",\"ar\":{\"question\":\"اقرأ «⁨How many eggs do we need?⁩». معناها: كم بيضة نحتاج؟\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: كم بيضة نحتاج؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l01-ex10",
+      "lesson_id": "eng-a2-u05-l01",
+      "question": "Earlier-unit review. Choose: Politely request a different appointment.",
+      "correct_answer": "Could you change my appointment?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Certainly. Would you like Thursday?\",\"Could you give me a morning appointment?\",\"Yes, I can see you at ten.\",\"Could you change my appointment?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0054\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"The expression means: Politely request a different appointment.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل يمكنك تغيير موعدي؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل يمكنك تغيير موعدي؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l01-ex11",
+      "lesson_id": "eng-a2-u05-l01",
+      "question": "Earlier-unit review. Choose: Offer Thursday as an alternative.",
+      "correct_answer": "Certainly. Would you like Thursday?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"Could you give me a morning appointment?\",\"Yes, I can see you at ten.\",\"Could you change my appointment?\",\"Certainly. Would you like Thursday?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0055\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"The expression means: Offer Thursday as an alternative.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: بالتأكيد. هل يناسبك يوم الخميس؟\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: بالتأكيد. هل يناسبك يوم الخميس؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l01-ex12",
+      "lesson_id": "eng-a2-u05-l01",
+      "question": "Say: Yes, but don't buy too many.",
+      "correct_answer": "Yes, but don't buy too many.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7bec4de9fe5df2183f5f11e1cf7801f785d40d015e7b2706b902be7a073ce8bc.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Yes, but don't buy too many.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0076\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Yes, but don't buy too many.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Yes, but don't buy too many.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7bf3311b24881a6f11ecc1926008f1803a30ce5a6a1ff28af770090ad5ebf95e.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Yes, but don't buy too many.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "eng-a2-u05-l02",
+      "unit_id": "eng-a2-u05",
+      "title": "Build and Compare",
+      "title_ar": "كوّن الجمل وقارن",
+      "title_target": "Practice — Food, Cooking and Habits",
+      "description": "Build statements and questions and compare the forms. Use many and a few with plural countable nouns, and much and a little with uncountable nouns. A lot of works with both. Use how many for items you can count and how much for quantities. Some is common in offers and requests; any is common in questions and negatives.",
+      "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. نستخدم ⁨many⁩ و⁨a few⁩ مع الأسماء المعدودة في الجمع، و⁨much⁩ و⁨a little⁩ مع غير المعدود. يمكن استخدام ⁨a lot of⁩ مع النوعين. نسأل بـ⁨how many⁩ عن العدد وبـ⁨how much⁩ عن الكميّة. تُستعمل ⁨some⁩ كثيرًا في العروض والطلبات، و⁨any⁩ في الأسئلة والنفي.",
+      "order_number": 2,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l02-ex01",
+      "lesson_id": "eng-a2-u05-l02",
+      "question": "Choose the expression for: Report a low remaining quantity of sugar.",
+      "correct_answer": "There isn't much sugar left.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"How many people are coming?\",\"How much milk is there?\",\"There isn't much sugar left.\",\"We have too much bread.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0077\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"The expression matches the situation: Report a low remaining quantity of sugar.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: لم يتبقَّ كثير من السكّر.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨There isn't much sugar left.⁩\"},\"option_audio\":[{\"text\":\"How many people are coming?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/859536e5aac2cee1ac17e1b36325aa9d1bfeae530e5a185399e79ead83bd8697.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/98ab2e1601f5e7d8e10fe56efaa7e8a63121c353eaabb0757d6f5f4a6f41d909.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"How much milk is there?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2bf632ad0834c9a24a331b9f2095af754d3712915cabe38831e92120f403e9be.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b23b17a0b38af007081b3cfb0c72b1562ec479215ef21c484c22f669de86df7b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"There isn't much sugar left.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/386de86e8859d860b8f990e37c0aa4ba685518c6a0deab536344ec9376949c0f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/363b056b3b10b03fffdb823edb9ac6913b6697ced6c09fb71efb6f4c0bc6a1ac.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We have too much bread.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/26852a9d98820f6ba2b8863e52c35e8628bf553a88c73a4a3860f725fa47c475.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/417e141854f1da99ee0bc1958dfc118e4195385b4cd5c0a637d8c18ec9d7acb2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l02-ex02",
+      "lesson_id": "eng-a2-u05-l02",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "We have too much bread.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/26852a9d98820f6ba2b8863e52c35e8628bf553a88c73a4a3860f725fa47c475.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Add a little salt to the soup.\",\"We have too much bread.\",\"We need a few eggs.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0078\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"The recording says: We have too much bread.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨We have too much bread.⁩\"},\"audio_text\":\"We have too much bread.\",\"transcript\":\"We have too much bread.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/417e141854f1da99ee0bc1958dfc118e4195385b4cd5c0a637d8c18ec9d7acb2.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"We have too much bread.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Add a little salt to the soup.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cac96dfa6f5ce39a986c059cc6e0e1239e110653a059b821637147e7dba9af83.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/47c52493f152f0f3acd44bacf3df180392783b3163820c3aa21d4d094de02b54.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We have too much bread.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/26852a9d98820f6ba2b8863e52c35e8628bf553a88c73a4a3860f725fa47c475.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/417e141854f1da99ee0bc1958dfc118e4195385b4cd5c0a637d8c18ec9d7acb2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We need a few eggs.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0f55cbb380b74274b6b6f40aec6489d7ebcb3c78129e469de2c3994947af3fc1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b36baeac077427e31900d374d813b784d07f502df67ee45751e7ab6ddd001169.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l02-ex03",
+      "lesson_id": "eng-a2-u05-l02",
+      "question": "Complete: How ___ milk is there?",
+      "correct_answer": "much",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"much\",\"many\",\"few\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0077\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"Correct sentence: How much milk is there?\",\"ar\":{\"question\":\"أكمل: ⁨How⁩ ___ ⁨milk is there?⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: How much milk is there?\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l02-ex04",
+      "lesson_id": "eng-a2-u05-l02",
+      "question": "Choose the expression for: Politely request water.",
+      "correct_answer": "Could I have some water?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"There are a few apples in the bowl.\",\"We don't have any potatoes.\",\"Could I have some water?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0079\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"This sentence expresses: Politely request water.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: هل يمكنني الحصول على بعض الماء؟\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: هل يمكنني الحصول على بعض الماء؟\"},\"option_audio\":[{\"text\":\"There are a few apples in the bowl.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7e8c44dac7eedd946ae830a5f783b2e294b45967ab56289f26c1de15d4ff2ee6.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ef668a62517e0bfe3853f7fec2176bb623e574f01fec0b2cc1f862afc9b86b7c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We don't have any potatoes.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ef576fca47f973fe2dc47c68c9d2f124cbe617676bb0317dd07f12818e0132d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4070053f2b4df13fd7428853d8fbfb61adffbf447913d09acb1737afe6fb18e4.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could I have some water?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/58b5ba76c1d2118db339de856dfbc1bfbac27a7bfe6eb83e8eb72c0e40a0dbe5.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0fd8a67a284c0ff62f02873d3492d78ad2520ef39572dfa0d8701e030d535c92.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l02-ex05",
+      "lesson_id": "eng-a2-u05-l02",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"There isn't much sugar left.\",\"لم يتبقَّ كثير من السكّر.\",\"We have too much bread.\",\"لدينا خبز أكثر من حاجتنا.\",\"Could I have some water?\",\"هل يمكنني الحصول على بعض الماء؟\",\"There are a few apples in the bowl.\",\"توجد بضع تفّاحات في الوعاء.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0077\",\"eng-a2-v0078\",\"eng-a2-v0079\",\"eng-a2-v0080\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"There isn't much sugar left.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/386de86e8859d860b8f990e37c0aa4ba685518c6a0deab536344ec9376949c0f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/363b056b3b10b03fffdb823edb9ac6913b6697ced6c09fb71efb6f4c0bc6a1ac.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We have too much bread.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/26852a9d98820f6ba2b8863e52c35e8628bf553a88c73a4a3860f725fa47c475.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/417e141854f1da99ee0bc1958dfc118e4195385b4cd5c0a637d8c18ec9d7acb2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could I have some water?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/58b5ba76c1d2118db339de856dfbc1bfbac27a7bfe6eb83e8eb72c0e40a0dbe5.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0fd8a67a284c0ff62f02873d3492d78ad2520ef39572dfa0d8701e030d535c92.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"There are a few apples in the bowl.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7e8c44dac7eedd946ae830a5f783b2e294b45967ab56289f26c1de15d4ff2ee6.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ef668a62517e0bfe3853f7fec2176bb623e574f01fec0b2cc1f862afc9b86b7c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l02-ex06",
+      "lesson_id": "eng-a2-u05-l02",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "There are a few apples in the bowl.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7e8c44dac7eedd946ae830a5f783b2e294b45967ab56289f26c1de15d4ff2ee6.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"We need a few eggs.\",\"Yes, we have a lot of rice.\",\"There are a few apples in the bowl.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0080\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"The speaker uses: There are a few apples in the bowl.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨There are a few apples in the bowl.⁩\"},\"audio_text\":\"There are a few apples in the bowl.\",\"transcript\":\"There are a few apples in the bowl.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ef668a62517e0bfe3853f7fec2176bb623e574f01fec0b2cc1f862afc9b86b7c.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"There are a few apples in the bowl.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"We need a few eggs.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0f55cbb380b74274b6b6f40aec6489d7ebcb3c78129e469de2c3994947af3fc1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b36baeac077427e31900d374d813b784d07f502df67ee45751e7ab6ddd001169.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, we have a lot of rice.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d6a5a7f73c65d4315f4e25e3f6b7561943a936ebf36fbab91684eb8af0e46ae9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b44e4701df0761a45b3ac254eb46e31503551abb39f6b061170425c882137268.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"There are a few apples in the bowl.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7e8c44dac7eedd946ae830a5f783b2e294b45967ab56289f26c1de15d4ff2ee6.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ef668a62517e0bfe3853f7fec2176bb623e574f01fec0b2cc1f862afc9b86b7c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l02-ex07",
+      "lesson_id": "eng-a2-u05-l02",
+      "question": "Choose the missing form: Add a ___ salt to the soup.",
+      "correct_answer": "little",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"many\",\"few\",\"little\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0078\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"Correct sentence: Add a little salt to the soup.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Add a⁩ ___ ⁨salt to the soup.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: Add a little salt to the soup.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l02-ex08",
+      "lesson_id": "eng-a2-u05-l02",
+      "question": "Build the sentence. Start with: Yes",
+      "correct_answer": "Yes, we have a lot of rice.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"we\",\"have\",\"a\",\"lot\",\"of\",\"rice\",\"Yes\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0074\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"The completed sentence is: Yes, we have a lot of rice.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Yes⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Yes, we have a lot of rice.⁩\"},\"word_order_tokens\":[\"Yes\",\"we\",\"have\",\"a\",\"lot\",\"of\",\"rice\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l02-ex09",
+      "lesson_id": "eng-a2-u05-l02",
+      "question": "Read “There isn't much sugar left.”. It means: Say that a small number of eggs is needed.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0077\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"The target sentence means: Report a low remaining quantity of sugar.\",\"ar\":{\"question\":\"اقرأ «⁨There isn't much sugar left.⁩». معناها: نحتاج إلى بضع بيضات.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: لم يتبقَّ كثير من السكّر.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l02-ex10",
+      "lesson_id": "eng-a2-u05-l02",
+      "question": "Earlier-unit review. Choose: Request an appointment before noon.",
+      "correct_answer": "Could you give me a morning appointment?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Yes, I can see you at ten.\",\"Could you change my appointment?\",\"Certainly. Would you like Thursday?\",\"Could you give me a morning appointment?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0056\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"The expression means: Request an appointment before noon.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل يمكنك إعطائي موعدًا صباحيًّا؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل يمكنك إعطائي موعدًا صباحيًّا؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l02-ex11",
+      "lesson_id": "eng-a2-u05-l02",
+      "question": "Earlier-unit review. Choose: Offer a ten o'clock meeting.",
+      "correct_answer": "Yes, I can see you at ten.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"Could you change my appointment?\",\"Certainly. Would you like Thursday?\",\"Could you give me a morning appointment?\",\"Yes, I can see you at ten.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0057\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"The expression means: Offer a ten o'clock meeting.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: نعم، يمكنني مقابلتك في العاشرة.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: نعم، يمكنني مقابلتك في العاشرة.\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l02-ex12",
+      "lesson_id": "eng-a2-u05-l02",
+      "question": "Say: There is only a little milk.",
+      "correct_answer": "There is only a little milk.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d5301ea294d3852af8105fc55b3c34423b5b2c452ad090131be02cc9ae9c26.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"There is only a little milk.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0072\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨There is only a little milk.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"There is only a little milk.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1b9af70657c6139bb3273aa4614e36ddbe7bebee19f66cb5c5968dff9f1c38ee.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"There is only a little milk.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "eng-a2-u05-l03",
+      "unit_id": "eng-a2-u05",
+      "title": "A Friendly Conversation",
+      "title_ar": "محادثة ودّية",
+      "title_target": "Use — Food, Cooking and Habits",
+      "description": "Use the expressions in a short polite conversation. Use many and a few with plural countable nouns, and much and a little with uncountable nouns. A lot of works with both. Use how many for items you can count and how much for quantities. Some is common in offers and requests; any is common in questions and negatives.",
+      "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. نستخدم ⁨many⁩ و⁨a few⁩ مع الأسماء المعدودة في الجمع، و⁨much⁩ و⁨a little⁩ مع غير المعدود. يمكن استخدام ⁨a lot of⁩ مع النوعين. نسأل بـ⁨how many⁩ عن العدد وبـ⁨how much⁩ عن الكميّة. تُستعمل ⁨some⁩ كثيرًا في العروض والطلبات، و⁨any⁩ في الأسئلة والنفي.",
+      "order_number": 3,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l03-ex01",
+      "lesson_id": "eng-a2-u05-l03",
+      "question": "Choose the expression for: Give a small-quantity cooking instruction.",
+      "correct_answer": "Add a little salt to the soup.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Shall I buy some vegetables?\",\"Add a little salt to the soup.\",\"How many people are coming?\",\"How much milk is there?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0081\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"The expression matches the situation: Give a small-quantity cooking instruction.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: أضف قليلًا من الملح إلى الحساء.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Add a little salt to the soup.⁩\"},\"option_audio\":[{\"text\":\"Shall I buy some vegetables?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a2a2ded2074ebc03f1a7a4eb53fc75d1b8010850c8ea353ba881e2b41b9f128f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f445433fbaeb3ec658930d8fa7e3cc4f5f199fd323f116d14341392a5d2fcaec.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Add a little salt to the soup.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cac96dfa6f5ce39a986c059cc6e0e1239e110653a059b821637147e7dba9af83.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/47c52493f152f0f3acd44bacf3df180392783b3163820c3aa21d4d094de02b54.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"How many people are coming?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/859536e5aac2cee1ac17e1b36325aa9d1bfeae530e5a185399e79ead83bd8697.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/98ab2e1601f5e7d8e10fe56efaa7e8a63121c353eaabb0757d6f5f4a6f41d909.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"How much milk is there?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2bf632ad0834c9a24a331b9f2095af754d3712915cabe38831e92120f403e9be.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b23b17a0b38af007081b3cfb0c72b1562ec479215ef21c484c22f669de86df7b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l03-ex02",
+      "lesson_id": "eng-a2-u05-l03",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "How many people are coming?",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/859536e5aac2cee1ac17e1b36325aa9d1bfeae530e5a185399e79ead83bd8697.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"We need a few eggs.\",\"How many people are coming?\",\"Yes, we have a lot of rice.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0082\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"The recording says: How many people are coming?\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨How many people are coming?⁩\"},\"audio_text\":\"How many people are coming?\",\"transcript\":\"How many people are coming?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/98ab2e1601f5e7d8e10fe56efaa7e8a63121c353eaabb0757d6f5f4a6f41d909.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"How many people are coming?\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"We need a few eggs.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0f55cbb380b74274b6b6f40aec6489d7ebcb3c78129e469de2c3994947af3fc1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b36baeac077427e31900d374d813b784d07f502df67ee45751e7ab6ddd001169.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"How many people are coming?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/859536e5aac2cee1ac17e1b36325aa9d1bfeae530e5a185399e79ead83bd8697.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/98ab2e1601f5e7d8e10fe56efaa7e8a63121c353eaabb0757d6f5f4a6f41d909.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, we have a lot of rice.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d6a5a7f73c65d4315f4e25e3f6b7561943a936ebf36fbab91684eb8af0e46ae9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b44e4701df0761a45b3ac254eb46e31503551abb39f6b061170425c882137268.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l03-ex03",
+      "lesson_id": "eng-a2-u05-l03",
+      "question": "Complete: Add a ___ salt to the soup.",
+      "correct_answer": "little",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"little\",\"few\",\"many\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0081\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"Correct sentence: Add a little salt to the soup.\",\"ar\":{\"question\":\"أكمل: ⁨Add a⁩ ___ ⁨salt to the soup.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: Add a little salt to the soup.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l03-ex04",
+      "lesson_id": "eng-a2-u05-l03",
+      "question": "Choose the expression for: Say that no potatoes are available.",
+      "correct_answer": "We don't have any potatoes.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"How many eggs do we need?\",\"There is only a little milk.\",\"We don't have any potatoes.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0083\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"This sentence expresses: Say that no potatoes are available.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: ليست لدينا أيّ بطاطا.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: ليست لدينا أيّ بطاطا.\"},\"option_audio\":[{\"text\":\"How many eggs do we need?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/657df2ba371d5a5649beb1ba03fdb7fc3aea65c0890ba4fcb9c02333ac86d1d7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d6f1221305d7c5f7032ba0aefc85d70b6449ed20fa78b5ac527a472e55c6fcf.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"There is only a little milk.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d5301ea294d3852af8105fc55b3c34423b5b2c452ad090131be02cc9ae9c26.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1b9af70657c6139bb3273aa4614e36ddbe7bebee19f66cb5c5968dff9f1c38ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We don't have any potatoes.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ef576fca47f973fe2dc47c68c9d2f124cbe617676bb0317dd07f12818e0132d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4070053f2b4df13fd7428853d8fbfb61adffbf447913d09acb1737afe6fb18e4.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l03-ex05",
+      "lesson_id": "eng-a2-u05-l03",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Add a little salt to the soup.\",\"أضف قليلًا من الملح إلى الحساء.\",\"How many people are coming?\",\"كم شخصًا سيأتي؟\",\"We don't have any potatoes.\",\"ليست لدينا أيّ بطاطا.\",\"How many eggs do we need?\",\"كم بيضة نحتاج؟\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0081\",\"eng-a2-v0082\",\"eng-a2-v0083\",\"eng-a2-v0069\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Add a little salt to the soup.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cac96dfa6f5ce39a986c059cc6e0e1239e110653a059b821637147e7dba9af83.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/47c52493f152f0f3acd44bacf3df180392783b3163820c3aa21d4d094de02b54.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"How many people are coming?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/859536e5aac2cee1ac17e1b36325aa9d1bfeae530e5a185399e79ead83bd8697.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/98ab2e1601f5e7d8e10fe56efaa7e8a63121c353eaabb0757d6f5f4a6f41d909.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We don't have any potatoes.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ef576fca47f973fe2dc47c68c9d2f124cbe617676bb0317dd07f12818e0132d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4070053f2b4df13fd7428853d8fbfb61adffbf447913d09acb1737afe6fb18e4.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"How many eggs do we need?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/657df2ba371d5a5649beb1ba03fdb7fc3aea65c0890ba4fcb9c02333ac86d1d7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d6f1221305d7c5f7032ba0aefc85d70b6449ed20fa78b5ac527a472e55c6fcf.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l03-ex06",
+      "lesson_id": "eng-a2-u05-l03",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "How many eggs do we need?",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/657df2ba371d5a5649beb1ba03fdb7fc3aea65c0890ba4fcb9c02333ac86d1d7.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Yes, we have a lot of rice.\",\"We have too much bread.\",\"How many eggs do we need?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0069\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"The speaker uses: How many eggs do we need?\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨How many eggs do we need?⁩\"},\"audio_text\":\"How many eggs do we need?\",\"transcript\":\"How many eggs do we need?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d6f1221305d7c5f7032ba0aefc85d70b6449ed20fa78b5ac527a472e55c6fcf.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"How many eggs do we need?\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Yes, we have a lot of rice.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d6a5a7f73c65d4315f4e25e3f6b7561943a936ebf36fbab91684eb8af0e46ae9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b44e4701df0761a45b3ac254eb46e31503551abb39f6b061170425c882137268.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We have too much bread.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/26852a9d98820f6ba2b8863e52c35e8628bf553a88c73a4a3860f725fa47c475.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/417e141854f1da99ee0bc1958dfc118e4195385b4cd5c0a637d8c18ec9d7acb2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"How many eggs do we need?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/657df2ba371d5a5649beb1ba03fdb7fc3aea65c0890ba4fcb9c02333ac86d1d7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d6f1221305d7c5f7032ba0aefc85d70b6449ed20fa78b5ac527a472e55c6fcf.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l03-ex07",
+      "lesson_id": "eng-a2-u05-l03",
+      "question": "Choose the missing form: There are a ___ apples in the bowl.",
+      "correct_answer": "few",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"much\",\"little\",\"few\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0082\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"Correct sentence: There are a few apples in the bowl.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨There are a⁩ ___ ⁨apples in the bowl.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: There are a few apples in the bowl.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l03-ex08",
+      "lesson_id": "eng-a2-u05-l03",
+      "question": "Build the sentence. Start with: There",
+      "correct_answer": "There isn't much sugar left.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"isn't\",\"much\",\"sugar\",\"left\",\"There\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0077\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"The completed sentence is: There isn't much sugar left.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨There⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨There isn't much sugar left.⁩\"},\"word_order_tokens\":[\"There\",\"isn't\",\"much\",\"sugar\",\"left\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l03-ex09",
+      "lesson_id": "eng-a2-u05-l03",
+      "question": "Read “Add a little salt to the soup.”. It means: Give a small-quantity cooking instruction.",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0081\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"The target sentence means: Give a small-quantity cooking instruction.\",\"ar\":{\"question\":\"اقرأ «⁨Add a little salt to the soup.⁩». معناها: أضف قليلًا من الملح إلى الحساء.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: أضف قليلًا من الملح إلى الحساء.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l03-ex10",
+      "lesson_id": "eng-a2-u05-l03",
+      "question": "Earlier-unit review. Choose: Politely request a different appointment.",
+      "correct_answer": "Could you change my appointment?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Certainly. Would you like Thursday?\",\"Could you give me a morning appointment?\",\"Yes, I can see you at ten.\",\"Could you change my appointment?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0054\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"The expression means: Politely request a different appointment.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل يمكنك تغيير موعدي؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل يمكنك تغيير موعدي؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l03-ex11",
+      "lesson_id": "eng-a2-u05-l03",
+      "question": "Earlier-unit review. Choose: Offer Thursday as an alternative.",
+      "correct_answer": "Certainly. Would you like Thursday?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"Could you give me a morning appointment?\",\"Yes, I can see you at ten.\",\"Could you change my appointment?\",\"Certainly. Would you like Thursday?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0055\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"The expression means: Offer Thursday as an alternative.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: بالتأكيد. هل يناسبك يوم الخميس؟\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: بالتأكيد. هل يناسبك يوم الخميس؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l03-ex12",
+      "lesson_id": "eng-a2-u05-l03",
+      "question": "Say: Yes, but don't buy too many.",
+      "correct_answer": "Yes, but don't buy too many.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7bec4de9fe5df2183f5f11e1cf7801f785d40d015e7b2706b902be7a073ce8bc.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Yes, but don't buy too many.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0076\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Yes, but don't buy too many.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Yes, but don't buy too many.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7bf3311b24881a6f11ecc1926008f1803a30ce5a6a1ff28af770090ad5ebf95e.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Yes, but don't buy too many.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "eng-a2-u05-l04",
+      "unit_id": "eng-a2-u05",
+      "title": "Unit 5 Practical Checkpoint",
+      "title_ar": "الاختبار العملي للوحدة 2",
+      "title_target": "Checkpoint — Food, Cooking and Habits",
+      "description": "Use the unit language in a mixed practical check. Use many and a few with plural countable nouns, and much and a little with uncountable nouns. A lot of works with both. Use how many for items you can count and how much for quantities. Some is common in offers and requests; any is common in questions and negatives.",
+      "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. نستخدم ⁨many⁩ و⁨a few⁩ مع الأسماء المعدودة في الجمع، و⁨much⁩ و⁨a little⁩ مع غير المعدود. يمكن استخدام ⁨a lot of⁩ مع النوعين. نسأل بـ⁨how many⁩ عن العدد وبـ⁨how much⁩ عن الكميّة. تُستعمل ⁨some⁩ كثيرًا في العروض والطلبات، و⁨any⁩ في الأسئلة والنفي.",
+      "order_number": 4,
+      "type": "checkpoint",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 60
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l04-ex01",
+      "lesson_id": "eng-a2-u05-l04",
+      "question": "Choose the expression for: Ask for the number of eggs.",
+      "correct_answer": "How many eggs do we need?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"How many eggs do we need?\",\"We need a few eggs.\",\"Yes, we have a lot of rice.\",\"We have too much bread.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0069\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"The expression matches the situation: Ask for the number of eggs.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: كم بيضة نحتاج؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨How many eggs do we need?⁩\"},\"option_audio\":[{\"text\":\"How many eggs do we need?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/657df2ba371d5a5649beb1ba03fdb7fc3aea65c0890ba4fcb9c02333ac86d1d7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d6f1221305d7c5f7032ba0aefc85d70b6449ed20fa78b5ac527a472e55c6fcf.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We need a few eggs.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0f55cbb380b74274b6b6f40aec6489d7ebcb3c78129e469de2c3994947af3fc1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b36baeac077427e31900d374d813b784d07f502df67ee45751e7ab6ddd001169.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, we have a lot of rice.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d6a5a7f73c65d4315f4e25e3f6b7561943a936ebf36fbab91684eb8af0e46ae9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b44e4701df0761a45b3ac254eb46e31503551abb39f6b061170425c882137268.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We have too much bread.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/26852a9d98820f6ba2b8863e52c35e8628bf553a88c73a4a3860f725fa47c475.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/417e141854f1da99ee0bc1958dfc118e4195385b4cd5c0a637d8c18ec9d7acb2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l04-ex02",
+      "lesson_id": "eng-a2-u05-l04",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "There is only a little milk.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d5301ea294d3852af8105fc55b3c34423b5b2c452ad090131be02cc9ae9c26.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Shall I buy some vegetables?\",\"There is only a little milk.\",\"Could I have some water?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0072\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"The recording says: There is only a little milk.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨There is only a little milk.⁩\"},\"audio_text\":\"There is only a little milk.\",\"transcript\":\"There is only a little milk.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1b9af70657c6139bb3273aa4614e36ddbe7bebee19f66cb5c5968dff9f1c38ee.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"There is only a little milk.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Shall I buy some vegetables?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a2a2ded2074ebc03f1a7a4eb53fc75d1b8010850c8ea353ba881e2b41b9f128f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f445433fbaeb3ec658930d8fa7e3cc4f5f199fd323f116d14341392a5d2fcaec.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"There is only a little milk.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d5301ea294d3852af8105fc55b3c34423b5b2c452ad090131be02cc9ae9c26.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1b9af70657c6139bb3273aa4614e36ddbe7bebee19f66cb5c5968dff9f1c38ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could I have some water?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/58b5ba76c1d2118db339de856dfbc1bfbac27a7bfe6eb83e8eb72c0e40a0dbe5.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0fd8a67a284c0ff62f02873d3492d78ad2520ef39572dfa0d8701e030d535c92.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l04-ex03",
+      "lesson_id": "eng-a2-u05-l04",
+      "question": "Complete: There are a ___ apples in the bowl.",
+      "correct_answer": "few",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"few\",\"little\",\"much\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0069\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"Correct sentence: There are a few apples in the bowl.\",\"ar\":{\"question\":\"أكمل: ⁨There are a⁩ ___ ⁨apples in the bowl.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: There are a few apples in the bowl.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l04-ex04",
+      "lesson_id": "eng-a2-u05-l04",
+      "question": "Choose the expression for: Confirm a large supply of rice.",
+      "correct_answer": "Yes, we have a lot of rice.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Shall I buy some vegetables?\",\"We have too much bread.\",\"Yes, we have a lot of rice.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0074\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"This sentence expresses: Confirm a large supply of rice.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: نعم، لدينا كثير من الأرزّ.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: نعم، لدينا كثير من الأرزّ.\"},\"option_audio\":[{\"text\":\"Shall I buy some vegetables?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a2a2ded2074ebc03f1a7a4eb53fc75d1b8010850c8ea353ba881e2b41b9f128f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f445433fbaeb3ec658930d8fa7e3cc4f5f199fd323f116d14341392a5d2fcaec.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We have too much bread.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/26852a9d98820f6ba2b8863e52c35e8628bf553a88c73a4a3860f725fa47c475.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/417e141854f1da99ee0bc1958dfc118e4195385b4cd5c0a637d8c18ec9d7acb2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, we have a lot of rice.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d6a5a7f73c65d4315f4e25e3f6b7561943a936ebf36fbab91684eb8af0e46ae9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b44e4701df0761a45b3ac254eb46e31503551abb39f6b061170425c882137268.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l04-ex05",
+      "lesson_id": "eng-a2-u05-l04",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"How many eggs do we need?\",\"كم بيضة نحتاج؟\",\"There is only a little milk.\",\"يوجد قليل من الحليب فقط.\",\"Yes, we have a lot of rice.\",\"نعم، لدينا كثير من الأرزّ.\",\"There isn't much sugar left.\",\"لم يتبقَّ كثير من السكّر.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0069\",\"eng-a2-v0072\",\"eng-a2-v0074\",\"eng-a2-v0077\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"How many eggs do we need?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/657df2ba371d5a5649beb1ba03fdb7fc3aea65c0890ba4fcb9c02333ac86d1d7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d6f1221305d7c5f7032ba0aefc85d70b6449ed20fa78b5ac527a472e55c6fcf.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"There is only a little milk.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d5301ea294d3852af8105fc55b3c34423b5b2c452ad090131be02cc9ae9c26.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1b9af70657c6139bb3273aa4614e36ddbe7bebee19f66cb5c5968dff9f1c38ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, we have a lot of rice.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d6a5a7f73c65d4315f4e25e3f6b7561943a936ebf36fbab91684eb8af0e46ae9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b44e4701df0761a45b3ac254eb46e31503551abb39f6b061170425c882137268.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"There isn't much sugar left.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/386de86e8859d860b8f990e37c0aa4ba685518c6a0deab536344ec9376949c0f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/363b056b3b10b03fffdb823edb9ac6913b6697ced6c09fb71efb6f4c0bc6a1ac.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l04-ex06",
+      "lesson_id": "eng-a2-u05-l04",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "There isn't much sugar left.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/386de86e8859d860b8f990e37c0aa4ba685518c6a0deab536344ec9376949c0f.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"How many people are coming?\",\"How much milk is there?\",\"There isn't much sugar left.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0077\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"The speaker uses: There isn't much sugar left.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨There isn't much sugar left.⁩\"},\"audio_text\":\"There isn't much sugar left.\",\"transcript\":\"There isn't much sugar left.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/363b056b3b10b03fffdb823edb9ac6913b6697ced6c09fb71efb6f4c0bc6a1ac.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"There isn't much sugar left.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"How many people are coming?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/859536e5aac2cee1ac17e1b36325aa9d1bfeae530e5a185399e79ead83bd8697.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/98ab2e1601f5e7d8e10fe56efaa7e8a63121c353eaabb0757d6f5f4a6f41d909.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"How much milk is there?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2bf632ad0834c9a24a331b9f2095af754d3712915cabe38831e92120f403e9be.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b23b17a0b38af007081b3cfb0c72b1562ec479215ef21c484c22f669de86df7b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"There isn't much sugar left.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/386de86e8859d860b8f990e37c0aa4ba685518c6a0deab536344ec9376949c0f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/363b056b3b10b03fffdb823edb9ac6913b6697ced6c09fb71efb6f4c0bc6a1ac.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l04-ex07",
+      "lesson_id": "eng-a2-u05-l04",
+      "question": "Choose the missing form: How ___ eggs do we need?",
+      "correct_answer": "many",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"little\",\"much\",\"many\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0072\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"Correct sentence: How many eggs do we need?\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨How⁩ ___ ⁨eggs do we need?⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: How many eggs do we need?\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l04-ex08",
+      "lesson_id": "eng-a2-u05-l04",
+      "question": "Build the sentence. Start with: We",
+      "correct_answer": "We don't have any potatoes.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"don't\",\"have\",\"any\",\"potatoes\",\"We\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0083\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"The completed sentence is: We don't have any potatoes.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨We⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨We don't have any potatoes.⁩\"},\"word_order_tokens\":[\"We\",\"don't\",\"have\",\"any\",\"potatoes\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l04-ex09",
+      "lesson_id": "eng-a2-u05-l04",
+      "question": "Read “How many eggs do we need?”. It means: Report a low remaining quantity of sugar.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0069\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"The target sentence means: Ask for the number of eggs.\",\"ar\":{\"question\":\"اقرأ «⁨How many eggs do we need?⁩». معناها: لم يتبقَّ كثير من السكّر.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: كم بيضة نحتاج؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l04-ex10",
+      "lesson_id": "eng-a2-u05-l04",
+      "question": "Earlier-unit review. Choose: Request an appointment before noon.",
+      "correct_answer": "Could you give me a morning appointment?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Yes, I can see you at ten.\",\"Could you change my appointment?\",\"Certainly. Would you like Thursday?\",\"Could you give me a morning appointment?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0056\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd2\",\"feedback\":\"The expression means: Request an appointment before noon.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل يمكنك إعطائي موعدًا صباحيًّا؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل يمكنك إعطائي موعدًا صباحيًّا؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l04-ex11",
+      "lesson_id": "eng-a2-u05-l04",
+      "question": "Earlier-unit review. Choose: Offer a ten o'clock meeting.",
+      "correct_answer": "Yes, I can see you at ten.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"Could you change my appointment?\",\"Certainly. Would you like Thursday?\",\"Could you give me a morning appointment?\",\"Yes, I can see you at ten.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0057\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u05-cd3\",\"feedback\":\"The expression means: Offer a ten o'clock meeting.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: نعم، يمكنني مقابلتك في العاشرة.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: نعم، يمكنني مقابلتك في العاشرة.\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u05-l04-ex12",
+      "lesson_id": "eng-a2-u05-l04",
+      "question": "Say: We don't have any potatoes.",
+      "correct_answer": "We don't have any potatoes.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ef576fca47f973fe2dc47c68c9d2f124cbe617676bb0317dd07f12818e0132d.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"We don't have any potatoes.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0083\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"eng-a2-u05-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨We don't have any potatoes.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"We don't have any potatoes.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4070053f2b4df13fd7428853d8fbfb61adffbf447913d09acb1737afe6fb18e4.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"We don't have any potatoes.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "guidebooks",
+    "row": {
+      "id": "eng-a2-u05-gb",
+      "unit_id": "eng-a2-u05",
+      "title": "Food, Cooking and Habits — A2",
+      "title_ar": "الطعام والطبخ والعادات — A2",
+      "grammar_notes": "Use many and a few with plural countable nouns, and much and a little with uncountable nouns. A lot of works with both. Use how many for items you can count and how much for quantities. Some is common in offers and requests; any is common in questions and negatives.\n\nExamples\nWe need a few eggs. — Say that a small number of eggs is needed. — نحتاج إلى بضع بيضات.\nThere is only a little milk. — Report a small amount of milk. — يوجد قليل من الحليب فقط.\nThere isn't much sugar left. — Report a low remaining quantity of sugar. — لم يتبقَّ كثير من السكّر.\nWe have too much bread. — Say the bread quantity is excessive. — لدينا خبز أكثر من حاجتنا.\nAdd a little salt to the soup. — Give a small-quantity cooking instruction. — أضف قليلًا من الملح إلى الحساء.\nWe don't have any potatoes. — Say that no potatoes are available. — ليست لدينا أيّ بطاطا.\n\nPractice tip\nUse the situation and the speaker’s intention to choose the form. Read the complete sentence before answering.",
+      "grammar_notes_ar": "نستخدم ⁨many⁩ و⁨a few⁩ مع الأسماء المعدودة في الجمع، و⁨much⁩ و⁨a little⁩ مع غير المعدود. يمكن استخدام ⁨a lot of⁩ مع النوعين. نسأل بـ⁨how many⁩ عن العدد وبـ⁨how much⁩ عن الكميّة. تُستعمل ⁨some⁩ كثيرًا في العروض والطلبات، و⁨any⁩ في الأسئلة والنفي.\n\nأمثلة\n⁨We need a few eggs.⁩ — نحتاج إلى بضع بيضات.\n⁨There is only a little milk.⁩ — يوجد قليل من الحليب فقط.\n⁨There isn't much sugar left.⁩ — لم يتبقَّ كثير من السكّر.\n⁨We have too much bread.⁩ — لدينا خبز أكثر من حاجتنا.\n⁨Add a little salt to the soup.⁩ — أضف قليلًا من الملح إلى الحساء.\n⁨We don't have any potatoes.⁩ — ليست لدينا أيّ بطاطا.\n\nللتدرّب\nاستعن بالموقف وقصد المتحدّث لاختيار الصيغة. اقرأ الجملة كاملة قبل الإجابة.",
+      "key_phrases": "[{\"phrase\":\"How many eggs do we need?\",\"translation\":\"Ask for the number of eggs.\",\"translation_ar\":\"كم بيضة نحتاج؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/657df2ba371d5a5649beb1ba03fdb7fc3aea65c0890ba4fcb9c02333ac86d1d7.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d6f1221305d7c5f7032ba0aefc85d70b6449ed20fa78b5ac527a472e55c6fcf.mp3\"},{\"phrase\":\"We need a few eggs.\",\"translation\":\"Say that a small number of eggs is needed.\",\"translation_ar\":\"نحتاج إلى بضع بيضات.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0f55cbb380b74274b6b6f40aec6489d7ebcb3c78129e469de2c3994947af3fc1.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b36baeac077427e31900d374d813b784d07f502df67ee45751e7ab6ddd001169.mp3\"},{\"phrase\":\"How much milk is there?\",\"translation\":\"Ask about the quantity of milk.\",\"translation_ar\":\"كم من الحليب يوجد؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2bf632ad0834c9a24a331b9f2095af754d3712915cabe38831e92120f403e9be.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b23b17a0b38af007081b3cfb0c72b1562ec479215ef21c484c22f669de86df7b.mp3\"},{\"phrase\":\"There is only a little milk.\",\"translation\":\"Report a small amount of milk.\",\"translation_ar\":\"يوجد قليل من الحليب فقط.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d5301ea294d3852af8105fc55b3c34423b5b2c452ad090131be02cc9ae9c26.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1b9af70657c6139bb3273aa4614e36ddbe7bebee19f66cb5c5968dff9f1c38ee.mp3\"},{\"phrase\":\"Do we have any rice?\",\"translation\":\"Ask whether rice is available.\",\"translation_ar\":\"هل لدينا أيّ أرزّ؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/074837302f950a25556a4ce3e99df2920fa2dcd9549403d12179fdcdfa04721b.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/221be5e570dee09592938baecc571a72364d9b526accf2cfe5c52c855e86371f.mp3\"},{\"phrase\":\"Yes, we have a lot of rice.\",\"translation\":\"Confirm a large supply of rice.\",\"translation_ar\":\"نعم، لدينا كثير من الأرزّ.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d6a5a7f73c65d4315f4e25e3f6b7561943a936ebf36fbab91684eb8af0e46ae9.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b44e4701df0761a45b3ac254eb46e31503551abb39f6b061170425c882137268.mp3\"},{\"phrase\":\"Shall I buy some vegetables?\",\"translation\":\"Offer to buy vegetables.\",\"translation_ar\":\"هل أشتري بعض الخضروات؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a2a2ded2074ebc03f1a7a4eb53fc75d1b8010850c8ea353ba881e2b41b9f128f.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f445433fbaeb3ec658930d8fa7e3cc4f5f199fd323f116d14341392a5d2fcaec.mp3\"},{\"phrase\":\"Yes, but don't buy too many.\",\"translation\":\"Accept the offer but limit the quantity.\",\"translation_ar\":\"نعم، لكن لا تشترِ عددًا كبيرًا منها.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7bec4de9fe5df2183f5f11e1cf7801f785d40d015e7b2706b902be7a073ce8bc.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7bf3311b24881a6f11ecc1926008f1803a30ce5a6a1ff28af770090ad5ebf95e.mp3\"}]",
+      "key_phrases_ar": "[{\"phrase\":\"How many eggs do we need?\",\"translation\":\"كم بيضة نحتاج؟\",\"translation_ar\":\"كم بيضة نحتاج؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/657df2ba371d5a5649beb1ba03fdb7fc3aea65c0890ba4fcb9c02333ac86d1d7.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d6f1221305d7c5f7032ba0aefc85d70b6449ed20fa78b5ac527a472e55c6fcf.mp3\"},{\"phrase\":\"We need a few eggs.\",\"translation\":\"نحتاج إلى بضع بيضات.\",\"translation_ar\":\"نحتاج إلى بضع بيضات.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0f55cbb380b74274b6b6f40aec6489d7ebcb3c78129e469de2c3994947af3fc1.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b36baeac077427e31900d374d813b784d07f502df67ee45751e7ab6ddd001169.mp3\"},{\"phrase\":\"How much milk is there?\",\"translation\":\"كم من الحليب يوجد؟\",\"translation_ar\":\"كم من الحليب يوجد؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2bf632ad0834c9a24a331b9f2095af754d3712915cabe38831e92120f403e9be.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b23b17a0b38af007081b3cfb0c72b1562ec479215ef21c484c22f669de86df7b.mp3\"},{\"phrase\":\"There is only a little milk.\",\"translation\":\"يوجد قليل من الحليب فقط.\",\"translation_ar\":\"يوجد قليل من الحليب فقط.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f4d5301ea294d3852af8105fc55b3c34423b5b2c452ad090131be02cc9ae9c26.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1b9af70657c6139bb3273aa4614e36ddbe7bebee19f66cb5c5968dff9f1c38ee.mp3\"},{\"phrase\":\"Do we have any rice?\",\"translation\":\"هل لدينا أيّ أرزّ؟\",\"translation_ar\":\"هل لدينا أيّ أرزّ؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/074837302f950a25556a4ce3e99df2920fa2dcd9549403d12179fdcdfa04721b.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/221be5e570dee09592938baecc571a72364d9b526accf2cfe5c52c855e86371f.mp3\"},{\"phrase\":\"Yes, we have a lot of rice.\",\"translation\":\"نعم، لدينا كثير من الأرزّ.\",\"translation_ar\":\"نعم، لدينا كثير من الأرزّ.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d6a5a7f73c65d4315f4e25e3f6b7561943a936ebf36fbab91684eb8af0e46ae9.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b44e4701df0761a45b3ac254eb46e31503551abb39f6b061170425c882137268.mp3\"},{\"phrase\":\"Shall I buy some vegetables?\",\"translation\":\"هل أشتري بعض الخضروات؟\",\"translation_ar\":\"هل أشتري بعض الخضروات؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a2a2ded2074ebc03f1a7a4eb53fc75d1b8010850c8ea353ba881e2b41b9f128f.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f445433fbaeb3ec658930d8fa7e3cc4f5f199fd323f116d14341392a5d2fcaec.mp3\"},{\"phrase\":\"Yes, but don't buy too many.\",\"translation\":\"نعم، لكن لا تشترِ عددًا كبيرًا منها.\",\"translation_ar\":\"نعم، لكن لا تشترِ عددًا كبيرًا منها.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7bec4de9fe5df2183f5f11e1cf7801f785d40d015e7b2706b902be7a073ce8bc.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7bf3311b24881a6f11ecc1926008f1803a30ce5a6a1ff28af770090ad5ebf95e.mp3\"}]",
+      "tips": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png\",\"title\":\"Food, Cooking and Habits\",\"text\":\"Connect the new pattern with familiar everyday language.\"},{\"title\":\"Listen in context\",\"text\":\"Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase.\"},{\"title\":\"Polite conversation\",\"text\":\"Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance.\"}]",
+      "tips_ar": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png\",\"title\":\"الطعام والطبخ والعادات\",\"text\":\"اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.\"},{\"title\":\"استمع في السياق\",\"text\":\"ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً.\"},{\"title\":\"محادثة مهذّبة\",\"text\":\"اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه.\"}]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "stories",
+    "row": {
+      "id": "read-eng-a2-u05-01",
+      "course_id": "english-a2",
+      "unit_id": "eng-a2-u05",
+      "title": "Food, Cooking and Habits: A Practical Conversation",
+      "title_ar": "الطعام والطبخ والعادات: حوار عمليّ",
+      "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+      "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+      "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u05.png",
+      "difficulty": 2,
+      "xp_reward": 0,
+      "order_number": 6,
+      "is_published": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u05-01-ln01",
+      "story_id": "read-eng-a2-u05-01",
+      "speaker": "Sara",
+      "line_text": "How many eggs do we need?",
+      "line_translation": "كم بيضة نحتاج؟",
+      "translation": "كم بيضة نحتاج؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/657df2ba371d5a5649beb1ba03fdb7fc3aea65c0890ba4fcb9c02333ac86d1d7.mp3",
+      "order_number": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u05-01-ln01",
+      "lang": "ar",
+      "text": "كم بيضة نحتاج؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u05-01-ln02",
+      "story_id": "read-eng-a2-u05-01",
+      "speaker": "Alex",
+      "line_text": "We need a few eggs.",
+      "line_translation": "نحتاج إلى بضع بيضات.",
+      "translation": "نحتاج إلى بضع بيضات.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/0f55cbb380b74274b6b6f40aec6489d7ebcb3c78129e469de2c3994947af3fc1.mp3",
+      "order_number": 2
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u05-01-ln02",
+      "lang": "ar",
+      "text": "نحتاج إلى بضع بيضات."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u05-01-ln03",
+      "story_id": "read-eng-a2-u05-01",
+      "speaker": "Sara",
+      "line_text": "How much milk is there?",
+      "line_translation": "كم من الحليب يوجد؟",
+      "translation": "كم من الحليب يوجد؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2bf632ad0834c9a24a331b9f2095af754d3712915cabe38831e92120f403e9be.mp3",
+      "order_number": 3
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u05-01-ln03",
+      "lang": "ar",
+      "text": "كم من الحليب يوجد؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u05-01-ln04",
+      "story_id": "read-eng-a2-u05-01",
+      "speaker": "Alex",
+      "line_text": "There is only a little milk.",
+      "line_translation": "يوجد قليل من الحليب فقط.",
+      "translation": "يوجد قليل من الحليب فقط.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/f4d5301ea294d3852af8105fc55b3c34423b5b2c452ad090131be02cc9ae9c26.mp3",
+      "order_number": 4
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u05-01-ln04",
+      "lang": "ar",
+      "text": "يوجد قليل من الحليب فقط."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u05-01-ln05",
+      "story_id": "read-eng-a2-u05-01",
+      "speaker": "Sara",
+      "line_text": "Do we have any rice?",
+      "line_translation": "هل لدينا أيّ أرزّ؟",
+      "translation": "هل لدينا أيّ أرزّ؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/074837302f950a25556a4ce3e99df2920fa2dcd9549403d12179fdcdfa04721b.mp3",
+      "order_number": 5
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u05-01-ln05",
+      "lang": "ar",
+      "text": "هل لدينا أيّ أرزّ؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u05-01-ln06",
+      "story_id": "read-eng-a2-u05-01",
+      "speaker": "Alex",
+      "line_text": "Yes, we have a lot of rice.",
+      "line_translation": "نعم، لدينا كثير من الأرزّ.",
+      "translation": "نعم، لدينا كثير من الأرزّ.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/d6a5a7f73c65d4315f4e25e3f6b7561943a936ebf36fbab91684eb8af0e46ae9.mp3",
+      "order_number": 6
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u05-01-ln06",
+      "lang": "ar",
+      "text": "نعم، لدينا كثير من الأرزّ."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u05-01-ln07",
+      "story_id": "read-eng-a2-u05-01",
+      "speaker": "Sara",
+      "line_text": "Shall I buy some vegetables?",
+      "line_translation": "هل أشتري بعض الخضروات؟",
+      "translation": "هل أشتري بعض الخضروات؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a2a2ded2074ebc03f1a7a4eb53fc75d1b8010850c8ea353ba881e2b41b9f128f.mp3",
+      "order_number": 7
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u05-01-ln07",
+      "lang": "ar",
+      "text": "هل أشتري بعض الخضروات؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u05-01-ln08",
+      "story_id": "read-eng-a2-u05-01",
+      "speaker": "Alex",
+      "line_text": "Yes, but don't buy too many.",
+      "line_translation": "نعم، لكن لا تشترِ عددًا كبيرًا منها.",
+      "translation": "نعم، لكن لا تشترِ عددًا كبيرًا منها.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/7bec4de9fe5df2183f5f11e1cf7801f785d40d015e7b2706b902be7a073ce8bc.mp3",
+      "order_number": 8
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u05-01-ln08",
+      "lang": "ar",
+      "text": "نعم، لكن لا تشترِ عددًا كبيرًا منها."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_learning_meta",
+    "row": {
+      "story_id": "read-eng-a2-u05-01",
+      "level_label": "A2 · Unit 5",
+      "scene": "home",
+      "image_index": 0,
+      "questions": "[{\"en\":\"What does Alex say in line 2?\",\"ar\":\"ماذا يقول Alex في السطر 2؟\",\"options_en\":[\"Say that a small number of eggs is needed.\",\"Report a small amount of milk.\",\"Confirm a large supply of rice.\"],\"options_ar\":[\"نحتاج إلى بضع بيضات.\",\"يوجد قليل من الحليب فقط.\",\"نعم، لدينا كثير من الأرزّ.\"],\"correct\":0},{\"en\":\"What does Alex say in line 4?\",\"ar\":\"ماذا يقول Alex في السطر 4؟\",\"options_en\":[\"Confirm a large supply of rice.\",\"Accept the offer but limit the quantity.\",\"Report a small amount of milk.\"],\"options_ar\":[\"نعم، لدينا كثير من الأرزّ.\",\"نعم، لكن لا تشترِ عددًا كبيرًا منها.\",\"يوجد قليل من الحليب فقط.\"],\"correct\":2},{\"en\":\"What does Alex say in line 8?\",\"ar\":\"ماذا يقول Alex في السطر 8؟\",\"options_en\":[\"Report a small amount of milk.\",\"Accept the offer but limit the quantity.\",\"Say that a small number of eggs is needed.\"],\"options_ar\":[\"يوجد قليل من الحليب فقط.\",\"نعم، لكن لا تشترِ عددًا كبيرًا منها.\",\"نحتاج إلى بضع بيضات.\"],\"correct\":1}]"
+    }
+  }
+]

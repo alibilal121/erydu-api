@@ -53,6 +53,7 @@ exports.updateUserRole = async (req, res, next) => {
       await AdminService.updateUserRole(userId, role);
     }
     require('../middleware/admin').forget(userId);
+    await require('../services/tokenGuard').revokeAll(userId);
     res.json({ message: 'User role updated' });
   } catch (err) {
     next(err);

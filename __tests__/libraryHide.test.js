@@ -1,3 +1,4 @@
+jest.mock('../services/subscriptionService', () => ({ isPro: jest.fn().mockResolvedValue(false) }));
 jest.mock('../config/database', () => ({ query: jest.fn() }));
 const db = require('../config/database');
 const svc = require('../services/marketplaceService');
@@ -28,7 +29,7 @@ test('the shelf excludes hidden books; the hidden list shows only them', async (
   await svc.listPurchasedForUser(5);
   expect(db.query.mock.calls[0][0]).toContain('p.hidden_at IS NULL');
   await svc.listPurchasedForUser(5, true);
-  expect(db.query.mock.calls[1][0]).toContain('p.hidden_at IS NOT NULL');
+  expect(db.query.mock.calls.some(([sql]) => sql.includes('p.hidden_at IS NOT NULL'))).toBe(true);
 });
 
 test('the catalogue filters by language and stage, ignoring junk values', async () => {

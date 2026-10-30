@@ -1,0 +1,3469 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-JA-N4-U01",
+  "code": "JA",
+  "course": {
+    "id": "japanese-n4",
+    "language": "Japanese",
+    "name": "Japanese N4 — Elementary",
+    "name_ar": "اليابانية ⁨N4⁩ — المستوى الثاني",
+    "name_target": "日本語 N4",
+    "description": "Continue your learning with everyday Japanese. Unit 1 is available; later units are in preparation.",
+    "description_ar": "واصل التعلّم مع مواقف الحياة اليومية. الوحدة 1 متاحة، وبقيّة الوحدات قيد الإعداد.",
+    "icon": "🇯🇵",
+    "level": "N4",
+    "language_ar": "اليابانية",
+    "level_ar": "⁨N4⁩ · المستوى الثاني",
+    "is_published": 1,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "japanese-n4",
+  "locale": "ja-JP",
+  "units": [
+    {
+      "id": "jpn-n4-u01",
+      "course_id": "japanese-n4",
+      "title": "My Life and Experiences",
+      "title_ar": "حياتي وتجاربي",
+      "title_target": "わたしの生活",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 1,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "jpn-n4-u01-cd1",
+          "en": "Understand the unit forms in a familiar situation.",
+          "ar": "فهم تراكيب الوحدة في موقف مألوف."
+        },
+        {
+          "id": "jpn-n4-u01-cd2",
+          "en": "Build a short statement or question with the unit pattern.",
+          "ar": "تكوين جملة أو سؤال قصير بتركيب الوحدة."
+        },
+        {
+          "id": "jpn-n4-u01-cd3",
+          "en": "Follow and take part in a short polite exchange.",
+          "ar": "فهم حوار قصير مهذّب والمشاركة فيه."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "jpn-n4-u01-l01",
+          "unit_id": "jpn-n4-u01",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "見つける — わたしの生活",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Make the て form, then add います for a polite ongoing action. 食べます → 食べています; 読みます → 読んでいます. Ask 何をしていますか. Here ています describes an action happening now; elsewhere it can describe a state, so do not translate it mechanically. Keep polite endings when speaking with a teacher.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. كوّن صيغة て ثمّ أضف います للتعبير بأدب عن فعل مستمر: 食べます تصبح 食べています، و読みます تصبح 読んでいます. اسأل باستخدام 何をしていますか. تصف هذه الصيغة فعلًا يحدث الآن في هذا الدرس، وقد تصف حالة في سياقات أخرى. حافظ على الأسلوب المهذّب مع المعلّم.",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "jpn-n4-v0001",
+            "jpn-n4-v0002",
+            "jpn-n4-v0003",
+            "jpn-n4-v0004",
+            "jpn-n4-v0005",
+            "jpn-n4-v0006",
+            "jpn-n4-v0007",
+            "jpn-n4-v0008"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n4-u01-l01-ex01",
+              "lesson_id": "jpn-n4-u01-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: What are you doing now?",
+              "options": [
+                "本を読んでいます。",
+                "いいえ、友だちは勉強しています。",
+                "母は電話で話しています。",
+                "いま、何をしていますか。"
+              ],
+              "correct_answer": "いま、何をしていますか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "The expression matches the situation: What are you doing now?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: ماذا تفعل الآن؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: いま、何をしていますか。"
+                },
+                "option_audio": [
+                  {
+                    "text": "本を読んでいます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/83649c05fcf4ac63b21ca9124d77f70d1f01ec6373ac91fb736459ff8aad718a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/88a622cae0b35ee903f24237d3d6df1b5e42a4914a59621858456dafe26c3be6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、友だちは勉強しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ecf4ef525fe31538abb650bac57f512c82dd89e3ce1fd9fc2150e295c710888e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b70f3b79188d53fcbf039fcf0df3f500cd3d83fa487aef97230227bb29012b6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "母は電話で話しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1c3dfeb05dce7450283cb8d30a45afa7f42f085863b3e876b88e3c364017f159.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e9c7202e47f3c5553a68b129117e3ac5a51f07b6855837c38525fcadece81013.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いま、何をしていますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cbfe6df9e70f1b092bdad19d4600286451f571c587dce1b0df72e715198e18ea.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cb7545b8a151e97984edbdea336acef74f062868f670e85a5171e4366cc4d571.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l01-ex02",
+              "lesson_id": "jpn-n4-u01-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "友だちも読んでいますか。",
+                "本を読んでいます。",
+                "いま、ご飯を食べています。"
+              ],
+              "correct_answer": "本を読んでいます。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/83649c05fcf4ac63b21ca9124d77f70d1f01ec6373ac91fb736459ff8aad718a.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0002"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "The recording says: 本を読んでいます。",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: 本を読んでいます。"
+                },
+                "audio_text": "本を読んでいます。",
+                "transcript": "本を読んでいます。",
+                "reading": "ほんをよんでいます。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/88a622cae0b35ee903f24237d3d6df1b5e42a4914a59621858456dafe26c3be6.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "本を読んでいます。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "友だちも読んでいますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7e3b491761d966b282de0035f6ba5d8ebcb92ff3273816ec6ef04b743d45d0e4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9e2f1a149b566a86fa16ff688fc1aafcf9cc508ab51690dfd60a1aa3ee6e5cb0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "本を読んでいます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/83649c05fcf4ac63b21ca9124d77f70d1f01ec6373ac91fb736459ff8aad718a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/88a622cae0b35ee903f24237d3d6df1b5e42a4914a59621858456dafe26c3be6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いま、ご飯を食べています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ede27f1665d03424171b5e426b0dcde513ae08fe3fa3b011e89f48a15420af55.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ab8a9d683ae9f0b556ea642599bd9c9c1481e4f5a1f8ab8bb9b8b05d65ec8f7c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l01-ex03",
+              "lesson_id": "jpn-n4-u01-l01",
+              "type": "fill-blank",
+              "question": "Complete: 本を読んで___。",
+              "options": [
+                "います",
+                "です",
+                "あります"
+              ],
+              "correct_answer": "います",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "The completed form uses います.",
+                "ar": {
+                  "question": "أكمل: 本を読んで___。",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي います."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l01-ex04",
+              "lesson_id": "jpn-n4-u01-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Where are you reading?",
+              "options": [
+                "図書館で読んでいます。",
+                "日本語を勉強していますか。",
+                "どこで読んでいますか。"
+              ],
+              "correct_answer": "どこで読んでいますか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0003"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "This sentence expresses: Where are you reading?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أين تقرأ؟",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: أين تقرأ؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "図書館で読んでいます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/dfa5f788d4aea1524abe7d381875ab527cc709a85b4d98ab18da8f7260c31027.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b4da7f5218f8accf009179e32b3cad529ab998ef7f8041181a554ae32f9740bc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "日本語を勉強していますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e32018d1eacfa69fa37f84a2fd74524b71f140fa69dcc681853cd7f2d9d56809.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/473ab776212e307110033d0b4300a60dc70782dadaf37f1e7b4561c4200c795f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "どこで読んでいますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/78f7d502b127160f0393722783fb66ebd123fda029c26862fd24b88ab3415df8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79d4db88594168f3212e56177d228ddf96e1206387838f51296db8d4ebb6d7a2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l01-ex05",
+              "lesson_id": "jpn-n4-u01-l01",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "いま、何をしていますか。",
+                "ماذا تفعل الآن؟",
+                "本を読んでいます。",
+                "أقرأ كتابًا.",
+                "どこで読んでいますか。",
+                "أين تقرأ؟",
+                "図書館で読んでいます。",
+                "أقرأ في المكتبة."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001",
+                  "jpn-n4-v0002",
+                  "jpn-n4-v0003",
+                  "jpn-n4-v0004"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "いま、何をしていますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cbfe6df9e70f1b092bdad19d4600286451f571c587dce1b0df72e715198e18ea.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cb7545b8a151e97984edbdea336acef74f062868f670e85a5171e4366cc4d571.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "本を読んでいます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/83649c05fcf4ac63b21ca9124d77f70d1f01ec6373ac91fb736459ff8aad718a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/88a622cae0b35ee903f24237d3d6df1b5e42a4914a59621858456dafe26c3be6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "どこで読んでいますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/78f7d502b127160f0393722783fb66ebd123fda029c26862fd24b88ab3415df8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79d4db88594168f3212e56177d228ddf96e1206387838f51296db8d4ebb6d7a2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "図書館で読んでいます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/dfa5f788d4aea1524abe7d381875ab527cc709a85b4d98ab18da8f7260c31027.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b4da7f5218f8accf009179e32b3cad529ab998ef7f8041181a554ae32f9740bc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l01-ex06",
+              "lesson_id": "jpn-n4-u01-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "いま、ご飯を食べています。",
+                "雨が降っています。",
+                "図書館で読んでいます。"
+              ],
+              "correct_answer": "図書館で読んでいます。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/dfa5f788d4aea1524abe7d381875ab527cc709a85b4d98ab18da8f7260c31027.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0004"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "The speaker uses: 図書館で読んでいます。",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: 図書館で読んでいます。"
+                },
+                "audio_text": "図書館で読んでいます。",
+                "transcript": "図書館で読んでいます。",
+                "reading": "としょかんでよんでいます。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b4da7f5218f8accf009179e32b3cad529ab998ef7f8041181a554ae32f9740bc.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "図書館で読んでいます。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "いま、ご飯を食べています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ede27f1665d03424171b5e426b0dcde513ae08fe3fa3b011e89f48a15420af55.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ab8a9d683ae9f0b556ea642599bd9c9c1481e4f5a1f8ab8bb9b8b05d65ec8f7c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "雨が降っています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0a4f9b9761bdda370c6928ab55e40faf4087d2b73fcbf5424d4ea095daf9c926.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3bb1e7d96ed1359ef89f28d582f2a0bdbc6749dd6ce583d652b392cd3d94c446.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "図書館で読んでいます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/dfa5f788d4aea1524abe7d381875ab527cc709a85b4d98ab18da8f7260c31027.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b4da7f5218f8accf009179e32b3cad529ab998ef7f8041181a554ae32f9740bc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l01-ex07",
+              "lesson_id": "jpn-n4-u01-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: いま、ご飯を___います。",
+              "options": [
+                "食べます",
+                "食べる",
+                "食べて"
+              ],
+              "correct_answer": "食べて",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0002"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "Use 食べて in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: いま、ご飯を___います。",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم 食べて في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l01-ex08",
+              "lesson_id": "jpn-n4-u01-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: 本を",
+              "options": [
+                "読んで",
+                "います",
+                "本を"
+              ],
+              "correct_answer": "本を読んでいます",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0002"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "The completed sentence is: 本を読んでいます。",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ 本を",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: 本を読んでいます。"
+                },
+                "word_order_tokens": [
+                  "本を",
+                  "読んで",
+                  "います"
+                ],
+                "accepted": [
+                  "本を読んでいます。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l01-ex09",
+              "lesson_id": "jpn-n4-u01-l01",
+              "type": "true-false",
+              "question": "Read “いま、何をしていますか。”. It means: What are you doing now?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "The target sentence means: What are you doing now?",
+                "ar": {
+                  "question": "اقرأ «いま、何をしていますか。». معناها: ماذا تفعل الآن؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: ماذا تفعل الآن؟"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l01-ex10",
+              "lesson_id": "jpn-n4-u01-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: hello (daytime)",
+              "options": [
+                "こんにちは",
+                "おはようございます",
+                "こんばんは",
+                "ありがとうございます"
+              ],
+              "correct_answer": "こんにちは",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n5-u01-v01"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "The earlier expression means: hello (daytime)",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: مرحبًا في النهار",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: مرحبًا في النهار"
+                },
+                "prerequisite_course_id": "japanese-n5"
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l01-ex11",
+              "lesson_id": "jpn-n4-u01-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: good morning (polite)",
+              "options": [
+                "こんにちは",
+                "おはようございます",
+                "こんばんは",
+                "ありがとうございます"
+              ],
+              "correct_answer": "おはようございます",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n5-u01-v02"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "The earlier expression means: good morning (polite)",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: صباح الخير بصيغة مهذبة",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: صباح الخير بصيغة مهذبة"
+                },
+                "prerequisite_course_id": "japanese-n5"
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l01-ex12",
+              "lesson_id": "jpn-n4-u01-l01",
+              "type": "speak",
+              "question": "Say: はい、日本語を勉強しています。",
+              "options": [
+                "はい、日本語を勉強しています。"
+              ],
+              "correct_answer": "はい、日本語を勉強しています。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5c32d85a879926dfb2fde218527e25c319a1da811f64014cfc07aba44e4c089e.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0008"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: はい、日本語を勉強しています。",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "はい、日本語を勉強しています。",
+                "reading": "はい、にほんごをべんきょうしています。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a796fe69cf5ba48e1988c6edb89638395f237a4904b10e48908cf82513a2dd8e.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "はい、日本語を勉強しています。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n4-u01-l02",
+          "unit_id": "jpn-n4-u01",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "練習する — わたしの生活",
+          "description": "Build statements and questions and compare the forms. Make the て form, then add います for a polite ongoing action. 食べます → 食べています; 読みます → 読んでいます. Ask 何をしていますか. Here ています describes an action happening now; elsewhere it can describe a state, so do not translate it mechanically. Keep polite endings when speaking with a teacher.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. كوّن صيغة て ثمّ أضف います للتعبير بأدب عن فعل مستمر: 食べます تصبح 食べています، و読みます تصبح 読んでいます. اسأل باستخدام 何をしていますか. تصف هذه الصيغة فعلًا يحدث الآن في هذا الدرس، وقد تصف حالة في سياقات أخرى. حافظ على الأسلوب المهذّب مع المعلّم.",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "jpn-n4-v0009",
+            "jpn-n4-v0010",
+            "jpn-n4-v0011",
+            "jpn-n4-v0012"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n4-u01-l02-ex01",
+              "lesson_id": "jpn-n4-u01-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I am eating a meal now.",
+              "options": [
+                "先生はいま、書いています。",
+                "どこで読んでいますか。",
+                "いま、ご飯を食べています。",
+                "母は電話で話しています。"
+              ],
+              "correct_answer": "いま、ご飯を食べています。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0009"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "The expression matches the situation: I am eating a meal now.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أتناول الطعام الآن.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: いま、ご飯を食べています。"
+                },
+                "option_audio": [
+                  {
+                    "text": "先生はいま、書いています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/245c881819136928ac6cc46009df613f75d9e02901f94c5b7dc1d2dfa31e1a65.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79cf68bb76491461ee7f54f9a22767309e034bc0761152a0384f25c0f6cfc0b5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "どこで読んでいますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/78f7d502b127160f0393722783fb66ebd123fda029c26862fd24b88ab3415df8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79d4db88594168f3212e56177d228ddf96e1206387838f51296db8d4ebb6d7a2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いま、ご飯を食べています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ede27f1665d03424171b5e426b0dcde513ae08fe3fa3b011e89f48a15420af55.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ab8a9d683ae9f0b556ea642599bd9c9c1481e4f5a1f8ab8bb9b8b05d65ec8f7c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "母は電話で話しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1c3dfeb05dce7450283cb8d30a45afa7f42f085863b3e876b88e3c364017f159.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e9c7202e47f3c5553a68b129117e3ac5a51f07b6855837c38525fcadece81013.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l02-ex02",
+              "lesson_id": "jpn-n4-u01-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "雨が降っています。",
+                "母は電話で話しています。",
+                "本を読んでいます。"
+              ],
+              "correct_answer": "母は電話で話しています。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1c3dfeb05dce7450283cb8d30a45afa7f42f085863b3e876b88e3c364017f159.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0010"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "The recording says: 母は電話で話しています。",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: 母は電話で話しています。"
+                },
+                "audio_text": "母は電話で話しています。",
+                "transcript": "母は電話で話しています。",
+                "reading": "はははでんわではなしています。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e9c7202e47f3c5553a68b129117e3ac5a51f07b6855837c38525fcadece81013.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "母は電話で話しています。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "雨が降っています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0a4f9b9761bdda370c6928ab55e40faf4087d2b73fcbf5424d4ea095daf9c926.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3bb1e7d96ed1359ef89f28d582f2a0bdbc6749dd6ce583d652b392cd3d94c446.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "母は電話で話しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1c3dfeb05dce7450283cb8d30a45afa7f42f085863b3e876b88e3c364017f159.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e9c7202e47f3c5553a68b129117e3ac5a51f07b6855837c38525fcadece81013.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "本を読んでいます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/83649c05fcf4ac63b21ca9124d77f70d1f01ec6373ac91fb736459ff8aad718a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/88a622cae0b35ee903f24237d3d6df1b5e42a4914a59621858456dafe26c3be6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l02-ex03",
+              "lesson_id": "jpn-n4-u01-l02",
+              "type": "fill-blank",
+              "question": "Complete: いま、ご飯を___います。",
+              "options": [
+                "食べて",
+                "食べる",
+                "食べます"
+              ],
+              "correct_answer": "食べて",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0009"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "The completed form uses 食べて.",
+                "ar": {
+                  "question": "أكمل: いま、ご飯を___います。",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي 食べて."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l02-ex04",
+              "lesson_id": "jpn-n4-u01-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: My younger brother is watching television.",
+              "options": [
+                "わたしたちは音楽を聞いています。",
+                "いまは働いていません。",
+                "弟はテレビを見ています。"
+              ],
+              "correct_answer": "弟はテレビを見ています。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0011"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "This sentence expresses: My younger brother is watching television.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: يشاهد أخي الأصغر التلفاز.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: يشاهد أخي الأصغر التلفاز."
+                },
+                "option_audio": [
+                  {
+                    "text": "わたしたちは音楽を聞いています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/574abd89d8cd0ae418558d47040084ee62677292cda54ceb032a58a4d305c294.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/afcfb7f326c751ebf8e8f19537bc1d257999c11d868d1f99c52124a15bc9b2cc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いまは働いていません。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ed26c91c004c6ec0c13272f43d4a9657dc6cd37c8f9217a1e39fc0dd86805c24.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2fad1644bf4fe8a7ea7ae9cc96cd42834e958e16cf54d843bb9194b35fe92ce3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "弟はテレビを見ています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/657010501311965de3daeeae5e2e24d4e5a85bb8b2700ce8629575c6e40054d2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bfd80de643ce95ab6392467d71ff6200c0e55a14989f60f5a6dd73dc1ae5b959.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l02-ex05",
+              "lesson_id": "jpn-n4-u01-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "いま、ご飯を食べています。",
+                "أتناول الطعام الآن.",
+                "母は電話で話しています。",
+                "تتحدّث أمّي عبر الهاتف.",
+                "弟はテレビを見ています。",
+                "يشاهد أخي الأصغر التلفاز.",
+                "わたしたちは音楽を聞いています。",
+                "نستمع إلى الموسيقى."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0009",
+                  "jpn-n4-v0010",
+                  "jpn-n4-v0011",
+                  "jpn-n4-v0012"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "いま、ご飯を食べています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ede27f1665d03424171b5e426b0dcde513ae08fe3fa3b011e89f48a15420af55.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ab8a9d683ae9f0b556ea642599bd9c9c1481e4f5a1f8ab8bb9b8b05d65ec8f7c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "母は電話で話しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1c3dfeb05dce7450283cb8d30a45afa7f42f085863b3e876b88e3c364017f159.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e9c7202e47f3c5553a68b129117e3ac5a51f07b6855837c38525fcadece81013.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "弟はテレビを見ています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/657010501311965de3daeeae5e2e24d4e5a85bb8b2700ce8629575c6e40054d2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bfd80de643ce95ab6392467d71ff6200c0e55a14989f60f5a6dd73dc1ae5b959.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "わたしたちは音楽を聞いています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/574abd89d8cd0ae418558d47040084ee62677292cda54ceb032a58a4d305c294.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/afcfb7f326c751ebf8e8f19537bc1d257999c11d868d1f99c52124a15bc9b2cc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l02-ex06",
+              "lesson_id": "jpn-n4-u01-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "本を読んでいます。",
+                "いいえ、友だちは勉強しています。",
+                "わたしたちは音楽を聞いています。"
+              ],
+              "correct_answer": "わたしたちは音楽を聞いています。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/574abd89d8cd0ae418558d47040084ee62677292cda54ceb032a58a4d305c294.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0012"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "The speaker uses: わたしたちは音楽を聞いています。",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: わたしたちは音楽を聞いています。"
+                },
+                "audio_text": "わたしたちは音楽を聞いています。",
+                "transcript": "わたしたちは音楽を聞いています。",
+                "reading": "わたしたちはおんがくをきいています。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/afcfb7f326c751ebf8e8f19537bc1d257999c11d868d1f99c52124a15bc9b2cc.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "わたしたちは音楽を聞いています。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "本を読んでいます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/83649c05fcf4ac63b21ca9124d77f70d1f01ec6373ac91fb736459ff8aad718a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/88a622cae0b35ee903f24237d3d6df1b5e42a4914a59621858456dafe26c3be6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、友だちは勉強しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ecf4ef525fe31538abb650bac57f512c82dd89e3ce1fd9fc2150e295c710888e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b70f3b79188d53fcbf039fcf0df3f500cd3d83fa487aef97230227bb29012b6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "わたしたちは音楽を聞いています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/574abd89d8cd0ae418558d47040084ee62677292cda54ceb032a58a4d305c294.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/afcfb7f326c751ebf8e8f19537bc1d257999c11d868d1f99c52124a15bc9b2cc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l02-ex07",
+              "lesson_id": "jpn-n4-u01-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: 図書館___読んでいます。",
+              "options": [
+                "が",
+                "を",
+                "で"
+              ],
+              "correct_answer": "で",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0010"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "Use で in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: 図書館___読んでいます。",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم で في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l02-ex08",
+              "lesson_id": "jpn-n4-u01-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: 図書館で",
+              "options": [
+                "読んで",
+                "います",
+                "図書館で"
+              ],
+              "correct_answer": "図書館で読んでいます",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0004"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "The completed sentence is: 図書館で読んでいます。",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ 図書館で",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: 図書館で読んでいます。"
+                },
+                "word_order_tokens": [
+                  "図書館で",
+                  "読んで",
+                  "います"
+                ],
+                "accepted": [
+                  "図書館で読んでいます。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l02-ex09",
+              "lesson_id": "jpn-n4-u01-l02",
+              "type": "true-false",
+              "question": "Read “いま、ご飯を食べています。”. It means: I am reading a book.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0009"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "The target sentence means: I am eating a meal now.",
+                "ar": {
+                  "question": "اقرأ «いま、ご飯を食べています。». معناها: أقرأ كتابًا.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: أتناول الطعام الآن."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l02-ex10",
+              "lesson_id": "jpn-n4-u01-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: hello (daytime)",
+              "options": [
+                "こんにちは",
+                "おはようございます",
+                "こんばんは",
+                "ありがとうございます"
+              ],
+              "correct_answer": "こんにちは",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n5-u01-v01"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "The earlier expression means: hello (daytime)",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: مرحبًا في النهار",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: مرحبًا في النهار"
+                },
+                "prerequisite_course_id": "japanese-n5"
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l02-ex11",
+              "lesson_id": "jpn-n4-u01-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: good morning (polite)",
+              "options": [
+                "こんにちは",
+                "おはようございます",
+                "こんばんは",
+                "ありがとうございます"
+              ],
+              "correct_answer": "おはようございます",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n5-u01-v02"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "The earlier expression means: good morning (polite)",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: صباح الخير بصيغة مهذبة",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: صباح الخير بصيغة مهذبة"
+                },
+                "prerequisite_course_id": "japanese-n5"
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l02-ex12",
+              "lesson_id": "jpn-n4-u01-l02",
+              "type": "speak",
+              "question": "Say: 図書館で読んでいます。",
+              "options": [
+                "図書館で読んでいます。"
+              ],
+              "correct_answer": "図書館で読んでいます。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/dfa5f788d4aea1524abe7d381875ab527cc709a85b4d98ab18da8f7260c31027.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0004"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: 図書館で読んでいます。",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "図書館で読んでいます。",
+                "reading": "としょかんでよんでいます。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b4da7f5218f8accf009179e32b3cad529ab998ef7f8041181a554ae32f9740bc.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "図書館で読んでいます。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n4-u01-l03",
+          "unit_id": "jpn-n4-u01",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "使う — わたしの生活",
+          "description": "Use the expressions in a short polite conversation. Make the て form, then add います for a polite ongoing action. 食べます → 食べています; 読みます → 読んでいます. Ask 何をしていますか. Here ています describes an action happening now; elsewhere it can describe a state, so do not translate it mechanically. Keep polite endings when speaking with a teacher.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. كوّن صيغة て ثمّ أضف います للتعبير بأدب عن فعل مستمر: 食べます تصبح 食べています، و読みます تصبح 読んでいます. اسأل باستخدام 何をしていますか. تصف هذه الصيغة فعلًا يحدث الآن في هذا الدرس، وقد تصف حالة في سياقات أخرى. حافظ على الأسلوب المهذّب مع المعلّم.",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "jpn-n4-v0013",
+            "jpn-n4-v0014",
+            "jpn-n4-v0015"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n4-u01-l03-ex01",
+              "lesson_id": "jpn-n4-u01-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: It is raining.",
+              "options": [
+                "日本語を勉強していますか。",
+                "雨が降っています。",
+                "先生はいま、書いています。",
+                "どこで読んでいますか。"
+              ],
+              "correct_answer": "雨が降っています。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0013"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "The expression matches the situation: It is raining.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: تمطر الآن.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: 雨が降っています。"
+                },
+                "option_audio": [
+                  {
+                    "text": "日本語を勉強していますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e32018d1eacfa69fa37f84a2fd74524b71f140fa69dcc681853cd7f2d9d56809.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/473ab776212e307110033d0b4300a60dc70782dadaf37f1e7b4561c4200c795f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "雨が降っています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0a4f9b9761bdda370c6928ab55e40faf4087d2b73fcbf5424d4ea095daf9c926.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3bb1e7d96ed1359ef89f28d582f2a0bdbc6749dd6ce583d652b392cd3d94c446.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "先生はいま、書いています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/245c881819136928ac6cc46009df613f75d9e02901f94c5b7dc1d2dfa31e1a65.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79cf68bb76491461ee7f54f9a22767309e034bc0761152a0384f25c0f6cfc0b5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "どこで読んでいますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/78f7d502b127160f0393722783fb66ebd123fda029c26862fd24b88ab3415df8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79d4db88594168f3212e56177d228ddf96e1206387838f51296db8d4ebb6d7a2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l03-ex02",
+              "lesson_id": "jpn-n4-u01-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "本を読んでいます。",
+                "先生はいま、書いています。",
+                "いいえ、友だちは勉強しています。"
+              ],
+              "correct_answer": "先生はいま、書いています。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/245c881819136928ac6cc46009df613f75d9e02901f94c5b7dc1d2dfa31e1a65.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0014"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "The recording says: 先生はいま、書いています。",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: 先生はいま、書いています。"
+                },
+                "audio_text": "先生はいま、書いています。",
+                "transcript": "先生はいま、書いています。",
+                "reading": "せんせいはいま、かいています。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79cf68bb76491461ee7f54f9a22767309e034bc0761152a0384f25c0f6cfc0b5.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "先生はいま、書いています。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "本を読んでいます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/83649c05fcf4ac63b21ca9124d77f70d1f01ec6373ac91fb736459ff8aad718a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/88a622cae0b35ee903f24237d3d6df1b5e42a4914a59621858456dafe26c3be6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "先生はいま、書いています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/245c881819136928ac6cc46009df613f75d9e02901f94c5b7dc1d2dfa31e1a65.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79cf68bb76491461ee7f54f9a22767309e034bc0761152a0384f25c0f6cfc0b5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、友だちは勉強しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ecf4ef525fe31538abb650bac57f512c82dd89e3ce1fd9fc2150e295c710888e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b70f3b79188d53fcbf039fcf0df3f500cd3d83fa487aef97230227bb29012b6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l03-ex03",
+              "lesson_id": "jpn-n4-u01-l03",
+              "type": "fill-blank",
+              "question": "Complete: 図書館___読んでいます。",
+              "options": [
+                "で",
+                "を",
+                "が"
+              ],
+              "correct_answer": "で",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0013"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "The completed form uses で.",
+                "ar": {
+                  "question": "أكمل: 図書館___読んでいます。",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي で."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l03-ex04",
+              "lesson_id": "jpn-n4-u01-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I am not working now.",
+              "options": [
+                "いま、何をしていますか。",
+                "図書館で読んでいます。",
+                "いまは働いていません。"
+              ],
+              "correct_answer": "いまは働いていません。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0015"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "This sentence expresses: I am not working now.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: لا أعمل الآن.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: لا أعمل الآن."
+                },
+                "option_audio": [
+                  {
+                    "text": "いま、何をしていますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cbfe6df9e70f1b092bdad19d4600286451f571c587dce1b0df72e715198e18ea.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cb7545b8a151e97984edbdea336acef74f062868f670e85a5171e4366cc4d571.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "図書館で読んでいます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/dfa5f788d4aea1524abe7d381875ab527cc709a85b4d98ab18da8f7260c31027.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b4da7f5218f8accf009179e32b3cad529ab998ef7f8041181a554ae32f9740bc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いまは働いていません。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ed26c91c004c6ec0c13272f43d4a9657dc6cd37c8f9217a1e39fc0dd86805c24.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2fad1644bf4fe8a7ea7ae9cc96cd42834e958e16cf54d843bb9194b35fe92ce3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l03-ex05",
+              "lesson_id": "jpn-n4-u01-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "雨が降っています。",
+                "تمطر الآن.",
+                "先生はいま、書いています。",
+                "يكتب المعلّم الآن.",
+                "いまは働いていません。",
+                "لا أعمل الآن.",
+                "いま、何をしていますか。",
+                "ماذا تفعل الآن؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0013",
+                  "jpn-n4-v0014",
+                  "jpn-n4-v0015",
+                  "jpn-n4-v0001"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "雨が降っています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0a4f9b9761bdda370c6928ab55e40faf4087d2b73fcbf5424d4ea095daf9c926.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3bb1e7d96ed1359ef89f28d582f2a0bdbc6749dd6ce583d652b392cd3d94c446.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "先生はいま、書いています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/245c881819136928ac6cc46009df613f75d9e02901f94c5b7dc1d2dfa31e1a65.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79cf68bb76491461ee7f54f9a22767309e034bc0761152a0384f25c0f6cfc0b5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いまは働いていません。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ed26c91c004c6ec0c13272f43d4a9657dc6cd37c8f9217a1e39fc0dd86805c24.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2fad1644bf4fe8a7ea7ae9cc96cd42834e958e16cf54d843bb9194b35fe92ce3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いま、何をしていますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cbfe6df9e70f1b092bdad19d4600286451f571c587dce1b0df72e715198e18ea.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cb7545b8a151e97984edbdea336acef74f062868f670e85a5171e4366cc4d571.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l03-ex06",
+              "lesson_id": "jpn-n4-u01-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "いいえ、友だちは勉強しています。",
+                "母は電話で話しています。",
+                "いま、何をしていますか。"
+              ],
+              "correct_answer": "いま、何をしていますか。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cbfe6df9e70f1b092bdad19d4600286451f571c587dce1b0df72e715198e18ea.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "The speaker uses: いま、何をしていますか。",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: いま、何をしていますか。"
+                },
+                "audio_text": "いま、何をしていますか。",
+                "transcript": "いま、何をしていますか。",
+                "reading": "いま、なにをしていますか。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cb7545b8a151e97984edbdea336acef74f062868f670e85a5171e4366cc4d571.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "いま、何をしていますか。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "いいえ、友だちは勉強しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ecf4ef525fe31538abb650bac57f512c82dd89e3ce1fd9fc2150e295c710888e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b70f3b79188d53fcbf039fcf0df3f500cd3d83fa487aef97230227bb29012b6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "母は電話で話しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1c3dfeb05dce7450283cb8d30a45afa7f42f085863b3e876b88e3c364017f159.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e9c7202e47f3c5553a68b129117e3ac5a51f07b6855837c38525fcadece81013.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いま、何をしていますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cbfe6df9e70f1b092bdad19d4600286451f571c587dce1b0df72e715198e18ea.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cb7545b8a151e97984edbdea336acef74f062868f670e85a5171e4366cc4d571.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l03-ex07",
+              "lesson_id": "jpn-n4-u01-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: いまは働いて___。",
+              "options": [
+                "ありました",
+                "いきます",
+                "いません"
+              ],
+              "correct_answer": "いません",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0014"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "Use いません in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: いまは働いて___。",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم いません في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l03-ex08",
+              "lesson_id": "jpn-n4-u01-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: いま",
+              "options": [
+                "ご飯を",
+                "食べて",
+                "います",
+                "いま"
+              ],
+              "correct_answer": "いまご飯を食べています",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0009"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "The completed sentence is: いま、ご飯を食べています。",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ いま",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: いま、ご飯を食べています。"
+                },
+                "word_order_tokens": [
+                  "いま",
+                  "ご飯を",
+                  "食べて",
+                  "います"
+                ],
+                "accepted": [
+                  "いま、ご飯を食べています。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l03-ex09",
+              "lesson_id": "jpn-n4-u01-l03",
+              "type": "true-false",
+              "question": "Read “雨が降っています。”. It means: It is raining.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0013"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "The target sentence means: It is raining.",
+                "ar": {
+                  "question": "اقرأ «雨が降っています。». معناها: تمطر الآن.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: تمطر الآن."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l03-ex10",
+              "lesson_id": "jpn-n4-u01-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: hello (daytime)",
+              "options": [
+                "こんにちは",
+                "おはようございます",
+                "こんばんは",
+                "ありがとうございます"
+              ],
+              "correct_answer": "こんにちは",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n5-u01-v01"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "The earlier expression means: hello (daytime)",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: مرحبًا في النهار",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: مرحبًا في النهار"
+                },
+                "prerequisite_course_id": "japanese-n5"
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l03-ex11",
+              "lesson_id": "jpn-n4-u01-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: good morning (polite)",
+              "options": [
+                "こんにちは",
+                "おはようございます",
+                "こんばんは",
+                "ありがとうございます"
+              ],
+              "correct_answer": "おはようございます",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n5-u01-v02"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "The earlier expression means: good morning (polite)",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: صباح الخير بصيغة مهذبة",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: صباح الخير بصيغة مهذبة"
+                },
+                "prerequisite_course_id": "japanese-n5"
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l03-ex12",
+              "lesson_id": "jpn-n4-u01-l03",
+              "type": "speak",
+              "question": "Say: はい、日本語を勉強しています。",
+              "options": [
+                "はい、日本語を勉強しています。"
+              ],
+              "correct_answer": "はい、日本語を勉強しています。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5c32d85a879926dfb2fde218527e25c319a1da811f64014cfc07aba44e4c089e.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0008"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: はい、日本語を勉強しています。",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "はい、日本語を勉強しています。",
+                "reading": "はい、にほんごをべんきょうしています。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a796fe69cf5ba48e1988c6edb89638395f237a4904b10e48908cf82513a2dd8e.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "はい、日本語を勉強しています。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n4-u01-l04",
+          "unit_id": "jpn-n4-u01",
+          "title": "Unit 1 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 1",
+          "title_target": "チェック — わたしの生活",
+          "description": "Use the unit language in a mixed practical check. Make the て form, then add います for a polite ongoing action. 食べます → 食べています; 読みます → 読んでいます. Ask 何をしていますか. Here ています describes an action happening now; elsewhere it can describe a state, so do not translate it mechanically. Keep polite endings when speaking with a teacher.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. كوّن صيغة て ثمّ أضف います للتعبير بأدب عن فعل مستمر: 食べます تصبح 食べています، و読みます تصبح 読んでいます. اسأل باستخدام 何をしていますか. تصف هذه الصيغة فعلًا يحدث الآن في هذا الدرس، وقد تصف حالة في سياقات أخرى. حافظ على الأسلوب المهذّب مع المعلّم.",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "jpn-n4-u01-l04-ex01",
+              "lesson_id": "jpn-n4-u01-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: What are you doing now?",
+              "options": [
+                "いま、何をしていますか。",
+                "本を読んでいます。",
+                "いいえ、友だちは勉強しています。",
+                "母は電話で話しています。"
+              ],
+              "correct_answer": "いま、何をしていますか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "The expression matches the situation: What are you doing now?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: ماذا تفعل الآن؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: いま、何をしていますか。"
+                },
+                "option_audio": [
+                  {
+                    "text": "いま、何をしていますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cbfe6df9e70f1b092bdad19d4600286451f571c587dce1b0df72e715198e18ea.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cb7545b8a151e97984edbdea336acef74f062868f670e85a5171e4366cc4d571.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "本を読んでいます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/83649c05fcf4ac63b21ca9124d77f70d1f01ec6373ac91fb736459ff8aad718a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/88a622cae0b35ee903f24237d3d6df1b5e42a4914a59621858456dafe26c3be6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、友だちは勉強しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ecf4ef525fe31538abb650bac57f512c82dd89e3ce1fd9fc2150e295c710888e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b70f3b79188d53fcbf039fcf0df3f500cd3d83fa487aef97230227bb29012b6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "母は電話で話しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1c3dfeb05dce7450283cb8d30a45afa7f42f085863b3e876b88e3c364017f159.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e9c7202e47f3c5553a68b129117e3ac5a51f07b6855837c38525fcadece81013.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l04-ex02",
+              "lesson_id": "jpn-n4-u01-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "日本語を勉強していますか。",
+                "図書館で読んでいます。",
+                "弟はテレビを見ています。"
+              ],
+              "correct_answer": "図書館で読んでいます。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/dfa5f788d4aea1524abe7d381875ab527cc709a85b4d98ab18da8f7260c31027.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0004"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "The recording says: 図書館で読んでいます。",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: 図書館で読んでいます。"
+                },
+                "audio_text": "図書館で読んでいます。",
+                "transcript": "図書館で読んでいます。",
+                "reading": "としょかんでよんでいます。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b4da7f5218f8accf009179e32b3cad529ab998ef7f8041181a554ae32f9740bc.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "図書館で読んでいます。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "日本語を勉強していますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e32018d1eacfa69fa37f84a2fd74524b71f140fa69dcc681853cd7f2d9d56809.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/473ab776212e307110033d0b4300a60dc70782dadaf37f1e7b4561c4200c795f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "図書館で読んでいます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/dfa5f788d4aea1524abe7d381875ab527cc709a85b4d98ab18da8f7260c31027.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b4da7f5218f8accf009179e32b3cad529ab998ef7f8041181a554ae32f9740bc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "弟はテレビを見ています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/657010501311965de3daeeae5e2e24d4e5a85bb8b2700ce8629575c6e40054d2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bfd80de643ce95ab6392467d71ff6200c0e55a14989f60f5a6dd73dc1ae5b959.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l04-ex03",
+              "lesson_id": "jpn-n4-u01-l04",
+              "type": "fill-blank",
+              "question": "Complete: いまは働いて___。",
+              "options": [
+                "いません",
+                "いきます",
+                "ありました"
+              ],
+              "correct_answer": "いません",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "The completed form uses いません.",
+                "ar": {
+                  "question": "أكمل: いまは働いて___。",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي いません."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l04-ex04",
+              "lesson_id": "jpn-n4-u01-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: No, my friend is studying.",
+              "options": [
+                "日本語を勉強していますか。",
+                "母は電話で話しています。",
+                "いいえ、友だちは勉強しています。"
+              ],
+              "correct_answer": "いいえ、友だちは勉強しています。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0006"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "This sentence expresses: No, my friend is studying.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: لا، صديقي يدرس.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: لا، صديقي يدرس."
+                },
+                "option_audio": [
+                  {
+                    "text": "日本語を勉強していますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e32018d1eacfa69fa37f84a2fd74524b71f140fa69dcc681853cd7f2d9d56809.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/473ab776212e307110033d0b4300a60dc70782dadaf37f1e7b4561c4200c795f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "母は電話で話しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1c3dfeb05dce7450283cb8d30a45afa7f42f085863b3e876b88e3c364017f159.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e9c7202e47f3c5553a68b129117e3ac5a51f07b6855837c38525fcadece81013.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、友だちは勉強しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ecf4ef525fe31538abb650bac57f512c82dd89e3ce1fd9fc2150e295c710888e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b70f3b79188d53fcbf039fcf0df3f500cd3d83fa487aef97230227bb29012b6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l04-ex05",
+              "lesson_id": "jpn-n4-u01-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "いま、何をしていますか。",
+                "ماذا تفعل الآن؟",
+                "図書館で読んでいます。",
+                "أقرأ في المكتبة.",
+                "いいえ、友だちは勉強しています。",
+                "لا، صديقي يدرس.",
+                "いま、ご飯を食べています。",
+                "أتناول الطعام الآن."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001",
+                  "jpn-n4-v0004",
+                  "jpn-n4-v0006",
+                  "jpn-n4-v0009"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "いま、何をしていますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cbfe6df9e70f1b092bdad19d4600286451f571c587dce1b0df72e715198e18ea.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cb7545b8a151e97984edbdea336acef74f062868f670e85a5171e4366cc4d571.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "図書館で読んでいます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/dfa5f788d4aea1524abe7d381875ab527cc709a85b4d98ab18da8f7260c31027.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b4da7f5218f8accf009179e32b3cad529ab998ef7f8041181a554ae32f9740bc.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、友だちは勉強しています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ecf4ef525fe31538abb650bac57f512c82dd89e3ce1fd9fc2150e295c710888e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b70f3b79188d53fcbf039fcf0df3f500cd3d83fa487aef97230227bb29012b6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いま、ご飯を食べています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ede27f1665d03424171b5e426b0dcde513ae08fe3fa3b011e89f48a15420af55.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ab8a9d683ae9f0b556ea642599bd9c9c1481e4f5a1f8ab8bb9b8b05d65ec8f7c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l04-ex06",
+              "lesson_id": "jpn-n4-u01-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "先生はいま、書いています。",
+                "どこで読んでいますか。",
+                "いま、ご飯を食べています。"
+              ],
+              "correct_answer": "いま、ご飯を食べています。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ede27f1665d03424171b5e426b0dcde513ae08fe3fa3b011e89f48a15420af55.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0009"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "The speaker uses: いま、ご飯を食べています。",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: いま、ご飯を食べています。"
+                },
+                "audio_text": "いま、ご飯を食べています。",
+                "transcript": "いま、ご飯を食べています。",
+                "reading": "いま、ごはんをたべています。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ab8a9d683ae9f0b556ea642599bd9c9c1481e4f5a1f8ab8bb9b8b05d65ec8f7c.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "いま、ご飯を食べています。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "先生はいま、書いています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/245c881819136928ac6cc46009df613f75d9e02901f94c5b7dc1d2dfa31e1a65.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79cf68bb76491461ee7f54f9a22767309e034bc0761152a0384f25c0f6cfc0b5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "どこで読んでいますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/78f7d502b127160f0393722783fb66ebd123fda029c26862fd24b88ab3415df8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79d4db88594168f3212e56177d228ddf96e1206387838f51296db8d4ebb6d7a2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いま、ご飯を食べています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ede27f1665d03424171b5e426b0dcde513ae08fe3fa3b011e89f48a15420af55.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ab8a9d683ae9f0b556ea642599bd9c9c1481e4f5a1f8ab8bb9b8b05d65ec8f7c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l04-ex07",
+              "lesson_id": "jpn-n4-u01-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: 本を読んで___。",
+              "options": [
+                "あります",
+                "です",
+                "います"
+              ],
+              "correct_answer": "います",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0004"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "Use います in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: 本を読んで___。",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم います في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l04-ex08",
+              "lesson_id": "jpn-n4-u01-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: わたしたちは",
+              "options": [
+                "音楽を",
+                "聞いて",
+                "います",
+                "わたしたちは"
+              ],
+              "correct_answer": "わたしたちは音楽を聞いています",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0012"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "The completed sentence is: わたしたちは音楽を聞いています。",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ わたしたちは",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: わたしたちは音楽を聞いています。"
+                },
+                "word_order_tokens": [
+                  "わたしたちは",
+                  "音楽を",
+                  "聞いて",
+                  "います"
+                ],
+                "accepted": [
+                  "わたしたちは音楽を聞いています。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l04-ex09",
+              "lesson_id": "jpn-n4-u01-l04",
+              "type": "true-false",
+              "question": "Read “いま、何をしていますか。”. It means: I am eating a meal now.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "The target sentence means: What are you doing now?",
+                "ar": {
+                  "question": "اقرأ «いま、何をしていますか。». معناها: أتناول الطعام الآن.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: ماذا تفعل الآن؟"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l04-ex10",
+              "lesson_id": "jpn-n4-u01-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: hello (daytime)",
+              "options": [
+                "こんにちは",
+                "おはようございます",
+                "こんばんは",
+                "ありがとうございます"
+              ],
+              "correct_answer": "こんにちは",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n5-u01-v01"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd2",
+                "feedback": "The earlier expression means: hello (daytime)",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: مرحبًا في النهار",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: مرحبًا في النهار"
+                },
+                "prerequisite_course_id": "japanese-n5"
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l04-ex11",
+              "lesson_id": "jpn-n4-u01-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: good morning (polite)",
+              "options": [
+                "こんにちは",
+                "おはようございます",
+                "こんばんは",
+                "ありがとうございます"
+              ],
+              "correct_answer": "おはようございます",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n5-u01-v02"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u01-cd3",
+                "feedback": "The earlier expression means: good morning (polite)",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: صباح الخير بصيغة مهذبة",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: صباح الخير بصيغة مهذبة"
+                },
+                "prerequisite_course_id": "japanese-n5"
+              }
+            },
+            {
+              "id": "jpn-n4-u01-l04-ex12",
+              "lesson_id": "jpn-n4-u01-l04",
+              "type": "speak",
+              "question": "Say: いまは働いていません。",
+              "options": [
+                "いまは働いていません。"
+              ],
+              "correct_answer": "いまは働いていません。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ed26c91c004c6ec0c13272f43d4a9657dc6cd37c8f9217a1e39fc0dd86805c24.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0015"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "jpn-n4-u01-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: いまは働いていません。",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "いまは働いていません。",
+                "reading": "いまははたらいていません。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2fad1644bf4fe8a7ea7ae9cc96cd42834e958e16cf54d843bb9194b35fe92ce3.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "いまは働いていません。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "jpn-n5-u01-v01",
+        "jpn-n5-u01-v02"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "jpn-n4-v0001",
+      "course_id": "japanese-n4",
+      "word": "いま、何をしていますか。",
+      "translation": "What are you doing now?",
+      "translation_ar": "ماذا تفعل الآن؟",
+      "pronunciation": "いま、なにをしていますか。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "いま、何をしていますか。",
+      "example_translation": "What are you doing now?",
+      "example_translation_ar": "ماذا تفعل الآن؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cbfe6df9e70f1b092bdad19d4600286451f571c587dce1b0df72e715198e18ea.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 1,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cb7545b8a151e97984edbdea336acef74f062868f670e85a5171e4366cc4d571.mp3"
+    },
+    {
+      "id": "jpn-n4-v0002",
+      "course_id": "japanese-n4",
+      "word": "本を読んでいます。",
+      "translation": "I am reading a book.",
+      "translation_ar": "أقرأ كتابًا.",
+      "pronunciation": "ほんをよんでいます。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "本を読んでいます。",
+      "example_translation": "I am reading a book.",
+      "example_translation_ar": "أقرأ كتابًا.",
+      "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/83649c05fcf4ac63b21ca9124d77f70d1f01ec6373ac91fb736459ff8aad718a.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 2,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/88a622cae0b35ee903f24237d3d6df1b5e42a4914a59621858456dafe26c3be6.mp3"
+    },
+    {
+      "id": "jpn-n4-v0003",
+      "course_id": "japanese-n4",
+      "word": "どこで読んでいますか。",
+      "translation": "Where are you reading?",
+      "translation_ar": "أين تقرأ؟",
+      "pronunciation": "どこでよんでいますか。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "どこで読んでいますか。",
+      "example_translation": "Where are you reading?",
+      "example_translation_ar": "أين تقرأ؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/78f7d502b127160f0393722783fb66ebd123fda029c26862fd24b88ab3415df8.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 3,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79d4db88594168f3212e56177d228ddf96e1206387838f51296db8d4ebb6d7a2.mp3"
+    },
+    {
+      "id": "jpn-n4-v0004",
+      "course_id": "japanese-n4",
+      "word": "図書館で読んでいます。",
+      "translation": "I am reading at the library.",
+      "translation_ar": "أقرأ في المكتبة.",
+      "pronunciation": "としょかんでよんでいます。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "図書館で読んでいます。",
+      "example_translation": "I am reading at the library.",
+      "example_translation_ar": "أقرأ في المكتبة.",
+      "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/dfa5f788d4aea1524abe7d381875ab527cc709a85b4d98ab18da8f7260c31027.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 4,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b4da7f5218f8accf009179e32b3cad529ab998ef7f8041181a554ae32f9740bc.mp3"
+    },
+    {
+      "id": "jpn-n4-v0005",
+      "course_id": "japanese-n4",
+      "word": "友だちも読んでいますか。",
+      "translation": "Is your friend reading too?",
+      "translation_ar": "هل يقرأ صديقك أيضًا؟",
+      "pronunciation": "ともだちもよんでいますか。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "友だちも読んでいますか。",
+      "example_translation": "Is your friend reading too?",
+      "example_translation_ar": "هل يقرأ صديقك أيضًا؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7e3b491761d966b282de0035f6ba5d8ebcb92ff3273816ec6ef04b743d45d0e4.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 5,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9e2f1a149b566a86fa16ff688fc1aafcf9cc508ab51690dfd60a1aa3ee6e5cb0.mp3"
+    },
+    {
+      "id": "jpn-n4-v0006",
+      "course_id": "japanese-n4",
+      "word": "いいえ、友だちは勉強しています。",
+      "translation": "No, my friend is studying.",
+      "translation_ar": "لا، صديقي يدرس.",
+      "pronunciation": "いいえ、ともだちはべんきょうしています。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "いいえ、友だちは勉強しています。",
+      "example_translation": "No, my friend is studying.",
+      "example_translation_ar": "لا، صديقي يدرس.",
+      "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ecf4ef525fe31538abb650bac57f512c82dd89e3ce1fd9fc2150e295c710888e.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 6,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b70f3b79188d53fcbf039fcf0df3f500cd3d83fa487aef97230227bb29012b6.mp3"
+    },
+    {
+      "id": "jpn-n4-v0007",
+      "course_id": "japanese-n4",
+      "word": "日本語を勉強していますか。",
+      "translation": "Are you studying Japanese?",
+      "translation_ar": "هل تدرس اليابانية؟",
+      "pronunciation": "にほんごをべんきょうしていますか。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "日本語を勉強していますか。",
+      "example_translation": "Are you studying Japanese?",
+      "example_translation_ar": "هل تدرس اليابانية؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e32018d1eacfa69fa37f84a2fd74524b71f140fa69dcc681853cd7f2d9d56809.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 7,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/473ab776212e307110033d0b4300a60dc70782dadaf37f1e7b4561c4200c795f.mp3"
+    },
+    {
+      "id": "jpn-n4-v0008",
+      "course_id": "japanese-n4",
+      "word": "はい、日本語を勉強しています。",
+      "translation": "Yes, I am studying Japanese.",
+      "translation_ar": "نعم، أدرس اليابانية.",
+      "pronunciation": "はい、にほんごをべんきょうしています。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "はい、日本語を勉強しています。",
+      "example_translation": "Yes, I am studying Japanese.",
+      "example_translation_ar": "نعم، أدرس اليابانية.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5c32d85a879926dfb2fde218527e25c319a1da811f64014cfc07aba44e4c089e.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 8,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a796fe69cf5ba48e1988c6edb89638395f237a4904b10e48908cf82513a2dd8e.mp3"
+    },
+    {
+      "id": "jpn-n4-v0009",
+      "course_id": "japanese-n4",
+      "word": "いま、ご飯を食べています。",
+      "translation": "I am eating a meal now.",
+      "translation_ar": "أتناول الطعام الآن.",
+      "pronunciation": "いま、ごはんをたべています。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "いま、ご飯を食べています。",
+      "example_translation": "I am eating a meal now.",
+      "example_translation_ar": "أتناول الطعام الآن.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ede27f1665d03424171b5e426b0dcde513ae08fe3fa3b011e89f48a15420af55.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 9,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ab8a9d683ae9f0b556ea642599bd9c9c1481e4f5a1f8ab8bb9b8b05d65ec8f7c.mp3"
+    },
+    {
+      "id": "jpn-n4-v0010",
+      "course_id": "japanese-n4",
+      "word": "母は電話で話しています。",
+      "translation": "My mother is talking on the phone.",
+      "translation_ar": "تتحدّث أمّي عبر الهاتف.",
+      "pronunciation": "はははでんわではなしています。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "母は電話で話しています。",
+      "example_translation": "My mother is talking on the phone.",
+      "example_translation_ar": "تتحدّث أمّي عبر الهاتف.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1c3dfeb05dce7450283cb8d30a45afa7f42f085863b3e876b88e3c364017f159.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 10,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e9c7202e47f3c5553a68b129117e3ac5a51f07b6855837c38525fcadece81013.mp3"
+    },
+    {
+      "id": "jpn-n4-v0011",
+      "course_id": "japanese-n4",
+      "word": "弟はテレビを見ています。",
+      "translation": "My younger brother is watching television.",
+      "translation_ar": "يشاهد أخي الأصغر التلفاز.",
+      "pronunciation": "おとうとはテレビをみています。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "弟はテレビを見ています。",
+      "example_translation": "My younger brother is watching television.",
+      "example_translation_ar": "يشاهد أخي الأصغر التلفاز.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/657010501311965de3daeeae5e2e24d4e5a85bb8b2700ce8629575c6e40054d2.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 11,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bfd80de643ce95ab6392467d71ff6200c0e55a14989f60f5a6dd73dc1ae5b959.mp3"
+    },
+    {
+      "id": "jpn-n4-v0012",
+      "course_id": "japanese-n4",
+      "word": "わたしたちは音楽を聞いています。",
+      "translation": "We are listening to music.",
+      "translation_ar": "نستمع إلى الموسيقى.",
+      "pronunciation": "わたしたちはおんがくをきいています。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "わたしたちは音楽を聞いています。",
+      "example_translation": "We are listening to music.",
+      "example_translation_ar": "نستمع إلى الموسيقى.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/574abd89d8cd0ae418558d47040084ee62677292cda54ceb032a58a4d305c294.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 12,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/afcfb7f326c751ebf8e8f19537bc1d257999c11d868d1f99c52124a15bc9b2cc.mp3"
+    },
+    {
+      "id": "jpn-n4-v0013",
+      "course_id": "japanese-n4",
+      "word": "雨が降っています。",
+      "translation": "It is raining.",
+      "translation_ar": "تمطر الآن.",
+      "pronunciation": "あめがふっています。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "雨が降っています。",
+      "example_translation": "It is raining.",
+      "example_translation_ar": "تمطر الآن.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0a4f9b9761bdda370c6928ab55e40faf4087d2b73fcbf5424d4ea095daf9c926.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 13,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3bb1e7d96ed1359ef89f28d582f2a0bdbc6749dd6ce583d652b392cd3d94c446.mp3"
+    },
+    {
+      "id": "jpn-n4-v0014",
+      "course_id": "japanese-n4",
+      "word": "先生はいま、書いています。",
+      "translation": "The teacher is writing now.",
+      "translation_ar": "يكتب المعلّم الآن.",
+      "pronunciation": "せんせいはいま、かいています。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "先生はいま、書いています。",
+      "example_translation": "The teacher is writing now.",
+      "example_translation_ar": "يكتب المعلّم الآن.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/245c881819136928ac6cc46009df613f75d9e02901f94c5b7dc1d2dfa31e1a65.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 14,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79cf68bb76491461ee7f54f9a22767309e034bc0761152a0384f25c0f6cfc0b5.mp3"
+    },
+    {
+      "id": "jpn-n4-v0015",
+      "course_id": "japanese-n4",
+      "word": "いまは働いていません。",
+      "translation": "I am not working now.",
+      "translation_ar": "لا أعمل الآن.",
+      "pronunciation": "いまははたらいていません。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "いまは働いていません。",
+      "example_translation": "I am not working now.",
+      "example_translation_ar": "لا أعمل الآن.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ed26c91c004c6ec0c13272f43d4a9657dc6cd37c8f9217a1e39fc0dd86805c24.mp3",
+      "tags": [
+        "n4",
+        "unit01",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 15,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2fad1644bf4fe8a7ea7ae9cc96cd42834e958e16cf54d843bb9194b35fe92ce3.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "jpn-n4-u01-gb",
+    "unit_id": "jpn-n4-u01",
+    "title": "My Life and Experiences — N4",
+    "title_ar": "حياتي وتجاربي — ⁨N4⁩",
+    "grammar_notes": "Make the て form, then add います for a polite ongoing action. 食べます → 食べています; 読みます → 読んでいます. Ask 何をしていますか. Here ています describes an action happening now; elsewhere it can describe a state, so do not translate it mechanically. Keep polite endings when speaking with a teacher.\n\nExamples\n本を読んでいます。 — I am reading a book. — أقرأ كتابًا.\n図書館で読んでいます。 — I am reading at the library. — أقرأ في المكتبة.\nいま、ご飯を食べています。 — I am eating a meal now. — أتناول الطعام الآن.\n母は電話で話しています。 — My mother is talking on the phone. — تتحدّث أمّي عبر الهاتف.\n雨が降っています。 — It is raining. — تمطر الآن.\nいまは働いていません。 — I am not working now. — لا أعمل الآن.\n\nPractice tip\nChange one person or time at a time. Do not substitute a first-level routine form when the task asks about a completed event or an action happening now.\n\nReading support\nいま、何をしていますか。\nいま、なにをしていますか。\n\n本を読んでいます。\nほんをよんでいます。\n\nどこで読んでいますか。\nどこでよんでいますか。\n\n図書館で読んでいます。\nとしょかんでよんでいます。\n\n友だちも読んでいますか。\nともだちもよんでいますか。\n\nいいえ、友だちは勉強しています。\nいいえ、ともだちはべんきょうしています。\n\n日本語を勉強していますか。\nにほんごをべんきょうしていますか。\n\nはい、日本語を勉強しています。\nはい、にほんごをべんきょうしています。\n\nいま、ご飯を食べています。\nいま、ごはんをたべています。\n\n母は電話で話しています。\nはははでんわではなしています。\n\n弟はテレビを見ています。\nおとうとはテレビをみています。\n\nわたしたちは音楽を聞いています。\nわたしたちはおんがくをきいています。\n\n雨が降っています。\nあめがふっています。\n\n先生はいま、書いています。\nせんせいはいま、かいています。\n\nいまは働いていません。\nいまははたらいていません。",
+    "grammar_notes_ar": "كوّن صيغة て ثمّ أضف います للتعبير بأدب عن فعل مستمر: 食べます تصبح 食べています، و読みます تصبح 読んでいます. اسأل باستخدام 何をしていますか. تصف هذه الصيغة فعلًا يحدث الآن في هذا الدرس، وقد تصف حالة في سياقات أخرى. حافظ على الأسلوب المهذّب مع المعلّم.\n\nأمثلة\n本を読んでいます。 — أقرأ كتابًا.\n図書館で読んでいます。 — أقرأ في المكتبة.\nいま、ご飯を食べています。 — أتناول الطعام الآن.\n母は電話で話しています。 — تتحدّث أمّي عبر الهاتف.\n雨が降っています。 — تمطر الآن.\nいまは働いていません。 — لا أعمل الآن.\n\nللتدرّب\nغيّر الشخص أو الزمن خطوةً خطوة. لا تستخدم صيغة العادة إذا كان المطلوب حدثًا مكتملًا أو فعلًا يحدث الآن.\n\nمساعدة على القراءة\nいま、何をしていますか。\nいま、なにをしていますか。\n\n本を読んでいます。\nほんをよんでいます。\n\nどこで読んでいますか。\nどこでよんでいますか。\n\n図書館で読んでいます。\nとしょかんでよんでいます。\n\n友だちも読んでいますか。\nともだちもよんでいますか。\n\nいいえ、友だちは勉強しています。\nいいえ、ともだちはべんきょうしています。\n\n日本語を勉強していますか。\nにほんごをべんきょうしていますか。\n\nはい、日本語を勉強しています。\nはい、にほんごをべんきょうしています。\n\nいま、ご飯を食べています。\nいま、ごはんをたべています。\n\n母は電話で話しています。\nはははでんわではなしています。\n\n弟はテレビを見ています。\nおとうとはテレビをみています。\n\nわたしたちは音楽を聞いています。\nわたしたちはおんがくをきいています。\n\n雨が降っています。\nあめがふっています。\n\n先生はいま、書いています。\nせんせいはいま、かいています。\n\nいまは働いていません。\nいまははたらいていません。",
+    "key_phrases": [
+      {
+        "phrase": "いま、何をしていますか。",
+        "translation": "What are you doing now?",
+        "translation_ar": "ماذا تفعل الآن؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": "いま、なにをしていますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cbfe6df9e70f1b092bdad19d4600286451f571c587dce1b0df72e715198e18ea.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cb7545b8a151e97984edbdea336acef74f062868f670e85a5171e4366cc4d571.mp3"
+      },
+      {
+        "phrase": "本を読んでいます。",
+        "translation": "I am reading a book.",
+        "translation_ar": "أقرأ كتابًا.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+        "image_alt": "An illustration of the situation",
+        "reading": "ほんをよんでいます。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/83649c05fcf4ac63b21ca9124d77f70d1f01ec6373ac91fb736459ff8aad718a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/88a622cae0b35ee903f24237d3d6df1b5e42a4914a59621858456dafe26c3be6.mp3"
+      },
+      {
+        "phrase": "どこで読んでいますか。",
+        "translation": "Where are you reading?",
+        "translation_ar": "أين تقرأ؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": "どこでよんでいますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/78f7d502b127160f0393722783fb66ebd123fda029c26862fd24b88ab3415df8.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79d4db88594168f3212e56177d228ddf96e1206387838f51296db8d4ebb6d7a2.mp3"
+      },
+      {
+        "phrase": "図書館で読んでいます。",
+        "translation": "I am reading at the library.",
+        "translation_ar": "أقرأ في المكتبة.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+        "image_alt": "An illustration of the situation",
+        "reading": "としょかんでよんでいます。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/dfa5f788d4aea1524abe7d381875ab527cc709a85b4d98ab18da8f7260c31027.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b4da7f5218f8accf009179e32b3cad529ab998ef7f8041181a554ae32f9740bc.mp3"
+      },
+      {
+        "phrase": "友だちも読んでいますか。",
+        "translation": "Is your friend reading too?",
+        "translation_ar": "هل يقرأ صديقك أيضًا؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": "ともだちもよんでいますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7e3b491761d966b282de0035f6ba5d8ebcb92ff3273816ec6ef04b743d45d0e4.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9e2f1a149b566a86fa16ff688fc1aafcf9cc508ab51690dfd60a1aa3ee6e5cb0.mp3"
+      },
+      {
+        "phrase": "いいえ、友だちは勉強しています。",
+        "translation": "No, my friend is studying.",
+        "translation_ar": "لا، صديقي يدرس.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+        "image_alt": "An illustration of the situation",
+        "reading": "いいえ、ともだちはべんきょうしています。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ecf4ef525fe31538abb650bac57f512c82dd89e3ce1fd9fc2150e295c710888e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b70f3b79188d53fcbf039fcf0df3f500cd3d83fa487aef97230227bb29012b6.mp3"
+      },
+      {
+        "phrase": "日本語を勉強していますか。",
+        "translation": "Are you studying Japanese?",
+        "translation_ar": "هل تدرس اليابانية؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": "にほんごをべんきょうしていますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e32018d1eacfa69fa37f84a2fd74524b71f140fa69dcc681853cd7f2d9d56809.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/473ab776212e307110033d0b4300a60dc70782dadaf37f1e7b4561c4200c795f.mp3"
+      },
+      {
+        "phrase": "はい、日本語を勉強しています。",
+        "translation": "Yes, I am studying Japanese.",
+        "translation_ar": "نعم، أدرس اليابانية.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+        "image_alt": "An illustration of the situation",
+        "reading": "はい、にほんごをべんきょうしています。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5c32d85a879926dfb2fde218527e25c319a1da811f64014cfc07aba44e4c089e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a796fe69cf5ba48e1988c6edb89638395f237a4904b10e48908cf82513a2dd8e.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "いま、何をしていますか。",
+        "translation": "ماذا تفعل الآن؟",
+        "translation_ar": "ماذا تفعل الآن؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "いま、なにをしていますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cbfe6df9e70f1b092bdad19d4600286451f571c587dce1b0df72e715198e18ea.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cb7545b8a151e97984edbdea336acef74f062868f670e85a5171e4366cc4d571.mp3"
+      },
+      {
+        "phrase": "本を読んでいます。",
+        "translation": "أقرأ كتابًا.",
+        "translation_ar": "أقرأ كتابًا.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "ほんをよんでいます。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/83649c05fcf4ac63b21ca9124d77f70d1f01ec6373ac91fb736459ff8aad718a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/88a622cae0b35ee903f24237d3d6df1b5e42a4914a59621858456dafe26c3be6.mp3"
+      },
+      {
+        "phrase": "どこで読んでいますか。",
+        "translation": "أين تقرأ؟",
+        "translation_ar": "أين تقرأ؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "どこでよんでいますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/78f7d502b127160f0393722783fb66ebd123fda029c26862fd24b88ab3415df8.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79d4db88594168f3212e56177d228ddf96e1206387838f51296db8d4ebb6d7a2.mp3"
+      },
+      {
+        "phrase": "図書館で読んでいます。",
+        "translation": "أقرأ في المكتبة.",
+        "translation_ar": "أقرأ في المكتبة.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "としょかんでよんでいます。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/dfa5f788d4aea1524abe7d381875ab527cc709a85b4d98ab18da8f7260c31027.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b4da7f5218f8accf009179e32b3cad529ab998ef7f8041181a554ae32f9740bc.mp3"
+      },
+      {
+        "phrase": "友だちも読んでいますか。",
+        "translation": "هل يقرأ صديقك أيضًا؟",
+        "translation_ar": "هل يقرأ صديقك أيضًا؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "ともだちもよんでいますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7e3b491761d966b282de0035f6ba5d8ebcb92ff3273816ec6ef04b743d45d0e4.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9e2f1a149b566a86fa16ff688fc1aafcf9cc508ab51690dfd60a1aa3ee6e5cb0.mp3"
+      },
+      {
+        "phrase": "いいえ、友だちは勉強しています。",
+        "translation": "لا، صديقي يدرس.",
+        "translation_ar": "لا، صديقي يدرس.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "いいえ、ともだちはべんきょうしています。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ecf4ef525fe31538abb650bac57f512c82dd89e3ce1fd9fc2150e295c710888e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b70f3b79188d53fcbf039fcf0df3f500cd3d83fa487aef97230227bb29012b6.mp3"
+      },
+      {
+        "phrase": "日本語を勉強していますか。",
+        "translation": "هل تدرس اليابانية؟",
+        "translation_ar": "هل تدرس اليابانية؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "にほんごをべんきょうしていますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e32018d1eacfa69fa37f84a2fd74524b71f140fa69dcc681853cd7f2d9d56809.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/473ab776212e307110033d0b4300a60dc70782dadaf37f1e7b4561c4200c795f.mp3"
+      },
+      {
+        "phrase": "はい、日本語を勉強しています。",
+        "translation": "نعم، أدرس اليابانية.",
+        "translation_ar": "نعم، أدرس اليابانية.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "はい、にほんごをべんきょうしています。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5c32d85a879926dfb2fde218527e25c319a1da811f64014cfc07aba44e4c089e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a796fe69cf5ba48e1988c6edb89638395f237a4904b10e48908cf82513a2dd8e.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+        "title": "My Life and Experiences",
+        "text": "Connect the new pattern with familiar everyday language."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+        "title": "حياتي وتجاربي",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ]
+  },
+  "story": {
+    "id": "read-jpn-n4-u01-01",
+    "title": "A Conversation About Everyday Life",
+    "title_ar": "حديث عن الحياة اليومية",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/study.png",
+    "cast": [
+      {
+        "name": "大谷先生",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "name": "ゆき",
+        "age": 28,
+        "voice_index": 1,
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-jpn-n4-u01-01-ln01",
+        "speaker": "大谷先生",
+        "text": "いま、何をしていますか。",
+        "translation": "ماذا تفعل الآن؟",
+        "translation_en": "What are you doing now?",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cbfe6df9e70f1b092bdad19d4600286451f571c587dce1b0df72e715198e18ea.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cb7545b8a151e97984edbdea336acef74f062868f670e85a5171e4366cc4d571.mp3",
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "id": "read-jpn-n4-u01-01-ln02",
+        "speaker": "ゆき",
+        "text": "本を読んでいます。",
+        "translation": "أقرأ كتابًا.",
+        "translation_en": "I am reading a book.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/83649c05fcf4ac63b21ca9124d77f70d1f01ec6373ac91fb736459ff8aad718a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/88a622cae0b35ee903f24237d3d6df1b5e42a4914a59621858456dafe26c3be6.mp3",
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      },
+      {
+        "id": "read-jpn-n4-u01-01-ln03",
+        "speaker": "大谷先生",
+        "text": "どこで読んでいますか。",
+        "translation": "أين تقرأ؟",
+        "translation_en": "Where are you reading?",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/78f7d502b127160f0393722783fb66ebd123fda029c26862fd24b88ab3415df8.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/79d4db88594168f3212e56177d228ddf96e1206387838f51296db8d4ebb6d7a2.mp3",
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "id": "read-jpn-n4-u01-01-ln04",
+        "speaker": "ゆき",
+        "text": "図書館で読んでいます。",
+        "translation": "أقرأ في المكتبة.",
+        "translation_en": "I am reading at the library.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/dfa5f788d4aea1524abe7d381875ab527cc709a85b4d98ab18da8f7260c31027.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/b4da7f5218f8accf009179e32b3cad529ab998ef7f8041181a554ae32f9740bc.mp3",
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      },
+      {
+        "id": "read-jpn-n4-u01-01-ln05",
+        "speaker": "大谷先生",
+        "text": "友だちも読んでいますか。",
+        "translation": "هل يقرأ صديقك أيضًا؟",
+        "translation_en": "Is your friend reading too?",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7e3b491761d966b282de0035f6ba5d8ebcb92ff3273816ec6ef04b743d45d0e4.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9e2f1a149b566a86fa16ff688fc1aafcf9cc508ab51690dfd60a1aa3ee6e5cb0.mp3",
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "id": "read-jpn-n4-u01-01-ln06",
+        "speaker": "ゆき",
+        "text": "いいえ、友だちは勉強しています。",
+        "translation": "لا، صديقي يدرس.",
+        "translation_en": "No, my friend is studying.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/ecf4ef525fe31538abb650bac57f512c82dd89e3ce1fd9fc2150e295c710888e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/8b70f3b79188d53fcbf039fcf0df3f500cd3d83fa487aef97230227bb29012b6.mp3",
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      },
+      {
+        "id": "read-jpn-n4-u01-01-ln07",
+        "speaker": "大谷先生",
+        "text": "日本語を勉強していますか。",
+        "translation": "هل تدرس اليابانية؟",
+        "translation_en": "Are you studying Japanese?",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e32018d1eacfa69fa37f84a2fd74524b71f140fa69dcc681853cd7f2d9d56809.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/473ab776212e307110033d0b4300a60dc70782dadaf37f1e7b4561c4200c795f.mp3",
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "id": "read-jpn-n4-u01-01-ln08",
+        "speaker": "ゆき",
+        "text": "はい、日本語を勉強しています。",
+        "translation": "نعم، أدرس اليابانية.",
+        "translation_en": "Yes, I am studying Japanese.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/5c32d85a879926dfb2fde218527e25c319a1da811f64014cfc07aba44e4c089e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/a796fe69cf5ba48e1988c6edb89638395f237a4904b10e48908cf82513a2dd8e.mp3",
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      }
+    ],
+    "questions": [
+      {
+        "en": "What does ゆき say in line 2?",
+        "ar": "ماذا يقول ゆき في السطر 2؟",
+        "options_en": [
+          "I am reading a book.",
+          "I am reading at the library.",
+          "No, my friend is studying."
+        ],
+        "options_ar": [
+          "أقرأ كتابًا.",
+          "أقرأ في المكتبة.",
+          "لا، صديقي يدرس."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "What does ゆき say in line 4?",
+        "ar": "ماذا يقول ゆき في السطر 4؟",
+        "options_en": [
+          "No, my friend is studying.",
+          "Yes, I am studying Japanese.",
+          "I am reading at the library."
+        ],
+        "options_ar": [
+          "لا، صديقي يدرس.",
+          "نعم، أدرس اليابانية.",
+          "أقرأ في المكتبة."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "What does ゆき say in line 8?",
+        "ar": "ماذا يقول ゆき في السطر 8؟",
+        "options_en": [
+          "I am reading at the library.",
+          "Yes, I am studying Japanese.",
+          "I am reading a book."
+        ],
+        "options_ar": [
+          "أقرأ في المكتبة.",
+          "نعم، أدرس اليابانية.",
+          "أقرأ كتابًا."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 1 full lesson sequence; English retains existing Lesson 1",
+    "planned_units": 12,
+    "published_units_after_release": 1,
+    "full_level_complete": false
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false
+  },
+  "audio_policy": {
+    "primary_voice": "3JDquces8E8bkmvbh6Bc",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

@@ -20,33 +20,8 @@ const cache = new Map(); // userId -> { row, ts }
 let columnMissing = false;
 
 async function loadUser(userId) {
-  const hit = cache.get(userId);
-  if (hit && Date.now() - hit.ts < CACHE_MS) return hit.row;
-
-  let rows;
-  if (!columnMissing) {
-    try {
-      [rows] = await db.query(
-        'SELECT id, role, tokens_valid_after FROM users WHERE id = ? LIMIT 1',
-        [userId]
-      );
-    } catch (e) {
-      if (e && e.code !== 'ER_BAD_FIELD_ERROR') throw e;
-      // Migration 2026-09-26-users-tokens-valid-after.sql not applied yet:
-      // keep working (pending-2FA and role checks still apply) and say so once.
-      columnMissing = true;
-      console.warn('tokenGuard: users.tokens_valid_after missing; run the 2026-09-26 migration to enable token revocation');
-    }
-  }
-  if (columnMissing) {
-    [rows] = await db.query('SELECT id, role FROM users WHERE id = ? LIMIT 1', [userId]);
-  }
-
-  const row = rows && rows[0]
-    ? { role: rows[0].role, validAfter: Number(rows[0].tokens_valid_after) || 0 }
-    : null;
-  cache.set(userId, { row, ts: Date.now() });
-  return row;
+  const [rows]=await db.query('SELECT id,role,tokens_valid_after,auth_version FROM users WHERE id=? LIMIT 1',[userId]);
+  return rows[0]?{role:rows[0].role,validAfter:Number(rows[0].tokens_valid_after)||0,authVersion:Number(rows[0].auth_version)||0}:null;
 }
 
 class TokenError extends Error {
@@ -60,7 +35,7 @@ class TokenError extends Error {
  * Check a verified, normalised token payload. Resolves to the payload with
  * the current role, or throws TokenError.
  */
-async function check(user) {
+async function check(user, { allowUnverified = false } = {}) {
   if (!user || user.pending2FA) throw new TokenError('Two-factor verification required');
 
   let row;
@@ -71,8 +46,25 @@ async function check(user) {
     throw new TokenError('Service unavailable', 503);
   }
   if (!row) throw new TokenError('User no longer exists');
+  if ((Number(user.av)||0)!==row.authVersion) throw new TokenError('Session expired — log in again');
   if (row.validAfter && (Number(user.iat) || 0) < row.validAfter) {
     throw new TokenError('Session expired — log in again');
+  }
+  if (['qr','browser'].includes(user.authMethod)) {
+    if (!/^[a-f0-9]{32}$/.test(String(user.sid || ''))) throw new TokenError('Invalid linked session');
+    try {
+      const [sessions] = await db.query('SELECT s.id FROM auth_web_sessions s JOIN auth_login_settings c ON c.id=1 WHERE s.id=? AND s.user_id=? AND s.revoked_at IS NULL AND s.expires_at>NOW(3) AND (c.qr_enabled=1 OR ?=\'browser\')', [user.sid,user.userId,user.authMethod]);
+      if (!sessions.length) throw new TokenError('Linked session expired or disconnected');
+    } catch (e) { if (e instanceof TokenError) throw e; throw new TokenError('Service unavailable',503); }
+  }
+  if (!allowUnverified) {
+    let verified;
+    try { verified = await require('./emailVerificationService').isVerified(user.userId); }
+    catch { throw new TokenError('Service unavailable', 503); }
+    if (!verified) {
+      const e = new TokenError('Confirm your email before continuing', 403);
+      e.code = 'EMAIL_NOT_VERIFIED'; throw e;
+    }
   }
   return { ...user, role: row.role };
 }
@@ -80,12 +72,12 @@ async function check(user) {
 /** Invalidate every token issued to this user so far. */
 async function revokeAll(userId) {
   cache.delete(Number(userId));
-  if (columnMissing) return false;
   try {
-    await db.query('UPDATE users SET tokens_valid_after = UNIX_TIMESTAMP() WHERE id = ?', [userId]);
+    await db.query('UPDATE users SET tokens_valid_after = UNIX_TIMESTAMP(), auth_version=auth_version+1 WHERE id = ?', [userId]);
+    require('./socketSessions').user(userId);
+    await db.query('UPDATE auth_web_sessions SET revoked_at=NOW(3) WHERE user_id=? AND revoked_at IS NULL', [userId]);
     return true;
   } catch (e) {
-    if (e && e.code === 'ER_BAD_FIELD_ERROR') { columnMissing = true; return false; }
     throw e;
   } finally {
     cache.delete(Number(userId));

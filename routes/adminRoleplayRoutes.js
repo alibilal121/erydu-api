@@ -134,6 +134,57 @@ router.get('/scenarios', async (req, res) => {
   }
 });
 
+// ── Author and publish language-specific roleplay scenarios ─
+const { fields: scenarioFields, normalizeScenario } =
+  require('../services/roleplayScenarioEditor');
+
+router.post('/scenarios', async (req, res) => {
+  let scenario;
+  try { scenario = normalizeScenario(req.body, { creating: true }); }
+  catch (e) { return res.status(400).json({ error: e.message }); }
+  try {
+    const [[course]] = await db.query('SELECT id, is_published FROM courses WHERE id = ?', [scenario.course_id]);
+    if (!course) return res.status(400).json({ error: 'Unknown course' });
+    if (scenario.is_published && !course.is_published) return res.status(400).json({ error: 'Publish course first' });
+    const cols = ['id', ...scenarioFields];
+    const values = cols.map(k => scenario[k] ?? null);
+    await db.query(
+      `INSERT INTO roleplay_scenarios (${cols.join(', ')}) VALUES (${cols.map(() => '?').join(', ')})`,
+      values,
+    );
+    const [rows] = await db.query('SELECT * FROM roleplay_scenarios WHERE id = ?', [scenario.id]);
+    res.status(201).json(rows[0]);
+  } catch (e) {
+    if (e.code === 'ER_DUP_ENTRY') return res.status(409).json({ error: 'Scenario ID already exists' });
+    console.error('[roleplay admin create]', e.message);
+    res.status(500).json({ error: 'Unable to create scenario' });
+  }
+});
+
+router.put('/scenarios/:id', async (req, res) => {
+  try {
+    const [[old]] = await db.query('SELECT * FROM roleplay_scenarios WHERE id = ?', [req.params.id]);
+    if (!old) return res.status(404).json({ error: 'Scenario not found' });
+    let scenario;
+    try { scenario = normalizeScenario(req.body, { prior: old }); }
+    catch (e) { return res.status(400).json({ error: e.message }); }
+    const [[course]] = await db.query('SELECT id, is_published FROM courses WHERE id = ?', [scenario.course_id]);
+    if (!course) return res.status(400).json({ error: 'Unknown course' });
+    if (scenario.is_published && !course.is_published) return res.status(400).json({ error: 'Publish course first' });
+    const columns = scenarioFields.filter(k => Object.hasOwn(req.body, k));
+    if (!columns.length) return res.status(400).json({ error: 'No changes' });
+    await db.query(
+      `UPDATE roleplay_scenarios SET ${columns.map(k => k + ' = ?').join(', ')} WHERE id = ?`,
+      [...columns.map(k => scenario[k]), req.params.id],
+    );
+    const [rows] = await db.query('SELECT * FROM roleplay_scenarios WHERE id = ?', [req.params.id]);
+    res.json(rows[0]);
+  } catch (e) {
+    console.error('[roleplay admin update]', e.message);
+    res.status(500).json({ error: 'Unable to update scenario' });
+  }
+});
+
 // ── Stats: roleplay usage ──────────────────────────
 router.get('/stats', async (req, res) => {
   try {

@@ -1,0 +1,3475 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-JA-N4-U02",
+  "code": "JA",
+  "course": {
+    "id": "japanese-n4",
+    "language": "Japanese",
+    "name": "Japanese N4 — Elementary",
+    "name_ar": "اليابانية ⁨N4⁩ — المستوى الثاني",
+    "name_target": "日本語 N4",
+    "description": "Continue learning with everyday situations. Units 1–2 are available; later units are in preparation.",
+    "description_ar": "واصل التعلّم مع مواقف الحياة اليومية. الوحدتان 1 و2 متاحتان، وبقيّة الوحدات قيد الإعداد.",
+    "icon": "🇯🇵",
+    "level": "N4",
+    "language_ar": "اليابانية",
+    "level_ar": "⁨N4⁩ · المستوى الثاني",
+    "is_published": 1,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "japanese-n4",
+  "locale": "ja-JP",
+  "units": [
+    {
+      "id": "jpn-n4-u02",
+      "course_id": "japanese-n4",
+      "title": "Home and Neighborhood",
+      "title_ar": "البيت والحيّ",
+      "title_target": "家と近所",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 2,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "jpn-n4-u02-cd1",
+          "en": "Understand the unit forms in a familiar situation.",
+          "ar": "فهم تراكيب الوحدة في موقف مألوف."
+        },
+        {
+          "id": "jpn-n4-u02-cd2",
+          "en": "Build a short statement or question with the unit pattern.",
+          "ar": "تكوين جملة أو سؤال قصير بتركيب الوحدة."
+        },
+        {
+          "id": "jpn-n4-u02-cd3",
+          "en": "Follow and take part in a short polite exchange.",
+          "ar": "فهم حوار قصير مهذّب والمشاركة فيه."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "jpn-n4-u02-l01",
+          "unit_id": "jpn-n4-u02",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "見つける — 家と近所",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Use the plain past verb + ことがあります for an experience: 行ったことがあります. A negative experience answer uses ことがありません. For examples of several activities, join たり forms and end with します: 読んだり、聞いたりします. These activities are examples, not a fixed order.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. استخدم الماضي بصيغته العادية ثمّ ことがあります للحديث عن تجربة سابقة، وことがありません لنفي وجود التجربة. لذكر أمثلة على أنشطة عدّة، صِل صيغ たり واختم بـ します. لا يدلّ هذا التركيب على ترتيب زمني ثابت للأنشطة.",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "jpn-n4-v0016",
+            "jpn-n4-v0017",
+            "jpn-n4-v0018",
+            "jpn-n4-v0019",
+            "jpn-n4-v0020",
+            "jpn-n4-v0021",
+            "jpn-n4-v0022",
+            "jpn-n4-v0023"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n4-u02-l01-ex01",
+              "lesson_id": "jpn-n4-u02-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Have you ever been to Japan?",
+              "options": [
+                "はい、日本へ行ったことがあります。",
+                "公園を歩いたり、写真を撮ったりしました。",
+                "休みの日は本を読んだり、音楽を聞いたりします。",
+                "日本へ行ったことがありますか。"
+              ],
+              "correct_answer": "日本へ行ったことがありますか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "The expression matches the situation: Have you ever been to Japan?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل سبق أن زرت اليابان؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: 日本へ行ったことがありますか。"
+                },
+                "option_audio": [
+                  {
+                    "text": "はい、日本へ行ったことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb559e08ecf31e209c3c22d5bf740d7d5702ac64680845f9253e519d4eb53042.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d91fff5f9b2191b045877b03d33bb68dcf1c72a793d9f8c891322a219b5a74c2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "公園を歩いたり、写真を撮ったりしました。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9005b9467cbfc3bd58370d2ee07f6c597e914f3634b72ad4077ae7e2a37e451d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/95c3d907c70b9a5857d0e3ac1c890d516bc1caf45bba1a11ecdbc9e93ef4a698.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "休みの日は本を読んだり、音楽を聞いたりします。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f9c8058b34016b7d1ddd4500cd8dde5f35024fc7e3f94042ad4a7cdaad007cd1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c5ac28485db12d4df133b869b8c3944b8432099c3a064f8de70839c5bc039ed.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "日本へ行ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ad3fec8d7a3b72881ee0d22224e5e8d2373862ceb8b128a0f2c30bad7bf7f2e3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4d4f67f5b2f7fb9e56445d9ef5410faedd45f595d577a16bf5aeeb4e2c9db8b1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l01-ex02",
+              "lesson_id": "jpn-n4-u02-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "その町で何をしましたか。",
+                "はい、日本へ行ったことがあります。",
+                "この近所に住んだことがあります。"
+              ],
+              "correct_answer": "はい、日本へ行ったことがあります。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb559e08ecf31e209c3c22d5bf740d7d5702ac64680845f9253e519d4eb53042.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0017"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "The recording says: はい、日本へ行ったことがあります。",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: はい、日本へ行ったことがあります。"
+                },
+                "audio_text": "はい、日本へ行ったことがあります。",
+                "transcript": "はい、日本へ行ったことがあります。",
+                "reading": "はい、にほんへいったことがあります。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d91fff5f9b2191b045877b03d33bb68dcf1c72a793d9f8c891322a219b5a74c2.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "はい、日本へ行ったことがあります。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "その町で何をしましたか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bab79a7da42a3ecca29350a494af76ba440a83570fe9f60d8243dd79098afafe.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/6bcf47cfb97090fa18298ad3ae979505f8741875fb6e208ace62bde84fd0c2b1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "はい、日本へ行ったことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb559e08ecf31e209c3c22d5bf740d7d5702ac64680845f9253e519d4eb53042.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d91fff5f9b2191b045877b03d33bb68dcf1c72a793d9f8c891322a219b5a74c2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "この近所に住んだことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0c5f30c595ffd3c83e679c95f41bf911b5cadb12a9b565fab2c0a62c367cdf35.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b26fe850da3eafefc9a74ec32efb402673b3ad64e6405f22406ae019749cc066.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l01-ex03",
+              "lesson_id": "jpn-n4-u02-l01",
+              "type": "fill-blank",
+              "question": "Complete: 日本へ行った___があります。",
+              "options": [
+                "こと",
+                "から",
+                "まで"
+              ],
+              "correct_answer": "こと",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "The completed form uses こと.",
+                "ar": {
+                  "question": "أكمل: 日本へ行った___があります。",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي こと."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l01-ex04",
+              "lesson_id": "jpn-n4-u02-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Have you ever been to Kyoto?",
+              "options": [
+                "いいえ、京都へ行ったことがありません。",
+                "日本料理を作ったことがありますか。",
+                "京都へ行ったことがありますか。"
+              ],
+              "correct_answer": "京都へ行ったことがありますか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0018"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "This sentence expresses: Have you ever been to Kyoto?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل سبق أن زرت كيوتو؟",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: هل سبق أن زرت كيوتو؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "いいえ、京都へ行ったことがありません。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9bfcfcb95f064ee7f5cf5362377e5aee6ae13dfd7023843cd3c336e2f6b3acba.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8a05f65c0ebd578db6860630e1c87f3743ee39d1a4eb81818c79107a18231998.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "日本料理を作ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/50a92379f94e4fe45a0629d3f5ffbc9c9a3681363c418ee605892c89fafc0f9b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a1cf3415dc58c7219b8d4ea657d3bd1bb4965b16e23a412b5cbb7df29a4f1637.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "京都へ行ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eac8f61d4ee81eb810d05275e16a6f318b31844d530a7dfff387f4f743fe1a27.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7b1af8b020377af6abaaa88698b06f490db9f762bb965966b314eb9cf2c3ff28.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l01-ex05",
+              "lesson_id": "jpn-n4-u02-l01",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "日本へ行ったことがありますか。",
+                "هل سبق أن زرت اليابان؟",
+                "はい、日本へ行ったことがあります。",
+                "نعم، سبق أن زرت اليابان.",
+                "京都へ行ったことがありますか。",
+                "هل سبق أن زرت كيوتو؟",
+                "いいえ、京都へ行ったことがありません。",
+                "لا، لم أزر كيوتو من قبل."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0016",
+                  "jpn-n4-v0017",
+                  "jpn-n4-v0018",
+                  "jpn-n4-v0019"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "日本へ行ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ad3fec8d7a3b72881ee0d22224e5e8d2373862ceb8b128a0f2c30bad7bf7f2e3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4d4f67f5b2f7fb9e56445d9ef5410faedd45f595d577a16bf5aeeb4e2c9db8b1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "はい、日本へ行ったことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb559e08ecf31e209c3c22d5bf740d7d5702ac64680845f9253e519d4eb53042.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d91fff5f9b2191b045877b03d33bb68dcf1c72a793d9f8c891322a219b5a74c2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "京都へ行ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eac8f61d4ee81eb810d05275e16a6f318b31844d530a7dfff387f4f743fe1a27.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7b1af8b020377af6abaaa88698b06f490db9f762bb965966b314eb9cf2c3ff28.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、京都へ行ったことがありません。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9bfcfcb95f064ee7f5cf5362377e5aee6ae13dfd7023843cd3c336e2f6b3acba.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8a05f65c0ebd578db6860630e1c87f3743ee39d1a4eb81818c79107a18231998.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l01-ex06",
+              "lesson_id": "jpn-n4-u02-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "この近所に住んだことがあります。",
+                "電車に乗ったことがありません。",
+                "いいえ、京都へ行ったことがありません。"
+              ],
+              "correct_answer": "いいえ、京都へ行ったことがありません。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9bfcfcb95f064ee7f5cf5362377e5aee6ae13dfd7023843cd3c336e2f6b3acba.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0019"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "The speaker uses: いいえ、京都へ行ったことがありません。",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: いいえ、京都へ行ったことがありません。"
+                },
+                "audio_text": "いいえ、京都へ行ったことがありません。",
+                "transcript": "いいえ、京都へ行ったことがありません。",
+                "reading": "いいえ、きょうとへいったことがありません。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8a05f65c0ebd578db6860630e1c87f3743ee39d1a4eb81818c79107a18231998.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "いいえ、京都へ行ったことがありません。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "この近所に住んだことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0c5f30c595ffd3c83e679c95f41bf911b5cadb12a9b565fab2c0a62c367cdf35.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b26fe850da3eafefc9a74ec32efb402673b3ad64e6405f22406ae019749cc066.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "電車に乗ったことがありません。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2016b709a9001e883be6d33de82c5f228209ba2498d972ecc4f250c839017528.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/953ed7399e33f7f756d3dbb4b193e39f01426d1018180c65c83084209056a6d5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、京都へ行ったことがありません。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9bfcfcb95f064ee7f5cf5362377e5aee6ae13dfd7023843cd3c336e2f6b3acba.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8a05f65c0ebd578db6860630e1c87f3743ee39d1a4eb81818c79107a18231998.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l01-ex07",
+              "lesson_id": "jpn-n4-u02-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: 京都へ行ったことが___。",
+              "options": [
+                "来ません",
+                "いません",
+                "ありません"
+              ],
+              "correct_answer": "ありません",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0017"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "Use ありません in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: 京都へ行ったことが___。",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم ありません في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l01-ex08",
+              "lesson_id": "jpn-n4-u02-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: はい",
+              "options": [
+                "日本へ",
+                "行った",
+                "ことが",
+                "あります",
+                "はい"
+              ],
+              "correct_answer": "はい日本へ行ったことがあります",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0017"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "The completed sentence is: はい、日本へ行ったことがあります。",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ はい",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: はい、日本へ行ったことがあります。"
+                },
+                "word_order_tokens": [
+                  "はい",
+                  "日本へ",
+                  "行った",
+                  "ことが",
+                  "あります"
+                ],
+                "accepted": [
+                  "はい、日本へ行ったことがあります。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l01-ex09",
+              "lesson_id": "jpn-n4-u02-l01",
+              "type": "true-false",
+              "question": "Read “日本へ行ったことがありますか。”. It means: Have you ever been to Japan?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "The target sentence means: Have you ever been to Japan?",
+                "ar": {
+                  "question": "اقرأ «日本へ行ったことがありますか。». معناها: هل سبق أن زرت اليابان؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل سبق أن زرت اليابان؟"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l01-ex10",
+              "lesson_id": "jpn-n4-u02-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: What are you doing now?",
+              "options": [
+                "いま、何をしていますか。",
+                "本を読んでいます。",
+                "どこで読んでいますか。",
+                "図書館で読んでいます。"
+              ],
+              "correct_answer": "いま、何をしていますか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "The earlier expression means: What are you doing now?",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: ماذا تفعل الآن؟",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: ماذا تفعل الآن؟"
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l01-ex11",
+              "lesson_id": "jpn-n4-u02-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: I am reading a book.",
+              "options": [
+                "いま、何をしていますか。",
+                "本を読んでいます。",
+                "どこで読んでいますか。",
+                "図書館で読んでいます。"
+              ],
+              "correct_answer": "本を読んでいます。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0002"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "The earlier expression means: I am reading a book.",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: أقرأ كتابًا.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: أقرأ كتابًا."
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l01-ex12",
+              "lesson_id": "jpn-n4-u02-l01",
+              "type": "speak",
+              "question": "Say: はい、作ったことがあります。",
+              "options": [
+                "はい、作ったことがあります。"
+              ],
+              "correct_answer": "はい、作ったことがあります。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3845c6865e33ab3607344b37fade48cb13025e099d908e5286beb2858f9939de.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0023"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: はい、作ったことがあります。",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "はい、作ったことがあります。",
+                "reading": "はい、つくったことがあります。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c1e7129e7e048d751cccf248063840b1b7675f97aa069ea4b9ec6deca42d4af.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "はい、作ったことがあります。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n4-u02-l02",
+          "unit_id": "jpn-n4-u02",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "練習する — 家と近所",
+          "description": "Build statements and questions and compare the forms. Use the plain past verb + ことがあります for an experience: 行ったことがあります. A negative experience answer uses ことがありません. For examples of several activities, join たり forms and end with します: 読んだり、聞いたりします. These activities are examples, not a fixed order.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. استخدم الماضي بصيغته العادية ثمّ ことがあります للحديث عن تجربة سابقة، وことがありません لنفي وجود التجربة. لذكر أمثلة على أنشطة عدّة، صِل صيغ たり واختم بـ します. لا يدلّ هذا التركيب على ترتيب زمني ثابت للأنشطة.",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "jpn-n4-v0024",
+            "jpn-n4-v0025",
+            "jpn-n4-v0026",
+            "jpn-n4-v0027"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n4-u02-l02-ex01",
+              "lesson_id": "jpn-n4-u02-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I have lived in this neighborhood before.",
+              "options": [
+                "家では料理をしたり、掃除をしたりします。",
+                "京都へ行ったことがありますか。",
+                "この近所に住んだことがあります。",
+                "休みの日は本を読んだり、音楽を聞いたりします。"
+              ],
+              "correct_answer": "この近所に住んだことがあります。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0024"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "The expression matches the situation: I have lived in this neighborhood before.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: سبق أن سكنت في هذا الحيّ.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: この近所に住んだことがあります。"
+                },
+                "option_audio": [
+                  {
+                    "text": "家では料理をしたり、掃除をしたりします。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8004d03f8ec8d8bc39b4c70ff9688ec975f6f10cca23b09223d46c8ae94758eb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d8faade39adb11866db593a969760da8e793c1acacb0b39d4385724d056bff3d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "京都へ行ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eac8f61d4ee81eb810d05275e16a6f318b31844d530a7dfff387f4f743fe1a27.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7b1af8b020377af6abaaa88698b06f490db9f762bb965966b314eb9cf2c3ff28.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "この近所に住んだことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0c5f30c595ffd3c83e679c95f41bf911b5cadb12a9b565fab2c0a62c367cdf35.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b26fe850da3eafefc9a74ec32efb402673b3ad64e6405f22406ae019749cc066.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "休みの日は本を読んだり、音楽を聞いたりします。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f9c8058b34016b7d1ddd4500cd8dde5f35024fc7e3f94042ad4a7cdaad007cd1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c5ac28485db12d4df133b869b8c3944b8432099c3a064f8de70839c5bc039ed.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l02-ex02",
+              "lesson_id": "jpn-n4-u02-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "電車に乗ったことがありません。",
+                "休みの日は本を読んだり、音楽を聞いたりします。",
+                "はい、日本へ行ったことがあります。"
+              ],
+              "correct_answer": "休みの日は本を読んだり、音楽を聞いたりします。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f9c8058b34016b7d1ddd4500cd8dde5f35024fc7e3f94042ad4a7cdaad007cd1.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0025"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "The recording says: 休みの日は本を読んだり、音楽を聞いたりします。",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: 休みの日は本を読んだり、音楽を聞いたりします。"
+                },
+                "audio_text": "休みの日は本を読んだり、音楽を聞いたりします。",
+                "transcript": "休みの日は本を読んだり、音楽を聞いたりします。",
+                "reading": "やすみのひはほんをよんだり、おんがくをきいたりします。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c5ac28485db12d4df133b869b8c3944b8432099c3a064f8de70839c5bc039ed.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "休みの日は本を読んだり、音楽を聞いたりします。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "電車に乗ったことがありません。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2016b709a9001e883be6d33de82c5f228209ba2498d972ecc4f250c839017528.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/953ed7399e33f7f756d3dbb4b193e39f01426d1018180c65c83084209056a6d5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "休みの日は本を読んだり、音楽を聞いたりします。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f9c8058b34016b7d1ddd4500cd8dde5f35024fc7e3f94042ad4a7cdaad007cd1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c5ac28485db12d4df133b869b8c3944b8432099c3a064f8de70839c5bc039ed.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "はい、日本へ行ったことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb559e08ecf31e209c3c22d5bf740d7d5702ac64680845f9253e519d4eb53042.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d91fff5f9b2191b045877b03d33bb68dcf1c72a793d9f8c891322a219b5a74c2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l02-ex03",
+              "lesson_id": "jpn-n4-u02-l02",
+              "type": "fill-blank",
+              "question": "Complete: 京都へ行ったことが___。",
+              "options": [
+                "ありません",
+                "いません",
+                "来ません"
+              ],
+              "correct_answer": "ありません",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0024"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "The completed form uses ありません.",
+                "ar": {
+                  "question": "أكمل: 京都へ行ったことが___。",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي ありません."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l02-ex04",
+              "lesson_id": "jpn-n4-u02-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I have shopped at this store before.",
+              "options": [
+                "あの人に会ったことがあります。",
+                "この映画を見たことがあります。",
+                "この店で買い物をしたことがあります。"
+              ],
+              "correct_answer": "この店で買い物をしたことがあります。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0026"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "This sentence expresses: I have shopped at this store before.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: سبق أن تسوّقت في هذا المتجر.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: سبق أن تسوّقت في هذا المتجر."
+                },
+                "option_audio": [
+                  {
+                    "text": "あの人に会ったことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/812b09b991a65ddb975eb5b8e1e780cd4f9af440f414dfc28c180eaba88be3b0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3cde08afdd95747752ff5486efd80d1bc2d4da1da95e94471f7d3e007c939371.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "この映画を見たことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b12d43bb92b036ee30b230aebf853ca7509b4feea69f86be8ca43a6d65684c31.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9b3017689c10b07510a74004d1d502a3b3a9128689ba6cf204d005e142794e11.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "この店で買い物をしたことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7a60806dde9962794e506ca9471e345883678ff5f284a68c1697373f1ae31951.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d57e5e6a3ede8a1cadaadeb24425d4dba3c9e752115d546028b1602c6306e5f4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l02-ex05",
+              "lesson_id": "jpn-n4-u02-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "この近所に住んだことがあります。",
+                "سبق أن سكنت في هذا الحيّ.",
+                "休みの日は本を読んだり、音楽を聞いたりします。",
+                "في أيّام العطلة أقرأ الكتب وأستمع إلى الموسيقى، من بين أنشطة أخرى.",
+                "この店で買い物をしたことがあります。",
+                "سبق أن تسوّقت في هذا المتجر.",
+                "あの人に会ったことがあります。",
+                "سبق أن التقيت ذلك الشخص."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0024",
+                  "jpn-n4-v0025",
+                  "jpn-n4-v0026",
+                  "jpn-n4-v0027"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "この近所に住んだことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0c5f30c595ffd3c83e679c95f41bf911b5cadb12a9b565fab2c0a62c367cdf35.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b26fe850da3eafefc9a74ec32efb402673b3ad64e6405f22406ae019749cc066.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "休みの日は本を読んだり、音楽を聞いたりします。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f9c8058b34016b7d1ddd4500cd8dde5f35024fc7e3f94042ad4a7cdaad007cd1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c5ac28485db12d4df133b869b8c3944b8432099c3a064f8de70839c5bc039ed.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "この店で買い物をしたことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7a60806dde9962794e506ca9471e345883678ff5f284a68c1697373f1ae31951.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d57e5e6a3ede8a1cadaadeb24425d4dba3c9e752115d546028b1602c6306e5f4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "あの人に会ったことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/812b09b991a65ddb975eb5b8e1e780cd4f9af440f414dfc28c180eaba88be3b0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3cde08afdd95747752ff5486efd80d1bc2d4da1da95e94471f7d3e007c939371.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l02-ex06",
+              "lesson_id": "jpn-n4-u02-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "はい、日本へ行ったことがあります。",
+                "公園を歩いたり、写真を撮ったりしました。",
+                "あの人に会ったことがあります。"
+              ],
+              "correct_answer": "あの人に会ったことがあります。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/812b09b991a65ddb975eb5b8e1e780cd4f9af440f414dfc28c180eaba88be3b0.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0027"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "The speaker uses: あの人に会ったことがあります。",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: あの人に会ったことがあります。"
+                },
+                "audio_text": "あの人に会ったことがあります。",
+                "transcript": "あの人に会ったことがあります。",
+                "reading": "あのひとにあったことがあります。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3cde08afdd95747752ff5486efd80d1bc2d4da1da95e94471f7d3e007c939371.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "あの人に会ったことがあります。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "はい、日本へ行ったことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb559e08ecf31e209c3c22d5bf740d7d5702ac64680845f9253e519d4eb53042.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d91fff5f9b2191b045877b03d33bb68dcf1c72a793d9f8c891322a219b5a74c2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "公園を歩いたり、写真を撮ったりしました。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9005b9467cbfc3bd58370d2ee07f6c597e914f3634b72ad4077ae7e2a37e451d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/95c3d907c70b9a5857d0e3ac1c890d516bc1caf45bba1a11ecdbc9e93ef4a698.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "あの人に会ったことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/812b09b991a65ddb975eb5b8e1e780cd4f9af440f414dfc28c180eaba88be3b0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3cde08afdd95747752ff5486efd80d1bc2d4da1da95e94471f7d3e007c939371.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l02-ex07",
+              "lesson_id": "jpn-n4-u02-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: 本を___、音楽を聞いたりします。",
+              "options": [
+                "読むの",
+                "読みます",
+                "読んだり"
+              ],
+              "correct_answer": "読んだり",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0025"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "Use 読んだり in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: 本を___、音楽を聞いたりします。",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم 読んだり في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l02-ex08",
+              "lesson_id": "jpn-n4-u02-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: この近所に",
+              "options": [
+                "住んだ",
+                "ことが",
+                "あります",
+                "この近所に"
+              ],
+              "correct_answer": "この近所に住んだことがあります",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0024"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "The completed sentence is: この近所に住んだことがあります。",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ この近所に",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: この近所に住んだことがあります。"
+                },
+                "word_order_tokens": [
+                  "この近所に",
+                  "住んだ",
+                  "ことが",
+                  "あります"
+                ],
+                "accepted": [
+                  "この近所に住んだことがあります。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l02-ex09",
+              "lesson_id": "jpn-n4-u02-l02",
+              "type": "true-false",
+              "question": "Read “この近所に住んだことがあります。”. It means: Yes, I have been to Japan.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0024"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "The target sentence means: I have lived in this neighborhood before.",
+                "ar": {
+                  "question": "اقرأ «この近所に住んだことがあります。». معناها: نعم، سبق أن زرت اليابان.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: سبق أن سكنت في هذا الحيّ."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l02-ex10",
+              "lesson_id": "jpn-n4-u02-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: What are you doing now?",
+              "options": [
+                "いま、何をしていますか。",
+                "本を読んでいます。",
+                "どこで読んでいますか。",
+                "図書館で読んでいます。"
+              ],
+              "correct_answer": "いま、何をしていますか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "The earlier expression means: What are you doing now?",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: ماذا تفعل الآن؟",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: ماذا تفعل الآن؟"
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l02-ex11",
+              "lesson_id": "jpn-n4-u02-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: I am reading a book.",
+              "options": [
+                "いま、何をしていますか。",
+                "本を読んでいます。",
+                "どこで読んでいますか。",
+                "図書館で読んでいます。"
+              ],
+              "correct_answer": "本を読んでいます。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0002"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "The earlier expression means: I am reading a book.",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: أقرأ كتابًا.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: أقرأ كتابًا."
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l02-ex12",
+              "lesson_id": "jpn-n4-u02-l02",
+              "type": "speak",
+              "question": "Say: いいえ、京都へ行ったことがありません。",
+              "options": [
+                "いいえ、京都へ行ったことがありません。"
+              ],
+              "correct_answer": "いいえ、京都へ行ったことがありません。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9bfcfcb95f064ee7f5cf5362377e5aee6ae13dfd7023843cd3c336e2f6b3acba.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0019"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: いいえ、京都へ行ったことがありません。",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "いいえ、京都へ行ったことがありません。",
+                "reading": "いいえ、きょうとへいったことがありません。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8a05f65c0ebd578db6860630e1c87f3743ee39d1a4eb81818c79107a18231998.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "いいえ、京都へ行ったことがありません。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n4-u02-l03",
+          "unit_id": "jpn-n4-u02",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "使う — 家と近所",
+          "description": "Use the expressions in a short polite conversation. Use the plain past verb + ことがあります for an experience: 行ったことがあります. A negative experience answer uses ことがありません. For examples of several activities, join たり forms and end with します: 読んだり、聞いたりします. These activities are examples, not a fixed order.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. استخدم الماضي بصيغته العادية ثمّ ことがあります للحديث عن تجربة سابقة، وことがありません لنفي وجود التجربة. لذكر أمثلة على أنشطة عدّة، صِل صيغ たり واختم بـ します. لا يدلّ هذا التركيب على ترتيب زمني ثابت للأنشطة.",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "jpn-n4-v0028",
+            "jpn-n4-v0029",
+            "jpn-n4-v0030"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n4-u02-l03-ex01",
+              "lesson_id": "jpn-n4-u02-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I have never taken a train.",
+              "options": [
+                "日本料理を作ったことがありますか。",
+                "電車に乗ったことがありません。",
+                "家では料理をしたり、掃除をしたりします。",
+                "京都へ行ったことがありますか。"
+              ],
+              "correct_answer": "電車に乗ったことがありません。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0028"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "The expression matches the situation: I have never taken a train.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: لم أستقلّ قطارًا من قبل.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: 電車に乗ったことがありません。"
+                },
+                "option_audio": [
+                  {
+                    "text": "日本料理を作ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/50a92379f94e4fe45a0629d3f5ffbc9c9a3681363c418ee605892c89fafc0f9b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a1cf3415dc58c7219b8d4ea657d3bd1bb4965b16e23a412b5cbb7df29a4f1637.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "電車に乗ったことがありません。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2016b709a9001e883be6d33de82c5f228209ba2498d972ecc4f250c839017528.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/953ed7399e33f7f756d3dbb4b193e39f01426d1018180c65c83084209056a6d5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "家では料理をしたり、掃除をしたりします。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8004d03f8ec8d8bc39b4c70ff9688ec975f6f10cca23b09223d46c8ae94758eb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d8faade39adb11866db593a969760da8e793c1acacb0b39d4385724d056bff3d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "京都へ行ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eac8f61d4ee81eb810d05275e16a6f318b31844d530a7dfff387f4f743fe1a27.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7b1af8b020377af6abaaa88698b06f490db9f762bb965966b314eb9cf2c3ff28.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l03-ex02",
+              "lesson_id": "jpn-n4-u02-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "はい、日本へ行ったことがあります。",
+                "家では料理をしたり、掃除をしたりします。",
+                "公園を歩いたり、写真を撮ったりしました。"
+              ],
+              "correct_answer": "家では料理をしたり、掃除をしたりします。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8004d03f8ec8d8bc39b4c70ff9688ec975f6f10cca23b09223d46c8ae94758eb.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0029"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "The recording says: 家では料理をしたり、掃除をしたりします。",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: 家では料理をしたり、掃除をしたりします。"
+                },
+                "audio_text": "家では料理をしたり、掃除をしたりします。",
+                "transcript": "家では料理をしたり、掃除をしたりします。",
+                "reading": "いえではりょうりをしたり、そうじをしたりします。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d8faade39adb11866db593a969760da8e793c1acacb0b39d4385724d056bff3d.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "家では料理をしたり、掃除をしたりします。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "はい、日本へ行ったことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb559e08ecf31e209c3c22d5bf740d7d5702ac64680845f9253e519d4eb53042.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d91fff5f9b2191b045877b03d33bb68dcf1c72a793d9f8c891322a219b5a74c2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "家では料理をしたり、掃除をしたりします。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8004d03f8ec8d8bc39b4c70ff9688ec975f6f10cca23b09223d46c8ae94758eb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d8faade39adb11866db593a969760da8e793c1acacb0b39d4385724d056bff3d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "公園を歩いたり、写真を撮ったりしました。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9005b9467cbfc3bd58370d2ee07f6c597e914f3634b72ad4077ae7e2a37e451d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/95c3d907c70b9a5857d0e3ac1c890d516bc1caf45bba1a11ecdbc9e93ef4a698.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l03-ex03",
+              "lesson_id": "jpn-n4-u02-l03",
+              "type": "fill-blank",
+              "question": "Complete: 本を___、音楽を聞いたりします。",
+              "options": [
+                "読んだり",
+                "読みます",
+                "読むの"
+              ],
+              "correct_answer": "読んだり",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0028"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "The completed form uses 読んだり.",
+                "ar": {
+                  "question": "أكمل: 本を___、音楽を聞いたりします。",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي 読んだり."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l03-ex04",
+              "lesson_id": "jpn-n4-u02-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I have seen this film before.",
+              "options": [
+                "日本へ行ったことがありますか。",
+                "いいえ、京都へ行ったことがありません。",
+                "この映画を見たことがあります。"
+              ],
+              "correct_answer": "この映画を見たことがあります。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0030"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "This sentence expresses: I have seen this film before.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: سبق أن شاهدت هذا الفيلم.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: سبق أن شاهدت هذا الفيلم."
+                },
+                "option_audio": [
+                  {
+                    "text": "日本へ行ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ad3fec8d7a3b72881ee0d22224e5e8d2373862ceb8b128a0f2c30bad7bf7f2e3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4d4f67f5b2f7fb9e56445d9ef5410faedd45f595d577a16bf5aeeb4e2c9db8b1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、京都へ行ったことがありません。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9bfcfcb95f064ee7f5cf5362377e5aee6ae13dfd7023843cd3c336e2f6b3acba.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8a05f65c0ebd578db6860630e1c87f3743ee39d1a4eb81818c79107a18231998.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "この映画を見たことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b12d43bb92b036ee30b230aebf853ca7509b4feea69f86be8ca43a6d65684c31.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9b3017689c10b07510a74004d1d502a3b3a9128689ba6cf204d005e142794e11.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l03-ex05",
+              "lesson_id": "jpn-n4-u02-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "電車に乗ったことがありません。",
+                "لم أستقلّ قطارًا من قبل.",
+                "家では料理をしたり、掃除をしたりします。",
+                "في البيت أطبخ وأنظّف، من بين أنشطة أخرى.",
+                "この映画を見たことがあります。",
+                "سبق أن شاهدت هذا الفيلم.",
+                "日本へ行ったことがありますか。",
+                "هل سبق أن زرت اليابان؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0028",
+                  "jpn-n4-v0029",
+                  "jpn-n4-v0030",
+                  "jpn-n4-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "電車に乗ったことがありません。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2016b709a9001e883be6d33de82c5f228209ba2498d972ecc4f250c839017528.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/953ed7399e33f7f756d3dbb4b193e39f01426d1018180c65c83084209056a6d5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "家では料理をしたり、掃除をしたりします。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8004d03f8ec8d8bc39b4c70ff9688ec975f6f10cca23b09223d46c8ae94758eb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d8faade39adb11866db593a969760da8e793c1acacb0b39d4385724d056bff3d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "この映画を見たことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b12d43bb92b036ee30b230aebf853ca7509b4feea69f86be8ca43a6d65684c31.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9b3017689c10b07510a74004d1d502a3b3a9128689ba6cf204d005e142794e11.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "日本へ行ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ad3fec8d7a3b72881ee0d22224e5e8d2373862ceb8b128a0f2c30bad7bf7f2e3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4d4f67f5b2f7fb9e56445d9ef5410faedd45f595d577a16bf5aeeb4e2c9db8b1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l03-ex06",
+              "lesson_id": "jpn-n4-u02-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "公園を歩いたり、写真を撮ったりしました。",
+                "休みの日は本を読んだり、音楽を聞いたりします。",
+                "日本へ行ったことがありますか。"
+              ],
+              "correct_answer": "日本へ行ったことがありますか。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ad3fec8d7a3b72881ee0d22224e5e8d2373862ceb8b128a0f2c30bad7bf7f2e3.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0016"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "The speaker uses: 日本へ行ったことがありますか。",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: 日本へ行ったことがありますか。"
+                },
+                "audio_text": "日本へ行ったことがありますか。",
+                "transcript": "日本へ行ったことがありますか。",
+                "reading": "にほんへいったことがありますか。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4d4f67f5b2f7fb9e56445d9ef5410faedd45f595d577a16bf5aeeb4e2c9db8b1.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "日本へ行ったことがありますか。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "公園を歩いたり、写真を撮ったりしました。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9005b9467cbfc3bd58370d2ee07f6c597e914f3634b72ad4077ae7e2a37e451d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/95c3d907c70b9a5857d0e3ac1c890d516bc1caf45bba1a11ecdbc9e93ef4a698.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "休みの日は本を読んだり、音楽を聞いたりします。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f9c8058b34016b7d1ddd4500cd8dde5f35024fc7e3f94042ad4a7cdaad007cd1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c5ac28485db12d4df133b869b8c3944b8432099c3a064f8de70839c5bc039ed.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "日本へ行ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ad3fec8d7a3b72881ee0d22224e5e8d2373862ceb8b128a0f2c30bad7bf7f2e3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4d4f67f5b2f7fb9e56445d9ef5410faedd45f595d577a16bf5aeeb4e2c9db8b1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l03-ex07",
+              "lesson_id": "jpn-n4-u02-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: この映画を___ことがあります。",
+              "options": [
+                "見ます",
+                "見て",
+                "見た"
+              ],
+              "correct_answer": "見た",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0029"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "Use 見た in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: この映画を___ことがあります。",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم 見た في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l03-ex08",
+              "lesson_id": "jpn-n4-u02-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: 電車に",
+              "options": [
+                "乗った",
+                "ことが",
+                "ありません",
+                "電車に"
+              ],
+              "correct_answer": "電車に乗ったことがありません",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0028"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "The completed sentence is: 電車に乗ったことがありません。",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ 電車に",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: 電車に乗ったことがありません。"
+                },
+                "word_order_tokens": [
+                  "電車に",
+                  "乗った",
+                  "ことが",
+                  "ありません"
+                ],
+                "accepted": [
+                  "電車に乗ったことがありません。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l03-ex09",
+              "lesson_id": "jpn-n4-u02-l03",
+              "type": "true-false",
+              "question": "Read “電車に乗ったことがありません。”. It means: I have never taken a train.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0028"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "The target sentence means: I have never taken a train.",
+                "ar": {
+                  "question": "اقرأ «電車に乗ったことがありません。». معناها: لم أستقلّ قطارًا من قبل.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: لم أستقلّ قطارًا من قبل."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l03-ex10",
+              "lesson_id": "jpn-n4-u02-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: What are you doing now?",
+              "options": [
+                "いま、何をしていますか。",
+                "本を読んでいます。",
+                "どこで読んでいますか。",
+                "図書館で読んでいます。"
+              ],
+              "correct_answer": "いま、何をしていますか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "The earlier expression means: What are you doing now?",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: ماذا تفعل الآن؟",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: ماذا تفعل الآن؟"
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l03-ex11",
+              "lesson_id": "jpn-n4-u02-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: I am reading a book.",
+              "options": [
+                "いま、何をしていますか。",
+                "本を読んでいます。",
+                "どこで読んでいますか。",
+                "図書館で読んでいます。"
+              ],
+              "correct_answer": "本を読んでいます。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0002"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "The earlier expression means: I am reading a book.",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: أقرأ كتابًا.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: أقرأ كتابًا."
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l03-ex12",
+              "lesson_id": "jpn-n4-u02-l03",
+              "type": "speak",
+              "question": "Say: はい、作ったことがあります。",
+              "options": [
+                "はい、作ったことがあります。"
+              ],
+              "correct_answer": "はい、作ったことがあります。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3845c6865e33ab3607344b37fade48cb13025e099d908e5286beb2858f9939de.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0023"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: はい、作ったことがあります。",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "はい、作ったことがあります。",
+                "reading": "はい、つくったことがあります。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c1e7129e7e048d751cccf248063840b1b7675f97aa069ea4b9ec6deca42d4af.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "はい、作ったことがあります。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n4-u02-l04",
+          "unit_id": "jpn-n4-u02",
+          "title": "Unit 2 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "チェック — 家と近所",
+          "description": "Use the unit language in a mixed practical check. Use the plain past verb + ことがあります for an experience: 行ったことがあります. A negative experience answer uses ことがありません. For examples of several activities, join たり forms and end with します: 読んだり、聞いたりします. These activities are examples, not a fixed order.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. استخدم الماضي بصيغته العادية ثمّ ことがあります للحديث عن تجربة سابقة، وことがありません لنفي وجود التجربة. لذكر أمثلة على أنشطة عدّة، صِل صيغ たり واختم بـ します. لا يدلّ هذا التركيب على ترتيب زمني ثابت للأنشطة.",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "jpn-n4-u02-l04-ex01",
+              "lesson_id": "jpn-n4-u02-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Have you ever been to Japan?",
+              "options": [
+                "日本へ行ったことがありますか。",
+                "はい、日本へ行ったことがあります。",
+                "公園を歩いたり、写真を撮ったりしました。",
+                "休みの日は本を読んだり、音楽を聞いたりします。"
+              ],
+              "correct_answer": "日本へ行ったことがありますか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "The expression matches the situation: Have you ever been to Japan?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل سبق أن زرت اليابان؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: 日本へ行ったことがありますか。"
+                },
+                "option_audio": [
+                  {
+                    "text": "日本へ行ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ad3fec8d7a3b72881ee0d22224e5e8d2373862ceb8b128a0f2c30bad7bf7f2e3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4d4f67f5b2f7fb9e56445d9ef5410faedd45f595d577a16bf5aeeb4e2c9db8b1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "はい、日本へ行ったことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb559e08ecf31e209c3c22d5bf740d7d5702ac64680845f9253e519d4eb53042.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d91fff5f9b2191b045877b03d33bb68dcf1c72a793d9f8c891322a219b5a74c2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "公園を歩いたり、写真を撮ったりしました。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9005b9467cbfc3bd58370d2ee07f6c597e914f3634b72ad4077ae7e2a37e451d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/95c3d907c70b9a5857d0e3ac1c890d516bc1caf45bba1a11ecdbc9e93ef4a698.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "休みの日は本を読んだり、音楽を聞いたりします。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f9c8058b34016b7d1ddd4500cd8dde5f35024fc7e3f94042ad4a7cdaad007cd1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c5ac28485db12d4df133b869b8c3944b8432099c3a064f8de70839c5bc039ed.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l04-ex02",
+              "lesson_id": "jpn-n4-u02-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "日本料理を作ったことがありますか。",
+                "いいえ、京都へ行ったことがありません。",
+                "この店で買い物をしたことがあります。"
+              ],
+              "correct_answer": "いいえ、京都へ行ったことがありません。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9bfcfcb95f064ee7f5cf5362377e5aee6ae13dfd7023843cd3c336e2f6b3acba.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0019"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "The recording says: いいえ、京都へ行ったことがありません。",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: いいえ、京都へ行ったことがありません。"
+                },
+                "audio_text": "いいえ、京都へ行ったことがありません。",
+                "transcript": "いいえ、京都へ行ったことがありません。",
+                "reading": "いいえ、きょうとへいったことがありません。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8a05f65c0ebd578db6860630e1c87f3743ee39d1a4eb81818c79107a18231998.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "いいえ、京都へ行ったことがありません。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "日本料理を作ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/50a92379f94e4fe45a0629d3f5ffbc9c9a3681363c418ee605892c89fafc0f9b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a1cf3415dc58c7219b8d4ea657d3bd1bb4965b16e23a412b5cbb7df29a4f1637.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、京都へ行ったことがありません。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9bfcfcb95f064ee7f5cf5362377e5aee6ae13dfd7023843cd3c336e2f6b3acba.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8a05f65c0ebd578db6860630e1c87f3743ee39d1a4eb81818c79107a18231998.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "この店で買い物をしたことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7a60806dde9962794e506ca9471e345883678ff5f284a68c1697373f1ae31951.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d57e5e6a3ede8a1cadaadeb24425d4dba3c9e752115d546028b1602c6306e5f4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l04-ex03",
+              "lesson_id": "jpn-n4-u02-l04",
+              "type": "fill-blank",
+              "question": "Complete: この映画を___ことがあります。",
+              "options": [
+                "見た",
+                "見て",
+                "見ます"
+              ],
+              "correct_answer": "見た",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "The completed form uses 見た.",
+                "ar": {
+                  "question": "أكمل: この映画を___ことがあります。",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الصيغة المطلوبة هي 見た."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l04-ex04",
+              "lesson_id": "jpn-n4-u02-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I did things such as walking in the park and taking photos.",
+              "options": [
+                "日本料理を作ったことがありますか。",
+                "休みの日は本を読んだり、音楽を聞いたりします。",
+                "公園を歩いたり、写真を撮ったりしました。"
+              ],
+              "correct_answer": "公園を歩いたり、写真を撮ったりしました。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0021"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "This sentence expresses: I did things such as walking in the park and taking photos.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: تمشّيت في الحديقة والتقطت صورًا، من بين أنشطة أخرى.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: تمشّيت في الحديقة والتقطت صورًا، من بين أنشطة أخرى."
+                },
+                "option_audio": [
+                  {
+                    "text": "日本料理を作ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/50a92379f94e4fe45a0629d3f5ffbc9c9a3681363c418ee605892c89fafc0f9b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a1cf3415dc58c7219b8d4ea657d3bd1bb4965b16e23a412b5cbb7df29a4f1637.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "休みの日は本を読んだり、音楽を聞いたりします。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f9c8058b34016b7d1ddd4500cd8dde5f35024fc7e3f94042ad4a7cdaad007cd1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c5ac28485db12d4df133b869b8c3944b8432099c3a064f8de70839c5bc039ed.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "公園を歩いたり、写真を撮ったりしました。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9005b9467cbfc3bd58370d2ee07f6c597e914f3634b72ad4077ae7e2a37e451d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/95c3d907c70b9a5857d0e3ac1c890d516bc1caf45bba1a11ecdbc9e93ef4a698.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l04-ex05",
+              "lesson_id": "jpn-n4-u02-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "日本へ行ったことがありますか。",
+                "هل سبق أن زرت اليابان؟",
+                "いいえ、京都へ行ったことがありません。",
+                "لا، لم أزر كيوتو من قبل.",
+                "公園を歩いたり、写真を撮ったりしました。",
+                "تمشّيت في الحديقة والتقطت صورًا، من بين أنشطة أخرى.",
+                "この近所に住んだことがあります。",
+                "سبق أن سكنت في هذا الحيّ."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0016",
+                  "jpn-n4-v0019",
+                  "jpn-n4-v0021",
+                  "jpn-n4-v0024"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "日本へ行ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ad3fec8d7a3b72881ee0d22224e5e8d2373862ceb8b128a0f2c30bad7bf7f2e3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4d4f67f5b2f7fb9e56445d9ef5410faedd45f595d577a16bf5aeeb4e2c9db8b1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、京都へ行ったことがありません。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9bfcfcb95f064ee7f5cf5362377e5aee6ae13dfd7023843cd3c336e2f6b3acba.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8a05f65c0ebd578db6860630e1c87f3743ee39d1a4eb81818c79107a18231998.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "公園を歩いたり、写真を撮ったりしました。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9005b9467cbfc3bd58370d2ee07f6c597e914f3634b72ad4077ae7e2a37e451d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/95c3d907c70b9a5857d0e3ac1c890d516bc1caf45bba1a11ecdbc9e93ef4a698.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "この近所に住んだことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0c5f30c595ffd3c83e679c95f41bf911b5cadb12a9b565fab2c0a62c367cdf35.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b26fe850da3eafefc9a74ec32efb402673b3ad64e6405f22406ae019749cc066.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l04-ex06",
+              "lesson_id": "jpn-n4-u02-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "家では料理をしたり、掃除をしたりします。",
+                "京都へ行ったことがありますか。",
+                "この近所に住んだことがあります。"
+              ],
+              "correct_answer": "この近所に住んだことがあります。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0c5f30c595ffd3c83e679c95f41bf911b5cadb12a9b565fab2c0a62c367cdf35.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0024"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "The speaker uses: この近所に住んだことがあります。",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: この近所に住んだことがあります。"
+                },
+                "audio_text": "この近所に住んだことがあります。",
+                "transcript": "この近所に住んだことがあります。",
+                "reading": "このきんじょにすんだことがあります。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b26fe850da3eafefc9a74ec32efb402673b3ad64e6405f22406ae019749cc066.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "この近所に住んだことがあります。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "家では料理をしたり、掃除をしたりします。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8004d03f8ec8d8bc39b4c70ff9688ec975f6f10cca23b09223d46c8ae94758eb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d8faade39adb11866db593a969760da8e793c1acacb0b39d4385724d056bff3d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "京都へ行ったことがありますか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eac8f61d4ee81eb810d05275e16a6f318b31844d530a7dfff387f4f743fe1a27.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7b1af8b020377af6abaaa88698b06f490db9f762bb965966b314eb9cf2c3ff28.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "この近所に住んだことがあります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0c5f30c595ffd3c83e679c95f41bf911b5cadb12a9b565fab2c0a62c367cdf35.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b26fe850da3eafefc9a74ec32efb402673b3ad64e6405f22406ae019749cc066.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l04-ex07",
+              "lesson_id": "jpn-n4-u02-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: 日本へ行った___があります。",
+              "options": [
+                "まで",
+                "から",
+                "こと"
+              ],
+              "correct_answer": "こと",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0019"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "Use こと in this pattern.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: 日本へ行った___があります。",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "نستخدم こと في هذا التركيب."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l04-ex08",
+              "lesson_id": "jpn-n4-u02-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: この映画を",
+              "options": [
+                "見た",
+                "ことが",
+                "あります",
+                "この映画を"
+              ],
+              "correct_answer": "この映画を見たことがあります",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0030"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "The completed sentence is: この映画を見たことがあります。",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ この映画を",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: この映画を見たことがあります。"
+                },
+                "word_order_tokens": [
+                  "この映画を",
+                  "見た",
+                  "ことが",
+                  "あります"
+                ],
+                "accepted": [
+                  "この映画を見たことがあります。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l04-ex09",
+              "lesson_id": "jpn-n4-u02-l04",
+              "type": "true-false",
+              "question": "Read “日本へ行ったことがありますか。”. It means: I have lived in this neighborhood before.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0016"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "The target sentence means: Have you ever been to Japan?",
+                "ar": {
+                  "question": "اقرأ «日本へ行ったことがありますか。». معناها: سبق أن سكنت في هذا الحيّ.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل سبق أن زرت اليابان؟"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l04-ex10",
+              "lesson_id": "jpn-n4-u02-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: What are you doing now?",
+              "options": [
+                "いま、何をしていますか。",
+                "本を読んでいます。",
+                "どこで読んでいますか。",
+                "図書館で読んでいます。"
+              ],
+              "correct_answer": "いま、何をしていますか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from your first-level course.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd2",
+                "feedback": "The earlier expression means: What are you doing now?",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: ماذا تفعل الآن؟",
+                  "hint": "استرجع هذه العبارة من المستوى الأول.",
+                  "feedback": "تعني العبارة: ماذا تفعل الآن؟"
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l04-ex11",
+              "lesson_id": "jpn-n4-u02-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-level review. Choose: I am reading a book.",
+              "options": [
+                "いま、何をしていますか。",
+                "本を読んでいます。",
+                "どこで読んでいますか。",
+                "図書館で読んでいます。"
+              ],
+              "correct_answer": "本を読んでいます。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0002"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u02-cd3",
+                "feedback": "The earlier expression means: I am reading a book.",
+                "ar": {
+                  "question": "مراجعة المستوى السابق. اختر: أقرأ كتابًا.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "تعني العبارة: أقرأ كتابًا."
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u02-l04-ex12",
+              "lesson_id": "jpn-n4-u02-l04",
+              "type": "speak",
+              "question": "Say: この映画を見たことがあります。",
+              "options": [
+                "この映画を見たことがあります。"
+              ],
+              "correct_answer": "この映画を見たことがあります。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b12d43bb92b036ee30b230aebf853ca7509b4feea69f86be8ca43a6d65684c31.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0030"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "jpn-n4-u02-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: この映画を見たことがあります。",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "この映画を見たことがあります。",
+                "reading": "このえいがをみたことがあります。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9b3017689c10b07510a74004d1d502a3b3a9128689ba6cf204d005e142794e11.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "この映画を見たことがあります。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "jpn-n4-v0001",
+        "jpn-n4-v0002"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "jpn-n4-v0016",
+      "course_id": "japanese-n4",
+      "word": "日本へ行ったことがありますか。",
+      "translation": "Have you ever been to Japan?",
+      "translation_ar": "هل سبق أن زرت اليابان؟",
+      "pronunciation": "にほんへいったことがありますか。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "日本へ行ったことがありますか。",
+      "example_translation": "Have you ever been to Japan?",
+      "example_translation_ar": "هل سبق أن زرت اليابان؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ad3fec8d7a3b72881ee0d22224e5e8d2373862ceb8b128a0f2c30bad7bf7f2e3.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 16,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4d4f67f5b2f7fb9e56445d9ef5410faedd45f595d577a16bf5aeeb4e2c9db8b1.mp3"
+    },
+    {
+      "id": "jpn-n4-v0017",
+      "course_id": "japanese-n4",
+      "word": "はい、日本へ行ったことがあります。",
+      "translation": "Yes, I have been to Japan.",
+      "translation_ar": "نعم، سبق أن زرت اليابان.",
+      "pronunciation": "はい、にほんへいったことがあります。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "はい、日本へ行ったことがあります。",
+      "example_translation": "Yes, I have been to Japan.",
+      "example_translation_ar": "نعم، سبق أن زرت اليابان.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb559e08ecf31e209c3c22d5bf740d7d5702ac64680845f9253e519d4eb53042.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 17,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d91fff5f9b2191b045877b03d33bb68dcf1c72a793d9f8c891322a219b5a74c2.mp3"
+    },
+    {
+      "id": "jpn-n4-v0018",
+      "course_id": "japanese-n4",
+      "word": "京都へ行ったことがありますか。",
+      "translation": "Have you ever been to Kyoto?",
+      "translation_ar": "هل سبق أن زرت كيوتو؟",
+      "pronunciation": "きょうとへいったことがありますか。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "京都へ行ったことがありますか。",
+      "example_translation": "Have you ever been to Kyoto?",
+      "example_translation_ar": "هل سبق أن زرت كيوتو؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eac8f61d4ee81eb810d05275e16a6f318b31844d530a7dfff387f4f743fe1a27.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 18,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7b1af8b020377af6abaaa88698b06f490db9f762bb965966b314eb9cf2c3ff28.mp3"
+    },
+    {
+      "id": "jpn-n4-v0019",
+      "course_id": "japanese-n4",
+      "word": "いいえ、京都へ行ったことがありません。",
+      "translation": "No, I have never been to Kyoto.",
+      "translation_ar": "لا، لم أزر كيوتو من قبل.",
+      "pronunciation": "いいえ、きょうとへいったことがありません。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "いいえ、京都へ行ったことがありません。",
+      "example_translation": "No, I have never been to Kyoto.",
+      "example_translation_ar": "لا، لم أزر كيوتو من قبل.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9bfcfcb95f064ee7f5cf5362377e5aee6ae13dfd7023843cd3c336e2f6b3acba.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 19,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8a05f65c0ebd578db6860630e1c87f3743ee39d1a4eb81818c79107a18231998.mp3"
+    },
+    {
+      "id": "jpn-n4-v0020",
+      "course_id": "japanese-n4",
+      "word": "その町で何をしましたか。",
+      "translation": "What did you do in that town?",
+      "translation_ar": "ماذا فعلت في تلك المدينة؟",
+      "pronunciation": "そのまちでなにをしましたか。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "その町で何をしましたか。",
+      "example_translation": "What did you do in that town?",
+      "example_translation_ar": "ماذا فعلت في تلك المدينة؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bab79a7da42a3ecca29350a494af76ba440a83570fe9f60d8243dd79098afafe.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 20,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/6bcf47cfb97090fa18298ad3ae979505f8741875fb6e208ace62bde84fd0c2b1.mp3"
+    },
+    {
+      "id": "jpn-n4-v0021",
+      "course_id": "japanese-n4",
+      "word": "公園を歩いたり、写真を撮ったりしました。",
+      "translation": "I did things such as walking in the park and taking photos.",
+      "translation_ar": "تمشّيت في الحديقة والتقطت صورًا، من بين أنشطة أخرى.",
+      "pronunciation": "こうえんをあるいたり、しゃしんをとったりしました。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "公園を歩いたり、写真を撮ったりしました。",
+      "example_translation": "I did things such as walking in the park and taking photos.",
+      "example_translation_ar": "تمشّيت في الحديقة والتقطت صورًا، من بين أنشطة أخرى.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9005b9467cbfc3bd58370d2ee07f6c597e914f3634b72ad4077ae7e2a37e451d.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 21,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/95c3d907c70b9a5857d0e3ac1c890d516bc1caf45bba1a11ecdbc9e93ef4a698.mp3"
+    },
+    {
+      "id": "jpn-n4-v0022",
+      "course_id": "japanese-n4",
+      "word": "日本料理を作ったことがありますか。",
+      "translation": "Have you ever cooked Japanese food?",
+      "translation_ar": "هل سبق أن طبخت طعامًا يابانيًّا؟",
+      "pronunciation": "にほんりょうりをつくったことがありますか。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "日本料理を作ったことがありますか。",
+      "example_translation": "Have you ever cooked Japanese food?",
+      "example_translation_ar": "هل سبق أن طبخت طعامًا يابانيًّا؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/50a92379f94e4fe45a0629d3f5ffbc9c9a3681363c418ee605892c89fafc0f9b.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 22,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a1cf3415dc58c7219b8d4ea657d3bd1bb4965b16e23a412b5cbb7df29a4f1637.mp3"
+    },
+    {
+      "id": "jpn-n4-v0023",
+      "course_id": "japanese-n4",
+      "word": "はい、作ったことがあります。",
+      "translation": "Yes, I have cooked it before.",
+      "translation_ar": "نعم، سبق أن طبخته.",
+      "pronunciation": "はい、つくったことがあります。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "はい、作ったことがあります。",
+      "example_translation": "Yes, I have cooked it before.",
+      "example_translation_ar": "نعم، سبق أن طبخته.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3845c6865e33ab3607344b37fade48cb13025e099d908e5286beb2858f9939de.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 23,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c1e7129e7e048d751cccf248063840b1b7675f97aa069ea4b9ec6deca42d4af.mp3"
+    },
+    {
+      "id": "jpn-n4-v0024",
+      "course_id": "japanese-n4",
+      "word": "この近所に住んだことがあります。",
+      "translation": "I have lived in this neighborhood before.",
+      "translation_ar": "سبق أن سكنت في هذا الحيّ.",
+      "pronunciation": "このきんじょにすんだことがあります。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "この近所に住んだことがあります。",
+      "example_translation": "I have lived in this neighborhood before.",
+      "example_translation_ar": "سبق أن سكنت في هذا الحيّ.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0c5f30c595ffd3c83e679c95f41bf911b5cadb12a9b565fab2c0a62c367cdf35.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 24,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b26fe850da3eafefc9a74ec32efb402673b3ad64e6405f22406ae019749cc066.mp3"
+    },
+    {
+      "id": "jpn-n4-v0025",
+      "course_id": "japanese-n4",
+      "word": "休みの日は本を読んだり、音楽を聞いたりします。",
+      "translation": "On days off I do things such as reading books and listening to music.",
+      "translation_ar": "في أيّام العطلة أقرأ الكتب وأستمع إلى الموسيقى، من بين أنشطة أخرى.",
+      "pronunciation": "やすみのひはほんをよんだり、おんがくをきいたりします。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "休みの日は本を読んだり、音楽を聞いたりします。",
+      "example_translation": "On days off I do things such as reading books and listening to music.",
+      "example_translation_ar": "في أيّام العطلة أقرأ الكتب وأستمع إلى الموسيقى، من بين أنشطة أخرى.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f9c8058b34016b7d1ddd4500cd8dde5f35024fc7e3f94042ad4a7cdaad007cd1.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 25,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c5ac28485db12d4df133b869b8c3944b8432099c3a064f8de70839c5bc039ed.mp3"
+    },
+    {
+      "id": "jpn-n4-v0026",
+      "course_id": "japanese-n4",
+      "word": "この店で買い物をしたことがあります。",
+      "translation": "I have shopped at this store before.",
+      "translation_ar": "سبق أن تسوّقت في هذا المتجر.",
+      "pronunciation": "このみせでかいものをしたことがあります。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "この店で買い物をしたことがあります。",
+      "example_translation": "I have shopped at this store before.",
+      "example_translation_ar": "سبق أن تسوّقت في هذا المتجر.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7a60806dde9962794e506ca9471e345883678ff5f284a68c1697373f1ae31951.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 26,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d57e5e6a3ede8a1cadaadeb24425d4dba3c9e752115d546028b1602c6306e5f4.mp3"
+    },
+    {
+      "id": "jpn-n4-v0027",
+      "course_id": "japanese-n4",
+      "word": "あの人に会ったことがあります。",
+      "translation": "I have met that person before.",
+      "translation_ar": "سبق أن التقيت ذلك الشخص.",
+      "pronunciation": "あのひとにあったことがあります。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "あの人に会ったことがあります。",
+      "example_translation": "I have met that person before.",
+      "example_translation_ar": "سبق أن التقيت ذلك الشخص.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/812b09b991a65ddb975eb5b8e1e780cd4f9af440f414dfc28c180eaba88be3b0.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 27,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3cde08afdd95747752ff5486efd80d1bc2d4da1da95e94471f7d3e007c939371.mp3"
+    },
+    {
+      "id": "jpn-n4-v0028",
+      "course_id": "japanese-n4",
+      "word": "電車に乗ったことがありません。",
+      "translation": "I have never taken a train.",
+      "translation_ar": "لم أستقلّ قطارًا من قبل.",
+      "pronunciation": "でんしゃにのったことがありません。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "電車に乗ったことがありません。",
+      "example_translation": "I have never taken a train.",
+      "example_translation_ar": "لم أستقلّ قطارًا من قبل.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2016b709a9001e883be6d33de82c5f228209ba2498d972ecc4f250c839017528.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 28,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/953ed7399e33f7f756d3dbb4b193e39f01426d1018180c65c83084209056a6d5.mp3"
+    },
+    {
+      "id": "jpn-n4-v0029",
+      "course_id": "japanese-n4",
+      "word": "家では料理をしたり、掃除をしたりします。",
+      "translation": "At home I do things such as cooking and cleaning.",
+      "translation_ar": "في البيت أطبخ وأنظّف، من بين أنشطة أخرى.",
+      "pronunciation": "いえではりょうりをしたり、そうじをしたりします。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "家では料理をしたり、掃除をしたりします。",
+      "example_translation": "At home I do things such as cooking and cleaning.",
+      "example_translation_ar": "في البيت أطبخ وأنظّف، من بين أنشطة أخرى.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8004d03f8ec8d8bc39b4c70ff9688ec975f6f10cca23b09223d46c8ae94758eb.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 29,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d8faade39adb11866db593a969760da8e793c1acacb0b39d4385724d056bff3d.mp3"
+    },
+    {
+      "id": "jpn-n4-v0030",
+      "course_id": "japanese-n4",
+      "word": "この映画を見たことがあります。",
+      "translation": "I have seen this film before.",
+      "translation_ar": "سبق أن شاهدت هذا الفيلم.",
+      "pronunciation": "このえいがをみたことがあります。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "この映画を見たことがあります。",
+      "example_translation": "I have seen this film before.",
+      "example_translation_ar": "سبق أن شاهدت هذا الفيلم.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b12d43bb92b036ee30b230aebf853ca7509b4feea69f86be8ca43a6d65684c31.mp3",
+      "tags": [
+        "n4",
+        "unit02",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 30,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9b3017689c10b07510a74004d1d502a3b3a9128689ba6cf204d005e142794e11.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "jpn-n4-u02-gb",
+    "unit_id": "jpn-n4-u02",
+    "title": "Home and Neighborhood — N4",
+    "title_ar": "البيت والحيّ — ⁨N4⁩",
+    "grammar_notes": "Use the plain past verb + ことがあります for an experience: 行ったことがあります. A negative experience answer uses ことがありません. For examples of several activities, join たり forms and end with します: 読んだり、聞いたりします. These activities are examples, not a fixed order.\n\nExamples\nはい、日本へ行ったことがあります。 — Yes, I have been to Japan. — نعم، سبق أن زرت اليابان.\nいいえ、京都へ行ったことがありません。 — No, I have never been to Kyoto. — لا، لم أزر كيوتو من قبل.\nこの近所に住んだことがあります。 — I have lived in this neighborhood before. — سبق أن سكنت في هذا الحيّ.\n休みの日は本を読んだり、音楽を聞いたりします。 — On days off I do things such as reading books and listening to music. — في أيّام العطلة أقرأ الكتب وأستمع إلى الموسيقى، من بين أنشطة أخرى.\n電車に乗ったことがありません。 — I have never taken a train. — لم أستقلّ قطارًا من قبل.\nこの映画を見たことがあります。 — I have seen this film before. — سبق أن شاهدت هذا الفيلم.\n\nPractice tip\nChange one feature at a time. Compare the form and meaning with the examples before building your own sentence.\n\nReading support\n日本へ行ったことがありますか。\nにほんへいったことがありますか。\n\nはい、日本へ行ったことがあります。\nはい、にほんへいったことがあります。\n\n京都へ行ったことがありますか。\nきょうとへいったことがありますか。\n\nいいえ、京都へ行ったことがありません。\nいいえ、きょうとへいったことがありません。\n\nその町で何をしましたか。\nそのまちでなにをしましたか。\n\n公園を歩いたり、写真を撮ったりしました。\nこうえんをあるいたり、しゃしんをとったりしました。\n\n日本料理を作ったことがありますか。\nにほんりょうりをつくったことがありますか。\n\nはい、作ったことがあります。\nはい、つくったことがあります。\n\nこの近所に住んだことがあります。\nこのきんじょにすんだことがあります。\n\n休みの日は本を読んだり、音楽を聞いたりします。\nやすみのひはほんをよんだり、おんがくをきいたりします。\n\nこの店で買い物をしたことがあります。\nこのみせでかいものをしたことがあります。\n\nあの人に会ったことがあります。\nあのひとにあったことがあります。\n\n電車に乗ったことがありません。\nでんしゃにのったことがありません。\n\n家では料理をしたり、掃除をしたりします。\nいえではりょうりをしたり、そうじをしたりします。\n\nこの映画を見たことがあります。\nこのえいがをみたことがあります。",
+    "grammar_notes_ar": "استخدم الماضي بصيغته العادية ثمّ ことがあります للحديث عن تجربة سابقة، وことがありません لنفي وجود التجربة. لذكر أمثلة على أنشطة عدّة، صِل صيغ たり واختم بـ します. لا يدلّ هذا التركيب على ترتيب زمني ثابت للأنشطة.\n\nأمثلة\nはい、日本へ行ったことがあります。 — نعم، سبق أن زرت اليابان.\nいいえ、京都へ行ったことがありません。 — لا، لم أزر كيوتو من قبل.\nこの近所に住んだことがあります。 — سبق أن سكنت في هذا الحيّ.\n休みの日は本を読んだり、音楽を聞いたりします。 — في أيّام العطلة أقرأ الكتب وأستمع إلى الموسيقى، من بين أنشطة أخرى.\n電車に乗ったことがありません。 — لم أستقلّ قطارًا من قبل.\nこの映画を見たことがあります。 — سبق أن شاهدت هذا الفيلم.\n\nللتدرّب\nغيّر عنصرًا واحدًا في كلّ مرّة. قارن الصيغة والمعنى بالأمثلة قبل تكوين جملتك.\n\nمساعدة على القراءة\n日本へ行ったことがありますか。\nにほんへいったことがありますか。\n\nはい、日本へ行ったことがあります。\nはい、にほんへいったことがあります。\n\n京都へ行ったことがありますか。\nきょうとへいったことがありますか。\n\nいいえ、京都へ行ったことがありません。\nいいえ、きょうとへいったことがありません。\n\nその町で何をしましたか。\nそのまちでなにをしましたか。\n\n公園を歩いたり、写真を撮ったりしました。\nこうえんをあるいたり、しゃしんをとったりしました。\n\n日本料理を作ったことがありますか。\nにほんりょうりをつくったことがありますか。\n\nはい、作ったことがあります。\nはい、つくったことがあります。\n\nこの近所に住んだことがあります。\nこのきんじょにすんだことがあります。\n\n休みの日は本を読んだり、音楽を聞いたりします。\nやすみのひはほんをよんだり、おんがくをきいたりします。\n\nこの店で買い物をしたことがあります。\nこのみせでかいものをしたことがあります。\n\nあの人に会ったことがあります。\nあのひとにあったことがあります。\n\n電車に乗ったことがありません。\nでんしゃにのったことがありません。\n\n家では料理をしたり、掃除をしたりします。\nいえではりょうりをしたり、そうじをしたりします。\n\nこの映画を見たことがあります。\nこのえいがをみたことがあります。",
+    "key_phrases": [
+      {
+        "phrase": "日本へ行ったことがありますか。",
+        "translation": "Have you ever been to Japan?",
+        "translation_ar": "هل سبق أن زرت اليابان؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": "にほんへいったことがありますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ad3fec8d7a3b72881ee0d22224e5e8d2373862ceb8b128a0f2c30bad7bf7f2e3.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4d4f67f5b2f7fb9e56445d9ef5410faedd45f595d577a16bf5aeeb4e2c9db8b1.mp3"
+      },
+      {
+        "phrase": "はい、日本へ行ったことがあります。",
+        "translation": "Yes, I have been to Japan.",
+        "translation_ar": "نعم، سبق أن زرت اليابان.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "An illustration of the situation",
+        "reading": "はい、にほんへいったことがあります。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb559e08ecf31e209c3c22d5bf740d7d5702ac64680845f9253e519d4eb53042.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d91fff5f9b2191b045877b03d33bb68dcf1c72a793d9f8c891322a219b5a74c2.mp3"
+      },
+      {
+        "phrase": "京都へ行ったことがありますか。",
+        "translation": "Have you ever been to Kyoto?",
+        "translation_ar": "هل سبق أن زرت كيوتو؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": "きょうとへいったことがありますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eac8f61d4ee81eb810d05275e16a6f318b31844d530a7dfff387f4f743fe1a27.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7b1af8b020377af6abaaa88698b06f490db9f762bb965966b314eb9cf2c3ff28.mp3"
+      },
+      {
+        "phrase": "いいえ、京都へ行ったことがありません。",
+        "translation": "No, I have never been to Kyoto.",
+        "translation_ar": "لا، لم أزر كيوتو من قبل.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "An illustration of the situation",
+        "reading": "いいえ、きょうとへいったことがありません。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9bfcfcb95f064ee7f5cf5362377e5aee6ae13dfd7023843cd3c336e2f6b3acba.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8a05f65c0ebd578db6860630e1c87f3743ee39d1a4eb81818c79107a18231998.mp3"
+      },
+      {
+        "phrase": "その町で何をしましたか。",
+        "translation": "What did you do in that town?",
+        "translation_ar": "ماذا فعلت في تلك المدينة؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": "そのまちでなにをしましたか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bab79a7da42a3ecca29350a494af76ba440a83570fe9f60d8243dd79098afafe.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/6bcf47cfb97090fa18298ad3ae979505f8741875fb6e208ace62bde84fd0c2b1.mp3"
+      },
+      {
+        "phrase": "公園を歩いたり、写真を撮ったりしました。",
+        "translation": "I did things such as walking in the park and taking photos.",
+        "translation_ar": "تمشّيت في الحديقة والتقطت صورًا، من بين أنشطة أخرى.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "An illustration of the situation",
+        "reading": "こうえんをあるいたり、しゃしんをとったりしました。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9005b9467cbfc3bd58370d2ee07f6c597e914f3634b72ad4077ae7e2a37e451d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/95c3d907c70b9a5857d0e3ac1c890d516bc1caf45bba1a11ecdbc9e93ef4a698.mp3"
+      },
+      {
+        "phrase": "日本料理を作ったことがありますか。",
+        "translation": "Have you ever cooked Japanese food?",
+        "translation_ar": "هل سبق أن طبخت طعامًا يابانيًّا؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": "にほんりょうりをつくったことがありますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/50a92379f94e4fe45a0629d3f5ffbc9c9a3681363c418ee605892c89fafc0f9b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a1cf3415dc58c7219b8d4ea657d3bd1bb4965b16e23a412b5cbb7df29a4f1637.mp3"
+      },
+      {
+        "phrase": "はい、作ったことがあります。",
+        "translation": "Yes, I have cooked it before.",
+        "translation_ar": "نعم، سبق أن طبخته.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "An illustration of the situation",
+        "reading": "はい、つくったことがあります。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3845c6865e33ab3607344b37fade48cb13025e099d908e5286beb2858f9939de.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c1e7129e7e048d751cccf248063840b1b7675f97aa069ea4b9ec6deca42d4af.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "日本へ行ったことがありますか。",
+        "translation": "هل سبق أن زرت اليابان؟",
+        "translation_ar": "هل سبق أن زرت اليابان؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "にほんへいったことがありますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ad3fec8d7a3b72881ee0d22224e5e8d2373862ceb8b128a0f2c30bad7bf7f2e3.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4d4f67f5b2f7fb9e56445d9ef5410faedd45f595d577a16bf5aeeb4e2c9db8b1.mp3"
+      },
+      {
+        "phrase": "はい、日本へ行ったことがあります。",
+        "translation": "نعم، سبق أن زرت اليابان.",
+        "translation_ar": "نعم، سبق أن زرت اليابان.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "はい、にほんへいったことがあります。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb559e08ecf31e209c3c22d5bf740d7d5702ac64680845f9253e519d4eb53042.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d91fff5f9b2191b045877b03d33bb68dcf1c72a793d9f8c891322a219b5a74c2.mp3"
+      },
+      {
+        "phrase": "京都へ行ったことがありますか。",
+        "translation": "هل سبق أن زرت كيوتو؟",
+        "translation_ar": "هل سبق أن زرت كيوتو؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "きょうとへいったことがありますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eac8f61d4ee81eb810d05275e16a6f318b31844d530a7dfff387f4f743fe1a27.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7b1af8b020377af6abaaa88698b06f490db9f762bb965966b314eb9cf2c3ff28.mp3"
+      },
+      {
+        "phrase": "いいえ、京都へ行ったことがありません。",
+        "translation": "لا، لم أزر كيوتو من قبل.",
+        "translation_ar": "لا، لم أزر كيوتو من قبل.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "いいえ、きょうとへいったことがありません。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9bfcfcb95f064ee7f5cf5362377e5aee6ae13dfd7023843cd3c336e2f6b3acba.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8a05f65c0ebd578db6860630e1c87f3743ee39d1a4eb81818c79107a18231998.mp3"
+      },
+      {
+        "phrase": "その町で何をしましたか。",
+        "translation": "ماذا فعلت في تلك المدينة؟",
+        "translation_ar": "ماذا فعلت في تلك المدينة؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "そのまちでなにをしましたか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bab79a7da42a3ecca29350a494af76ba440a83570fe9f60d8243dd79098afafe.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/6bcf47cfb97090fa18298ad3ae979505f8741875fb6e208ace62bde84fd0c2b1.mp3"
+      },
+      {
+        "phrase": "公園を歩いたり、写真を撮ったりしました。",
+        "translation": "تمشّيت في الحديقة والتقطت صورًا، من بين أنشطة أخرى.",
+        "translation_ar": "تمشّيت في الحديقة والتقطت صورًا، من بين أنشطة أخرى.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "こうえんをあるいたり、しゃしんをとったりしました。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/9005b9467cbfc3bd58370d2ee07f6c597e914f3634b72ad4077ae7e2a37e451d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/95c3d907c70b9a5857d0e3ac1c890d516bc1caf45bba1a11ecdbc9e93ef4a698.mp3"
+      },
+      {
+        "phrase": "日本料理を作ったことがありますか。",
+        "translation": "هل سبق أن طبخت طعامًا يابانيًّا؟",
+        "translation_ar": "هل سبق أن طبخت طعامًا يابانيًّا؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "にほんりょうりをつくったことがありますか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/50a92379f94e4fe45a0629d3f5ffbc9c9a3681363c418ee605892c89fafc0f9b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a1cf3415dc58c7219b8d4ea657d3bd1bb4965b16e23a412b5cbb7df29a4f1637.mp3"
+      },
+      {
+        "phrase": "はい、作ったことがあります。",
+        "translation": "نعم، سبق أن طبخته.",
+        "translation_ar": "نعم، سبق أن طبخته.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "はい、つくったことがあります。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/3845c6865e33ab3607344b37fade48cb13025e099d908e5286beb2858f9939de.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/2c1e7129e7e048d751cccf248063840b1b7675f97aa069ea4b9ec6deca42d4af.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "title": "Home and Neighborhood",
+        "text": "Connect the new pattern with familiar everyday language."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+        "title": "البيت والحيّ",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ]
+  },
+  "story": {
+    "id": "read-jpn-n4-u02-01",
+    "title": "Trips and Experiences",
+    "title_ar": "رحلات وتجارب",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/home.png",
+    "cast": [
+      {
+        "name": "大谷先生",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "name": "ゆき",
+        "age": 28,
+        "voice_index": 1,
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-jpn-n4-u02-01-ln01",
+        "speaker": "大谷先生",
+        "text": "日本へ行ったことがありますか。",
+        "translation": "هل سبق أن زرت اليابان؟",
+        "translation_en": "Have you ever been to Japan?",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ad3fec8d7a3b72881ee0d22224e5e8d2373862ceb8b128a0f2c30bad7bf7f2e3.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4d4f67f5b2f7fb9e56445d9ef5410faedd45f595d577a16bf5aeeb4e2c9db8b1.mp3",
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "id": "read-jpn-n4-u02-01-ln02",
+        "speaker": "ゆき",
+        "text": "はい、日本へ行ったことがあります。",
+        "translation": "نعم، سبق أن زرت اليابان.",
+        "translation_en": "Yes, I have been to Japan.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/eb559e08ecf31e209c3c22d5bf740d7d5702ac64680845f9253e519d4eb53042.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/d91fff5f9b2191b045877b03d33bb68dcf1c72a793d9f8c891322a219b5a74c2.mp3",
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      },
+      {
+        "id": "read-jpn-n4-u02-01-ln03",
+        "speaker": "大谷先生",
+        "text": "京都へ行ったことがありますか。",
+        "translation": "هل سبق أن زرت كيوتو؟",
+        "translation_en": "Have you ever been to Kyoto?",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eac8f61d4ee81eb810d05275e16a6f318b31844d530a7dfff387f4f743fe1a27.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/7b1af8b020377af6abaaa88698b06f490db9f762bb965966b314eb9cf2c3ff28.mp3",
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "id": "read-jpn-n4-u02-01-ln04",
+        "speaker": "ゆき",
+        "text": "いいえ、京都へ行ったことがありません。",
+        "translation": "لا، لم أزر كيوتو من قبل.",
+        "translation_en": "No, I have never been to Kyoto.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/9bfcfcb95f064ee7f5cf5362377e5aee6ae13dfd7023843cd3c336e2f6b3acba.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/8a05f65c0ebd578db6860630e1c87f3743ee39d1a4eb81818c79107a18231998.mp3",
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      },
+      {
+        "id": "read-jpn-n4-u02-01-ln05",
+        "speaker": "大谷先生",
+        "text": "その町で何をしましたか。",
+        "translation": "ماذا فعلت في تلك المدينة؟",
+        "translation_en": "What did you do in that town?",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bab79a7da42a3ecca29350a494af76ba440a83570fe9f60d8243dd79098afafe.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/6bcf47cfb97090fa18298ad3ae979505f8741875fb6e208ace62bde84fd0c2b1.mp3",
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "id": "read-jpn-n4-u02-01-ln06",
+        "speaker": "ゆき",
+        "text": "公園を歩いたり、写真を撮ったりしました。",
+        "translation": "تمشّيت في الحديقة والتقطت صورًا، من بين أنشطة أخرى.",
+        "translation_en": "I did things such as walking in the park and taking photos.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/9005b9467cbfc3bd58370d2ee07f6c597e914f3634b72ad4077ae7e2a37e451d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/95c3d907c70b9a5857d0e3ac1c890d516bc1caf45bba1a11ecdbc9e93ef4a698.mp3",
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      },
+      {
+        "id": "read-jpn-n4-u02-01-ln07",
+        "speaker": "大谷先生",
+        "text": "日本料理を作ったことがありますか。",
+        "translation": "هل سبق أن طبخت طعامًا يابانيًّا؟",
+        "translation_en": "Have you ever cooked Japanese food?",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/50a92379f94e4fe45a0629d3f5ffbc9c9a3681363c418ee605892c89fafc0f9b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a1cf3415dc58c7219b8d4ea657d3bd1bb4965b16e23a412b5cbb7df29a4f1637.mp3",
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "id": "read-jpn-n4-u02-01-ln08",
+        "speaker": "ゆき",
+        "text": "はい、作ったことがあります。",
+        "translation": "نعم، سبق أن طبخته.",
+        "translation_en": "Yes, I have cooked it before.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/3845c6865e33ab3607344b37fade48cb13025e099d908e5286beb2858f9939de.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/2c1e7129e7e048d751cccf248063840b1b7675f97aa069ea4b9ec6deca42d4af.mp3",
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      }
+    ],
+    "questions": [
+      {
+        "en": "What does ゆき say in line 2?",
+        "ar": "ماذا يقول ゆき في السطر 2؟",
+        "options_en": [
+          "Yes, I have been to Japan.",
+          "No, I have never been to Kyoto.",
+          "I did things such as walking in the park and taking photos."
+        ],
+        "options_ar": [
+          "نعم، سبق أن زرت اليابان.",
+          "لا، لم أزر كيوتو من قبل.",
+          "تمشّيت في الحديقة والتقطت صورًا، من بين أنشطة أخرى."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "What does ゆき say in line 4?",
+        "ar": "ماذا يقول ゆき في السطر 4؟",
+        "options_en": [
+          "I did things such as walking in the park and taking photos.",
+          "Yes, I have cooked it before.",
+          "No, I have never been to Kyoto."
+        ],
+        "options_ar": [
+          "تمشّيت في الحديقة والتقطت صورًا، من بين أنشطة أخرى.",
+          "نعم، سبق أن طبخته.",
+          "لا، لم أزر كيوتو من قبل."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "What does ゆき say in line 8?",
+        "ar": "ماذا يقول ゆき في السطر 8؟",
+        "options_en": [
+          "No, I have never been to Kyoto.",
+          "Yes, I have cooked it before.",
+          "Yes, I have been to Japan."
+        ],
+        "options_ar": [
+          "لا، لم أزر كيوتو من قبل.",
+          "نعم، سبق أن طبخته.",
+          "نعم، سبق أن زرت اليابان."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 2: four new lessons; earlier unit preserved",
+    "planned_units": 12,
+    "published_units_after_release": 2,
+    "full_level_complete": false
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false
+  },
+  "audio_policy": {
+    "primary_voice": "3JDquces8E8bkmvbh6Bc",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

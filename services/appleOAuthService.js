@@ -7,6 +7,7 @@
 
 const db = require('../config/database');
 const jwt = require('jsonwebtoken');
+const { createPublicKey } = require('node:crypto');
 
 // Simple JWKS cache
 let appleKeysCache = null;
@@ -49,6 +50,15 @@ class AppleOAuthService {
   }
 
   static async update(patch, updatedBy) {
+    if (patch.enabled === true || patch.enabled === 1) {
+      const current = await this.get();
+      const serviceId = String(patch.serviceId ?? current.serviceId).trim();
+      const redirectUri = String(patch.redirectUri ?? current.redirectUri).trim();
+      if (!serviceId || !redirectUri) throw new Error('Apple Services ID and HTTPS return URL are required before enabling');
+      let url;
+      try { url = new URL(redirectUri); } catch (_) { throw new Error('Invalid Apple return URL'); }
+      if (url.protocol !== 'https:') throw new Error('Apple return URL must use HTTPS');
+    }
     const fields = [];
     const params = [];
     const map = {
@@ -94,9 +104,9 @@ class AppleOAuthService {
     if (!key) throw new Error('Apple signing key not found');
 
     const cert = { kty: key.kty, n: key.n, e: key.e, alg: key.alg, kid: key.kid };
-    const payload = jwt.verify(identityToken, jwt.createPublicKey({ key: cert, format: 'jwk' }), {
+    const payload = jwt.verify(identityToken, createPublicKey({ key: cert, format: 'jwk' }), {
       algorithms: ['RS256'],
-      audience: s.serviceId,
+      audience: [s.serviceId, 'com.erydu.book'],
       issuer: 'https://appleid.apple.com',
     });
     return payload;
@@ -108,7 +118,7 @@ class AppleOAuthService {
     const { sub: appleId, email } = payload;
 
     const [linked] = await db.query('SELECT * FROM users WHERE apple_id = ? LIMIT 1', [appleId]);
-    if (linked.length > 0) return linked[0];
+    if (linked.length > 0) return this.confirmEmail(linked[0], payload);
 
     // Link to an existing password account only when Apple says the email is verified.
     const emailVerified = payload.email_verified === true || payload.email_verified === 'true';
@@ -117,7 +127,7 @@ class AppleOAuthService {
       if (byEmail.length > 0) {
         await db.query('UPDATE users SET apple_id = ? WHERE id = ?', [appleId, byEmail[0].id]);
         const [updated] = await db.query('SELECT * FROM users WHERE id = ?', [byEmail[0].id]);
-        return updated[0];
+        return this.confirmEmail(updated[0], payload);
       }
     }
 
@@ -138,13 +148,21 @@ class AppleOAuthService {
       [username, email, hash, appleId]
     );
     const [created] = await db.query('SELECT * FROM users WHERE id = ?', [res.insertId]);
-    return created[0];
+    return this.confirmEmail(created[0], payload);
   }
 
-  static issueToken(user) {
-    return jwt.sign(
+  static async confirmEmail(user, payload) {
+    if (payload.email && String(payload.email).toLowerCase() === String(user.email).toLowerCase() &&
+        (payload.email_verified === true || payload.email_verified === 'true')) {
+      await db.query('INSERT INTO email_verifications (user_id,token_hash,expires_at,sent_at,verified_at) VALUES (?,?,NOW(),NOW(),NOW()) ON DUPLICATE KEY UPDATE verified_at=NOW()', [user.id, require('crypto').randomBytes(32).toString('hex')]);
+    }
+    return user;
+  }
+
+  static async issueToken(user) {
+    return await require('./sessionTokens').issue(
       { userId: user.id, username: user.username, role: user.role },
-      process.env.JWT_SECRET,
+      
       { expiresIn: process.env.JWT_EXPIRES_IN || '7d' }
     );
   }

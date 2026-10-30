@@ -63,7 +63,9 @@ async function writeMembership(userId, planCode, status, expires, eventAt) {
   if (status === 'active') {
     // Never shorten a membership the learner already has from another source.
     const row = await Subs.getRow(userId);
-    const cur = row && row.current_period_end ? new Date(row.current_period_end).getTime() : 0;
+    // A no-expiry manual grant is indefinite: do not replace it with a time-limited Apple plan.
+    // Null is not a zero-length membership; preserving it also avoids accidental downgrades.
+    const cur = row && row.current_period_end ? new Date(row.current_period_end).getTime() : Infinity;
     if (row && row.source !== 'apple' && Subs.rowIsPro(row) && cur > expires.getTime()) return { kept: row.source };
     await db.query(
       `INSERT INTO user_subscriptions (user_id, plan_code, status, source, current_period_end, cancel_at_period_end, last_event_at)
@@ -130,4 +132,4 @@ async function handleNotification(signedPayload) {
   return { ok: true, type: note.notificationType, status };
 }
 
-module.exports = { getSettings, listProducts, interpret, claimTransaction, handleNotification };
+module.exports = { getSettings, listProducts, interpret, claimTransaction, handleNotification, writeMembership };

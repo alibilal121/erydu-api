@@ -261,4 +261,6 @@ router.get('/economy', async (req, res) => {
   }
 });
 
+router.get('/readiness', require('../middleware/adminOnly'), async(req,res)=>{try{res.json(await require('../services/dashboardReadinessService').readiness())}catch(e){console.error('[dashboard.readiness]',e.message);res.status(503).json({error:'Could not load system readiness'})}});
+
 module.exports = router;

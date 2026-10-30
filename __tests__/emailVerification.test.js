@@ -3,9 +3,9 @@ const db = require('../config/database');
 const V = require('../services/emailVerificationService');
 beforeEach(() => db.query.mockReset());
 
-test('existing accounts without a row count as verified', async () => {
+test('accounts without a verification row remain unverified', async () => {
   db.query.mockResolvedValue([[undefined]]);
-  expect(await V.isVerified(1)).toBe(true);
+  expect(await V.isVerified(1)).toBe(false);
 });
 test('a pending row is unverified, a verified row is verified', async () => {
   db.query.mockResolvedValueOnce([[{ verified_at: null }]]);
@@ -26,4 +26,9 @@ test('verify accepts a valid unexpired token once', async () => {
 test('resend within two minutes is refused', async () => {
   db.query.mockResolvedValueOnce([[{ sent_at: new Date(), verified_at: null }]]);
   expect((await V.sendFor(1, 'a@b.c', 'x')).tooSoon).toBe(true);
+});
+
+test('verified Google identity counts as verified', async () => {
+  db.query.mockResolvedValueOnce([[{ google_id: 'verified-google-id', verified_at: null }]]);
+  expect(await V.isVerified(1)).toBe(true);
 });

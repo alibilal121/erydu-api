@@ -74,11 +74,12 @@ router.get('/members', auth, async (req, res) => {
   try {
     const [rows] = await db.query(
       `SELECT u.id, u.username AS name, u.avatar
-         FROM user_subscriptions s
-         JOIN pro_member_prefs p ON p.user_id = s.user_id AND p.show_public = 1
-         JOIN users u ON u.id = s.user_id
-        WHERE s.status IN ('active','trialing') AND (s.current_period_end IS NULL OR s.current_period_end > NOW())
-        ORDER BY s.updated_at DESC LIMIT 20`
+         FROM users u
+         JOIN pro_member_prefs p ON p.user_id = u.id AND p.show_public = 1
+        WHERE EXISTS (SELECT 1 FROM user_subscriptions s WHERE s.user_id=u.id
+          AND s.status IN ('active','trialing') AND (s.current_period_end IS NULL OR s.current_period_end > NOW()))
+           OR EXISTS (SELECT 1 FROM support_contribution_rewards cr WHERE cr.user_id=u.id AND cr.starts_at<=NOW() AND cr.expires_at>NOW())
+        ORDER BY u.id DESC LIMIT 20`
     );
     res.json({ members: rows });
   } catch (e) {
@@ -174,6 +175,50 @@ router.put('/admin/plans/:code', async (req, res) => {
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
+// Resolve an *exact* email address or numeric account ID, including users
+// who have never subscribed. Admin-only via the router.use gate above.
+function parseSubscriberIdentifier(value) {
+  const raw = typeof value === 'number' ? String(value) : typeof value === 'string' ? value.trim() : '';
+  if (!raw || raw.length > 254) return { error: 'Enter a valid user ID or email address' };
+  if (/^[0-9]+$/.test(raw)) {
+    const id = Number(raw);
+    return Number.isSafeInteger(id) && id > 0
+      ? { key: 'u.id', value: id }
+      : { error: 'Invalid user ID' };
+  }
+  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(raw)) {
+    return { key: 'u.email', value: raw };
+  }
+  return { error: 'Enter a valid user ID or email address' };
+}
+
+async function resolveSubscriberUser(identifier) {
+  const parsed = parseSubscriberIdentifier(identifier);
+  if (parsed.error) return { error: parsed.error, status: 400 };
+  const [rows] = await db.query(
+    `SELECT u.id, u.username, u.email, (u.suspended_at IS NOT NULL) AS suspended,
+            (u.deletion_requested_at IS NOT NULL) AS deletion_requested,
+            s.status AS subscription_status, s.source AS subscription_source,
+            s.current_period_end
+       FROM users u
+       LEFT JOIN user_subscriptions s ON s.user_id = u.id
+      WHERE ${parsed.key} = ? LIMIT 2`,
+    [parsed.value]
+  );
+  if (!rows.length) return { error: 'No user found with that email or ID', status: 404 };
+  if (rows.length !== 1) return { error: 'Multiple matching accounts; contact support', status: 409 };
+  return { user: rows[0] };
+}
+
+router.get('/admin/users/resolve', async (req, res) => {
+  try {
+    const result = await resolveSubscriberUser(req.query.identifier);
+    if (result.error) return res.status(result.status).json({ error: result.error });
+    res.set('Cache-Control', 'private, no-store');
+    res.json({ user: result.user });
+  } catch (e) { res.status(500).json({ error: 'Could not look up user' }); }
+});
+
 router.get('/admin/subscribers', async (req, res) => {
   try {
     const status = String(req.query.status || 'all');
@@ -182,7 +227,14 @@ router.get('/admin/subscribers', async (req, res) => {
     let q = `SELECT s.*, u.username, u.email FROM user_subscriptions s JOIN users u ON u.id = s.user_id WHERE 1=1`;
     const params = [];
     if (status !== 'all') { q += ' AND s.status = ?'; params.push(status); }
-    if (search) { q += ' AND (u.username LIKE ? OR u.email LIKE ?)'; params.push(`%${search}%`, `%${search}%`); }
+    if (search) {
+      q += ' AND (u.username LIKE ? OR u.email LIKE ?';
+      params.push(`%${search}%`, `%${search}%`);
+      if (/^[0-9]+$/.test(search) && Number.isSafeInteger(Number(search))) {
+        q += ' OR u.id = ?'; params.push(Number(search));
+      }
+      q += ')';
+    }
     q += ' ORDER BY s.updated_at DESC LIMIT ?';
     params.push(limit);
     const [rows] = await db.query(q, params);
@@ -200,11 +252,45 @@ router.get('/admin/subscribers', async (req, res) => {
 
 router.post('/admin/grant', async (req, res) => {
   try {
-    const userId = Number(req.body && req.body.user_id);
-    if (!userId) return res.status(400).json({ error: 'user_id required' });
-    const days = Math.min(Math.max(Number(req.body.days) || 30, 1), 3650);
-    res.json(await Subs.grantManual(userId, { planCode: req.body.plan_code || null, days, adminId: req.user.userId }));
-  } catch (e) { res.status(500).json({ error: e.message }); }
+    const body = req.body || {};
+    const rawId = body.user_id;
+    const rawEmail = typeof body.email === 'string' ? body.email.trim() : '';
+    // Support direct email, numeric ID, a general identifier field, and old
+    // clients that supplied an email string in the user_id field.
+    const rawIdentifier = typeof body.identifier === 'string' ? body.identifier.trim() : '';
+    const suppliedId = rawId == null ? '' : String(rawId).trim();
+    const target = rawEmail || rawIdentifier || suppliedId;
+    if (!target) {
+      return res.status(400).json({ error: 'Provide a user ID or email address' });
+    }
+    // Resolve from the unique users table, then cross-check every supplied identifier.
+    const result = await resolveSubscriberUser(target);
+    if (result.error) return res.status(result.status).json({ error: result.error });
+    const user = result.user;
+    for (const supplied of [rawEmail, rawIdentifier, suppliedId]) {
+      if (!supplied) continue;
+      const parsed = parseSubscriberIdentifier(supplied);
+      const same = parsed.key === 'u.id'
+        ? parsed.value === user.id
+        : parsed.key === 'u.email' && supplied.toLowerCase() === String(user.email).toLowerCase();
+      if (!same) {
+        return res.status(409).json({ error: 'User ID and email do not match the same account' });
+      }
+    }
+    if (user.suspended || user.deletion_requested) {
+      return res.status(409).json({ error: 'This account is suspended or awaiting deletion' });
+    }
+    // Do not silently overwrite an existing external-billing subscription.
+    if (user.subscription_source && user.subscription_source !== 'manual' &&
+        ['active', 'trialing', 'past_due'].includes(user.subscription_status)) {
+      return res.status(409).json({ error: 'This account has an externally billed membership. Manage its billing subscription instead.' });
+    }
+    const rawDays = body.days == null || body.days === '' ? 30 : Number(body.days);
+    if (!Number.isInteger(rawDays) || rawDays < 1 || rawDays > 3650) {
+      return res.status(400).json({ error: 'Days must be a whole number between 1 and 3650' });
+    }
+    res.json(await Subs.grantManual(user.id, { planCode: body.plan_code || null, days: rawDays, adminId: req.user.userId }));
+  } catch (e) { res.status(500).json({ error: 'Could not grant membership' }); }
 });
 
 router.post('/admin/revoke', async (req, res) => {

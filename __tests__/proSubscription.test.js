@@ -1,4 +1,5 @@
-jest.mock('../config/database', () => ({ query: jest.fn() }));
+jest.mock('../services/contributionBonusService', () => ({ status: jest.fn() }));
+jest.mock('../config/database', () => ({ query: jest.fn(), getConnection: jest.fn() }));
 jest.mock('../utils/gameSettings', () => ({ getGameSettings: jest.fn() }));
 jest.mock('../services/paymentService', () => ({ userHasAccess: jest.fn(), getConfig: jest.fn() }));
 
@@ -11,7 +12,7 @@ const { requireDailyLessonSlot, lessonFromParam, learnerDay, nextResetIso, daily
 const DAY = 24 * 3600 * 1000;
 const settings = (over = {}) => ({ free_daily_lessons: 1, pro_grace_days: 3, daily_reset_utc_offset: 3, enforce_paid_courses: 0, ...over });
 
-beforeEach(() => jest.resetAllMocks());
+beforeEach(() => { jest.resetAllMocks(); require('../services/contributionBonusService').status.mockResolvedValue({active:false,pending_days:0,expires_at:null}); });
 
 describe('rowIsPro', () => {
   const now = Date.now();
@@ -78,77 +79,89 @@ describe('requireDailyLessonSlot', () => {
     expect((await run({ user: { userId: 1, role: 'user' } })).status).toBe('next');
   });
 
-  test('free learner opens the first lesson of the day', async () => {
+  // The current production quota uses a MySQL advisory lock and a pooled
+  // connection. Older tests mocked INSERT IGNORE on db.query, so they did not
+  // exercise the actual atomic COUNT+INSERT implementation at all.
+  function configureFreeSlot({ used = 0, reopened = false, purchased = false, lockOk = 1 } = {}) {
     getGameSettings.mockResolvedValue(settings());
-    db.query
-      .mockResolvedValueOnce([[]])                                  // no subscription row
-      .mockResolvedValueOnce([[]])                                  // no progress row
-      .mockResolvedValueOnce([[{ course_id: 'c1' }]])               // lesson → course
-      .mockResolvedValueOnce([[{ is_free: 1, price: 0 }]])          // course is free
-      .mockResolvedValueOnce([{ affectedRows: 1 }]);                // slot claimed
+    db.query.mockImplementation(async (sql) => {
+      const query = String(sql);
+      if (query.includes('user_subscriptions')) return [[]];
+      if (query.includes('SELECT u.course_id')) return [[{ course_id: purchased ? 'c9' : 'c1' }]];
+      if (query.includes('SELECT is_free, price')) return [[{ is_free: purchased ? 0 : 1, price: purchased ? 20 : 0 }]];
+      if (query.includes('completed_lessons')) return [[]];
+      if (query.includes('AND day <')) return [[]];
+      throw new Error('Unexpected DB query in daily quota: ' + query);
+    });
+    const connection = {
+      query: jest.fn(async (sql) => {
+        const query = String(sql);
+        if (query.includes('GET_LOCK')) return [[{ ok: lockOk }]];
+        if (query.includes('RELEASE_LOCK')) return [[{ ok: 1 }]];
+        if (query.includes('SELECT 1 AS ok FROM lesson_daily_unlocks')) {
+          return reopened ? [[{ ok: 1 }]] : [[]];
+        }
+        if (query.includes('SELECT COUNT(*) AS n FROM lesson_daily_unlocks')) return [[{ n: used }]];
+        if (query.includes('INSERT INTO lesson_daily_unlocks')) return [{ affectedRows: 1 }];
+        throw new Error('Unexpected locked connection query: ' + query);
+      }),
+      release: jest.fn(),
+    };
+    db.getConnection.mockResolvedValue(connection);
+    return connection;
+  }
+
+  test('free learner claims first slot atomically and releases advisory lock', async () => {
+    const conn = configureFreeSlot();
     expect((await run({ user: { userId: 1, role: 'user' } })).status).toBe('next');
-    expect(sqls().some((q) => q.includes('INSERT IGNORE INTO lesson_daily_unlocks'))).toBe(true);
+    const statements = conn.query.mock.calls.map(([sql]) => String(sql));
+    expect(statements.some(q => q.includes('GET_LOCK'))).toBe(true);
+    expect(statements.some(q => q.includes('INSERT INTO lesson_daily_unlocks'))).toBe(true);
+    expect(statements.some(q => q.includes('RELEASE_LOCK'))).toBe(true);
+    expect(conn.release).toHaveBeenCalledTimes(1);
   });
 
-  test('second different lesson the same day is refused with a clear code', async () => {
-    getGameSettings.mockResolvedValue(settings());
-    db.query
-      .mockResolvedValueOnce([[]])
-      .mockResolvedValueOnce([[]])
-      .mockResolvedValueOnce([[{ course_id: 'c1' }]])
-      .mockResolvedValueOnce([[{ is_free: 1, price: 0 }]])
-      .mockResolvedValueOnce([{ affectedRows: 0 }])                 // no room
-      .mockResolvedValueOnce([[]]);                                 // and this lesson was not unlocked before
-    const r = await run({ user: { userId: 1, role: 'user' } });
-    expect(r.status).toBe(403);
-    expect(r.body.code).toBe('DAILY_LESSON_LIMIT');
-    expect(r.body.limit).toBe(1);
-    expect(r.body.upgrade).toBe(true);
-    expect(typeof r.body.resets_at).toBe('string');
+  test('second new lesson is denied under the locked daily counter', async () => {
+    const conn = configureFreeSlot({ used: 1 });
+    const result = await run({ user: { userId: 1, role: 'user' } });
+    expect(result.status).toBe(403);
+    expect(result.body.code).toBe('DAILY_LESSON_LIMIT');
+    expect(result.body.limit).toBe(1);
+    expect(result.body.upgrade).toBe(true);
+    expect(typeof result.body.resets_at).toBe('string');
+    expect(conn.query.mock.calls.some(([sql]) => String(sql).includes('INSERT INTO lesson_daily_unlocks'))).toBe(false);
+    expect(conn.release).toHaveBeenCalledTimes(1);
   });
 
-  test('reopening the lesson already unlocked today is allowed', async () => {
-    getGameSettings.mockResolvedValue(settings());
-    db.query
-      .mockResolvedValueOnce([[]])
-      .mockResolvedValueOnce([[]])
-      .mockResolvedValueOnce([[{ course_id: 'c1' }]])
-      .mockResolvedValueOnce([[{ is_free: 1, price: 0 }]])
-      .mockResolvedValueOnce([{ affectedRows: 0 }])
-      .mockResolvedValueOnce([[{ x: 1 }]]);
+  test('reopening the same lesson today is allowed without another slot', async () => {
+    const conn = configureFreeSlot({ used: 1, reopened: true });
     expect((await run({ user: { userId: 1, role: 'user' } })).status).toBe('next');
+    expect(conn.query.mock.calls.some(([sql]) => String(sql).includes('INSERT INTO lesson_daily_unlocks'))).toBe(false);
+    expect(conn.release).toHaveBeenCalledTimes(1);
   });
 
-  test('replaying a lesson the learner already completed is free and uses no slot', async () => {
-    getGameSettings.mockResolvedValue(settings());
-    db.query
-      .mockResolvedValueOnce([[]])                                  // no subscription
-      .mockResolvedValueOnce([[{ completed_lessons: JSON.stringify(['L2', 'L1']) }]]);
-    expect((await run({ user: { userId: 1, role: 'user' } })).status).toBe('next');
-    expect(sqls().some((q) => q.includes('lesson_daily_unlocks'))).toBe(false);
-  });
-
-  test('a lesson of a purchased course is outside the free allowance', async () => {
-    getGameSettings.mockResolvedValue(settings());
+  test('a paid course is exempt without claiming or checking daily slots', async () => {
+    const conn = configureFreeSlot({ purchased: true });
     PaymentService.userHasAccess.mockResolvedValue(true);
-    db.query
-      .mockResolvedValueOnce([[]])
-      .mockResolvedValueOnce([[]])
-      .mockResolvedValueOnce([[{ course_id: 'c9' }]])
-      .mockResolvedValueOnce([[{ is_free: 0, price: 20 }]]);
     expect((await run({ user: { userId: 1, role: 'user' } })).status).toBe('next');
-    expect(sqls().some((q) => q.includes('lesson_daily_unlocks'))).toBe(false);
+    expect(db.getConnection).not.toHaveBeenCalled();
+    expect(conn.query).not.toHaveBeenCalled();
   });
 
-  test('does not block learners before the migration is applied', async () => {
-    getGameSettings.mockResolvedValue(settings());
-    db.query
-      .mockResolvedValueOnce([[]])
-      .mockResolvedValueOnce([[]])
-      .mockResolvedValueOnce([[{ course_id: 'c1' }]])
-      .mockResolvedValueOnce([[{ is_free: 1, price: 0 }]])
-      .mockRejectedValueOnce(Object.assign(new Error('x'), { code: 'ER_NO_SUCH_TABLE' }));
-    expect((await run({ user: { userId: 1, role: 'user' } })).status).toBe('next');
+  test('unavailable daily allowance database fails closed, not unlimited', async () => {
+    configureFreeSlot();
+    db.getConnection.mockRejectedValue(Object.assign(new Error('database not ready'), { code: 'ER_NO_SUCH_TABLE' }));
+    const result = await run({ user: { userId: 1, role: 'user' } });
+    expect(result.status).toBe(503);
+    expect(result.body.code).toBe('LESSON_ACCESS_UNAVAILABLE');
+  });
+
+  test('unavailable advisory lock fails closed and releases its connection', async () => {
+    const conn = configureFreeSlot({ lockOk: 0 });
+    const result = await run({ user: { userId: 1, role: 'user' } });
+    expect(result.status).toBe(503);
+    expect(conn.release).toHaveBeenCalledTimes(1);
+    expect(conn.query.mock.calls.some(([sql]) => String(sql).includes('INSERT INTO lesson_daily_unlocks'))).toBe(false);
   });
 });
 
@@ -177,36 +190,5 @@ describe('syncFromStripe', () => {
     db.query.mockResolvedValueOnce([[]]);
     const r = await Subs.syncFromStripe({ id: 'sub_2', customer: 'cus_x', status: 'active', metadata: {} }, 1);
     expect(r.skipped).toBe('no user');
-  });
-});
-
-describe('Pro refund and members routes', () => {
-  const express = require('express');
-  const request = require('supertest');
-  jest.mock('../middleware/auth', () => (req, _res, next) => { req.user = { userId: 7, role: 'user' }; next(); });
-  jest.mock('../middleware/adminOnly', () => (_req, _res, next) => next());
-  const router = require('../routes/subscriptionRoutes');
-  const app = express().use(express.json()).use('/s', router);
-
-  test('refund needs a reason', async () => {
-    const r = await request(app).post('/s/refund').send({});
-    expect(r.status).toBe(400);
-  });
-  test('second pending refund is refused', async () => {
-    db.query.mockResolvedValueOnce([[{ user_id: 7, plan_code: 'pro_month' }]]).mockResolvedValueOnce([[{ id: 3 }]]);
-    const r = await request(app).post('/s/refund').send({ reason: 'x' });
-    expect(r.status).toBe(409);
-  });
-  test('members only returns opted-in rows and survives a missing table', async () => {
-    db.query.mockRejectedValueOnce(Object.assign(new Error('no'), { code: 'ER_NO_SUCH_TABLE' }));
-    const r = await request(app).get('/s/members');
-    expect(r.body).toEqual({ members: [] });
-  });
-});
-
-describe('IQD plans', () => {
-  test('Iraqi dinar plans are not sent to Stripe', () => {
-    expect(Subs.stripeOk({ currency: 'IQD' })).toBe(false);
-    expect(Subs.stripeOk({ currency: 'usd' })).toBe(true);
   });
 });

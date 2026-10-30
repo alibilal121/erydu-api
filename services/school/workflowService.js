@@ -44,7 +44,10 @@ async function pendingReview(lang) {
     "WHERE i.status = 'in_review' ORDER BY i.updated_at ASC",
     [lang]
   );
-  return items;
+  const titleColumn = lang === 'ar' ? 'COALESCE(title_ar,title_en,code)' : 'COALESCE(title_en,title_ar,code)';
+  const [lessons] = await db.query("SELECT id,code,status,updated_at," + titleColumn + " AS title FROM school_lessons WHERE status='in_review' ORDER BY updated_at ASC");
+  const [assessments] = await db.query("SELECT id,code,status,updated_at," + titleColumn + " AS title FROM school_assessments WHERE status='in_review' ORDER BY updated_at ASC");
+  return [...items.map(r=>({...r,entity_type:'item'})),...lessons.map(r=>({...r,entity_type:'lesson'})),...assessments.map(r=>({...r,entity_type:'assessment'}))].sort((a,b)=>new Date(a.updated_at)-new Date(b.updated_at));
 }
 
 async function history(entityType, entityId) {

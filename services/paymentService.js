@@ -125,7 +125,7 @@ class PaymentService {
       'SELECT id FROM marketplace_purchases WHERE user_id = ? AND book_id = ?',
       [userId, bookId]
     );
-    if (existing) throw new Error('You already own this book');
+    if (existing) return { method: 'owned', owned: true };
 
     // Validate coupon if provided (for paid books only)
     let coupon = null;
@@ -141,11 +141,29 @@ class PaymentService {
     }
 
     // Free → grant immediately
-    if (book.is_free || Number(book.price) <= 0) {
+    if (book.is_free) {
       const mkt = require('./marketplaceService');
       await mkt.grantPurchase(userId, bookId, { amount: 0, currency: book.currency || 'IQD' });
       return { order_id: null, method: 'free', message: 'Book added to your library' };
     }
+
+    // A catalog book with no individual price is Pro-only, NOT free.
+    // Avoid creating zero-value orders or representing Pro access as a sale.
+    if (Number(book.price) <= 0) {
+      const Subs = require('./subscriptionService');
+      if (!(await Subs.isPro(userId))) {
+        return { method: 'pro', requires_pro: true, message: 'Erydu Pro membership required' };
+      }
+      const mkt = require('./marketplaceService');
+      return mkt.addProBook(userId, bookId);
+    }
+
+    // Pro subscribers add premium books to a revocable personal shelf;
+    // legacy individual purchases continue through this same PaymentService
+    // (web/manual where permitted), retaining permanent ownership.
+    const MarketplaceService = require('./marketplaceService');
+    const Subs = require('./subscriptionService');
+    if (await Subs.isPro(userId)) return MarketplaceService.addProBook(userId, bookId);
 
     const orderId = 'ord_bk_' + Date.now() + '_' + Math.round(Math.random() * 1e5);
     const config = await PaymentService.getConfig();

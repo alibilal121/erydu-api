@@ -1,0 +1,3509 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-FR-LEVEL2-U11",
+  "code": "FR",
+  "course": {
+    "id": "french-a2",
+    "language": "French",
+    "name": "French A2 — Elementary",
+    "name_ar": "الفرنسية ⁨A2⁩ — المستوى الثاني",
+    "name_target": "Français A2",
+    "description": "Unpublished curriculum draft. Audio and independent language review are pending.",
+    "description_ar": "مسودة منهج غير منشورة؛ التسجيلات والمراجعة اللغوية المستقلة قيد الإعداد.",
+    "icon": "🇫🇷",
+    "level": "A2",
+    "language_ar": "الفرنسية",
+    "level_ar": "⁨A2⁩ · المستوى الثاني",
+    "is_published": 0,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "french-a2",
+  "locale": "fr-FR",
+  "units": [
+    {
+      "id": "fra-a2-u11",
+      "course_id": "french-a2",
+      "title": "Opinions and Choices",
+      "title_ar": "الآراء والاختيارات",
+      "title_target": "Opinions et choix",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 11,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "fra-a2-u11-cd1",
+          "en": "Compare two everyday choices.",
+          "ar": "المقارنة بين خيارين من الحياة اليومية."
+        },
+        {
+          "id": "fra-a2-u11-cd2",
+          "en": "Express an opinion or preference politely.",
+          "ar": "التعبير عن رأي أو تفضيل بأسلوب مهذّب."
+        },
+        {
+          "id": "fra-a2-u11-cd3",
+          "en": "Discuss an option and agree on a next step.",
+          "ar": "مناقشة خيار والاتفاق على خطوة تالية."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "fra-a2-u11-l01",
+          "unit_id": "fra-a2-u11",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "Découvrir — Opinions et choix",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Introduce an opinion with je pense que or je trouve que + a statement. Compare with plus/moins/aussi + adjective + que. Use parce que for a reason and mais to acknowledge a different point.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. قدّم الرأي بعبارة ⁨je pense que⁩ أو ⁨je trouve que⁩ تتبعها جملة. للمقارنة استخدم ⁨plus⁩ أو ⁨moins⁩ أو ⁨aussi⁩ ثم الصفة ثم ⁨que.⁩ علّل بـ ⁨parce que⁩ وأضف وجهة نظر مختلفة بـ ⁨mais.⁩",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "fra-a2-v0151",
+            "fra-a2-v0152",
+            "fra-a2-v0153",
+            "fra-a2-v0154",
+            "fra-a2-v0155",
+            "fra-a2-v0156",
+            "fra-a2-v0157",
+            "fra-a2-v0158"
+          ],
+          "exercises": [
+            {
+              "id": "fra-a2-u11-l01-ex01",
+              "lesson_id": "fra-a2-u11-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: What do you think of this neighbourhood?",
+              "options": [
+                "Je pense qu'il est agréable et calme.",
+                "Oui, parce que je prends le métro chaque jour.",
+                "Le bus est aussi pratique que le tram.",
+                "Que penses-tu de ce quartier ?"
+              ],
+              "correct_answer": "Que penses-tu de ce quartier ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "The expression matches the situation: What do you think of this neighbourhood?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: ما رأيك في هذا الحي؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Que penses-tu de ce quartier ?⁩ — ما رأيك في هذا الحي؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Je pense qu'il est agréable et calme.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/84ffc3b8f20eaebf46d5f62c0e1d0b9c10663a538a49d125b52de880af804dd9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f0a0862d17f90c2ef4a83f69a547cc3246206c164b3d9d77429d45c1f35a7094.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, parce que je prends le métro chaque jour.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8a950d8efa14f70c5721e455022d3699a7da5d8738ee5d67584a08de71a25e26.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5ac7e73ea5df746a680b14d479e3abcccbefd6a821a672e012d848de6c8e9608.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Le bus est aussi pratique que le tram.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/380a81069785419e8cbabe32eb04e2d6d2e245c7e3dbc6e55c8b80495f701048.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c788049a259895d97ae077a6b584ff060712401bcf305cc61dc6137d6e5e5973.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Que penses-tu de ce quartier ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4c8aa9251fafaf96af5648e690847c988e79bdc29be20ee117d965cc57c70b66.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e14cb7623a5f3fee734eec137c3ab8db39104a29c8f7b6fd332b867b0b1804a3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l01-ex02",
+              "lesson_id": "fra-a2-u11-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Tu préfères habiter près du métro ?",
+                "Je pense qu'il est agréable et calme.",
+                "Cette rue est moins bruyante que l'autre."
+              ],
+              "correct_answer": "Je pense qu'il est agréable et calme.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/84ffc3b8f20eaebf46d5f62c0e1d0b9c10663a538a49d125b52de880af804dd9.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0152"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "The recording says: Je pense qu'il est agréable et calme.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Je pense qu'il est agréable et calme.⁩ — أعتقد أنه لطيف وهادئ."
+                },
+                "audio_text": "Je pense qu'il est agréable et calme.",
+                "transcript": "Je pense qu'il est agréable et calme.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f0a0862d17f90c2ef4a83f69a547cc3246206c164b3d9d77429d45c1f35a7094.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Je pense qu'il est agréable et calme.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Tu préfères habiter près du métro ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4a755cc240b4cecc0feaf3bca7220be75474c8232c09e3ee49e3eb7a3df62ebd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a666f195cb777e720349ea536e91f98de1799023421dcef428b60c08db1c6eb3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je pense qu'il est agréable et calme.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/84ffc3b8f20eaebf46d5f62c0e1d0b9c10663a538a49d125b52de880af804dd9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f0a0862d17f90c2ef4a83f69a547cc3246206c164b3d9d77429d45c1f35a7094.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Cette rue est moins bruyante que l'autre.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/0c43b7a4c050a78fddd381bbaad9b375d570099bcd05cb3108f5399c1bad4df2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7936c7748bab5dbeeae4a2d06dc99d0d20a856f33a07728af30af8c8e00fb12f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l01-ex03",
+              "lesson_id": "fra-a2-u11-l01",
+              "type": "fill-blank",
+              "question": "Complete: Je pense ___ ce quartier est agréable.",
+              "options": [
+                "que",
+                "qui",
+                "où"
+              ],
+              "correct_answer": "que",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "Correct sentence: Je pense que ce quartier est agréable.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Je pense ___ ce quartier est agréable.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Je pense que ce quartier est agréable.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u11-l01-ex04",
+              "lesson_id": "fra-a2-u11-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Is it quieter than the city centre?",
+              "options": [
+                "Oui, mais il est moins bien desservi.",
+                "Je trouve que ce logement est trop cher.",
+                "Il est plus calme que le centre-ville ?"
+              ],
+              "correct_answer": "Il est plus calme que le centre-ville ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0153"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "This sentence expresses: Is it quieter than the city centre?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل هو أهدأ من وسط المدينة؟",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Il est plus calme que le centre-ville ?⁩ — هل هو أهدأ من وسط المدينة؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Oui, mais il est moins bien desservi.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bef4b49df935a27f2672b8e99f8445961bf2866fde85b186a246c028d4a4c7e2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5b044c80ea33af6fbced8f275f1ab9a7d01b73fc03fa0c6f95eecfd5b2b5e0c3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je trouve que ce logement est trop cher.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1aa88f6130eb04a693c7ea76c44fc93c591385abc1f0f244a15e7d4531b8db5f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f65820a2535b588f1ec96d0e37e45764039e6bf3e89f5c100185daea0cc52eca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Il est plus calme que le centre-ville ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a9ef4c961f3a78f5ed81f9aa965162e91e6a43dc75d24a17aef5444946a74a27.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/908db8410139c846731472c57f478790e7120d6964c1c20aad056c15868d0adb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l01-ex05",
+              "lesson_id": "fra-a2-u11-l01",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Que penses-tu de ce quartier ?",
+                "ما رأيك في هذا الحي؟",
+                "Je pense qu'il est agréable et calme.",
+                "أعتقد أنه لطيف وهادئ.",
+                "Il est plus calme que le centre-ville ?",
+                "هل هو أهدأ من وسط المدينة؟",
+                "Oui, mais il est moins bien desservi.",
+                "نعم، لكن وسائل النقل فيه أقل توافرًا."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0151",
+                  "fra-a2-v0152",
+                  "fra-a2-v0153",
+                  "fra-a2-v0154"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Que penses-tu de ce quartier ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4c8aa9251fafaf96af5648e690847c988e79bdc29be20ee117d965cc57c70b66.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e14cb7623a5f3fee734eec137c3ab8db39104a29c8f7b6fd332b867b0b1804a3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je pense qu'il est agréable et calme.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/84ffc3b8f20eaebf46d5f62c0e1d0b9c10663a538a49d125b52de880af804dd9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f0a0862d17f90c2ef4a83f69a547cc3246206c164b3d9d77429d45c1f35a7094.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Il est plus calme que le centre-ville ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a9ef4c961f3a78f5ed81f9aa965162e91e6a43dc75d24a17aef5444946a74a27.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/908db8410139c846731472c57f478790e7120d6964c1c20aad056c15868d0adb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, mais il est moins bien desservi.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bef4b49df935a27f2672b8e99f8445961bf2866fde85b186a246c028d4a4c7e2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5b044c80ea33af6fbced8f275f1ab9a7d01b73fc03fa0c6f95eecfd5b2b5e0c3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l01-ex06",
+              "lesson_id": "fra-a2-u11-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Cette rue est moins bruyante que l'autre.",
+                "Pourquoi préfères-tu cette solution ?",
+                "Oui, mais il est moins bien desservi."
+              ],
+              "correct_answer": "Oui, mais il est moins bien desservi.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bef4b49df935a27f2672b8e99f8445961bf2866fde85b186a246c028d4a4c7e2.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0154"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "The speaker uses: Oui, mais il est moins bien desservi.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Oui, mais il est moins bien desservi.⁩ — نعم، لكن وسائل النقل فيه أقل توافرًا."
+                },
+                "audio_text": "Oui, mais il est moins bien desservi.",
+                "transcript": "Oui, mais il est moins bien desservi.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5b044c80ea33af6fbced8f275f1ab9a7d01b73fc03fa0c6f95eecfd5b2b5e0c3.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Oui, mais il est moins bien desservi.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Cette rue est moins bruyante que l'autre.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/0c43b7a4c050a78fddd381bbaad9b375d570099bcd05cb3108f5399c1bad4df2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7936c7748bab5dbeeae4a2d06dc99d0d20a856f33a07728af30af8c8e00fb12f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Pourquoi préfères-tu cette solution ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/60ae23f441e9fc035814d4361ba8a5e219232ebdbfb2798fbe6ddd4dc75f46f7.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2b40da506f6f2fa37f20af5bacc470a5ba6cbdd80c70b03b8ef25bbcb030a47b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, mais il est moins bien desservi.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bef4b49df935a27f2672b8e99f8445961bf2866fde85b186a246c028d4a4c7e2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5b044c80ea33af6fbced8f275f1ab9a7d01b73fc03fa0c6f95eecfd5b2b5e0c3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l01-ex07",
+              "lesson_id": "fra-a2-u11-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Cette rue est moins bruyante ___ l'autre.",
+              "options": [
+                "à",
+                "de",
+                "que"
+              ],
+              "correct_answer": "que",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0152"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "Correct sentence: Cette rue est moins bruyante que l'autre.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Cette rue est moins bruyante ___ l'autre.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Cette rue est moins bruyante que l'autre.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u11-l01-ex08",
+              "lesson_id": "fra-a2-u11-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Je",
+              "options": [
+                "pense",
+                "qu'il",
+                "est",
+                "agréable",
+                "et",
+                "calme",
+                "Je"
+              ],
+              "correct_answer": "Je pense qu'il est agréable et calme",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0152"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "The completed sentence is: Je pense qu'il est agréable et calme.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Je⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Je pense qu'il est agréable et calme.⁩"
+                },
+                "word_order_tokens": [
+                  "Je",
+                  "pense",
+                  "qu'il",
+                  "est",
+                  "agréable",
+                  "et",
+                  "calme"
+                ],
+                "accepted": [
+                  "Je pense qu'il est agréable et calme."
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l01-ex09",
+              "lesson_id": "fra-a2-u11-l01",
+              "type": "true-false",
+              "question": "Read “Que penses-tu de ce quartier ?”. It means: What do you think of this neighbourhood?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "The target sentence means: What do you think of this neighbourhood?",
+                "ar": {
+                  "question": "اقرأ «⁨Que penses-tu de ce quartier ?⁩». معناها: ما رأيك في هذا الحي؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: ما رأيك في هذا الحي؟"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u11-l01-ex10",
+              "lesson_id": "fra-a2-u11-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: What are you going to do tomorrow?",
+              "options": [
+                "Je vais réserver une salle pour notre réunion.",
+                "Tu vas appeler le centre aujourd'hui ?",
+                "Oui, je voudrais connaître les horaires.",
+                "Qu'est-ce que tu vas faire demain ?"
+              ],
+              "correct_answer": "Qu'est-ce que tu vas faire demain ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0136"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "The expression means: What are you going to do tomorrow?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: ماذا ستفعلين غدًا؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Qu'est-ce que tu vas faire demain ?⁩ — ماذا ستفعلين غدًا؟"
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u11-l01-ex11",
+              "lesson_id": "fra-a2-u11-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I am going to book a room for our meeting.",
+              "options": [
+                "Tu vas appeler le centre aujourd'hui ?",
+                "Oui, je voudrais connaître les horaires.",
+                "Qu'est-ce que tu vas faire demain ?",
+                "Je vais réserver une salle pour notre réunion."
+              ],
+              "correct_answer": "Je vais réserver une salle pour notre réunion.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0137"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "The expression means: I am going to book a room for our meeting.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: سأحجز قاعة لاجتماعنا.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Je vais réserver une salle pour notre réunion.⁩ — سأحجز قاعة لاجتماعنا."
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u11-l01-ex12",
+              "lesson_id": "fra-a2-u11-l01",
+              "type": "speak",
+              "question": "Say: Je suis d'accord, cherchons une autre option.",
+              "options": [
+                "Je suis d'accord, cherchons une autre option."
+              ],
+              "correct_answer": "Je suis d'accord, cherchons une autre option.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1f006c26c9cb4e745aab136897bfdfc2f1ecbf0820d29c2c9fea036a48a084e5.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0158"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Je suis d'accord, cherchons une autre option.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Je suis d'accord, cherchons une autre option.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/639ebad8c24482d54f6bdab92df0ed0b7762bdb057a9b4b9a5e6fa4da11ada02.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Je suis d'accord, cherchons une autre option.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "fra-a2-u11-l02",
+          "unit_id": "fra-a2-u11",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "Pratiquer — Opinions et choix",
+          "description": "Build statements and questions and compare the forms. Introduce an opinion with je pense que or je trouve que + a statement. Compare with plus/moins/aussi + adjective + que. Use parce que for a reason and mais to acknowledge a different point.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. قدّم الرأي بعبارة ⁨je pense que⁩ أو ⁨je trouve que⁩ تتبعها جملة. للمقارنة استخدم ⁨plus⁩ أو ⁨moins⁩ أو ⁨aussi⁩ ثم الصفة ثم ⁨que.⁩ علّل بـ ⁨parce que⁩ وأضف وجهة نظر مختلفة بـ ⁨mais.⁩",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "fra-a2-v0159",
+            "fra-a2-v0160",
+            "fra-a2-v0161",
+            "fra-a2-v0162"
+          ],
+          "exercises": [
+            {
+              "id": "fra-a2-u11-l02-ex01",
+              "lesson_id": "fra-a2-u11-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: This street is less noisy than the other one.",
+              "options": [
+                "Je trouve que le prix est raisonnable.",
+                "Il est plus calme que le centre-ville ?",
+                "Cette rue est moins bruyante que l'autre.",
+                "Le bus est aussi pratique que le tram."
+              ],
+              "correct_answer": "Cette rue est moins bruyante que l'autre.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0159"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "The expression matches the situation: This street is less noisy than the other one.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هذا الشارع أقل ضجيجًا من الشارع الآخر.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Cette rue est moins bruyante que l'autre.⁩ — هذا الشارع أقل ضجيجًا من الشارع الآخر."
+                },
+                "option_audio": [
+                  {
+                    "text": "Je trouve que le prix est raisonnable.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7e0668d90a12f062e6d0b1f822979681e796df53ea38265698a56ce3a7d81f85.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/66a2e2dc1002fcaae84d33a8440c952048ed97783404b0eaccc6f908017859aa.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Il est plus calme que le centre-ville ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a9ef4c961f3a78f5ed81f9aa965162e91e6a43dc75d24a17aef5444946a74a27.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/908db8410139c846731472c57f478790e7120d6964c1c20aad056c15868d0adb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Cette rue est moins bruyante que l'autre.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/0c43b7a4c050a78fddd381bbaad9b375d570099bcd05cb3108f5399c1bad4df2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7936c7748bab5dbeeae4a2d06dc99d0d20a856f33a07728af30af8c8e00fb12f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Le bus est aussi pratique que le tram.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/380a81069785419e8cbabe32eb04e2d6d2e245c7e3dbc6e55c8b80495f701048.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c788049a259895d97ae077a6b584ff060712401bcf305cc61dc6137d6e5e5973.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l02-ex02",
+              "lesson_id": "fra-a2-u11-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Pourquoi préfères-tu cette solution ?",
+                "Le bus est aussi pratique que le tram.",
+                "Je pense qu'il est agréable et calme."
+              ],
+              "correct_answer": "Le bus est aussi pratique que le tram.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/380a81069785419e8cbabe32eb04e2d6d2e245c7e3dbc6e55c8b80495f701048.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0160"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "The recording says: Le bus est aussi pratique que le tram.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Le bus est aussi pratique que le tram.⁩ — الحافلة مريحة للاستخدام مثل الترام."
+                },
+                "audio_text": "Le bus est aussi pratique que le tram.",
+                "transcript": "Le bus est aussi pratique que le tram.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c788049a259895d97ae077a6b584ff060712401bcf305cc61dc6137d6e5e5973.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Le bus est aussi pratique que le tram.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Pourquoi préfères-tu cette solution ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/60ae23f441e9fc035814d4361ba8a5e219232ebdbfb2798fbe6ddd4dc75f46f7.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2b40da506f6f2fa37f20af5bacc470a5ba6cbdd80c70b03b8ef25bbcb030a47b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Le bus est aussi pratique que le tram.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/380a81069785419e8cbabe32eb04e2d6d2e245c7e3dbc6e55c8b80495f701048.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c788049a259895d97ae077a6b584ff060712401bcf305cc61dc6137d6e5e5973.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je pense qu'il est agréable et calme.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/84ffc3b8f20eaebf46d5f62c0e1d0b9c10663a538a49d125b52de880af804dd9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f0a0862d17f90c2ef4a83f69a547cc3246206c164b3d9d77429d45c1f35a7094.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l02-ex03",
+              "lesson_id": "fra-a2-u11-l02",
+              "type": "fill-blank",
+              "question": "Complete: Cette rue est moins bruyante ___ l'autre.",
+              "options": [
+                "que",
+                "de",
+                "à"
+              ],
+              "correct_answer": "que",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0159"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "Correct sentence: Cette rue est moins bruyante que l'autre.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Cette rue est moins bruyante ___ l'autre.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Cette rue est moins bruyante que l'autre.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u11-l02-ex04",
+              "lesson_id": "fra-a2-u11-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: In my opinion, the garden is too small.",
+              "options": [
+                "Je ne suis pas d'accord avec cette idée.",
+                "Nous avons des avis différents, mais nous pouvons discuter.",
+                "À mon avis, le jardin est trop petit."
+              ],
+              "correct_answer": "À mon avis, le jardin est trop petit.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0161"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "This sentence expresses: In my opinion, the garden is too small.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: في رأيي، الحديقة صغيرة جدًا.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨À mon avis, le jardin est trop petit.⁩ — في رأيي، الحديقة صغيرة جدًا."
+                },
+                "option_audio": [
+                  {
+                    "text": "Je ne suis pas d'accord avec cette idée.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/353c0d666e328dfd5b24d4c08033d41e9eaf96874cdea9386498e4e08023c7b9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/76cc5b9a1df42901384963bb9c9097ad4a077fb107c52910427c8fd7d78d380f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Nous avons des avis différents, mais nous pouvons discuter.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/907ec44888eca2f2cd1a75d0e2b4cd32383bcc57744db1197da29348c34ad9c6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c922ce39dcd3d3db677feb481179b9f1f8cba9bc2ce1b1b0af15e950aa0bde59.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "À mon avis, le jardin est trop petit.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f5936f10e00ae38847c3b7aa8812ada96d5f81dcf66fd2141f6b792c79a8e3d8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1400012bedb253cea4f1243e0b0f80b5a6c1f7cc00bc5532a9e6ff9e843bb6e9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l02-ex05",
+              "lesson_id": "fra-a2-u11-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Cette rue est moins bruyante que l'autre.",
+                "هذا الشارع أقل ضجيجًا من الشارع الآخر.",
+                "Le bus est aussi pratique que le tram.",
+                "الحافلة مريحة للاستخدام مثل الترام.",
+                "À mon avis, le jardin est trop petit.",
+                "في رأيي، الحديقة صغيرة جدًا.",
+                "Je ne suis pas d'accord avec cette idée.",
+                "لا أتفق مع هذه الفكرة."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0159",
+                  "fra-a2-v0160",
+                  "fra-a2-v0161",
+                  "fra-a2-v0162"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Cette rue est moins bruyante que l'autre.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/0c43b7a4c050a78fddd381bbaad9b375d570099bcd05cb3108f5399c1bad4df2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7936c7748bab5dbeeae4a2d06dc99d0d20a856f33a07728af30af8c8e00fb12f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Le bus est aussi pratique que le tram.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/380a81069785419e8cbabe32eb04e2d6d2e245c7e3dbc6e55c8b80495f701048.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c788049a259895d97ae077a6b584ff060712401bcf305cc61dc6137d6e5e5973.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "À mon avis, le jardin est trop petit.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f5936f10e00ae38847c3b7aa8812ada96d5f81dcf66fd2141f6b792c79a8e3d8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1400012bedb253cea4f1243e0b0f80b5a6c1f7cc00bc5532a9e6ff9e843bb6e9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je ne suis pas d'accord avec cette idée.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/353c0d666e328dfd5b24d4c08033d41e9eaf96874cdea9386498e4e08023c7b9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/76cc5b9a1df42901384963bb9c9097ad4a077fb107c52910427c8fd7d78d380f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l02-ex06",
+              "lesson_id": "fra-a2-u11-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Je pense qu'il est agréable et calme.",
+                "Oui, parce que je prends le métro chaque jour.",
+                "Je ne suis pas d'accord avec cette idée."
+              ],
+              "correct_answer": "Je ne suis pas d'accord avec cette idée.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/353c0d666e328dfd5b24d4c08033d41e9eaf96874cdea9386498e4e08023c7b9.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0162"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "The speaker uses: Je ne suis pas d'accord avec cette idée.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Je ne suis pas d'accord avec cette idée.⁩ — لا أتفق مع هذه الفكرة."
+                },
+                "audio_text": "Je ne suis pas d'accord avec cette idée.",
+                "transcript": "Je ne suis pas d'accord avec cette idée.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/76cc5b9a1df42901384963bb9c9097ad4a077fb107c52910427c8fd7d78d380f.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Je ne suis pas d'accord avec cette idée.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Je pense qu'il est agréable et calme.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/84ffc3b8f20eaebf46d5f62c0e1d0b9c10663a538a49d125b52de880af804dd9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f0a0862d17f90c2ef4a83f69a547cc3246206c164b3d9d77429d45c1f35a7094.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, parce que je prends le métro chaque jour.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8a950d8efa14f70c5721e455022d3699a7da5d8738ee5d67584a08de71a25e26.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5ac7e73ea5df746a680b14d479e3abcccbefd6a821a672e012d848de6c8e9608.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je ne suis pas d'accord avec cette idée.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/353c0d666e328dfd5b24d4c08033d41e9eaf96874cdea9386498e4e08023c7b9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/76cc5b9a1df42901384963bb9c9097ad4a077fb107c52910427c8fd7d78d380f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l02-ex07",
+              "lesson_id": "fra-a2-u11-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Je prends le métro ___ c'est pratique.",
+              "options": [
+                "ou",
+                "mais",
+                "parce que"
+              ],
+              "correct_answer": "parce que",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0160"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "Correct sentence: Je prends le métro parce que c'est pratique.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Je prends le métro ___ c'est pratique.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Je prends le métro parce que c'est pratique.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u11-l02-ex08",
+              "lesson_id": "fra-a2-u11-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Le",
+              "options": [
+                "bus",
+                "est",
+                "aussi",
+                "pratique",
+                "que",
+                "le",
+                "tram",
+                "Le"
+              ],
+              "correct_answer": "Le bus est aussi pratique que le tram",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0160"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "The completed sentence is: Le bus est aussi pratique que le tram.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Le⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Le bus est aussi pratique que le tram.⁩"
+                },
+                "word_order_tokens": [
+                  "Le",
+                  "bus",
+                  "est",
+                  "aussi",
+                  "pratique",
+                  "que",
+                  "le",
+                  "tram"
+                ],
+                "accepted": [
+                  "Le bus est aussi pratique que le tram."
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l02-ex09",
+              "lesson_id": "fra-a2-u11-l02",
+              "type": "true-false",
+              "question": "Read “Cette rue est moins bruyante que l'autre.”. It means: I think it is pleasant and quiet.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0159"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "The target sentence means: This street is less noisy than the other one.",
+                "ar": {
+                  "question": "اقرأ «⁨Cette rue est moins bruyante que l'autre.⁩». معناها: أعتقد أنه لطيف وهادئ.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هذا الشارع أقل ضجيجًا من الشارع الآخر."
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u11-l02-ex10",
+              "lesson_id": "fra-a2-u11-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Are you going to call the centre today?",
+              "options": [
+                "Oui, je voudrais connaître les horaires.",
+                "Qu'est-ce que tu vas faire demain ?",
+                "Je vais réserver une salle pour notre réunion.",
+                "Tu vas appeler le centre aujourd'hui ?"
+              ],
+              "correct_answer": "Tu vas appeler le centre aujourd'hui ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0138"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "The expression means: Are you going to call the centre today?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل ستتصلين بالمركز اليوم؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Tu vas appeler le centre aujourd'hui ?⁩ — هل ستتصلين بالمركز اليوم؟"
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u11-l02-ex11",
+              "lesson_id": "fra-a2-u11-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, I would like to know the opening hours.",
+              "options": [
+                "Qu'est-ce que tu vas faire demain ?",
+                "Je vais réserver une salle pour notre réunion.",
+                "Tu vas appeler le centre aujourd'hui ?",
+                "Oui, je voudrais connaître les horaires."
+              ],
+              "correct_answer": "Oui, je voudrais connaître les horaires.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0139"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "The expression means: Yes, I would like to know the opening hours.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، أود معرفة أوقات العمل.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Oui, je voudrais connaître les horaires.⁩ — نعم، أود معرفة أوقات العمل."
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u11-l02-ex12",
+              "lesson_id": "fra-a2-u11-l02",
+              "type": "speak",
+              "question": "Say: Oui, mais il est moins bien desservi.",
+              "options": [
+                "Oui, mais il est moins bien desservi."
+              ],
+              "correct_answer": "Oui, mais il est moins bien desservi.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bef4b49df935a27f2672b8e99f8445961bf2866fde85b186a246c028d4a4c7e2.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0154"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Oui, mais il est moins bien desservi.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Oui, mais il est moins bien desservi.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5b044c80ea33af6fbced8f275f1ab9a7d01b73fc03fa0c6f95eecfd5b2b5e0c3.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Oui, mais il est moins bien desservi.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "fra-a2-u11-l03",
+          "unit_id": "fra-a2-u11",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "Communiquer — Opinions et choix",
+          "description": "Use the expressions in a short polite conversation. Introduce an opinion with je pense que or je trouve que + a statement. Compare with plus/moins/aussi + adjective + que. Use parce que for a reason and mais to acknowledge a different point.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. قدّم الرأي بعبارة ⁨je pense que⁩ أو ⁨je trouve que⁩ تتبعها جملة. للمقارنة استخدم ⁨plus⁩ أو ⁨moins⁩ أو ⁨aussi⁩ ثم الصفة ثم ⁨que.⁩ علّل بـ ⁨parce que⁩ وأضف وجهة نظر مختلفة بـ ⁨mais.⁩",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "fra-a2-v0163",
+            "fra-a2-v0164",
+            "fra-a2-v0165"
+          ],
+          "exercises": [
+            {
+              "id": "fra-a2-u11-l03-ex01",
+              "lesson_id": "fra-a2-u11-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Why do you prefer this solution?",
+              "options": [
+                "Je trouve que ce logement est trop cher.",
+                "Pourquoi préfères-tu cette solution ?",
+                "Je trouve que le prix est raisonnable.",
+                "Il est plus calme que le centre-ville ?"
+              ],
+              "correct_answer": "Pourquoi préfères-tu cette solution ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0163"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "The expression matches the situation: Why do you prefer this solution?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: لماذا تفضل هذا الحل؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Pourquoi préfères-tu cette solution ?⁩ — لماذا تفضل هذا الحل؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Je trouve que ce logement est trop cher.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1aa88f6130eb04a693c7ea76c44fc93c591385abc1f0f244a15e7d4531b8db5f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f65820a2535b588f1ec96d0e37e45764039e6bf3e89f5c100185daea0cc52eca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Pourquoi préfères-tu cette solution ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/60ae23f441e9fc035814d4361ba8a5e219232ebdbfb2798fbe6ddd4dc75f46f7.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2b40da506f6f2fa37f20af5bacc470a5ba6cbdd80c70b03b8ef25bbcb030a47b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je trouve que le prix est raisonnable.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7e0668d90a12f062e6d0b1f822979681e796df53ea38265698a56ce3a7d81f85.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/66a2e2dc1002fcaae84d33a8440c952048ed97783404b0eaccc6f908017859aa.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Il est plus calme que le centre-ville ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a9ef4c961f3a78f5ed81f9aa965162e91e6a43dc75d24a17aef5444946a74a27.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/908db8410139c846731472c57f478790e7120d6964c1c20aad056c15868d0adb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l03-ex02",
+              "lesson_id": "fra-a2-u11-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Je pense qu'il est agréable et calme.",
+                "Je trouve que le prix est raisonnable.",
+                "Oui, parce que je prends le métro chaque jour."
+              ],
+              "correct_answer": "Je trouve que le prix est raisonnable.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7e0668d90a12f062e6d0b1f822979681e796df53ea38265698a56ce3a7d81f85.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0164"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "The recording says: Je trouve que le prix est raisonnable.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Je trouve que le prix est raisonnable.⁩ — أرى أن السعر معقول."
+                },
+                "audio_text": "Je trouve que le prix est raisonnable.",
+                "transcript": "Je trouve que le prix est raisonnable.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/66a2e2dc1002fcaae84d33a8440c952048ed97783404b0eaccc6f908017859aa.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Je trouve que le prix est raisonnable.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Je pense qu'il est agréable et calme.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/84ffc3b8f20eaebf46d5f62c0e1d0b9c10663a538a49d125b52de880af804dd9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f0a0862d17f90c2ef4a83f69a547cc3246206c164b3d9d77429d45c1f35a7094.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je trouve que le prix est raisonnable.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7e0668d90a12f062e6d0b1f822979681e796df53ea38265698a56ce3a7d81f85.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/66a2e2dc1002fcaae84d33a8440c952048ed97783404b0eaccc6f908017859aa.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, parce que je prends le métro chaque jour.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8a950d8efa14f70c5721e455022d3699a7da5d8738ee5d67584a08de71a25e26.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5ac7e73ea5df746a680b14d479e3abcccbefd6a821a672e012d848de6c8e9608.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l03-ex03",
+              "lesson_id": "fra-a2-u11-l03",
+              "type": "fill-blank",
+              "question": "Complete: Je prends le métro ___ c'est pratique.",
+              "options": [
+                "parce que",
+                "mais",
+                "ou"
+              ],
+              "correct_answer": "parce que",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0163"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "Correct sentence: Je prends le métro parce que c'est pratique.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Je prends le métro ___ c'est pratique.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Je prends le métro parce que c'est pratique.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u11-l03-ex04",
+              "lesson_id": "fra-a2-u11-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: We have different opinions, but we can discuss them.",
+              "options": [
+                "Que penses-tu de ce quartier ?",
+                "Oui, mais il est moins bien desservi.",
+                "Nous avons des avis différents, mais nous pouvons discuter."
+              ],
+              "correct_answer": "Nous avons des avis différents, mais nous pouvons discuter.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0165"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "This sentence expresses: We have different opinions, but we can discuss them.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: لدينا آراء مختلفة، لكن يمكننا مناقشتها.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Nous avons des avis différents, mais nous pouvons discuter.⁩ — لدينا آراء مختلفة، لكن يمكننا مناقشتها."
+                },
+                "option_audio": [
+                  {
+                    "text": "Que penses-tu de ce quartier ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4c8aa9251fafaf96af5648e690847c988e79bdc29be20ee117d965cc57c70b66.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e14cb7623a5f3fee734eec137c3ab8db39104a29c8f7b6fd332b867b0b1804a3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, mais il est moins bien desservi.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bef4b49df935a27f2672b8e99f8445961bf2866fde85b186a246c028d4a4c7e2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5b044c80ea33af6fbced8f275f1ab9a7d01b73fc03fa0c6f95eecfd5b2b5e0c3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Nous avons des avis différents, mais nous pouvons discuter.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/907ec44888eca2f2cd1a75d0e2b4cd32383bcc57744db1197da29348c34ad9c6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c922ce39dcd3d3db677feb481179b9f1f8cba9bc2ce1b1b0af15e950aa0bde59.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l03-ex05",
+              "lesson_id": "fra-a2-u11-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Pourquoi préfères-tu cette solution ?",
+                "لماذا تفضل هذا الحل؟",
+                "Je trouve que le prix est raisonnable.",
+                "أرى أن السعر معقول.",
+                "Nous avons des avis différents, mais nous pouvons discuter.",
+                "لدينا آراء مختلفة، لكن يمكننا مناقشتها.",
+                "Que penses-tu de ce quartier ?",
+                "ما رأيك في هذا الحي؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0163",
+                  "fra-a2-v0164",
+                  "fra-a2-v0165",
+                  "fra-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Pourquoi préfères-tu cette solution ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/60ae23f441e9fc035814d4361ba8a5e219232ebdbfb2798fbe6ddd4dc75f46f7.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2b40da506f6f2fa37f20af5bacc470a5ba6cbdd80c70b03b8ef25bbcb030a47b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je trouve que le prix est raisonnable.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7e0668d90a12f062e6d0b1f822979681e796df53ea38265698a56ce3a7d81f85.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/66a2e2dc1002fcaae84d33a8440c952048ed97783404b0eaccc6f908017859aa.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Nous avons des avis différents, mais nous pouvons discuter.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/907ec44888eca2f2cd1a75d0e2b4cd32383bcc57744db1197da29348c34ad9c6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c922ce39dcd3d3db677feb481179b9f1f8cba9bc2ce1b1b0af15e950aa0bde59.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Que penses-tu de ce quartier ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4c8aa9251fafaf96af5648e690847c988e79bdc29be20ee117d965cc57c70b66.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e14cb7623a5f3fee734eec137c3ab8db39104a29c8f7b6fd332b867b0b1804a3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l03-ex06",
+              "lesson_id": "fra-a2-u11-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Oui, parce que je prends le métro chaque jour.",
+                "Le bus est aussi pratique que le tram.",
+                "Que penses-tu de ce quartier ?"
+              ],
+              "correct_answer": "Que penses-tu de ce quartier ?",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4c8aa9251fafaf96af5648e690847c988e79bdc29be20ee117d965cc57c70b66.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "The speaker uses: Que penses-tu de ce quartier ?",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Que penses-tu de ce quartier ?⁩ — ما رأيك في هذا الحي؟"
+                },
+                "audio_text": "Que penses-tu de ce quartier ?",
+                "transcript": "Que penses-tu de ce quartier ?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e14cb7623a5f3fee734eec137c3ab8db39104a29c8f7b6fd332b867b0b1804a3.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Que penses-tu de ce quartier ?",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Oui, parce que je prends le métro chaque jour.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8a950d8efa14f70c5721e455022d3699a7da5d8738ee5d67584a08de71a25e26.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5ac7e73ea5df746a680b14d479e3abcccbefd6a821a672e012d848de6c8e9608.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Le bus est aussi pratique que le tram.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/380a81069785419e8cbabe32eb04e2d6d2e245c7e3dbc6e55c8b80495f701048.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c788049a259895d97ae077a6b584ff060712401bcf305cc61dc6137d6e5e5973.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Que penses-tu de ce quartier ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4c8aa9251fafaf96af5648e690847c988e79bdc29be20ee117d965cc57c70b66.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e14cb7623a5f3fee734eec137c3ab8db39104a29c8f7b6fd332b867b0b1804a3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l03-ex07",
+              "lesson_id": "fra-a2-u11-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Le bus est ___ pratique que le tram.",
+              "options": [
+                "très",
+                "beaucoup",
+                "aussi"
+              ],
+              "correct_answer": "aussi",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0164"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "Correct sentence: Le bus est aussi pratique que le tram.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Le bus est ___ pratique que le tram.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Le bus est aussi pratique que le tram.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u11-l03-ex08",
+              "lesson_id": "fra-a2-u11-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Je",
+              "options": [
+                "trouve",
+                "que",
+                "le",
+                "prix",
+                "est",
+                "raisonnable",
+                "Je"
+              ],
+              "correct_answer": "Je trouve que le prix est raisonnable",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0164"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "The completed sentence is: Je trouve que le prix est raisonnable.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Je⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Je trouve que le prix est raisonnable.⁩"
+                },
+                "word_order_tokens": [
+                  "Je",
+                  "trouve",
+                  "que",
+                  "le",
+                  "prix",
+                  "est",
+                  "raisonnable"
+                ],
+                "accepted": [
+                  "Je trouve que le prix est raisonnable."
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l03-ex09",
+              "lesson_id": "fra-a2-u11-l03",
+              "type": "true-false",
+              "question": "Read “Pourquoi préfères-tu cette solution ?”. It means: Why do you prefer this solution?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0163"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "The target sentence means: Why do you prefer this solution?",
+                "ar": {
+                  "question": "اقرأ «⁨Pourquoi pr⁩é⁨f⁩è⁨res-tu cette solution ?⁩». معناها: لماذا تفضل هذا الحل؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: لماذا تفضل هذا الحل؟"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u11-l03-ex10",
+              "lesson_id": "fra-a2-u11-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: What are you going to do tomorrow?",
+              "options": [
+                "Je vais réserver une salle pour notre réunion.",
+                "Tu vas appeler le centre aujourd'hui ?",
+                "Oui, je voudrais connaître les horaires.",
+                "Qu'est-ce que tu vas faire demain ?"
+              ],
+              "correct_answer": "Qu'est-ce que tu vas faire demain ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0136"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "The expression means: What are you going to do tomorrow?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: ماذا ستفعلين غدًا؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Qu'est-ce que tu vas faire demain ?⁩ — ماذا ستفعلين غدًا؟"
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u11-l03-ex11",
+              "lesson_id": "fra-a2-u11-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I am going to book a room for our meeting.",
+              "options": [
+                "Tu vas appeler le centre aujourd'hui ?",
+                "Oui, je voudrais connaître les horaires.",
+                "Qu'est-ce que tu vas faire demain ?",
+                "Je vais réserver une salle pour notre réunion."
+              ],
+              "correct_answer": "Je vais réserver une salle pour notre réunion.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0137"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "The expression means: I am going to book a room for our meeting.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: سأحجز قاعة لاجتماعنا.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Je vais réserver une salle pour notre réunion.⁩ — سأحجز قاعة لاجتماعنا."
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u11-l03-ex12",
+              "lesson_id": "fra-a2-u11-l03",
+              "type": "speak",
+              "question": "Say: Je suis d'accord, cherchons une autre option.",
+              "options": [
+                "Je suis d'accord, cherchons une autre option."
+              ],
+              "correct_answer": "Je suis d'accord, cherchons une autre option.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1f006c26c9cb4e745aab136897bfdfc2f1ecbf0820d29c2c9fea036a48a084e5.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0158"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Je suis d'accord, cherchons une autre option.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Je suis d'accord, cherchons une autre option.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/639ebad8c24482d54f6bdab92df0ed0b7762bdb057a9b4b9a5e6fa4da11ada02.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Je suis d'accord, cherchons une autre option.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "fra-a2-u11-l04",
+          "unit_id": "fra-a2-u11",
+          "title": "Unit 11 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "Bilan — Opinions et choix",
+          "description": "Use the unit language in a mixed practical check. Introduce an opinion with je pense que or je trouve que + a statement. Compare with plus/moins/aussi + adjective + que. Use parce que for a reason and mais to acknowledge a different point.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. قدّم الرأي بعبارة ⁨je pense que⁩ أو ⁨je trouve que⁩ تتبعها جملة. للمقارنة استخدم ⁨plus⁩ أو ⁨moins⁩ أو ⁨aussi⁩ ثم الصفة ثم ⁨que.⁩ علّل بـ ⁨parce que⁩ وأضف وجهة نظر مختلفة بـ ⁨mais.⁩",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "fra-a2-u11-l04-ex01",
+              "lesson_id": "fra-a2-u11-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: What do you think of this neighbourhood?",
+              "options": [
+                "Que penses-tu de ce quartier ?",
+                "Je pense qu'il est agréable et calme.",
+                "Oui, parce que je prends le métro chaque jour.",
+                "Le bus est aussi pratique que le tram."
+              ],
+              "correct_answer": "Que penses-tu de ce quartier ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "The expression matches the situation: What do you think of this neighbourhood?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: ما رأيك في هذا الحي؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Que penses-tu de ce quartier ?⁩ — ما رأيك في هذا الحي؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Que penses-tu de ce quartier ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4c8aa9251fafaf96af5648e690847c988e79bdc29be20ee117d965cc57c70b66.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e14cb7623a5f3fee734eec137c3ab8db39104a29c8f7b6fd332b867b0b1804a3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je pense qu'il est agréable et calme.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/84ffc3b8f20eaebf46d5f62c0e1d0b9c10663a538a49d125b52de880af804dd9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f0a0862d17f90c2ef4a83f69a547cc3246206c164b3d9d77429d45c1f35a7094.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, parce que je prends le métro chaque jour.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8a950d8efa14f70c5721e455022d3699a7da5d8738ee5d67584a08de71a25e26.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5ac7e73ea5df746a680b14d479e3abcccbefd6a821a672e012d848de6c8e9608.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Le bus est aussi pratique que le tram.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/380a81069785419e8cbabe32eb04e2d6d2e245c7e3dbc6e55c8b80495f701048.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c788049a259895d97ae077a6b584ff060712401bcf305cc61dc6137d6e5e5973.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l04-ex02",
+              "lesson_id": "fra-a2-u11-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Je trouve que ce logement est trop cher.",
+                "Oui, mais il est moins bien desservi.",
+                "À mon avis, le jardin est trop petit."
+              ],
+              "correct_answer": "Oui, mais il est moins bien desservi.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bef4b49df935a27f2672b8e99f8445961bf2866fde85b186a246c028d4a4c7e2.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0154"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "The recording says: Oui, mais il est moins bien desservi.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Oui, mais il est moins bien desservi.⁩ — نعم، لكن وسائل النقل فيه أقل توافرًا."
+                },
+                "audio_text": "Oui, mais il est moins bien desservi.",
+                "transcript": "Oui, mais il est moins bien desservi.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5b044c80ea33af6fbced8f275f1ab9a7d01b73fc03fa0c6f95eecfd5b2b5e0c3.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Oui, mais il est moins bien desservi.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Je trouve que ce logement est trop cher.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1aa88f6130eb04a693c7ea76c44fc93c591385abc1f0f244a15e7d4531b8db5f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f65820a2535b588f1ec96d0e37e45764039e6bf3e89f5c100185daea0cc52eca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, mais il est moins bien desservi.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bef4b49df935a27f2672b8e99f8445961bf2866fde85b186a246c028d4a4c7e2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5b044c80ea33af6fbced8f275f1ab9a7d01b73fc03fa0c6f95eecfd5b2b5e0c3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "À mon avis, le jardin est trop petit.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f5936f10e00ae38847c3b7aa8812ada96d5f81dcf66fd2141f6b792c79a8e3d8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1400012bedb253cea4f1243e0b0f80b5a6c1f7cc00bc5532a9e6ff9e843bb6e9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l04-ex03",
+              "lesson_id": "fra-a2-u11-l04",
+              "type": "fill-blank",
+              "question": "Complete: Le bus est ___ pratique que le tram.",
+              "options": [
+                "aussi",
+                "beaucoup",
+                "très"
+              ],
+              "correct_answer": "aussi",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "Correct sentence: Le bus est aussi pratique que le tram.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Le bus est ___ pratique que le tram.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Le bus est aussi pratique que le tram.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u11-l04-ex04",
+              "lesson_id": "fra-a2-u11-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Yes, because I take the metro every day.",
+              "options": [
+                "Je trouve que ce logement est trop cher.",
+                "Le bus est aussi pratique que le tram.",
+                "Oui, parce que je prends le métro chaque jour."
+              ],
+              "correct_answer": "Oui, parce que je prends le métro chaque jour.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0156"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "This sentence expresses: Yes, because I take the metro every day.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: نعم، لأنني أستقل المترو يوميًا.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Oui, parce que je prends le métro chaque jour.⁩ — نعم، لأنني أستقل المترو يوميًا."
+                },
+                "option_audio": [
+                  {
+                    "text": "Je trouve que ce logement est trop cher.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1aa88f6130eb04a693c7ea76c44fc93c591385abc1f0f244a15e7d4531b8db5f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f65820a2535b588f1ec96d0e37e45764039e6bf3e89f5c100185daea0cc52eca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Le bus est aussi pratique que le tram.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/380a81069785419e8cbabe32eb04e2d6d2e245c7e3dbc6e55c8b80495f701048.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c788049a259895d97ae077a6b584ff060712401bcf305cc61dc6137d6e5e5973.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, parce que je prends le métro chaque jour.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8a950d8efa14f70c5721e455022d3699a7da5d8738ee5d67584a08de71a25e26.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5ac7e73ea5df746a680b14d479e3abcccbefd6a821a672e012d848de6c8e9608.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l04-ex05",
+              "lesson_id": "fra-a2-u11-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Que penses-tu de ce quartier ?",
+                "ما رأيك في هذا الحي؟",
+                "Oui, mais il est moins bien desservi.",
+                "نعم، لكن وسائل النقل فيه أقل توافرًا.",
+                "Oui, parce que je prends le métro chaque jour.",
+                "نعم، لأنني أستقل المترو يوميًا.",
+                "Cette rue est moins bruyante que l'autre.",
+                "هذا الشارع أقل ضجيجًا من الشارع الآخر."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0151",
+                  "fra-a2-v0154",
+                  "fra-a2-v0156",
+                  "fra-a2-v0159"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Que penses-tu de ce quartier ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4c8aa9251fafaf96af5648e690847c988e79bdc29be20ee117d965cc57c70b66.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e14cb7623a5f3fee734eec137c3ab8db39104a29c8f7b6fd332b867b0b1804a3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, mais il est moins bien desservi.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bef4b49df935a27f2672b8e99f8445961bf2866fde85b186a246c028d4a4c7e2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5b044c80ea33af6fbced8f275f1ab9a7d01b73fc03fa0c6f95eecfd5b2b5e0c3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, parce que je prends le métro chaque jour.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8a950d8efa14f70c5721e455022d3699a7da5d8738ee5d67584a08de71a25e26.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5ac7e73ea5df746a680b14d479e3abcccbefd6a821a672e012d848de6c8e9608.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Cette rue est moins bruyante que l'autre.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/0c43b7a4c050a78fddd381bbaad9b375d570099bcd05cb3108f5399c1bad4df2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7936c7748bab5dbeeae4a2d06dc99d0d20a856f33a07728af30af8c8e00fb12f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l04-ex06",
+              "lesson_id": "fra-a2-u11-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Je trouve que le prix est raisonnable.",
+                "Il est plus calme que le centre-ville ?",
+                "Cette rue est moins bruyante que l'autre."
+              ],
+              "correct_answer": "Cette rue est moins bruyante que l'autre.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/0c43b7a4c050a78fddd381bbaad9b375d570099bcd05cb3108f5399c1bad4df2.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0159"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "The speaker uses: Cette rue est moins bruyante que l'autre.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Cette rue est moins bruyante que l'autre.⁩ — هذا الشارع أقل ضجيجًا من الشارع الآخر."
+                },
+                "audio_text": "Cette rue est moins bruyante que l'autre.",
+                "transcript": "Cette rue est moins bruyante que l'autre.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7936c7748bab5dbeeae4a2d06dc99d0d20a856f33a07728af30af8c8e00fb12f.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Cette rue est moins bruyante que l'autre.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Je trouve que le prix est raisonnable.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7e0668d90a12f062e6d0b1f822979681e796df53ea38265698a56ce3a7d81f85.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/66a2e2dc1002fcaae84d33a8440c952048ed97783404b0eaccc6f908017859aa.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Il est plus calme que le centre-ville ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a9ef4c961f3a78f5ed81f9aa965162e91e6a43dc75d24a17aef5444946a74a27.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/908db8410139c846731472c57f478790e7120d6964c1c20aad056c15868d0adb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Cette rue est moins bruyante que l'autre.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/0c43b7a4c050a78fddd381bbaad9b375d570099bcd05cb3108f5399c1bad4df2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7936c7748bab5dbeeae4a2d06dc99d0d20a856f33a07728af30af8c8e00fb12f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l04-ex07",
+              "lesson_id": "fra-a2-u11-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Je pense ___ ce quartier est agréable.",
+              "options": [
+                "où",
+                "qui",
+                "que"
+              ],
+              "correct_answer": "que",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0154"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "Correct sentence: Je pense que ce quartier est agréable.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Je pense ___ ce quartier est agréable.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Je pense que ce quartier est agréable.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u11-l04-ex08",
+              "lesson_id": "fra-a2-u11-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Nous",
+              "options": [
+                "avons",
+                "des",
+                "avis",
+                "différents",
+                "mais",
+                "nous",
+                "pouvons",
+                "discuter",
+                "Nous"
+              ],
+              "correct_answer": "Nous avons des avis différents mais nous pouvons discuter",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0165"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "The completed sentence is: Nous avons des avis différents, mais nous pouvons discuter.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Nous⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Nous avons des avis différents, mais nous pouvons discuter.⁩"
+                },
+                "word_order_tokens": [
+                  "Nous",
+                  "avons",
+                  "des",
+                  "avis",
+                  "différents",
+                  "mais",
+                  "nous",
+                  "pouvons",
+                  "discuter"
+                ],
+                "accepted": [
+                  "Nous avons des avis différents, mais nous pouvons discuter."
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u11-l04-ex09",
+              "lesson_id": "fra-a2-u11-l04",
+              "type": "true-false",
+              "question": "Read “Que penses-tu de ce quartier ?”. It means: This street is less noisy than the other one.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0151"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "The target sentence means: What do you think of this neighbourhood?",
+                "ar": {
+                  "question": "اقرأ «⁨Que penses-tu de ce quartier ?⁩». معناها: هذا الشارع أقل ضجيجًا من الشارع الآخر.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: ما رأيك في هذا الحي؟"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u11-l04-ex10",
+              "lesson_id": "fra-a2-u11-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Are you going to call the centre today?",
+              "options": [
+                "Oui, je voudrais connaître les horaires.",
+                "Qu'est-ce que tu vas faire demain ?",
+                "Je vais réserver une salle pour notre réunion.",
+                "Tu vas appeler le centre aujourd'hui ?"
+              ],
+              "correct_answer": "Tu vas appeler le centre aujourd'hui ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0138"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd2",
+                "feedback": "The expression means: Are you going to call the centre today?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل ستتصلين بالمركز اليوم؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Tu vas appeler le centre aujourd'hui ?⁩ — هل ستتصلين بالمركز اليوم؟"
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u11-l04-ex11",
+              "lesson_id": "fra-a2-u11-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, I would like to know the opening hours.",
+              "options": [
+                "Qu'est-ce que tu vas faire demain ?",
+                "Je vais réserver une salle pour notre réunion.",
+                "Tu vas appeler le centre aujourd'hui ?",
+                "Oui, je voudrais connaître les horaires."
+              ],
+              "correct_answer": "Oui, je voudrais connaître les horaires.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0139"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u11-cd3",
+                "feedback": "The expression means: Yes, I would like to know the opening hours.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، أود معرفة أوقات العمل.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Oui, je voudrais connaître les horaires.⁩ — نعم، أود معرفة أوقات العمل."
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u11-l04-ex12",
+              "lesson_id": "fra-a2-u11-l04",
+              "type": "speak",
+              "question": "Say: Nous avons des avis différents, mais nous pouvons discuter.",
+              "options": [
+                "Nous avons des avis différents, mais nous pouvons discuter."
+              ],
+              "correct_answer": "Nous avons des avis différents, mais nous pouvons discuter.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/907ec44888eca2f2cd1a75d0e2b4cd32383bcc57744db1197da29348c34ad9c6.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0165"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "fra-a2-u11-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Nous avons des avis différents, mais nous pouvons discuter.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Nous avons des avis différents, mais nous pouvons discuter.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c922ce39dcd3d3db677feb481179b9f1f8cba9bc2ce1b1b0af15e950aa0bde59.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Nous avons des avis différents, mais nous pouvons discuter.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "fra-a2-v0136",
+        "fra-a2-v0137",
+        "fra-a2-v0138",
+        "fra-a2-v0139"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "fra-a2-v0151",
+      "course_id": "french-a2",
+      "word": "Que penses-tu de ce quartier ?",
+      "translation": "What do you think of this neighbourhood?",
+      "translation_ar": "ما رأيك في هذا الحي؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Que penses-tu de ce quartier ?",
+      "example_translation": "What do you think of this neighbourhood?",
+      "example_translation_ar": "ما رأيك في هذا الحي؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4c8aa9251fafaf96af5648e690847c988e79bdc29be20ee117d965cc57c70b66.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 151,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e14cb7623a5f3fee734eec137c3ab8db39104a29c8f7b6fd332b867b0b1804a3.mp3"
+    },
+    {
+      "id": "fra-a2-v0152",
+      "course_id": "french-a2",
+      "word": "Je pense qu'il est agréable et calme.",
+      "translation": "I think it is pleasant and quiet.",
+      "translation_ar": "أعتقد أنه لطيف وهادئ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Je pense qu'il est agréable et calme.",
+      "example_translation": "I think it is pleasant and quiet.",
+      "example_translation_ar": "أعتقد أنه لطيف وهادئ.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/84ffc3b8f20eaebf46d5f62c0e1d0b9c10663a538a49d125b52de880af804dd9.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 152,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f0a0862d17f90c2ef4a83f69a547cc3246206c164b3d9d77429d45c1f35a7094.mp3"
+    },
+    {
+      "id": "fra-a2-v0153",
+      "course_id": "french-a2",
+      "word": "Il est plus calme que le centre-ville ?",
+      "translation": "Is it quieter than the city centre?",
+      "translation_ar": "هل هو أهدأ من وسط المدينة؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Il est plus calme que le centre-ville ?",
+      "example_translation": "Is it quieter than the city centre?",
+      "example_translation_ar": "هل هو أهدأ من وسط المدينة؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a9ef4c961f3a78f5ed81f9aa965162e91e6a43dc75d24a17aef5444946a74a27.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 153,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/908db8410139c846731472c57f478790e7120d6964c1c20aad056c15868d0adb.mp3"
+    },
+    {
+      "id": "fra-a2-v0154",
+      "course_id": "french-a2",
+      "word": "Oui, mais il est moins bien desservi.",
+      "translation": "Yes, but it has fewer transport connections.",
+      "translation_ar": "نعم، لكن وسائل النقل فيه أقل توافرًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Oui, mais il est moins bien desservi.",
+      "example_translation": "Yes, but it has fewer transport connections.",
+      "example_translation_ar": "نعم، لكن وسائل النقل فيه أقل توافرًا.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bef4b49df935a27f2672b8e99f8445961bf2866fde85b186a246c028d4a4c7e2.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 154,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5b044c80ea33af6fbced8f275f1ab9a7d01b73fc03fa0c6f95eecfd5b2b5e0c3.mp3"
+    },
+    {
+      "id": "fra-a2-v0155",
+      "course_id": "french-a2",
+      "word": "Tu préfères habiter près du métro ?",
+      "translation": "Do you prefer to live near the metro?",
+      "translation_ar": "هل تفضلين السكن قرب المترو؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Tu préfères habiter près du métro ?",
+      "example_translation": "Do you prefer to live near the metro?",
+      "example_translation_ar": "هل تفضلين السكن قرب المترو؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4a755cc240b4cecc0feaf3bca7220be75474c8232c09e3ee49e3eb7a3df62ebd.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 155,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a666f195cb777e720349ea536e91f98de1799023421dcef428b60c08db1c6eb3.mp3"
+    },
+    {
+      "id": "fra-a2-v0156",
+      "course_id": "french-a2",
+      "word": "Oui, parce que je prends le métro chaque jour.",
+      "translation": "Yes, because I take the metro every day.",
+      "translation_ar": "نعم، لأنني أستقل المترو يوميًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Oui, parce que je prends le métro chaque jour.",
+      "example_translation": "Yes, because I take the metro every day.",
+      "example_translation_ar": "نعم، لأنني أستقل المترو يوميًا.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8a950d8efa14f70c5721e455022d3699a7da5d8738ee5d67584a08de71a25e26.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 156,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5ac7e73ea5df746a680b14d479e3abcccbefd6a821a672e012d848de6c8e9608.mp3"
+    },
+    {
+      "id": "fra-a2-v0157",
+      "course_id": "french-a2",
+      "word": "Je trouve que ce logement est trop cher.",
+      "translation": "I think this accommodation is too expensive.",
+      "translation_ar": "أرى أن هذا المسكن باهظ الثمن.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Je trouve que ce logement est trop cher.",
+      "example_translation": "I think this accommodation is too expensive.",
+      "example_translation_ar": "أرى أن هذا المسكن باهظ الثمن.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1aa88f6130eb04a693c7ea76c44fc93c591385abc1f0f244a15e7d4531b8db5f.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 157,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f65820a2535b588f1ec96d0e37e45764039e6bf3e89f5c100185daea0cc52eca.mp3"
+    },
+    {
+      "id": "fra-a2-v0158",
+      "course_id": "french-a2",
+      "word": "Je suis d'accord, cherchons une autre option.",
+      "translation": "I agree; let's look for another option.",
+      "translation_ar": "أتفق معك، فلنبحث عن خيار آخر.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Je suis d'accord, cherchons une autre option.",
+      "example_translation": "I agree; let's look for another option.",
+      "example_translation_ar": "أتفق معك، فلنبحث عن خيار آخر.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1f006c26c9cb4e745aab136897bfdfc2f1ecbf0820d29c2c9fea036a48a084e5.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 158,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/639ebad8c24482d54f6bdab92df0ed0b7762bdb057a9b4b9a5e6fa4da11ada02.mp3"
+    },
+    {
+      "id": "fra-a2-v0159",
+      "course_id": "french-a2",
+      "word": "Cette rue est moins bruyante que l'autre.",
+      "translation": "This street is less noisy than the other one.",
+      "translation_ar": "هذا الشارع أقل ضجيجًا من الشارع الآخر.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Cette rue est moins bruyante que l'autre.",
+      "example_translation": "This street is less noisy than the other one.",
+      "example_translation_ar": "هذا الشارع أقل ضجيجًا من الشارع الآخر.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/0c43b7a4c050a78fddd381bbaad9b375d570099bcd05cb3108f5399c1bad4df2.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 159,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7936c7748bab5dbeeae4a2d06dc99d0d20a856f33a07728af30af8c8e00fb12f.mp3"
+    },
+    {
+      "id": "fra-a2-v0160",
+      "course_id": "french-a2",
+      "word": "Le bus est aussi pratique que le tram.",
+      "translation": "The bus is as convenient as the tram.",
+      "translation_ar": "الحافلة مريحة للاستخدام مثل الترام.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Le bus est aussi pratique que le tram.",
+      "example_translation": "The bus is as convenient as the tram.",
+      "example_translation_ar": "الحافلة مريحة للاستخدام مثل الترام.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/380a81069785419e8cbabe32eb04e2d6d2e245c7e3dbc6e55c8b80495f701048.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 160,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c788049a259895d97ae077a6b584ff060712401bcf305cc61dc6137d6e5e5973.mp3"
+    },
+    {
+      "id": "fra-a2-v0161",
+      "course_id": "french-a2",
+      "word": "À mon avis, le jardin est trop petit.",
+      "translation": "In my opinion, the garden is too small.",
+      "translation_ar": "في رأيي، الحديقة صغيرة جدًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "À mon avis, le jardin est trop petit.",
+      "example_translation": "In my opinion, the garden is too small.",
+      "example_translation_ar": "في رأيي، الحديقة صغيرة جدًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f5936f10e00ae38847c3b7aa8812ada96d5f81dcf66fd2141f6b792c79a8e3d8.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 161,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1400012bedb253cea4f1243e0b0f80b5a6c1f7cc00bc5532a9e6ff9e843bb6e9.mp3"
+    },
+    {
+      "id": "fra-a2-v0162",
+      "course_id": "french-a2",
+      "word": "Je ne suis pas d'accord avec cette idée.",
+      "translation": "I do not agree with this idea.",
+      "translation_ar": "لا أتفق مع هذه الفكرة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Je ne suis pas d'accord avec cette idée.",
+      "example_translation": "I do not agree with this idea.",
+      "example_translation_ar": "لا أتفق مع هذه الفكرة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/353c0d666e328dfd5b24d4c08033d41e9eaf96874cdea9386498e4e08023c7b9.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 162,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/76cc5b9a1df42901384963bb9c9097ad4a077fb107c52910427c8fd7d78d380f.mp3"
+    },
+    {
+      "id": "fra-a2-v0163",
+      "course_id": "french-a2",
+      "word": "Pourquoi préfères-tu cette solution ?",
+      "translation": "Why do you prefer this solution?",
+      "translation_ar": "لماذا تفضل هذا الحل؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Pourquoi préfères-tu cette solution ?",
+      "example_translation": "Why do you prefer this solution?",
+      "example_translation_ar": "لماذا تفضل هذا الحل؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/60ae23f441e9fc035814d4361ba8a5e219232ebdbfb2798fbe6ddd4dc75f46f7.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 163,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2b40da506f6f2fa37f20af5bacc470a5ba6cbdd80c70b03b8ef25bbcb030a47b.mp3"
+    },
+    {
+      "id": "fra-a2-v0164",
+      "course_id": "french-a2",
+      "word": "Je trouve que le prix est raisonnable.",
+      "translation": "I think the price is reasonable.",
+      "translation_ar": "أرى أن السعر معقول.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Je trouve que le prix est raisonnable.",
+      "example_translation": "I think the price is reasonable.",
+      "example_translation_ar": "أرى أن السعر معقول.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/7e0668d90a12f062e6d0b1f822979681e796df53ea38265698a56ce3a7d81f85.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 164,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/66a2e2dc1002fcaae84d33a8440c952048ed97783404b0eaccc6f908017859aa.mp3"
+    },
+    {
+      "id": "fra-a2-v0165",
+      "course_id": "french-a2",
+      "word": "Nous avons des avis différents, mais nous pouvons discuter.",
+      "translation": "We have different opinions, but we can discuss them.",
+      "translation_ar": "لدينا آراء مختلفة، لكن يمكننا مناقشتها.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Nous avons des avis différents, mais nous pouvons discuter.",
+      "example_translation": "We have different opinions, but we can discuss them.",
+      "example_translation_ar": "لدينا آراء مختلفة، لكن يمكننا مناقشتها.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/907ec44888eca2f2cd1a75d0e2b4cd32383bcc57744db1197da29348c34ad9c6.mp3",
+      "tags": [
+        "a2",
+        "unit11",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 165,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/c922ce39dcd3d3db677feb481179b9f1f8cba9bc2ce1b1b0af15e950aa0bde59.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "fra-a2-u11-gb",
+    "unit_id": "fra-a2-u11",
+    "title": "Opinions and Choices — A2",
+    "title_ar": "الآراء والاختيارات — A2",
+    "grammar_notes": "Introduce an opinion with je pense que or je trouve que + a statement. Compare with plus/moins/aussi + adjective + que. Use parce que for a reason and mais to acknowledge a different point.\n\nExamples\nJe pense qu'il est agréable et calme. — I think it is pleasant and quiet. — أعتقد أنه لطيف وهادئ.\nOui, mais il est moins bien desservi. — Yes, but it has fewer transport connections. — نعم، لكن وسائل النقل فيه أقل توافرًا.\nCette rue est moins bruyante que l'autre. — This street is less noisy than the other one. — هذا الشارع أقل ضجيجًا من الشارع الآخر.\nLe bus est aussi pratique que le tram. — The bus is as convenient as the tram. — الحافلة مريحة للاستخدام مثل الترام.\nPourquoi préfères-tu cette solution ? — Why do you prefer this solution? — لماذا تفضل هذا الحل؟\nNous avons des avis différents, mais nous pouvons discuter. — We have different opinions, but we can discuss them. — لدينا آراء مختلفة، لكن يمكننا مناقشتها.\n\nPractice\nRead the situation, identify the speaker and time, then select the form. Practise the dialogue with a partner and change one detail.",
+    "grammar_notes_ar": "قدّم الرأي بعبارة ⁨je pense que⁩ أو ⁨je trouve que⁩ تتبعها جملة. للمقارنة استخدم ⁨plus⁩ أو ⁨moins⁩ أو ⁨aussi⁩ ثم الصفة ثم ⁨que.⁩ علّل بـ ⁨parce que⁩ وأضف وجهة نظر مختلفة بـ ⁨mais.⁩\n\nأمثلة\n⁨Je pense qu'il est agr⁩é⁨able et calme.⁩ — أعتقد أنه لطيف وهادئ.\n⁨Oui, mais il est moins bien desservi.⁩ — نعم، لكن وسائل النقل فيه أقل توافرًا.\n⁨Cette rue est moins bruyante que l'autre.⁩ — هذا الشارع أقل ضجيجًا من الشارع الآخر.\n⁨Le bus est aussi pratique que le tram.⁩ — الحافلة مريحة للاستخدام مثل الترام.\n⁨Pourquoi pr⁩é⁨f⁩è⁨res-tu cette solution ?⁩ — لماذا تفضل هذا الحل؟\n⁨Nous avons des avis diff⁩é⁨rents, mais nous pouvons discuter.⁩ — لدينا آراء مختلفة، لكن يمكننا مناقشتها.\n\nللتدرّب\nاقرأ الموقف وحدّد المتحدّث والزمن ثم اختر الصيغة. تدرّب على الحوار مع زميل وغيّر تفصيلًا واحدًا.",
+    "key_phrases": [
+      {
+        "phrase": "Que penses-tu de ce quartier ?",
+        "translation": "What do you think of this neighbourhood?",
+        "translation_ar": "ما رأيك في هذا الحي؟",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4c8aa9251fafaf96af5648e690847c988e79bdc29be20ee117d965cc57c70b66.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e14cb7623a5f3fee734eec137c3ab8db39104a29c8f7b6fd332b867b0b1804a3.mp3"
+      },
+      {
+        "phrase": "Je pense qu'il est agréable et calme.",
+        "translation": "I think it is pleasant and quiet.",
+        "translation_ar": "أعتقد أنه لطيف وهادئ.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "A speech balloon representing discussion.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/84ffc3b8f20eaebf46d5f62c0e1d0b9c10663a538a49d125b52de880af804dd9.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f0a0862d17f90c2ef4a83f69a547cc3246206c164b3d9d77429d45c1f35a7094.mp3"
+      },
+      {
+        "phrase": "Il est plus calme que le centre-ville ?",
+        "translation": "Is it quieter than the city centre?",
+        "translation_ar": "هل هو أهدأ من وسط المدينة؟",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a9ef4c961f3a78f5ed81f9aa965162e91e6a43dc75d24a17aef5444946a74a27.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/908db8410139c846731472c57f478790e7120d6964c1c20aad056c15868d0adb.mp3"
+      },
+      {
+        "phrase": "Oui, mais il est moins bien desservi.",
+        "translation": "Yes, but it has fewer transport connections.",
+        "translation_ar": "نعم، لكن وسائل النقل فيه أقل توافرًا.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "A speech balloon representing discussion.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bef4b49df935a27f2672b8e99f8445961bf2866fde85b186a246c028d4a4c7e2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5b044c80ea33af6fbced8f275f1ab9a7d01b73fc03fa0c6f95eecfd5b2b5e0c3.mp3"
+      },
+      {
+        "phrase": "Tu préfères habiter près du métro ?",
+        "translation": "Do you prefer to live near the metro?",
+        "translation_ar": "هل تفضلين السكن قرب المترو؟",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4a755cc240b4cecc0feaf3bca7220be75474c8232c09e3ee49e3eb7a3df62ebd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a666f195cb777e720349ea536e91f98de1799023421dcef428b60c08db1c6eb3.mp3"
+      },
+      {
+        "phrase": "Oui, parce que je prends le métro chaque jour.",
+        "translation": "Yes, because I take the metro every day.",
+        "translation_ar": "نعم، لأنني أستقل المترو يوميًا.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "A speech balloon representing discussion.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8a950d8efa14f70c5721e455022d3699a7da5d8738ee5d67584a08de71a25e26.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5ac7e73ea5df746a680b14d479e3abcccbefd6a821a672e012d848de6c8e9608.mp3"
+      },
+      {
+        "phrase": "Je trouve que ce logement est trop cher.",
+        "translation": "I think this accommodation is too expensive.",
+        "translation_ar": "أرى أن هذا المسكن باهظ الثمن.",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1aa88f6130eb04a693c7ea76c44fc93c591385abc1f0f244a15e7d4531b8db5f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f65820a2535b588f1ec96d0e37e45764039e6bf3e89f5c100185daea0cc52eca.mp3"
+      },
+      {
+        "phrase": "Je suis d'accord, cherchons une autre option.",
+        "translation": "I agree; let's look for another option.",
+        "translation_ar": "أتفق معك، فلنبحث عن خيار آخر.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "A speech balloon representing discussion.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1f006c26c9cb4e745aab136897bfdfc2f1ecbf0820d29c2c9fea036a48a084e5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/639ebad8c24482d54f6bdab92df0ed0b7762bdb057a9b4b9a5e6fa4da11ada02.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "Que penses-tu de ce quartier ?",
+        "translation": "ما رأيك في هذا الحي؟",
+        "translation_ar": "ما رأيك في هذا الحي؟",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4c8aa9251fafaf96af5648e690847c988e79bdc29be20ee117d965cc57c70b66.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e14cb7623a5f3fee734eec137c3ab8db39104a29c8f7b6fd332b867b0b1804a3.mp3"
+      },
+      {
+        "phrase": "Je pense qu'il est agréable et calme.",
+        "translation": "أعتقد أنه لطيف وهادئ.",
+        "translation_ar": "أعتقد أنه لطيف وهادئ.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "فقاعة حوار ترمز إلى النقاش.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/84ffc3b8f20eaebf46d5f62c0e1d0b9c10663a538a49d125b52de880af804dd9.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f0a0862d17f90c2ef4a83f69a547cc3246206c164b3d9d77429d45c1f35a7094.mp3"
+      },
+      {
+        "phrase": "Il est plus calme que le centre-ville ?",
+        "translation": "هل هو أهدأ من وسط المدينة؟",
+        "translation_ar": "هل هو أهدأ من وسط المدينة؟",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a9ef4c961f3a78f5ed81f9aa965162e91e6a43dc75d24a17aef5444946a74a27.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/908db8410139c846731472c57f478790e7120d6964c1c20aad056c15868d0adb.mp3"
+      },
+      {
+        "phrase": "Oui, mais il est moins bien desservi.",
+        "translation": "نعم، لكن وسائل النقل فيه أقل توافرًا.",
+        "translation_ar": "نعم، لكن وسائل النقل فيه أقل توافرًا.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "فقاعة حوار ترمز إلى النقاش.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bef4b49df935a27f2672b8e99f8445961bf2866fde85b186a246c028d4a4c7e2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5b044c80ea33af6fbced8f275f1ab9a7d01b73fc03fa0c6f95eecfd5b2b5e0c3.mp3"
+      },
+      {
+        "phrase": "Tu préfères habiter près du métro ?",
+        "translation": "هل تفضلين السكن قرب المترو؟",
+        "translation_ar": "هل تفضلين السكن قرب المترو؟",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4a755cc240b4cecc0feaf3bca7220be75474c8232c09e3ee49e3eb7a3df62ebd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a666f195cb777e720349ea536e91f98de1799023421dcef428b60c08db1c6eb3.mp3"
+      },
+      {
+        "phrase": "Oui, parce que je prends le métro chaque jour.",
+        "translation": "نعم، لأنني أستقل المترو يوميًا.",
+        "translation_ar": "نعم، لأنني أستقل المترو يوميًا.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "فقاعة حوار ترمز إلى النقاش.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8a950d8efa14f70c5721e455022d3699a7da5d8738ee5d67584a08de71a25e26.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/5ac7e73ea5df746a680b14d479e3abcccbefd6a821a672e012d848de6c8e9608.mp3"
+      },
+      {
+        "phrase": "Je trouve que ce logement est trop cher.",
+        "translation": "أرى أن هذا المسكن باهظ الثمن.",
+        "translation_ar": "أرى أن هذا المسكن باهظ الثمن.",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1aa88f6130eb04a693c7ea76c44fc93c591385abc1f0f244a15e7d4531b8db5f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f65820a2535b588f1ec96d0e37e45764039e6bf3e89f5c100185daea0cc52eca.mp3"
+      },
+      {
+        "phrase": "Je suis d'accord, cherchons une autre option.",
+        "translation": "أتفق معك، فلنبحث عن خيار آخر.",
+        "translation_ar": "أتفق معك، فلنبحث عن خيار آخر.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "image_alt": "فقاعة حوار ترمز إلى النقاش.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1f006c26c9cb4e745aab136897bfdfc2f1ecbf0820d29c2c9fea036a48a084e5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/639ebad8c24482d54f6bdab92df0ed0b7762bdb057a9b4b9a5e6fa4da11ada02.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "title": "Opinions and Choices",
+        "text": "Connect the new pattern with familiar everyday language.",
+        "image_alt": "A speech balloon representing discussion."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+        "title": "الآراء والاختيارات",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.",
+        "image_alt": "فقاعة حوار ترمز إلى النقاش."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ]
+  },
+  "story": {
+    "id": "read-fra-a2-u11-01",
+    "title": "Opinions and Choices: A Practical Conversation",
+    "title_ar": "الآراء والاختيارات: حوار عملي",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u11.png",
+    "cast": [
+      {
+        "name": "Nicolas",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "aQROLel5sQbj1vuIVi6B"
+      },
+      {
+        "name": "Camille",
+        "age": 28,
+        "voice_index": 1,
+        "voice_id": "txtf1EDouKke753vN8SL"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-fra-a2-u11-01-ln01",
+        "speaker": "Nicolas",
+        "text": "Que penses-tu de ce quartier ?",
+        "translation": "ما رأيك في هذا الحي؟",
+        "translation_en": "What do you think of this neighbourhood?",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4c8aa9251fafaf96af5648e690847c988e79bdc29be20ee117d965cc57c70b66.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e14cb7623a5f3fee734eec137c3ab8db39104a29c8f7b6fd332b867b0b1804a3.mp3",
+        "voice_id": "aQROLel5sQbj1vuIVi6B"
+      },
+      {
+        "id": "read-fra-a2-u11-01-ln02",
+        "speaker": "Camille",
+        "text": "Je pense qu'il est agréable et calme.",
+        "translation": "أعتقد أنه لطيف وهادئ.",
+        "translation_en": "I think it is pleasant and quiet.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/84ffc3b8f20eaebf46d5f62c0e1d0b9c10663a538a49d125b52de880af804dd9.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/f0a0862d17f90c2ef4a83f69a547cc3246206c164b3d9d77429d45c1f35a7094.mp3",
+        "voice_id": "txtf1EDouKke753vN8SL"
+      },
+      {
+        "id": "read-fra-a2-u11-01-ln03",
+        "speaker": "Nicolas",
+        "text": "Il est plus calme que le centre-ville ?",
+        "translation": "هل هو أهدأ من وسط المدينة؟",
+        "translation_en": "Is it quieter than the city centre?",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a9ef4c961f3a78f5ed81f9aa965162e91e6a43dc75d24a17aef5444946a74a27.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/908db8410139c846731472c57f478790e7120d6964c1c20aad056c15868d0adb.mp3",
+        "voice_id": "aQROLel5sQbj1vuIVi6B"
+      },
+      {
+        "id": "read-fra-a2-u11-01-ln04",
+        "speaker": "Camille",
+        "text": "Oui, mais il est moins bien desservi.",
+        "translation": "نعم، لكن وسائل النقل فيه أقل توافرًا.",
+        "translation_en": "Yes, but it has fewer transport connections.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/bef4b49df935a27f2672b8e99f8445961bf2866fde85b186a246c028d4a4c7e2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/5b044c80ea33af6fbced8f275f1ab9a7d01b73fc03fa0c6f95eecfd5b2b5e0c3.mp3",
+        "voice_id": "txtf1EDouKke753vN8SL"
+      },
+      {
+        "id": "read-fra-a2-u11-01-ln05",
+        "speaker": "Nicolas",
+        "text": "Tu préfères habiter près du métro ?",
+        "translation": "هل تفضلين السكن قرب المترو؟",
+        "translation_en": "Do you prefer to live near the metro?",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/4a755cc240b4cecc0feaf3bca7220be75474c8232c09e3ee49e3eb7a3df62ebd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/a666f195cb777e720349ea536e91f98de1799023421dcef428b60c08db1c6eb3.mp3",
+        "voice_id": "aQROLel5sQbj1vuIVi6B"
+      },
+      {
+        "id": "read-fra-a2-u11-01-ln06",
+        "speaker": "Camille",
+        "text": "Oui, parce que je prends le métro chaque jour.",
+        "translation": "نعم، لأنني أستقل المترو يوميًا.",
+        "translation_en": "Yes, because I take the metro every day.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/8a950d8efa14f70c5721e455022d3699a7da5d8738ee5d67584a08de71a25e26.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/5ac7e73ea5df746a680b14d479e3abcccbefd6a821a672e012d848de6c8e9608.mp3",
+        "voice_id": "txtf1EDouKke753vN8SL"
+      },
+      {
+        "id": "read-fra-a2-u11-01-ln07",
+        "speaker": "Nicolas",
+        "text": "Je trouve que ce logement est trop cher.",
+        "translation": "أرى أن هذا المسكن باهظ الثمن.",
+        "translation_en": "I think this accommodation is too expensive.",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1aa88f6130eb04a693c7ea76c44fc93c591385abc1f0f244a15e7d4531b8db5f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f65820a2535b588f1ec96d0e37e45764039e6bf3e89f5c100185daea0cc52eca.mp3",
+        "voice_id": "aQROLel5sQbj1vuIVi6B"
+      },
+      {
+        "id": "read-fra-a2-u11-01-ln08",
+        "speaker": "Camille",
+        "text": "Je suis d'accord, cherchons une autre option.",
+        "translation": "أتفق معك، فلنبحث عن خيار آخر.",
+        "translation_en": "I agree; let's look for another option.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/1f006c26c9cb4e745aab136897bfdfc2f1ecbf0820d29c2c9fea036a48a084e5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/639ebad8c24482d54f6bdab92df0ed0b7762bdb057a9b4b9a5e6fa4da11ada02.mp3",
+        "voice_id": "txtf1EDouKke753vN8SL"
+      }
+    ],
+    "questions": [
+      {
+        "en": "What do you think of this neighbourhood?",
+        "ar": "ما رأيك في هذا الحي؟",
+        "options_en": [
+          "I think it is pleasant and quiet.",
+          "Yes, but it has fewer transport connections.",
+          "Yes, because I take the metro every day."
+        ],
+        "options_ar": [
+          "أعتقد أنه لطيف وهادئ.",
+          "نعم، لكن وسائل النقل فيه أقل توافرًا.",
+          "نعم، لأنني أستقل المترو يوميًا."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "Is it quieter than the city centre?",
+        "ar": "هل هو أهدأ من وسط المدينة؟",
+        "options_en": [
+          "Yes, because I take the metro every day.",
+          "I agree; let's look for another option.",
+          "Yes, but it has fewer transport connections."
+        ],
+        "options_ar": [
+          "نعم، لأنني أستقل المترو يوميًا.",
+          "أتفق معك، فلنبحث عن خيار آخر.",
+          "نعم، لكن وسائل النقل فيه أقل توافرًا."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "What does Camille say in line 8?",
+        "ar": "ماذا يقول Camille في السطر 8؟",
+        "options_en": [
+          "Yes, but it has fewer transport connections.",
+          "I agree; let's look for another option.",
+          "I think it is pleasant and quiet."
+        ],
+        "options_ar": [
+          "نعم، لكن وسائل النقل فيه أقل توافرًا.",
+          "أتفق معك، فلنبحث عن خيار آخر.",
+          "أعتقد أنه لطيف وهادئ."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 11 draft",
+    "planned_units": 12,
+    "published": false,
+    "full_level_complete": false,
+    "media_status": "planned URLs only; recordings pending"
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false,
+    "audio": false
+  },
+  "audio_policy": {
+    "primary_voice": "aQROLel5sQbj1vuIVi6B",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

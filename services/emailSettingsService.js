@@ -19,7 +19,7 @@ class EmailSettingsService {
       smtpSecure:          r.smtp_secure === 1 || process.env.SMTP_SECURE === 'true',
       smtpUser:            r.smtp_user     || process.env.SMTP_USER || '',
       smtpPass:            r.smtp_pass     || process.env.SMTP_PASS || '',
-      smtpFrom:            r.smtp_from     || process.env.SMTP_FROM || 'Daybook <noreply@erydu.com>',
+      smtpFrom:            r.smtp_from     || process.env.SMTP_FROM || 'Erydu <noreply@erydu.com>',
       welcomeEnabled:      r.welcome_enabled === 1,
       passwordResetEnabled: r.password_reset_enabled === 1,
       streakReminderEnabled: r.streak_reminder_enabled === 1,

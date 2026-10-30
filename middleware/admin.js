@@ -22,6 +22,8 @@ const DEFAULT_TEACHER_FEATURES = ['dashboard', 'learning', 'learners', 'ai', 'co
 // [path prefix under /api, features that open it (any of), optional path test]
 const TEACHER_AREAS = [
   ['/admin/2fa', null],                       // own admin 2FA: any staff
+  ['/admin/me/notifications', null],         // own inbox only; queries are scoped to req.user.userId
+  ['/admin/me/profile', null],                // own profile only; no role/email changes
   ['/admin/me/features', null],               // sidebar feature list: any staff
   ['/admin/dashboard', ['dashboard']],
   ['/admin/learning', ['learning']],
@@ -29,6 +31,7 @@ const TEACHER_AREAS = [
   ['/admin/roleplay', ['learning']],
   ['/admin/guidebooks', ['learning']],
   ['/admin/ai', ['ai', 'learning'], (rest) => /^\/(generate|apply|history)(\/|$)/.test(rest)], // never /settings or /keys
+  ['/admin/insights/achievements', ['gamification']],
   ['/admin/insights', ['learners', 'learning']],
   ['/admin/i18n', ['content-studio']],
   ['/admin/curriculum', ['curriculum']],
@@ -47,7 +50,7 @@ const VERIFY_WINDOW_S = 12 * 60 * 60; // 12 hours
 
 async function loadStaff(userId) {
   const hit = staffCache.get(userId);
-  if (hit && Date.now() - hit.ts < CACHE_MS) return hit.row;
+  // Privileged permissions are read fresh; worker-local caches cannot delay demotion.
   const [rows] = await db.query('SELECT role, feature_access FROM users WHERE id = ? LIMIT 1', [userId]);
   let row = null;
   if (rows.length) {
@@ -63,7 +66,7 @@ async function loadStaff(userId) {
 
 async function adminHas2FA(userId) {
   const hit = twofaCache.get(userId);
-  if (hit && Date.now() - hit.ts < CACHE_MS * 2) return hit.enabled;
+  // Enrollment and recovery changes must be visible across API workers immediately.
   const [rows] = await db.query('SELECT enabled FROM admin_2fa WHERE user_id = ?', [userId]);
   const enabled = rows[0]?.enabled === 1;
   twofaCache.set(userId, { enabled, ts: Date.now() });
@@ -91,6 +94,7 @@ async function admin(req, res, next) {
     return res.status(403).json({ error: 'Admin access required' });
   }
 
+  if (req.user.authMethod === 'qr' || req.user.browserScope === 'web') return res.status(403).json({ error: 'Use direct sign-in for the admin panel' });
   let staff;
   try {
     staff = await loadStaff(req.user.userId);
@@ -123,7 +127,7 @@ async function admin(req, res, next) {
     console.error('admin2fa lookup:', e.message);
     return res.status(503).json({ error: 'Service unavailable' });
   }
-  if (!has2FA) return next(); // soft mode — no lockout
+  if (!has2FA) return res.status(403).json({error:'Set up two-factor authentication to continue',requires_2fa_setup:true});
 
   // Has this session verified 2FA recently?
   const verifiedAt = Number(req.user.twofa_verified_at) || 0;

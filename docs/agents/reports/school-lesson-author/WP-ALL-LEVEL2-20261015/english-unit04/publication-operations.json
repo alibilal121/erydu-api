@@ -1,0 +1,1555 @@
+[
+  {
+    "type": "update",
+    "table": "courses",
+    "id": "english-a2",
+    "row": {
+      "description": "Continue learning with everyday situations. Units 1–4 are available; later units are in preparation.",
+      "description_ar": "الوحدات من 1 إلى 4 متاحة، وبقيّة الوحدات قيد الإعداد."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "units",
+    "row": {
+      "id": "eng-a2-u04",
+      "course_id": "english-a2",
+      "title": "Services and Appointments",
+      "title_ar": "الخدمات والمواعيد",
+      "title_target": "Services and Appointments",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 4,
+      "vocab_count": 15
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0054",
+      "course_id": "english-a2",
+      "word": "Could you change my appointment?",
+      "translation": "Politely request a different appointment.",
+      "translation_ar": "هل يمكنك تغيير موعدي؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Could you change my appointment?",
+      "example_translation": "Politely request a different appointment.",
+      "example_translation_ar": "هل يمكنك تغيير موعدي؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8ef8e62df657a1f1f5f86001d0196fb58bdb52df438c768c4dfa143727e90d2f.mp3",
+      "order_number": 54,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0055",
+      "course_id": "english-a2",
+      "word": "Certainly. Would you like Thursday?",
+      "translation": "Offer Thursday as an alternative.",
+      "translation_ar": "بالتأكيد. هل يناسبك يوم الخميس؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Certainly. Would you like Thursday?",
+      "example_translation": "Offer Thursday as an alternative.",
+      "example_translation_ar": "بالتأكيد. هل يناسبك يوم الخميس؟",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d92da3cd0d092a521a25ff87991a9b58eef29e80df192b7827035d60bd4b1507.mp3",
+      "order_number": 55,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0056",
+      "course_id": "english-a2",
+      "word": "Could you give me a morning appointment?",
+      "translation": "Request an appointment before noon.",
+      "translation_ar": "هل يمكنك إعطائي موعدًا صباحيًّا؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Could you give me a morning appointment?",
+      "example_translation": "Request an appointment before noon.",
+      "example_translation_ar": "هل يمكنك إعطائي موعدًا صباحيًّا؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/959801f6dfb081b51e9fa6de188523760ab3af5a35eee35ed955347788efefd8.mp3",
+      "order_number": 56,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0057",
+      "course_id": "english-a2",
+      "word": "Yes, I can see you at ten.",
+      "translation": "Offer a ten o'clock meeting.",
+      "translation_ar": "نعم، يمكنني مقابلتك في العاشرة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes, I can see you at ten.",
+      "example_translation": "Offer a ten o'clock meeting.",
+      "example_translation_ar": "نعم، يمكنني مقابلتك في العاشرة.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a7dc086f741f654be048b733681860dc3094dbf417a36097fd23676f67383763.mp3",
+      "order_number": 57,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0058",
+      "course_id": "english-a2",
+      "word": "Shall I bring my documents?",
+      "translation": "Offer to bring the necessary papers.",
+      "translation_ar": "هل أحضر مستنداتي؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Shall I bring my documents?",
+      "example_translation": "Offer to bring the necessary papers.",
+      "example_translation_ar": "هل أحضر مستنداتي؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/410e10dcab3444cdda851fb317543645c2dd296cdab3de6c24de724a84f37555.mp3",
+      "order_number": 58,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0059",
+      "course_id": "english-a2",
+      "word": "Yes, please bring them with you.",
+      "translation": "Ask the visitor to bring those papers.",
+      "translation_ar": "نعم، يرجى إحضارها معك.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes, please bring them with you.",
+      "example_translation": "Ask the visitor to bring those papers.",
+      "example_translation_ar": "نعم، يرجى إحضارها معك.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1d8275b7377961169b1fc23db5ea0fec26c7d10e69d8fb978e28cd84d521e53b.mp3",
+      "order_number": 59,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0060",
+      "course_id": "english-a2",
+      "word": "Would you like me to call first?",
+      "translation": "Offer to telephone before arriving.",
+      "translation_ar": "هل تودّ أن أتّصل أوّلًا؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Would you like me to call first?",
+      "example_translation": "Offer to telephone before arriving.",
+      "example_translation_ar": "هل تودّ أن أتّصل أوّلًا؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e259d9231c26a3b3e4db55b8bf9dc2d1cb08570e9b315161e24bfa9d7e810e4d.mp3",
+      "order_number": 60,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0061",
+      "course_id": "english-a2",
+      "word": "No, just ask for me at reception.",
+      "translation": "Direct the visitor to request you at reception.",
+      "translation_ar": "لا، فقط اسأل عنّي عند الاستقبال.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "No, just ask for me at reception.",
+      "example_translation": "Direct the visitor to request you at reception.",
+      "example_translation_ar": "لا، فقط اسأل عنّي عند الاستقبال.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b2e1f299093bd40a5a5c85b40f3aaf80e4fa96d41368c9e80524379aa926c8b7.mp3",
+      "order_number": 61,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0062",
+      "course_id": "english-a2",
+      "word": "Could you help her fill in the form?",
+      "translation": "Request help for a woman completing a form.",
+      "translation_ar": "هل يمكنك مساعدتها في ملء الاستمارة؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Could you help her fill in the form?",
+      "example_translation": "Request help for a woman completing a form.",
+      "example_translation_ar": "هل يمكنك مساعدتها في ملء الاستمارة؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/12e9406d4863cb85f4159b089dad3a40f9668f92e49ac97bc04f875882d8472a.mp3",
+      "order_number": 62,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0063",
+      "course_id": "english-a2",
+      "word": "Please send us the address.",
+      "translation": "Request an address for your group.",
+      "translation_ar": "يرجى إرسال العنوان إلينا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Please send us the address.",
+      "example_translation": "Request an address for your group.",
+      "example_translation_ar": "يرجى إرسال العنوان إلينا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9dccc5d5cb05dbe9b342aea4fc09549ea5eb79d13558d49aefd28caaf8e5cc2f.mp3",
+      "order_number": 63,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0064",
+      "course_id": "english-a2",
+      "word": "Shall I carry your bag?",
+      "translation": "Offer to carry someone's bag.",
+      "translation_ar": "هل أحمل حقيبتك؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Shall I carry your bag?",
+      "example_translation": "Offer to carry someone's bag.",
+      "example_translation_ar": "هل أحمل حقيبتك؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b35c20a8690aca3d7b1a9e92af5b8154d923b5b8219d8f269f49b40b50df85d.mp3",
+      "order_number": 64,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0065",
+      "course_id": "english-a2",
+      "word": "Would you like to take a seat?",
+      "translation": "Politely invite someone to sit down.",
+      "translation_ar": "هل تودّ الجلوس؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Would you like to take a seat?",
+      "example_translation": "Politely invite someone to sit down.",
+      "example_translation_ar": "هل تودّ الجلوس؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa358e82d8a4ddee318877f606e1c7d6c48e3e712d07e3286df6fd18ea45a564.mp3",
+      "order_number": 65,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0066",
+      "course_id": "english-a2",
+      "word": "I can explain it to him.",
+      "translation": "Offer an explanation to a man.",
+      "translation_ar": "يمكنني شرح ذلك له.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I can explain it to him.",
+      "example_translation": "Offer an explanation to a man.",
+      "example_translation_ar": "يمكنني شرح ذلك له.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/53183a1ee6b7a4b9474322a178f2189d9e6dc4468b30dd12685c674b7ade0a46.mp3",
+      "order_number": 66,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0067",
+      "course_id": "english-a2",
+      "word": "Could you speak more slowly?",
+      "translation": "Request slower speech.",
+      "translation_ar": "هل يمكنك التحدّث ببطء أكثر؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Could you speak more slowly?",
+      "example_translation": "Request slower speech.",
+      "example_translation_ar": "هل يمكنك التحدّث ببطء أكثر؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff16ba51cd3ae00df4e2eb4fc38376b9ae5f9692af7be76e09427426320c4763.mp3",
+      "order_number": 67,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0068",
+      "course_id": "english-a2",
+      "word": "Please call me tomorrow morning.",
+      "translation": "Request a call the following morning.",
+      "translation_ar": "يرجى الاتّصال بي صباح الغد.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Please call me tomorrow morning.",
+      "example_translation": "Request a call the following morning.",
+      "example_translation_ar": "يرجى الاتّصال بي صباح الغد.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d1bcc9c5fb6479bae8ed0f60c666e527167fb7d3cf9cc6de2d0719b5b70f12c.mp3",
+      "order_number": 68,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "eng-a2-u04-l01",
+      "unit_id": "eng-a2-u04",
+      "title": "Discover the Pattern",
+      "title_ar": "اكتشف التركيب",
+      "title_target": "Discover — Services and Appointments",
+      "description": "Recognize the new pattern and listen to it in short exchanges. Use Could you + base verb for a polite request. Would you like + noun or to + verb makes an offer. Shall I + base verb offers help. Object pronouns me, him, her, us and them follow verbs or prepositions and refer to an already identified person or thing.",
+      "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. للطلب المهذّب استخدم ⁨Could you⁩ ثمّ الفعل المجرّد. للعرض استخدم ⁨Would you like⁩ مع اسم، أو ⁨to⁩ مع فعل. نستخدم ⁨Shall I⁩ لعرض المساعدة. تأتي ضمائر المفعول ⁨me⁩ و⁨him⁩ و⁨her⁩ و⁨us⁩ و⁨them⁩ بعد الفعل أو حرف الجرّ، وتشير إلى شخص أو شيء معروف.",
+      "order_number": 1,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l01-ex01",
+      "lesson_id": "eng-a2-u04-l01",
+      "question": "Choose the expression for: Politely request a different appointment.",
+      "correct_answer": "Could you change my appointment?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Certainly. Would you like Thursday?\",\"Yes, please bring them with you.\",\"Please send us the address.\",\"Could you change my appointment?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0054\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"The expression matches the situation: Politely request a different appointment.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: هل يمكنك تغيير موعدي؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Could you change my appointment?⁩\"},\"option_audio\":[{\"text\":\"Certainly. Would you like Thursday?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d92da3cd0d092a521a25ff87991a9b58eef29e80df192b7827035d60bd4b1507.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4901bf54d65eefc48feaee2ef8856d1894853fcb3fec68d905ecb6925d2a4be6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, please bring them with you.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1d8275b7377961169b1fc23db5ea0fec26c7d10e69d8fb978e28cd84d521e53b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6ba51c5ec61811d5aa786c8519ccad78a97ff8b478d57fa30fa2d3d1a87a6cfe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Please send us the address.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9dccc5d5cb05dbe9b342aea4fc09549ea5eb79d13558d49aefd28caaf8e5cc2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ad651d4b5f2886f5f6ae3a5e259402bef3fa6d41c15cbaf71cb6887c36a8eeac.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you change my appointment?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8ef8e62df657a1f1f5f86001d0196fb58bdb52df438c768c4dfa143727e90d2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093b4d4f785c294d907f39d381dcbd6d0dc22d0494013dce3d7147d73a9bf58f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l01-ex02",
+      "lesson_id": "eng-a2-u04-l01",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Certainly. Would you like Thursday?",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d92da3cd0d092a521a25ff87991a9b58eef29e80df192b7827035d60bd4b1507.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Shall I bring my documents?\",\"Certainly. Would you like Thursday?\",\"Could you help her fill in the form?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0055\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"The recording says: Certainly. Would you like Thursday?\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Certainly. Would you like Thursday?⁩\"},\"audio_text\":\"Certainly. Would you like Thursday?\",\"transcript\":\"Certainly. Would you like Thursday?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4901bf54d65eefc48feaee2ef8856d1894853fcb3fec68d905ecb6925d2a4be6.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Certainly. Would you like Thursday?\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Shall I bring my documents?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/410e10dcab3444cdda851fb317543645c2dd296cdab3de6c24de724a84f37555.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f3859a6bc49f19a05a3c8a58cdedded3b539bf1b4e97b88fdd2898e30492c112.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Certainly. Would you like Thursday?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d92da3cd0d092a521a25ff87991a9b58eef29e80df192b7827035d60bd4b1507.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4901bf54d65eefc48feaee2ef8856d1894853fcb3fec68d905ecb6925d2a4be6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you help her fill in the form?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/12e9406d4863cb85f4159b089dad3a40f9668f92e49ac97bc04f875882d8472a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cf86a025ea35309243c2d71a718a0746552760a54eb74dc9d8985ee7d77da841.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l01-ex03",
+      "lesson_id": "eng-a2-u04-l01",
+      "question": "Complete: Could you ___ my appointment?",
+      "correct_answer": "change",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"change\",\"changes\",\"changing\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0054\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"Correct sentence: Could you change my appointment?\",\"ar\":{\"question\":\"أكمل: ⁨Could you⁩ ___ ⁨my appointment?⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: Could you change my appointment?\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l01-ex04",
+      "lesson_id": "eng-a2-u04-l01",
+      "question": "Choose the expression for: Request an appointment before noon.",
+      "correct_answer": "Could you give me a morning appointment?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Yes, I can see you at ten.\",\"Would you like me to call first?\",\"Could you give me a morning appointment?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0056\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"This sentence expresses: Request an appointment before noon.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: هل يمكنك إعطائي موعدًا صباحيًّا؟\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: هل يمكنك إعطائي موعدًا صباحيًّا؟\"},\"option_audio\":[{\"text\":\"Yes, I can see you at ten.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a7dc086f741f654be048b733681860dc3094dbf417a36097fd23676f67383763.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa3b4fede1bb76160eb7ed8144fd1b4f468c30b5c98da7c809ff82e3b5221d45.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Would you like me to call first?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e259d9231c26a3b3e4db55b8bf9dc2d1cb08570e9b315161e24bfa9d7e810e4d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5e8213be9c6868a2bedc73d636dae7aa9710b1aed34140cbc131c5dc683e1484.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you give me a morning appointment?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/959801f6dfb081b51e9fa6de188523760ab3af5a35eee35ed955347788efefd8.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/72ddd3c8654bda60c167602d03352dce919bc0a3dec72c38aa14c4fcd1b3a22f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l01-ex05",
+      "lesson_id": "eng-a2-u04-l01",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Could you change my appointment?\",\"هل يمكنك تغيير موعدي؟\",\"Certainly. Would you like Thursday?\",\"بالتأكيد. هل يناسبك يوم الخميس؟\",\"Could you give me a morning appointment?\",\"هل يمكنك إعطائي موعدًا صباحيًّا؟\",\"Yes, I can see you at ten.\",\"نعم، يمكنني مقابلتك في العاشرة.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0054\",\"eng-a2-v0055\",\"eng-a2-v0056\",\"eng-a2-v0057\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Could you change my appointment?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8ef8e62df657a1f1f5f86001d0196fb58bdb52df438c768c4dfa143727e90d2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093b4d4f785c294d907f39d381dcbd6d0dc22d0494013dce3d7147d73a9bf58f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Certainly. Would you like Thursday?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d92da3cd0d092a521a25ff87991a9b58eef29e80df192b7827035d60bd4b1507.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4901bf54d65eefc48feaee2ef8856d1894853fcb3fec68d905ecb6925d2a4be6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you give me a morning appointment?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/959801f6dfb081b51e9fa6de188523760ab3af5a35eee35ed955347788efefd8.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/72ddd3c8654bda60c167602d03352dce919bc0a3dec72c38aa14c4fcd1b3a22f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, I can see you at ten.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a7dc086f741f654be048b733681860dc3094dbf417a36097fd23676f67383763.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa3b4fede1bb76160eb7ed8144fd1b4f468c30b5c98da7c809ff82e3b5221d45.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l01-ex06",
+      "lesson_id": "eng-a2-u04-l01",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Yes, I can see you at ten.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a7dc086f741f654be048b733681860dc3094dbf417a36097fd23676f67383763.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Could you help her fill in the form?\",\"I can explain it to him.\",\"Yes, I can see you at ten.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0057\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"The speaker uses: Yes, I can see you at ten.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Yes, I can see you at ten.⁩\"},\"audio_text\":\"Yes, I can see you at ten.\",\"transcript\":\"Yes, I can see you at ten.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa3b4fede1bb76160eb7ed8144fd1b4f468c30b5c98da7c809ff82e3b5221d45.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Yes, I can see you at ten.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Could you help her fill in the form?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/12e9406d4863cb85f4159b089dad3a40f9668f92e49ac97bc04f875882d8472a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cf86a025ea35309243c2d71a718a0746552760a54eb74dc9d8985ee7d77da841.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I can explain it to him.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/53183a1ee6b7a4b9474322a178f2189d9e6dc4468b30dd12685c674b7ade0a46.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a63457f0c96ef9efed539a8899ca08c0ca94ba6e51f1e20c95ba86c444b9df57.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, I can see you at ten.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a7dc086f741f654be048b733681860dc3094dbf417a36097fd23676f67383763.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa3b4fede1bb76160eb7ed8144fd1b4f468c30b5c98da7c809ff82e3b5221d45.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l01-ex07",
+      "lesson_id": "eng-a2-u04-l01",
+      "question": "Choose the missing form: Would you like ___ take a seat?",
+      "correct_answer": "to",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"at\",\"for\",\"to\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0055\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"Correct sentence: Would you like to take a seat?\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Would you like⁩ ___ ⁨take a seat?⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: Would you like to take a seat?\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l01-ex08",
+      "lesson_id": "eng-a2-u04-l01",
+      "question": "Build the sentence. Start with: Could",
+      "correct_answer": "Could you change my appointment?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"you\",\"change\",\"my\",\"appointment\",\"Could\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0054\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"The completed sentence is: Could you change my appointment?\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Could⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Could you change my appointment?⁩\"},\"word_order_tokens\":[\"Could\",\"you\",\"change\",\"my\",\"appointment\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l01-ex09",
+      "lesson_id": "eng-a2-u04-l01",
+      "question": "Read “Could you change my appointment?”. It means: Politely request a different appointment.",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0054\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"The target sentence means: Politely request a different appointment.\",\"ar\":{\"question\":\"اقرأ «⁨Could you change my appointment?⁩». معناها: هل يمكنك تغيير موعدي؟\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: هل يمكنك تغيير موعدي؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l01-ex10",
+      "lesson_id": "eng-a2-u04-l01",
+      "question": "Earlier-unit review. Choose: Ask whether today's deadline is compulsory.",
+      "correct_answer": "Do we have to finish today?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Yes, we have to finish by five.\",\"Must I work through lunch?\",\"No, you don't have to miss your break.\",\"Do we have to finish today?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0039\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"The expression means: Ask whether today's deadline is compulsory.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل علينا أن ننتهي اليوم؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل علينا أن ننتهي اليوم؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l01-ex11",
+      "lesson_id": "eng-a2-u04-l01",
+      "question": "Earlier-unit review. Choose: Confirm that the deadline is five o'clock.",
+      "correct_answer": "Yes, we have to finish by five.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"Must I work through lunch?\",\"No, you don't have to miss your break.\",\"Do we have to finish today?\",\"Yes, we have to finish by five.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0040\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"The expression means: Confirm that the deadline is five o'clock.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: نعم، علينا أن ننتهي بحلول الخامسة.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: نعم، علينا أن ننتهي بحلول الخامسة.\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l01-ex12",
+      "lesson_id": "eng-a2-u04-l01",
+      "question": "Say: No, just ask for me at reception.",
+      "correct_answer": "No, just ask for me at reception.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b2e1f299093bd40a5a5c85b40f3aaf80e4fa96d41368c9e80524379aa926c8b7.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"No, just ask for me at reception.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0061\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨No, just ask for me at reception.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"No, just ask for me at reception.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0d1768bd4c3c703e9c2ee28ddc68e898083631388357b86214efb4c35fc6b367.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"No, just ask for me at reception.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "eng-a2-u04-l02",
+      "unit_id": "eng-a2-u04",
+      "title": "Build and Compare",
+      "title_ar": "كوّن الجمل وقارن",
+      "title_target": "Practice — Services and Appointments",
+      "description": "Build statements and questions and compare the forms. Use Could you + base verb for a polite request. Would you like + noun or to + verb makes an offer. Shall I + base verb offers help. Object pronouns me, him, her, us and them follow verbs or prepositions and refer to an already identified person or thing.",
+      "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. للطلب المهذّب استخدم ⁨Could you⁩ ثمّ الفعل المجرّد. للعرض استخدم ⁨Would you like⁩ مع اسم، أو ⁨to⁩ مع فعل. نستخدم ⁨Shall I⁩ لعرض المساعدة. تأتي ضمائر المفعول ⁨me⁩ و⁨him⁩ و⁨her⁩ و⁨us⁩ و⁨them⁩ بعد الفعل أو حرف الجرّ، وتشير إلى شخص أو شيء معروف.",
+      "order_number": 2,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l02-ex01",
+      "lesson_id": "eng-a2-u04-l02",
+      "question": "Choose the expression for: Request help for a woman completing a form.",
+      "correct_answer": "Could you help her fill in the form?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Could you speak more slowly?\",\"Could you give me a morning appointment?\",\"Could you help her fill in the form?\",\"Please send us the address.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0062\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"The expression matches the situation: Request help for a woman completing a form.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: هل يمكنك مساعدتها في ملء الاستمارة؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Could you help her fill in the form?⁩\"},\"option_audio\":[{\"text\":\"Could you speak more slowly?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff16ba51cd3ae00df4e2eb4fc38376b9ae5f9692af7be76e09427426320c4763.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5e21566a54f413cd0732a3b2474cb5015b356d07866cd3cdbc1ad6981b60fabe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you give me a morning appointment?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/959801f6dfb081b51e9fa6de188523760ab3af5a35eee35ed955347788efefd8.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/72ddd3c8654bda60c167602d03352dce919bc0a3dec72c38aa14c4fcd1b3a22f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you help her fill in the form?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/12e9406d4863cb85f4159b089dad3a40f9668f92e49ac97bc04f875882d8472a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cf86a025ea35309243c2d71a718a0746552760a54eb74dc9d8985ee7d77da841.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Please send us the address.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9dccc5d5cb05dbe9b342aea4fc09549ea5eb79d13558d49aefd28caaf8e5cc2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ad651d4b5f2886f5f6ae3a5e259402bef3fa6d41c15cbaf71cb6887c36a8eeac.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l02-ex02",
+      "lesson_id": "eng-a2-u04-l02",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Please send us the address.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9dccc5d5cb05dbe9b342aea4fc09549ea5eb79d13558d49aefd28caaf8e5cc2f.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"I can explain it to him.\",\"Please send us the address.\",\"Certainly. Would you like Thursday?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0063\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"The recording says: Please send us the address.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Please send us the address.⁩\"},\"audio_text\":\"Please send us the address.\",\"transcript\":\"Please send us the address.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ad651d4b5f2886f5f6ae3a5e259402bef3fa6d41c15cbaf71cb6887c36a8eeac.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Please send us the address.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"I can explain it to him.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/53183a1ee6b7a4b9474322a178f2189d9e6dc4468b30dd12685c674b7ade0a46.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a63457f0c96ef9efed539a8899ca08c0ca94ba6e51f1e20c95ba86c444b9df57.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Please send us the address.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9dccc5d5cb05dbe9b342aea4fc09549ea5eb79d13558d49aefd28caaf8e5cc2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ad651d4b5f2886f5f6ae3a5e259402bef3fa6d41c15cbaf71cb6887c36a8eeac.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Certainly. Would you like Thursday?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d92da3cd0d092a521a25ff87991a9b58eef29e80df192b7827035d60bd4b1507.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4901bf54d65eefc48feaee2ef8856d1894853fcb3fec68d905ecb6925d2a4be6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l02-ex03",
+      "lesson_id": "eng-a2-u04-l02",
+      "question": "Complete: Would you like ___ take a seat?",
+      "correct_answer": "to",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"to\",\"for\",\"at\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0062\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"Correct sentence: Would you like to take a seat?\",\"ar\":{\"question\":\"أكمل: ⁨Would you like⁩ ___ ⁨take a seat?⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: Would you like to take a seat?\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l02-ex04",
+      "lesson_id": "eng-a2-u04-l02",
+      "question": "Choose the expression for: Offer to carry someone's bag.",
+      "correct_answer": "Shall I carry your bag?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Would you like to take a seat?\",\"Please call me tomorrow morning.\",\"Shall I carry your bag?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0064\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"This sentence expresses: Offer to carry someone's bag.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: هل أحمل حقيبتك؟\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: هل أحمل حقيبتك؟\"},\"option_audio\":[{\"text\":\"Would you like to take a seat?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa358e82d8a4ddee318877f606e1c7d6c48e3e712d07e3286df6fd18ea45a564.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2abeeeec087e1ebd5650f0010ad2199c1eb2d4a32a2077fa71834f04ff7e3bd8.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Please call me tomorrow morning.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d1bcc9c5fb6479bae8ed0f60c666e527167fb7d3cf9cc6de2d0719b5b70f12c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/62da136c6ee6b19871ec92ed1447f0ceb547c99358570b34422e3e5c67f680ea.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Shall I carry your bag?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b35c20a8690aca3d7b1a9e92af5b8154d923b5b8219d8f269f49b40b50df85d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f436127d276b5b20a8063f920453a66d05e7c0669c8def31b6a432fbd9b48a74.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l02-ex05",
+      "lesson_id": "eng-a2-u04-l02",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Could you help her fill in the form?\",\"هل يمكنك مساعدتها في ملء الاستمارة؟\",\"Please send us the address.\",\"يرجى إرسال العنوان إلينا.\",\"Shall I carry your bag?\",\"هل أحمل حقيبتك؟\",\"Would you like to take a seat?\",\"هل تودّ الجلوس؟\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0062\",\"eng-a2-v0063\",\"eng-a2-v0064\",\"eng-a2-v0065\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Could you help her fill in the form?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/12e9406d4863cb85f4159b089dad3a40f9668f92e49ac97bc04f875882d8472a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cf86a025ea35309243c2d71a718a0746552760a54eb74dc9d8985ee7d77da841.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Please send us the address.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9dccc5d5cb05dbe9b342aea4fc09549ea5eb79d13558d49aefd28caaf8e5cc2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ad651d4b5f2886f5f6ae3a5e259402bef3fa6d41c15cbaf71cb6887c36a8eeac.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Shall I carry your bag?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b35c20a8690aca3d7b1a9e92af5b8154d923b5b8219d8f269f49b40b50df85d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f436127d276b5b20a8063f920453a66d05e7c0669c8def31b6a432fbd9b48a74.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Would you like to take a seat?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa358e82d8a4ddee318877f606e1c7d6c48e3e712d07e3286df6fd18ea45a564.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2abeeeec087e1ebd5650f0010ad2199c1eb2d4a32a2077fa71834f04ff7e3bd8.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l02-ex06",
+      "lesson_id": "eng-a2-u04-l02",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Would you like to take a seat?",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa358e82d8a4ddee318877f606e1c7d6c48e3e712d07e3286df6fd18ea45a564.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Certainly. Would you like Thursday?\",\"Yes, please bring them with you.\",\"Would you like to take a seat?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0065\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"The speaker uses: Would you like to take a seat?\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Would you like to take a seat?⁩\"},\"audio_text\":\"Would you like to take a seat?\",\"transcript\":\"Would you like to take a seat?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2abeeeec087e1ebd5650f0010ad2199c1eb2d4a32a2077fa71834f04ff7e3bd8.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Would you like to take a seat?\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Certainly. Would you like Thursday?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d92da3cd0d092a521a25ff87991a9b58eef29e80df192b7827035d60bd4b1507.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4901bf54d65eefc48feaee2ef8856d1894853fcb3fec68d905ecb6925d2a4be6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, please bring them with you.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1d8275b7377961169b1fc23db5ea0fec26c7d10e69d8fb978e28cd84d521e53b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6ba51c5ec61811d5aa786c8519ccad78a97ff8b478d57fa30fa2d3d1a87a6cfe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Would you like to take a seat?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa358e82d8a4ddee318877f606e1c7d6c48e3e712d07e3286df6fd18ea45a564.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2abeeeec087e1ebd5650f0010ad2199c1eb2d4a32a2077fa71834f04ff7e3bd8.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l02-ex07",
+      "lesson_id": "eng-a2-u04-l02",
+      "question": "Choose the missing form: These are my documents. Please bring ___.",
+      "correct_answer": "them",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"their\",\"they\",\"them\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0063\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"Correct sentence: These are my documents. Please bring them.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨These are my documents. Please bring⁩ ___.\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: These are my documents. Please bring them.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l02-ex08",
+      "lesson_id": "eng-a2-u04-l02",
+      "question": "Build the sentence. Start with: Yes",
+      "correct_answer": "Yes, please bring them with you.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"please\",\"bring\",\"them\",\"with\",\"you\",\"Yes\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0059\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"The completed sentence is: Yes, please bring them with you.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Yes⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Yes, please bring them with you.⁩\"},\"word_order_tokens\":[\"Yes\",\"please\",\"bring\",\"them\",\"with\",\"you\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l02-ex09",
+      "lesson_id": "eng-a2-u04-l02",
+      "question": "Read “Could you help her fill in the form?”. It means: Offer Thursday as an alternative.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0062\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"The target sentence means: Request help for a woman completing a form.\",\"ar\":{\"question\":\"اقرأ «⁨Could you help her fill in the form?⁩». معناها: بالتأكيد. هل يناسبك يوم الخميس؟\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: هل يمكنك مساعدتها في ملء الاستمارة؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l02-ex10",
+      "lesson_id": "eng-a2-u04-l02",
+      "question": "Earlier-unit review. Choose: Ask whether working during lunch is required.",
+      "correct_answer": "Must I work through lunch?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"No, you don't have to miss your break.\",\"Do we have to finish today?\",\"Yes, we have to finish by five.\",\"Must I work through lunch?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0041\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"The expression means: Ask whether working during lunch is required.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل يجب أن أعمل خلال استراحة الغداء؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل يجب أن أعمل خلال استراحة الغداء؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l02-ex11",
+      "lesson_id": "eng-a2-u04-l02",
+      "question": "Earlier-unit review. Choose: Explain that skipping the break is unnecessary.",
+      "correct_answer": "No, you don't have to miss your break.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"Do we have to finish today?\",\"Yes, we have to finish by five.\",\"Must I work through lunch?\",\"No, you don't have to miss your break.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0042\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"The expression means: Explain that skipping the break is unnecessary.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: لا، لست مضطرًّا إلى تفويت استراحتك.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: لا، لست مضطرًّا إلى تفويت استراحتك.\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l02-ex12",
+      "lesson_id": "eng-a2-u04-l02",
+      "question": "Say: Yes, I can see you at ten.",
+      "correct_answer": "Yes, I can see you at ten.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a7dc086f741f654be048b733681860dc3094dbf417a36097fd23676f67383763.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Yes, I can see you at ten.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0057\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Yes, I can see you at ten.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Yes, I can see you at ten.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa3b4fede1bb76160eb7ed8144fd1b4f468c30b5c98da7c809ff82e3b5221d45.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Yes, I can see you at ten.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "eng-a2-u04-l03",
+      "unit_id": "eng-a2-u04",
+      "title": "A Friendly Conversation",
+      "title_ar": "محادثة ودّية",
+      "title_target": "Use — Services and Appointments",
+      "description": "Use the expressions in a short polite conversation. Use Could you + base verb for a polite request. Would you like + noun or to + verb makes an offer. Shall I + base verb offers help. Object pronouns me, him, her, us and them follow verbs or prepositions and refer to an already identified person or thing.",
+      "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. للطلب المهذّب استخدم ⁨Could you⁩ ثمّ الفعل المجرّد. للعرض استخدم ⁨Would you like⁩ مع اسم، أو ⁨to⁩ مع فعل. نستخدم ⁨Shall I⁩ لعرض المساعدة. تأتي ضمائر المفعول ⁨me⁩ و⁨him⁩ و⁨her⁩ و⁨us⁩ و⁨them⁩ بعد الفعل أو حرف الجرّ، وتشير إلى شخص أو شيء معروف.",
+      "order_number": 3,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l03-ex01",
+      "lesson_id": "eng-a2-u04-l03",
+      "question": "Choose the expression for: Offer an explanation to a man.",
+      "correct_answer": "I can explain it to him.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Would you like me to call first?\",\"I can explain it to him.\",\"Could you speak more slowly?\",\"Could you give me a morning appointment?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0066\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"The expression matches the situation: Offer an explanation to a man.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: يمكنني شرح ذلك له.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨I can explain it to him.⁩\"},\"option_audio\":[{\"text\":\"Would you like me to call first?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e259d9231c26a3b3e4db55b8bf9dc2d1cb08570e9b315161e24bfa9d7e810e4d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5e8213be9c6868a2bedc73d636dae7aa9710b1aed34140cbc131c5dc683e1484.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I can explain it to him.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/53183a1ee6b7a4b9474322a178f2189d9e6dc4468b30dd12685c674b7ade0a46.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a63457f0c96ef9efed539a8899ca08c0ca94ba6e51f1e20c95ba86c444b9df57.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you speak more slowly?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff16ba51cd3ae00df4e2eb4fc38376b9ae5f9692af7be76e09427426320c4763.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5e21566a54f413cd0732a3b2474cb5015b356d07866cd3cdbc1ad6981b60fabe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you give me a morning appointment?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/959801f6dfb081b51e9fa6de188523760ab3af5a35eee35ed955347788efefd8.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/72ddd3c8654bda60c167602d03352dce919bc0a3dec72c38aa14c4fcd1b3a22f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l03-ex02",
+      "lesson_id": "eng-a2-u04-l03",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Could you speak more slowly?",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff16ba51cd3ae00df4e2eb4fc38376b9ae5f9692af7be76e09427426320c4763.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Certainly. Would you like Thursday?\",\"Could you speak more slowly?\",\"Yes, please bring them with you.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0067\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"The recording says: Could you speak more slowly?\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Could you speak more slowly?⁩\"},\"audio_text\":\"Could you speak more slowly?\",\"transcript\":\"Could you speak more slowly?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5e21566a54f413cd0732a3b2474cb5015b356d07866cd3cdbc1ad6981b60fabe.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Could you speak more slowly?\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Certainly. Would you like Thursday?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d92da3cd0d092a521a25ff87991a9b58eef29e80df192b7827035d60bd4b1507.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4901bf54d65eefc48feaee2ef8856d1894853fcb3fec68d905ecb6925d2a4be6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you speak more slowly?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff16ba51cd3ae00df4e2eb4fc38376b9ae5f9692af7be76e09427426320c4763.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5e21566a54f413cd0732a3b2474cb5015b356d07866cd3cdbc1ad6981b60fabe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, please bring them with you.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1d8275b7377961169b1fc23db5ea0fec26c7d10e69d8fb978e28cd84d521e53b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6ba51c5ec61811d5aa786c8519ccad78a97ff8b478d57fa30fa2d3d1a87a6cfe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l03-ex03",
+      "lesson_id": "eng-a2-u04-l03",
+      "question": "Complete: These are my documents. Please bring ___.",
+      "correct_answer": "them",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"them\",\"they\",\"their\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0066\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"Correct sentence: These are my documents. Please bring them.\",\"ar\":{\"question\":\"أكمل: ⁨These are my documents. Please bring⁩ ___.\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: These are my documents. Please bring them.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l03-ex04",
+      "lesson_id": "eng-a2-u04-l03",
+      "question": "Choose the expression for: Request a call the following morning.",
+      "correct_answer": "Please call me tomorrow morning.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Could you change my appointment?\",\"Yes, I can see you at ten.\",\"Please call me tomorrow morning.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0068\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"This sentence expresses: Request a call the following morning.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: يرجى الاتّصال بي صباح الغد.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: يرجى الاتّصال بي صباح الغد.\"},\"option_audio\":[{\"text\":\"Could you change my appointment?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8ef8e62df657a1f1f5f86001d0196fb58bdb52df438c768c4dfa143727e90d2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093b4d4f785c294d907f39d381dcbd6d0dc22d0494013dce3d7147d73a9bf58f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, I can see you at ten.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a7dc086f741f654be048b733681860dc3094dbf417a36097fd23676f67383763.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa3b4fede1bb76160eb7ed8144fd1b4f468c30b5c98da7c809ff82e3b5221d45.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Please call me tomorrow morning.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d1bcc9c5fb6479bae8ed0f60c666e527167fb7d3cf9cc6de2d0719b5b70f12c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/62da136c6ee6b19871ec92ed1447f0ceb547c99358570b34422e3e5c67f680ea.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l03-ex05",
+      "lesson_id": "eng-a2-u04-l03",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"I can explain it to him.\",\"يمكنني شرح ذلك له.\",\"Could you speak more slowly?\",\"هل يمكنك التحدّث ببطء أكثر؟\",\"Please call me tomorrow morning.\",\"يرجى الاتّصال بي صباح الغد.\",\"Could you change my appointment?\",\"هل يمكنك تغيير موعدي؟\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0066\",\"eng-a2-v0067\",\"eng-a2-v0068\",\"eng-a2-v0054\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"I can explain it to him.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/53183a1ee6b7a4b9474322a178f2189d9e6dc4468b30dd12685c674b7ade0a46.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a63457f0c96ef9efed539a8899ca08c0ca94ba6e51f1e20c95ba86c444b9df57.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you speak more slowly?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff16ba51cd3ae00df4e2eb4fc38376b9ae5f9692af7be76e09427426320c4763.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5e21566a54f413cd0732a3b2474cb5015b356d07866cd3cdbc1ad6981b60fabe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Please call me tomorrow morning.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d1bcc9c5fb6479bae8ed0f60c666e527167fb7d3cf9cc6de2d0719b5b70f12c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/62da136c6ee6b19871ec92ed1447f0ceb547c99358570b34422e3e5c67f680ea.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you change my appointment?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8ef8e62df657a1f1f5f86001d0196fb58bdb52df438c768c4dfa143727e90d2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093b4d4f785c294d907f39d381dcbd6d0dc22d0494013dce3d7147d73a9bf58f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l03-ex06",
+      "lesson_id": "eng-a2-u04-l03",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Could you change my appointment?",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8ef8e62df657a1f1f5f86001d0196fb58bdb52df438c768c4dfa143727e90d2f.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Yes, please bring them with you.\",\"Please send us the address.\",\"Could you change my appointment?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0054\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"The speaker uses: Could you change my appointment?\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Could you change my appointment?⁩\"},\"audio_text\":\"Could you change my appointment?\",\"transcript\":\"Could you change my appointment?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093b4d4f785c294d907f39d381dcbd6d0dc22d0494013dce3d7147d73a9bf58f.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Could you change my appointment?\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Yes, please bring them with you.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1d8275b7377961169b1fc23db5ea0fec26c7d10e69d8fb978e28cd84d521e53b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6ba51c5ec61811d5aa786c8519ccad78a97ff8b478d57fa30fa2d3d1a87a6cfe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Please send us the address.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9dccc5d5cb05dbe9b342aea4fc09549ea5eb79d13558d49aefd28caaf8e5cc2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ad651d4b5f2886f5f6ae3a5e259402bef3fa6d41c15cbaf71cb6887c36a8eeac.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you change my appointment?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8ef8e62df657a1f1f5f86001d0196fb58bdb52df438c768c4dfa143727e90d2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093b4d4f785c294d907f39d381dcbd6d0dc22d0494013dce3d7147d73a9bf58f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l03-ex07",
+      "lesson_id": "eng-a2-u04-l03",
+      "question": "Choose the missing form: Please send ___ the address.",
+      "correct_answer": "us",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"our\",\"we\",\"us\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0067\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"Correct sentence: Please send us the address.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Please send⁩ ___ ⁨the address.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: Please send us the address.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l03-ex08",
+      "lesson_id": "eng-a2-u04-l03",
+      "question": "Build the sentence. Start with: Could",
+      "correct_answer": "Could you help her fill in the form?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"you\",\"help\",\"her\",\"fill\",\"in\",\"the\",\"form\",\"Could\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0062\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"The completed sentence is: Could you help her fill in the form?\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Could⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Could you help her fill in the form?⁩\"},\"word_order_tokens\":[\"Could\",\"you\",\"help\",\"her\",\"fill\",\"in\",\"the\",\"form\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l03-ex09",
+      "lesson_id": "eng-a2-u04-l03",
+      "question": "Read “I can explain it to him.”. It means: Offer an explanation to a man.",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0066\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"The target sentence means: Offer an explanation to a man.\",\"ar\":{\"question\":\"اقرأ «⁨I can explain it to him.⁩». معناها: يمكنني شرح ذلك له.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: يمكنني شرح ذلك له.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l03-ex10",
+      "lesson_id": "eng-a2-u04-l03",
+      "question": "Earlier-unit review. Choose: Ask whether today's deadline is compulsory.",
+      "correct_answer": "Do we have to finish today?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Yes, we have to finish by five.\",\"Must I work through lunch?\",\"No, you don't have to miss your break.\",\"Do we have to finish today?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0039\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"The expression means: Ask whether today's deadline is compulsory.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل علينا أن ننتهي اليوم؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل علينا أن ننتهي اليوم؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l03-ex11",
+      "lesson_id": "eng-a2-u04-l03",
+      "question": "Earlier-unit review. Choose: Confirm that the deadline is five o'clock.",
+      "correct_answer": "Yes, we have to finish by five.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"Must I work through lunch?\",\"No, you don't have to miss your break.\",\"Do we have to finish today?\",\"Yes, we have to finish by five.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0040\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"The expression means: Confirm that the deadline is five o'clock.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: نعم، علينا أن ننتهي بحلول الخامسة.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: نعم، علينا أن ننتهي بحلول الخامسة.\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l03-ex12",
+      "lesson_id": "eng-a2-u04-l03",
+      "question": "Say: No, just ask for me at reception.",
+      "correct_answer": "No, just ask for me at reception.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b2e1f299093bd40a5a5c85b40f3aaf80e4fa96d41368c9e80524379aa926c8b7.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"No, just ask for me at reception.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0061\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨No, just ask for me at reception.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"No, just ask for me at reception.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0d1768bd4c3c703e9c2ee28ddc68e898083631388357b86214efb4c35fc6b367.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"No, just ask for me at reception.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "eng-a2-u04-l04",
+      "unit_id": "eng-a2-u04",
+      "title": "Unit 4 Practical Checkpoint",
+      "title_ar": "الاختبار العملي للوحدة 2",
+      "title_target": "Checkpoint — Services and Appointments",
+      "description": "Use the unit language in a mixed practical check. Use Could you + base verb for a polite request. Would you like + noun or to + verb makes an offer. Shall I + base verb offers help. Object pronouns me, him, her, us and them follow verbs or prepositions and refer to an already identified person or thing.",
+      "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. للطلب المهذّب استخدم ⁨Could you⁩ ثمّ الفعل المجرّد. للعرض استخدم ⁨Would you like⁩ مع اسم، أو ⁨to⁩ مع فعل. نستخدم ⁨Shall I⁩ لعرض المساعدة. تأتي ضمائر المفعول ⁨me⁩ و⁨him⁩ و⁨her⁩ و⁨us⁩ و⁨them⁩ بعد الفعل أو حرف الجرّ، وتشير إلى شخص أو شيء معروف.",
+      "order_number": 4,
+      "type": "checkpoint",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 60
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l04-ex01",
+      "lesson_id": "eng-a2-u04-l04",
+      "question": "Choose the expression for: Politely request a different appointment.",
+      "correct_answer": "Could you change my appointment?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Could you change my appointment?\",\"Certainly. Would you like Thursday?\",\"Yes, please bring them with you.\",\"Please send us the address.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0054\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"The expression matches the situation: Politely request a different appointment.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: هل يمكنك تغيير موعدي؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Could you change my appointment?⁩\"},\"option_audio\":[{\"text\":\"Could you change my appointment?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8ef8e62df657a1f1f5f86001d0196fb58bdb52df438c768c4dfa143727e90d2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093b4d4f785c294d907f39d381dcbd6d0dc22d0494013dce3d7147d73a9bf58f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Certainly. Would you like Thursday?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d92da3cd0d092a521a25ff87991a9b58eef29e80df192b7827035d60bd4b1507.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4901bf54d65eefc48feaee2ef8856d1894853fcb3fec68d905ecb6925d2a4be6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, please bring them with you.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1d8275b7377961169b1fc23db5ea0fec26c7d10e69d8fb978e28cd84d521e53b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6ba51c5ec61811d5aa786c8519ccad78a97ff8b478d57fa30fa2d3d1a87a6cfe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Please send us the address.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9dccc5d5cb05dbe9b342aea4fc09549ea5eb79d13558d49aefd28caaf8e5cc2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ad651d4b5f2886f5f6ae3a5e259402bef3fa6d41c15cbaf71cb6887c36a8eeac.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l04-ex02",
+      "lesson_id": "eng-a2-u04-l04",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Yes, I can see you at ten.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a7dc086f741f654be048b733681860dc3094dbf417a36097fd23676f67383763.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Would you like me to call first?\",\"Yes, I can see you at ten.\",\"Shall I carry your bag?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0057\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"The recording says: Yes, I can see you at ten.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Yes, I can see you at ten.⁩\"},\"audio_text\":\"Yes, I can see you at ten.\",\"transcript\":\"Yes, I can see you at ten.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa3b4fede1bb76160eb7ed8144fd1b4f468c30b5c98da7c809ff82e3b5221d45.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Yes, I can see you at ten.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Would you like me to call first?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e259d9231c26a3b3e4db55b8bf9dc2d1cb08570e9b315161e24bfa9d7e810e4d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5e8213be9c6868a2bedc73d636dae7aa9710b1aed34140cbc131c5dc683e1484.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, I can see you at ten.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a7dc086f741f654be048b733681860dc3094dbf417a36097fd23676f67383763.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa3b4fede1bb76160eb7ed8144fd1b4f468c30b5c98da7c809ff82e3b5221d45.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Shall I carry your bag?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b35c20a8690aca3d7b1a9e92af5b8154d923b5b8219d8f269f49b40b50df85d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f436127d276b5b20a8063f920453a66d05e7c0669c8def31b6a432fbd9b48a74.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l04-ex03",
+      "lesson_id": "eng-a2-u04-l04",
+      "question": "Complete: Please send ___ the address.",
+      "correct_answer": "us",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"us\",\"we\",\"our\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0054\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"Correct sentence: Please send us the address.\",\"ar\":{\"question\":\"أكمل: ⁨Please send⁩ ___ ⁨the address.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: Please send us the address.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l04-ex04",
+      "lesson_id": "eng-a2-u04-l04",
+      "question": "Choose the expression for: Ask the visitor to bring those papers.",
+      "correct_answer": "Yes, please bring them with you.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Would you like me to call first?\",\"Please send us the address.\",\"Yes, please bring them with you.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0059\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"This sentence expresses: Ask the visitor to bring those papers.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: نعم، يرجى إحضارها معك.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: نعم، يرجى إحضارها معك.\"},\"option_audio\":[{\"text\":\"Would you like me to call first?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e259d9231c26a3b3e4db55b8bf9dc2d1cb08570e9b315161e24bfa9d7e810e4d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5e8213be9c6868a2bedc73d636dae7aa9710b1aed34140cbc131c5dc683e1484.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Please send us the address.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/9dccc5d5cb05dbe9b342aea4fc09549ea5eb79d13558d49aefd28caaf8e5cc2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ad651d4b5f2886f5f6ae3a5e259402bef3fa6d41c15cbaf71cb6887c36a8eeac.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, please bring them with you.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1d8275b7377961169b1fc23db5ea0fec26c7d10e69d8fb978e28cd84d521e53b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6ba51c5ec61811d5aa786c8519ccad78a97ff8b478d57fa30fa2d3d1a87a6cfe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l04-ex05",
+      "lesson_id": "eng-a2-u04-l04",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Could you change my appointment?\",\"هل يمكنك تغيير موعدي؟\",\"Yes, I can see you at ten.\",\"نعم، يمكنني مقابلتك في العاشرة.\",\"Yes, please bring them with you.\",\"نعم، يرجى إحضارها معك.\",\"Could you help her fill in the form?\",\"هل يمكنك مساعدتها في ملء الاستمارة؟\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0054\",\"eng-a2-v0057\",\"eng-a2-v0059\",\"eng-a2-v0062\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Could you change my appointment?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8ef8e62df657a1f1f5f86001d0196fb58bdb52df438c768c4dfa143727e90d2f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093b4d4f785c294d907f39d381dcbd6d0dc22d0494013dce3d7147d73a9bf58f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, I can see you at ten.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a7dc086f741f654be048b733681860dc3094dbf417a36097fd23676f67383763.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa3b4fede1bb76160eb7ed8144fd1b4f468c30b5c98da7c809ff82e3b5221d45.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Yes, please bring them with you.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1d8275b7377961169b1fc23db5ea0fec26c7d10e69d8fb978e28cd84d521e53b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6ba51c5ec61811d5aa786c8519ccad78a97ff8b478d57fa30fa2d3d1a87a6cfe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you help her fill in the form?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/12e9406d4863cb85f4159b089dad3a40f9668f92e49ac97bc04f875882d8472a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cf86a025ea35309243c2d71a718a0746552760a54eb74dc9d8985ee7d77da841.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l04-ex06",
+      "lesson_id": "eng-a2-u04-l04",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Could you help her fill in the form?",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/12e9406d4863cb85f4159b089dad3a40f9668f92e49ac97bc04f875882d8472a.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Could you speak more slowly?\",\"Could you give me a morning appointment?\",\"Could you help her fill in the form?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0062\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"The speaker uses: Could you help her fill in the form?\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Could you help her fill in the form?⁩\"},\"audio_text\":\"Could you help her fill in the form?\",\"transcript\":\"Could you help her fill in the form?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cf86a025ea35309243c2d71a718a0746552760a54eb74dc9d8985ee7d77da841.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Could you help her fill in the form?\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Could you speak more slowly?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff16ba51cd3ae00df4e2eb4fc38376b9ae5f9692af7be76e09427426320c4763.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5e21566a54f413cd0732a3b2474cb5015b356d07866cd3cdbc1ad6981b60fabe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you give me a morning appointment?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/959801f6dfb081b51e9fa6de188523760ab3af5a35eee35ed955347788efefd8.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/72ddd3c8654bda60c167602d03352dce919bc0a3dec72c38aa14c4fcd1b3a22f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Could you help her fill in the form?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/12e9406d4863cb85f4159b089dad3a40f9668f92e49ac97bc04f875882d8472a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cf86a025ea35309243c2d71a718a0746552760a54eb74dc9d8985ee7d77da841.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l04-ex07",
+      "lesson_id": "eng-a2-u04-l04",
+      "question": "Choose the missing form: Could you ___ my appointment?",
+      "correct_answer": "change",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"changing\",\"changes\",\"change\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0057\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"Correct sentence: Could you change my appointment?\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Could you⁩ ___ ⁨my appointment?⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: Could you change my appointment?\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l04-ex08",
+      "lesson_id": "eng-a2-u04-l04",
+      "question": "Build the sentence. Start with: Please",
+      "correct_answer": "Please call me tomorrow morning.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"call\",\"me\",\"tomorrow\",\"morning\",\"Please\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0068\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"The completed sentence is: Please call me tomorrow morning.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Please⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Please call me tomorrow morning.⁩\"},\"word_order_tokens\":[\"Please\",\"call\",\"me\",\"tomorrow\",\"morning\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l04-ex09",
+      "lesson_id": "eng-a2-u04-l04",
+      "question": "Read “Could you change my appointment?”. It means: Request help for a woman completing a form.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0054\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"The target sentence means: Politely request a different appointment.\",\"ar\":{\"question\":\"اقرأ «⁨Could you change my appointment?⁩». معناها: هل يمكنك مساعدتها في ملء الاستمارة؟\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: هل يمكنك تغيير موعدي؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l04-ex10",
+      "lesson_id": "eng-a2-u04-l04",
+      "question": "Earlier-unit review. Choose: Ask whether working during lunch is required.",
+      "correct_answer": "Must I work through lunch?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"No, you don't have to miss your break.\",\"Do we have to finish today?\",\"Yes, we have to finish by five.\",\"Must I work through lunch?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0041\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd2\",\"feedback\":\"The expression means: Ask whether working during lunch is required.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل يجب أن أعمل خلال استراحة الغداء؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل يجب أن أعمل خلال استراحة الغداء؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l04-ex11",
+      "lesson_id": "eng-a2-u04-l04",
+      "question": "Earlier-unit review. Choose: Explain that skipping the break is unnecessary.",
+      "correct_answer": "No, you don't have to miss your break.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"Do we have to finish today?\",\"Yes, we have to finish by five.\",\"Must I work through lunch?\",\"No, you don't have to miss your break.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0042\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u04-cd3\",\"feedback\":\"The expression means: Explain that skipping the break is unnecessary.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: لا، لست مضطرًّا إلى تفويت استراحتك.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: لا، لست مضطرًّا إلى تفويت استراحتك.\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u04-l04-ex12",
+      "lesson_id": "eng-a2-u04-l04",
+      "question": "Say: Please call me tomorrow morning.",
+      "correct_answer": "Please call me tomorrow morning.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3d1bcc9c5fb6479bae8ed0f60c666e527167fb7d3cf9cc6de2d0719b5b70f12c.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Please call me tomorrow morning.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0068\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"eng-a2-u04-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Please call me tomorrow morning.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Please call me tomorrow morning.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/62da136c6ee6b19871ec92ed1447f0ceb547c99358570b34422e3e5c67f680ea.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Please call me tomorrow morning.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "guidebooks",
+    "row": {
+      "id": "eng-a2-u04-gb",
+      "unit_id": "eng-a2-u04",
+      "title": "Services and Appointments — A2",
+      "title_ar": "الخدمات والمواعيد — A2",
+      "grammar_notes": "Use Could you + base verb for a polite request. Would you like + noun or to + verb makes an offer. Shall I + base verb offers help. Object pronouns me, him, her, us and them follow verbs or prepositions and refer to an already identified person or thing.\n\nExamples\nCertainly. Would you like Thursday? — Offer Thursday as an alternative. — بالتأكيد. هل يناسبك يوم الخميس؟\nYes, I can see you at ten. — Offer a ten o'clock meeting. — نعم، يمكنني مقابلتك في العاشرة.\nCould you help her fill in the form? — Request help for a woman completing a form. — هل يمكنك مساعدتها في ملء الاستمارة؟\nPlease send us the address. — Request an address for your group. — يرجى إرسال العنوان إلينا.\nI can explain it to him. — Offer an explanation to a man. — يمكنني شرح ذلك له.\nPlease call me tomorrow morning. — Request a call the following morning. — يرجى الاتّصال بي صباح الغد.\n\nPractice tip\nUse the situation and the speaker’s intention to choose the form. Read the complete sentence before answering.",
+      "grammar_notes_ar": "للطلب المهذّب استخدم ⁨Could you⁩ ثمّ الفعل المجرّد. للعرض استخدم ⁨Would you like⁩ مع اسم، أو ⁨to⁩ مع فعل. نستخدم ⁨Shall I⁩ لعرض المساعدة. تأتي ضمائر المفعول ⁨me⁩ و⁨him⁩ و⁨her⁩ و⁨us⁩ و⁨them⁩ بعد الفعل أو حرف الجرّ، وتشير إلى شخص أو شيء معروف.\n\nأمثلة\n⁨Certainly. Would you like Thursday?⁩ — بالتأكيد. هل يناسبك يوم الخميس؟\n⁨Yes, I can see you at ten.⁩ — نعم، يمكنني مقابلتك في العاشرة.\n⁨Could you help her fill in the form?⁩ — هل يمكنك مساعدتها في ملء الاستمارة؟\n⁨Please send us the address.⁩ — يرجى إرسال العنوان إلينا.\n⁨I can explain it to him.⁩ — يمكنني شرح ذلك له.\n⁨Please call me tomorrow morning.⁩ — يرجى الاتّصال بي صباح الغد.\n\nللتدرّب\nاستعن بالموقف وقصد المتحدّث لاختيار الصيغة. اقرأ الجملة كاملة قبل الإجابة.",
+      "key_phrases": "[{\"phrase\":\"Could you change my appointment?\",\"translation\":\"Politely request a different appointment.\",\"translation_ar\":\"هل يمكنك تغيير موعدي؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8ef8e62df657a1f1f5f86001d0196fb58bdb52df438c768c4dfa143727e90d2f.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093b4d4f785c294d907f39d381dcbd6d0dc22d0494013dce3d7147d73a9bf58f.mp3\"},{\"phrase\":\"Certainly. Would you like Thursday?\",\"translation\":\"Offer Thursday as an alternative.\",\"translation_ar\":\"بالتأكيد. هل يناسبك يوم الخميس؟\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d92da3cd0d092a521a25ff87991a9b58eef29e80df192b7827035d60bd4b1507.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4901bf54d65eefc48feaee2ef8856d1894853fcb3fec68d905ecb6925d2a4be6.mp3\"},{\"phrase\":\"Could you give me a morning appointment?\",\"translation\":\"Request an appointment before noon.\",\"translation_ar\":\"هل يمكنك إعطائي موعدًا صباحيًّا؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/959801f6dfb081b51e9fa6de188523760ab3af5a35eee35ed955347788efefd8.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/72ddd3c8654bda60c167602d03352dce919bc0a3dec72c38aa14c4fcd1b3a22f.mp3\"},{\"phrase\":\"Yes, I can see you at ten.\",\"translation\":\"Offer a ten o'clock meeting.\",\"translation_ar\":\"نعم، يمكنني مقابلتك في العاشرة.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a7dc086f741f654be048b733681860dc3094dbf417a36097fd23676f67383763.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa3b4fede1bb76160eb7ed8144fd1b4f468c30b5c98da7c809ff82e3b5221d45.mp3\"},{\"phrase\":\"Shall I bring my documents?\",\"translation\":\"Offer to bring the necessary papers.\",\"translation_ar\":\"هل أحضر مستنداتي؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/410e10dcab3444cdda851fb317543645c2dd296cdab3de6c24de724a84f37555.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f3859a6bc49f19a05a3c8a58cdedded3b539bf1b4e97b88fdd2898e30492c112.mp3\"},{\"phrase\":\"Yes, please bring them with you.\",\"translation\":\"Ask the visitor to bring those papers.\",\"translation_ar\":\"نعم، يرجى إحضارها معك.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1d8275b7377961169b1fc23db5ea0fec26c7d10e69d8fb978e28cd84d521e53b.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6ba51c5ec61811d5aa786c8519ccad78a97ff8b478d57fa30fa2d3d1a87a6cfe.mp3\"},{\"phrase\":\"Would you like me to call first?\",\"translation\":\"Offer to telephone before arriving.\",\"translation_ar\":\"هل تودّ أن أتّصل أوّلًا؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e259d9231c26a3b3e4db55b8bf9dc2d1cb08570e9b315161e24bfa9d7e810e4d.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5e8213be9c6868a2bedc73d636dae7aa9710b1aed34140cbc131c5dc683e1484.mp3\"},{\"phrase\":\"No, just ask for me at reception.\",\"translation\":\"Direct the visitor to request you at reception.\",\"translation_ar\":\"لا، فقط اسأل عنّي عند الاستقبال.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b2e1f299093bd40a5a5c85b40f3aaf80e4fa96d41368c9e80524379aa926c8b7.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0d1768bd4c3c703e9c2ee28ddc68e898083631388357b86214efb4c35fc6b367.mp3\"}]",
+      "key_phrases_ar": "[{\"phrase\":\"Could you change my appointment?\",\"translation\":\"هل يمكنك تغيير موعدي؟\",\"translation_ar\":\"هل يمكنك تغيير موعدي؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8ef8e62df657a1f1f5f86001d0196fb58bdb52df438c768c4dfa143727e90d2f.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093b4d4f785c294d907f39d381dcbd6d0dc22d0494013dce3d7147d73a9bf58f.mp3\"},{\"phrase\":\"Certainly. Would you like Thursday?\",\"translation\":\"بالتأكيد. هل يناسبك يوم الخميس؟\",\"translation_ar\":\"بالتأكيد. هل يناسبك يوم الخميس؟\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/d92da3cd0d092a521a25ff87991a9b58eef29e80df192b7827035d60bd4b1507.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4901bf54d65eefc48feaee2ef8856d1894853fcb3fec68d905ecb6925d2a4be6.mp3\"},{\"phrase\":\"Could you give me a morning appointment?\",\"translation\":\"هل يمكنك إعطائي موعدًا صباحيًّا؟\",\"translation_ar\":\"هل يمكنك إعطائي موعدًا صباحيًّا؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/959801f6dfb081b51e9fa6de188523760ab3af5a35eee35ed955347788efefd8.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/72ddd3c8654bda60c167602d03352dce919bc0a3dec72c38aa14c4fcd1b3a22f.mp3\"},{\"phrase\":\"Yes, I can see you at ten.\",\"translation\":\"نعم، يمكنني مقابلتك في العاشرة.\",\"translation_ar\":\"نعم، يمكنني مقابلتك في العاشرة.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a7dc086f741f654be048b733681860dc3094dbf417a36097fd23676f67383763.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/aa3b4fede1bb76160eb7ed8144fd1b4f468c30b5c98da7c809ff82e3b5221d45.mp3\"},{\"phrase\":\"Shall I bring my documents?\",\"translation\":\"هل أحضر مستنداتي؟\",\"translation_ar\":\"هل أحضر مستنداتي؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/410e10dcab3444cdda851fb317543645c2dd296cdab3de6c24de724a84f37555.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f3859a6bc49f19a05a3c8a58cdedded3b539bf1b4e97b88fdd2898e30492c112.mp3\"},{\"phrase\":\"Yes, please bring them with you.\",\"translation\":\"نعم، يرجى إحضارها معك.\",\"translation_ar\":\"نعم، يرجى إحضارها معك.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1d8275b7377961169b1fc23db5ea0fec26c7d10e69d8fb978e28cd84d521e53b.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6ba51c5ec61811d5aa786c8519ccad78a97ff8b478d57fa30fa2d3d1a87a6cfe.mp3\"},{\"phrase\":\"Would you like me to call first?\",\"translation\":\"هل تودّ أن أتّصل أوّلًا؟\",\"translation_ar\":\"هل تودّ أن أتّصل أوّلًا؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e259d9231c26a3b3e4db55b8bf9dc2d1cb08570e9b315161e24bfa9d7e810e4d.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5e8213be9c6868a2bedc73d636dae7aa9710b1aed34140cbc131c5dc683e1484.mp3\"},{\"phrase\":\"No, just ask for me at reception.\",\"translation\":\"لا، فقط اسأل عنّي عند الاستقبال.\",\"translation_ar\":\"لا، فقط اسأل عنّي عند الاستقبال.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b2e1f299093bd40a5a5c85b40f3aaf80e4fa96d41368c9e80524379aa926c8b7.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0d1768bd4c3c703e9c2ee28ddc68e898083631388357b86214efb4c35fc6b367.mp3\"}]",
+      "tips": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"title\":\"Services and Appointments\",\"text\":\"Connect the new pattern with familiar everyday language.\"},{\"title\":\"Listen in context\",\"text\":\"Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase.\"},{\"title\":\"Polite conversation\",\"text\":\"Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance.\"}]",
+      "tips_ar": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"title\":\"الخدمات والمواعيد\",\"text\":\"اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.\"},{\"title\":\"استمع في السياق\",\"text\":\"ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً.\"},{\"title\":\"محادثة مهذّبة\",\"text\":\"اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه.\"}]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "stories",
+    "row": {
+      "id": "read-eng-a2-u04-01",
+      "course_id": "english-a2",
+      "unit_id": "eng-a2-u04",
+      "title": "Services and Appointments: A Practical Conversation",
+      "title_ar": "الخدمات والمواعيد: حوار عمليّ",
+      "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+      "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+      "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png",
+      "difficulty": 2,
+      "xp_reward": 0,
+      "order_number": 5,
+      "is_published": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u04-01-ln01",
+      "story_id": "read-eng-a2-u04-01",
+      "speaker": "Sara",
+      "line_text": "Could you change my appointment?",
+      "line_translation": "هل يمكنك تغيير موعدي؟",
+      "translation": "هل يمكنك تغيير موعدي؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8ef8e62df657a1f1f5f86001d0196fb58bdb52df438c768c4dfa143727e90d2f.mp3",
+      "order_number": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u04-01-ln01",
+      "lang": "ar",
+      "text": "هل يمكنك تغيير موعدي؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u04-01-ln02",
+      "story_id": "read-eng-a2-u04-01",
+      "speaker": "Alex",
+      "line_text": "Certainly. Would you like Thursday?",
+      "line_translation": "بالتأكيد. هل يناسبك يوم الخميس؟",
+      "translation": "بالتأكيد. هل يناسبك يوم الخميس؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/d92da3cd0d092a521a25ff87991a9b58eef29e80df192b7827035d60bd4b1507.mp3",
+      "order_number": 2
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u04-01-ln02",
+      "lang": "ar",
+      "text": "بالتأكيد. هل يناسبك يوم الخميس؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u04-01-ln03",
+      "story_id": "read-eng-a2-u04-01",
+      "speaker": "Sara",
+      "line_text": "Could you give me a morning appointment?",
+      "line_translation": "هل يمكنك إعطائي موعدًا صباحيًّا؟",
+      "translation": "هل يمكنك إعطائي موعدًا صباحيًّا؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/959801f6dfb081b51e9fa6de188523760ab3af5a35eee35ed955347788efefd8.mp3",
+      "order_number": 3
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u04-01-ln03",
+      "lang": "ar",
+      "text": "هل يمكنك إعطائي موعدًا صباحيًّا؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u04-01-ln04",
+      "story_id": "read-eng-a2-u04-01",
+      "speaker": "Alex",
+      "line_text": "Yes, I can see you at ten.",
+      "line_translation": "نعم، يمكنني مقابلتك في العاشرة.",
+      "translation": "نعم، يمكنني مقابلتك في العاشرة.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/a7dc086f741f654be048b733681860dc3094dbf417a36097fd23676f67383763.mp3",
+      "order_number": 4
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u04-01-ln04",
+      "lang": "ar",
+      "text": "نعم، يمكنني مقابلتك في العاشرة."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u04-01-ln05",
+      "story_id": "read-eng-a2-u04-01",
+      "speaker": "Sara",
+      "line_text": "Shall I bring my documents?",
+      "line_translation": "هل أحضر مستنداتي؟",
+      "translation": "هل أحضر مستنداتي؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/410e10dcab3444cdda851fb317543645c2dd296cdab3de6c24de724a84f37555.mp3",
+      "order_number": 5
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u04-01-ln05",
+      "lang": "ar",
+      "text": "هل أحضر مستنداتي؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u04-01-ln06",
+      "story_id": "read-eng-a2-u04-01",
+      "speaker": "Alex",
+      "line_text": "Yes, please bring them with you.",
+      "line_translation": "نعم، يرجى إحضارها معك.",
+      "translation": "نعم، يرجى إحضارها معك.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/1d8275b7377961169b1fc23db5ea0fec26c7d10e69d8fb978e28cd84d521e53b.mp3",
+      "order_number": 6
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u04-01-ln06",
+      "lang": "ar",
+      "text": "نعم، يرجى إحضارها معك."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u04-01-ln07",
+      "story_id": "read-eng-a2-u04-01",
+      "speaker": "Sara",
+      "line_text": "Would you like me to call first?",
+      "line_translation": "هل تودّ أن أتّصل أوّلًا؟",
+      "translation": "هل تودّ أن أتّصل أوّلًا؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e259d9231c26a3b3e4db55b8bf9dc2d1cb08570e9b315161e24bfa9d7e810e4d.mp3",
+      "order_number": 7
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u04-01-ln07",
+      "lang": "ar",
+      "text": "هل تودّ أن أتّصل أوّلًا؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u04-01-ln08",
+      "story_id": "read-eng-a2-u04-01",
+      "speaker": "Alex",
+      "line_text": "No, just ask for me at reception.",
+      "line_translation": "لا، فقط اسأل عنّي عند الاستقبال.",
+      "translation": "لا، فقط اسأل عنّي عند الاستقبال.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/b2e1f299093bd40a5a5c85b40f3aaf80e4fa96d41368c9e80524379aa926c8b7.mp3",
+      "order_number": 8
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u04-01-ln08",
+      "lang": "ar",
+      "text": "لا، فقط اسأل عنّي عند الاستقبال."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_learning_meta",
+    "row": {
+      "story_id": "read-eng-a2-u04-01",
+      "level_label": "A2 · Unit 4",
+      "scene": "home",
+      "image_index": 0,
+      "questions": "[{\"en\":\"What does Alex say in line 2?\",\"ar\":\"ماذا يقول Alex في السطر 2؟\",\"options_en\":[\"Offer Thursday as an alternative.\",\"Offer a ten o'clock meeting.\",\"Ask the visitor to bring those papers.\"],\"options_ar\":[\"بالتأكيد. هل يناسبك يوم الخميس؟\",\"نعم، يمكنني مقابلتك في العاشرة.\",\"نعم، يرجى إحضارها معك.\"],\"correct\":0},{\"en\":\"What does Alex say in line 4?\",\"ar\":\"ماذا يقول Alex في السطر 4؟\",\"options_en\":[\"Ask the visitor to bring those papers.\",\"Direct the visitor to request you at reception.\",\"Offer a ten o'clock meeting.\"],\"options_ar\":[\"نعم، يرجى إحضارها معك.\",\"لا، فقط اسأل عنّي عند الاستقبال.\",\"نعم، يمكنني مقابلتك في العاشرة.\"],\"correct\":2},{\"en\":\"What does Alex say in line 8?\",\"ar\":\"ماذا يقول Alex في السطر 8؟\",\"options_en\":[\"Offer a ten o'clock meeting.\",\"Direct the visitor to request you at reception.\",\"Offer Thursday as an alternative.\"],\"options_ar\":[\"نعم، يمكنني مقابلتك في العاشرة.\",\"لا، فقط اسأل عنّي عند الاستقبال.\",\"بالتأكيد. هل يناسبك يوم الخميس؟\"],\"correct\":1}]"
+    }
+  }
+]

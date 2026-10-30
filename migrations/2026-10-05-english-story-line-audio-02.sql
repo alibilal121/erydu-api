@@ -1,0 +1,3 @@
+UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u02-01/read-eng-a1-u02-01-l01.mp3' WHERE id='read-eng-a1-u02-01-l01' AND story_id='read-eng-a1-u02-01';
+UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u02-01/read-eng-a1-u02-01-l02.mp3' WHERE id='read-eng-a1-u02-01-l02' AND story_id='read-eng-a1-u02-01';
+UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u02-01/read-eng-a1-u02-01-l04.mp3' WHERE id='read-eng-a1-u02-01-l04' AND story_id='read-eng-a1-u02-01';
