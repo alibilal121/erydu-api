@@ -6,7 +6,7 @@ const { jsonArrayColumn } = require('../utils/jsonColumn');
 const hearts = require('../services/heartsService');
 const Economy = require('../services/economy/economyService');
 const RewardsConfig = require('../services/economy/rewardsConfig');
-const { getMaxHearts } = require('../utils/gameSettings');
+const { getMaxHearts, getGameSettings } = require('../utils/gameSettings');
 const auth = require('../middleware/auth');
 const LeagueService = require('../services/leagueService');
 const { resolveCourseId } = require('../services/learningCourse');
@@ -16,12 +16,78 @@ const { localizeRows, localizeRow, localizeLearningRow, localizeLearningRows, ge
 let socialRecord = null;
 try { socialRecord = require('./socialRoutes').recordActivity; } catch (_) {}
 
+// Shared learning media references for the web and mobile clients. Artwork is
+// served as immutable public assets, not embedded as bytes in API responses.
+const LEARNING_MEDIA_BASE = 'https://erydu.com';
+const LEARNING_UNIT_IMAGES = require('../config/learningIllustrations.json');
+const LEARNING_VOCABULARY_ALIASES = require('../config/learningVocabularyAliases.json');
+const LEARNING_MASCOTS = require('../config/learningMascots.json');
+router.get('/media/manifest', (req, res) => {
+  res.set('Cache-Control', 'public, max-age=300');
+  res.json({
+    version: 1,
+    unit_image_base_url: `${LEARNING_MEDIA_BASE}/course-unit-illustrations/`,
+    vocabulary_image_base_url: `${LEARNING_MEDIA_BASE}/lesson-vocabulary/`,
+    vocabulary_aliases: LEARNING_VOCABULARY_ALIASES,
+    mascot_images: LEARNING_MASCOTS,
+  });
+});
+
 // ==================== COURSES ====================
+
+// Learner-facing copy only. Preserve course content, IDs and completion
+// status; replace authoring notes that leaked into the public catalog.
+// Apply only to the exact legacy English strings so localized DB copy wins.
+const courseCatalogCopy = {
+  'arabic-foundations': {
+    description: 'Learn essential greetings, everyday expressions and practical conversations in Modern Standard Arabic.',
+  },
+  'french-a1': {
+    description: 'Learn French greetings, essential vocabulary and useful phrases for everyday conversations.',
+  },
+  'german-a1': {
+    description: 'Build everyday German skills with greetings, practical expressions and foundational vocabulary.',
+  },
+  'turkish-journey': {
+    description: 'Start speaking Turkish with useful greetings, common expressions and everyday vocabulary.',
+  },
+  'japanese-n5': {
+    name: 'Japanese N5 — Beginner',
+    description: 'Explore essential Japanese expressions and foundational vocabulary. Lessons are being refined.',
+  },
+  'korean-topik1': {
+    name: 'Korean TOPIK 1 — Beginner',
+    description: 'Build a foundation in Korean greetings, daily expressions and vocabulary. Lessons are being refined.',
+  },
+};
+function publicCourseCopy(row) {
+  const copy = courseCatalogCopy[row.id];
+  if (!copy) return row;
+  const result = { ...row };
+  if (copy.name && result.name.includes('Beginner draft')) result.name = copy.name;
+  if (copy.description && (
+    result.description?.includes('original beginner draft') ||
+    result.description?.includes('original beginner authoring draft') ||
+    result.description?.includes('Original beginner authoring draft')
+  )) result.description = copy.description;
+  return result;
+}
 
 router.get('/courses', async (req, res) => {
   try {
-    const [rows] = await db.query('SELECT * FROM courses ORDER BY language');
-    res.json(localizeLearningRows(rows, ['name', 'description', 'language', 'level'], getLang(req)));
+    // The catalog needs a *real* unit count from the same units table as
+    // GET /courses/:courseId/units. The previous SELECT * omitted it, so
+    // both clients displayed 0 even for fully populated courses.
+    const [rows] = await db.query(
+      `SELECT c.*, COALESCE(counts.units_count, 0) AS units_count
+       FROM courses c
+       LEFT JOIN (
+         SELECT course_id, COUNT(*) AS units_count
+         FROM units GROUP BY course_id
+       ) AS counts ON counts.course_id = c.id
+       ORDER BY c.language`
+    );
+    res.json(localizeLearningRows(rows, ['name', 'description', 'language', 'level'], getLang(req)).map(publicCourseCopy));
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: err.message });
@@ -30,14 +96,40 @@ router.get('/courses', async (req, res) => {
 
 router.get('/courses/:id', async (req, res) => {
   try {
-    const [rows] = await db.query('SELECT * FROM courses WHERE id = ?', [req.params.id]);
+    const [rows] = await db.query(
+      `SELECT c.*, (SELECT COUNT(*) FROM units u WHERE u.course_id = c.id) AS units_count
+       FROM courses c WHERE c.id = ?`,
+      [req.params.id]
+    );
     if (rows.length === 0) {
       return res.status(404).json({ error: 'Course not found' });
     }
-    res.json(localizeLearningRow(rows[0], ['name', 'description', 'language', 'level'], getLang(req)));
+    res.json(publicCourseCopy(localizeLearningRow(rows[0], ['name', 'description', 'language', 'level'], getLang(req))));
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: err.message });
+  }
+});
+
+// Download permission is separate from ordinary online lesson access.
+// The client must request this before enqueueing a course's offline pack.
+router.get('/courses/:id/offline-access', auth, async (req, res) => {
+  try {
+    const [[course]] = await db.query('SELECT id FROM courses WHERE id = ? LIMIT 1', [req.params.id]);
+    if (!course) return res.status(404).json({ error: 'Course not found' });
+    const SubscriptionService = require('../services/subscriptionService');
+    const PaymentService = require('../services/paymentService');
+    const role = req.user.role;
+    const staff = role === 'admin' || role === 'developer';
+    const [pro, purchased] = staff ? [true, true] : await Promise.all([
+      SubscriptionService.isPro(req.user.userId),
+      PaymentService.userHasAccess(req.user.userId, req.params.id),
+    ]);
+    res.set('Cache-Control', 'no-store');
+    res.json({ can_download: Boolean(staff || pro || purchased), is_pro: Boolean(pro), purchased: Boolean(purchased) });
+  } catch (error) {
+    console.error('[offline access]', error);
+    res.status(500).json({ error: 'Unable to verify offline download access' });
   }
 });
 
@@ -49,7 +141,8 @@ router.get('/courses/:courseId/units', async (req, res) => {
       'SELECT * FROM units WHERE course_id = ? ORDER BY order_number',
       [req.params.courseId]
     );
-    res.json(localizeLearningRows(rows, ['title', 'description'], getLang(req)));
+    const localized = localizeLearningRows(rows, ['title', 'description'], getLang(req));
+    res.json(localized.map(unit => ({ ...unit, illustration_url: LEARNING_UNIT_IMAGES[unit.id] || null })));
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: err.message });
@@ -108,12 +201,18 @@ router.get('/units/:unitId/lessons', async (req, res) => {
   }
 });
 
-router.get('/lessons/:id', async (req, res) => {
+router.get('/lessons/:id', auth,
+  requireCourseAccess(fromLessonParam('id')),
+  requireDailyLessonSlot(async (req) => {
+    const [[row]] = await db.query('SELECT id FROM lessons WHERE id = ? LIMIT 1', [req.params.id]);
+    return row?.id || null;
+  }), async (req, res) => {
   try {
     const [rows] = await db.query('SELECT * FROM lessons WHERE id = ?', [req.params.id]);
     if (rows.length === 0) {
       return res.status(404).json({ error: 'Lesson not found' });
     }
+    res.set('Cache-Control', 'private, no-store');
     res.json(localizeLearningRow(rows[0], ['title', 'description'], getLang(req)));
   } catch (err) {
     console.error(err);
@@ -468,11 +567,15 @@ router.post('/progress/lesson/:lessonId', auth, requireCourseAccess(fromLessonPa
     // ── Compute new streak ─────────────────────────
     let newStreak = Number(progress.streak) || 0;
     let newLongest = Number(progress.longest_streak) || 0;
-    const lastAct = progress.last_activity ? new Date(progress.last_activity) : null;
-    const today = new Date();
-    const startOfDay = (d) => { const x = new Date(d); x.setHours(0,0,0,0); return x; };
-    const daysBetween = lastAct
-      ? Math.round((startOfDay(today) - startOfDay(lastAct)) / 86400000)
+    // Use the same admin-defined learner day as the daily lesson limit.
+    // Compare shifted UTC date keys: avoids server-local midnight and DST.
+    const { daily_reset_utc_offset: dayOffset } = await getGameSettings();
+    const shiftedDay = (value) => {
+      const date = new Date(new Date(value).getTime() + dayOffset * 3600000);
+      return Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate());
+    };
+    const daysBetween = progress.last_activity
+      ? Math.round((shiftedDay(new Date()) - shiftedDay(progress.last_activity)) / 86400000)
       : null;
 
     if (daysBetween === null || daysBetween > 1) {
@@ -1065,7 +1168,9 @@ router.get('/league/history', auth, async (req, res) => {
 router.get('/practice/summary', auth, async (req, res) => {
   const userId = req.user.userId;
   const mistakes = await _safe(async () => {
-    const [rows] = await db.query('SELECT COUNT(*) AS c FROM practice_mistakes WHERE user_id = ?', [userId]);
+    const courseId = await resolveCourseId(req, { fallback: null });
+    if (!courseId) return 0;
+    const [rows] = await db.query('SELECT COUNT(*) AS c FROM practice_mistakes WHERE user_id = ? AND course_id = ?', [userId, courseId]);
     return Number(rows[0]?.c || 0);
   }, 0);
   res.json({ mistakesCount: mistakes });
@@ -1074,14 +1179,16 @@ router.get('/practice/summary', auth, async (req, res) => {
 router.get('/practice/mistakes', auth, async (req, res) => {
   const userId = req.user.userId;
   const rows = await _safe(async () => {
+    const courseId = await resolveCourseId(req, { fallback: null });
+    if (!courseId) return [];
     const [r] = await db.query(
-      `SELECT pm.id, pm.exercise_id, pm.user_answer, pm.correct_answer, pm.created_at,
+      `SELECT pm.id, pm.exercise_id, pm.course_id, pm.lesson_id, pm.wrong_count, pm.user_answer, pm.correct_answer, pm.created_at,
               e.question, e.type AS exercise_type
        FROM practice_mistakes pm
        LEFT JOIN exercises e ON e.id = pm.exercise_id
-       WHERE pm.user_id = ?
+       WHERE pm.user_id = ? AND pm.course_id = ?
        ORDER BY pm.created_at DESC LIMIT 30`,
-      [userId]
+      [userId, courseId]
     );
     return r;
   }, []);
@@ -1117,7 +1224,8 @@ router.get('/match-madness/leaderboard', auth, async (req, res) => {
 
 router.get('/side-quests', auth, async (req, res) => {
   const rows = await _safe(async () => {
-    const [r] = await db.query('SELECT * FROM side_quests LIMIT 20');
+    const courseId = await resolveCourseId(req);
+    const [r] = await db.query('SELECT * FROM side_quests WHERE course_id = ? AND is_published = TRUE ORDER BY order_number ASC LIMIT 20', [courseId]);
     return r;
   }, []);
   res.json(rows);

@@ -1,0 +1,1555 @@
+[
+  {
+    "type": "update",
+    "table": "courses",
+    "id": "spanish-a2",
+    "row": {
+      "description": "Continue learning with everyday situations. Units 1–4 are available; later units are in preparation.",
+      "description_ar": "الوحدات من 1 إلى 4 متاحة، وبقيّة الوحدات قيد الإعداد."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "units",
+    "row": {
+      "id": "spa-a2-u04",
+      "course_id": "spanish-a2",
+      "title": "Services and Appointments",
+      "title_ar": "الخدمات والمواعيد",
+      "title_target": "Services and Appointments",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 4,
+      "vocab_count": 15
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0046",
+      "course_id": "spanish-a2",
+      "word": "Quisiera cambiar mi cita.",
+      "translation": "I would like to change my appointment.",
+      "translation_ar": "أودّ تغيير موعدي.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Quisiera cambiar mi cita.",
+      "example_translation": "I would like to change my appointment.",
+      "example_translation_ar": "أودّ تغيير موعدي.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/297fc3246b07a648c2967b2b2366f0d289533e0c5a06ac1501d73d05b280b4bf.mp3",
+      "order_number": 46,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0047",
+      "course_id": "spanish-a2",
+      "word": "Claro. ¿Prefiere el jueves?",
+      "translation": "Of course. Do you prefer Thursday?",
+      "translation_ar": "بالطبع. هل تفضّل الخميس؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Claro. ¿Prefiere el jueves?",
+      "example_translation": "Of course. Do you prefer Thursday?",
+      "example_translation_ar": "بالطبع. هل تفضّل الخميس؟",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/017199fd7c254f84a5ae4b316eeda73e7512a510f01c6093c69191b57ea1ee53.mp3",
+      "order_number": 47,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0048",
+      "course_id": "spanish-a2",
+      "word": "Sí. ¿Puede darme el formulario?",
+      "translation": "Yes. Can you give me the form?",
+      "translation_ar": "نعم. هل يمكنك إعطائي الاستمارة؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sí. ¿Puede darme el formulario?",
+      "example_translation": "Yes. Can you give me the form?",
+      "example_translation_ar": "نعم. هل يمكنك إعطائي الاستمارة؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d2e051c8e3b3bcb5428846d13082e354c1915b8a52aa1b0a175a2535edfcda7.mp3",
+      "order_number": 48,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0049",
+      "course_id": "spanish-a2",
+      "word": "Sí, aquí lo tiene.",
+      "translation": "Yes, here it is.",
+      "translation_ar": "نعم، ها هي.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sí, aquí lo tiene.",
+      "example_translation": "Yes, here it is.",
+      "example_translation_ar": "نعم، ها هي.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4f07b0b651e4ae67fc02b306d0c9030eab7aecdd7e56d808500c9842567ce44a.mp3",
+      "order_number": 49,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0050",
+      "course_id": "spanish-a2",
+      "word": "¿Dónde tengo que firmarlo?",
+      "translation": "Where do I have to sign it?",
+      "translation_ar": "أين عليّ أن أوقّعها؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Dónde tengo que firmarlo?",
+      "example_translation": "Where do I have to sign it?",
+      "example_translation_ar": "أين عليّ أن أوقّعها؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c83af44909860bd60c3d3da3fcfe7d544d16c0954e117f0f13dea9deaac30c5.mp3",
+      "order_number": 50,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0051",
+      "course_id": "spanish-a2",
+      "word": "Fírmelo aquí, por favor.",
+      "translation": "Sign it here, please.",
+      "translation_ar": "وقّعها هنا من فضلك.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Fírmelo aquí, por favor.",
+      "example_translation": "Sign it here, please.",
+      "example_translation_ar": "وقّعها هنا من فضلك.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d8ec97cb6dee9f13da3c1b38a5c34715b4bc3df1b32d67ef5edcac9162ed7f9.mp3",
+      "order_number": 51,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0052",
+      "course_id": "spanish-a2",
+      "word": "¿Necesita mi dirección?",
+      "translation": "Do you need my address?",
+      "translation_ar": "هل تحتاج إلى عنواني؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Necesita mi dirección?",
+      "example_translation": "Do you need my address?",
+      "example_translation_ar": "هل تحتاج إلى عنواني؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/77c6289bfa5e3071fe48b77f0b958d8e62200e5d9d81123a0f016e429517af0e.mp3",
+      "order_number": 52,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0053",
+      "course_id": "spanish-a2",
+      "word": "Sí, escríbala en esta línea.",
+      "translation": "Yes, write it on this line.",
+      "translation_ar": "نعم، اكتبه في هذا السطر.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sí, escríbala en esta línea.",
+      "example_translation": "Yes, write it on this line.",
+      "example_translation_ar": "نعم، اكتبه في هذا السطر.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f18b67f5bf3808dc6e867a15a58b716a7e3de2b81302b2da5e12483483110a78.mp3",
+      "order_number": 53,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0054",
+      "course_id": "spanish-a2",
+      "word": "Por favor, espere un momento.",
+      "translation": "Please wait a moment.",
+      "translation_ar": "يرجى الانتظار لحظة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Por favor, espere un momento.",
+      "example_translation": "Please wait a moment.",
+      "example_translation_ar": "يرجى الانتظار لحظة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a6d3b8ef4798becd119cd49586f7a4d206fb4b2a45ddc0dcbf8a35afa95601ac.mp3",
+      "order_number": 54,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0055",
+      "course_id": "spanish-a2",
+      "word": "La recepcionista me ayuda.",
+      "translation": "The receptionist helps me.",
+      "translation_ar": "موظّفة الاستقبال تساعدني.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "La recepcionista me ayuda.",
+      "example_translation": "The receptionist helps me.",
+      "example_translation_ar": "موظّفة الاستقبال تساعدني.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a24ad032ccff3cbeb4eaf8340e6c4e25dd3c19371a5345ad2dd525d1235e327.mp3",
+      "order_number": 55,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0056",
+      "course_id": "spanish-a2",
+      "word": "Tengo los documentos. Los traigo mañana.",
+      "translation": "I have the documents. I will bring them tomorrow.",
+      "translation_ar": "لديّ المستندات. أحضرها غدًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Tengo los documentos. Los traigo mañana.",
+      "example_translation": "I have the documents. I will bring them tomorrow.",
+      "example_translation_ar": "لديّ المستندات. أحضرها غدًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/dff0af2a93e2e6adbf49862a360b86c69dcce42280eb61344755a697d6c52cb8.mp3",
+      "order_number": 56,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0057",
+      "course_id": "spanish-a2",
+      "word": "Lee esta página, por favor.",
+      "translation": "Read this page, please.",
+      "translation_ar": "اقرأ هذه الصفحة من فضلك.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Lee esta página, por favor.",
+      "example_translation": "Read this page, please.",
+      "example_translation_ar": "اقرأ هذه الصفحة من فضلك.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0780fbad5173ccc4055e8624c321540b5e4ed9820a915f43f9b7ff32c911817c.mp3",
+      "order_number": 57,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0058",
+      "course_id": "spanish-a2",
+      "word": "Escriba su nombre completo.",
+      "translation": "Write your full name.",
+      "translation_ar": "اكتب اسمك الكامل.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Escriba su nombre completo.",
+      "example_translation": "Write your full name.",
+      "example_translation_ar": "اكتب اسمك الكامل.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/97fe8eaa433ab86beba6637c85dddbcfa4c323f6e810da5be57cd3cfc6233cde.mp3",
+      "order_number": 58,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0059",
+      "course_id": "spanish-a2",
+      "word": "El billete está aquí. Lo necesito.",
+      "translation": "The ticket is here. I need it.",
+      "translation_ar": "التذكرة هنا. أحتاج إليها.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "El billete está aquí. Lo necesito.",
+      "example_translation": "The ticket is here. I need it.",
+      "example_translation_ar": "التذكرة هنا. أحتاج إليها.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/22fcbb916a5692ad8f0fd12e3c9c281a3ed3759a12a8f3ebaccafea428d66a18.mp3",
+      "order_number": 59,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0060",
+      "course_id": "spanish-a2",
+      "word": "¿Puede hablar más despacio?",
+      "translation": "Can you speak more slowly?",
+      "translation_ar": "هل يمكنك التحدّث ببطء أكثر؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Puede hablar más despacio?",
+      "example_translation": "Can you speak more slowly?",
+      "example_translation_ar": "هل يمكنك التحدّث ببطء أكثر؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/45e246b459e3dc4e47897b708f097d08d302a9e5dd882b10c693f138f532d03c.mp3",
+      "order_number": 60,
+      "tags": "[\"a2\",\"unit04\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u04-l01",
+      "unit_id": "spa-a2-u04",
+      "title": "Discover the Pattern",
+      "title_ar": "اكتشف التركيب",
+      "title_target": "Descubrir — Services and Appointments",
+      "description": "Recognize the new pattern and listen to it in short exchanges. Direct object pronouns lo, la, los and las agree with the object they replace and normally come before a conjugated verb. Attach them to affirmative commands: firme + lo becomes fírmelo. Use por favor and usted forms for formal service encounters. Keep familiar tú commands separate from formal usted commands.",
+      "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. توافق ضمائر المفعول المباشر ⁨lo⁩ و⁨la⁩ و⁨los⁩ و⁨las⁩ الاسم الذي تحلّ محلّه، وتأتي عادة قبل الفعل المصرف. تلتحق بالأمر المثبت: ⁨firme⁩ مع ⁨lo⁩ تصبح ⁨f⁩í⁨rmelo.⁩ استخدم ⁨por favor⁩ وصيغ ⁨usted⁩ في الخدمات الرسميّة، وميّزها من أوامر ⁨t⁩ú المألوفة.",
+      "order_number": 1,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l01-ex01",
+      "lesson_id": "spa-a2-u04-l01",
+      "question": "Choose the expression for: I would like to change my appointment.",
+      "correct_answer": "Quisiera cambiar mi cita.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Claro. ¿Prefiere el jueves?\",\"Fírmelo aquí, por favor.\",\"La recepcionista me ayuda.\",\"Quisiera cambiar mi cita.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0046\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"The expression matches the situation: I would like to change my appointment.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: أودّ تغيير موعدي.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Quisiera cambiar mi cita.⁩\"},\"option_audio\":[{\"text\":\"Claro. ¿Prefiere el jueves?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/017199fd7c254f84a5ae4b316eeda73e7512a510f01c6093c69191b57ea1ee53.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ede74cac82f5dc7890fc6fa468e792b41aa6361f51a250f7c7729279396fb5c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Fírmelo aquí, por favor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d8ec97cb6dee9f13da3c1b38a5c34715b4bc3df1b32d67ef5edcac9162ed7f9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/971c378d80d76723aa1d9fc31175b73471831eefd5f5e855a1c1d517e8f46c97.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"La recepcionista me ayuda.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a24ad032ccff3cbeb4eaf8340e6c4e25dd3c19371a5345ad2dd525d1235e327.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/280428499a059e4bc3b0f195c2675525d2fac806757eefd56c13a4efa13e71ce.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Quisiera cambiar mi cita.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/297fc3246b07a648c2967b2b2366f0d289533e0c5a06ac1501d73d05b280b4bf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e04ece2bfeb37617f093f98da6e4050380675ae2e4f458a47e1fefc62d7f6dcb.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l01-ex02",
+      "lesson_id": "spa-a2-u04-l01",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Claro. ¿Prefiere el jueves?",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/017199fd7c254f84a5ae4b316eeda73e7512a510f01c6093c69191b57ea1ee53.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"¿Dónde tengo que firmarlo?\",\"Claro. ¿Prefiere el jueves?\",\"Por favor, espere un momento.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0047\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"The recording says: Claro. ¿Prefiere el jueves?\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Claro.⁩ ¿⁨Prefiere el jueves?⁩\"},\"audio_text\":\"Claro. ¿Prefiere el jueves?\",\"transcript\":\"Claro. ¿Prefiere el jueves?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ede74cac82f5dc7890fc6fa468e792b41aa6361f51a250f7c7729279396fb5c7.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Claro. ¿Prefiere el jueves?\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"¿Dónde tengo que firmarlo?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c83af44909860bd60c3d3da3fcfe7d544d16c0954e117f0f13dea9deaac30c5.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/01cbc5a9d2bf4bf61591552cec77b5fab56069ebfeb10a99bc8cea1247be1fa2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Claro. ¿Prefiere el jueves?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/017199fd7c254f84a5ae4b316eeda73e7512a510f01c6093c69191b57ea1ee53.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ede74cac82f5dc7890fc6fa468e792b41aa6361f51a250f7c7729279396fb5c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Por favor, espere un momento.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a6d3b8ef4798becd119cd49586f7a4d206fb4b2a45ddc0dcbf8a35afa95601ac.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3397a859eb5580276d427c94ebb37c8ffe3da973c107635160469de0a1dffbcc.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l01-ex03",
+      "lesson_id": "spa-a2-u04-l01",
+      "question": "Complete: Tengo el formulario. Aquí ___ tiene.",
+      "correct_answer": "lo",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"lo\",\"la\",\"las\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0046\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"Correct sentence: Tengo el formulario. Aquí lo tiene.\",\"ar\":{\"question\":\"أكمل: ⁨Tengo el formulario. Aqu⁩í ___ ⁨tiene.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Tengo el formulario. Aquí lo tiene.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l01-ex04",
+      "lesson_id": "spa-a2-u04-l01",
+      "question": "Choose the expression for: Yes. Can you give me the form?",
+      "correct_answer": "Sí. ¿Puede darme el formulario?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Sí, aquí lo tiene.\",\"¿Necesita mi dirección?\",\"Sí. ¿Puede darme el formulario?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0048\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"This sentence expresses: Yes. Can you give me the form?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: نعم. هل يمكنك إعطائي الاستمارة؟\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: نعم. هل يمكنك إعطائي الاستمارة؟\"},\"option_audio\":[{\"text\":\"Sí, aquí lo tiene.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4f07b0b651e4ae67fc02b306d0c9030eab7aecdd7e56d808500c9842567ce44a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/980648d3ce644e69c6373c7f7970822f126272fbf9f647d141e21d52bccacef8.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Necesita mi dirección?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/77c6289bfa5e3071fe48b77f0b958d8e62200e5d9d81123a0f016e429517af0e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9311dde72def88080f4a47fb9ef8e4b316a34bf3bda5432dcf4be4191c99706.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí. ¿Puede darme el formulario?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d2e051c8e3b3bcb5428846d13082e354c1915b8a52aa1b0a175a2535edfcda7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b05493d3f27c394db1e41f0c613d43be08f22f04c1709db5698fd08fddd8aa5b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l01-ex05",
+      "lesson_id": "spa-a2-u04-l01",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Quisiera cambiar mi cita.\",\"أودّ تغيير موعدي.\",\"Claro. ¿Prefiere el jueves?\",\"بالطبع. هل تفضّل الخميس؟\",\"Sí. ¿Puede darme el formulario?\",\"نعم. هل يمكنك إعطائي الاستمارة؟\",\"Sí, aquí lo tiene.\",\"نعم، ها هي.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0046\",\"spa-a2-v0047\",\"spa-a2-v0048\",\"spa-a2-v0049\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Quisiera cambiar mi cita.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/297fc3246b07a648c2967b2b2366f0d289533e0c5a06ac1501d73d05b280b4bf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e04ece2bfeb37617f093f98da6e4050380675ae2e4f458a47e1fefc62d7f6dcb.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Claro. ¿Prefiere el jueves?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/017199fd7c254f84a5ae4b316eeda73e7512a510f01c6093c69191b57ea1ee53.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ede74cac82f5dc7890fc6fa468e792b41aa6361f51a250f7c7729279396fb5c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí. ¿Puede darme el formulario?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d2e051c8e3b3bcb5428846d13082e354c1915b8a52aa1b0a175a2535edfcda7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b05493d3f27c394db1e41f0c613d43be08f22f04c1709db5698fd08fddd8aa5b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, aquí lo tiene.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4f07b0b651e4ae67fc02b306d0c9030eab7aecdd7e56d808500c9842567ce44a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/980648d3ce644e69c6373c7f7970822f126272fbf9f647d141e21d52bccacef8.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l01-ex06",
+      "lesson_id": "spa-a2-u04-l01",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Sí, aquí lo tiene.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4f07b0b651e4ae67fc02b306d0c9030eab7aecdd7e56d808500c9842567ce44a.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Por favor, espere un momento.\",\"Escriba su nombre completo.\",\"Sí, aquí lo tiene.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0049\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"The speaker uses: Sí, aquí lo tiene.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨S⁩í, ⁨aqu⁩í ⁨lo tiene.⁩\"},\"audio_text\":\"Sí, aquí lo tiene.\",\"transcript\":\"Sí, aquí lo tiene.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/980648d3ce644e69c6373c7f7970822f126272fbf9f647d141e21d52bccacef8.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, aquí lo tiene.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Por favor, espere un momento.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a6d3b8ef4798becd119cd49586f7a4d206fb4b2a45ddc0dcbf8a35afa95601ac.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3397a859eb5580276d427c94ebb37c8ffe3da973c107635160469de0a1dffbcc.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Escriba su nombre completo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/97fe8eaa433ab86beba6637c85dddbcfa4c323f6e810da5be57cd3cfc6233cde.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/eb9f0e29556a2a30f75cce0e05014164181df1931173d76de27411e5f0dc873b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, aquí lo tiene.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4f07b0b651e4ae67fc02b306d0c9030eab7aecdd7e56d808500c9842567ce44a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/980648d3ce644e69c6373c7f7970822f126272fbf9f647d141e21d52bccacef8.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l01-ex07",
+      "lesson_id": "spa-a2-u04-l01",
+      "question": "Choose the missing form: Necesito la dirección. Escríba___ aquí.",
+      "correct_answer": "la",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"los\",\"lo\",\"la\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0047\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"Correct sentence: Necesito la dirección. Escríbala aquí.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Necesito la direcci⁩ó⁨n. Escr⁩í⁨ba⁩___ ⁨aqu⁩í.\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Necesito la dirección. Escríbala aquí.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l01-ex08",
+      "lesson_id": "spa-a2-u04-l01",
+      "question": "Build the sentence. Start with: Claro",
+      "correct_answer": "Claro Prefiere el jueves",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"Prefiere\",\"el\",\"jueves\",\"Claro\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0047\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"The completed sentence is: Claro. ¿Prefiere el jueves?\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Claro⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Claro.⁩ ¿⁨Prefiere el jueves?⁩\"},\"word_order_tokens\":[\"Claro\",\"Prefiere\",\"el\",\"jueves\"],\"accepted\":[\"Claro. ¿Prefiere el jueves?\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l01-ex09",
+      "lesson_id": "spa-a2-u04-l01",
+      "question": "Read “Quisiera cambiar mi cita.”. It means: I would like to change my appointment.",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0046\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"The target sentence means: I would like to change my appointment.\",\"ar\":{\"question\":\"اقرأ «⁨Quisiera cambiar mi cita.⁩». معناها: أودّ تغيير موعدي.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: أودّ تغيير موعدي.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l01-ex10",
+      "lesson_id": "spa-a2-u04-l01",
+      "question": "Earlier-unit review. Choose: What time do you start?",
+      "correct_answer": "¿A qué hora empiezas?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Empiezo a las nueve.\",\"¿Tienes que trabajar hoy?\",\"Sí, tengo que terminar un informe.\",\"¿A qué hora empiezas?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0031\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"The expression means: What time do you start?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: في أيّ ساعة تبدأ؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: في أيّ ساعة تبدأ؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l01-ex11",
+      "lesson_id": "spa-a2-u04-l01",
+      "question": "Earlier-unit review. Choose: I start at nine.",
+      "correct_answer": "Empiezo a las nueve.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Tienes que trabajar hoy?\",\"Sí, tengo que terminar un informe.\",\"¿A qué hora empiezas?\",\"Empiezo a las nueve.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0032\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"The expression means: I start at nine.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: أبدأ في التاسعة.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: أبدأ في التاسعة.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l01-ex12",
+      "lesson_id": "spa-a2-u04-l01",
+      "question": "Say: Sí, escríbala en esta línea.",
+      "correct_answer": "Sí, escríbala en esta línea.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f18b67f5bf3808dc6e867a15a58b716a7e3de2b81302b2da5e12483483110a78.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Sí, escríbala en esta línea.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0053\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨S⁩í, ⁨escr⁩í⁨bala en esta l⁩í⁨nea.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Sí, escríbala en esta línea.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1414001d3fd225409e3a3b51e1f21ae9897b8b095c429f112b711e1058881902.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, escríbala en esta línea.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u04-l02",
+      "unit_id": "spa-a2-u04",
+      "title": "Build and Compare",
+      "title_ar": "كوّن الجمل وقارن",
+      "title_target": "Practicar — Services and Appointments",
+      "description": "Build statements and questions and compare the forms. Direct object pronouns lo, la, los and las agree with the object they replace and normally come before a conjugated verb. Attach them to affirmative commands: firme + lo becomes fírmelo. Use por favor and usted forms for formal service encounters. Keep familiar tú commands separate from formal usted commands.",
+      "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. توافق ضمائر المفعول المباشر ⁨lo⁩ و⁨la⁩ و⁨los⁩ و⁨las⁩ الاسم الذي تحلّ محلّه، وتأتي عادة قبل الفعل المصرف. تلتحق بالأمر المثبت: ⁨firme⁩ مع ⁨lo⁩ تصبح ⁨f⁩í⁨rmelo.⁩ استخدم ⁨por favor⁩ وصيغ ⁨usted⁩ في الخدمات الرسميّة، وميّزها من أوامر ⁨t⁩ú المألوفة.",
+      "order_number": 2,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l02-ex01",
+      "lesson_id": "spa-a2-u04-l02",
+      "question": "Choose the expression for: Please wait a moment.",
+      "correct_answer": "Por favor, espere un momento.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"El billete está aquí. Lo necesito.\",\"Sí. ¿Puede darme el formulario?\",\"Por favor, espere un momento.\",\"La recepcionista me ayuda.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0054\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"The expression matches the situation: Please wait a moment.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: يرجى الانتظار لحظة.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Por favor, espere un momento.⁩\"},\"option_audio\":[{\"text\":\"El billete está aquí. Lo necesito.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/22fcbb916a5692ad8f0fd12e3c9c281a3ed3759a12a8f3ebaccafea428d66a18.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/42e4332fa5d2e6e5c7353784452037f929c9d4f5bdb7504e7cef24da83b659c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí. ¿Puede darme el formulario?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d2e051c8e3b3bcb5428846d13082e354c1915b8a52aa1b0a175a2535edfcda7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b05493d3f27c394db1e41f0c613d43be08f22f04c1709db5698fd08fddd8aa5b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Por favor, espere un momento.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a6d3b8ef4798becd119cd49586f7a4d206fb4b2a45ddc0dcbf8a35afa95601ac.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3397a859eb5580276d427c94ebb37c8ffe3da973c107635160469de0a1dffbcc.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"La recepcionista me ayuda.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a24ad032ccff3cbeb4eaf8340e6c4e25dd3c19371a5345ad2dd525d1235e327.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/280428499a059e4bc3b0f195c2675525d2fac806757eefd56c13a4efa13e71ce.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l02-ex02",
+      "lesson_id": "spa-a2-u04-l02",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "La recepcionista me ayuda.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a24ad032ccff3cbeb4eaf8340e6c4e25dd3c19371a5345ad2dd525d1235e327.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Escriba su nombre completo.\",\"La recepcionista me ayuda.\",\"Claro. ¿Prefiere el jueves?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0055\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"The recording says: La recepcionista me ayuda.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨La recepcionista me ayuda.⁩\"},\"audio_text\":\"La recepcionista me ayuda.\",\"transcript\":\"La recepcionista me ayuda.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/280428499a059e4bc3b0f195c2675525d2fac806757eefd56c13a4efa13e71ce.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"La recepcionista me ayuda.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Escriba su nombre completo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/97fe8eaa433ab86beba6637c85dddbcfa4c323f6e810da5be57cd3cfc6233cde.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/eb9f0e29556a2a30f75cce0e05014164181df1931173d76de27411e5f0dc873b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"La recepcionista me ayuda.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a24ad032ccff3cbeb4eaf8340e6c4e25dd3c19371a5345ad2dd525d1235e327.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/280428499a059e4bc3b0f195c2675525d2fac806757eefd56c13a4efa13e71ce.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Claro. ¿Prefiere el jueves?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/017199fd7c254f84a5ae4b316eeda73e7512a510f01c6093c69191b57ea1ee53.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ede74cac82f5dc7890fc6fa468e792b41aa6361f51a250f7c7729279396fb5c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l02-ex03",
+      "lesson_id": "spa-a2-u04-l02",
+      "question": "Complete: Necesito la dirección. Escríba___ aquí.",
+      "correct_answer": "la",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"la\",\"lo\",\"los\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0054\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"Correct sentence: Necesito la dirección. Escríbala aquí.\",\"ar\":{\"question\":\"أكمل: ⁨Necesito la direcci⁩ó⁨n. Escr⁩í⁨ba⁩___ ⁨aqu⁩í.\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Necesito la dirección. Escríbala aquí.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l02-ex04",
+      "lesson_id": "spa-a2-u04-l02",
+      "question": "Choose the expression for: I have the documents. I will bring them tomorrow.",
+      "correct_answer": "Tengo los documentos. Los traigo mañana.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Lee esta página, por favor.\",\"¿Puede hablar más despacio?\",\"Tengo los documentos. Los traigo mañana.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0056\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"This sentence expresses: I have the documents. I will bring them tomorrow.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: لديّ المستندات. أحضرها غدًا.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: لديّ المستندات. أحضرها غدًا.\"},\"option_audio\":[{\"text\":\"Lee esta página, por favor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0780fbad5173ccc4055e8624c321540b5e4ed9820a915f43f9b7ff32c911817c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/42957d7fd7a543571a848bda1d1358ecf4108653229f030c209573fc546d92aa.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Puede hablar más despacio?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/45e246b459e3dc4e47897b708f097d08d302a9e5dd882b10c693f138f532d03c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0aed011ea9e6de5ca0e45d0ec304895f425b32b9c60b789bbd864cebfb0e1d76.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Tengo los documentos. Los traigo mañana.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/dff0af2a93e2e6adbf49862a360b86c69dcce42280eb61344755a697d6c52cb8.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/338a3145a95be46f854b535a1a2d947e7e58062cd8ab5b385660fd3db2aaf4e6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l02-ex05",
+      "lesson_id": "spa-a2-u04-l02",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Por favor, espere un momento.\",\"يرجى الانتظار لحظة.\",\"La recepcionista me ayuda.\",\"موظّفة الاستقبال تساعدني.\",\"Tengo los documentos. Los traigo mañana.\",\"لديّ المستندات. أحضرها غدًا.\",\"Lee esta página, por favor.\",\"اقرأ هذه الصفحة من فضلك.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0054\",\"spa-a2-v0055\",\"spa-a2-v0056\",\"spa-a2-v0057\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Por favor, espere un momento.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a6d3b8ef4798becd119cd49586f7a4d206fb4b2a45ddc0dcbf8a35afa95601ac.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3397a859eb5580276d427c94ebb37c8ffe3da973c107635160469de0a1dffbcc.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"La recepcionista me ayuda.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a24ad032ccff3cbeb4eaf8340e6c4e25dd3c19371a5345ad2dd525d1235e327.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/280428499a059e4bc3b0f195c2675525d2fac806757eefd56c13a4efa13e71ce.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Tengo los documentos. Los traigo mañana.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/dff0af2a93e2e6adbf49862a360b86c69dcce42280eb61344755a697d6c52cb8.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/338a3145a95be46f854b535a1a2d947e7e58062cd8ab5b385660fd3db2aaf4e6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Lee esta página, por favor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0780fbad5173ccc4055e8624c321540b5e4ed9820a915f43f9b7ff32c911817c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/42957d7fd7a543571a848bda1d1358ecf4108653229f030c209573fc546d92aa.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l02-ex06",
+      "lesson_id": "spa-a2-u04-l02",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Lee esta página, por favor.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0780fbad5173ccc4055e8624c321540b5e4ed9820a915f43f9b7ff32c911817c.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Claro. ¿Prefiere el jueves?\",\"Fírmelo aquí, por favor.\",\"Lee esta página, por favor.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0057\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"The speaker uses: Lee esta página, por favor.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Lee esta p⁩á⁨gina, por favor.⁩\"},\"audio_text\":\"Lee esta página, por favor.\",\"transcript\":\"Lee esta página, por favor.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/42957d7fd7a543571a848bda1d1358ecf4108653229f030c209573fc546d92aa.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Lee esta página, por favor.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Claro. ¿Prefiere el jueves?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/017199fd7c254f84a5ae4b316eeda73e7512a510f01c6093c69191b57ea1ee53.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ede74cac82f5dc7890fc6fa468e792b41aa6361f51a250f7c7729279396fb5c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Fírmelo aquí, por favor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d8ec97cb6dee9f13da3c1b38a5c34715b4bc3df1b32d67ef5edcac9162ed7f9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/971c378d80d76723aa1d9fc31175b73471831eefd5f5e855a1c1d517e8f46c97.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Lee esta página, por favor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0780fbad5173ccc4055e8624c321540b5e4ed9820a915f43f9b7ff32c911817c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/42957d7fd7a543571a848bda1d1358ecf4108653229f030c209573fc546d92aa.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l02-ex07",
+      "lesson_id": "spa-a2-u04-l02",
+      "question": "Choose the missing form: Los documentos están aquí. ___ traigo mañana.",
+      "correct_answer": "Los",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"Lo\",\"La\",\"Los\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0055\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"Correct sentence: Los documentos están aquí. Los traigo mañana.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Los documentos est⁩á⁨n aqu⁩í. ___ ⁨traigo ma⁩ñ⁨ana.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Los documentos están aquí. Los traigo mañana.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l02-ex08",
+      "lesson_id": "spa-a2-u04-l02",
+      "question": "Build the sentence. Start with: La",
+      "correct_answer": "La recepcionista me ayuda",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"recepcionista\",\"me\",\"ayuda\",\"La\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0055\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"The completed sentence is: La recepcionista me ayuda.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨La⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨La recepcionista me ayuda.⁩\"},\"word_order_tokens\":[\"La\",\"recepcionista\",\"me\",\"ayuda\"],\"accepted\":[\"La recepcionista me ayuda.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l02-ex09",
+      "lesson_id": "spa-a2-u04-l02",
+      "question": "Read “Por favor, espere un momento.”. It means: Of course. Do you prefer Thursday?",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0054\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"The target sentence means: Please wait a moment.\",\"ar\":{\"question\":\"اقرأ «⁨Por favor, espere un momento.⁩». معناها: بالطبع. هل تفضّل الخميس؟\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: يرجى الانتظار لحظة.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l02-ex10",
+      "lesson_id": "spa-a2-u04-l02",
+      "question": "Earlier-unit review. Choose: Do you have to work today?",
+      "correct_answer": "¿Tienes que trabajar hoy?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Sí, tengo que terminar un informe.\",\"¿A qué hora empiezas?\",\"Empiezo a las nueve.\",\"¿Tienes que trabajar hoy?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0033\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"The expression means: Do you have to work today?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل عليك أن تعمل اليوم؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل عليك أن تعمل اليوم؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l02-ex11",
+      "lesson_id": "spa-a2-u04-l02",
+      "question": "Earlier-unit review. Choose: Yes, I have to finish a report.",
+      "correct_answer": "Sí, tengo que terminar un informe.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿A qué hora empiezas?\",\"Empiezo a las nueve.\",\"¿Tienes que trabajar hoy?\",\"Sí, tengo que terminar un informe.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0034\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"The expression means: Yes, I have to finish a report.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: نعم، عليّ أن أنهي تقريرًا.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: نعم، عليّ أن أنهي تقريرًا.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l02-ex12",
+      "lesson_id": "spa-a2-u04-l02",
+      "question": "Say: Sí, aquí lo tiene.",
+      "correct_answer": "Sí, aquí lo tiene.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4f07b0b651e4ae67fc02b306d0c9030eab7aecdd7e56d808500c9842567ce44a.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Sí, aquí lo tiene.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0049\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨S⁩í, ⁨aqu⁩í ⁨lo tiene.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Sí, aquí lo tiene.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/980648d3ce644e69c6373c7f7970822f126272fbf9f647d141e21d52bccacef8.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, aquí lo tiene.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u04-l03",
+      "unit_id": "spa-a2-u04",
+      "title": "A Friendly Conversation",
+      "title_ar": "محادثة ودّية",
+      "title_target": "Usar — Services and Appointments",
+      "description": "Use the expressions in a short polite conversation. Direct object pronouns lo, la, los and las agree with the object they replace and normally come before a conjugated verb. Attach them to affirmative commands: firme + lo becomes fírmelo. Use por favor and usted forms for formal service encounters. Keep familiar tú commands separate from formal usted commands.",
+      "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. توافق ضمائر المفعول المباشر ⁨lo⁩ و⁨la⁩ و⁨los⁩ و⁨las⁩ الاسم الذي تحلّ محلّه، وتأتي عادة قبل الفعل المصرف. تلتحق بالأمر المثبت: ⁨firme⁩ مع ⁨lo⁩ تصبح ⁨f⁩í⁨rmelo.⁩ استخدم ⁨por favor⁩ وصيغ ⁨usted⁩ في الخدمات الرسميّة، وميّزها من أوامر ⁨t⁩ú المألوفة.",
+      "order_number": 3,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l03-ex01",
+      "lesson_id": "spa-a2-u04-l03",
+      "question": "Choose the expression for: Write your full name.",
+      "correct_answer": "Escriba su nombre completo.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"¿Necesita mi dirección?\",\"Escriba su nombre completo.\",\"El billete está aquí. Lo necesito.\",\"Sí. ¿Puede darme el formulario?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0058\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"The expression matches the situation: Write your full name.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: اكتب اسمك الكامل.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Escriba su nombre completo.⁩\"},\"option_audio\":[{\"text\":\"¿Necesita mi dirección?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/77c6289bfa5e3071fe48b77f0b958d8e62200e5d9d81123a0f016e429517af0e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9311dde72def88080f4a47fb9ef8e4b316a34bf3bda5432dcf4be4191c99706.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Escriba su nombre completo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/97fe8eaa433ab86beba6637c85dddbcfa4c323f6e810da5be57cd3cfc6233cde.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/eb9f0e29556a2a30f75cce0e05014164181df1931173d76de27411e5f0dc873b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"El billete está aquí. Lo necesito.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/22fcbb916a5692ad8f0fd12e3c9c281a3ed3759a12a8f3ebaccafea428d66a18.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/42e4332fa5d2e6e5c7353784452037f929c9d4f5bdb7504e7cef24da83b659c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí. ¿Puede darme el formulario?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d2e051c8e3b3bcb5428846d13082e354c1915b8a52aa1b0a175a2535edfcda7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b05493d3f27c394db1e41f0c613d43be08f22f04c1709db5698fd08fddd8aa5b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l03-ex02",
+      "lesson_id": "spa-a2-u04-l03",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "El billete está aquí. Lo necesito.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/22fcbb916a5692ad8f0fd12e3c9c281a3ed3759a12a8f3ebaccafea428d66a18.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Claro. ¿Prefiere el jueves?\",\"El billete está aquí. Lo necesito.\",\"Fírmelo aquí, por favor.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0059\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"The recording says: El billete está aquí. Lo necesito.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨El billete est⁩á ⁨aqu⁩í. ⁨Lo necesito.⁩\"},\"audio_text\":\"El billete está aquí. Lo necesito.\",\"transcript\":\"El billete está aquí. Lo necesito.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/42e4332fa5d2e6e5c7353784452037f929c9d4f5bdb7504e7cef24da83b659c7.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"El billete está aquí. Lo necesito.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Claro. ¿Prefiere el jueves?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/017199fd7c254f84a5ae4b316eeda73e7512a510f01c6093c69191b57ea1ee53.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ede74cac82f5dc7890fc6fa468e792b41aa6361f51a250f7c7729279396fb5c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"El billete está aquí. Lo necesito.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/22fcbb916a5692ad8f0fd12e3c9c281a3ed3759a12a8f3ebaccafea428d66a18.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/42e4332fa5d2e6e5c7353784452037f929c9d4f5bdb7504e7cef24da83b659c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Fírmelo aquí, por favor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d8ec97cb6dee9f13da3c1b38a5c34715b4bc3df1b32d67ef5edcac9162ed7f9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/971c378d80d76723aa1d9fc31175b73471831eefd5f5e855a1c1d517e8f46c97.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l03-ex03",
+      "lesson_id": "spa-a2-u04-l03",
+      "question": "Complete: Los documentos están aquí. ___ traigo mañana.",
+      "correct_answer": "Los",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"Los\",\"La\",\"Lo\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0058\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"Correct sentence: Los documentos están aquí. Los traigo mañana.\",\"ar\":{\"question\":\"أكمل: ⁨Los documentos est⁩á⁨n aqu⁩í. ___ ⁨traigo ma⁩ñ⁨ana.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Los documentos están aquí. Los traigo mañana.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l03-ex04",
+      "lesson_id": "spa-a2-u04-l03",
+      "question": "Choose the expression for: Can you speak more slowly?",
+      "correct_answer": "¿Puede hablar más despacio?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Quisiera cambiar mi cita.\",\"Sí, aquí lo tiene.\",\"¿Puede hablar más despacio?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0060\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"This sentence expresses: Can you speak more slowly?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: هل يمكنك التحدّث ببطء أكثر؟\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: هل يمكنك التحدّث ببطء أكثر؟\"},\"option_audio\":[{\"text\":\"Quisiera cambiar mi cita.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/297fc3246b07a648c2967b2b2366f0d289533e0c5a06ac1501d73d05b280b4bf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e04ece2bfeb37617f093f98da6e4050380675ae2e4f458a47e1fefc62d7f6dcb.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, aquí lo tiene.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4f07b0b651e4ae67fc02b306d0c9030eab7aecdd7e56d808500c9842567ce44a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/980648d3ce644e69c6373c7f7970822f126272fbf9f647d141e21d52bccacef8.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Puede hablar más despacio?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/45e246b459e3dc4e47897b708f097d08d302a9e5dd882b10c693f138f532d03c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0aed011ea9e6de5ca0e45d0ec304895f425b32b9c60b789bbd864cebfb0e1d76.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l03-ex05",
+      "lesson_id": "spa-a2-u04-l03",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Escriba su nombre completo.\",\"اكتب اسمك الكامل.\",\"El billete está aquí. Lo necesito.\",\"التذكرة هنا. أحتاج إليها.\",\"¿Puede hablar más despacio?\",\"هل يمكنك التحدّث ببطء أكثر؟\",\"Quisiera cambiar mi cita.\",\"أودّ تغيير موعدي.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0058\",\"spa-a2-v0059\",\"spa-a2-v0060\",\"spa-a2-v0046\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Escriba su nombre completo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/97fe8eaa433ab86beba6637c85dddbcfa4c323f6e810da5be57cd3cfc6233cde.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/eb9f0e29556a2a30f75cce0e05014164181df1931173d76de27411e5f0dc873b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"El billete está aquí. Lo necesito.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/22fcbb916a5692ad8f0fd12e3c9c281a3ed3759a12a8f3ebaccafea428d66a18.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/42e4332fa5d2e6e5c7353784452037f929c9d4f5bdb7504e7cef24da83b659c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Puede hablar más despacio?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/45e246b459e3dc4e47897b708f097d08d302a9e5dd882b10c693f138f532d03c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0aed011ea9e6de5ca0e45d0ec304895f425b32b9c60b789bbd864cebfb0e1d76.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Quisiera cambiar mi cita.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/297fc3246b07a648c2967b2b2366f0d289533e0c5a06ac1501d73d05b280b4bf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e04ece2bfeb37617f093f98da6e4050380675ae2e4f458a47e1fefc62d7f6dcb.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l03-ex06",
+      "lesson_id": "spa-a2-u04-l03",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Quisiera cambiar mi cita.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/297fc3246b07a648c2967b2b2366f0d289533e0c5a06ac1501d73d05b280b4bf.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Fírmelo aquí, por favor.\",\"La recepcionista me ayuda.\",\"Quisiera cambiar mi cita.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0046\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"The speaker uses: Quisiera cambiar mi cita.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Quisiera cambiar mi cita.⁩\"},\"audio_text\":\"Quisiera cambiar mi cita.\",\"transcript\":\"Quisiera cambiar mi cita.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e04ece2bfeb37617f093f98da6e4050380675ae2e4f458a47e1fefc62d7f6dcb.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Quisiera cambiar mi cita.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Fírmelo aquí, por favor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d8ec97cb6dee9f13da3c1b38a5c34715b4bc3df1b32d67ef5edcac9162ed7f9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/971c378d80d76723aa1d9fc31175b73471831eefd5f5e855a1c1d517e8f46c97.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"La recepcionista me ayuda.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a24ad032ccff3cbeb4eaf8340e6c4e25dd3c19371a5345ad2dd525d1235e327.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/280428499a059e4bc3b0f195c2675525d2fac806757eefd56c13a4efa13e71ce.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Quisiera cambiar mi cita.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/297fc3246b07a648c2967b2b2366f0d289533e0c5a06ac1501d73d05b280b4bf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e04ece2bfeb37617f093f98da6e4050380675ae2e4f458a47e1fefc62d7f6dcb.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l03-ex07",
+      "lesson_id": "spa-a2-u04-l03",
+      "question": "Choose the missing form: Señor, ___ su nombre completo.",
+      "correct_answer": "escriba",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"escribimos\",\"escribes\",\"escriba\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0059\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"Correct sentence: Señor, escriba su nombre completo.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Se⁩ñ⁨or,⁩ ___ ⁨su nombre completo.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Señor, escriba su nombre completo.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l03-ex08",
+      "lesson_id": "spa-a2-u04-l03",
+      "question": "Build the sentence. Start with: El",
+      "correct_answer": "El billete está aquí Lo necesito",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"billete\",\"está\",\"aquí\",\"Lo\",\"necesito\",\"El\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0059\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"The completed sentence is: El billete está aquí. Lo necesito.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨El⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨El billete est⁩á ⁨aqu⁩í. ⁨Lo necesito.⁩\"},\"word_order_tokens\":[\"El\",\"billete\",\"está\",\"aquí\",\"Lo\",\"necesito\"],\"accepted\":[\"El billete está aquí. Lo necesito.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l03-ex09",
+      "lesson_id": "spa-a2-u04-l03",
+      "question": "Read “Escriba su nombre completo.”. It means: Write your full name.",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0058\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"The target sentence means: Write your full name.\",\"ar\":{\"question\":\"اقرأ «⁨Escriba su nombre completo.⁩». معناها: اكتب اسمك الكامل.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: اكتب اسمك الكامل.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l03-ex10",
+      "lesson_id": "spa-a2-u04-l03",
+      "question": "Earlier-unit review. Choose: What time do you start?",
+      "correct_answer": "¿A qué hora empiezas?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Empiezo a las nueve.\",\"¿Tienes que trabajar hoy?\",\"Sí, tengo que terminar un informe.\",\"¿A qué hora empiezas?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0031\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"The expression means: What time do you start?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: في أيّ ساعة تبدأ؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: في أيّ ساعة تبدأ؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l03-ex11",
+      "lesson_id": "spa-a2-u04-l03",
+      "question": "Earlier-unit review. Choose: I start at nine.",
+      "correct_answer": "Empiezo a las nueve.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Tienes que trabajar hoy?\",\"Sí, tengo que terminar un informe.\",\"¿A qué hora empiezas?\",\"Empiezo a las nueve.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0032\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"The expression means: I start at nine.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: أبدأ في التاسعة.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: أبدأ في التاسعة.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l03-ex12",
+      "lesson_id": "spa-a2-u04-l03",
+      "question": "Say: Sí, escríbala en esta línea.",
+      "correct_answer": "Sí, escríbala en esta línea.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f18b67f5bf3808dc6e867a15a58b716a7e3de2b81302b2da5e12483483110a78.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Sí, escríbala en esta línea.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0053\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨S⁩í, ⁨escr⁩í⁨bala en esta l⁩í⁨nea.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Sí, escríbala en esta línea.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1414001d3fd225409e3a3b51e1f21ae9897b8b095c429f112b711e1058881902.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, escríbala en esta línea.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u04-l04",
+      "unit_id": "spa-a2-u04",
+      "title": "Unit 4 Practical Checkpoint",
+      "title_ar": "الاختبار العملي للوحدة 2",
+      "title_target": "Repaso — Services and Appointments",
+      "description": "Use the unit language in a mixed practical check. Direct object pronouns lo, la, los and las agree with the object they replace and normally come before a conjugated verb. Attach them to affirmative commands: firme + lo becomes fírmelo. Use por favor and usted forms for formal service encounters. Keep familiar tú commands separate from formal usted commands.",
+      "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. توافق ضمائر المفعول المباشر ⁨lo⁩ و⁨la⁩ و⁨los⁩ و⁨las⁩ الاسم الذي تحلّ محلّه، وتأتي عادة قبل الفعل المصرف. تلتحق بالأمر المثبت: ⁨firme⁩ مع ⁨lo⁩ تصبح ⁨f⁩í⁨rmelo.⁩ استخدم ⁨por favor⁩ وصيغ ⁨usted⁩ في الخدمات الرسميّة، وميّزها من أوامر ⁨t⁩ú المألوفة.",
+      "order_number": 4,
+      "type": "checkpoint",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 60
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l04-ex01",
+      "lesson_id": "spa-a2-u04-l04",
+      "question": "Choose the expression for: I would like to change my appointment.",
+      "correct_answer": "Quisiera cambiar mi cita.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Quisiera cambiar mi cita.\",\"Claro. ¿Prefiere el jueves?\",\"Fírmelo aquí, por favor.\",\"La recepcionista me ayuda.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0046\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"The expression matches the situation: I would like to change my appointment.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: أودّ تغيير موعدي.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Quisiera cambiar mi cita.⁩\"},\"option_audio\":[{\"text\":\"Quisiera cambiar mi cita.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/297fc3246b07a648c2967b2b2366f0d289533e0c5a06ac1501d73d05b280b4bf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e04ece2bfeb37617f093f98da6e4050380675ae2e4f458a47e1fefc62d7f6dcb.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Claro. ¿Prefiere el jueves?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/017199fd7c254f84a5ae4b316eeda73e7512a510f01c6093c69191b57ea1ee53.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ede74cac82f5dc7890fc6fa468e792b41aa6361f51a250f7c7729279396fb5c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Fírmelo aquí, por favor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d8ec97cb6dee9f13da3c1b38a5c34715b4bc3df1b32d67ef5edcac9162ed7f9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/971c378d80d76723aa1d9fc31175b73471831eefd5f5e855a1c1d517e8f46c97.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"La recepcionista me ayuda.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a24ad032ccff3cbeb4eaf8340e6c4e25dd3c19371a5345ad2dd525d1235e327.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/280428499a059e4bc3b0f195c2675525d2fac806757eefd56c13a4efa13e71ce.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l04-ex02",
+      "lesson_id": "spa-a2-u04-l04",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Sí, aquí lo tiene.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4f07b0b651e4ae67fc02b306d0c9030eab7aecdd7e56d808500c9842567ce44a.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"¿Necesita mi dirección?\",\"Sí, aquí lo tiene.\",\"Tengo los documentos. Los traigo mañana.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0049\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"The recording says: Sí, aquí lo tiene.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨S⁩í, ⁨aqu⁩í ⁨lo tiene.⁩\"},\"audio_text\":\"Sí, aquí lo tiene.\",\"transcript\":\"Sí, aquí lo tiene.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/980648d3ce644e69c6373c7f7970822f126272fbf9f647d141e21d52bccacef8.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, aquí lo tiene.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"¿Necesita mi dirección?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/77c6289bfa5e3071fe48b77f0b958d8e62200e5d9d81123a0f016e429517af0e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9311dde72def88080f4a47fb9ef8e4b316a34bf3bda5432dcf4be4191c99706.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, aquí lo tiene.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4f07b0b651e4ae67fc02b306d0c9030eab7aecdd7e56d808500c9842567ce44a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/980648d3ce644e69c6373c7f7970822f126272fbf9f647d141e21d52bccacef8.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Tengo los documentos. Los traigo mañana.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/dff0af2a93e2e6adbf49862a360b86c69dcce42280eb61344755a697d6c52cb8.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/338a3145a95be46f854b535a1a2d947e7e58062cd8ab5b385660fd3db2aaf4e6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l04-ex03",
+      "lesson_id": "spa-a2-u04-l04",
+      "question": "Complete: Señor, ___ su nombre completo.",
+      "correct_answer": "escriba",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"escriba\",\"escribes\",\"escribimos\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0046\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"Correct sentence: Señor, escriba su nombre completo.\",\"ar\":{\"question\":\"أكمل: ⁨Se⁩ñ⁨or,⁩ ___ ⁨su nombre completo.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Señor, escriba su nombre completo.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l04-ex04",
+      "lesson_id": "spa-a2-u04-l04",
+      "question": "Choose the expression for: Sign it here, please.",
+      "correct_answer": "Fírmelo aquí, por favor.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"¿Necesita mi dirección?\",\"La recepcionista me ayuda.\",\"Fírmelo aquí, por favor.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0051\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"This sentence expresses: Sign it here, please.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: وقّعها هنا من فضلك.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: وقّعها هنا من فضلك.\"},\"option_audio\":[{\"text\":\"¿Necesita mi dirección?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/77c6289bfa5e3071fe48b77f0b958d8e62200e5d9d81123a0f016e429517af0e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9311dde72def88080f4a47fb9ef8e4b316a34bf3bda5432dcf4be4191c99706.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"La recepcionista me ayuda.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a24ad032ccff3cbeb4eaf8340e6c4e25dd3c19371a5345ad2dd525d1235e327.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/280428499a059e4bc3b0f195c2675525d2fac806757eefd56c13a4efa13e71ce.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Fírmelo aquí, por favor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d8ec97cb6dee9f13da3c1b38a5c34715b4bc3df1b32d67ef5edcac9162ed7f9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/971c378d80d76723aa1d9fc31175b73471831eefd5f5e855a1c1d517e8f46c97.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l04-ex05",
+      "lesson_id": "spa-a2-u04-l04",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Quisiera cambiar mi cita.\",\"أودّ تغيير موعدي.\",\"Sí, aquí lo tiene.\",\"نعم، ها هي.\",\"Fírmelo aquí, por favor.\",\"وقّعها هنا من فضلك.\",\"Por favor, espere un momento.\",\"يرجى الانتظار لحظة.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0046\",\"spa-a2-v0049\",\"spa-a2-v0051\",\"spa-a2-v0054\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Quisiera cambiar mi cita.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/297fc3246b07a648c2967b2b2366f0d289533e0c5a06ac1501d73d05b280b4bf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e04ece2bfeb37617f093f98da6e4050380675ae2e4f458a47e1fefc62d7f6dcb.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, aquí lo tiene.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4f07b0b651e4ae67fc02b306d0c9030eab7aecdd7e56d808500c9842567ce44a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/980648d3ce644e69c6373c7f7970822f126272fbf9f647d141e21d52bccacef8.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Fírmelo aquí, por favor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d8ec97cb6dee9f13da3c1b38a5c34715b4bc3df1b32d67ef5edcac9162ed7f9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/971c378d80d76723aa1d9fc31175b73471831eefd5f5e855a1c1d517e8f46c97.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Por favor, espere un momento.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a6d3b8ef4798becd119cd49586f7a4d206fb4b2a45ddc0dcbf8a35afa95601ac.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3397a859eb5580276d427c94ebb37c8ffe3da973c107635160469de0a1dffbcc.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l04-ex06",
+      "lesson_id": "spa-a2-u04-l04",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Por favor, espere un momento.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a6d3b8ef4798becd119cd49586f7a4d206fb4b2a45ddc0dcbf8a35afa95601ac.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"El billete está aquí. Lo necesito.\",\"Sí. ¿Puede darme el formulario?\",\"Por favor, espere un momento.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0054\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"The speaker uses: Por favor, espere un momento.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Por favor, espere un momento.⁩\"},\"audio_text\":\"Por favor, espere un momento.\",\"transcript\":\"Por favor, espere un momento.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3397a859eb5580276d427c94ebb37c8ffe3da973c107635160469de0a1dffbcc.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Por favor, espere un momento.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"El billete está aquí. Lo necesito.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/22fcbb916a5692ad8f0fd12e3c9c281a3ed3759a12a8f3ebaccafea428d66a18.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/42e4332fa5d2e6e5c7353784452037f929c9d4f5bdb7504e7cef24da83b659c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí. ¿Puede darme el formulario?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d2e051c8e3b3bcb5428846d13082e354c1915b8a52aa1b0a175a2535edfcda7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b05493d3f27c394db1e41f0c613d43be08f22f04c1709db5698fd08fddd8aa5b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Por favor, espere un momento.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a6d3b8ef4798becd119cd49586f7a4d206fb4b2a45ddc0dcbf8a35afa95601ac.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3397a859eb5580276d427c94ebb37c8ffe3da973c107635160469de0a1dffbcc.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l04-ex07",
+      "lesson_id": "spa-a2-u04-l04",
+      "question": "Choose the missing form: Tengo el formulario. Aquí ___ tiene.",
+      "correct_answer": "lo",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"las\",\"la\",\"lo\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0049\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"Correct sentence: Tengo el formulario. Aquí lo tiene.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Tengo el formulario. Aqu⁩í ___ ⁨tiene.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Tengo el formulario. Aquí lo tiene.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l04-ex08",
+      "lesson_id": "spa-a2-u04-l04",
+      "question": "Build the sentence. Start with: Puede",
+      "correct_answer": "Puede hablar más despacio",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"hablar\",\"más\",\"despacio\",\"Puede\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0060\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"The completed sentence is: ¿Puede hablar más despacio?\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Puede⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ¿⁨Puede hablar m⁩á⁨s despacio?⁩\"},\"word_order_tokens\":[\"Puede\",\"hablar\",\"más\",\"despacio\"],\"accepted\":[\"¿Puede hablar más despacio?\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l04-ex09",
+      "lesson_id": "spa-a2-u04-l04",
+      "question": "Read “Quisiera cambiar mi cita.”. It means: Please wait a moment.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0046\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"The target sentence means: I would like to change my appointment.\",\"ar\":{\"question\":\"اقرأ «⁨Quisiera cambiar mi cita.⁩». معناها: يرجى الانتظار لحظة.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: أودّ تغيير موعدي.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l04-ex10",
+      "lesson_id": "spa-a2-u04-l04",
+      "question": "Earlier-unit review. Choose: Do you have to work today?",
+      "correct_answer": "¿Tienes que trabajar hoy?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Sí, tengo que terminar un informe.\",\"¿A qué hora empiezas?\",\"Empiezo a las nueve.\",\"¿Tienes que trabajar hoy?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0033\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd2\",\"feedback\":\"The expression means: Do you have to work today?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل عليك أن تعمل اليوم؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل عليك أن تعمل اليوم؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l04-ex11",
+      "lesson_id": "spa-a2-u04-l04",
+      "question": "Earlier-unit review. Choose: Yes, I have to finish a report.",
+      "correct_answer": "Sí, tengo que terminar un informe.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿A qué hora empiezas?\",\"Empiezo a las nueve.\",\"¿Tienes que trabajar hoy?\",\"Sí, tengo que terminar un informe.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0034\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u04-cd3\",\"feedback\":\"The expression means: Yes, I have to finish a report.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: نعم، عليّ أن أنهي تقريرًا.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: نعم، عليّ أن أنهي تقريرًا.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u04-l04-ex12",
+      "lesson_id": "spa-a2-u04-l04",
+      "question": "Say: ¿Puede hablar más despacio?",
+      "correct_answer": "¿Puede hablar más despacio?",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/45e246b459e3dc4e47897b708f097d08d302a9e5dd882b10c693f138f532d03c.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"¿Puede hablar más despacio?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0060\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u04-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ¿⁨Puede hablar m⁩á⁨s despacio?⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"¿Puede hablar más despacio?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0aed011ea9e6de5ca0e45d0ec304895f425b32b9c60b789bbd864cebfb0e1d76.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"¿Puede hablar más despacio?\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "guidebooks",
+    "row": {
+      "id": "spa-a2-u04-gb",
+      "unit_id": "spa-a2-u04",
+      "title": "Services and Appointments — A2",
+      "title_ar": "الخدمات والمواعيد — A2",
+      "grammar_notes": "Direct object pronouns lo, la, los and las agree with the object they replace and normally come before a conjugated verb. Attach them to affirmative commands: firme + lo becomes fírmelo. Use por favor and usted forms for formal service encounters. Keep familiar tú commands separate from formal usted commands.\n\nExamples\nClaro. ¿Prefiere el jueves? — Of course. Do you prefer Thursday? — بالطبع. هل تفضّل الخميس؟\nSí, aquí lo tiene. — Yes, here it is. — نعم، ها هي.\nPor favor, espere un momento. — Please wait a moment. — يرجى الانتظار لحظة.\nLa recepcionista me ayuda. — The receptionist helps me. — موظّفة الاستقبال تساعدني.\nEscriba su nombre completo. — Write your full name. — اكتب اسمك الكامل.\n¿Puede hablar más despacio? — Can you speak more slowly? — هل يمكنك التحدّث ببطء أكثر؟\n\nPractice tip\nUse the situation and the speaker’s intention to choose the form. Read the complete sentence before answering.",
+      "grammar_notes_ar": "توافق ضمائر المفعول المباشر ⁨lo⁩ و⁨la⁩ و⁨los⁩ و⁨las⁩ الاسم الذي تحلّ محلّه، وتأتي عادة قبل الفعل المصرف. تلتحق بالأمر المثبت: ⁨firme⁩ مع ⁨lo⁩ تصبح ⁨f⁩í⁨rmelo.⁩ استخدم ⁨por favor⁩ وصيغ ⁨usted⁩ في الخدمات الرسميّة، وميّزها من أوامر ⁨t⁩ú المألوفة.\n\nأمثلة\n⁨Claro.⁩ ¿⁨Prefiere el jueves?⁩ — بالطبع. هل تفضّل الخميس؟\n⁨S⁩í, ⁨aqu⁩í ⁨lo tiene.⁩ — نعم، ها هي.\n⁨Por favor, espere un momento.⁩ — يرجى الانتظار لحظة.\n⁨La recepcionista me ayuda.⁩ — موظّفة الاستقبال تساعدني.\n⁨Escriba su nombre completo.⁩ — اكتب اسمك الكامل.\n¿⁨Puede hablar m⁩á⁨s despacio?⁩ — هل يمكنك التحدّث ببطء أكثر؟\n\nللتدرّب\nاستعن بالموقف وقصد المتحدّث لاختيار الصيغة. اقرأ الجملة كاملة قبل الإجابة.",
+      "key_phrases": "[{\"phrase\":\"Quisiera cambiar mi cita.\",\"translation\":\"I would like to change my appointment.\",\"translation_ar\":\"أودّ تغيير موعدي.\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/297fc3246b07a648c2967b2b2366f0d289533e0c5a06ac1501d73d05b280b4bf.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e04ece2bfeb37617f093f98da6e4050380675ae2e4f458a47e1fefc62d7f6dcb.mp3\"},{\"phrase\":\"Claro. ¿Prefiere el jueves?\",\"translation\":\"Of course. Do you prefer Thursday?\",\"translation_ar\":\"بالطبع. هل تفضّل الخميس؟\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/017199fd7c254f84a5ae4b316eeda73e7512a510f01c6093c69191b57ea1ee53.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ede74cac82f5dc7890fc6fa468e792b41aa6361f51a250f7c7729279396fb5c7.mp3\"},{\"phrase\":\"Sí. ¿Puede darme el formulario?\",\"translation\":\"Yes. Can you give me the form?\",\"translation_ar\":\"نعم. هل يمكنك إعطائي الاستمارة؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d2e051c8e3b3bcb5428846d13082e354c1915b8a52aa1b0a175a2535edfcda7.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b05493d3f27c394db1e41f0c613d43be08f22f04c1709db5698fd08fddd8aa5b.mp3\"},{\"phrase\":\"Sí, aquí lo tiene.\",\"translation\":\"Yes, here it is.\",\"translation_ar\":\"نعم، ها هي.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4f07b0b651e4ae67fc02b306d0c9030eab7aecdd7e56d808500c9842567ce44a.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/980648d3ce644e69c6373c7f7970822f126272fbf9f647d141e21d52bccacef8.mp3\"},{\"phrase\":\"¿Dónde tengo que firmarlo?\",\"translation\":\"Where do I have to sign it?\",\"translation_ar\":\"أين عليّ أن أوقّعها؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c83af44909860bd60c3d3da3fcfe7d544d16c0954e117f0f13dea9deaac30c5.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/01cbc5a9d2bf4bf61591552cec77b5fab56069ebfeb10a99bc8cea1247be1fa2.mp3\"},{\"phrase\":\"Fírmelo aquí, por favor.\",\"translation\":\"Sign it here, please.\",\"translation_ar\":\"وقّعها هنا من فضلك.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d8ec97cb6dee9f13da3c1b38a5c34715b4bc3df1b32d67ef5edcac9162ed7f9.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/971c378d80d76723aa1d9fc31175b73471831eefd5f5e855a1c1d517e8f46c97.mp3\"},{\"phrase\":\"¿Necesita mi dirección?\",\"translation\":\"Do you need my address?\",\"translation_ar\":\"هل تحتاج إلى عنواني؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/77c6289bfa5e3071fe48b77f0b958d8e62200e5d9d81123a0f016e429517af0e.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9311dde72def88080f4a47fb9ef8e4b316a34bf3bda5432dcf4be4191c99706.mp3\"},{\"phrase\":\"Sí, escríbala en esta línea.\",\"translation\":\"Yes, write it on this line.\",\"translation_ar\":\"نعم، اكتبه في هذا السطر.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f18b67f5bf3808dc6e867a15a58b716a7e3de2b81302b2da5e12483483110a78.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1414001d3fd225409e3a3b51e1f21ae9897b8b095c429f112b711e1058881902.mp3\"}]",
+      "key_phrases_ar": "[{\"phrase\":\"Quisiera cambiar mi cita.\",\"translation\":\"أودّ تغيير موعدي.\",\"translation_ar\":\"أودّ تغيير موعدي.\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/297fc3246b07a648c2967b2b2366f0d289533e0c5a06ac1501d73d05b280b4bf.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e04ece2bfeb37617f093f98da6e4050380675ae2e4f458a47e1fefc62d7f6dcb.mp3\"},{\"phrase\":\"Claro. ¿Prefiere el jueves?\",\"translation\":\"بالطبع. هل تفضّل الخميس؟\",\"translation_ar\":\"بالطبع. هل تفضّل الخميس؟\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/017199fd7c254f84a5ae4b316eeda73e7512a510f01c6093c69191b57ea1ee53.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ede74cac82f5dc7890fc6fa468e792b41aa6361f51a250f7c7729279396fb5c7.mp3\"},{\"phrase\":\"Sí. ¿Puede darme el formulario?\",\"translation\":\"نعم. هل يمكنك إعطائي الاستمارة؟\",\"translation_ar\":\"نعم. هل يمكنك إعطائي الاستمارة؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d2e051c8e3b3bcb5428846d13082e354c1915b8a52aa1b0a175a2535edfcda7.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b05493d3f27c394db1e41f0c613d43be08f22f04c1709db5698fd08fddd8aa5b.mp3\"},{\"phrase\":\"Sí, aquí lo tiene.\",\"translation\":\"نعم، ها هي.\",\"translation_ar\":\"نعم، ها هي.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4f07b0b651e4ae67fc02b306d0c9030eab7aecdd7e56d808500c9842567ce44a.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/980648d3ce644e69c6373c7f7970822f126272fbf9f647d141e21d52bccacef8.mp3\"},{\"phrase\":\"¿Dónde tengo que firmarlo?\",\"translation\":\"أين عليّ أن أوقّعها؟\",\"translation_ar\":\"أين عليّ أن أوقّعها؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c83af44909860bd60c3d3da3fcfe7d544d16c0954e117f0f13dea9deaac30c5.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/01cbc5a9d2bf4bf61591552cec77b5fab56069ebfeb10a99bc8cea1247be1fa2.mp3\"},{\"phrase\":\"Fírmelo aquí, por favor.\",\"translation\":\"وقّعها هنا من فضلك.\",\"translation_ar\":\"وقّعها هنا من فضلك.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d8ec97cb6dee9f13da3c1b38a5c34715b4bc3df1b32d67ef5edcac9162ed7f9.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/971c378d80d76723aa1d9fc31175b73471831eefd5f5e855a1c1d517e8f46c97.mp3\"},{\"phrase\":\"¿Necesita mi dirección?\",\"translation\":\"هل تحتاج إلى عنواني؟\",\"translation_ar\":\"هل تحتاج إلى عنواني؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/77c6289bfa5e3071fe48b77f0b958d8e62200e5d9d81123a0f016e429517af0e.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9311dde72def88080f4a47fb9ef8e4b316a34bf3bda5432dcf4be4191c99706.mp3\"},{\"phrase\":\"Sí, escríbala en esta línea.\",\"translation\":\"نعم، اكتبه في هذا السطر.\",\"translation_ar\":\"نعم، اكتبه في هذا السطر.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f18b67f5bf3808dc6e867a15a58b716a7e3de2b81302b2da5e12483483110a78.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1414001d3fd225409e3a3b51e1f21ae9897b8b095c429f112b711e1058881902.mp3\"}]",
+      "tips": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"title\":\"Services and Appointments\",\"text\":\"Connect the new pattern with familiar everyday language.\"},{\"title\":\"Listen in context\",\"text\":\"Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase.\"},{\"title\":\"Polite conversation\",\"text\":\"Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance.\"}]",
+      "tips_ar": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png\",\"title\":\"الخدمات والمواعيد\",\"text\":\"اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.\"},{\"title\":\"استمع في السياق\",\"text\":\"ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً.\"},{\"title\":\"محادثة مهذّبة\",\"text\":\"اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه.\"}]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "stories",
+    "row": {
+      "id": "read-spa-a2-u04-01",
+      "course_id": "spanish-a2",
+      "unit_id": "spa-a2-u04",
+      "title": "Services and Appointments: A Practical Conversation",
+      "title_ar": "الخدمات والمواعيد: حوار عمليّ",
+      "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+      "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+      "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u04.png",
+      "difficulty": 2,
+      "xp_reward": 0,
+      "order_number": 4,
+      "is_published": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u04-01-ln01",
+      "story_id": "read-spa-a2-u04-01",
+      "speaker": "Lucía",
+      "line_text": "Quisiera cambiar mi cita.",
+      "line_translation": "أودّ تغيير موعدي.",
+      "translation": "أودّ تغيير موعدي.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/297fc3246b07a648c2967b2b2366f0d289533e0c5a06ac1501d73d05b280b4bf.mp3",
+      "order_number": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u04-01-ln01",
+      "lang": "ar",
+      "text": "أودّ تغيير موعدي."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u04-01-ln02",
+      "story_id": "read-spa-a2-u04-01",
+      "speaker": "Diego",
+      "line_text": "Claro. ¿Prefiere el jueves?",
+      "line_translation": "بالطبع. هل تفضّل الخميس؟",
+      "translation": "بالطبع. هل تفضّل الخميس؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/017199fd7c254f84a5ae4b316eeda73e7512a510f01c6093c69191b57ea1ee53.mp3",
+      "order_number": 2
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u04-01-ln02",
+      "lang": "ar",
+      "text": "بالطبع. هل تفضّل الخميس؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u04-01-ln03",
+      "story_id": "read-spa-a2-u04-01",
+      "speaker": "Lucía",
+      "line_text": "Sí. ¿Puede darme el formulario?",
+      "line_translation": "نعم. هل يمكنك إعطائي الاستمارة؟",
+      "translation": "نعم. هل يمكنك إعطائي الاستمارة؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9d2e051c8e3b3bcb5428846d13082e354c1915b8a52aa1b0a175a2535edfcda7.mp3",
+      "order_number": 3
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u04-01-ln03",
+      "lang": "ar",
+      "text": "نعم. هل يمكنك إعطائي الاستمارة؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u04-01-ln04",
+      "story_id": "read-spa-a2-u04-01",
+      "speaker": "Diego",
+      "line_text": "Sí, aquí lo tiene.",
+      "line_translation": "نعم، ها هي.",
+      "translation": "نعم، ها هي.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/4f07b0b651e4ae67fc02b306d0c9030eab7aecdd7e56d808500c9842567ce44a.mp3",
+      "order_number": 4
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u04-01-ln04",
+      "lang": "ar",
+      "text": "نعم، ها هي."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u04-01-ln05",
+      "story_id": "read-spa-a2-u04-01",
+      "speaker": "Lucía",
+      "line_text": "¿Dónde tengo que firmarlo?",
+      "line_translation": "أين عليّ أن أوقّعها؟",
+      "translation": "أين عليّ أن أوقّعها؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0c83af44909860bd60c3d3da3fcfe7d544d16c0954e117f0f13dea9deaac30c5.mp3",
+      "order_number": 5
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u04-01-ln05",
+      "lang": "ar",
+      "text": "أين عليّ أن أوقّعها؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u04-01-ln06",
+      "story_id": "read-spa-a2-u04-01",
+      "speaker": "Diego",
+      "line_text": "Fírmelo aquí, por favor.",
+      "line_translation": "وقّعها هنا من فضلك.",
+      "translation": "وقّعها هنا من فضلك.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/9d8ec97cb6dee9f13da3c1b38a5c34715b4bc3df1b32d67ef5edcac9162ed7f9.mp3",
+      "order_number": 6
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u04-01-ln06",
+      "lang": "ar",
+      "text": "وقّعها هنا من فضلك."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u04-01-ln07",
+      "story_id": "read-spa-a2-u04-01",
+      "speaker": "Lucía",
+      "line_text": "¿Necesita mi dirección?",
+      "line_translation": "هل تحتاج إلى عنواني؟",
+      "translation": "هل تحتاج إلى عنواني؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/77c6289bfa5e3071fe48b77f0b958d8e62200e5d9d81123a0f016e429517af0e.mp3",
+      "order_number": 7
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u04-01-ln07",
+      "lang": "ar",
+      "text": "هل تحتاج إلى عنواني؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u04-01-ln08",
+      "story_id": "read-spa-a2-u04-01",
+      "speaker": "Diego",
+      "line_text": "Sí, escríbala en esta línea.",
+      "line_translation": "نعم، اكتبه في هذا السطر.",
+      "translation": "نعم، اكتبه في هذا السطر.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/f18b67f5bf3808dc6e867a15a58b716a7e3de2b81302b2da5e12483483110a78.mp3",
+      "order_number": 8
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u04-01-ln08",
+      "lang": "ar",
+      "text": "نعم، اكتبه في هذا السطر."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_learning_meta",
+    "row": {
+      "story_id": "read-spa-a2-u04-01",
+      "level_label": "A2 · Unit 4",
+      "scene": "home",
+      "image_index": 0,
+      "questions": "[{\"en\":\"What does Diego say in line 2?\",\"ar\":\"ماذا يقول Diego في السطر 2؟\",\"options_en\":[\"Of course. Do you prefer Thursday?\",\"Yes, here it is.\",\"Sign it here, please.\"],\"options_ar\":[\"بالطبع. هل تفضّل الخميس؟\",\"نعم، ها هي.\",\"وقّعها هنا من فضلك.\"],\"correct\":0},{\"en\":\"What does Diego say in line 4?\",\"ar\":\"ماذا يقول Diego في السطر 4؟\",\"options_en\":[\"Sign it here, please.\",\"Yes, write it on this line.\",\"Yes, here it is.\"],\"options_ar\":[\"وقّعها هنا من فضلك.\",\"نعم، اكتبه في هذا السطر.\",\"نعم، ها هي.\"],\"correct\":2},{\"en\":\"What does Diego say in line 8?\",\"ar\":\"ماذا يقول Diego في السطر 8؟\",\"options_en\":[\"Yes, here it is.\",\"Yes, write it on this line.\",\"Of course. Do you prefer Thursday?\"],\"options_ar\":[\"نعم، ها هي.\",\"نعم، اكتبه في هذا السطر.\",\"بالطبع. هل تفضّل الخميس؟\"],\"correct\":1}]"
+    }
+  }
+]

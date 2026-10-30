@@ -2,14 +2,13 @@ const UserService = require('../services/userService');
 
 exports.register = async (req, res, next) => {
   try {
-    const { username, email, password } = req.body;
+    const { username, password } = req.body;
+    const email=typeof req.body.email==='string'?req.body.email.trim().toLowerCase():'';
 
-    if (!username || !email || !password) {
+    if (typeof username!=='string' || !email || typeof password!=='string' || !password) {
       return res.status(400).json({ error: 'Username, email, and password are required' });
     }
-    if (password.length < 6) {
-      return res.status(400).json({ error: 'Password must be at least 6 characters' });
-    }
+    require('../services/passwordPolicy').validateNewPassword(password);
     if (!email.includes('@')) {
       return res.status(400).json({ error: 'Invalid email address' });
     }
@@ -48,15 +47,18 @@ exports.register = async (req, res, next) => {
 
     res.status(201).json(result);
   } catch (err) {
-    const status = err.status || 500;
-    res.status(status).json({ error: err.message });
+    const duplicate = err.code === 'ER_DUP_ENTRY';
+    const status = duplicate ? 409 : (err.status || 500);
+    if (duplicate) return res.status(409).json({error: 'Username or email already registered', code: 'ACCOUNT_ALREADY_EXISTS'});
+    res.status(status).json({ error: status>=500?'Could not complete authentication. Try again.':err.message });
   }
 };
 
 exports.login = async (req, res, next) => {
   try {
-    const { email, password } = req.body;
-    if (!email || !password) {
+    const password=req.body.password;
+    const email=typeof req.body.email==='string'?req.body.email.trim().toLowerCase():'';
+    if (!email || typeof password!=='string' || !password) {
       return res.status(400).json({ error: 'Email and password are required' });
     }
 
@@ -73,17 +75,7 @@ exports.login = async (req, res, next) => {
 
     if (status.enabled) {
       // Issue a short-lived "pending 2FA" token; the real token comes after verify
-      const jwt = require('jsonwebtoken');
-      const tempToken = jwt.sign(
-        { userId: user.id, pending2FA: true },
-        process.env.JWT_SECRET,
-        { expiresIn: '10m' }
-      );
-      return res.status(202).json({
-        requires2FA: true,
-        tempToken,
-        username: user.username,
-      });
+      return res.status(202).json(await require('../services/sessionTokens').challenge(user));
     }
 
     // No 2FA — issue the real token
@@ -91,7 +83,7 @@ exports.login = async (req, res, next) => {
     res.json(result);
   } catch (err) {
     const status = err.status || 500;
-    res.status(status).json({ error: err.message });
+    res.status(status).json({ error: status>=500?'Could not complete authentication. Try again.':err.message });
   }
 };
 
@@ -103,32 +95,19 @@ exports.verify2FA = async (req, res, next) => {
       return res.status(400).json({ error: 'tempToken and code are required' });
     }
 
-    const jwt = require('jsonwebtoken');
-    let decoded;
-    try {
-      decoded = jwt.verify(tempToken, process.env.JWT_SECRET);
-    } catch {
-      return res.status(401).json({ error: 'Session expired — log in again' });
-    }
-    if (!decoded.pending2FA) {
-      return res.status(400).json({ error: 'Invalid session' });
-    }
-
-    const User2FA = require('../services/user2faService');
-    if (useBackup) {
-      await User2FA.verifyBackup(decoded.userId, code);
-    } else {
-      await User2FA.verify(decoded.userId, code);
-    }
-
+    const verified = await require('../services/sessionTokens').consume(tempToken, async userId => {
+      const User2FA=require('../services/user2faService');
+      if(useBackup) await User2FA.verifyBackup(userId,code); else await User2FA.verify(userId,code);
+    });
+    const decoded={userId:verified.userId};
     // Lookup full user for the final token
     const user = await UserService.findById(decoded.userId);
     if (!user) return res.status(404).json({ error: 'User not found' });
 
-    const token = jwt.sign(
+    const token = await require('../services/sessionTokens').issue(
       { userId: user.id, username: user.username, role: user.role },
-      process.env.JWT_SECRET,
-      { expiresIn: process.env.JWT_EXPIRES_IN || '7d' }
+      
+      { expiresIn: process.env.JWT_EXPIRES_IN || '7d', version:verified.version }
     );
 
     try {
@@ -142,7 +121,7 @@ exports.verify2FA = async (req, res, next) => {
     });
   } catch (err) {
     const status = err.status || 400;
-    res.status(status).json({ error: err.message });
+    res.status(status).json({ error: status>=500?'Could not complete authentication. Try again.':err.message });
   }
 };
 
@@ -153,6 +132,6 @@ exports.getProfile = async (req, res, next) => {
     res.json(UserService.publicUser(row));
   } catch (err) {
     const status = err.status || 500;
-    res.status(status).json({ error: err.message });
+    res.status(status).json({ error: status>=500?'Could not complete authentication. Try again.':err.message });
   }
 };

@@ -4,13 +4,32 @@ const Economy = require('../../services/economy/economyService');
 const router = express.Router();
 const auth = require('../../middleware/auth');
 const svc = require('../../services/school/studentService');
+const gradeAvailability = require('../../services/school/gradeAvailability');
 const csvc = require('../../services/school/curriculumService');
 const srs = require('../../services/school/srsService');
+const activities = require('../../services/school/lessonActivityService');
+const db = require('../../config/database');
+const { requireDailyLessonSlot } = require('../../services/entitlementService');
+
+// School and language lessons share one quota. Do not spend a free slot for
+// nonexistent/unpublished lessons; the ordinary handler still returns 404.
+const schoolLessonId = async (req) => {
+  const lessonId = req.params.lessonId;
+  if (String(lessonId).startsWith('ml_')) return lessonId;
+  const [[row]] = await db.query(
+    "SELECT id, JSON_UNQUOTE(JSON_EXTRACT(content_json_published, '$.is_placeholder')) AS is_placeholder FROM school_lessons WHERE id = ? AND status = 'published' LIMIT 1",
+    [lessonId]
+  );
+  // Coming-soon entries are visible but must never spend a Free learner's daily lesson.
+  return String(row?.is_placeholder) === 'true' ? null : (row?.id || null);
+};
+const schoolLessonSlot = requireDailyLessonSlot(schoolLessonId, { kind: 'school' });
+
 
 router.use(auth);
 const wrap = (fn) => (req, res) => fn(req, res).catch((e) => {
   console.error('[school/student]', e.message);
-  res.status(e.status || 400).json({ error: e.message });
+  res.status(e.status || 400).json({ error: e.message, ...(e.code === 'PRO_REQUIRED' ? { code: e.code, upgrade_url: '/pro' } : {}) });
 });
 
 // ── Browse ──
@@ -29,73 +48,37 @@ router.get('/grades/:gradeId/subjects/:subjectId/tree', wrap(async (req, res) =>
 // Continue-lesson widget for the Today dashboard.
 // Returns the lesson the user should continue: in-progress first, then
 // first unstarted. Returns { kind: 'not_enrolled' } if no grade picked.
-router.get('/continue-lesson', wrap(async (req, res) => {
-  const userId = req.user.userId;
-  const db = require('../../config/database');
-  const lang = req.query.lang || 'ar';
-  const isAr = lang === 'ar' || lang === 'ku';
+router.get('/continue-lesson', wrap(async (req,res)=>{res.setHeader('Cache-Control','private, no-store');res.json(await require('../../services/school/continueLessonService').get(req.user.userId,req.query.lang||'ar',req.user.role));}));
 
-  const [enroll] = await db.query(
-    'SELECT grade_id FROM school_student_curriculum WHERE user_id = ? LIMIT 1',
-    [userId]
-  );
-  if (!enroll.length || !enroll[0].grade_id) {
-    return res.json({ kind: 'not_enrolled' });
+// Offline school packs are a Pro benefit. Online lesson viewing is governed
+// separately by the shared daily allowance.
+router.get('/offline-access', wrap(async (req, res) => {
+  const Subs = require('../../services/subscriptionService');
+  const role = req.user.role;
+  const staff = ['admin', 'developer', 'teacher'].includes(role);
+  const isPro = staff || await Subs.isPro(req.user.userId);
+  let validUntil = null;
+  if (isPro) {
+    // Downloaded school lessons work during a short, bounded offline lease.
+    // Never grant a lease past the paid/trial subscription's end.
+    const max = Date.now() + 7 * 24 * 3600 * 1000;
+    let until = max;
+    if (!staff) {
+      const row = await Subs.getRow(req.user.userId);
+      if (row?.current_period_end) {
+        const { getGameSettings } = require('../../utils/gameSettings');
+        const settings = await getGameSettings();
+        const end = new Date(row.current_period_end).getTime() +
+          (row.status === 'past_due' ? settings.pro_grace_days * 86400000 : 0);
+        until = Math.min(until, end);
+      }
+    }
+    validUntil = new Date(Math.max(Date.now(), until)).toISOString();
   }
-  const gradeId = enroll[0].grade_id;
-
-  const cols = `
-    l.id AS lesson_id, l.title_ar, l.title_en,
-    u.id AS unit_id, u.title_ar AS unit_title_ar, u.title_en AS unit_title_en,
-    s.id AS subject_id, s.name_ar AS subject_name_ar, s.name_en AS subject_name_en, s.color
-  `;
-
-  const [inProg] = await db.query(`
-    SELECT ${cols}
-    FROM school_lessons l
-    JOIN school_units u ON u.id = l.unit_id
-    JOIN school_terms t ON t.id = u.term_id
-    JOIN school_subjects s ON s.id = t.subject_id
-    WHERE t.grade_id = ?
-      AND l.status = 'published'
-      AND l.id IN (SELECT DISTINCT lesson_id FROM lesson_block_answers WHERE user_id = ?)
-      AND l.id NOT IN (SELECT lesson_id FROM school_lesson_completions WHERE user_id = ?)
-    ORDER BY t.rank_order, u.rank_order, l.rank_order
-    LIMIT 1
-  `, [gradeId, userId, userId]);
-
-  let row = inProg[0];
-  let kind = 'in_progress';
-
-  if (!row) {
-    const [nx] = await db.query(`
-      SELECT ${cols}
-      FROM school_lessons l
-      JOIN school_units u ON u.id = l.unit_id
-      JOIN school_terms t ON t.id = u.term_id
-      JOIN school_subjects s ON s.id = t.subject_id
-      WHERE t.grade_id = ?
-        AND l.status = 'published'
-        AND l.id NOT IN (SELECT lesson_id FROM school_lesson_completions WHERE user_id = ?)
-      ORDER BY t.rank_order, u.rank_order, l.rank_order
-      LIMIT 1
-    `, [gradeId, userId]);
-    row = nx[0];
-    kind = 'next_unstarted';
-  }
-
-  if (!row) return res.json({ kind: 'all_complete', grade_id: gradeId });
-
-  const pick = (a, b) => isAr ? (a || b) : (b || a);
+  res.setHeader('Cache-Control', 'private, no-store');
   res.json({
-    kind,
-    grade_id: gradeId,
-    lesson_id: row.lesson_id,
-    lesson_title: pick(row.title_ar, row.title_en),
-    unit_title: pick(row.unit_title_ar, row.unit_title_en),
-    subject_id: row.subject_id,
-    subject_name: pick(row.subject_name_ar, row.subject_name_en),
-    subject_color: row.color || '#10B981',
+    can_download: isPro, is_pro: isPro, upgrade: !isPro,
+    offline_valid_until: validUntil,
   });
 }));
 
@@ -122,22 +105,35 @@ function _fmtCorrectAnswer(block, isAr) {
   return '—';
 }
 
-router.get('/lessons/:lessonId', wrap(async (req, res) => {
+router.get('/lessons/:lessonId', schoolLessonSlot, wrap(async (req, res) => {
   const opts = { userId: req.user && req.user.userId, role: req.user && req.user.role };
   const lesson = await svc.getLesson(req.params.lessonId, req.query.lang || 'ar', opts);
   if (!lesson) return res.status(404).json({ error: 'lesson not found' });
-  if (lesson.__not_purchased) return res.status(403).json({ error: 'You need to purchase this book first' });
+  if (lesson.__not_purchased) return res.status(403).json({ error: 'Add the book or upgrade to Pro first', code: 'BOOK_NOT_OWNED' });
+  res.setHeader('Cache-Control', 'private, no-store');
   res.json(lesson);
 }));
 
+router.get('/lessons/:lessonId/activity', wrap(async (req,res)=>{res.setHeader('Cache-Control','private, no-store');res.json(await activities.state(req.user.userId,req.params.lessonId,req.user.role));}));
+router.post('/lessons/:lessonId/activity/:taskId', schoolLessonSlot, wrap(async (req,res)=>{res.json(await activities.record(req.user.userId,req.params.lessonId,req.params.taskId,req.body,req.user.role));}));
+router.get('/me/book-mistakes', wrap(async (req,res)=>{res.setHeader('Cache-Control','private, no-store');res.json(await activities.mistakes(req.user.userId,req.user.role));}));
+
 // ── Block answers (interactive blocks: quiz, matching, true/false) ──
-router.post('/lessons/:lessonId/blocks/:blockId/answer', wrap(async (req, res) => {
+router.post('/lessons/:lessonId/blocks/:blockId/answer', schoolLessonSlot, wrap(async (req, res) => {
   const userId = req.user.userId;
   const { lessonId, blockId } = req.params;
   const { is_correct, answer_json } = req.body || {};
   if (typeof is_correct !== 'boolean') {
     return res.status(400).json({ error: 'is_correct (boolean) required' });
   }
+  const loaded=await activities.load(userId,lessonId,req.user.role);
+  const writing=(loaded.content?.blocks||[]).find(b=>b.id===blockId&&b.type==='custom.writing');
+  if(writing)return res.json(await require('../../services/school/lessonWrittenReviewService').save(userId,lessonId,blockId,answer_json?.text,req.user.role));
+  const task=loaded.tasks.find(t=>t.blockId===blockId&&t.kind==='answer');
+  if(task)return res.json(await activities.record(userId,lessonId,task.id,{answer:answer_json},req.user.role));
+  const block=(loaded.content?.blocks||[]).find(b=>b.id===blockId);
+  const item=(loaded.lesson.items||[]).find(i=>i.id===blockId);
+  if(!block&&!item)return res.status(404).json({error:'Block does not belong to this lesson'});
   res.json(await svc.saveBlockAnswer(userId, lessonId, blockId, is_correct, answer_json));
 }));
 
@@ -156,6 +152,12 @@ router.post('/attempts', wrap(async (req, res) => {
 router.get('/me/mastery', wrap(async (req, res) => {
   res.json(await svc.getMyMastery(req.user.userId, req.query.lang || 'ar', { includeUnseen: req.query.all === '1' }));
 }));
+
+router.get('/me/official-textbooks', wrap(async (req,res)=>{res.setHeader('Cache-Control','private, no-store');res.json(await require('../../services/school/schoolLibraryService').officialBooks(req.user.userId));}));
+router.post('/me/official-textbooks/import', wrap(async (req,res)=>{res.setHeader('Cache-Control','private, no-store');res.json(await require('../../services/school/schoolLibraryService').importOfficialBooks(req.user.userId,req.body?.book_ids));}));
+
+router.get('/me/library-imports', wrap(async (req,res)=>{res.setHeader('Cache-Control','private, no-store');res.json(await require('../../services/school/schoolLibraryService').selection(req.user.userId));}));
+router.put('/me/library-imports/:bookId', wrap(async (req,res)=>{res.json(await require('../../services/school/schoolLibraryService').setImported(req.user.userId,req.params.bookId,req.body?.imported));}));
 
 router.get('/me/curriculum', wrap(async (req, res) => {
   res.json(await svc.getMyCurriculum(req.user.userId));
@@ -331,7 +333,8 @@ router.get('/me/matching-pairs', wrap(async (req, res) => {
 router.get('/branches', wrap(async (req, res) => {
   const gradeId = req.query.grade_id || null;
   const lang = req.query.lang || 'en';
-  res.json(await csvc.Branches.list(gradeId, lang));
+  if (gradeId) await gradeAvailability.assertActive(gradeId);
+  res.json(await csvc.Branches.list(gradeId, lang, true));
 }));
 
 router.post('/me/enroll', wrap(async (req, res) => {
@@ -359,84 +362,30 @@ router.get('/review/next-items/:skillId', wrap(async (req, res) => {
 
 
 // ── Finish a school lesson — grants XP + advances adventure ──
-router.post('/lessons/:lessonId/finish', wrap(async (req, res) => {
+router.post('/lessons/:lessonId/finish', schoolLessonSlot, wrap(async (req, res) => {
   const userId = req.user.userId;
   const lessonId = req.params.lessonId;
   const db = require('../../config/database');
   const crypto = require('crypto');
-
-  // ── 1. Exercise blocks (school_items) — 2h window (anti-farm) ──
-  const [exerciseRows] = await db.query(`
-    SELECT COUNT(*) AS attempts, SUM(is_correct) AS correct
-    FROM school_attempts a
-    JOIN school_items i ON i.id = a.item_id
-    WHERE a.user_id = ? AND i.lesson_id = ?
-      AND a.created_at > DATE_SUB(NOW(), INTERVAL 2 HOUR)
-  `, [userId, lessonId]);
-
-  const attempts = Number(exerciseRows[0]?.attempts || 0);
-  const correct  = Number(exerciseRows[0]?.correct || 0);
-
-  // ── 2. Interactive blocks — 2h window ──
-  const [blockRows] = await db.query(`
-    SELECT COUNT(*) AS n, SUM(is_correct) AS c
-    FROM lesson_block_answers lba
-    WHERE lba.user_id = ? AND lba.lesson_id = ?
-      AND lba.updated_at > DATE_SUB(NOW(), INTERVAL 2 HOUR)
-      AND NOT EXISTS (
-        SELECT 1 FROM school_items si
-        WHERE si.id = lba.block_id AND si.lesson_id = lba.lesson_id
-      )
-  `, [userId, lessonId]);
-
-  const blockN = Number(blockRows[0]?.n || 0);
-  const blockC = Number(blockRows[0]?.c || 0);
-
-  // ── 3. XP + gems (per-finish reward) ──
-  const __xpAttempt   = await RewardsConfig.get('school_exercise_attempt', 5);
-  const __xpCorrect   = await RewardsConfig.get('school_exercise_correct', 10);
-  const __xpBlockN    = await RewardsConfig.get('school_block_attempt',    5);
-  const __xpBlockC    = await RewardsConfig.get('school_block_correct',   10);
-  const __gemsPer3    = await RewardsConfig.get('school_gems_per_3',       1);
-
-  const xp   = attempts * __xpAttempt + correct * __xpCorrect + blockN * __xpBlockN + blockC * __xpBlockC;
-  const gems = Math.floor((correct + blockC) / 3) * __gemsPer3;
-
-  // ── 4. All-time score (real accuracy, for pass/fail gate) ──
-  const [allRows] = await db.query(`
-    SELECT COUNT(*) AS n, SUM(is_correct) AS c
-    FROM lesson_block_answers
-    WHERE user_id = ? AND lesson_id = ?
-  `, [userId, lessonId]);
-  const allN = Number(allRows[0]?.n || 0);
-  const allC = Number(allRows[0]?.c || 0);
-  const score  = allN === 0 ? 1.0 : allC / allN;
-  const passed = score >= 0.7 ? 1 : 0;
-
-  // ── 5. Is this the first completion? ──
-  const [existing] = await db.query(
-    'SELECT id, xp_earned, gems_earned FROM school_lesson_completions WHERE user_id = ? AND lesson_id = ?',
-    [userId, lessonId]
+  // A placeholder must not grant XP, become completed, or affect future real content.
+  const [[comingSoon]] = await db.query(
+    "SELECT id FROM school_lessons WHERE id = ? AND status = 'published' AND JSON_UNQUOTE(JSON_EXTRACT(content_json_published, '$.is_placeholder')) = 'true' LIMIT 1",
+    [lessonId]
   );
-  const isFirstFinish = existing.length === 0;
+  if (comingSoon) return res.status(409).json({ error: 'هذا الدرس قيد الإعداد وسيكون متاحًا قريبًا.', code: 'LESSON_COMING_SOON' });
 
-  // ── 6. Upsert completion ──
-  const completionId = crypto.randomUUID();
-  await db.query(`
-    INSERT INTO school_lesson_completions
-      (id, user_id, lesson_id, completed_at, updated_at, score, passed,
-       xp_earned, gems_earned, interactive_blocks_total, interactive_blocks_correct)
-    VALUES (?, ?, ?, NOW(), NOW(), ?, ?, ?, ?, ?, ?)
-    ON DUPLICATE KEY UPDATE
-      completed_at = NOW(),
-      score = GREATEST(score, VALUES(score)),
-      passed = GREATEST(passed, VALUES(passed)),
-      xp_earned = xp_earned + VALUES(xp_earned),
-      gems_earned = gems_earned + VALUES(gems_earned),
-      interactive_blocks_total = GREATEST(interactive_blocks_total, VALUES(interactive_blocks_total)),
-      interactive_blocks_correct = GREATEST(interactive_blocks_correct, VALUES(interactive_blocks_correct))
-  `, [completionId, userId, lessonId, score, passed,
-       isFirstFinish ? xp : 0, isFirstFinish ? gems : 0, allN, allC]);
+  const taskStats=await activities.assertComplete(userId,lessonId,req.user.role);
+  const attempts=taskStats.attempts,correct=taskStats.correct;
+  const blockN=attempts,blockC=correct,allN=attempts,allC=correct;
+  const __xpAttempt=await RewardsConfig.get('school_block_attempt',5);
+  const __xpCorrect=await RewardsConfig.get('school_block_correct',10);
+  const __xpStudy=await RewardsConfig.get('school_lesson_study_complete',10);
+  const __gemsPer3=await RewardsConfig.get('school_gems_per_3',1);
+  const xp=Math.max(0,Number(__xpStudy)||0)+attempts*Math.max(0,Number(__xpAttempt)||0)+correct*Math.max(0,Number(__xpCorrect)||0);
+  const gems=Math.floor(correct/3)*Math.max(0,Number(__gemsPer3)||0);
+  const score=taskStats.score,passed=score>=0.7?1:0;
+  const completionClaim=await activities.claimCompletion(userId,lessonId,{xp,gems,score,passed,total:allN,correct:allC});
+  const isFirstFinish=completionClaim.firstFinish;
 
   // ── 6b. Dashboard integrations ──
   // Three side effects so the finish shows up everywhere it should:
@@ -444,7 +393,7 @@ router.post('/lessons/:lessonId/finish', wrap(async (req, res) => {
   //   2. learning_progress.last_activity — streak scheduler bumps from this
   //   3. activity_logs — recent activity feed reads from this
   // Wrapped so a dashboard table issue never blocks the lesson finish.
-  try {
+  if (isFirstFinish) try {
     // 1. Today's goal
     await db.query(`
       INSERT INTO learning_events (user_id, event_type, lesson_id, duration_seconds, metadata, created_at)
@@ -596,23 +545,7 @@ router.post('/lessons/:lessonId/finish', wrap(async (req, res) => {
     console.warn('[school] notification failed (non-fatal):', e.message);
   }
 
-  // ── 8. Award XP/gems via Economy — only on FIRST finish ──
-  if (isFirstFinish && (xp > 0 || gems > 0)) {
-    try {
-      if (xp > 0) {
-        await Economy.awardXP(userId, xp, 'school.lesson.complete', {
-          source: 'school.lesson', ref_id: lessonId,
-        });
-      }
-      if (gems > 0) {
-        await Economy.awardGems(userId, gems, 'school.lesson.complete', {
-          source: 'school.lesson', ref_id: lessonId,
-        });
-      }
-    } catch (e) {
-      console.warn('[school] economy award failed:', e.message);
-    }
-  }
+  // XP and gems are awarded atomically with the first completion above.
 
   // ── 8b. Adventure — advance only, NO wallet write ──
   let adventureResult = null;
@@ -624,8 +557,8 @@ router.post('/lessons/:lessonId/finish', wrap(async (req, res) => {
   res.json({
     ok: true,
     already_completed: !isFirstFinish,
-    xp_earned:  isFirstFinish ? xp   : 0,
-    gems_earned: isFirstFinish ? gems : 0,
+    xp_earned: completionClaim.xpAwarded,
+    gems_earned: completionClaim.gemsAwarded,
     score,
     passed: Boolean(passed),
     stats: {
@@ -644,26 +577,26 @@ router.post('/lessons/:lessonId/finish', wrap(async (req, res) => {
 
 // ── Assessment attempts (student) ──
 const assessmentSvc = require('../../services/school/assessmentService');
+// Subscription state is checked on the server; history remains accessible.
+async function requireMockExamPro(req) {
+  await require('../../services/school/mockExamEntitlement').assertPro(req.user.userId, req.user.role);
+}
+
+
+router.get('/assessment-books', wrap(async (req, res) => {
+  res.json(await require('../../services/school/assessmentAccess').catalog(req.user.userId, req.query.lang || 'ar'));
+}));
 
 router.get('/assessments', wrap(async (req, res) => {
+  await requireMockExamPro(req);
   const db = require('../../config/database');
   const lang = req.query.lang || 'ar';
   const userId = req.user.userId;
-  // Only published assessments, for the student's grade.
-  let list = await assessmentSvc.list({ status: 'published' }, lang);
-  const gradeId = req.query.grade_id;
-  if (gradeId) list = list.filter(a => a.grade_id === gradeId);
-
-  // Keep subjects that exist for the student's branch (e.g. no Biology mock for the literary branch).
-  const [cur] = await db.query(
-    `SELECT grade_id, branch_id FROM school_student_curriculum WHERE user_id = ? LIMIT 1`, [userId]);
-  if (cur.length) {
-    const [subs] = await db.query(
-      `SELECT DISTINCT subject_id FROM school_terms WHERE grade_id = ? AND (branch_id IS NULL OR branch_id <=> ?)`,
-      [cur[0].grade_id, cur[0].branch_id]);
-    const ok = new Set(subs.map(r => r.subject_id));
-    list = list.filter(a => !a.subject_id || a.grade_id !== cur[0].grade_id || ok.has(a.subject_id));
-  }
+  const access = require('../../services/school/assessmentAccess');
+  const books = await access.catalog(userId, lang);
+  // Always derive access from enrollment/purchases; a query cannot grant another grade.
+  const list = (await assessmentSvc.list({ status: 'published' }, lang))
+    .filter(a => access.eligible(a, books));
 
   // Per-student numbers (the service counts every student's attempts).
   const ids = list.map(a => a.id);
@@ -685,21 +618,23 @@ router.get('/assessments', wrap(async (req, res) => {
        FROM school_assessments a JOIN school_subjects s ON s.id = a.subject_id WHERE a.id IN (?)`, [ids]);
     for (const r of sn) (mine[r.id] ||= {}).subject_name = r.subject_name;
   }
-  res.json(list.map(a => {
+  res.json(list.flatMap(a => {
     const m = mine[a.id] || {};
-    return {
+    return access.bookKeys(a,books).map(book_key => ({
       ...a,
+      book_key,
       attempt_count: Number(m.attempts) || 0,
       completed_count: Number(m.completed) || 0,
       in_progress: Number(m.in_progress) > 0,
       best_percent: m.best_percent == null ? null : Number(m.best_percent),
-      question_count: m.questions || 0,
+      question_count: Number(a.paper_group_count) || m.questions || 0,
       subject_name: m.subject_name || null,
-    };
+    }));
   }));
 }));
 
 router.post('/assessments/:id/start', wrap(async (req, res) => {
+  await requireMockExamPro(req);
   res.json(await assessmentSvc.startAttempt(req.user.userId, req.params.id));
 }));
 
@@ -707,6 +642,7 @@ router.get('/assessment-attempts/:id', wrap(async (req, res) => {
   const a = await assessmentSvc.getAttempt(req.params.id, req.query.lang || 'ar');
   if (!a) return res.status(404).json({ error: 'not found' });
   if (a.user_id !== req.user.userId) return res.status(403).json({ error: 'not your attempt' });
+  if (!a.submitted_at) await requireMockExamPro(req);
   res.json(a);
 }));
 

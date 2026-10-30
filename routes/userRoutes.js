@@ -6,6 +6,7 @@ const userController = require('../controllers/userController');
 const auth = require('../middleware/auth');
 const recaptcha = require('../middleware/recaptcha');
 const db = require('../config/database');
+const SubscriptionService = require('../services/subscriptionService');
 
 // Columns returned to the client for "the signed-in user". Keep this in sync with
 // the shape the web app caches in localStorage — anything missing here silently
@@ -15,8 +16,18 @@ const PUBLIC_USER_SELECT =
   'FROM users WHERE id = ? LIMIT 1';
 
 router.post('/register', authLimiter, recaptcha({ protect: 'register' }), userController.register);
-router.post('/login', authLimiter, recaptcha({ protect: 'login' }), userController.login);
-router.post('/login/verify-2fa', authLimiter, userController.verify2FA);
+const accountLoginLimiter=require('express-rate-limit')({
+  windowMs:15*60000,max:10,skipSuccessfulRequests:true,standardHeaders:true,legacyHeaders:false,
+  keyGenerator:req=>require('node:crypto').createHash('sha256').update(typeof req.body?.email==='string'?req.body.email.trim().toLowerCase():'missing-email').digest('hex'),
+  message:{error:'Too many attempts. Try again later.'}
+});
+const challengeLimiter=require('express-rate-limit')({
+  windowMs:10*60000,max:8,standardHeaders:true,legacyHeaders:false,
+  keyGenerator:req=>require('node:crypto').createHash('sha256').update(String(req.body?.tempToken||'missing-token')).digest('hex'),
+  message:{error:'Too many verification attempts. Sign in again.'}
+});
+router.post('/login', accountLoginLimiter, authLimiter, recaptcha({ protect: 'login' }), userController.login);
+router.post('/login/verify-2fa', challengeLimiter, authLimiter, userController.verify2FA);
 router.get('/profile', auth, userController.getProfile);
 
 // ── Email verification (new accounts only; never blocks the learner) ──
@@ -49,33 +60,7 @@ router.post('/resend-verification', authLimiter, auth, async (req, res) => {
 // ── POST /users/me/change-password ──
 // The signed-in learner changes their own password: the current one is required.
 // Every other session is signed out; this device gets a fresh token and stays in.
-router.post('/me/change-password', authLimiter, auth, async (req, res) => {
-  try {
-    const { current_password, new_password } = req.body || {};
-    if (!current_password || !new_password) {
-      return res.status(400).json({ error: 'Current and new password are required' });
-    }
-    if (String(new_password).length < 6) {
-      return res.status(400).json({ error: 'The new password must be at least 6 characters', code: 'WEAK_PASSWORD' });
-    }
-    if (current_password === new_password) {
-      return res.status(400).json({ error: 'The new password must be different', code: 'SAME_PASSWORD' });
-    }
-    const [[u]] = await db.query('SELECT id, username, email, role, password_hash FROM users WHERE id = ?', [req.user.userId]);
-    if (!u || !u.password_hash) return res.status(400).json({ error: 'This account has no password (social sign-in). Use "Forgot password" to set one.', code: 'NO_PASSWORD' });
-    const bcrypt = require('bcryptjs');
-    if (!(await bcrypt.compare(String(current_password), u.password_hash))) {
-      return res.status(401).json({ error: 'The current password is wrong', code: 'WRONG_PASSWORD' });
-    }
-    await db.query('UPDATE users SET password_hash = ? WHERE id = ?', [await bcrypt.hash(String(new_password), 10), u.id]);
-    await require('../services/tokenGuard').revokeAll(u.id);
-    const jwt = require('jsonwebtoken');
-    const token = jwt.sign({ userId: u.id, username: u.username, role: u.role }, process.env.JWT_SECRET,
-      { expiresIn: process.env.JWT_EXPIRES_IN || '7d' });
-    require('../services/mailService').sendPasswordChanged(u.email, u.username, u.id).catch(() => {});
-    res.json({ success: true, token });
-  } catch (e) { res.status(500).json({ error: e.message }); }
-});
+router.post('/me/change-password', authLimiter, auth, require('../controllers/accountPasswordController'));
 
 // ── GET /users/me ──
 router.get('/me', auth, async (req, res) => {
@@ -99,8 +84,8 @@ router.put('/me', auth, async (req, res) => {
     const params = [];
 
     if (username !== undefined) {
-      const name = String(username).trim();
-      if (name.length < 3 || name.length > 50) {
+      const name = String(username).normalize('NFKC').trim();
+      if ([...name].length < 3 || [...name].length > 50 || /[\p{Cc}\p{Cf}]/u.test(name)) {
         return res.status(400).json({ error: 'Username must be 3–50 characters' });
       }
       fields.push('username = ?');
@@ -126,6 +111,9 @@ router.put('/me', auth, async (req, res) => {
         if (typeof cover_url !== 'string' || cover_url.length > 500) {
           return res.status(400).json({ error: 'Invalid cover URL' });
         }
+        if (!(await SubscriptionService.isPro(req.user.userId))) {
+          return res.status(403).json({ code: 'PRO_REQUIRED', error: 'Changing your profile cover requires Pro', upgrade_url: '/pro' });
+        }
         fields.push('cover_url = ?');
         params.push(cover_url);
       }
@@ -145,7 +133,7 @@ router.put('/me', auth, async (req, res) => {
     res.json(rows[0]);
   } catch (err) {
     if (err.code === 'ER_DUP_ENTRY') {
-      return res.status(400).json({ error: 'Username already taken' });
+      return res.status(409).json({ error: 'Username already taken', code:'USERNAME_TAKEN' });
     }
     res.status(500).json({ error: err.message });
   }

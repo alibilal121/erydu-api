@@ -1,0 +1,3493 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-FR-LEVEL2-U10",
+  "code": "FR",
+  "course": {
+    "id": "french-a2",
+    "language": "French",
+    "name": "French A2 — Elementary",
+    "name_ar": "الفرنسية ⁨A2⁩ — المستوى الثاني",
+    "name_target": "Français A2",
+    "description": "Unpublished curriculum draft. Audio and independent language review are pending.",
+    "description_ar": "مسودة منهج غير منشورة؛ التسجيلات والمراجعة اللغوية المستقلة قيد الإعداد.",
+    "icon": "🇫🇷",
+    "level": "A2",
+    "language_ar": "الفرنسية",
+    "level_ar": "⁨A2⁩ · المستوى الثاني",
+    "is_published": 0,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "french-a2",
+  "locale": "fr-FR",
+  "units": [
+    {
+      "id": "fra-a2-u10",
+      "course_id": "french-a2",
+      "title": "Tomorrow and Plans",
+      "title_ar": "الغد والخطط",
+      "title_target": "Demain et les projets",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 10,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "fra-a2-u10-cd1",
+          "en": "Understand plans, rules or advice in context.",
+          "ar": "فهم الخطط أو القواعد أو النصائح في سياقها."
+        },
+        {
+          "id": "fra-a2-u10-cd2",
+          "en": "Explain a next step using the unit patterns.",
+          "ar": "شرح خطوة مقبلة باستخدام تراكيب الوحدة."
+        },
+        {
+          "id": "fra-a2-u10-cd3",
+          "en": "Ask a practical question and respond clearly.",
+          "ar": "طرح سؤال عملي والرد بوضوح."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "fra-a2-u10-l01",
+          "unit_id": "fra-a2-u10",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "Découvrir — Demain et les projets",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Use aller in the present + infinitive to express an intended next action, and the futur simple for a future action or promise. Practise polite fixed expressions je voudrais and pourriez-vous without treating them as future forms.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. استخدم ⁨aller⁩ في المضارع مع المصدر للتعبير عن خطوة مقصودة لاحقة، والمستقبل البسيط لأحداث مستقبليّة أو وعود. تدرّب على عبارتي الطلب المهذّب ⁨je voudrais⁩ و⁨pourriez-vous⁩؛ فهما ليستا صيغتي مستقبل.",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "fra-a2-v0136",
+            "fra-a2-v0137",
+            "fra-a2-v0138",
+            "fra-a2-v0139",
+            "fra-a2-v0140",
+            "fra-a2-v0141",
+            "fra-a2-v0142",
+            "fra-a2-v0143"
+          ],
+          "exercises": [
+            {
+              "id": "fra-a2-u10-l01-ex01",
+              "lesson_id": "fra-a2-u10-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: What are you going to do tomorrow?",
+              "options": [
+                "Je vais réserver une salle pour notre réunion.",
+                "Bien sûr, je t’enverrai les informations.",
+                "Pourriez-vous répéter la date ?",
+                "Qu'est-ce que tu vas faire demain ?"
+              ],
+              "correct_answer": "Qu'est-ce que tu vas faire demain ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0136"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "The expression matches the situation: What are you going to do tomorrow?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: ماذا ستفعلين غدًا؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Qu'est-ce que tu vas faire demain ?⁩ — ماذا ستفعلين غدًا؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Je vais réserver une salle pour notre réunion.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/b8aad2c9577312c84fedabdf2b2bdbb1fe394418a27cf0afcfd930a090319940.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1cbde8f8cff6c38dc0013694fe8a4f7ff421ed36d4443bcf1c1d029a6af46eea.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Bien sûr, je t’enverrai les informations.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/cdb460f18c71090a89c811541fd4be8a5890fc60658012d5ee89d9666a9b52f2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/51fd41f4f2ccb8926143b205f3f1822640123da5aa314e3b6a3c52aa19d5d747.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Pourriez-vous répéter la date ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/03b002fec7e25e820577d7610f11bad0fb431ac82d3a5dc56fa8198e4c4fdf04.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2dd10e204d2b4ea95faa2249cd19eebbc18818cc34c554e989e8e2a8a06c7b78.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Qu'est-ce que tu vas faire demain ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/686620b9915afa7a8ed793c2a3b48d1445434609bf0269afa0ec30084837b26e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/de8850f41953f5e97e60b8dab5f92eeb0f64acc0b75f3ca5a6857e163992b537.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l01-ex02",
+              "lesson_id": "fra-a2-u10-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Pourrais-tu aussi demander le prix ?",
+                "Je vais réserver une salle pour notre réunion.",
+                "Je voudrais réserver pour vendredi."
+              ],
+              "correct_answer": "Je vais réserver une salle pour notre réunion.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/b8aad2c9577312c84fedabdf2b2bdbb1fe394418a27cf0afcfd930a090319940.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0137"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "The recording says: Je vais réserver une salle pour notre réunion.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Je vais réserver une salle pour notre réunion.⁩ — سأحجز قاعة لاجتماعنا."
+                },
+                "audio_text": "Je vais réserver une salle pour notre réunion.",
+                "transcript": "Je vais réserver une salle pour notre réunion.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1cbde8f8cff6c38dc0013694fe8a4f7ff421ed36d4443bcf1c1d029a6af46eea.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Je vais réserver une salle pour notre réunion.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Pourrais-tu aussi demander le prix ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/9f5971dd6f8582ffd13f0859e6e9ab3b6710e2222c744f479456a09bdfa3f6a0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2c9cf200ce05ad2726feb9f7cc10514e286536f22dfc982de9b432b303d1e22c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je vais réserver une salle pour notre réunion.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/b8aad2c9577312c84fedabdf2b2bdbb1fe394418a27cf0afcfd930a090319940.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1cbde8f8cff6c38dc0013694fe8a4f7ff421ed36d4443bcf1c1d029a6af46eea.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je voudrais réserver pour vendredi.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f8d17fe64caac5a295235dfcb29d92b59cbb09e9df7168d83e51f4b54c38fb98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/88ee0c2a5646cdcd0dc4488fbfda0f7c0f081e1f20b7daffb82d8b443ec9e6d7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l01-ex03",
+              "lesson_id": "fra-a2-u10-l01",
+              "type": "fill-blank",
+              "question": "Complete: Demain, je vais ___ une salle.",
+              "options": [
+                "réserver",
+                "réservé",
+                "réserve"
+              ],
+              "correct_answer": "réserver",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0136"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "Correct sentence: Demain, je vais réserver une salle.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Demain, je vais ___ une salle.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Demain, je vais réserver une salle.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u10-l01-ex04",
+              "lesson_id": "fra-a2-u10-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Are you going to call the centre today?",
+              "options": [
+                "Oui, je voudrais connaître les horaires.",
+                "Nous préparerons les documents ce soir.",
+                "Tu vas appeler le centre aujourd'hui ?"
+              ],
+              "correct_answer": "Tu vas appeler le centre aujourd'hui ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0138"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "This sentence expresses: Are you going to call the centre today?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل ستتصلين بالمركز اليوم؟",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Tu vas appeler le centre aujourd'hui ?⁩ — هل ستتصلين بالمركز اليوم؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Oui, je voudrais connaître les horaires.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/02c9496b980e07bdc8c82faea6b66a61033d187548b4eca91e7dec41e17ce11d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/edc1d35f3d5a6d5bc26aaee16c33d78a0061b91c3b0bc4598ac9bb66905f3ae1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Nous préparerons les documents ce soir.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/eb0aaf2059b8d731d8cf09f7b4ed0291e4891f0136af27bca0649c9d627e34fc.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/619a24eb29c022c194f9b5d46580268bd6c481681d519e5d81c89fa04650434d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Tu vas appeler le centre aujourd'hui ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8605df6a0cbcc48dcc08de761076d0306b2714c28bad5a093660a12969345a7a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/617ca53a26bb2fa7db94a82ba1c738b9881980fab99f44c774fe634ea061196b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l01-ex05",
+              "lesson_id": "fra-a2-u10-l01",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Qu'est-ce que tu vas faire demain ?",
+                "ماذا ستفعلين غدًا؟",
+                "Je vais réserver une salle pour notre réunion.",
+                "سأحجز قاعة لاجتماعنا.",
+                "Tu vas appeler le centre aujourd'hui ?",
+                "هل ستتصلين بالمركز اليوم؟",
+                "Oui, je voudrais connaître les horaires.",
+                "نعم، أود معرفة أوقات العمل."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0136",
+                  "fra-a2-v0137",
+                  "fra-a2-v0138",
+                  "fra-a2-v0139"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Qu'est-ce que tu vas faire demain ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/686620b9915afa7a8ed793c2a3b48d1445434609bf0269afa0ec30084837b26e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/de8850f41953f5e97e60b8dab5f92eeb0f64acc0b75f3ca5a6857e163992b537.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je vais réserver une salle pour notre réunion.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/b8aad2c9577312c84fedabdf2b2bdbb1fe394418a27cf0afcfd930a090319940.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1cbde8f8cff6c38dc0013694fe8a4f7ff421ed36d4443bcf1c1d029a6af46eea.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Tu vas appeler le centre aujourd'hui ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8605df6a0cbcc48dcc08de761076d0306b2714c28bad5a093660a12969345a7a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/617ca53a26bb2fa7db94a82ba1c738b9881980fab99f44c774fe634ea061196b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, je voudrais connaître les horaires.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/02c9496b980e07bdc8c82faea6b66a61033d187548b4eca91e7dec41e17ce11d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/edc1d35f3d5a6d5bc26aaee16c33d78a0061b91c3b0bc4598ac9bb66905f3ae1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l01-ex06",
+              "lesson_id": "fra-a2-u10-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Je voudrais réserver pour vendredi.",
+                "Nous serons là à dix heures.",
+                "Oui, je voudrais connaître les horaires."
+              ],
+              "correct_answer": "Oui, je voudrais connaître les horaires.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/02c9496b980e07bdc8c82faea6b66a61033d187548b4eca91e7dec41e17ce11d.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0139"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "The speaker uses: Oui, je voudrais connaître les horaires.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Oui, je voudrais connaître les horaires.⁩ — نعم، أود معرفة أوقات العمل."
+                },
+                "audio_text": "Oui, je voudrais connaître les horaires.",
+                "transcript": "Oui, je voudrais connaître les horaires.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/edc1d35f3d5a6d5bc26aaee16c33d78a0061b91c3b0bc4598ac9bb66905f3ae1.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Oui, je voudrais connaître les horaires.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Je voudrais réserver pour vendredi.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f8d17fe64caac5a295235dfcb29d92b59cbb09e9df7168d83e51f4b54c38fb98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/88ee0c2a5646cdcd0dc4488fbfda0f7c0f081e1f20b7daffb82d8b443ec9e6d7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Nous serons là à dix heures.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d08b752e1f042112c269751bec61b7110c1805ad2287eb1c86400103fc6e2a31.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/094c526e89b2d1f7cea0e862c32c2a02f13375ecd827ddb9e6b4517f4950e519.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, je voudrais connaître les horaires.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/02c9496b980e07bdc8c82faea6b66a61033d187548b4eca91e7dec41e17ce11d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/edc1d35f3d5a6d5bc26aaee16c33d78a0061b91c3b0bc4598ac9bb66905f3ae1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l01-ex07",
+              "lesson_id": "fra-a2-u10-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Je ___ connaître le prix, s'il vous plaît.",
+              "options": [
+                "voudrions",
+                "voudrait",
+                "voudrais"
+              ],
+              "correct_answer": "voudrais",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0137"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "Correct sentence: Je voudrais connaître le prix, s'il vous plaît.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Je ___ connaître le prix, s'il vous plaît.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Je voudrais connaître le prix, s'il vous plaît.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u10-l01-ex08",
+              "lesson_id": "fra-a2-u10-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Je",
+              "options": [
+                "vais",
+                "réserver",
+                "une",
+                "salle",
+                "pour",
+                "notre",
+                "réunion",
+                "Je"
+              ],
+              "correct_answer": "Je vais réserver une salle pour notre réunion",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0137"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "The completed sentence is: Je vais réserver une salle pour notre réunion.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Je⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Je vais réserver une salle pour notre réunion.⁩"
+                },
+                "word_order_tokens": [
+                  "Je",
+                  "vais",
+                  "réserver",
+                  "une",
+                  "salle",
+                  "pour",
+                  "notre",
+                  "réunion"
+                ],
+                "accepted": [
+                  "Je vais réserver une salle pour notre réunion."
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l01-ex09",
+              "lesson_id": "fra-a2-u10-l01",
+              "type": "true-false",
+              "question": "Read “Qu'est-ce que tu vas faire demain ?”. It means: What are you going to do tomorrow?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0136"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "The target sentence means: What are you going to do tomorrow?",
+                "ar": {
+                  "question": "اقرأ «⁨Qu'est-ce que tu vas faire demain ?⁩». معناها: ماذا ستفعلين غدًا؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: ماذا ستفعلين غدًا؟"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u10-l01-ex10",
+              "lesson_id": "fra-a2-u10-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: What were you doing when I called you?",
+              "options": [
+                "Je préparais le dîner dans la cuisine.",
+                "Tu as entendu le téléphone ?",
+                "Oui, mais j'avais les mains occupées.",
+                "Que faisais-tu quand je t'ai appelée ?"
+              ],
+              "correct_answer": "Que faisais-tu quand je t'ai appelée ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0121"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "The expression means: What were you doing when I called you?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: ماذا كنتِ تفعلين عندما اتصلت بك؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Que faisais-tu quand je t'ai appelée ?⁩ — ماذا كنتِ تفعلين عندما اتصلت بك؟"
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u10-l01-ex11",
+              "lesson_id": "fra-a2-u10-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I was making dinner in the kitchen.",
+              "options": [
+                "Tu as entendu le téléphone ?",
+                "Oui, mais j'avais les mains occupées.",
+                "Que faisais-tu quand je t'ai appelée ?",
+                "Je préparais le dîner dans la cuisine."
+              ],
+              "correct_answer": "Je préparais le dîner dans la cuisine.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0122"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "The expression means: I was making dinner in the kitchen.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: كنت أعد العشاء في المطبخ.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Je préparais le dîner dans la cuisine.⁩ — كنت أعد العشاء في المطبخ."
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u10-l01-ex12",
+              "lesson_id": "fra-a2-u10-l01",
+              "type": "speak",
+              "question": "Say: D'accord, je vais commencer la liste maintenant.",
+              "options": [
+                "D'accord, je vais commencer la liste maintenant."
+              ],
+              "correct_answer": "D'accord, je vais commencer la liste maintenant.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/98e776c4ebc467c5db0f6bd056c4cd84519a52c0e7b9d9448e9f1ae3db1ff8be.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0143"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨D'accord, je vais commencer la liste maintenant.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "D'accord, je vais commencer la liste maintenant.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/acc82571af3014067971fb8bce4e1bb60be940a0cabddede9bedc28acef485cd.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "D'accord, je vais commencer la liste maintenant.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "fra-a2-u10-l02",
+          "unit_id": "fra-a2-u10",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "Pratiquer — Demain et les projets",
+          "description": "Build statements and questions and compare the forms. Use aller in the present + infinitive to express an intended next action, and the futur simple for a future action or promise. Practise polite fixed expressions je voudrais and pourriez-vous without treating them as future forms.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. استخدم ⁨aller⁩ في المضارع مع المصدر للتعبير عن خطوة مقصودة لاحقة، والمستقبل البسيط لأحداث مستقبليّة أو وعود. تدرّب على عبارتي الطلب المهذّب ⁨je voudrais⁩ و⁨pourriez-vous⁩؛ فهما ليستا صيغتي مستقبل.",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "fra-a2-v0144",
+            "fra-a2-v0145",
+            "fra-a2-v0146",
+            "fra-a2-v0147"
+          ],
+          "exercises": [
+            {
+              "id": "fra-a2-u10-l02-ex01",
+              "lesson_id": "fra-a2-u10-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I would like to book for Friday.",
+              "options": [
+                "Elle va vérifier son agenda.",
+                "Tu vas appeler le centre aujourd'hui ?",
+                "Je voudrais réserver pour vendredi.",
+                "Pourriez-vous répéter la date ?"
+              ],
+              "correct_answer": "Je voudrais réserver pour vendredi.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0144"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "The expression matches the situation: I would like to book for Friday.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أود الحجز ليوم الجمعة.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Je voudrais réserver pour vendredi.⁩ — أود الحجز ليوم الجمعة."
+                },
+                "option_audio": [
+                  {
+                    "text": "Elle va vérifier son agenda.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f10e21ac711516cb3967cf9ac13f64207b2677834172572c4aeb11e6299e51e5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d559e22da6eefb74ce2df47ad2d64f581292ab95e79729d456ac0920628694ac.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Tu vas appeler le centre aujourd'hui ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8605df6a0cbcc48dcc08de761076d0306b2714c28bad5a093660a12969345a7a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/617ca53a26bb2fa7db94a82ba1c738b9881980fab99f44c774fe634ea061196b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je voudrais réserver pour vendredi.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f8d17fe64caac5a295235dfcb29d92b59cbb09e9df7168d83e51f4b54c38fb98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/88ee0c2a5646cdcd0dc4488fbfda0f7c0f081e1f20b7daffb82d8b443ec9e6d7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Pourriez-vous répéter la date ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/03b002fec7e25e820577d7610f11bad0fb431ac82d3a5dc56fa8198e4c4fdf04.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2dd10e204d2b4ea95faa2249cd19eebbc18818cc34c554e989e8e2a8a06c7b78.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l02-ex02",
+              "lesson_id": "fra-a2-u10-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Nous serons là à dix heures.",
+                "Pourriez-vous répéter la date ?",
+                "Je vais réserver une salle pour notre réunion."
+              ],
+              "correct_answer": "Pourriez-vous répéter la date ?",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/03b002fec7e25e820577d7610f11bad0fb431ac82d3a5dc56fa8198e4c4fdf04.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0145"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "The recording says: Pourriez-vous répéter la date ?",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Pourriez-vous répéter la date ?⁩ — هل يمكنك تكرار التاريخ؟"
+                },
+                "audio_text": "Pourriez-vous répéter la date ?",
+                "transcript": "Pourriez-vous répéter la date ?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2dd10e204d2b4ea95faa2249cd19eebbc18818cc34c554e989e8e2a8a06c7b78.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Pourriez-vous répéter la date ?",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Nous serons là à dix heures.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d08b752e1f042112c269751bec61b7110c1805ad2287eb1c86400103fc6e2a31.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/094c526e89b2d1f7cea0e862c32c2a02f13375ecd827ddb9e6b4517f4950e519.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Pourriez-vous répéter la date ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/03b002fec7e25e820577d7610f11bad0fb431ac82d3a5dc56fa8198e4c4fdf04.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2dd10e204d2b4ea95faa2249cd19eebbc18818cc34c554e989e8e2a8a06c7b78.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je vais réserver une salle pour notre réunion.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/b8aad2c9577312c84fedabdf2b2bdbb1fe394418a27cf0afcfd930a090319940.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1cbde8f8cff6c38dc0013694fe8a4f7ff421ed36d4443bcf1c1d029a6af46eea.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l02-ex03",
+              "lesson_id": "fra-a2-u10-l02",
+              "type": "fill-blank",
+              "question": "Complete: Je ___ connaître le prix, s'il vous plaît.",
+              "options": [
+                "voudrais",
+                "voudrait",
+                "voudrions"
+              ],
+              "correct_answer": "voudrais",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0144"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "Correct sentence: Je voudrais connaître le prix, s'il vous plaît.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Je ___ connaître le prix, s'il vous plaît.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Je voudrais connaître le prix, s'il vous plaît.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u10-l02-ex04",
+              "lesson_id": "fra-a2-u10-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: They are going to visit the city tomorrow.",
+              "options": [
+                "Tu recevras un message de confirmation.",
+                "Je te rappellerai après le travail.",
+                "Ils vont visiter la ville demain."
+              ],
+              "correct_answer": "Ils vont visiter la ville demain.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0146"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "This sentence expresses: They are going to visit the city tomorrow.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: سيزورون المدينة غدًا.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ils vont visiter la ville demain.⁩ — سيزورون المدينة غدًا."
+                },
+                "option_audio": [
+                  {
+                    "text": "Tu recevras un message de confirmation.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e5fdc44f8b5e0d878ecd305419b77672f197cda52df19b2c11a13a8e4de3e982.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bbf06b509df822d6d16c76fe62ebd00ce3d51d38bd5d05d3d2e9234712ca0556.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je te rappellerai après le travail.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/0de499a69f914875ee18eb91bf2b65345c94a86b718d780fb5ec62e5f3b72289.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/05e7968a29658d1d1431f1f0a53bc0ca3a485304be214f7602492605b90130f7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ils vont visiter la ville demain.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bf12e91ab7378685b9404ba58920ffef63066f8c24d31c19c5c2d2c2dcefe591.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d741f725032fb90fbb7feeb5619a67810afecfa77a43e4c31842dc78878b5e4f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l02-ex05",
+              "lesson_id": "fra-a2-u10-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Je voudrais réserver pour vendredi.",
+                "أود الحجز ليوم الجمعة.",
+                "Pourriez-vous répéter la date ?",
+                "هل يمكنك تكرار التاريخ؟",
+                "Ils vont visiter la ville demain.",
+                "سيزورون المدينة غدًا.",
+                "Tu recevras un message de confirmation.",
+                "ستتلقى رسالة تأكيد."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0144",
+                  "fra-a2-v0145",
+                  "fra-a2-v0146",
+                  "fra-a2-v0147"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Je voudrais réserver pour vendredi.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f8d17fe64caac5a295235dfcb29d92b59cbb09e9df7168d83e51f4b54c38fb98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/88ee0c2a5646cdcd0dc4488fbfda0f7c0f081e1f20b7daffb82d8b443ec9e6d7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Pourriez-vous répéter la date ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/03b002fec7e25e820577d7610f11bad0fb431ac82d3a5dc56fa8198e4c4fdf04.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2dd10e204d2b4ea95faa2249cd19eebbc18818cc34c554e989e8e2a8a06c7b78.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ils vont visiter la ville demain.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bf12e91ab7378685b9404ba58920ffef63066f8c24d31c19c5c2d2c2dcefe591.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d741f725032fb90fbb7feeb5619a67810afecfa77a43e4c31842dc78878b5e4f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Tu recevras un message de confirmation.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e5fdc44f8b5e0d878ecd305419b77672f197cda52df19b2c11a13a8e4de3e982.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bbf06b509df822d6d16c76fe62ebd00ce3d51d38bd5d05d3d2e9234712ca0556.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l02-ex06",
+              "lesson_id": "fra-a2-u10-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Je vais réserver une salle pour notre réunion.",
+                "Bien sûr, je t’enverrai les informations.",
+                "Tu recevras un message de confirmation."
+              ],
+              "correct_answer": "Tu recevras un message de confirmation.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e5fdc44f8b5e0d878ecd305419b77672f197cda52df19b2c11a13a8e4de3e982.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0147"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "The speaker uses: Tu recevras un message de confirmation.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Tu recevras un message de confirmation.⁩ — ستتلقى رسالة تأكيد."
+                },
+                "audio_text": "Tu recevras un message de confirmation.",
+                "transcript": "Tu recevras un message de confirmation.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bbf06b509df822d6d16c76fe62ebd00ce3d51d38bd5d05d3d2e9234712ca0556.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Tu recevras un message de confirmation.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Je vais réserver une salle pour notre réunion.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/b8aad2c9577312c84fedabdf2b2bdbb1fe394418a27cf0afcfd930a090319940.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1cbde8f8cff6c38dc0013694fe8a4f7ff421ed36d4443bcf1c1d029a6af46eea.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Bien sûr, je t’enverrai les informations.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/cdb460f18c71090a89c811541fd4be8a5890fc60658012d5ee89d9666a9b52f2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/51fd41f4f2ccb8926143b205f3f1822640123da5aa314e3b6a3c52aa19d5d747.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Tu recevras un message de confirmation.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e5fdc44f8b5e0d878ecd305419b77672f197cda52df19b2c11a13a8e4de3e982.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bbf06b509df822d6d16c76fe62ebd00ce3d51d38bd5d05d3d2e9234712ca0556.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l02-ex07",
+              "lesson_id": "fra-a2-u10-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Nous ___ là à dix heures.",
+              "options": [
+                "sera",
+                "serai",
+                "serons"
+              ],
+              "correct_answer": "serons",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0145"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "Correct sentence: Nous serons là à dix heures.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Nous ___ là à dix heures.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Nous serons là à dix heures.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u10-l02-ex08",
+              "lesson_id": "fra-a2-u10-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Pourriez-vous",
+              "options": [
+                "répéter",
+                "la",
+                "date",
+                "Pourriez-vous"
+              ],
+              "correct_answer": "Pourriez-vous répéter la date",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0145"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "The completed sentence is: Pourriez-vous répéter la date ?",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Pourriez-vous⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Pourriez-vous répéter la date ?⁩"
+                },
+                "word_order_tokens": [
+                  "Pourriez-vous",
+                  "répéter",
+                  "la",
+                  "date"
+                ],
+                "accepted": [
+                  "Pourriez-vous répéter la date ?"
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l02-ex09",
+              "lesson_id": "fra-a2-u10-l02",
+              "type": "true-false",
+              "question": "Read “Je voudrais réserver pour vendredi.”. It means: I am going to book a room for our meeting.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0144"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "The target sentence means: I would like to book for Friday.",
+                "ar": {
+                  "question": "اقرأ «⁨Je voudrais r⁩é⁨server pour vendredi.⁩». معناها: سأحجز قاعة لاجتماعنا.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: أود الحجز ليوم الجمعة."
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u10-l02-ex10",
+              "lesson_id": "fra-a2-u10-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Did you hear the phone?",
+              "options": [
+                "Oui, mais j'avais les mains occupées.",
+                "Que faisais-tu quand je t'ai appelée ?",
+                "Je préparais le dîner dans la cuisine.",
+                "Tu as entendu le téléphone ?"
+              ],
+              "correct_answer": "Tu as entendu le téléphone ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0123"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "The expression means: Did you hear the phone?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل سمعتِ الهاتف؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Tu as entendu le téléphone ?⁩ — هل سمعتِ الهاتف؟"
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u10-l02-ex11",
+              "lesson_id": "fra-a2-u10-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, but my hands were busy.",
+              "options": [
+                "Que faisais-tu quand je t'ai appelée ?",
+                "Je préparais le dîner dans la cuisine.",
+                "Tu as entendu le téléphone ?",
+                "Oui, mais j'avais les mains occupées."
+              ],
+              "correct_answer": "Oui, mais j'avais les mains occupées.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0124"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "The expression means: Yes, but my hands were busy.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، لكن يديّ كانتا مشغولتين.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Oui, mais j'avais les mains occupées.⁩ — نعم، لكن يديّ كانتا مشغولتين."
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u10-l02-ex12",
+              "lesson_id": "fra-a2-u10-l02",
+              "type": "speak",
+              "question": "Say: Oui, je voudrais connaître les horaires.",
+              "options": [
+                "Oui, je voudrais connaître les horaires."
+              ],
+              "correct_answer": "Oui, je voudrais connaître les horaires.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/02c9496b980e07bdc8c82faea6b66a61033d187548b4eca91e7dec41e17ce11d.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0139"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Oui, je voudrais connaître les horaires.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Oui, je voudrais connaître les horaires.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/edc1d35f3d5a6d5bc26aaee16c33d78a0061b91c3b0bc4598ac9bb66905f3ae1.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Oui, je voudrais connaître les horaires.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "fra-a2-u10-l03",
+          "unit_id": "fra-a2-u10",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "Communiquer — Demain et les projets",
+          "description": "Use the expressions in a short polite conversation. Use aller in the present + infinitive to express an intended next action, and the futur simple for a future action or promise. Practise polite fixed expressions je voudrais and pourriez-vous without treating them as future forms.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. استخدم ⁨aller⁩ في المضارع مع المصدر للتعبير عن خطوة مقصودة لاحقة، والمستقبل البسيط لأحداث مستقبليّة أو وعود. تدرّب على عبارتي الطلب المهذّب ⁨je voudrais⁩ و⁨pourriez-vous⁩؛ فهما ليستا صيغتي مستقبل.",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "fra-a2-v0148",
+            "fra-a2-v0149",
+            "fra-a2-v0150"
+          ],
+          "exercises": [
+            {
+              "id": "fra-a2-u10-l03-ex01",
+              "lesson_id": "fra-a2-u10-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: We will be there at ten.",
+              "options": [
+                "Nous préparerons les documents ce soir.",
+                "Nous serons là à dix heures.",
+                "Elle va vérifier son agenda.",
+                "Tu vas appeler le centre aujourd'hui ?"
+              ],
+              "correct_answer": "Nous serons là à dix heures.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0148"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "The expression matches the situation: We will be there at ten.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: سنكون هناك في العاشرة.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Nous serons là à dix heures.⁩ — سنكون هناك في العاشرة."
+                },
+                "option_audio": [
+                  {
+                    "text": "Nous préparerons les documents ce soir.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/eb0aaf2059b8d731d8cf09f7b4ed0291e4891f0136af27bca0649c9d627e34fc.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/619a24eb29c022c194f9b5d46580268bd6c481681d519e5d81c89fa04650434d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Nous serons là à dix heures.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d08b752e1f042112c269751bec61b7110c1805ad2287eb1c86400103fc6e2a31.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/094c526e89b2d1f7cea0e862c32c2a02f13375ecd827ddb9e6b4517f4950e519.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Elle va vérifier son agenda.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f10e21ac711516cb3967cf9ac13f64207b2677834172572c4aeb11e6299e51e5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d559e22da6eefb74ce2df47ad2d64f581292ab95e79729d456ac0920628694ac.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Tu vas appeler le centre aujourd'hui ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8605df6a0cbcc48dcc08de761076d0306b2714c28bad5a093660a12969345a7a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/617ca53a26bb2fa7db94a82ba1c738b9881980fab99f44c774fe634ea061196b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l03-ex02",
+              "lesson_id": "fra-a2-u10-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Je vais réserver une salle pour notre réunion.",
+                "Elle va vérifier son agenda.",
+                "Bien sûr, je t’enverrai les informations."
+              ],
+              "correct_answer": "Elle va vérifier son agenda.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f10e21ac711516cb3967cf9ac13f64207b2677834172572c4aeb11e6299e51e5.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0149"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "The recording says: Elle va vérifier son agenda.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Elle va vérifier son agenda.⁩ — ستراجع جدول مواعيدها."
+                },
+                "audio_text": "Elle va vérifier son agenda.",
+                "transcript": "Elle va vérifier son agenda.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d559e22da6eefb74ce2df47ad2d64f581292ab95e79729d456ac0920628694ac.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Elle va vérifier son agenda.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Je vais réserver une salle pour notre réunion.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/b8aad2c9577312c84fedabdf2b2bdbb1fe394418a27cf0afcfd930a090319940.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1cbde8f8cff6c38dc0013694fe8a4f7ff421ed36d4443bcf1c1d029a6af46eea.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Elle va vérifier son agenda.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f10e21ac711516cb3967cf9ac13f64207b2677834172572c4aeb11e6299e51e5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d559e22da6eefb74ce2df47ad2d64f581292ab95e79729d456ac0920628694ac.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Bien sûr, je t’enverrai les informations.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/cdb460f18c71090a89c811541fd4be8a5890fc60658012d5ee89d9666a9b52f2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/51fd41f4f2ccb8926143b205f3f1822640123da5aa314e3b6a3c52aa19d5d747.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l03-ex03",
+              "lesson_id": "fra-a2-u10-l03",
+              "type": "fill-blank",
+              "question": "Complete: Nous ___ là à dix heures.",
+              "options": [
+                "serons",
+                "serai",
+                "sera"
+              ],
+              "correct_answer": "serons",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0148"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "Correct sentence: Nous serons là à dix heures.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Nous ___ là à dix heures.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Nous serons là à dix heures.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u10-l03-ex04",
+              "lesson_id": "fra-a2-u10-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I will call you back after work.",
+              "options": [
+                "Qu'est-ce que tu vas faire demain ?",
+                "Oui, je voudrais connaître les horaires.",
+                "Je te rappellerai après le travail."
+              ],
+              "correct_answer": "Je te rappellerai après le travail.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0150"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "This sentence expresses: I will call you back after work.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: سأعاود الاتصال بك بعد العمل.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Je te rappellerai après le travail.⁩ — سأعاود الاتصال بك بعد العمل."
+                },
+                "option_audio": [
+                  {
+                    "text": "Qu'est-ce que tu vas faire demain ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/686620b9915afa7a8ed793c2a3b48d1445434609bf0269afa0ec30084837b26e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/de8850f41953f5e97e60b8dab5f92eeb0f64acc0b75f3ca5a6857e163992b537.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, je voudrais connaître les horaires.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/02c9496b980e07bdc8c82faea6b66a61033d187548b4eca91e7dec41e17ce11d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/edc1d35f3d5a6d5bc26aaee16c33d78a0061b91c3b0bc4598ac9bb66905f3ae1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je te rappellerai après le travail.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/0de499a69f914875ee18eb91bf2b65345c94a86b718d780fb5ec62e5f3b72289.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/05e7968a29658d1d1431f1f0a53bc0ca3a485304be214f7602492605b90130f7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l03-ex05",
+              "lesson_id": "fra-a2-u10-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Nous serons là à dix heures.",
+                "سنكون هناك في العاشرة.",
+                "Elle va vérifier son agenda.",
+                "ستراجع جدول مواعيدها.",
+                "Je te rappellerai après le travail.",
+                "سأعاود الاتصال بك بعد العمل.",
+                "Qu'est-ce que tu vas faire demain ?",
+                "ماذا ستفعلين غدًا؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0148",
+                  "fra-a2-v0149",
+                  "fra-a2-v0150",
+                  "fra-a2-v0136"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Nous serons là à dix heures.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d08b752e1f042112c269751bec61b7110c1805ad2287eb1c86400103fc6e2a31.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/094c526e89b2d1f7cea0e862c32c2a02f13375ecd827ddb9e6b4517f4950e519.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Elle va vérifier son agenda.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f10e21ac711516cb3967cf9ac13f64207b2677834172572c4aeb11e6299e51e5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d559e22da6eefb74ce2df47ad2d64f581292ab95e79729d456ac0920628694ac.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je te rappellerai après le travail.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/0de499a69f914875ee18eb91bf2b65345c94a86b718d780fb5ec62e5f3b72289.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/05e7968a29658d1d1431f1f0a53bc0ca3a485304be214f7602492605b90130f7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Qu'est-ce que tu vas faire demain ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/686620b9915afa7a8ed793c2a3b48d1445434609bf0269afa0ec30084837b26e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/de8850f41953f5e97e60b8dab5f92eeb0f64acc0b75f3ca5a6857e163992b537.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l03-ex06",
+              "lesson_id": "fra-a2-u10-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Bien sûr, je t’enverrai les informations.",
+                "Pourriez-vous répéter la date ?",
+                "Qu'est-ce que tu vas faire demain ?"
+              ],
+              "correct_answer": "Qu'est-ce que tu vas faire demain ?",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/686620b9915afa7a8ed793c2a3b48d1445434609bf0269afa0ec30084837b26e.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0136"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "The speaker uses: Qu'est-ce que tu vas faire demain ?",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Qu'est-ce que tu vas faire demain ?⁩ — ماذا ستفعلين غدًا؟"
+                },
+                "audio_text": "Qu'est-ce que tu vas faire demain ?",
+                "transcript": "Qu'est-ce que tu vas faire demain ?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/de8850f41953f5e97e60b8dab5f92eeb0f64acc0b75f3ca5a6857e163992b537.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Qu'est-ce que tu vas faire demain ?",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Bien sûr, je t’enverrai les informations.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/cdb460f18c71090a89c811541fd4be8a5890fc60658012d5ee89d9666a9b52f2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/51fd41f4f2ccb8926143b205f3f1822640123da5aa314e3b6a3c52aa19d5d747.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Pourriez-vous répéter la date ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/03b002fec7e25e820577d7610f11bad0fb431ac82d3a5dc56fa8198e4c4fdf04.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2dd10e204d2b4ea95faa2249cd19eebbc18818cc34c554e989e8e2a8a06c7b78.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Qu'est-ce que tu vas faire demain ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/686620b9915afa7a8ed793c2a3b48d1445434609bf0269afa0ec30084837b26e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/de8850f41953f5e97e60b8dab5f92eeb0f64acc0b75f3ca5a6857e163992b537.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l03-ex07",
+              "lesson_id": "fra-a2-u10-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: ___-vous répéter la date ?",
+              "options": [
+                "Pourrait",
+                "Pourrais",
+                "Pourriez"
+              ],
+              "correct_answer": "Pourriez",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0149"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "Correct sentence: Pourriez-vous répéter la date ?",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨___-vous répéter la date ?⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Pourriez-vous répéter la date ?⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u10-l03-ex08",
+              "lesson_id": "fra-a2-u10-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Elle",
+              "options": [
+                "va",
+                "vérifier",
+                "son",
+                "agenda",
+                "Elle"
+              ],
+              "correct_answer": "Elle va vérifier son agenda",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0149"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "The completed sentence is: Elle va vérifier son agenda.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Elle⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Elle va vérifier son agenda.⁩"
+                },
+                "word_order_tokens": [
+                  "Elle",
+                  "va",
+                  "vérifier",
+                  "son",
+                  "agenda"
+                ],
+                "accepted": [
+                  "Elle va vérifier son agenda."
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l03-ex09",
+              "lesson_id": "fra-a2-u10-l03",
+              "type": "true-false",
+              "question": "Read “Nous serons là à dix heures.”. It means: We will be there at ten.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0148"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "The target sentence means: We will be there at ten.",
+                "ar": {
+                  "question": "اقرأ «⁨Nous serons l⁩à à ⁨dix heures.⁩». معناها: سنكون هناك في العاشرة.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: سنكون هناك في العاشرة."
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u10-l03-ex10",
+              "lesson_id": "fra-a2-u10-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: What were you doing when I called you?",
+              "options": [
+                "Je préparais le dîner dans la cuisine.",
+                "Tu as entendu le téléphone ?",
+                "Oui, mais j'avais les mains occupées.",
+                "Que faisais-tu quand je t'ai appelée ?"
+              ],
+              "correct_answer": "Que faisais-tu quand je t'ai appelée ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0121"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "The expression means: What were you doing when I called you?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: ماذا كنتِ تفعلين عندما اتصلت بك؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Que faisais-tu quand je t'ai appelée ?⁩ — ماذا كنتِ تفعلين عندما اتصلت بك؟"
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u10-l03-ex11",
+              "lesson_id": "fra-a2-u10-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I was making dinner in the kitchen.",
+              "options": [
+                "Tu as entendu le téléphone ?",
+                "Oui, mais j'avais les mains occupées.",
+                "Que faisais-tu quand je t'ai appelée ?",
+                "Je préparais le dîner dans la cuisine."
+              ],
+              "correct_answer": "Je préparais le dîner dans la cuisine.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0122"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "The expression means: I was making dinner in the kitchen.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: كنت أعد العشاء في المطبخ.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Je préparais le dîner dans la cuisine.⁩ — كنت أعد العشاء في المطبخ."
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u10-l03-ex12",
+              "lesson_id": "fra-a2-u10-l03",
+              "type": "speak",
+              "question": "Say: D'accord, je vais commencer la liste maintenant.",
+              "options": [
+                "D'accord, je vais commencer la liste maintenant."
+              ],
+              "correct_answer": "D'accord, je vais commencer la liste maintenant.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/98e776c4ebc467c5db0f6bd056c4cd84519a52c0e7b9d9448e9f1ae3db1ff8be.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0143"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨D'accord, je vais commencer la liste maintenant.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "D'accord, je vais commencer la liste maintenant.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/acc82571af3014067971fb8bce4e1bb60be940a0cabddede9bedc28acef485cd.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "D'accord, je vais commencer la liste maintenant.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "fra-a2-u10-l04",
+          "unit_id": "fra-a2-u10",
+          "title": "Unit 10 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "Bilan — Demain et les projets",
+          "description": "Use the unit language in a mixed practical check. Use aller in the present + infinitive to express an intended next action, and the futur simple for a future action or promise. Practise polite fixed expressions je voudrais and pourriez-vous without treating them as future forms.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. استخدم ⁨aller⁩ في المضارع مع المصدر للتعبير عن خطوة مقصودة لاحقة، والمستقبل البسيط لأحداث مستقبليّة أو وعود. تدرّب على عبارتي الطلب المهذّب ⁨je voudrais⁩ و⁨pourriez-vous⁩؛ فهما ليستا صيغتي مستقبل.",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "fra-a2-u10-l04-ex01",
+              "lesson_id": "fra-a2-u10-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: What are you going to do tomorrow?",
+              "options": [
+                "Qu'est-ce que tu vas faire demain ?",
+                "Je vais réserver une salle pour notre réunion.",
+                "Bien sûr, je t’enverrai les informations.",
+                "Pourriez-vous répéter la date ?"
+              ],
+              "correct_answer": "Qu'est-ce que tu vas faire demain ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0136"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "The expression matches the situation: What are you going to do tomorrow?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: ماذا ستفعلين غدًا؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Qu'est-ce que tu vas faire demain ?⁩ — ماذا ستفعلين غدًا؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Qu'est-ce que tu vas faire demain ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/686620b9915afa7a8ed793c2a3b48d1445434609bf0269afa0ec30084837b26e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/de8850f41953f5e97e60b8dab5f92eeb0f64acc0b75f3ca5a6857e163992b537.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je vais réserver une salle pour notre réunion.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/b8aad2c9577312c84fedabdf2b2bdbb1fe394418a27cf0afcfd930a090319940.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1cbde8f8cff6c38dc0013694fe8a4f7ff421ed36d4443bcf1c1d029a6af46eea.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Bien sûr, je t’enverrai les informations.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/cdb460f18c71090a89c811541fd4be8a5890fc60658012d5ee89d9666a9b52f2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/51fd41f4f2ccb8926143b205f3f1822640123da5aa314e3b6a3c52aa19d5d747.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Pourriez-vous répéter la date ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/03b002fec7e25e820577d7610f11bad0fb431ac82d3a5dc56fa8198e4c4fdf04.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2dd10e204d2b4ea95faa2249cd19eebbc18818cc34c554e989e8e2a8a06c7b78.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l04-ex02",
+              "lesson_id": "fra-a2-u10-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Nous préparerons les documents ce soir.",
+                "Oui, je voudrais connaître les horaires.",
+                "Ils vont visiter la ville demain."
+              ],
+              "correct_answer": "Oui, je voudrais connaître les horaires.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/02c9496b980e07bdc8c82faea6b66a61033d187548b4eca91e7dec41e17ce11d.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0139"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "The recording says: Oui, je voudrais connaître les horaires.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Oui, je voudrais connaître les horaires.⁩ — نعم، أود معرفة أوقات العمل."
+                },
+                "audio_text": "Oui, je voudrais connaître les horaires.",
+                "transcript": "Oui, je voudrais connaître les horaires.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/edc1d35f3d5a6d5bc26aaee16c33d78a0061b91c3b0bc4598ac9bb66905f3ae1.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Oui, je voudrais connaître les horaires.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Nous préparerons les documents ce soir.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/eb0aaf2059b8d731d8cf09f7b4ed0291e4891f0136af27bca0649c9d627e34fc.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/619a24eb29c022c194f9b5d46580268bd6c481681d519e5d81c89fa04650434d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, je voudrais connaître les horaires.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/02c9496b980e07bdc8c82faea6b66a61033d187548b4eca91e7dec41e17ce11d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/edc1d35f3d5a6d5bc26aaee16c33d78a0061b91c3b0bc4598ac9bb66905f3ae1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ils vont visiter la ville demain.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bf12e91ab7378685b9404ba58920ffef63066f8c24d31c19c5c2d2c2dcefe591.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d741f725032fb90fbb7feeb5619a67810afecfa77a43e4c31842dc78878b5e4f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l04-ex03",
+              "lesson_id": "fra-a2-u10-l04",
+              "type": "fill-blank",
+              "question": "Complete: ___-vous répéter la date ?",
+              "options": [
+                "Pourriez",
+                "Pourrais",
+                "Pourrait"
+              ],
+              "correct_answer": "Pourriez",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0136"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "Correct sentence: Pourriez-vous répéter la date ?",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨___-vous répéter la date ?⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Pourriez-vous répéter la date ?⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u10-l04-ex04",
+              "lesson_id": "fra-a2-u10-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Of course, I will send you the information.",
+              "options": [
+                "Nous préparerons les documents ce soir.",
+                "Pourriez-vous répéter la date ?",
+                "Bien sûr, je t’enverrai les informations."
+              ],
+              "correct_answer": "Bien sûr, je t’enverrai les informations.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0141"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "This sentence expresses: Of course, I will send you the information.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: بالطبع، سأرسل إليك المعلومات.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Bien sûr, je t’enverrai les informations.⁩ — بالطبع، سأرسل إليك المعلومات."
+                },
+                "option_audio": [
+                  {
+                    "text": "Nous préparerons les documents ce soir.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/eb0aaf2059b8d731d8cf09f7b4ed0291e4891f0136af27bca0649c9d627e34fc.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/619a24eb29c022c194f9b5d46580268bd6c481681d519e5d81c89fa04650434d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Pourriez-vous répéter la date ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/03b002fec7e25e820577d7610f11bad0fb431ac82d3a5dc56fa8198e4c4fdf04.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2dd10e204d2b4ea95faa2249cd19eebbc18818cc34c554e989e8e2a8a06c7b78.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Bien sûr, je t’enverrai les informations.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/cdb460f18c71090a89c811541fd4be8a5890fc60658012d5ee89d9666a9b52f2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/51fd41f4f2ccb8926143b205f3f1822640123da5aa314e3b6a3c52aa19d5d747.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l04-ex05",
+              "lesson_id": "fra-a2-u10-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Qu'est-ce que tu vas faire demain ?",
+                "ماذا ستفعلين غدًا؟",
+                "Oui, je voudrais connaître les horaires.",
+                "نعم، أود معرفة أوقات العمل.",
+                "Bien sûr, je t’enverrai les informations.",
+                "بالطبع، سأرسل إليك المعلومات.",
+                "Je voudrais réserver pour vendredi.",
+                "أود الحجز ليوم الجمعة."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0136",
+                  "fra-a2-v0139",
+                  "fra-a2-v0141",
+                  "fra-a2-v0144"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Qu'est-ce que tu vas faire demain ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/686620b9915afa7a8ed793c2a3b48d1445434609bf0269afa0ec30084837b26e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/de8850f41953f5e97e60b8dab5f92eeb0f64acc0b75f3ca5a6857e163992b537.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Oui, je voudrais connaître les horaires.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/02c9496b980e07bdc8c82faea6b66a61033d187548b4eca91e7dec41e17ce11d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/edc1d35f3d5a6d5bc26aaee16c33d78a0061b91c3b0bc4598ac9bb66905f3ae1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Bien sûr, je t’enverrai les informations.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/cdb460f18c71090a89c811541fd4be8a5890fc60658012d5ee89d9666a9b52f2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/51fd41f4f2ccb8926143b205f3f1822640123da5aa314e3b6a3c52aa19d5d747.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je voudrais réserver pour vendredi.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f8d17fe64caac5a295235dfcb29d92b59cbb09e9df7168d83e51f4b54c38fb98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/88ee0c2a5646cdcd0dc4488fbfda0f7c0f081e1f20b7daffb82d8b443ec9e6d7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l04-ex06",
+              "lesson_id": "fra-a2-u10-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Elle va vérifier son agenda.",
+                "Tu vas appeler le centre aujourd'hui ?",
+                "Je voudrais réserver pour vendredi."
+              ],
+              "correct_answer": "Je voudrais réserver pour vendredi.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f8d17fe64caac5a295235dfcb29d92b59cbb09e9df7168d83e51f4b54c38fb98.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0144"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "The speaker uses: Je voudrais réserver pour vendredi.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Je voudrais réserver pour vendredi.⁩ — أود الحجز ليوم الجمعة."
+                },
+                "audio_text": "Je voudrais réserver pour vendredi.",
+                "transcript": "Je voudrais réserver pour vendredi.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/88ee0c2a5646cdcd0dc4488fbfda0f7c0f081e1f20b7daffb82d8b443ec9e6d7.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Je voudrais réserver pour vendredi.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Elle va vérifier son agenda.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f10e21ac711516cb3967cf9ac13f64207b2677834172572c4aeb11e6299e51e5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d559e22da6eefb74ce2df47ad2d64f581292ab95e79729d456ac0920628694ac.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Tu vas appeler le centre aujourd'hui ?",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8605df6a0cbcc48dcc08de761076d0306b2714c28bad5a093660a12969345a7a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/617ca53a26bb2fa7db94a82ba1c738b9881980fab99f44c774fe634ea061196b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Je voudrais réserver pour vendredi.",
+                    "lang": "fr-FR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f8d17fe64caac5a295235dfcb29d92b59cbb09e9df7168d83e51f4b54c38fb98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/88ee0c2a5646cdcd0dc4488fbfda0f7c0f081e1f20b7daffb82d8b443ec9e6d7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l04-ex07",
+              "lesson_id": "fra-a2-u10-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Demain, je vais ___ une salle.",
+              "options": [
+                "réserve",
+                "réservé",
+                "réserver"
+              ],
+              "correct_answer": "réserver",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0139"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "Correct sentence: Demain, je vais réserver une salle.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Demain, je vais ___ une salle.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Demain, je vais réserver une salle.⁩"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u10-l04-ex08",
+              "lesson_id": "fra-a2-u10-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Je",
+              "options": [
+                "te",
+                "rappellerai",
+                "après",
+                "le",
+                "travail",
+                "Je"
+              ],
+              "correct_answer": "Je te rappellerai après le travail",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0150"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "The completed sentence is: Je te rappellerai après le travail.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Je⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Je te rappellerai après le travail.⁩"
+                },
+                "word_order_tokens": [
+                  "Je",
+                  "te",
+                  "rappellerai",
+                  "après",
+                  "le",
+                  "travail"
+                ],
+                "accepted": [
+                  "Je te rappellerai après le travail."
+                ]
+              }
+            },
+            {
+              "id": "fra-a2-u10-l04-ex09",
+              "lesson_id": "fra-a2-u10-l04",
+              "type": "true-false",
+              "question": "Read “Qu'est-ce que tu vas faire demain ?”. It means: I would like to book for Friday.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0136"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "The target sentence means: What are you going to do tomorrow?",
+                "ar": {
+                  "question": "اقرأ «⁨Qu'est-ce que tu vas faire demain ?⁩». معناها: أود الحجز ليوم الجمعة.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: ماذا ستفعلين غدًا؟"
+                }
+              }
+            },
+            {
+              "id": "fra-a2-u10-l04-ex10",
+              "lesson_id": "fra-a2-u10-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Did you hear the phone?",
+              "options": [
+                "Oui, mais j'avais les mains occupées.",
+                "Que faisais-tu quand je t'ai appelée ?",
+                "Je préparais le dîner dans la cuisine.",
+                "Tu as entendu le téléphone ?"
+              ],
+              "correct_answer": "Tu as entendu le téléphone ?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0123"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd2",
+                "feedback": "The expression means: Did you hear the phone?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل سمعتِ الهاتف؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Tu as entendu le téléphone ?⁩ — هل سمعتِ الهاتف؟"
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u10-l04-ex11",
+              "lesson_id": "fra-a2-u10-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, but my hands were busy.",
+              "options": [
+                "Que faisais-tu quand je t'ai appelée ?",
+                "Je préparais le dîner dans la cuisine.",
+                "Tu as entendu le téléphone ?",
+                "Oui, mais j'avais les mains occupées."
+              ],
+              "correct_answer": "Oui, mais j'avais les mains occupées.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0124"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "fra-a2-u10-cd3",
+                "feedback": "The expression means: Yes, but my hands were busy.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، لكن يديّ كانتا مشغولتين.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Oui, mais j'avais les mains occupées.⁩ — نعم، لكن يديّ كانتا مشغولتين."
+                },
+                "prerequisite_course_id": "french-a2"
+              }
+            },
+            {
+              "id": "fra-a2-u10-l04-ex12",
+              "lesson_id": "fra-a2-u10-l04",
+              "type": "speak",
+              "question": "Say: Je te rappellerai après le travail.",
+              "options": [
+                "Je te rappellerai après le travail."
+              ],
+              "correct_answer": "Je te rappellerai après le travail.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/0de499a69f914875ee18eb91bf2b65345c94a86b718d780fb5ec62e5f3b72289.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "fr-FR",
+                "vocab_ids": [
+                  "fra-a2-v0150"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "fra-a2-u10-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Je te rappellerai après le travail.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Je te rappellerai après le travail.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/05e7968a29658d1d1431f1f0a53bc0ca3a485304be214f7602492605b90130f7.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Je te rappellerai après le travail.",
+                  "voice": "aQROLel5sQbj1vuIVi6B",
+                  "locale": "fr-FR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "fra-a2-v0121",
+        "fra-a2-v0122",
+        "fra-a2-v0123",
+        "fra-a2-v0124"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "fra-a2-v0136",
+      "course_id": "french-a2",
+      "word": "Qu'est-ce que tu vas faire demain ?",
+      "translation": "What are you going to do tomorrow?",
+      "translation_ar": "ماذا ستفعلين غدًا؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Qu'est-ce que tu vas faire demain ?",
+      "example_translation": "What are you going to do tomorrow?",
+      "example_translation_ar": "ماذا ستفعلين غدًا؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/686620b9915afa7a8ed793c2a3b48d1445434609bf0269afa0ec30084837b26e.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 136,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/de8850f41953f5e97e60b8dab5f92eeb0f64acc0b75f3ca5a6857e163992b537.mp3"
+    },
+    {
+      "id": "fra-a2-v0137",
+      "course_id": "french-a2",
+      "word": "Je vais réserver une salle pour notre réunion.",
+      "translation": "I am going to book a room for our meeting.",
+      "translation_ar": "سأحجز قاعة لاجتماعنا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Je vais réserver une salle pour notre réunion.",
+      "example_translation": "I am going to book a room for our meeting.",
+      "example_translation_ar": "سأحجز قاعة لاجتماعنا.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/b8aad2c9577312c84fedabdf2b2bdbb1fe394418a27cf0afcfd930a090319940.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 137,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1cbde8f8cff6c38dc0013694fe8a4f7ff421ed36d4443bcf1c1d029a6af46eea.mp3"
+    },
+    {
+      "id": "fra-a2-v0138",
+      "course_id": "french-a2",
+      "word": "Tu vas appeler le centre aujourd'hui ?",
+      "translation": "Are you going to call the centre today?",
+      "translation_ar": "هل ستتصلين بالمركز اليوم؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Tu vas appeler le centre aujourd'hui ?",
+      "example_translation": "Are you going to call the centre today?",
+      "example_translation_ar": "هل ستتصلين بالمركز اليوم؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8605df6a0cbcc48dcc08de761076d0306b2714c28bad5a093660a12969345a7a.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 138,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/617ca53a26bb2fa7db94a82ba1c738b9881980fab99f44c774fe634ea061196b.mp3"
+    },
+    {
+      "id": "fra-a2-v0139",
+      "course_id": "french-a2",
+      "word": "Oui, je voudrais connaître les horaires.",
+      "translation": "Yes, I would like to know the opening hours.",
+      "translation_ar": "نعم، أود معرفة أوقات العمل.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Oui, je voudrais connaître les horaires.",
+      "example_translation": "Yes, I would like to know the opening hours.",
+      "example_translation_ar": "نعم، أود معرفة أوقات العمل.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/02c9496b980e07bdc8c82faea6b66a61033d187548b4eca91e7dec41e17ce11d.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 139,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/edc1d35f3d5a6d5bc26aaee16c33d78a0061b91c3b0bc4598ac9bb66905f3ae1.mp3"
+    },
+    {
+      "id": "fra-a2-v0140",
+      "course_id": "french-a2",
+      "word": "Pourrais-tu aussi demander le prix ?",
+      "translation": "Could you also ask about the price?",
+      "translation_ar": "هل يمكنك أيضًا السؤال عن السعر؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Pourrais-tu aussi demander le prix ?",
+      "example_translation": "Could you also ask about the price?",
+      "example_translation_ar": "هل يمكنك أيضًا السؤال عن السعر؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/9f5971dd6f8582ffd13f0859e6e9ab3b6710e2222c744f479456a09bdfa3f6a0.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 140,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2c9cf200ce05ad2726feb9f7cc10514e286536f22dfc982de9b432b303d1e22c.mp3"
+    },
+    {
+      "id": "fra-a2-v0141",
+      "course_id": "french-a2",
+      "word": "Bien sûr, je t’enverrai les informations.",
+      "translation": "Of course, I will send you the information.",
+      "translation_ar": "بالطبع، سأرسل إليك المعلومات.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Bien sûr, je t’enverrai les informations.",
+      "example_translation": "Of course, I will send you the information.",
+      "example_translation_ar": "بالطبع، سأرسل إليك المعلومات.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/cdb460f18c71090a89c811541fd4be8a5890fc60658012d5ee89d9666a9b52f2.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 141,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/51fd41f4f2ccb8926143b205f3f1822640123da5aa314e3b6a3c52aa19d5d747.mp3"
+    },
+    {
+      "id": "fra-a2-v0142",
+      "course_id": "french-a2",
+      "word": "Nous préparerons les documents ce soir.",
+      "translation": "We will prepare the documents this evening.",
+      "translation_ar": "سنعد الوثائق هذا المساء.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Nous préparerons les documents ce soir.",
+      "example_translation": "We will prepare the documents this evening.",
+      "example_translation_ar": "سنعد الوثائق هذا المساء.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/eb0aaf2059b8d731d8cf09f7b4ed0291e4891f0136af27bca0649c9d627e34fc.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 142,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/619a24eb29c022c194f9b5d46580268bd6c481681d519e5d81c89fa04650434d.mp3"
+    },
+    {
+      "id": "fra-a2-v0143",
+      "course_id": "french-a2",
+      "word": "D'accord, je vais commencer la liste maintenant.",
+      "translation": "All right, I am going to start the list now.",
+      "translation_ar": "حسنًا، سأبدأ إعداد القائمة الآن.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "D'accord, je vais commencer la liste maintenant.",
+      "example_translation": "All right, I am going to start the list now.",
+      "example_translation_ar": "حسنًا، سأبدأ إعداد القائمة الآن.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/98e776c4ebc467c5db0f6bd056c4cd84519a52c0e7b9d9448e9f1ae3db1ff8be.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 143,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/acc82571af3014067971fb8bce4e1bb60be940a0cabddede9bedc28acef485cd.mp3"
+    },
+    {
+      "id": "fra-a2-v0144",
+      "course_id": "french-a2",
+      "word": "Je voudrais réserver pour vendredi.",
+      "translation": "I would like to book for Friday.",
+      "translation_ar": "أود الحجز ليوم الجمعة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Je voudrais réserver pour vendredi.",
+      "example_translation": "I would like to book for Friday.",
+      "example_translation_ar": "أود الحجز ليوم الجمعة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f8d17fe64caac5a295235dfcb29d92b59cbb09e9df7168d83e51f4b54c38fb98.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 144,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/88ee0c2a5646cdcd0dc4488fbfda0f7c0f081e1f20b7daffb82d8b443ec9e6d7.mp3"
+    },
+    {
+      "id": "fra-a2-v0145",
+      "course_id": "french-a2",
+      "word": "Pourriez-vous répéter la date ?",
+      "translation": "Could you repeat the date?",
+      "translation_ar": "هل يمكنك تكرار التاريخ؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Pourriez-vous répéter la date ?",
+      "example_translation": "Could you repeat the date?",
+      "example_translation_ar": "هل يمكنك تكرار التاريخ؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/03b002fec7e25e820577d7610f11bad0fb431ac82d3a5dc56fa8198e4c4fdf04.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 145,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2dd10e204d2b4ea95faa2249cd19eebbc18818cc34c554e989e8e2a8a06c7b78.mp3"
+    },
+    {
+      "id": "fra-a2-v0146",
+      "course_id": "french-a2",
+      "word": "Ils vont visiter la ville demain.",
+      "translation": "They are going to visit the city tomorrow.",
+      "translation_ar": "سيزورون المدينة غدًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ils vont visiter la ville demain.",
+      "example_translation": "They are going to visit the city tomorrow.",
+      "example_translation_ar": "سيزورون المدينة غدًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bf12e91ab7378685b9404ba58920ffef63066f8c24d31c19c5c2d2c2dcefe591.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 146,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d741f725032fb90fbb7feeb5619a67810afecfa77a43e4c31842dc78878b5e4f.mp3"
+    },
+    {
+      "id": "fra-a2-v0147",
+      "course_id": "french-a2",
+      "word": "Tu recevras un message de confirmation.",
+      "translation": "You will receive a confirmation message.",
+      "translation_ar": "ستتلقى رسالة تأكيد.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Tu recevras un message de confirmation.",
+      "example_translation": "You will receive a confirmation message.",
+      "example_translation_ar": "ستتلقى رسالة تأكيد.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/e5fdc44f8b5e0d878ecd305419b77672f197cda52df19b2c11a13a8e4de3e982.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 147,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/bbf06b509df822d6d16c76fe62ebd00ce3d51d38bd5d05d3d2e9234712ca0556.mp3"
+    },
+    {
+      "id": "fra-a2-v0148",
+      "course_id": "french-a2",
+      "word": "Nous serons là à dix heures.",
+      "translation": "We will be there at ten.",
+      "translation_ar": "سنكون هناك في العاشرة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Nous serons là à dix heures.",
+      "example_translation": "We will be there at ten.",
+      "example_translation_ar": "سنكون هناك في العاشرة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d08b752e1f042112c269751bec61b7110c1805ad2287eb1c86400103fc6e2a31.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 148,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/094c526e89b2d1f7cea0e862c32c2a02f13375ecd827ddb9e6b4517f4950e519.mp3"
+    },
+    {
+      "id": "fra-a2-v0149",
+      "course_id": "french-a2",
+      "word": "Elle va vérifier son agenda.",
+      "translation": "She is going to check her diary.",
+      "translation_ar": "ستراجع جدول مواعيدها.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Elle va vérifier son agenda.",
+      "example_translation": "She is going to check her diary.",
+      "example_translation_ar": "ستراجع جدول مواعيدها.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/f10e21ac711516cb3967cf9ac13f64207b2677834172572c4aeb11e6299e51e5.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 149,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/d559e22da6eefb74ce2df47ad2d64f581292ab95e79729d456ac0920628694ac.mp3"
+    },
+    {
+      "id": "fra-a2-v0150",
+      "course_id": "french-a2",
+      "word": "Je te rappellerai après le travail.",
+      "translation": "I will call you back after work.",
+      "translation_ar": "سأعاود الاتصال بك بعد العمل.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Je te rappellerai après le travail.",
+      "example_translation": "I will call you back after work.",
+      "example_translation_ar": "سأعاود الاتصال بك بعد العمل.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/0de499a69f914875ee18eb91bf2b65345c94a86b718d780fb5ec62e5f3b72289.mp3",
+      "tags": [
+        "a2",
+        "unit10",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 150,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/05e7968a29658d1d1431f1f0a53bc0ca3a485304be214f7602492605b90130f7.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "fra-a2-u10-gb",
+    "unit_id": "fra-a2-u10",
+    "title": "Tomorrow and Plans — A2",
+    "title_ar": "الغد والخطط — A2",
+    "grammar_notes": "Use aller in the present + infinitive to express an intended next action, and the futur simple for a future action or promise. Practise polite fixed expressions je voudrais and pourriez-vous without treating them as future forms.\n\nExamples\nJe vais réserver une salle pour notre réunion. — I am going to book a room for our meeting. — سأحجز قاعة لاجتماعنا.\nOui, je voudrais connaître les horaires. — Yes, I would like to know the opening hours. — نعم، أود معرفة أوقات العمل.\nJe voudrais réserver pour vendredi. — I would like to book for Friday. — أود الحجز ليوم الجمعة.\nPourriez-vous répéter la date ? — Could you repeat the date? — هل يمكنك تكرار التاريخ؟\nNous serons là à dix heures. — We will be there at ten. — سنكون هناك في العاشرة.\nJe te rappellerai après le travail. — I will call you back after work. — سأعاود الاتصال بك بعد العمل.\n\nPractice\nRead the situation, identify the speaker and time, then select the form. Practise the dialogue with a partner and change one detail.",
+    "grammar_notes_ar": "استخدم ⁨aller⁩ في المضارع مع المصدر للتعبير عن خطوة مقصودة لاحقة، والمستقبل البسيط لأحداث مستقبليّة أو وعود. تدرّب على عبارتي الطلب المهذّب ⁨je voudrais⁩ و⁨pourriez-vous⁩؛ فهما ليستا صيغتي مستقبل.\n\nأمثلة\n⁨Je vais r⁩é⁨server une salle pour notre r⁩é⁨union.⁩ — سأحجز قاعة لاجتماعنا.\n⁨Oui, je voudrais conna⁩î⁨tre les horaires.⁩ — نعم، أود معرفة أوقات العمل.\n⁨Je voudrais r⁩é⁨server pour vendredi.⁩ — أود الحجز ليوم الجمعة.\n⁨Pourriez-vous r⁩é⁨p⁩é⁨ter la date ?⁩ — هل يمكنك تكرار التاريخ؟\n⁨Nous serons l⁩à à ⁨dix heures.⁩ — سنكون هناك في العاشرة.\n⁨Je te rappellerai apr⁩è⁨s le travail.⁩ — سأعاود الاتصال بك بعد العمل.\n\nللتدرّب\nاقرأ الموقف وحدّد المتحدّث والزمن ثم اختر الصيغة. تدرّب على الحوار مع زميل وغيّر تفصيلًا واحدًا.",
+    "key_phrases": [
+      {
+        "phrase": "Qu'est-ce que tu vas faire demain ?",
+        "translation": "What are you going to do tomorrow?",
+        "translation_ar": "ماذا ستفعلين غدًا؟",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/686620b9915afa7a8ed793c2a3b48d1445434609bf0269afa0ec30084837b26e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/de8850f41953f5e97e60b8dab5f92eeb0f64acc0b75f3ca5a6857e163992b537.mp3"
+      },
+      {
+        "phrase": "Je vais réserver une salle pour notre réunion.",
+        "translation": "I am going to book a room for our meeting.",
+        "translation_ar": "سأحجز قاعة لاجتماعنا.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+        "image_alt": "A calendar representing plans and arrangements.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/b8aad2c9577312c84fedabdf2b2bdbb1fe394418a27cf0afcfd930a090319940.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1cbde8f8cff6c38dc0013694fe8a4f7ff421ed36d4443bcf1c1d029a6af46eea.mp3"
+      },
+      {
+        "phrase": "Tu vas appeler le centre aujourd'hui ?",
+        "translation": "Are you going to call the centre today?",
+        "translation_ar": "هل ستتصلين بالمركز اليوم؟",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8605df6a0cbcc48dcc08de761076d0306b2714c28bad5a093660a12969345a7a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/617ca53a26bb2fa7db94a82ba1c738b9881980fab99f44c774fe634ea061196b.mp3"
+      },
+      {
+        "phrase": "Oui, je voudrais connaître les horaires.",
+        "translation": "Yes, I would like to know the opening hours.",
+        "translation_ar": "نعم، أود معرفة أوقات العمل.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+        "image_alt": "A calendar representing plans and arrangements.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/02c9496b980e07bdc8c82faea6b66a61033d187548b4eca91e7dec41e17ce11d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/edc1d35f3d5a6d5bc26aaee16c33d78a0061b91c3b0bc4598ac9bb66905f3ae1.mp3"
+      },
+      {
+        "phrase": "Pourrais-tu aussi demander le prix ?",
+        "translation": "Could you also ask about the price?",
+        "translation_ar": "هل يمكنك أيضًا السؤال عن السعر؟",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/9f5971dd6f8582ffd13f0859e6e9ab3b6710e2222c744f479456a09bdfa3f6a0.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2c9cf200ce05ad2726feb9f7cc10514e286536f22dfc982de9b432b303d1e22c.mp3"
+      },
+      {
+        "phrase": "Bien sûr, je t’enverrai les informations.",
+        "translation": "Of course, I will send you the information.",
+        "translation_ar": "بالطبع، سأرسل إليك المعلومات.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+        "image_alt": "A calendar representing plans and arrangements.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/cdb460f18c71090a89c811541fd4be8a5890fc60658012d5ee89d9666a9b52f2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/51fd41f4f2ccb8926143b205f3f1822640123da5aa314e3b6a3c52aa19d5d747.mp3"
+      },
+      {
+        "phrase": "Nous préparerons les documents ce soir.",
+        "translation": "We will prepare the documents this evening.",
+        "translation_ar": "سنعد الوثائق هذا المساء.",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/eb0aaf2059b8d731d8cf09f7b4ed0291e4891f0136af27bca0649c9d627e34fc.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/619a24eb29c022c194f9b5d46580268bd6c481681d519e5d81c89fa04650434d.mp3"
+      },
+      {
+        "phrase": "D'accord, je vais commencer la liste maintenant.",
+        "translation": "All right, I am going to start the list now.",
+        "translation_ar": "حسنًا، سأبدأ إعداد القائمة الآن.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+        "image_alt": "A calendar representing plans and arrangements.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/98e776c4ebc467c5db0f6bd056c4cd84519a52c0e7b9d9448e9f1ae3db1ff8be.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/acc82571af3014067971fb8bce4e1bb60be940a0cabddede9bedc28acef485cd.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "Qu'est-ce que tu vas faire demain ?",
+        "translation": "ماذا ستفعلين غدًا؟",
+        "translation_ar": "ماذا ستفعلين غدًا؟",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/686620b9915afa7a8ed793c2a3b48d1445434609bf0269afa0ec30084837b26e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/de8850f41953f5e97e60b8dab5f92eeb0f64acc0b75f3ca5a6857e163992b537.mp3"
+      },
+      {
+        "phrase": "Je vais réserver une salle pour notre réunion.",
+        "translation": "سأحجز قاعة لاجتماعنا.",
+        "translation_ar": "سأحجز قاعة لاجتماعنا.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+        "image_alt": "تقويم يرمز إلى الخطط والترتيبات.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/b8aad2c9577312c84fedabdf2b2bdbb1fe394418a27cf0afcfd930a090319940.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/1cbde8f8cff6c38dc0013694fe8a4f7ff421ed36d4443bcf1c1d029a6af46eea.mp3"
+      },
+      {
+        "phrase": "Tu vas appeler le centre aujourd'hui ?",
+        "translation": "هل ستتصلين بالمركز اليوم؟",
+        "translation_ar": "هل ستتصلين بالمركز اليوم؟",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8605df6a0cbcc48dcc08de761076d0306b2714c28bad5a093660a12969345a7a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/617ca53a26bb2fa7db94a82ba1c738b9881980fab99f44c774fe634ea061196b.mp3"
+      },
+      {
+        "phrase": "Oui, je voudrais connaître les horaires.",
+        "translation": "نعم، أود معرفة أوقات العمل.",
+        "translation_ar": "نعم، أود معرفة أوقات العمل.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+        "image_alt": "تقويم يرمز إلى الخطط والترتيبات.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/02c9496b980e07bdc8c82faea6b66a61033d187548b4eca91e7dec41e17ce11d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/edc1d35f3d5a6d5bc26aaee16c33d78a0061b91c3b0bc4598ac9bb66905f3ae1.mp3"
+      },
+      {
+        "phrase": "Pourrais-tu aussi demander le prix ?",
+        "translation": "هل يمكنك أيضًا السؤال عن السعر؟",
+        "translation_ar": "هل يمكنك أيضًا السؤال عن السعر؟",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/9f5971dd6f8582ffd13f0859e6e9ab3b6710e2222c744f479456a09bdfa3f6a0.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2c9cf200ce05ad2726feb9f7cc10514e286536f22dfc982de9b432b303d1e22c.mp3"
+      },
+      {
+        "phrase": "Bien sûr, je t’enverrai les informations.",
+        "translation": "بالطبع، سأرسل إليك المعلومات.",
+        "translation_ar": "بالطبع، سأرسل إليك المعلومات.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+        "image_alt": "تقويم يرمز إلى الخطط والترتيبات.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/cdb460f18c71090a89c811541fd4be8a5890fc60658012d5ee89d9666a9b52f2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/51fd41f4f2ccb8926143b205f3f1822640123da5aa314e3b6a3c52aa19d5d747.mp3"
+      },
+      {
+        "phrase": "Nous préparerons les documents ce soir.",
+        "translation": "سنعد الوثائق هذا المساء.",
+        "translation_ar": "سنعد الوثائق هذا المساء.",
+        "lang": "fr-FR",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/eb0aaf2059b8d731d8cf09f7b4ed0291e4891f0136af27bca0649c9d627e34fc.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/619a24eb29c022c194f9b5d46580268bd6c481681d519e5d81c89fa04650434d.mp3"
+      },
+      {
+        "phrase": "D'accord, je vais commencer la liste maintenant.",
+        "translation": "حسنًا، سأبدأ إعداد القائمة الآن.",
+        "translation_ar": "حسنًا، سأبدأ إعداد القائمة الآن.",
+        "lang": "fr-FR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+        "image_alt": "تقويم يرمز إلى الخطط والترتيبات.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/98e776c4ebc467c5db0f6bd056c4cd84519a52c0e7b9d9448e9f1ae3db1ff8be.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/acc82571af3014067971fb8bce4e1bb60be940a0cabddede9bedc28acef485cd.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+        "title": "Tomorrow and Plans",
+        "text": "Connect the new pattern with familiar everyday language.",
+        "image_alt": "A calendar representing plans and arrangements."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+        "title": "الغد والخطط",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.",
+        "image_alt": "تقويم يرمز إلى الخطط والترتيبات."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ]
+  },
+  "story": {
+    "id": "read-fra-a2-u10-01",
+    "title": "Tomorrow and Plans: A Practical Conversation",
+    "title_ar": "الغد والخطط: حوار عملي",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+    "cast": [
+      {
+        "name": "Nicolas",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "aQROLel5sQbj1vuIVi6B"
+      },
+      {
+        "name": "Camille",
+        "age": 28,
+        "voice_index": 1,
+        "voice_id": "txtf1EDouKke753vN8SL"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-fra-a2-u10-01-ln01",
+        "speaker": "Nicolas",
+        "text": "Qu'est-ce que tu vas faire demain ?",
+        "translation": "ماذا ستفعلين غدًا؟",
+        "translation_en": "What are you going to do tomorrow?",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/686620b9915afa7a8ed793c2a3b48d1445434609bf0269afa0ec30084837b26e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/de8850f41953f5e97e60b8dab5f92eeb0f64acc0b75f3ca5a6857e163992b537.mp3",
+        "voice_id": "aQROLel5sQbj1vuIVi6B"
+      },
+      {
+        "id": "read-fra-a2-u10-01-ln02",
+        "speaker": "Camille",
+        "text": "Je vais réserver une salle pour notre réunion.",
+        "translation": "سأحجز قاعة لاجتماعنا.",
+        "translation_en": "I am going to book a room for our meeting.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/b8aad2c9577312c84fedabdf2b2bdbb1fe394418a27cf0afcfd930a090319940.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/1cbde8f8cff6c38dc0013694fe8a4f7ff421ed36d4443bcf1c1d029a6af46eea.mp3",
+        "voice_id": "txtf1EDouKke753vN8SL"
+      },
+      {
+        "id": "read-fra-a2-u10-01-ln03",
+        "speaker": "Nicolas",
+        "text": "Tu vas appeler le centre aujourd'hui ?",
+        "translation": "هل ستتصلين بالمركز اليوم؟",
+        "translation_en": "Are you going to call the centre today?",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/8605df6a0cbcc48dcc08de761076d0306b2714c28bad5a093660a12969345a7a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/617ca53a26bb2fa7db94a82ba1c738b9881980fab99f44c774fe634ea061196b.mp3",
+        "voice_id": "aQROLel5sQbj1vuIVi6B"
+      },
+      {
+        "id": "read-fra-a2-u10-01-ln04",
+        "speaker": "Camille",
+        "text": "Oui, je voudrais connaître les horaires.",
+        "translation": "نعم، أود معرفة أوقات العمل.",
+        "translation_en": "Yes, I would like to know the opening hours.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/02c9496b980e07bdc8c82faea6b66a61033d187548b4eca91e7dec41e17ce11d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/edc1d35f3d5a6d5bc26aaee16c33d78a0061b91c3b0bc4598ac9bb66905f3ae1.mp3",
+        "voice_id": "txtf1EDouKke753vN8SL"
+      },
+      {
+        "id": "read-fra-a2-u10-01-ln05",
+        "speaker": "Nicolas",
+        "text": "Pourrais-tu aussi demander le prix ?",
+        "translation": "هل يمكنك أيضًا السؤال عن السعر؟",
+        "translation_en": "Could you also ask about the price?",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/9f5971dd6f8582ffd13f0859e6e9ab3b6710e2222c744f479456a09bdfa3f6a0.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/2c9cf200ce05ad2726feb9f7cc10514e286536f22dfc982de9b432b303d1e22c.mp3",
+        "voice_id": "aQROLel5sQbj1vuIVi6B"
+      },
+      {
+        "id": "read-fra-a2-u10-01-ln06",
+        "speaker": "Camille",
+        "text": "Bien sûr, je t’enverrai les informations.",
+        "translation": "بالطبع، سأرسل إليك المعلومات.",
+        "translation_en": "Of course, I will send you the information.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/cdb460f18c71090a89c811541fd4be8a5890fc60658012d5ee89d9666a9b52f2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/51fd41f4f2ccb8926143b205f3f1822640123da5aa314e3b6a3c52aa19d5d747.mp3",
+        "voice_id": "txtf1EDouKke753vN8SL"
+      },
+      {
+        "id": "read-fra-a2-u10-01-ln07",
+        "speaker": "Nicolas",
+        "text": "Nous préparerons les documents ce soir.",
+        "translation": "سنعد الوثائق هذا المساء.",
+        "translation_en": "We will prepare the documents this evening.",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/eb0aaf2059b8d731d8cf09f7b4ed0291e4891f0136af27bca0649c9d627e34fc.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/aQROLel5sQbj1vuIVi6B-multilingual-v2-natural-v1/619a24eb29c022c194f9b5d46580268bd6c481681d519e5d81c89fa04650434d.mp3",
+        "voice_id": "aQROLel5sQbj1vuIVi6B"
+      },
+      {
+        "id": "read-fra-a2-u10-01-ln08",
+        "speaker": "Camille",
+        "text": "D'accord, je vais commencer la liste maintenant.",
+        "translation": "حسنًا، سأبدأ إعداد القائمة الآن.",
+        "translation_en": "All right, I am going to start the list now.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/98e776c4ebc467c5db0f6bd056c4cd84519a52c0e7b9d9448e9f1ae3db1ff8be.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/fr-FR/txtf1EDouKke753vN8SL-multilingual-v2-natural-v1/acc82571af3014067971fb8bce4e1bb60be940a0cabddede9bedc28acef485cd.mp3",
+        "voice_id": "txtf1EDouKke753vN8SL"
+      }
+    ],
+    "questions": [
+      {
+        "en": "What are you going to do tomorrow?",
+        "ar": "ماذا ستفعلين غدًا؟",
+        "options_en": [
+          "I am going to book a room for our meeting.",
+          "Yes, I would like to know the opening hours.",
+          "Of course, I will send you the information."
+        ],
+        "options_ar": [
+          "سأحجز قاعة لاجتماعنا.",
+          "نعم، أود معرفة أوقات العمل.",
+          "بالطبع، سأرسل إليك المعلومات."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "Are you going to call the centre today?",
+        "ar": "هل ستتصلين بالمركز اليوم؟",
+        "options_en": [
+          "Of course, I will send you the information.",
+          "All right, I am going to start the list now.",
+          "Yes, I would like to know the opening hours."
+        ],
+        "options_ar": [
+          "بالطبع، سأرسل إليك المعلومات.",
+          "حسنًا، سأبدأ إعداد القائمة الآن.",
+          "نعم، أود معرفة أوقات العمل."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "What does Camille say in line 8?",
+        "ar": "ماذا يقول Camille في السطر 8؟",
+        "options_en": [
+          "Yes, I would like to know the opening hours.",
+          "All right, I am going to start the list now.",
+          "I am going to book a room for our meeting."
+        ],
+        "options_ar": [
+          "نعم، أود معرفة أوقات العمل.",
+          "حسنًا، سأبدأ إعداد القائمة الآن.",
+          "سأحجز قاعة لاجتماعنا."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 10 draft",
+    "planned_units": 12,
+    "published": false,
+    "full_level_complete": false,
+    "media_status": "planned URLs only; recordings pending"
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false,
+    "audio": false
+  },
+  "audio_policy": {
+    "primary_voice": "aQROLel5sQbj1vuIVi6B",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

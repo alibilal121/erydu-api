@@ -54,10 +54,11 @@ router.post('/side-quests/:id/start', async (req, res) => {
   try {
     const userId = req.user.userId;
     const questId = req.params.id;
+    const courseId = await resolveCourseId(req);
 
     const [quests] = await db.query(
-      'SELECT * FROM side_quests WHERE id = ? AND is_published = TRUE',
-      [questId]
+      'SELECT * FROM side_quests WHERE id = ? AND course_id = ? AND is_published = TRUE',
+      [questId, courseId]
     );
     if (quests.length === 0) {
       return res.status(404).json({ error: 'Quest not found' });
@@ -120,6 +121,7 @@ router.post('/side-quests/:id/submit', async (req, res) => {
   try {
     const userId = req.user.userId;
     const questId = req.params.id;
+    const courseId = await resolveCourseId(req);
     const { correctCount, totalCount, timeLeftMs } = req.body;
 
     if (typeof correctCount !== 'number' || typeof totalCount !== 'number') {
@@ -127,8 +129,8 @@ router.post('/side-quests/:id/submit', async (req, res) => {
     }
 
     const [quests] = await db.query(
-      'SELECT xp_reward FROM side_quests WHERE id = ?',
-      [questId]
+      'SELECT xp_reward FROM side_quests WHERE id = ? AND course_id = ? AND is_published = TRUE',
+      [questId, courseId]
     );
     if (quests.length === 0) {
       return res.status(404).json({ error: 'Quest not found' });

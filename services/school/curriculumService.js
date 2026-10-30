@@ -309,6 +309,12 @@ const Stages = {
 // ─────────────────────────────────────────────────────────────
 //  GRADES
 // ─────────────────────────────────────────────────────────────
+function gradeActiveValue(value, fallback) {
+  if (value === undefined && fallback !== undefined) return fallback;
+  if (value === true || value === 1 || value === '1') return 1;
+  if (value === false || value === 0 || value === '0') return 0;
+  throw Object.assign(new Error('is_active must be 0 or 1'), { status: 400 });
+}
 const Grades = {
   list: async (stageId, lang = 'en') => {
     const where = stageId ? 'WHERE g.stage_id = ?' : '';
@@ -331,14 +337,16 @@ const Grades = {
   get: (id) => getById('school_grades', id),
   create: async (d) => {
     const id = d.id || uuid();
+    const active = gradeActiveValue(d.is_active, 1);
     await db.query(
-      `INSERT INTO school_grades (id, stage_id, code, rank_order, is_exam_year) VALUES (?, ?, ?, ?, ?)`,
-      [id, d.stage_id, d.code, d.rank_order ?? 0, d.is_exam_year ?? 0]
+      `INSERT INTO school_grades (id, stage_id, code, rank_order, is_exam_year, is_active) VALUES (?, ?, ?, ?, ?, ?)`,
+      [id, d.stage_id, d.code, d.rank_order ?? 0, d.is_exam_year ?? 0, active]
     );
     await upsertTranslations('grade', d.code, d.translations);
     return getById('school_grades', id);
   },
   update: async (id, d) => {
+    if (d.is_active !== undefined) d = { ...d, is_active: gradeActiveValue(d.is_active) };
     await updateRow('school_grades', id, d);
     const row = await getById('school_grades', id);
     if (row && d.translations) await upsertTranslations('grade', row.code, d.translations);
@@ -351,8 +359,8 @@ const Grades = {
 //  BRANCHES
 // ─────────────────────────────────────────────────────────────
 const Branches = {
-  list: async (gradeId, lang = 'en') => {
-    const where = gradeId ? 'WHERE b.grade_id = ?' : '';
+  list: async (gradeId, lang = 'en', activeOnly = false) => {
+    const where = 'WHERE 1=1' + (gradeId ? ' AND b.grade_id = ?' : '') + (activeOnly ? ' AND b.is_active=1 AND EXISTS (SELECT 1 FROM school_grades g WHERE g.id=b.grade_id AND g.is_active=1)' : '');
     const params = gradeId ? [lang, gradeId] : [lang];
     const [rows] = await db.query(`
       SELECT b.*,
@@ -373,13 +381,14 @@ const Branches = {
   create: async (d) => {
     const id = d.id || uuid();
     await db.query(
-      `INSERT INTO school_branches (id, grade_id, code) VALUES (?, ?, ?)`,
-      [id, d.grade_id, d.code]
+      `INSERT INTO school_branches (id, grade_id, code, is_active) VALUES (?, ?, ?, ?)`,
+      [id, d.grade_id, d.code, gradeActiveValue(d.is_active, 1)]
     );
     await upsertTranslations('branch', d.code, d.translations);
     return getById('school_branches', id);
   },
   update: async (id, d) => {
+    if (d.is_active !== undefined) d = { ...d, is_active: gradeActiveValue(d.is_active) };
     await updateRow('school_branches', id, d);
     const row = await getById('school_branches', id);
     if (row && d.translations) await upsertTranslations('branch', row.code, d.translations);
@@ -827,12 +836,15 @@ const Lessons = {
     }
 
     if (opts.unit_id) { where.push('l.unit_id = ?'); params.push(opts.unit_id); }
+    for (const [key, column] of [['term_id','t.id'],['subject_id','t.subject_id'],['grade_id','t.grade_id'],['stage_id','g.stage_id']]) {
+      if (opts[key]) { where.push(column + ' = ?'); params.push(opts[key]); }
+    }
     if (opts.scheduled_only) { where.push('l.scheduled_publish_at IS NOT NULL'); }
 
     const whereSql = where.length ? 'WHERE ' + where.join(' AND ') : '';
 
     const [rows] = await db.query(`
-      SELECT l.id, l.title_en, l.title_ar, l.status, l.unit_id,
+      SELECT l.id, l.title_en, l.title_ar, COALESCE(NULLIF(l.title_en,''),NULLIF(l.title_ar,''),l.code,l.id) AS title, l.status, l.unit_id, l.term_id,
              l.scheduled_publish_at, l.published_at, l.updated_at,
              CASE WHEN l.content_json IS NULL THEN 0
                   ELSE JSON_LENGTH(l.content_json, '$.blocks')
@@ -848,6 +860,8 @@ const Lessons = {
                ELSE 'published'
              END AS computed_status
         FROM school_lessons l
+        LEFT JOIN school_terms t ON t.id = l.term_id
+        LEFT JOIN school_grades g ON g.id = t.grade_id
         ${whereSql}
         ORDER BY l.updated_at DESC
         LIMIT 500

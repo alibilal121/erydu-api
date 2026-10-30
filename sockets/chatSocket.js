@@ -41,16 +41,19 @@ function presenceDbg(msg) {
 }
 
 module.exports = function attachChatSocket(io) {
+  require('../services/socketSessions').setIo(io);
   // Auth middleware — verify JWT on connect
   io.use(async (socket, next) => {
     try {
-      const token = socket.handshake.auth?.token
-                 || socket.handshake.headers?.authorization?.replace('Bearer ', '');
+      const supplied=socket.handshake.auth?.token || socket.handshake.headers?.authorization?.replace('Bearer ', '');
+      const token = supplied && !supplied.startsWith('cookie-session:') ? supplied : require('../middleware/browserSession').socketToken(socket);
       if (!token) return next(new Error('No token'));
       // No fallback secret: jwt.verify throws on an undefined secret, so a
       // missing env var fails closed. tokenGuard also rejects pending-2FA
       // and revoked tokens.
       const user = await require('../services/tokenGuard').userFromToken(token);
+      socket.sessionToken=token;
+      socket.staffVerified=!!(user && ['admin','developer'].includes(user.role) && user.authMethod!=='qr' && user.browserScope!=='web' && Number(user.twofa_verified_at)>Math.floor(Date.now()/1000)-12*3600 && (await require('../services/admin2faService').status(user.userId)).enabled);
       socket.userId = user && user.userId;
       socket.userRole = user && user.role;
       if (!socket.userId) return next(new Error('Auth failed'));
@@ -68,6 +71,7 @@ module.exports = function attachChatSocket(io) {
   // drop behave identically from everyone else's point of view.
   async function markActive(socket) {
     const userId = socket.userId;
+
     const wasOnline = onlineUsers.has(userId) && onlineUsers.get(userId).size > 0;
     const hadPendingOffline = offlineTimers.has(userId);
     presenceDbg(`ACTIVE user=${userId} socket=${socket.id} wasOnline=${wasOnline} hadPendingOffline=${hadPendingOffline}`);
@@ -115,7 +119,18 @@ module.exports = function attachChatSocket(io) {
   }
 
   io.on('connection', (socket) => {
+    socket.use(async (_packet,next)=>{
+      const user=await require('../services/tokenGuard').userFromToken(socket.sessionToken);
+      if(!user){socket.disconnect(true);return next(new Error('Session expired'));}
+      next();
+    });
+
     const userId = socket.userId;
+    const claims=jwt.decode(socket.sessionToken);
+    if(claims?.sid)socket.join('session:'+claims.sid);
+    socket.join('auth-kind:'+(claims?.authMethod||'native'));
+    const expiryTimer=setTimeout(()=>socket.disconnect(true),Math.max(1,Math.min((claims?.exp||0)*1000-Date.now(),2147483647)));
+    socket.once('disconnect',()=>clearTimeout(expiryTimer));
     console.log(`🔌 Chat: user ${userId} connected (socket ${socket.id})`);
 
     // Update last_seen on connect
@@ -274,7 +289,7 @@ module.exports = function attachChatSocket(io) {
     // ── Personal channel (for notifications) ──
     socket.join(`user:${userId}`);
     // Admins get the live Agent Office feed.
-    if (socket.userRole === 'admin' || socket.userRole === 'developer') socket.join('admin:agent-office');
+    if (socket.staffVerified) socket.join('admin:agent-office');
 
     // ── Disconnect ──
     socket.on('disconnect', (reason) => {

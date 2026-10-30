@@ -21,7 +21,7 @@ const multer = require('multer');
 const db = require('../config/database');
 const auth = require('../middleware/auth');
 const { serializeGuidebook, getLang } = require('../helpers/i18nContent');
-const AIConfig = require('../services/aiConfig');
+const { chat: sharedAIChat } = require('../services/aiChat');
 
 // ───────────────────────── ROLEPLAY ─────────────────────────
 
@@ -69,41 +69,13 @@ router.get('/roleplay/scenarios/:id/sessions', auth, async (req, res) => {
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
+// The same provider dispatcher is used throughout Erydu, including Claude.
+// The browser sends only messages; provider keys never leave the server.
 async function callAI(systemPrompt, userMessage) {
-  const cfg = await AIConfig.getFirstWorkingProvider();
-  if (!cfg) throw new Error('No AI provider configured');
-  const { provider, model, key } = cfg;
-
-  const url = provider === 'deepseek'
-    ? 'https://api.deepseek.com/chat/completions'
-    : (provider === 'openai'
-        ? 'https://api.openai.com/v1/chat/completions'
-        : (provider === 'gemini'
-            ? 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions'
-            : null));
-  if (!url) throw new Error('Unknown AI provider: ' + provider);
-
-  const body = {
-    model: model || 'deepseek-chat',
-    messages: [
-      { role: 'system', content: systemPrompt },
-      { role: 'user', content: userMessage },
-    ],
-    max_tokens: 250,
-    temperature: 0.7,
-  };
-
-  const r = await fetch(url, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'Authorization': 'Bearer ' + key,
-    },
-    body: JSON.stringify(body),
-  });
-  const data = await r.json();
-  if (data.error) throw new Error(data.error.message || 'AI error');
-  return (data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content || '').trim();
+  return sharedAIChat([
+    { role: 'system', content: systemPrompt },
+    { role: 'user', content: userMessage },
+  ], { maxTokens: 250, temperature: 0.7 });
 }
 
 router.post('/roleplay/sessions/:id/message', auth, async (req, res) => {

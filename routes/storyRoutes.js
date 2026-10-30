@@ -35,17 +35,20 @@ router.get('/:id', async (req, res) => {
 // Create
 router.post('/', async (req, res) => {
   try {
-    const { id, course_id, unit_id, title, description, cover_image_url,
+    const { id, course_id, unit_id, title, title_ar, description, description_ar, cover_image_url,
             difficulty, xp_reward, order_number, is_published } = req.body;
     if (!id || !course_id || !title) {
       return res.status(400).json({ error: 'id, course_id, title required' });
     }
+    if (is_published === true) {
+      return res.status(400).json({ error: 'Create as draft, add lines, then publish' });
+    }
     await db.query(
-      `INSERT INTO stories 
-       (id, course_id, unit_id, title, description, cover_image_url, difficulty, xp_reward, order_number, is_published, created_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
-      [id, course_id, unit_id || null, title, description || null,
-       cover_image_url || null, difficulty || 1, xp_reward || 30, order_number || 0, is_published !== false]
+      `INSERT INTO stories
+       (id, course_id, unit_id, title, title_ar, description, description_ar, cover_image_url, difficulty, xp_reward, order_number, is_published, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
+      [id, course_id, unit_id || null, title, title_ar || null, description || null, description_ar || null,
+       cover_image_url || null, difficulty || 1, xp_reward || 30, order_number || 0, 0]
     );
     const [rows] = await db.query('SELECT * FROM stories WHERE id = ?', [id]);
     res.status(201).json(rows[0]);
@@ -58,7 +61,7 @@ router.post('/', async (req, res) => {
 // Update
 router.put('/:id', async (req, res) => {
   try {
-    const allowed = ['title', 'description', 'cover_image_url', 'difficulty', 'xp_reward',
+    const allowed = ['title', 'title_ar', 'description', 'description_ar', 'cover_image_url', 'difficulty', 'xp_reward',
                      'order_number', 'is_published', 'unit_id'];
     const updates = [];
     const params = [];
@@ -69,6 +72,14 @@ router.put('/:id', async (req, res) => {
       }
     }
     if (!updates.length) return res.status(400).json({ error: 'No fields' });
+    if (req.body.is_published === true || req.body.is_published === 1) {
+      const [[row]] = await db.query(
+        'SELECT COUNT(*) AS total FROM story_lines WHERE story_id = ?',
+        [req.params.id],
+      );
+      if (!row || Number(row.total) === 0)
+        return res.status(400).json({ error: 'Add at least one story line before publishing' });
+    }
     params.push(req.params.id);
     await db.query(`UPDATE stories SET ${updates.join(', ')} WHERE id = ?`, params);
     const [rows] = await db.query('SELECT * FROM stories WHERE id = ?', [req.params.id]);

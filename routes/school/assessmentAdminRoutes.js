@@ -7,13 +7,23 @@ const svc = require('../../services/school/assessmentService');
 router.use(auth, admin);
 const wrap = (fn) => (req, res) => fn(req, res).catch(e => {
   console.error('[assessment]', e.message);
-  res.status(400).json({ error: e.message });
+  res.status(e.status || 400).json({ error: e.message });
 });
 
 router.get('/', wrap(async (req, res) => {
   res.json(await svc.list({
     gradeId: req.query.grade_id, subjectId: req.query.subject_id, status: req.query.status,
   }, req.query.lang || 'en'));
+}));
+
+// Uses the same authenticated admin/2FA middleware as the assessment editor.
+const written = require('../../services/school/writtenPaperService');
+router.get('/:id/written-paper', wrap(async (req, res) => res.json(await written.get(req.params.id))));
+router.put('/:id/written-paper', wrap(async (req, res) => res.json(await written.save(req.params.id, req.body))));
+router.get('/:id/written-reviews', wrap(async (req, res) => res.json(await written.reviews(req.params.id))));
+router.put('/written-reviews/:attemptId', wrap(async (req, res) => res.json(await written.humanReview(req.params.attemptId, req.user.userId, req.body))));
+router.post('/written-reviews/:attemptId/ai', wrap(async (req, res) => {
+  res.json(await written.runAI(req.params.attemptId));
 }));
 
 router.get('/:id', wrap(async (req, res) => {

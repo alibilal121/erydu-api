@@ -88,3 +88,11 @@ Official HSK list and outline (chinesetest.cn); *HSK Standard Course* series (BL
 ## 9. Open decisions
 
 D2 (HSK version, script); D8 (keep 11 units or normalize); D9 (audio); whether to add a character-writing input to the player (engineering, not scheduled).
+
+### Live Level 2 update — 2026-10-15
+
+- Course `chinese-hsk2`: 2/12 planned units published; 8 lessons and 96 exercises.
+- Each released unit has a bilingual guidebook, normal/slow primary recordings and a fixed two-person story cast. Additional complete lesson voice packs remain deferred.
+- This supersedes earlier pilot/proposal availability statements above. The original frameworks and source limitations still apply.
+- Automated structural, answer-grading and audio-file checks passed. Independent language/level review, native Arabic review, human pronunciation review and a full signed-in device walkthrough remain pending. Planned coverage is not a certification of proficiency.
+- Remaining unpublished units: 3–12. See `docs/agents/reports/school-lesson-author/WP-ALL-LEVEL2-20261015/level2-curriculum-plan.json`.

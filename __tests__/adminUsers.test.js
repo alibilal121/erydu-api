@@ -62,6 +62,7 @@ describe('impersonation', () => {
   test('a normal user can be impersonated', async () => {
     db.query
       .mockResolvedValueOnce([[{ id: 3, username: 'u', email: 'u@x', role: 'user' }]])
+      .mockResolvedValueOnce([[{auth_version:0}]])
       .mockResolvedValueOnce([{}]);
     const r = await request(app()).post('/admin/impersonate/3');
     expect(r.status).toBe(200);

@@ -1,3 +1,4 @@
+jest.mock('../services/emailVerificationService',()=>({isVerified:jest.fn(async()=>true)}));
 jest.mock('../config/database', () => ({ query: jest.fn() }));
 
 process.env.JWT_SECRET = 'test-secret';
@@ -20,6 +21,7 @@ function app() {
 
 beforeEach(() => {
   jest.resetAllMocks();
+  require('../services/emailVerificationService').isVerified.mockResolvedValue(true);
   tokenGuard._cache.clear();
 });
 
@@ -51,14 +53,13 @@ describe('auth middleware + tokenGuard', () => {
     expect(r.status).toBe(401);
   });
 
-  test('works before the migration (column missing) and still checks the user', async () => {
+  test('missing auth schema fails closed instead of disabling revocation', async () => {
     const err = Object.assign(new Error('Unknown column'), { code: 'ER_BAD_FIELD_ERROR' });
     db.query.mockRejectedValueOnce(err).mockResolvedValueOnce([[{ id: 5, role: 'teacher' }]]);
     const warn = jest.spyOn(console, 'warn').mockImplementation(() => {});
     const r = await request(app()).get('/me').set('Authorization', `Bearer ${sign({ userId: 5 })}`);
     warn.mockRestore();
-    expect(r.status).toBe(200);
-    expect(r.body.role).toBe('teacher');
+    expect(r.status).toBe(503);
   });
 
   test('a DB outage fails closed with 503', async () => {

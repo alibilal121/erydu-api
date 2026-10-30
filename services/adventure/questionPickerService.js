@@ -1,4 +1,7 @@
+const {extractBookQuestions}=require('./bookQuestionSource');
 const db = require('../../config/database');
+const activityPolicy = require('../school/lessonActivityPolicy');
+const chemistryActivities = require('../school/schoolChemistryActivities.json');
 const { resolveGameType } = require('./gateService');
 
 // Which arcade game a gate runs is DATA, not a hardcoded per-subject rule:
@@ -59,23 +62,6 @@ function toQuiz(block) {
   return { q: String(p.question).trim(), correct: correct.trim(), wrong };
 }
 
-const FALLBACK_STATEMENTS = [
-  { text: 'الحرارة تنتقل من الأسخن إلى الأبرد', ok: true },
-  { text: 'درجة الحرارة والحرارة نفس الشيء تمامًا', ok: false },
-  { text: 'الحرارة النوعية للماء أعلى من الحديد', ok: true },
-  { text: 'الحرارة النوعية للحديد أعلى من الماء', ok: false },
-  { text: 'التفاعل الباعث للحرارة ΔH سالبة', ok: true },
-  { text: 'المادة ذات الحرارة النوعية المنخفضة تسخن ببطء', ok: false },
-];
-
-const FALLBACK_QUESTIONS = [
-  { q: 'ما رمز الحرارة؟', correct: 'q', wrong: ['T', 'H', 'C'] },
-  { q: 'ما وحدة الحرارة النوعية؟', correct: 'J/g·°C', wrong: ['J/°C', 'g/°C', '°C/J'] },
-  { q: 'اتجاه انتقال الحرارة دائمًا؟', correct: 'من الأسخن إلى الأبرد', wrong: ['من الأبرد إلى الأسخن', 'لا ينتقل أبدًا'] },
-  { q: 'معادلة حساب الحرارة؟', correct: 'q = ς × m × ΔT', wrong: ['q = m ÷ ΔT', 'q = ς + m', 'q = ΔT ÷ m'] },
-  { q: 'أعلى حرارة نوعية بين هذه المواد؟', correct: 'الماء', wrong: ['الحديد', 'الفضة', 'الرصاص'] },
-  { q: 'ما معنى حرق تام في تعريف إنثالبي الاحتراق؟', correct: 'كل ذرات الكربون تصبح ثاني أكسيد الكربون وكل الهيدروجين ماء', wrong: ['استخدام كمية قليلة من الأوكسجين', 'الحرق في جو مفرغ'] },
-];
 
 /**
  * loadBankQuestions — admin-authored questions from question_bank.
@@ -105,6 +91,7 @@ async function loadBankQuestions(lessonId, gameType) {
       if (correct && wrong.length) out.push({ q: String(r.question), correct, wrong });
     } else {
       const c = String(r.correct_answer || '').trim().toLowerCase();
+      if (!['true', 'false', '1', '0', 'yes', 'no'].includes(c)) continue;
       const ok = c === 'true' || c === '1' || c === 'yes';
       out.push({ text: String(r.question), ok });
     }
@@ -112,33 +99,38 @@ async function loadBankQuestions(lessonId, gameType) {
   return out.length ? out : null;
 }
 
-async function getGatePayload(lessonId, userId) {
+async function getGatePayload(lessonId, userId, selectedBook = null) {
   const [rows] = await db.query(
     `SELECT l.id, l.title_ar, l.title_en, l.rank_order, l.term_id,
             l.content_json, l.content_json_published,
             l.game_type,
-            al.id               AS book_id,
+            al.id               AS book_id, t.subject_id,
             al.default_game_type AS book_default_game_type
      FROM school_lessons l
+     JOIN school_terms t ON t.id = l.term_id
+     JOIN school_student_curriculum sc ON sc.user_id = ?
+       AND sc.grade_id = t.grade_id
+       AND (t.branch_id IS NULL OR t.branch_id = sc.branch_id)
      LEFT JOIN adventure_locations al
             ON al.term_id = l.term_id AND al.status = 'published'
-     WHERE l.id = ?
+     WHERE l.id = ? AND l.status = 'published'
+       AND (? IS NULL OR al.id = ? OR t.subject_id = ?)
      LIMIT 1`,
-    [lessonId]
+    [userId, lessonId, selectedBook, selectedBook, selectedBook]
   );
   if (!rows.length) return null;
 
   const lesson = rows[0];
   let cj;
   try {
-    const raw = lesson.content_json_published || lesson.content_json;
+    const raw = lesson.content_json_published;
     cj = typeof raw === 'string' ? JSON.parse(raw) : (raw || {});
   } catch (e) {
     console.error('gate: failed to parse content_json for', lessonId, e.message);
     cj = {};
   }
 
-  const blocks = Array.isArray(cj.blocks) ? cj.blocks : [];
+  const blocks = Array.isArray(cj?.blocks) ? cj.blocks : [];
   // Global position of this lesson within its book, for stable rotation
   let positionIndex = lesson.rank_order || 1;
   try {
@@ -158,29 +150,51 @@ async function getGatePayload(lessonId, userId) {
   } catch {}
 
   // The gate's own game_type wins; then the book default; then rotation.
-  const gameType = resolveGameType(
+  let gameType = resolveGameType(
     lesson.game_type,
     lesson.book_default_game_type,
     positionIndex
   );
+  const native = extractBookQuestions(cj, lessonId);
+  if (native.math.length || native.pairs.length) {
+    const useMath = native.math.length > 0;
+    const set = useMath ? native.math : native.pairs;
+    const chosen = shuffle(set, hashStr(lessonId + ':' + userId)).slice(0, 4);
+    return {
+      available: true, unavailableReason: null,
+      gameType: useMath ? 'book_math' : 'book_match',
+      lessonId, bookId: lesson.book_id || null, gateIndex: positionIndex,
+      title: lesson.title_ar || lesson.title_en || lesson.id,
+      correctToWin: chosen.length, sourceQuestionCount: set.length,
+      bookPairs: useMath ? [] : chosen, bookTasks: useMath ? chosen : [],
+    };
+  }
+
+  // Share the school's validated question catalogue, including authored
+  // physics quizzes and the chemistry set keyed by this exact lesson id.
+  const tasks = activityPolicy.catalog(cj, lessonId, chemistryActivities);
+  const authoredQuiz = tasks.filter(t => t.quiz?.mode === 'choice').map(t => ({
+    q: blocks.find(b => b.id === t.blockId)?.props?.question || blocks.find(b => b.id === t.blockId)?.props?.title || t.title, correct: t.quiz.options[t.quiz.answer],
+    wrong: t.quiz.options.filter((_, i) => i !== t.quiz.answer),
+  })).filter(q => typeof q.correct === 'string' && q.wrong.length);
+  const authoredTF = blocks.filter(b => b.type === 'custom.trueFalse').map(toTrueFalse).filter(Boolean);
+  const tfBank = await loadBankQuestions(lessonId, 'catcher');
+  const quizBank = await loadBankQuestions(lessonId, 'cannon');
+  const quizSet = quizBank || authoredQuiz;
+  const tfSet = tfBank || authoredTF;
+  // Use the available authored format when the configured arcade format
+  // has no questions. Never invent questions or borrow another lesson's set.
+  if (gameType === 'cannon' && !quizSet.length && tfSet.length) gameType = 'catcher';
+  else if (gameType !== 'cannon' && !tfSet.length && quizSet.length) gameType = 'cannon';
   const title = lesson.title_ar || lesson.title_en || lesson.id;
 
   if (gameType === 'cannon') {
-    const bank = await loadBankQuestions(lessonId, 'cannon');
-    let questions = bank
-      ? bank
-      : blocks.filter((b) => b.type === 'custom.quiz').map(toQuiz).filter(Boolean);
+    let questions = quizSet;
     const seed = hashStr(lessonId + ':' + userId);
     questions = shuffle(questions, seed);
-    // bank present → do not pad with samples (admin's set is the whole set)
-    if (!bank) {
-      let i = 0;
-      while (questions.length < 4) {
-        questions.push(FALLBACK_QUESTIONS[i % FALLBACK_QUESTIONS.length]);
-        i++;
-      }
-    }
     return {
+      available: questions.length > 0,
+      unavailableReason: questions.length ? null : 'NO_AUTHORED_QUESTIONS',
       gameType: 'cannon',
       lessonId,
       bookId: lesson.book_id || null,
@@ -192,21 +206,12 @@ async function getGatePayload(lessonId, userId) {
   }
 
   // catcher or snake
-  const bank = await loadBankQuestions(lessonId, gameType);
-  let statements = bank
-    ? bank
-    : blocks.filter((b) => b.type === 'custom.trueFalse').map(toTrueFalse).filter(Boolean);
+  let statements = tfSet;
   const seed = hashStr(lessonId + ':' + userId);
   statements = shuffle(statements, seed);
-  // bank present → do not pad with samples (admin's set is the whole set)
-  if (!bank) {
-    let j = 0;
-    while (statements.length < 6) {
-      statements.push(FALLBACK_STATEMENTS[j % FALLBACK_STATEMENTS.length]);
-      j++;
-    }
-  }
   return {
+    available: statements.length > 0,
+    unavailableReason: statements.length ? null : 'NO_AUTHORED_QUESTIONS',
     gameType,
     lessonId,
     bookId: lesson.book_id || null,

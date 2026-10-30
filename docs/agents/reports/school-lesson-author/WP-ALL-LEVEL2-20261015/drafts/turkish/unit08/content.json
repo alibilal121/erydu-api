@@ -1,0 +1,3487 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-TR-LEVEL2-U08",
+  "code": "TR",
+  "course": {
+    "id": "turkish-a2",
+    "language": "Turkish",
+    "name": "Turkish A2 — Elementary",
+    "name_ar": "التركية ⁨A2⁩ — المستوى الثاني",
+    "name_target": "Türkçe A2",
+    "description": "Unpublished curriculum draft. Audio and independent language review are pending.",
+    "description_ar": "مسودة منهج غير منشورة؛ التسجيلات والمراجعة اللغوية المستقلة قيد الإعداد.",
+    "icon": "🇹🇷",
+    "level": "A2",
+    "language_ar": "التركية",
+    "level_ar": "⁨A2⁩ · المستوى الثاني",
+    "is_published": 0,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "turkish-a2",
+  "locale": "tr-TR",
+  "units": [
+    {
+      "id": "tur-a2-u08",
+      "course_id": "turkish-a2",
+      "title": "Leisure and Culture",
+      "title_ar": "الترفيه والثقافة",
+      "title_target": "Boş zaman ve kültür",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 8,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "tur-a2-u08-cd1",
+          "en": "Understand a conversation about leisure activities.",
+          "ar": "فهم حوار عن أنشطة وقت الفراغ."
+        },
+        {
+          "id": "tur-a2-u08-cd2",
+          "en": "Describe activities and preferences using the unit forms.",
+          "ar": "وصف الأنشطة والتفضيلات باستخدام تراكيب الوحدة."
+        },
+        {
+          "id": "tur-a2-u08-cd3",
+          "en": "Make or respond to a plan for a shared activity.",
+          "ar": "اقتراح خطة لنشاط مشترك أو الرد عليها."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "tur-a2-u08-l01",
+          "unit_id": "tur-a2-u08",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "Keşfet — Boş zaman ve kültür",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Use -mAyI sevmek to express enjoying an activity and -mAktAn hoşlanmak for liking an activity. The activity takes the appropriate case suffix; keep vowel harmony and buffer y in forms such as yürümeyi.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. استخدم المصدر مع لاحقة المفعول به قبل ⁨sevmek⁩ للتعبير عن محبة نشاط، ومع لاحقة ⁨mAktAn⁩ قبل ⁨ho⁩ş⁨lanmak.⁩ راعِ الانسجام الصوتي وحرف الوصل ⁨y.⁩",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "tur-a2-v0106",
+            "tur-a2-v0107",
+            "tur-a2-v0108",
+            "tur-a2-v0109",
+            "tur-a2-v0110",
+            "tur-a2-v0111",
+            "tur-a2-v0112",
+            "tur-a2-v0113"
+          ],
+          "exercises": [
+            {
+              "id": "tur-a2-u08-l01-ex01",
+              "lesson_id": "tur-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: What do you like doing in your free time?",
+              "options": [
+                "Fotoğraf çekmeyi ve yürümeyi severim.",
+                "Olur, yeni şeyler öğrenmeyi severim.",
+                "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                "Boş zamanlarında ne yapmayı seversin?"
+              ],
+              "correct_answer": "Boş zamanlarında ne yapmayı seversin?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "The expression matches the situation: What do you like doing in your free time?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: ماذا تحبين أن تفعلي في وقت فراغك؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Boş zamanlarında ne yapmayı seversin?⁩ — ماذا تحبين أن تفعلي في وقت فراغك؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Fotoğraf çekmeyi ve yürümeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/89c1bffe04bb8a8c729832c84b3d61eba6f9435ac81b46805841da55990e40fe.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/81663ec3d1f3da0e1f8b9de750c51ff553aab928a338c95d95491b41b7167a32.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Olur, yeni şeyler öğrenmeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9099d28895ad2763b962f731077a80a190ab09102e4d1e24bbf48f7d18652f2b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1d03e1c6c3c661bcc1b7ed0184e6ac29242e0f072f2c98c79b51ab3c67c497d9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/fb58c994cdd5199a88a4461ea96766ee4d2d7351806241d2753d8bd873232d3a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/64b5ec5c84a0162067d76928da51b62e8f7687985eeb39f48989d281215eed07.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Boş zamanlarında ne yapmayı seversin?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/bfe3f4d2d09c017efe791782c57e38890f5a778306cf4e8a46de52e5f04e257f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/189e5cd1b81a7e77e56939ba647225fa76d9d4df019fe98e256a63e4d54590bb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l01-ex02",
+              "lesson_id": "tur-a2-u08-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Bu hafta sonu birlikte bir sergiye gidelim mi?",
+                "Fotoğraf çekmeyi ve yürümeyi severim.",
+                "Ben sakin müzik dinlemekten hoşlanırım."
+              ],
+              "correct_answer": "Fotoğraf çekmeyi ve yürümeyi severim.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/89c1bffe04bb8a8c729832c84b3d61eba6f9435ac81b46805841da55990e40fe.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0107"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "The recording says: Fotoğraf çekmeyi ve yürümeyi severim.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Fotoğraf çekmeyi ve yürümeyi severim.⁩ — أحب التصوير والمشي."
+                },
+                "audio_text": "Fotoğraf çekmeyi ve yürümeyi severim.",
+                "transcript": "Fotoğraf çekmeyi ve yürümeyi severim.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/81663ec3d1f3da0e1f8b9de750c51ff553aab928a338c95d95491b41b7167a32.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Fotoğraf çekmeyi ve yürümeyi severim.",
+                  "voice": "J17lijyP1BHYcM7ld0Rg",
+                  "locale": "tr-TR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Bu hafta sonu birlikte bir sergiye gidelim mi?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/e4013a2289bc98e3f8f38302f8741971789b90297388833e6cc767fd3121463e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/84fd437be524909af1f6e087ebcee31f4244b57d190078941ee2dea81c281a7e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Fotoğraf çekmeyi ve yürümeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/89c1bffe04bb8a8c729832c84b3d61eba6f9435ac81b46805841da55990e40fe.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/81663ec3d1f3da0e1f8b9de750c51ff553aab928a338c95d95491b41b7167a32.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ben sakin müzik dinlemekten hoşlanırım.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/f527da4dd8db10537e41ccd4ab5dc6abf836b80f21bbf45aa231c57f114041c3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/aa89e3da2d9c3438dcbc56a0688375e8bb1071f94b097ba5af6069cf10b74bec.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l01-ex03",
+              "lesson_id": "tur-a2-u08-l01",
+              "type": "fill-blank",
+              "question": "Complete: Fotoğraf ___ severim.",
+              "options": [
+                "çekmeyi",
+                "çekmeye",
+                "çekmekten"
+              ],
+              "correct_answer": "çekmeyi",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "Correct sentence: Fotoğraf çekmeyi severim.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Fotoğraf ___ severim.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Fotoğraf çekmeyi severim.⁩"
+                }
+              }
+            },
+            {
+              "id": "tur-a2-u08-l01-ex04",
+              "lesson_id": "tur-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Do you enjoy visiting museums?",
+              "options": [
+                "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                "Sabah mı, öğleden sonra mı buluşalım?",
+                "Müze gezmekten hoşlanır mısın?"
+              ],
+              "correct_answer": "Müze gezmekten hoşlanır mısın?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0108"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "This sentence expresses: Do you enjoy visiting museums?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل تستمتعين بزيارة المتاحف؟",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Müze gezmekten hoşlanır mısın?⁩ — هل تستمتعين بزيارة المتاحف؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/195fc048d4b35d307de15721f14d28bdbab05c9030241533f77f9a1a4447ffe8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9df8feb648fedc22c495ec4f39846977bea8a8c1aa26bb56d9697da6317ad11e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Sabah mı, öğleden sonra mı buluşalım?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/153640fc053b5fd4521bf6f3ff9c0b81ebc8f2b31f0b35080873d2fe2024ea16.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/432f196fee21d00bfe5423e8e177d82775d7a32dcc49cd3ca0385dfe204ea895.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Müze gezmekten hoşlanır mısın?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4e08d9c283ed1fd5beb38497f8e4bc2bb9b4ddd6c9f4feeba1f15303a5e46810.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1ba9d007f805088fe13374f2065d5d1294b9a92ddbb6c86f707f4baea0adf3be.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l01-ex05",
+              "lesson_id": "tur-a2-u08-l01",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Boş zamanlarında ne yapmayı seversin?",
+                "ماذا تحبين أن تفعلي في وقت فراغك؟",
+                "Fotoğraf çekmeyi ve yürümeyi severim.",
+                "أحب التصوير والمشي.",
+                "Müze gezmekten hoşlanır mısın?",
+                "هل تستمتعين بزيارة المتاحف؟",
+                "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                "نعم، أستمتع خصوصًا بزيارة متاحف التاريخ."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0106",
+                  "tur-a2-v0107",
+                  "tur-a2-v0108",
+                  "tur-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Boş zamanlarında ne yapmayı seversin?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/bfe3f4d2d09c017efe791782c57e38890f5a778306cf4e8a46de52e5f04e257f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/189e5cd1b81a7e77e56939ba647225fa76d9d4df019fe98e256a63e4d54590bb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Fotoğraf çekmeyi ve yürümeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/89c1bffe04bb8a8c729832c84b3d61eba6f9435ac81b46805841da55990e40fe.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/81663ec3d1f3da0e1f8b9de750c51ff553aab928a338c95d95491b41b7167a32.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Müze gezmekten hoşlanır mısın?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4e08d9c283ed1fd5beb38497f8e4bc2bb9b4ddd6c9f4feeba1f15303a5e46810.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1ba9d007f805088fe13374f2065d5d1294b9a92ddbb6c86f707f4baea0adf3be.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/195fc048d4b35d307de15721f14d28bdbab05c9030241533f77f9a1a4447ffe8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9df8feb648fedc22c495ec4f39846977bea8a8c1aa26bb56d9697da6317ad11e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l01-ex06",
+              "lesson_id": "tur-a2-u08-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Ben sakin müzik dinlemekten hoşlanırım.",
+                "Kitap okumak beni dinlendiriyor.",
+                "Evet, özellikle tarih müzelerini gezmekten hoşlanırım."
+              ],
+              "correct_answer": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/195fc048d4b35d307de15721f14d28bdbab05c9030241533f77f9a1a4447ffe8.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "The speaker uses: Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Evet, özellikle tarih müzelerini gezmekten hoşlanırım.⁩ — نعم، أستمتع خصوصًا بزيارة متاحف التاريخ."
+                },
+                "audio_text": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                "transcript": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9df8feb648fedc22c495ec4f39846977bea8a8c1aa26bb56d9697da6317ad11e.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                  "voice": "J17lijyP1BHYcM7ld0Rg",
+                  "locale": "tr-TR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Ben sakin müzik dinlemekten hoşlanırım.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/f527da4dd8db10537e41ccd4ab5dc6abf836b80f21bbf45aa231c57f114041c3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/aa89e3da2d9c3438dcbc56a0688375e8bb1071f94b097ba5af6069cf10b74bec.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Kitap okumak beni dinlendiriyor.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/72f702dc02d50e652efbc600fbbed0fe49e8b5301eb2b570f65725657e5a3d74.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/d9ab8d34740a904cbb9a1ac9625123da6d44fb00e6740d39ee5c3feafa88b549.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/195fc048d4b35d307de15721f14d28bdbab05c9030241533f77f9a1a4447ffe8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9df8feb648fedc22c495ec4f39846977bea8a8c1aa26bb56d9697da6317ad11e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l01-ex07",
+              "lesson_id": "tur-a2-u08-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Müze ___ hoşlanırım.",
+              "options": [
+                "gezmeye",
+                "gezmeyi",
+                "gezmekten"
+              ],
+              "correct_answer": "gezmekten",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0107"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "Correct sentence: Müze gezmekten hoşlanırım.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Müze ___ hoşlanırım.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Müze gezmekten hoşlanırım.⁩"
+                }
+              }
+            },
+            {
+              "id": "tur-a2-u08-l01-ex08",
+              "lesson_id": "tur-a2-u08-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Fotoğraf",
+              "options": [
+                "çekmeyi",
+                "ve",
+                "yürümeyi",
+                "severim",
+                "Fotoğraf"
+              ],
+              "correct_answer": "Fotoğraf çekmeyi ve yürümeyi severim",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0107"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "The completed sentence is: Fotoğraf çekmeyi ve yürümeyi severim.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Fotoğraf⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Fotoğraf çekmeyi ve yürümeyi severim.⁩"
+                },
+                "word_order_tokens": [
+                  "Fotoğraf",
+                  "çekmeyi",
+                  "ve",
+                  "yürümeyi",
+                  "severim"
+                ],
+                "accepted": [
+                  "Fotoğraf çekmeyi ve yürümeyi severim."
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l01-ex09",
+              "lesson_id": "tur-a2-u08-l01",
+              "type": "true-false",
+              "question": "Read “Boş zamanlarında ne yapmayı seversin?”. It means: What do you like doing in your free time?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "The target sentence means: What do you like doing in your free time?",
+                "ar": {
+                  "question": "اقرأ «⁨Bo⁩ş ⁨zamanlar⁩ı⁨nda ne yapmay⁩ı ⁨seversin?⁩». معناها: ماذا تحبين أن تفعلي في وقت فراغك؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: ماذا تحبين أن تفعلي في وقت فراغك؟"
+                }
+              }
+            },
+            {
+              "id": "tur-a2-u08-l01-ex10",
+              "lesson_id": "tur-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: How do you feel today?",
+              "options": [
+                "Biraz yorgunum ve başım ağrıyor.",
+                "Biraz dinlensen iyi olur.",
+                "Bugünkü yürüyüşü iptal edelim mi?",
+                "Bugün kendini nasıl hissediyorsun?"
+              ],
+              "correct_answer": "Bugün kendini nasıl hissediyorsun?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0091"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "The expression means: How do you feel today?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: كيف تشعرين اليوم؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Bugün kendini nasıl hissediyorsun?⁩ — كيف تشعرين اليوم؟"
+                },
+                "prerequisite_course_id": "turkish-a2"
+              }
+            },
+            {
+              "id": "tur-a2-u08-l01-ex11",
+              "lesson_id": "tur-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I am a little tired and my head hurts.",
+              "options": [
+                "Biraz dinlensen iyi olur.",
+                "Bugünkü yürüyüşü iptal edelim mi?",
+                "Bugün kendini nasıl hissediyorsun?",
+                "Biraz yorgunum ve başım ağrıyor."
+              ],
+              "correct_answer": "Biraz yorgunum ve başım ağrıyor.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0092"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "The expression means: I am a little tired and my head hurts.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أنا متعبة قليلًا ويؤلمني رأسي.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Biraz yorgunum ve başım ağrıyor.⁩ — أنا متعبة قليلًا ويؤلمني رأسي."
+                },
+                "prerequisite_course_id": "turkish-a2"
+              }
+            },
+            {
+              "id": "tur-a2-u08-l01-ex12",
+              "lesson_id": "tur-a2-u08-l01",
+              "type": "speak",
+              "question": "Say: Öğleden sonra buluşalım, sabah yüzmeye gideceğim.",
+              "options": [
+                "Öğleden sonra buluşalım, sabah yüzmeye gideceğim."
+              ],
+              "correct_answer": "Öğleden sonra buluşalım, sabah yüzmeye gideceğim.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/ef7b24d1ff928a78f5775f53aae21c399278ec62e46b67a3ed7aaf70aba49178.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0113"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Öğleden sonra buluşalım, sabah yüzmeye gideceğim.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Öğleden sonra buluşalım, sabah yüzmeye gideceğim.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4f118878d4e722a7df3c9cb499bf35a7d4ae8d1ddbdb38ca36630ab4658e15fd.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Öğleden sonra buluşalım, sabah yüzmeye gideceğim.",
+                  "voice": "J17lijyP1BHYcM7ld0Rg",
+                  "locale": "tr-TR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "tur-a2-u08-l02",
+          "unit_id": "tur-a2-u08",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "Alıştırma — Boş zaman ve kültür",
+          "description": "Build statements and questions and compare the forms. Use -mAyI sevmek to express enjoying an activity and -mAktAn hoşlanmak for liking an activity. The activity takes the appropriate case suffix; keep vowel harmony and buffer y in forms such as yürümeyi.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. استخدم المصدر مع لاحقة المفعول به قبل ⁨sevmek⁩ للتعبير عن محبة نشاط، ومع لاحقة ⁨mAktAn⁩ قبل ⁨ho⁩ş⁨lanmak.⁩ راعِ الانسجام الصوتي وحرف الوصل ⁨y.⁩",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "tur-a2-v0114",
+            "tur-a2-v0115",
+            "tur-a2-v0116",
+            "tur-a2-v0117"
+          ],
+          "exercises": [
+            {
+              "id": "tur-a2-u08-l02-ex01",
+              "lesson_id": "tur-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I enjoy listening to calm music.",
+              "options": [
+                "Yeni bir hobi denemek istiyorum.",
+                "Müze gezmekten hoşlanır mısın?",
+                "Ben sakin müzik dinlemekten hoşlanırım.",
+                "O, kalabalık yerlerde vakit geçirmeyi sevmez."
+              ],
+              "correct_answer": "Ben sakin müzik dinlemekten hoşlanırım.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "The expression matches the situation: I enjoy listening to calm music.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أستمتع بالاستماع إلى الموسيقى الهادئة.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ben sakin müzik dinlemekten hoşlanırım.⁩ — أستمتع بالاستماع إلى الموسيقى الهادئة."
+                },
+                "option_audio": [
+                  {
+                    "text": "Yeni bir hobi denemek istiyorum.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/beac7db6186e2e0906d78a66e7fc145fcd18d7b2275eca3e6127c1eb0fed623f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/a8c85b34a709f6383cc8a5ddd8cc09fdf4bb5c89e02619e55a207d15676af954.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Müze gezmekten hoşlanır mısın?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4e08d9c283ed1fd5beb38497f8e4bc2bb9b4ddd6c9f4feeba1f15303a5e46810.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1ba9d007f805088fe13374f2065d5d1294b9a92ddbb6c86f707f4baea0adf3be.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ben sakin müzik dinlemekten hoşlanırım.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/f527da4dd8db10537e41ccd4ab5dc6abf836b80f21bbf45aa231c57f114041c3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/aa89e3da2d9c3438dcbc56a0688375e8bb1071f94b097ba5af6069cf10b74bec.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/fb58c994cdd5199a88a4461ea96766ee4d2d7351806241d2753d8bd873232d3a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/64b5ec5c84a0162067d76928da51b62e8f7687985eeb39f48989d281215eed07.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l02-ex02",
+              "lesson_id": "tur-a2-u08-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Kitap okumak beni dinlendiriyor.",
+                "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                "Fotoğraf çekmeyi ve yürümeyi severim."
+              ],
+              "correct_answer": "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/fb58c994cdd5199a88a4461ea96766ee4d2d7351806241d2753d8bd873232d3a.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0115"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "The recording says: O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨O, kalabalık yerlerde vakit geçirmeyi sevmez.⁩ — لا تحب قضاء الوقت في الأماكن المزدحمة."
+                },
+                "audio_text": "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                "transcript": "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/64b5ec5c84a0162067d76928da51b62e8f7687985eeb39f48989d281215eed07.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                  "voice": "J17lijyP1BHYcM7ld0Rg",
+                  "locale": "tr-TR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Kitap okumak beni dinlendiriyor.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/72f702dc02d50e652efbc600fbbed0fe49e8b5301eb2b570f65725657e5a3d74.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/d9ab8d34740a904cbb9a1ac9625123da6d44fb00e6740d39ee5c3feafa88b549.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/fb58c994cdd5199a88a4461ea96766ee4d2d7351806241d2753d8bd873232d3a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/64b5ec5c84a0162067d76928da51b62e8f7687985eeb39f48989d281215eed07.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Fotoğraf çekmeyi ve yürümeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/89c1bffe04bb8a8c729832c84b3d61eba6f9435ac81b46805841da55990e40fe.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/81663ec3d1f3da0e1f8b9de750c51ff553aab928a338c95d95491b41b7167a32.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l02-ex03",
+              "lesson_id": "tur-a2-u08-l02",
+              "type": "fill-blank",
+              "question": "Complete: Müze ___ hoşlanırım.",
+              "options": [
+                "gezmekten",
+                "gezmeyi",
+                "gezmeye"
+              ],
+              "correct_answer": "gezmekten",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "Correct sentence: Müze gezmekten hoşlanırım.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Müze ___ hoşlanırım.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Müze gezmekten hoşlanırım.⁩"
+                }
+              }
+            },
+            {
+              "id": "tur-a2-u08-l02-ex04",
+              "lesson_id": "tur-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: We like cooking together.",
+              "options": [
+                "Sen hangi sporu yapmaktan hoşlanırsın?",
+                "Arkadaşlarımla yürüyüşe çıkmayı seviyorum.",
+                "Biz birlikte yemek yapmayı severiz."
+              ],
+              "correct_answer": "Biz birlikte yemek yapmayı severiz.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0116"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "This sentence expresses: We like cooking together.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: نحب الطبخ معًا.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Biz birlikte yemek yapmayı severiz.⁩ — نحب الطبخ معًا."
+                },
+                "option_audio": [
+                  {
+                    "text": "Sen hangi sporu yapmaktan hoşlanırsın?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/a5421a6b9d89648671efabd7e3df5d79ff7c1165797c7b2298098044eb9c9f7e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/c5dd1776e28af775aa7855d584cd99aa9e6a05f43c088d177eb26f6723681e81.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Arkadaşlarımla yürüyüşe çıkmayı seviyorum.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/5f66600ed858e832d98a7ec2b9f49b2b89a510bd20f02c10e3eb2f983679f424.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/299b4d1a139fe9f7d987f7d410e43d8265bbf44fc176ae3dd7e8053ede5362b8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Biz birlikte yemek yapmayı severiz.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9de31a9084ba846c684424da025aa5606aae2cb3138d58d973155f85acbdf00b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1551664d1148e40529fea07523360d34752368711cf125a2f5d05eaa78e42495.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l02-ex05",
+              "lesson_id": "tur-a2-u08-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Ben sakin müzik dinlemekten hoşlanırım.",
+                "أستمتع بالاستماع إلى الموسيقى الهادئة.",
+                "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                "لا تحب قضاء الوقت في الأماكن المزدحمة.",
+                "Biz birlikte yemek yapmayı severiz.",
+                "نحب الطبخ معًا.",
+                "Sen hangi sporu yapmaktan hoşlanırsın?",
+                "ما الرياضة التي تستمتع بممارستها؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0114",
+                  "tur-a2-v0115",
+                  "tur-a2-v0116",
+                  "tur-a2-v0117"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Ben sakin müzik dinlemekten hoşlanırım.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/f527da4dd8db10537e41ccd4ab5dc6abf836b80f21bbf45aa231c57f114041c3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/aa89e3da2d9c3438dcbc56a0688375e8bb1071f94b097ba5af6069cf10b74bec.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/fb58c994cdd5199a88a4461ea96766ee4d2d7351806241d2753d8bd873232d3a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/64b5ec5c84a0162067d76928da51b62e8f7687985eeb39f48989d281215eed07.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Biz birlikte yemek yapmayı severiz.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9de31a9084ba846c684424da025aa5606aae2cb3138d58d973155f85acbdf00b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1551664d1148e40529fea07523360d34752368711cf125a2f5d05eaa78e42495.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Sen hangi sporu yapmaktan hoşlanırsın?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/a5421a6b9d89648671efabd7e3df5d79ff7c1165797c7b2298098044eb9c9f7e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/c5dd1776e28af775aa7855d584cd99aa9e6a05f43c088d177eb26f6723681e81.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l02-ex06",
+              "lesson_id": "tur-a2-u08-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Fotoğraf çekmeyi ve yürümeyi severim.",
+                "Olur, yeni şeyler öğrenmeyi severim.",
+                "Sen hangi sporu yapmaktan hoşlanırsın?"
+              ],
+              "correct_answer": "Sen hangi sporu yapmaktan hoşlanırsın?",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/a5421a6b9d89648671efabd7e3df5d79ff7c1165797c7b2298098044eb9c9f7e.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0117"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "The speaker uses: Sen hangi sporu yapmaktan hoşlanırsın?",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Sen hangi sporu yapmaktan hoşlanırsın?⁩ — ما الرياضة التي تستمتع بممارستها؟"
+                },
+                "audio_text": "Sen hangi sporu yapmaktan hoşlanırsın?",
+                "transcript": "Sen hangi sporu yapmaktan hoşlanırsın?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/c5dd1776e28af775aa7855d584cd99aa9e6a05f43c088d177eb26f6723681e81.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Sen hangi sporu yapmaktan hoşlanırsın?",
+                  "voice": "J17lijyP1BHYcM7ld0Rg",
+                  "locale": "tr-TR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Fotoğraf çekmeyi ve yürümeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/89c1bffe04bb8a8c729832c84b3d61eba6f9435ac81b46805841da55990e40fe.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/81663ec3d1f3da0e1f8b9de750c51ff553aab928a338c95d95491b41b7167a32.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Olur, yeni şeyler öğrenmeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9099d28895ad2763b962f731077a80a190ab09102e4d1e24bbf48f7d18652f2b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1d03e1c6c3c661bcc1b7ed0184e6ac29242e0f072f2c98c79b51ab3c67c497d9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Sen hangi sporu yapmaktan hoşlanırsın?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/a5421a6b9d89648671efabd7e3df5d79ff7c1165797c7b2298098044eb9c9f7e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/c5dd1776e28af775aa7855d584cd99aa9e6a05f43c088d177eb26f6723681e81.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l02-ex07",
+              "lesson_id": "tur-a2-u08-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Biz birlikte yemek yapmayı ___.",
+              "options": [
+                "seversin",
+                "severim",
+                "severiz"
+              ],
+              "correct_answer": "severiz",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0115"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "Correct sentence: Biz birlikte yemek yapmayı severiz.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Biz birlikte yemek yapmayı ___.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Biz birlikte yemek yapmayı severiz.⁩"
+                }
+              }
+            },
+            {
+              "id": "tur-a2-u08-l02-ex08",
+              "lesson_id": "tur-a2-u08-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: O",
+              "options": [
+                "kalabalık",
+                "yerlerde",
+                "vakit",
+                "geçirmeyi",
+                "sevmez",
+                "O"
+              ],
+              "correct_answer": "O kalabalık yerlerde vakit geçirmeyi sevmez",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0115"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "The completed sentence is: O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨O⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨O, kalabalık yerlerde vakit geçirmeyi sevmez.⁩"
+                },
+                "word_order_tokens": [
+                  "O",
+                  "kalabalık",
+                  "yerlerde",
+                  "vakit",
+                  "geçirmeyi",
+                  "sevmez"
+                ],
+                "accepted": [
+                  "O, kalabalık yerlerde vakit geçirmeyi sevmez."
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l02-ex09",
+              "lesson_id": "tur-a2-u08-l02",
+              "type": "true-false",
+              "question": "Read “Ben sakin müzik dinlemekten hoşlanırım.”. It means: I like taking photos and walking.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "The target sentence means: I enjoy listening to calm music.",
+                "ar": {
+                  "question": "اقرأ «⁨Ben sakin m⁩ü⁨zik dinlemekten ho⁩ş⁨lan⁩ı⁨r⁩ı⁨m.⁩». معناها: أحب التصوير والمشي.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: أستمتع بالاستماع إلى الموسيقى الهادئة."
+                }
+              }
+            },
+            {
+              "id": "tur-a2-u08-l02-ex10",
+              "lesson_id": "tur-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: It would be good if you rested a little.",
+              "options": [
+                "Bugünkü yürüyüşü iptal edelim mi?",
+                "Bugün kendini nasıl hissediyorsun?",
+                "Biraz yorgunum ve başım ağrıyor.",
+                "Biraz dinlensen iyi olur."
+              ],
+              "correct_answer": "Biraz dinlensen iyi olur.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0093"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "The expression means: It would be good if you rested a little.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: سيكون من الجيد أن تستريحي قليلًا.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Biraz dinlensen iyi olur.⁩ — سيكون من الجيد أن تستريحي قليلًا."
+                },
+                "prerequisite_course_id": "turkish-a2"
+              }
+            },
+            {
+              "id": "tur-a2-u08-l02-ex11",
+              "lesson_id": "tur-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Shall we cancel today's walk?",
+              "options": [
+                "Bugün kendini nasıl hissediyorsun?",
+                "Biraz yorgunum ve başım ağrıyor.",
+                "Biraz dinlensen iyi olur.",
+                "Bugünkü yürüyüşü iptal edelim mi?"
+              ],
+              "correct_answer": "Bugünkü yürüyüşü iptal edelim mi?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0094"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "The expression means: Shall we cancel today's walk?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل نلغي نزهة اليوم؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Bugünkü yürüyüşü iptal edelim mi?⁩ — هل نلغي نزهة اليوم؟"
+                },
+                "prerequisite_course_id": "turkish-a2"
+              }
+            },
+            {
+              "id": "tur-a2-u08-l02-ex12",
+              "lesson_id": "tur-a2-u08-l02",
+              "type": "speak",
+              "question": "Say: Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+              "options": [
+                "Evet, özellikle tarih müzelerini gezmekten hoşlanırım."
+              ],
+              "correct_answer": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/195fc048d4b35d307de15721f14d28bdbab05c9030241533f77f9a1a4447ffe8.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Evet, özellikle tarih müzelerini gezmekten hoşlanırım.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9df8feb648fedc22c495ec4f39846977bea8a8c1aa26bb56d9697da6317ad11e.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                  "voice": "J17lijyP1BHYcM7ld0Rg",
+                  "locale": "tr-TR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "tur-a2-u08-l03",
+          "unit_id": "tur-a2-u08",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "Kullan — Boş zaman ve kültür",
+          "description": "Use the expressions in a short polite conversation. Use -mAyI sevmek to express enjoying an activity and -mAktAn hoşlanmak for liking an activity. The activity takes the appropriate case suffix; keep vowel harmony and buffer y in forms such as yürümeyi.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. استخدم المصدر مع لاحقة المفعول به قبل ⁨sevmek⁩ للتعبير عن محبة نشاط، ومع لاحقة ⁨mAktAn⁩ قبل ⁨ho⁩ş⁨lanmak.⁩ راعِ الانسجام الصوتي وحرف الوصل ⁨y.⁩",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "tur-a2-v0118",
+            "tur-a2-v0119",
+            "tur-a2-v0120"
+          ],
+          "exercises": [
+            {
+              "id": "tur-a2-u08-l03-ex01",
+              "lesson_id": "tur-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Reading relaxes me.",
+              "options": [
+                "Sabah mı, öğleden sonra mı buluşalım?",
+                "Kitap okumak beni dinlendiriyor.",
+                "Yeni bir hobi denemek istiyorum.",
+                "Müze gezmekten hoşlanır mısın?"
+              ],
+              "correct_answer": "Kitap okumak beni dinlendiriyor.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0118"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "The expression matches the situation: Reading relaxes me.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: تساعدني القراءة على الاسترخاء.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Kitap okumak beni dinlendiriyor.⁩ — تساعدني القراءة على الاسترخاء."
+                },
+                "option_audio": [
+                  {
+                    "text": "Sabah mı, öğleden sonra mı buluşalım?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/153640fc053b5fd4521bf6f3ff9c0b81ebc8f2b31f0b35080873d2fe2024ea16.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/432f196fee21d00bfe5423e8e177d82775d7a32dcc49cd3ca0385dfe204ea895.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Kitap okumak beni dinlendiriyor.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/72f702dc02d50e652efbc600fbbed0fe49e8b5301eb2b570f65725657e5a3d74.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/d9ab8d34740a904cbb9a1ac9625123da6d44fb00e6740d39ee5c3feafa88b549.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yeni bir hobi denemek istiyorum.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/beac7db6186e2e0906d78a66e7fc145fcd18d7b2275eca3e6127c1eb0fed623f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/a8c85b34a709f6383cc8a5ddd8cc09fdf4bb5c89e02619e55a207d15676af954.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Müze gezmekten hoşlanır mısın?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4e08d9c283ed1fd5beb38497f8e4bc2bb9b4ddd6c9f4feeba1f15303a5e46810.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1ba9d007f805088fe13374f2065d5d1294b9a92ddbb6c86f707f4baea0adf3be.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l03-ex02",
+              "lesson_id": "tur-a2-u08-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Fotoğraf çekmeyi ve yürümeyi severim.",
+                "Yeni bir hobi denemek istiyorum.",
+                "Olur, yeni şeyler öğrenmeyi severim."
+              ],
+              "correct_answer": "Yeni bir hobi denemek istiyorum.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/beac7db6186e2e0906d78a66e7fc145fcd18d7b2275eca3e6127c1eb0fed623f.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0119"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "The recording says: Yeni bir hobi denemek istiyorum.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Yeni bir hobi denemek istiyorum.⁩ — أريد تجربة هواية جديدة."
+                },
+                "audio_text": "Yeni bir hobi denemek istiyorum.",
+                "transcript": "Yeni bir hobi denemek istiyorum.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/a8c85b34a709f6383cc8a5ddd8cc09fdf4bb5c89e02619e55a207d15676af954.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Yeni bir hobi denemek istiyorum.",
+                  "voice": "J17lijyP1BHYcM7ld0Rg",
+                  "locale": "tr-TR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Fotoğraf çekmeyi ve yürümeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/89c1bffe04bb8a8c729832c84b3d61eba6f9435ac81b46805841da55990e40fe.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/81663ec3d1f3da0e1f8b9de750c51ff553aab928a338c95d95491b41b7167a32.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yeni bir hobi denemek istiyorum.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/beac7db6186e2e0906d78a66e7fc145fcd18d7b2275eca3e6127c1eb0fed623f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/a8c85b34a709f6383cc8a5ddd8cc09fdf4bb5c89e02619e55a207d15676af954.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Olur, yeni şeyler öğrenmeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9099d28895ad2763b962f731077a80a190ab09102e4d1e24bbf48f7d18652f2b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1d03e1c6c3c661bcc1b7ed0184e6ac29242e0f072f2c98c79b51ab3c67c497d9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l03-ex03",
+              "lesson_id": "tur-a2-u08-l03",
+              "type": "fill-blank",
+              "question": "Complete: Biz birlikte yemek yapmayı ___.",
+              "options": [
+                "severiz",
+                "severim",
+                "seversin"
+              ],
+              "correct_answer": "severiz",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0118"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "Correct sentence: Biz birlikte yemek yapmayı severiz.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Biz birlikte yemek yapmayı ___.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Biz birlikte yemek yapmayı severiz.⁩"
+                }
+              }
+            },
+            {
+              "id": "tur-a2-u08-l03-ex04",
+              "lesson_id": "tur-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I like going for walks with my friends.",
+              "options": [
+                "Boş zamanlarında ne yapmayı seversin?",
+                "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                "Arkadaşlarımla yürüyüşe çıkmayı seviyorum."
+              ],
+              "correct_answer": "Arkadaşlarımla yürüyüşe çıkmayı seviyorum.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0120"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "This sentence expresses: I like going for walks with my friends.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أحب الخروج للتنزه مع أصدقائي.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Arkadaşlarımla yürüyüşe çıkmayı seviyorum.⁩ — أحب الخروج للتنزه مع أصدقائي."
+                },
+                "option_audio": [
+                  {
+                    "text": "Boş zamanlarında ne yapmayı seversin?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/bfe3f4d2d09c017efe791782c57e38890f5a778306cf4e8a46de52e5f04e257f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/189e5cd1b81a7e77e56939ba647225fa76d9d4df019fe98e256a63e4d54590bb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/195fc048d4b35d307de15721f14d28bdbab05c9030241533f77f9a1a4447ffe8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9df8feb648fedc22c495ec4f39846977bea8a8c1aa26bb56d9697da6317ad11e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Arkadaşlarımla yürüyüşe çıkmayı seviyorum.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/5f66600ed858e832d98a7ec2b9f49b2b89a510bd20f02c10e3eb2f983679f424.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/299b4d1a139fe9f7d987f7d410e43d8265bbf44fc176ae3dd7e8053ede5362b8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l03-ex05",
+              "lesson_id": "tur-a2-u08-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Kitap okumak beni dinlendiriyor.",
+                "تساعدني القراءة على الاسترخاء.",
+                "Yeni bir hobi denemek istiyorum.",
+                "أريد تجربة هواية جديدة.",
+                "Arkadaşlarımla yürüyüşe çıkmayı seviyorum.",
+                "أحب الخروج للتنزه مع أصدقائي.",
+                "Boş zamanlarında ne yapmayı seversin?",
+                "ماذا تحبين أن تفعلي في وقت فراغك؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0118",
+                  "tur-a2-v0119",
+                  "tur-a2-v0120",
+                  "tur-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Kitap okumak beni dinlendiriyor.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/72f702dc02d50e652efbc600fbbed0fe49e8b5301eb2b570f65725657e5a3d74.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/d9ab8d34740a904cbb9a1ac9625123da6d44fb00e6740d39ee5c3feafa88b549.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yeni bir hobi denemek istiyorum.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/beac7db6186e2e0906d78a66e7fc145fcd18d7b2275eca3e6127c1eb0fed623f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/a8c85b34a709f6383cc8a5ddd8cc09fdf4bb5c89e02619e55a207d15676af954.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Arkadaşlarımla yürüyüşe çıkmayı seviyorum.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/5f66600ed858e832d98a7ec2b9f49b2b89a510bd20f02c10e3eb2f983679f424.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/299b4d1a139fe9f7d987f7d410e43d8265bbf44fc176ae3dd7e8053ede5362b8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Boş zamanlarında ne yapmayı seversin?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/bfe3f4d2d09c017efe791782c57e38890f5a778306cf4e8a46de52e5f04e257f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/189e5cd1b81a7e77e56939ba647225fa76d9d4df019fe98e256a63e4d54590bb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l03-ex06",
+              "lesson_id": "tur-a2-u08-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Olur, yeni şeyler öğrenmeyi severim.",
+                "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                "Boş zamanlarında ne yapmayı seversin?"
+              ],
+              "correct_answer": "Boş zamanlarında ne yapmayı seversin?",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/bfe3f4d2d09c017efe791782c57e38890f5a778306cf4e8a46de52e5f04e257f.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "The speaker uses: Boş zamanlarında ne yapmayı seversin?",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Boş zamanlarında ne yapmayı seversin?⁩ — ماذا تحبين أن تفعلي في وقت فراغك؟"
+                },
+                "audio_text": "Boş zamanlarında ne yapmayı seversin?",
+                "transcript": "Boş zamanlarında ne yapmayı seversin?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/189e5cd1b81a7e77e56939ba647225fa76d9d4df019fe98e256a63e4d54590bb.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Boş zamanlarında ne yapmayı seversin?",
+                  "voice": "J17lijyP1BHYcM7ld0Rg",
+                  "locale": "tr-TR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Olur, yeni şeyler öğrenmeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9099d28895ad2763b962f731077a80a190ab09102e4d1e24bbf48f7d18652f2b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1d03e1c6c3c661bcc1b7ed0184e6ac29242e0f072f2c98c79b51ab3c67c497d9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/fb58c994cdd5199a88a4461ea96766ee4d2d7351806241d2753d8bd873232d3a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/64b5ec5c84a0162067d76928da51b62e8f7687985eeb39f48989d281215eed07.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Boş zamanlarında ne yapmayı seversin?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/bfe3f4d2d09c017efe791782c57e38890f5a778306cf4e8a46de52e5f04e257f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/189e5cd1b81a7e77e56939ba647225fa76d9d4df019fe98e256a63e4d54590bb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l03-ex07",
+              "lesson_id": "tur-a2-u08-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Yeni bir hobi ___ istiyorum.",
+              "options": [
+                "denemekten",
+                "denemeyi",
+                "denemek"
+              ],
+              "correct_answer": "denemek",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0119"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "Correct sentence: Yeni bir hobi denemek istiyorum.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Yeni bir hobi ___ istiyorum.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Yeni bir hobi denemek istiyorum.⁩"
+                }
+              }
+            },
+            {
+              "id": "tur-a2-u08-l03-ex08",
+              "lesson_id": "tur-a2-u08-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Yeni",
+              "options": [
+                "bir",
+                "hobi",
+                "denemek",
+                "istiyorum",
+                "Yeni"
+              ],
+              "correct_answer": "Yeni bir hobi denemek istiyorum",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0119"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "The completed sentence is: Yeni bir hobi denemek istiyorum.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Yeni⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Yeni bir hobi denemek istiyorum.⁩"
+                },
+                "word_order_tokens": [
+                  "Yeni",
+                  "bir",
+                  "hobi",
+                  "denemek",
+                  "istiyorum"
+                ],
+                "accepted": [
+                  "Yeni bir hobi denemek istiyorum."
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l03-ex09",
+              "lesson_id": "tur-a2-u08-l03",
+              "type": "true-false",
+              "question": "Read “Kitap okumak beni dinlendiriyor.”. It means: Reading relaxes me.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0118"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "The target sentence means: Reading relaxes me.",
+                "ar": {
+                  "question": "اقرأ «⁨Kitap okumak beni dinlendiriyor.⁩». معناها: تساعدني القراءة على الاسترخاء.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: تساعدني القراءة على الاسترخاء."
+                }
+              }
+            },
+            {
+              "id": "tur-a2-u08-l03-ex10",
+              "lesson_id": "tur-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: How do you feel today?",
+              "options": [
+                "Biraz yorgunum ve başım ağrıyor.",
+                "Biraz dinlensen iyi olur.",
+                "Bugünkü yürüyüşü iptal edelim mi?",
+                "Bugün kendini nasıl hissediyorsun?"
+              ],
+              "correct_answer": "Bugün kendini nasıl hissediyorsun?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0091"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "The expression means: How do you feel today?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: كيف تشعرين اليوم؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Bugün kendini nasıl hissediyorsun?⁩ — كيف تشعرين اليوم؟"
+                },
+                "prerequisite_course_id": "turkish-a2"
+              }
+            },
+            {
+              "id": "tur-a2-u08-l03-ex11",
+              "lesson_id": "tur-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I am a little tired and my head hurts.",
+              "options": [
+                "Biraz dinlensen iyi olur.",
+                "Bugünkü yürüyüşü iptal edelim mi?",
+                "Bugün kendini nasıl hissediyorsun?",
+                "Biraz yorgunum ve başım ağrıyor."
+              ],
+              "correct_answer": "Biraz yorgunum ve başım ağrıyor.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0092"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "The expression means: I am a little tired and my head hurts.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أنا متعبة قليلًا ويؤلمني رأسي.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Biraz yorgunum ve başım ağrıyor.⁩ — أنا متعبة قليلًا ويؤلمني رأسي."
+                },
+                "prerequisite_course_id": "turkish-a2"
+              }
+            },
+            {
+              "id": "tur-a2-u08-l03-ex12",
+              "lesson_id": "tur-a2-u08-l03",
+              "type": "speak",
+              "question": "Say: Öğleden sonra buluşalım, sabah yüzmeye gideceğim.",
+              "options": [
+                "Öğleden sonra buluşalım, sabah yüzmeye gideceğim."
+              ],
+              "correct_answer": "Öğleden sonra buluşalım, sabah yüzmeye gideceğim.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/ef7b24d1ff928a78f5775f53aae21c399278ec62e46b67a3ed7aaf70aba49178.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0113"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Öğleden sonra buluşalım, sabah yüzmeye gideceğim.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Öğleden sonra buluşalım, sabah yüzmeye gideceğim.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4f118878d4e722a7df3c9cb499bf35a7d4ae8d1ddbdb38ca36630ab4658e15fd.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Öğleden sonra buluşalım, sabah yüzmeye gideceğim.",
+                  "voice": "J17lijyP1BHYcM7ld0Rg",
+                  "locale": "tr-TR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "tur-a2-u08-l04",
+          "unit_id": "tur-a2-u08",
+          "title": "Unit 8 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "Kontrol — Boş zaman ve kültür",
+          "description": "Use the unit language in a mixed practical check. Use -mAyI sevmek to express enjoying an activity and -mAktAn hoşlanmak for liking an activity. The activity takes the appropriate case suffix; keep vowel harmony and buffer y in forms such as yürümeyi.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. استخدم المصدر مع لاحقة المفعول به قبل ⁨sevmek⁩ للتعبير عن محبة نشاط، ومع لاحقة ⁨mAktAn⁩ قبل ⁨ho⁩ş⁨lanmak.⁩ راعِ الانسجام الصوتي وحرف الوصل ⁨y.⁩",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "tur-a2-u08-l04-ex01",
+              "lesson_id": "tur-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: What do you like doing in your free time?",
+              "options": [
+                "Boş zamanlarında ne yapmayı seversin?",
+                "Fotoğraf çekmeyi ve yürümeyi severim.",
+                "Olur, yeni şeyler öğrenmeyi severim.",
+                "O, kalabalık yerlerde vakit geçirmeyi sevmez."
+              ],
+              "correct_answer": "Boş zamanlarında ne yapmayı seversin?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "The expression matches the situation: What do you like doing in your free time?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: ماذا تحبين أن تفعلي في وقت فراغك؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Boş zamanlarında ne yapmayı seversin?⁩ — ماذا تحبين أن تفعلي في وقت فراغك؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Boş zamanlarında ne yapmayı seversin?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/bfe3f4d2d09c017efe791782c57e38890f5a778306cf4e8a46de52e5f04e257f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/189e5cd1b81a7e77e56939ba647225fa76d9d4df019fe98e256a63e4d54590bb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Fotoğraf çekmeyi ve yürümeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/89c1bffe04bb8a8c729832c84b3d61eba6f9435ac81b46805841da55990e40fe.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/81663ec3d1f3da0e1f8b9de750c51ff553aab928a338c95d95491b41b7167a32.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Olur, yeni şeyler öğrenmeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9099d28895ad2763b962f731077a80a190ab09102e4d1e24bbf48f7d18652f2b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1d03e1c6c3c661bcc1b7ed0184e6ac29242e0f072f2c98c79b51ab3c67c497d9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/fb58c994cdd5199a88a4461ea96766ee4d2d7351806241d2753d8bd873232d3a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/64b5ec5c84a0162067d76928da51b62e8f7687985eeb39f48989d281215eed07.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l04-ex02",
+              "lesson_id": "tur-a2-u08-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Sabah mı, öğleden sonra mı buluşalım?",
+                "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                "Biz birlikte yemek yapmayı severiz."
+              ],
+              "correct_answer": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/195fc048d4b35d307de15721f14d28bdbab05c9030241533f77f9a1a4447ffe8.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "The recording says: Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Evet, özellikle tarih müzelerini gezmekten hoşlanırım.⁩ — نعم، أستمتع خصوصًا بزيارة متاحف التاريخ."
+                },
+                "audio_text": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                "transcript": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9df8feb648fedc22c495ec4f39846977bea8a8c1aa26bb56d9697da6317ad11e.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                  "voice": "J17lijyP1BHYcM7ld0Rg",
+                  "locale": "tr-TR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Sabah mı, öğleden sonra mı buluşalım?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/153640fc053b5fd4521bf6f3ff9c0b81ebc8f2b31f0b35080873d2fe2024ea16.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/432f196fee21d00bfe5423e8e177d82775d7a32dcc49cd3ca0385dfe204ea895.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/195fc048d4b35d307de15721f14d28bdbab05c9030241533f77f9a1a4447ffe8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9df8feb648fedc22c495ec4f39846977bea8a8c1aa26bb56d9697da6317ad11e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Biz birlikte yemek yapmayı severiz.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9de31a9084ba846c684424da025aa5606aae2cb3138d58d973155f85acbdf00b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1551664d1148e40529fea07523360d34752368711cf125a2f5d05eaa78e42495.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l04-ex03",
+              "lesson_id": "tur-a2-u08-l04",
+              "type": "fill-blank",
+              "question": "Complete: Yeni bir hobi ___ istiyorum.",
+              "options": [
+                "denemek",
+                "denemeyi",
+                "denemekten"
+              ],
+              "correct_answer": "denemek",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "Correct sentence: Yeni bir hobi denemek istiyorum.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Yeni bir hobi ___ istiyorum.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Yeni bir hobi denemek istiyorum.⁩"
+                }
+              }
+            },
+            {
+              "id": "tur-a2-u08-l04-ex04",
+              "lesson_id": "tur-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Sure, I like learning new things.",
+              "options": [
+                "Sabah mı, öğleden sonra mı buluşalım?",
+                "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                "Olur, yeni şeyler öğrenmeyi severim."
+              ],
+              "correct_answer": "Olur, yeni şeyler öğrenmeyi severim.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0111"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "This sentence expresses: Sure, I like learning new things.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: حسنًا، أحب تعلّم أشياء جديدة.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Olur, yeni şeyler öğrenmeyi severim.⁩ — حسنًا، أحب تعلّم أشياء جديدة."
+                },
+                "option_audio": [
+                  {
+                    "text": "Sabah mı, öğleden sonra mı buluşalım?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/153640fc053b5fd4521bf6f3ff9c0b81ebc8f2b31f0b35080873d2fe2024ea16.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/432f196fee21d00bfe5423e8e177d82775d7a32dcc49cd3ca0385dfe204ea895.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/fb58c994cdd5199a88a4461ea96766ee4d2d7351806241d2753d8bd873232d3a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/64b5ec5c84a0162067d76928da51b62e8f7687985eeb39f48989d281215eed07.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Olur, yeni şeyler öğrenmeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9099d28895ad2763b962f731077a80a190ab09102e4d1e24bbf48f7d18652f2b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1d03e1c6c3c661bcc1b7ed0184e6ac29242e0f072f2c98c79b51ab3c67c497d9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l04-ex05",
+              "lesson_id": "tur-a2-u08-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Boş zamanlarında ne yapmayı seversin?",
+                "ماذا تحبين أن تفعلي في وقت فراغك؟",
+                "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                "نعم، أستمتع خصوصًا بزيارة متاحف التاريخ.",
+                "Olur, yeni şeyler öğrenmeyi severim.",
+                "حسنًا، أحب تعلّم أشياء جديدة.",
+                "Ben sakin müzik dinlemekten hoşlanırım.",
+                "أستمتع بالاستماع إلى الموسيقى الهادئة."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0106",
+                  "tur-a2-v0109",
+                  "tur-a2-v0111",
+                  "tur-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Boş zamanlarında ne yapmayı seversin?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/bfe3f4d2d09c017efe791782c57e38890f5a778306cf4e8a46de52e5f04e257f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/189e5cd1b81a7e77e56939ba647225fa76d9d4df019fe98e256a63e4d54590bb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/195fc048d4b35d307de15721f14d28bdbab05c9030241533f77f9a1a4447ffe8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9df8feb648fedc22c495ec4f39846977bea8a8c1aa26bb56d9697da6317ad11e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Olur, yeni şeyler öğrenmeyi severim.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9099d28895ad2763b962f731077a80a190ab09102e4d1e24bbf48f7d18652f2b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1d03e1c6c3c661bcc1b7ed0184e6ac29242e0f072f2c98c79b51ab3c67c497d9.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ben sakin müzik dinlemekten hoşlanırım.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/f527da4dd8db10537e41ccd4ab5dc6abf836b80f21bbf45aa231c57f114041c3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/aa89e3da2d9c3438dcbc56a0688375e8bb1071f94b097ba5af6069cf10b74bec.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l04-ex06",
+              "lesson_id": "tur-a2-u08-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Yeni bir hobi denemek istiyorum.",
+                "Müze gezmekten hoşlanır mısın?",
+                "Ben sakin müzik dinlemekten hoşlanırım."
+              ],
+              "correct_answer": "Ben sakin müzik dinlemekten hoşlanırım.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/f527da4dd8db10537e41ccd4ab5dc6abf836b80f21bbf45aa231c57f114041c3.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "The speaker uses: Ben sakin müzik dinlemekten hoşlanırım.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Ben sakin müzik dinlemekten hoşlanırım.⁩ — أستمتع بالاستماع إلى الموسيقى الهادئة."
+                },
+                "audio_text": "Ben sakin müzik dinlemekten hoşlanırım.",
+                "transcript": "Ben sakin müzik dinlemekten hoşlanırım.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/aa89e3da2d9c3438dcbc56a0688375e8bb1071f94b097ba5af6069cf10b74bec.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Ben sakin müzik dinlemekten hoşlanırım.",
+                  "voice": "J17lijyP1BHYcM7ld0Rg",
+                  "locale": "tr-TR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Yeni bir hobi denemek istiyorum.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/beac7db6186e2e0906d78a66e7fc145fcd18d7b2275eca3e6127c1eb0fed623f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/a8c85b34a709f6383cc8a5ddd8cc09fdf4bb5c89e02619e55a207d15676af954.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Müze gezmekten hoşlanır mısın?",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4e08d9c283ed1fd5beb38497f8e4bc2bb9b4ddd6c9f4feeba1f15303a5e46810.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1ba9d007f805088fe13374f2065d5d1294b9a92ddbb6c86f707f4baea0adf3be.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ben sakin müzik dinlemekten hoşlanırım.",
+                    "lang": "tr-TR",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/f527da4dd8db10537e41ccd4ab5dc6abf836b80f21bbf45aa231c57f114041c3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/aa89e3da2d9c3438dcbc56a0688375e8bb1071f94b097ba5af6069cf10b74bec.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l04-ex07",
+              "lesson_id": "tur-a2-u08-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Fotoğraf ___ severim.",
+              "options": [
+                "çekmekten",
+                "çekmeye",
+                "çekmeyi"
+              ],
+              "correct_answer": "çekmeyi",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "Correct sentence: Fotoğraf çekmeyi severim.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Fotoğraf ___ severim.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Fotoğraf çekmeyi severim.⁩"
+                }
+              }
+            },
+            {
+              "id": "tur-a2-u08-l04-ex08",
+              "lesson_id": "tur-a2-u08-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Arkadaşlarımla",
+              "options": [
+                "yürüyüşe",
+                "çıkmayı",
+                "seviyorum",
+                "Arkadaşlarımla"
+              ],
+              "correct_answer": "Arkadaşlarımla yürüyüşe çıkmayı seviyorum",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0120"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "The completed sentence is: Arkadaşlarımla yürüyüşe çıkmayı seviyorum.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Arkadaşlarımla⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Arkadaşlarımla yürüyüşe çıkmayı seviyorum.⁩"
+                },
+                "word_order_tokens": [
+                  "Arkadaşlarımla",
+                  "yürüyüşe",
+                  "çıkmayı",
+                  "seviyorum"
+                ],
+                "accepted": [
+                  "Arkadaşlarımla yürüyüşe çıkmayı seviyorum."
+                ]
+              }
+            },
+            {
+              "id": "tur-a2-u08-l04-ex09",
+              "lesson_id": "tur-a2-u08-l04",
+              "type": "true-false",
+              "question": "Read “Boş zamanlarında ne yapmayı seversin?”. It means: I enjoy listening to calm music.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "The target sentence means: What do you like doing in your free time?",
+                "ar": {
+                  "question": "اقرأ «⁨Bo⁩ş ⁨zamanlar⁩ı⁨nda ne yapmay⁩ı ⁨seversin?⁩». معناها: أستمتع بالاستماع إلى الموسيقى الهادئة.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: ماذا تحبين أن تفعلي في وقت فراغك؟"
+                }
+              }
+            },
+            {
+              "id": "tur-a2-u08-l04-ex10",
+              "lesson_id": "tur-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: It would be good if you rested a little.",
+              "options": [
+                "Bugünkü yürüyüşü iptal edelim mi?",
+                "Bugün kendini nasıl hissediyorsun?",
+                "Biraz yorgunum ve başım ağrıyor.",
+                "Biraz dinlensen iyi olur."
+              ],
+              "correct_answer": "Biraz dinlensen iyi olur.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0093"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd2",
+                "feedback": "The expression means: It would be good if you rested a little.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: سيكون من الجيد أن تستريحي قليلًا.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Biraz dinlensen iyi olur.⁩ — سيكون من الجيد أن تستريحي قليلًا."
+                },
+                "prerequisite_course_id": "turkish-a2"
+              }
+            },
+            {
+              "id": "tur-a2-u08-l04-ex11",
+              "lesson_id": "tur-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Shall we cancel today's walk?",
+              "options": [
+                "Bugün kendini nasıl hissediyorsun?",
+                "Biraz yorgunum ve başım ağrıyor.",
+                "Biraz dinlensen iyi olur.",
+                "Bugünkü yürüyüşü iptal edelim mi?"
+              ],
+              "correct_answer": "Bugünkü yürüyüşü iptal edelim mi?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0094"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "tur-a2-u08-cd3",
+                "feedback": "The expression means: Shall we cancel today's walk?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل نلغي نزهة اليوم؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Bugünkü yürüyüşü iptal edelim mi?⁩ — هل نلغي نزهة اليوم؟"
+                },
+                "prerequisite_course_id": "turkish-a2"
+              }
+            },
+            {
+              "id": "tur-a2-u08-l04-ex12",
+              "lesson_id": "tur-a2-u08-l04",
+              "type": "speak",
+              "question": "Say: Arkadaşlarımla yürüyüşe çıkmayı seviyorum.",
+              "options": [
+                "Arkadaşlarımla yürüyüşe çıkmayı seviyorum."
+              ],
+              "correct_answer": "Arkadaşlarımla yürüyüşe çıkmayı seviyorum.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/5f66600ed858e832d98a7ec2b9f49b2b89a510bd20f02c10e3eb2f983679f424.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "tr-TR",
+                "vocab_ids": [
+                  "tur-a2-v0120"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "tur-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Arkadaşlarımla yürüyüşe çıkmayı seviyorum.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Arkadaşlarımla yürüyüşe çıkmayı seviyorum.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/299b4d1a139fe9f7d987f7d410e43d8265bbf44fc176ae3dd7e8053ede5362b8.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Arkadaşlarımla yürüyüşe çıkmayı seviyorum.",
+                  "voice": "J17lijyP1BHYcM7ld0Rg",
+                  "locale": "tr-TR",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "tur-a2-v0091",
+        "tur-a2-v0092",
+        "tur-a2-v0093",
+        "tur-a2-v0094"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "tur-a2-v0106",
+      "course_id": "turkish-a2",
+      "word": "Boş zamanlarında ne yapmayı seversin?",
+      "translation": "What do you like doing in your free time?",
+      "translation_ar": "ماذا تحبين أن تفعلي في وقت فراغك؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Boş zamanlarında ne yapmayı seversin?",
+      "example_translation": "What do you like doing in your free time?",
+      "example_translation_ar": "ماذا تحبين أن تفعلي في وقت فراغك؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/bfe3f4d2d09c017efe791782c57e38890f5a778306cf4e8a46de52e5f04e257f.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 106,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/189e5cd1b81a7e77e56939ba647225fa76d9d4df019fe98e256a63e4d54590bb.mp3"
+    },
+    {
+      "id": "tur-a2-v0107",
+      "course_id": "turkish-a2",
+      "word": "Fotoğraf çekmeyi ve yürümeyi severim.",
+      "translation": "I like taking photos and walking.",
+      "translation_ar": "أحب التصوير والمشي.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Fotoğraf çekmeyi ve yürümeyi severim.",
+      "example_translation": "I like taking photos and walking.",
+      "example_translation_ar": "أحب التصوير والمشي.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/89c1bffe04bb8a8c729832c84b3d61eba6f9435ac81b46805841da55990e40fe.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 107,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/81663ec3d1f3da0e1f8b9de750c51ff553aab928a338c95d95491b41b7167a32.mp3"
+    },
+    {
+      "id": "tur-a2-v0108",
+      "course_id": "turkish-a2",
+      "word": "Müze gezmekten hoşlanır mısın?",
+      "translation": "Do you enjoy visiting museums?",
+      "translation_ar": "هل تستمتعين بزيارة المتاحف؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Müze gezmekten hoşlanır mısın?",
+      "example_translation": "Do you enjoy visiting museums?",
+      "example_translation_ar": "هل تستمتعين بزيارة المتاحف؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4e08d9c283ed1fd5beb38497f8e4bc2bb9b4ddd6c9f4feeba1f15303a5e46810.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 108,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1ba9d007f805088fe13374f2065d5d1294b9a92ddbb6c86f707f4baea0adf3be.mp3"
+    },
+    {
+      "id": "tur-a2-v0109",
+      "course_id": "turkish-a2",
+      "word": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+      "translation": "Yes, I especially enjoy visiting history museums.",
+      "translation_ar": "نعم، أستمتع خصوصًا بزيارة متاحف التاريخ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+      "example_translation": "Yes, I especially enjoy visiting history museums.",
+      "example_translation_ar": "نعم، أستمتع خصوصًا بزيارة متاحف التاريخ.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/195fc048d4b35d307de15721f14d28bdbab05c9030241533f77f9a1a4447ffe8.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 109,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9df8feb648fedc22c495ec4f39846977bea8a8c1aa26bb56d9697da6317ad11e.mp3"
+    },
+    {
+      "id": "tur-a2-v0110",
+      "course_id": "turkish-a2",
+      "word": "Bu hafta sonu birlikte bir sergiye gidelim mi?",
+      "translation": "Shall we go to an exhibition together this weekend?",
+      "translation_ar": "هل نذهب إلى معرض معًا في عطلة نهاية الأسبوع؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Bu hafta sonu birlikte bir sergiye gidelim mi?",
+      "example_translation": "Shall we go to an exhibition together this weekend?",
+      "example_translation_ar": "هل نذهب إلى معرض معًا في عطلة نهاية الأسبوع؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/e4013a2289bc98e3f8f38302f8741971789b90297388833e6cc767fd3121463e.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 110,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/84fd437be524909af1f6e087ebcee31f4244b57d190078941ee2dea81c281a7e.mp3"
+    },
+    {
+      "id": "tur-a2-v0111",
+      "course_id": "turkish-a2",
+      "word": "Olur, yeni şeyler öğrenmeyi severim.",
+      "translation": "Sure, I like learning new things.",
+      "translation_ar": "حسنًا، أحب تعلّم أشياء جديدة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Olur, yeni şeyler öğrenmeyi severim.",
+      "example_translation": "Sure, I like learning new things.",
+      "example_translation_ar": "حسنًا، أحب تعلّم أشياء جديدة.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9099d28895ad2763b962f731077a80a190ab09102e4d1e24bbf48f7d18652f2b.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 111,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1d03e1c6c3c661bcc1b7ed0184e6ac29242e0f072f2c98c79b51ab3c67c497d9.mp3"
+    },
+    {
+      "id": "tur-a2-v0112",
+      "course_id": "turkish-a2",
+      "word": "Sabah mı, öğleden sonra mı buluşalım?",
+      "translation": "Shall we meet in the morning or the afternoon?",
+      "translation_ar": "هل نلتقي صباحًا أم بعد الظهر؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sabah mı, öğleden sonra mı buluşalım?",
+      "example_translation": "Shall we meet in the morning or the afternoon?",
+      "example_translation_ar": "هل نلتقي صباحًا أم بعد الظهر؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/153640fc053b5fd4521bf6f3ff9c0b81ebc8f2b31f0b35080873d2fe2024ea16.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 112,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/432f196fee21d00bfe5423e8e177d82775d7a32dcc49cd3ca0385dfe204ea895.mp3"
+    },
+    {
+      "id": "tur-a2-v0113",
+      "course_id": "turkish-a2",
+      "word": "Öğleden sonra buluşalım, sabah yüzmeye gideceğim.",
+      "translation": "Let's meet in the afternoon; I will go swimming in the morning.",
+      "translation_ar": "لنلتقِ بعد الظهر، سأذهب للسباحة صباحًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Öğleden sonra buluşalım, sabah yüzmeye gideceğim.",
+      "example_translation": "Let's meet in the afternoon; I will go swimming in the morning.",
+      "example_translation_ar": "لنلتقِ بعد الظهر، سأذهب للسباحة صباحًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/ef7b24d1ff928a78f5775f53aae21c399278ec62e46b67a3ed7aaf70aba49178.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 113,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4f118878d4e722a7df3c9cb499bf35a7d4ae8d1ddbdb38ca36630ab4658e15fd.mp3"
+    },
+    {
+      "id": "tur-a2-v0114",
+      "course_id": "turkish-a2",
+      "word": "Ben sakin müzik dinlemekten hoşlanırım.",
+      "translation": "I enjoy listening to calm music.",
+      "translation_ar": "أستمتع بالاستماع إلى الموسيقى الهادئة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ben sakin müzik dinlemekten hoşlanırım.",
+      "example_translation": "I enjoy listening to calm music.",
+      "example_translation_ar": "أستمتع بالاستماع إلى الموسيقى الهادئة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/f527da4dd8db10537e41ccd4ab5dc6abf836b80f21bbf45aa231c57f114041c3.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 114,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/aa89e3da2d9c3438dcbc56a0688375e8bb1071f94b097ba5af6069cf10b74bec.mp3"
+    },
+    {
+      "id": "tur-a2-v0115",
+      "course_id": "turkish-a2",
+      "word": "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+      "translation": "She does not like spending time in crowded places.",
+      "translation_ar": "لا تحب قضاء الوقت في الأماكن المزدحمة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "O, kalabalık yerlerde vakit geçirmeyi sevmez.",
+      "example_translation": "She does not like spending time in crowded places.",
+      "example_translation_ar": "لا تحب قضاء الوقت في الأماكن المزدحمة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/fb58c994cdd5199a88a4461ea96766ee4d2d7351806241d2753d8bd873232d3a.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 115,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/64b5ec5c84a0162067d76928da51b62e8f7687985eeb39f48989d281215eed07.mp3"
+    },
+    {
+      "id": "tur-a2-v0116",
+      "course_id": "turkish-a2",
+      "word": "Biz birlikte yemek yapmayı severiz.",
+      "translation": "We like cooking together.",
+      "translation_ar": "نحب الطبخ معًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Biz birlikte yemek yapmayı severiz.",
+      "example_translation": "We like cooking together.",
+      "example_translation_ar": "نحب الطبخ معًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9de31a9084ba846c684424da025aa5606aae2cb3138d58d973155f85acbdf00b.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 116,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1551664d1148e40529fea07523360d34752368711cf125a2f5d05eaa78e42495.mp3"
+    },
+    {
+      "id": "tur-a2-v0117",
+      "course_id": "turkish-a2",
+      "word": "Sen hangi sporu yapmaktan hoşlanırsın?",
+      "translation": "Which sport do you enjoy doing?",
+      "translation_ar": "ما الرياضة التي تستمتع بممارستها؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sen hangi sporu yapmaktan hoşlanırsın?",
+      "example_translation": "Which sport do you enjoy doing?",
+      "example_translation_ar": "ما الرياضة التي تستمتع بممارستها؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/a5421a6b9d89648671efabd7e3df5d79ff7c1165797c7b2298098044eb9c9f7e.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 117,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/c5dd1776e28af775aa7855d584cd99aa9e6a05f43c088d177eb26f6723681e81.mp3"
+    },
+    {
+      "id": "tur-a2-v0118",
+      "course_id": "turkish-a2",
+      "word": "Kitap okumak beni dinlendiriyor.",
+      "translation": "Reading relaxes me.",
+      "translation_ar": "تساعدني القراءة على الاسترخاء.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Kitap okumak beni dinlendiriyor.",
+      "example_translation": "Reading relaxes me.",
+      "example_translation_ar": "تساعدني القراءة على الاسترخاء.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/72f702dc02d50e652efbc600fbbed0fe49e8b5301eb2b570f65725657e5a3d74.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 118,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/d9ab8d34740a904cbb9a1ac9625123da6d44fb00e6740d39ee5c3feafa88b549.mp3"
+    },
+    {
+      "id": "tur-a2-v0119",
+      "course_id": "turkish-a2",
+      "word": "Yeni bir hobi denemek istiyorum.",
+      "translation": "I want to try a new hobby.",
+      "translation_ar": "أريد تجربة هواية جديدة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yeni bir hobi denemek istiyorum.",
+      "example_translation": "I want to try a new hobby.",
+      "example_translation_ar": "أريد تجربة هواية جديدة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/beac7db6186e2e0906d78a66e7fc145fcd18d7b2275eca3e6127c1eb0fed623f.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 119,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/a8c85b34a709f6383cc8a5ddd8cc09fdf4bb5c89e02619e55a207d15676af954.mp3"
+    },
+    {
+      "id": "tur-a2-v0120",
+      "course_id": "turkish-a2",
+      "word": "Arkadaşlarımla yürüyüşe çıkmayı seviyorum.",
+      "translation": "I like going for walks with my friends.",
+      "translation_ar": "أحب الخروج للتنزه مع أصدقائي.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Arkadaşlarımla yürüyüşe çıkmayı seviyorum.",
+      "example_translation": "I like going for walks with my friends.",
+      "example_translation_ar": "أحب الخروج للتنزه مع أصدقائي.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/5f66600ed858e832d98a7ec2b9f49b2b89a510bd20f02c10e3eb2f983679f424.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 120,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/299b4d1a139fe9f7d987f7d410e43d8265bbf44fc176ae3dd7e8053ede5362b8.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "tur-a2-u08-gb",
+    "unit_id": "tur-a2-u08",
+    "title": "Leisure and Culture — A2",
+    "title_ar": "الترفيه والثقافة — A2",
+    "grammar_notes": "Use -mAyI sevmek to express enjoying an activity and -mAktAn hoşlanmak for liking an activity. The activity takes the appropriate case suffix; keep vowel harmony and buffer y in forms such as yürümeyi.\n\nExamples\nFotoğraf çekmeyi ve yürümeyi severim. — I like taking photos and walking. — أحب التصوير والمشي.\nEvet, özellikle tarih müzelerini gezmekten hoşlanırım. — Yes, I especially enjoy visiting history museums. — نعم، أستمتع خصوصًا بزيارة متاحف التاريخ.\nBen sakin müzik dinlemekten hoşlanırım. — I enjoy listening to calm music. — أستمتع بالاستماع إلى الموسيقى الهادئة.\nO, kalabalık yerlerde vakit geçirmeyi sevmez. — She does not like spending time in crowded places. — لا تحب قضاء الوقت في الأماكن المزدحمة.\nKitap okumak beni dinlendiriyor. — Reading relaxes me. — تساعدني القراءة على الاسترخاء.\nArkadaşlarımla yürüyüşe çıkmayı seviyorum. — I like going for walks with my friends. — أحب الخروج للتنزه مع أصدقائي.\n\nPractice\nRead the situation, identify the speaker and time, then select the form. Practise the dialogue with a partner and change one detail.",
+    "grammar_notes_ar": "استخدم المصدر مع لاحقة المفعول به قبل ⁨sevmek⁩ للتعبير عن محبة نشاط، ومع لاحقة ⁨mAktAn⁩ قبل ⁨ho⁩ş⁨lanmak.⁩ راعِ الانسجام الصوتي وحرف الوصل ⁨y.⁩\n\nأمثلة\n⁨Foto⁩ğ⁨raf⁩ ç⁨ekmeyi ve y⁩ü⁨r⁩ü⁨meyi severim.⁩ — أحب التصوير والمشي.\n⁨Evet,⁩ ö⁨zellikle tarih m⁩ü⁨zelerini gezmekten ho⁩ş⁨lan⁩ı⁨r⁩ı⁨m.⁩ — نعم، أستمتع خصوصًا بزيارة متاحف التاريخ.\n⁨Ben sakin m⁩ü⁨zik dinlemekten ho⁩ş⁨lan⁩ı⁨r⁩ı⁨m.⁩ — أستمتع بالاستماع إلى الموسيقى الهادئة.\n⁨O, kalabal⁩ı⁨k yerlerde vakit ge⁩ç⁨irmeyi sevmez.⁩ — لا تحب قضاء الوقت في الأماكن المزدحمة.\n⁨Kitap okumak beni dinlendiriyor.⁩ — تساعدني القراءة على الاسترخاء.\n⁨Arkada⁩ş⁨lar⁩ı⁨mla y⁩ü⁨r⁩ü⁨y⁩üş⁨e⁩ çı⁨kmay⁩ı ⁨seviyorum.⁩ — أحب الخروج للتنزه مع أصدقائي.\n\nللتدرّب\nاقرأ الموقف وحدّد المتحدّث والزمن ثم اختر الصيغة. تدرّب على الحوار مع زميل وغيّر تفصيلًا واحدًا.",
+    "key_phrases": [
+      {
+        "phrase": "Boş zamanlarında ne yapmayı seversin?",
+        "translation": "What do you like doing in your free time?",
+        "translation_ar": "ماذا تحبين أن تفعلي في وقت فراغك؟",
+        "lang": "tr-TR",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/bfe3f4d2d09c017efe791782c57e38890f5a778306cf4e8a46de52e5f04e257f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/189e5cd1b81a7e77e56939ba647225fa76d9d4df019fe98e256a63e4d54590bb.mp3"
+      },
+      {
+        "phrase": "Fotoğraf çekmeyi ve yürümeyi severim.",
+        "translation": "I like taking photos and walking.",
+        "translation_ar": "أحب التصوير والمشي.",
+        "lang": "tr-TR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An artist palette representing leisure and culture.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/89c1bffe04bb8a8c729832c84b3d61eba6f9435ac81b46805841da55990e40fe.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/81663ec3d1f3da0e1f8b9de750c51ff553aab928a338c95d95491b41b7167a32.mp3"
+      },
+      {
+        "phrase": "Müze gezmekten hoşlanır mısın?",
+        "translation": "Do you enjoy visiting museums?",
+        "translation_ar": "هل تستمتعين بزيارة المتاحف؟",
+        "lang": "tr-TR",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4e08d9c283ed1fd5beb38497f8e4bc2bb9b4ddd6c9f4feeba1f15303a5e46810.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1ba9d007f805088fe13374f2065d5d1294b9a92ddbb6c86f707f4baea0adf3be.mp3"
+      },
+      {
+        "phrase": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+        "translation": "Yes, I especially enjoy visiting history museums.",
+        "translation_ar": "نعم، أستمتع خصوصًا بزيارة متاحف التاريخ.",
+        "lang": "tr-TR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An artist palette representing leisure and culture.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/195fc048d4b35d307de15721f14d28bdbab05c9030241533f77f9a1a4447ffe8.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9df8feb648fedc22c495ec4f39846977bea8a8c1aa26bb56d9697da6317ad11e.mp3"
+      },
+      {
+        "phrase": "Bu hafta sonu birlikte bir sergiye gidelim mi?",
+        "translation": "Shall we go to an exhibition together this weekend?",
+        "translation_ar": "هل نذهب إلى معرض معًا في عطلة نهاية الأسبوع؟",
+        "lang": "tr-TR",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/e4013a2289bc98e3f8f38302f8741971789b90297388833e6cc767fd3121463e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/84fd437be524909af1f6e087ebcee31f4244b57d190078941ee2dea81c281a7e.mp3"
+      },
+      {
+        "phrase": "Olur, yeni şeyler öğrenmeyi severim.",
+        "translation": "Sure, I like learning new things.",
+        "translation_ar": "حسنًا، أحب تعلّم أشياء جديدة.",
+        "lang": "tr-TR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An artist palette representing leisure and culture.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9099d28895ad2763b962f731077a80a190ab09102e4d1e24bbf48f7d18652f2b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1d03e1c6c3c661bcc1b7ed0184e6ac29242e0f072f2c98c79b51ab3c67c497d9.mp3"
+      },
+      {
+        "phrase": "Sabah mı, öğleden sonra mı buluşalım?",
+        "translation": "Shall we meet in the morning or the afternoon?",
+        "translation_ar": "هل نلتقي صباحًا أم بعد الظهر؟",
+        "lang": "tr-TR",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/153640fc053b5fd4521bf6f3ff9c0b81ebc8f2b31f0b35080873d2fe2024ea16.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/432f196fee21d00bfe5423e8e177d82775d7a32dcc49cd3ca0385dfe204ea895.mp3"
+      },
+      {
+        "phrase": "Öğleden sonra buluşalım, sabah yüzmeye gideceğim.",
+        "translation": "Let's meet in the afternoon; I will go swimming in the morning.",
+        "translation_ar": "لنلتقِ بعد الظهر، سأذهب للسباحة صباحًا.",
+        "lang": "tr-TR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An artist palette representing leisure and culture.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/ef7b24d1ff928a78f5775f53aae21c399278ec62e46b67a3ed7aaf70aba49178.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4f118878d4e722a7df3c9cb499bf35a7d4ae8d1ddbdb38ca36630ab4658e15fd.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "Boş zamanlarında ne yapmayı seversin?",
+        "translation": "ماذا تحبين أن تفعلي في وقت فراغك؟",
+        "translation_ar": "ماذا تحبين أن تفعلي في وقت فراغك؟",
+        "lang": "tr-TR",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/bfe3f4d2d09c017efe791782c57e38890f5a778306cf4e8a46de52e5f04e257f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/189e5cd1b81a7e77e56939ba647225fa76d9d4df019fe98e256a63e4d54590bb.mp3"
+      },
+      {
+        "phrase": "Fotoğraf çekmeyi ve yürümeyi severim.",
+        "translation": "أحب التصوير والمشي.",
+        "translation_ar": "أحب التصوير والمشي.",
+        "lang": "tr-TR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/89c1bffe04bb8a8c729832c84b3d61eba6f9435ac81b46805841da55990e40fe.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/81663ec3d1f3da0e1f8b9de750c51ff553aab928a338c95d95491b41b7167a32.mp3"
+      },
+      {
+        "phrase": "Müze gezmekten hoşlanır mısın?",
+        "translation": "هل تستمتعين بزيارة المتاحف؟",
+        "translation_ar": "هل تستمتعين بزيارة المتاحف؟",
+        "lang": "tr-TR",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4e08d9c283ed1fd5beb38497f8e4bc2bb9b4ddd6c9f4feeba1f15303a5e46810.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1ba9d007f805088fe13374f2065d5d1294b9a92ddbb6c86f707f4baea0adf3be.mp3"
+      },
+      {
+        "phrase": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+        "translation": "نعم، أستمتع خصوصًا بزيارة متاحف التاريخ.",
+        "translation_ar": "نعم، أستمتع خصوصًا بزيارة متاحف التاريخ.",
+        "lang": "tr-TR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/195fc048d4b35d307de15721f14d28bdbab05c9030241533f77f9a1a4447ffe8.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9df8feb648fedc22c495ec4f39846977bea8a8c1aa26bb56d9697da6317ad11e.mp3"
+      },
+      {
+        "phrase": "Bu hafta sonu birlikte bir sergiye gidelim mi?",
+        "translation": "هل نذهب إلى معرض معًا في عطلة نهاية الأسبوع؟",
+        "translation_ar": "هل نذهب إلى معرض معًا في عطلة نهاية الأسبوع؟",
+        "lang": "tr-TR",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/e4013a2289bc98e3f8f38302f8741971789b90297388833e6cc767fd3121463e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/84fd437be524909af1f6e087ebcee31f4244b57d190078941ee2dea81c281a7e.mp3"
+      },
+      {
+        "phrase": "Olur, yeni şeyler öğrenmeyi severim.",
+        "translation": "حسنًا، أحب تعلّم أشياء جديدة.",
+        "translation_ar": "حسنًا، أحب تعلّم أشياء جديدة.",
+        "lang": "tr-TR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/9099d28895ad2763b962f731077a80a190ab09102e4d1e24bbf48f7d18652f2b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1d03e1c6c3c661bcc1b7ed0184e6ac29242e0f072f2c98c79b51ab3c67c497d9.mp3"
+      },
+      {
+        "phrase": "Sabah mı, öğleden sonra mı buluşalım?",
+        "translation": "هل نلتقي صباحًا أم بعد الظهر؟",
+        "translation_ar": "هل نلتقي صباحًا أم بعد الظهر؟",
+        "lang": "tr-TR",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/153640fc053b5fd4521bf6f3ff9c0b81ebc8f2b31f0b35080873d2fe2024ea16.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/432f196fee21d00bfe5423e8e177d82775d7a32dcc49cd3ca0385dfe204ea895.mp3"
+      },
+      {
+        "phrase": "Öğleden sonra buluşalım, sabah yüzmeye gideceğim.",
+        "translation": "لنلتقِ بعد الظهر، سأذهب للسباحة صباحًا.",
+        "translation_ar": "لنلتقِ بعد الظهر، سأذهب للسباحة صباحًا.",
+        "lang": "tr-TR",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/ef7b24d1ff928a78f5775f53aae21c399278ec62e46b67a3ed7aaf70aba49178.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4f118878d4e722a7df3c9cb499bf35a7d4ae8d1ddbdb38ca36630ab4658e15fd.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "title": "Leisure and Culture",
+        "text": "Connect the new pattern with familiar everyday language.",
+        "image_alt": "An artist palette representing leisure and culture."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "title": "الترفيه والثقافة",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ]
+  },
+  "story": {
+    "id": "read-tur-a2-u08-01",
+    "title": "Leisure and Culture: A Practical Conversation",
+    "title_ar": "الترفيه والثقافة: حوار عملي",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+    "cast": [
+      {
+        "name": "Adam",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "J17lijyP1BHYcM7ld0Rg"
+      },
+      {
+        "name": "Elif",
+        "age": 28,
+        "voice_index": 1,
+        "voice_id": "oPC5I9GKjMReiaM29gjY"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-tur-a2-u08-01-ln01",
+        "speaker": "Adam",
+        "text": "Boş zamanlarında ne yapmayı seversin?",
+        "translation": "ماذا تحبين أن تفعلي في وقت فراغك؟",
+        "translation_en": "What do you like doing in your free time?",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/bfe3f4d2d09c017efe791782c57e38890f5a778306cf4e8a46de52e5f04e257f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/189e5cd1b81a7e77e56939ba647225fa76d9d4df019fe98e256a63e4d54590bb.mp3",
+        "voice_id": "J17lijyP1BHYcM7ld0Rg"
+      },
+      {
+        "id": "read-tur-a2-u08-01-ln02",
+        "speaker": "Elif",
+        "text": "Fotoğraf çekmeyi ve yürümeyi severim.",
+        "translation": "أحب التصوير والمشي.",
+        "translation_en": "I like taking photos and walking.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/oPC5I9GKjMReiaM29gjY-multilingual-v2-natural-v1/89c1bffe04bb8a8c729832c84b3d61eba6f9435ac81b46805841da55990e40fe.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/oPC5I9GKjMReiaM29gjY-multilingual-v2-natural-v1/81663ec3d1f3da0e1f8b9de750c51ff553aab928a338c95d95491b41b7167a32.mp3",
+        "voice_id": "oPC5I9GKjMReiaM29gjY"
+      },
+      {
+        "id": "read-tur-a2-u08-01-ln03",
+        "speaker": "Adam",
+        "text": "Müze gezmekten hoşlanır mısın?",
+        "translation": "هل تستمتعين بزيارة المتاحف؟",
+        "translation_en": "Do you enjoy visiting museums?",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/4e08d9c283ed1fd5beb38497f8e4bc2bb9b4ddd6c9f4feeba1f15303a5e46810.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/1ba9d007f805088fe13374f2065d5d1294b9a92ddbb6c86f707f4baea0adf3be.mp3",
+        "voice_id": "J17lijyP1BHYcM7ld0Rg"
+      },
+      {
+        "id": "read-tur-a2-u08-01-ln04",
+        "speaker": "Elif",
+        "text": "Evet, özellikle tarih müzelerini gezmekten hoşlanırım.",
+        "translation": "نعم، أستمتع خصوصًا بزيارة متاحف التاريخ.",
+        "translation_en": "Yes, I especially enjoy visiting history museums.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/oPC5I9GKjMReiaM29gjY-multilingual-v2-natural-v1/195fc048d4b35d307de15721f14d28bdbab05c9030241533f77f9a1a4447ffe8.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/oPC5I9GKjMReiaM29gjY-multilingual-v2-natural-v1/9df8feb648fedc22c495ec4f39846977bea8a8c1aa26bb56d9697da6317ad11e.mp3",
+        "voice_id": "oPC5I9GKjMReiaM29gjY"
+      },
+      {
+        "id": "read-tur-a2-u08-01-ln05",
+        "speaker": "Adam",
+        "text": "Bu hafta sonu birlikte bir sergiye gidelim mi?",
+        "translation": "هل نذهب إلى معرض معًا في عطلة نهاية الأسبوع؟",
+        "translation_en": "Shall we go to an exhibition together this weekend?",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/e4013a2289bc98e3f8f38302f8741971789b90297388833e6cc767fd3121463e.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/84fd437be524909af1f6e087ebcee31f4244b57d190078941ee2dea81c281a7e.mp3",
+        "voice_id": "J17lijyP1BHYcM7ld0Rg"
+      },
+      {
+        "id": "read-tur-a2-u08-01-ln06",
+        "speaker": "Elif",
+        "text": "Olur, yeni şeyler öğrenmeyi severim.",
+        "translation": "حسنًا، أحب تعلّم أشياء جديدة.",
+        "translation_en": "Sure, I like learning new things.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/oPC5I9GKjMReiaM29gjY-multilingual-v2-natural-v1/9099d28895ad2763b962f731077a80a190ab09102e4d1e24bbf48f7d18652f2b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/oPC5I9GKjMReiaM29gjY-multilingual-v2-natural-v1/1d03e1c6c3c661bcc1b7ed0184e6ac29242e0f072f2c98c79b51ab3c67c497d9.mp3",
+        "voice_id": "oPC5I9GKjMReiaM29gjY"
+      },
+      {
+        "id": "read-tur-a2-u08-01-ln07",
+        "speaker": "Adam",
+        "text": "Sabah mı, öğleden sonra mı buluşalım?",
+        "translation": "هل نلتقي صباحًا أم بعد الظهر؟",
+        "translation_en": "Shall we meet in the morning or the afternoon?",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/153640fc053b5fd4521bf6f3ff9c0b81ebc8f2b31f0b35080873d2fe2024ea16.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/J17lijyP1BHYcM7ld0Rg-multilingual-v2-natural-v1/432f196fee21d00bfe5423e8e177d82775d7a32dcc49cd3ca0385dfe204ea895.mp3",
+        "voice_id": "J17lijyP1BHYcM7ld0Rg"
+      },
+      {
+        "id": "read-tur-a2-u08-01-ln08",
+        "speaker": "Elif",
+        "text": "Öğleden sonra buluşalım, sabah yüzmeye gideceğim.",
+        "translation": "لنلتقِ بعد الظهر، سأذهب للسباحة صباحًا.",
+        "translation_en": "Let's meet in the afternoon; I will go swimming in the morning.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/oPC5I9GKjMReiaM29gjY-multilingual-v2-natural-v1/ef7b24d1ff928a78f5775f53aae21c399278ec62e46b67a3ed7aaf70aba49178.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/tr-TR/oPC5I9GKjMReiaM29gjY-multilingual-v2-natural-v1/4f118878d4e722a7df3c9cb499bf35a7d4ae8d1ddbdb38ca36630ab4658e15fd.mp3",
+        "voice_id": "oPC5I9GKjMReiaM29gjY"
+      }
+    ],
+    "questions": [
+      {
+        "en": "What do you like doing in your free time?",
+        "ar": "ماذا تحبين أن تفعلي في وقت فراغك؟",
+        "options_en": [
+          "I like taking photos and walking.",
+          "Yes, I especially enjoy visiting history museums.",
+          "Sure, I like learning new things."
+        ],
+        "options_ar": [
+          "أحب التصوير والمشي.",
+          "نعم، أستمتع خصوصًا بزيارة متاحف التاريخ.",
+          "حسنًا، أحب تعلّم أشياء جديدة."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "Do you enjoy visiting museums?",
+        "ar": "هل تستمتعين بزيارة المتاحف؟",
+        "options_en": [
+          "Sure, I like learning new things.",
+          "Let's meet in the afternoon; I will go swimming in the morning.",
+          "Yes, I especially enjoy visiting history museums."
+        ],
+        "options_ar": [
+          "حسنًا، أحب تعلّم أشياء جديدة.",
+          "لنلتقِ بعد الظهر، سأذهب للسباحة صباحًا.",
+          "نعم، أستمتع خصوصًا بزيارة متاحف التاريخ."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "Shall we meet in the morning or the afternoon?",
+        "ar": "هل نلتقي صباحًا أم بعد الظهر؟",
+        "options_en": [
+          "Yes, I especially enjoy visiting history museums.",
+          "Let's meet in the afternoon; I will go swimming in the morning.",
+          "I like taking photos and walking."
+        ],
+        "options_ar": [
+          "نعم، أستمتع خصوصًا بزيارة متاحف التاريخ.",
+          "لنلتقِ بعد الظهر، سأذهب للسباحة صباحًا.",
+          "أحب التصوير والمشي."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 8 draft",
+    "planned_units": 12,
+    "published": false,
+    "full_level_complete": false,
+    "media_status": "planned URLs only; recordings pending"
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false,
+    "audio": false
+  },
+  "audio_policy": {
+    "primary_voice": "J17lijyP1BHYcM7ld0Rg",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

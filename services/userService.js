@@ -21,6 +21,14 @@ function publicUser(u) {
 
 class UserService {
   static async register(username, email, password) {
+    require('./passwordPolicy').validateNewPassword(password);
+    username = typeof username === 'string' ? username.normalize('NFKC').trim() : '';
+    if ([...username].length < 3 || [...username].length > 50 || /[\p{Cc}\p{Cf}]/u.test(username)) {
+      const e = new Error('Username must be 3–50 visible characters'); e.status=400; throw e;
+    }
+    const [names] = await db.query('SELECT id FROM users WHERE username=? LIMIT 1',[username]);
+    if (names.length) { const e=new Error('Username already taken');e.status=409;e.code='USERNAME_TAKEN';throw e; }
+    email = typeof email === 'string' ? email.trim().toLowerCase() : email;
     const existing = await User.findByEmail(email);
     if (existing) {
       const error = new Error('Email already registered');
@@ -31,9 +39,9 @@ class UserService {
     const passwordHash = await bcrypt.hash(password, 10);
     const userId = await User.create({ username, email, passwordHash });
 
-    const token = jwt.sign(
+    const token = await require('./sessionTokens').issue(
       { userId, username, role: 'user' },
-      process.env.JWT_SECRET,
+      
       { expiresIn: process.env.JWT_EXPIRES_IN || '7d' }
     );
 
@@ -61,9 +69,9 @@ class UserService {
       throw error;
     }
 
-    const token = jwt.sign(
+    const token = await require('./sessionTokens').issue(
       { userId: user.id, username: user.username, role: user.role },
-      process.env.JWT_SECRET,
+      
       { expiresIn: process.env.JWT_EXPIRES_IN || '7d' }
     );
 

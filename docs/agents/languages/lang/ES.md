@@ -82,3 +82,11 @@ PCIC (Instituto Cervantes); DELE level descriptions; ELE coursebook series named
 ## 9. Open decisions
 
 D9 (audio, owner); D10 (named native reviewers); whether the existing Spanish title stays as `title_target` once ENG-01 lands (recommended: yes).
+
+### Live Level 2 update — 2026-10-15
+
+- Course `spanish-a2`: 12/12 planned units published; 48 lessons and 576 exercises.
+- Each released unit has a bilingual guidebook, normal/slow primary recordings and a fixed two-person story cast. Additional complete lesson voice packs remain deferred.
+- This supersedes earlier pilot/proposal availability statements above. The original frameworks and source limitations still apply.
+- Automated structural, answer-grading and audio-file checks passed. Independent language/level review, native Arabic review, human pronunciation review and a full signed-in device walkthrough remain pending. Planned coverage is not a certification of proficiency.
+- Remaining unpublished units: none in the planned sequence. See `docs/agents/reports/school-lesson-author/WP-ALL-LEVEL2-20261015/level2-curriculum-plan.json`.

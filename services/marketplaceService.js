@@ -1,5 +1,6 @@
 const path = require('path');
 const db = require('../config/database');
+const Subs = require('./subscriptionService');
 // Book files (PDF / EPUB / text) live outside the web root; they are only served through the API after an ownership check.
 const FILES_DIR = process.env.MARKET_FILES_DIR || path.join(__dirname, '..', 'private-books');
 const FILE_KEY_RE = /^[a-f0-9]{8,64}\.(pdf|epub|txt)$/;
@@ -248,6 +249,39 @@ const MarketplaceService = {
     return !!row;
   },
 
+  // Paid membership does not create a perpetual book purchase.
+  // Existing purchased books remain permanent; Pro-only books require
+  // the live server-side subscription entitlement at every protected read.
+  async canReadBook(userId, bookId) {
+    if (!userId) return false;
+    if (await this.hasPurchased(userId, bookId)) return true;
+    return Subs.isPro(userId);
+  },
+
+  async addProBook(userId, bookId) {
+    const [[book]] = await db.query(
+      'SELECT id, is_free, price, status FROM marketplace_books WHERE id = ?',
+      [bookId]
+    );
+    if (!book || book.status !== 'published') throw new Error('Book not available');
+    // A zero-priced premium catalog entry is Pro-only (no book price).
+    // The explicit is_free flag controls access, not a numeric price of 0.
+    if (book.is_free) throw new Error('Use free checkout for this book');
+    if (!(await Subs.isPro(userId))) {
+      return { method: 'pro', requires_pro: true, message: 'Upgrade to Erydu Pro for premium books' };
+    }
+    if (await this.hasPurchased(userId, bookId)) {
+      return { method: 'owned', owned: true };
+    }
+    await db.query(
+      `INSERT INTO marketplace_pro_library (user_id, book_id, hidden_at)
+       VALUES (?, ?, NULL)
+       ON DUPLICATE KEY UPDATE hidden_at = NULL`,
+      [userId, bookId]
+    );
+    return { method: 'pro_library', in_library: true, access_type: 'pro' };
+  },
+
   async grantPurchase(userId, bookId, { orderId = null, amount = 0, currency = 'IQD' } = {}) {
     const id = rid('mp_');
     await db.query('INSERT IGNORE INTO marketplace_purchases (id, user_id, book_id, order_id, amount, currency) VALUES (?, ?, ?, ?, ?, ?)',
@@ -258,22 +292,53 @@ const MarketplaceService = {
     return id;
   },
 
-  // The learner's shelf. `hidden` lists the books they removed from it (they still own them and can bring them back).
+  // One visible library, two fundamentally different entitlements:
+  // purchases remain permanent; Pro shelf items disappear while Pro lapses
+  // and reappear if the learner renews.
   async listPurchasedForUser(userId, hidden = false) {
-    const [rows] = await db.query(
-      'SELECT b.*, p.purchased_at, u.username AS creator_name, (SELECT ' + HAS_AUDIO_SQL + ') AS has_audio, (SELECT ' + HAS_TEXT_SQL + ') AS has_text FROM marketplace_purchases p ' +
-      'JOIN marketplace_books b ON b.id = p.book_id JOIN users u ON u.id = b.creator_id ' +
-      'WHERE p.user_id = ? AND b.status = "published" AND p.hidden_at IS ' + (hidden ? 'NOT NULL' : 'NULL') + ' ORDER BY p.purchased_at DESC', [userId]
+    const [purchases] = await db.query(
+      'SELECT b.*, p.purchased_at, u.username AS creator_name, (SELECT ' + HAS_AUDIO_SQL + ') AS has_audio, (SELECT ' + HAS_TEXT_SQL + `) AS has_text,
+        'purchased' AS access_type
+       FROM marketplace_purchases p
+       JOIN marketplace_books b ON b.id = p.book_id
+       JOIN users u ON u.id = b.creator_id
+       WHERE p.user_id = ? AND b.status = 'published' AND p.hidden_at IS ` + (hidden ? 'NOT NULL' : 'NULL') +
+      ' ORDER BY p.purchased_at DESC',
+      [userId]
     );
-    return rows;
+    if (!(await Subs.isPro(userId))) return purchases;
+    const [proBooks] = await db.query(
+      'SELECT b.*, pl.added_at AS purchased_at, u.username AS creator_name, (SELECT ' + HAS_AUDIO_SQL + ') AS has_audio, (SELECT ' + HAS_TEXT_SQL + `) AS has_text,
+        'pro' AS access_type
+       FROM marketplace_pro_library pl
+       JOIN marketplace_books b ON b.id = pl.book_id
+       JOIN users u ON u.id = b.creator_id
+       WHERE pl.user_id = ? AND b.status = 'published' AND pl.hidden_at IS ` + (hidden ? 'NOT NULL' : 'NULL') +
+      ` AND NOT EXISTS (SELECT 1 FROM marketplace_purchases p
+                       WHERE p.user_id = pl.user_id AND p.book_id = pl.book_id)
+       ORDER BY pl.added_at DESC`,
+      [userId]
+    );
+    return [...purchases, ...proBooks].sort(
+      (a, b) => new Date(b.purchased_at) - new Date(a.purchased_at)
+    );
   },
 
   async setPurchaseHidden(userId, bookId, hidden) {
-    const [r] = await db.query('UPDATE marketplace_purchases SET hidden_at = ' + (hidden ? 'NOW()' : 'NULL') + ' WHERE user_id = ? AND book_id = ?', [userId, bookId]);
-    if (!r.affectedRows) throw new Error('You do not have this book');
+    const [r] = await db.query(
+      'UPDATE marketplace_purchases SET hidden_at = ' + (hidden ? 'NOW()' : 'NULL') +
+      ' WHERE user_id = ? AND book_id = ?', [userId, bookId]
+    );
+    if (r.affectedRows) return { ok: true, hidden: !!hidden };
+    // Only an active subscriber may manage a Pro-only shelf entry.
+    if (!(await Subs.isPro(userId))) throw new Error('You do not have this book');
+    const [pro] = await db.query(
+      'UPDATE marketplace_pro_library SET hidden_at = ' + (hidden ? 'NOW()' : 'NULL') +
+      ' WHERE user_id = ? AND book_id = ?', [userId, bookId]
+    );
+    if (!pro.affectedRows) throw new Error('You do not have this book');
     return { ok: true, hidden: !!hidden };
   },
-
 
   async onOrderPaid(order) {
     if (!order) return;
@@ -477,7 +542,7 @@ const MarketplaceService = {
       [lessonId, bookId]
     );
     if (!lesson) return { error: 'not_found' };
-    const owned = userId ? await this.hasPurchased(userId, bookId) : false;
+    const owned = userId ? await this.canReadBook(userId, bookId) : false;
     if (!owned && !lesson.is_preview) return { error: 'locked' };
     // reading order = unit order, then lesson order
     const [order] = await db.query(
@@ -548,9 +613,10 @@ const MarketplaceService = {
   },
 
   async recordProgress(userId, bookId, lessonId, progressPct, position = null) {
-    // Must own the book
-    const [[own]] = await db.query('SELECT id FROM marketplace_purchases WHERE user_id = ? AND book_id = ? LIMIT 1', [userId, bookId]);
-    if (!own) throw new Error('Purchase this book first');
+    // Purchases remain permanent; a Pro membership grants revocable access.
+    if (!(await this.canReadBook(userId, bookId))) {
+      throw new Error('Get this book or upgrade to Pro first');
+    }
     // the lesson must belong to this book
     const [[les]] = await db.query('SELECT id FROM marketplace_book_lessons WHERE id = ? AND book_id = ?', [lessonId, bookId]);
     if (!les) throw new Error('Lesson not found');
@@ -567,8 +633,7 @@ const MarketplaceService = {
   },
 
   async getProgress(userId, bookId) {
-    const [[own]] = await db.query('SELECT id FROM marketplace_purchases WHERE user_id = ? AND book_id = ? LIMIT 1', [userId, bookId]);
-    if (!own) return null;
+    if (!(await this.canReadBook(userId, bookId))) return null;
 
     const [[last]] = await db.query(
       `SELECT p.lesson_id, p.progress_pct, p.last_read_at, p.position, l.title_ar, l.title_en, l.rank_order
@@ -617,10 +682,12 @@ const MarketplaceService = {
        JOIN users u ON u.id = b.creator_id
        WHERE p.user_id = ? AND b.status = 'published'
          AND NOT EXISTS (SELECT 1 FROM marketplace_purchases hp WHERE hp.user_id = p.user_id AND hp.book_id = b.id AND hp.hidden_at IS NOT NULL)
+         AND NOT EXISTS (SELECT 1 FROM marketplace_pro_library ph WHERE ph.user_id = p.user_id AND ph.book_id = b.id AND ph.hidden_at IS NOT NULL)
+         AND (? = 1 OR EXISTS (SELECT 1 FROM marketplace_purchases own WHERE own.user_id = p.user_id AND own.book_id = b.id))
        GROUP BY b.id
        ORDER BY MAX(p.last_read_at) DESC
        LIMIT ?`,
-      [userId, userId, userId, limit]
+      [userId, userId, userId, (await Subs.isPro(userId)) ? 1 : 0, limit]
     );
     for (const r of rows) {
       r.overall_pct = r.total_lessons > 0 ? Math.round((r.lessons_completed / r.total_lessons) * 100) : 0;

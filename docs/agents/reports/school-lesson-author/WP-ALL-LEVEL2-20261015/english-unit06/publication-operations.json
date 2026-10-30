@@ -1,0 +1,1555 @@
+[
+  {
+    "type": "update",
+    "table": "courses",
+    "id": "english-a2",
+    "row": {
+      "description": "Continue learning with everyday situations. Units 1–6 are available; later units are in preparation.",
+      "description_ar": "الوحدات من 1 إلى 6 متاحة، وبقيّة الوحدات قيد الإعداد."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "units",
+    "row": {
+      "id": "eng-a2-u06",
+      "course_id": "english-a2",
+      "title": "Travel and Holidays",
+      "title_ar": "السفر والعطلات",
+      "title_target": "Travel and Holidays",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 6,
+      "vocab_count": 15
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0084",
+      "course_id": "english-a2",
+      "word": "Where did you go last weekend?",
+      "translation": "Ask about a completed weekend trip.",
+      "translation_ar": "إلى أين ذهبت في عطلة الأسبوع الماضية؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Where did you go last weekend?",
+      "example_translation": "Ask about a completed weekend trip.",
+      "example_translation_ar": "إلى أين ذهبت في عطلة الأسبوع الماضية؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/be623f6b1a4ebf9410cbca9fcd1ffdfa9910b0e18c160af9aa3b9443369ec41f.mp3",
+      "order_number": 84,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0085",
+      "course_id": "english-a2",
+      "word": "I went to the coast.",
+      "translation": "Describe a completed trip to the seaside.",
+      "translation_ar": "ذهبت إلى الساحل.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I went to the coast.",
+      "example_translation": "Describe a completed trip to the seaside.",
+      "example_translation_ar": "ذهبت إلى الساحل.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bae634f9a382101a72bc50a69281511b801729164cf8b6a38d782ca6931f13cf.mp3",
+      "order_number": 85,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0086",
+      "course_id": "english-a2",
+      "word": "Did you travel by train?",
+      "translation": "Ask whether the trip was by rail.",
+      "translation_ar": "هل سافرت بالقطار؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Did you travel by train?",
+      "example_translation": "Ask whether the trip was by rail.",
+      "example_translation_ar": "هل سافرت بالقطار؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8e5ddbb2d1646fd732446518ac85c049f593a5f9ca01dc7d0089d815a5560c57.mp3",
+      "order_number": 86,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0087",
+      "course_id": "english-a2",
+      "word": "No, I took the bus.",
+      "translation": "Say the journey was by bus instead.",
+      "translation_ar": "لا، استقللت الحافلة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "No, I took the bus.",
+      "example_translation": "Say the journey was by bus instead.",
+      "example_translation_ar": "لا، استقللت الحافلة.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/66f30ecd63dc80876f9df783deaefca7fab91b0362f8467fbbb378ff4c7eb081.mp3",
+      "order_number": 87,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0088",
+      "course_id": "english-a2",
+      "word": "What did you do there?",
+      "translation": "Ask about activities during the visit.",
+      "translation_ar": "ماذا فعلت هناك؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "What did you do there?",
+      "example_translation": "Ask about activities during the visit.",
+      "example_translation_ar": "ماذا فعلت هناك؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5ec02a7346a1ce510972d8386dc8b8b20a94250895a79f98c6497a7a6f2825e2.mp3",
+      "order_number": 88,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0089",
+      "course_id": "english-a2",
+      "word": "I walked on the beach and saw the sunset.",
+      "translation": "Describe a walk and a sunset viewing.",
+      "translation_ar": "مشيت على الشاطئ وشاهدت الغروب.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I walked on the beach and saw the sunset.",
+      "example_translation": "Describe a walk and a sunset viewing.",
+      "example_translation_ar": "مشيت على الشاطئ وشاهدت الغروب.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ee608d4e8e53ac90a77a44b06c917e26c374d8374bbbb6c30a625ee90354fae2.mp3",
+      "order_number": 89,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0090",
+      "course_id": "english-a2",
+      "word": "Was the weather warm?",
+      "translation": "Ask about the temperature during the trip.",
+      "translation_ar": "هل كان الطقس دافئًا؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Was the weather warm?",
+      "example_translation": "Ask about the temperature during the trip.",
+      "example_translation_ar": "هل كان الطقس دافئًا؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c44c274a4c24922e946614115cf0f413903fc6baffba2b42e8fef00f288391e0.mp3",
+      "order_number": 90,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0091",
+      "course_id": "english-a2",
+      "word": "Yes, it was warm all day.",
+      "translation": "Describe a warm day.",
+      "translation_ar": "نعم، كان دافئًا طوال اليوم.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes, it was warm all day.",
+      "example_translation": "Describe a warm day.",
+      "example_translation_ar": "نعم، كان دافئًا طوال اليوم.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4db616cecdeeef578a8479a0669f35166c91fae1d4f9770d0a024245b046cf22.mp3",
+      "order_number": 91,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0092",
+      "course_id": "english-a2",
+      "word": "We stayed in a small hotel.",
+      "translation": "Describe the group's past accommodation.",
+      "translation_ar": "أقمنا في فندق صغير.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "We stayed in a small hotel.",
+      "example_translation": "Describe the group's past accommodation.",
+      "example_translation_ar": "أقمنا في فندق صغير.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/51ba92ac1f4f7490ee9e5e429378acd5430ddab82208b15311cdee2670365e63.mp3",
+      "order_number": 92,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0093",
+      "course_id": "english-a2",
+      "word": "She bought a ticket yesterday.",
+      "translation": "Report a woman's ticket purchase yesterday.",
+      "translation_ar": "اشترت تذكرة أمس.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "She bought a ticket yesterday.",
+      "example_translation": "Report a woman's ticket purchase yesterday.",
+      "example_translation_ar": "اشترت تذكرة أمس.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a742d3db52fb6b50cf1398eb273deb0ff56e48d114cb5c72e5a9d0b3185df738.mp3",
+      "order_number": 93,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0094",
+      "course_id": "english-a2",
+      "word": "They didn't visit the museum.",
+      "translation": "Say the museum visit did not happen.",
+      "translation_ar": "لم يزوروا المتحف.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "They didn't visit the museum.",
+      "example_translation": "Say the museum visit did not happen.",
+      "example_translation_ar": "لم يزوروا المتحف.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dc0ea71291b162d50d1900a221fe33ea4f372dff2cffe03c1d3b944b56835065.mp3",
+      "order_number": 94,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0095",
+      "course_id": "english-a2",
+      "word": "Did he bring his camera?",
+      "translation": "Ask about a man's camera on the trip.",
+      "translation_ar": "هل أحضر كاميرته؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Did he bring his camera?",
+      "example_translation": "Ask about a man's camera on the trip.",
+      "example_translation_ar": "هل أحضر كاميرته؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/748195b6f1eeab0cd85e31eb201130892dd527fd8ac68370d3ad7f59c2b33039.mp3",
+      "order_number": 95,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0096",
+      "course_id": "english-a2",
+      "word": "Our flight arrived late.",
+      "translation": "Report a delayed arrival.",
+      "translation_ar": "وصلت رحلتنا متأخّرة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Our flight arrived late.",
+      "example_translation": "Report a delayed arrival.",
+      "example_translation_ar": "وصلت رحلتنا متأخّرة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/59afd08773afb06940941513f4e540b6b0b7dbe23aa0f92302bd6974978f6c1a.mp3",
+      "order_number": 96,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0097",
+      "course_id": "english-a2",
+      "word": "I lost my map at the station.",
+      "translation": "Describe losing a map at a station.",
+      "translation_ar": "أضعت خريطتي في المحطّة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I lost my map at the station.",
+      "example_translation": "Describe losing a map at a station.",
+      "example_translation_ar": "أضعت خريطتي في المحطّة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/89991fbf827e9961e23a2ad800429f54edeb09f49a3eaeae934bf77b2fd2c7ae.mp3",
+      "order_number": 97,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "eng-a2-v0098",
+      "course_id": "english-a2",
+      "word": "We came home on Sunday.",
+      "translation": "State the group's return day.",
+      "translation_ar": "عدنا إلى البيت يوم الأحد.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "We came home on Sunday.",
+      "example_translation": "State the group's return day.",
+      "example_translation_ar": "عدنا إلى البيت يوم الأحد.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/858016c99f16477c2449d6dd1dd1fb4a6bf76af327b13cef35f4864bd480a65b.mp3",
+      "order_number": 98,
+      "tags": "[\"a2\",\"unit06\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "eng-a2-u06-l01",
+      "unit_id": "eng-a2-u06",
+      "title": "Discover the Pattern",
+      "title_ar": "اكتشف التركيب",
+      "title_target": "Discover — Travel and Holidays",
+      "description": "Recognize the new pattern and listen to it in short exchanges. Use the past simple for completed events at a finished time. Regular verbs add -ed; learn irregular forms such as go–went, take–took, buy–bought and see–saw. After did or didn't, use the base verb. Was and were form their own questions without did.",
+      "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. نستخدم الماضي البسيط لحدث انتهى في وقت انتهى. نضيف ⁨ed⁩ إلى الأفعال المنتظمة، ونتعلّم الصيغ غير المنتظمة مثل ⁨go⁩ ثمّ ⁨went.⁩ بعد ⁨did⁩ أو ⁨didn't⁩ نستخدم الفعل المجرّد. لتكوين سؤال مع ⁨was⁩ أو ⁨were⁩ لا نستخدم ⁨did.⁩",
+      "order_number": 1,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l01-ex01",
+      "lesson_id": "eng-a2-u06-l01",
+      "question": "Choose the expression for: Ask about a completed weekend trip.",
+      "correct_answer": "Where did you go last weekend?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"I went to the coast.\",\"I walked on the beach and saw the sunset.\",\"She bought a ticket yesterday.\",\"Where did you go last weekend?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0084\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"The expression matches the situation: Ask about a completed weekend trip.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: إلى أين ذهبت في عطلة الأسبوع الماضية؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Where did you go last weekend?⁩\"},\"option_audio\":[{\"text\":\"I went to the coast.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bae634f9a382101a72bc50a69281511b801729164cf8b6a38d782ca6931f13cf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bec3ed97eb2f92a8942b9df2670b6715e892bd179a643eae2d002067f3cad25d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I walked on the beach and saw the sunset.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ee608d4e8e53ac90a77a44b06c917e26c374d8374bbbb6c30a625ee90354fae2.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/44fb1476a09f5e33e0be1c71e9d1a7b85b28e4af9a11867e1e092905cd81694f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"She bought a ticket yesterday.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a742d3db52fb6b50cf1398eb273deb0ff56e48d114cb5c72e5a9d0b3185df738.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ba127f73e3f2918278e873d8c15c4476ec091bbac8d2aa30173f4fcce103b403.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Where did you go last weekend?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/be623f6b1a4ebf9410cbca9fcd1ffdfa9910b0e18c160af9aa3b9443369ec41f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f1c7f6a9c773b2bb9859bfa4224e9dc32ed72a6a95c2ca1bca2680980cdcc9fe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l01-ex02",
+      "lesson_id": "eng-a2-u06-l01",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "I went to the coast.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bae634f9a382101a72bc50a69281511b801729164cf8b6a38d782ca6931f13cf.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"What did you do there?\",\"I went to the coast.\",\"We stayed in a small hotel.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0085\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"The recording says: I went to the coast.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨I went to the coast.⁩\"},\"audio_text\":\"I went to the coast.\",\"transcript\":\"I went to the coast.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bec3ed97eb2f92a8942b9df2670b6715e892bd179a643eae2d002067f3cad25d.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"I went to the coast.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"What did you do there?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5ec02a7346a1ce510972d8386dc8b8b20a94250895a79f98c6497a7a6f2825e2.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cdbf425f9058c3d705932a027d5d47f84f8eda2950ea0a5c73e2589b1f12bf64.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I went to the coast.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bae634f9a382101a72bc50a69281511b801729164cf8b6a38d782ca6931f13cf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bec3ed97eb2f92a8942b9df2670b6715e892bd179a643eae2d002067f3cad25d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We stayed in a small hotel.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/51ba92ac1f4f7490ee9e5e429378acd5430ddab82208b15311cdee2670365e63.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2e6eeecbb3346f14aa6aaa2cb9d355a2dac3da5e8673659264edf4b7add68429.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l01-ex03",
+      "lesson_id": "eng-a2-u06-l01",
+      "question": "Complete: Where did you ___ last weekend?",
+      "correct_answer": "go",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"go\",\"went\",\"going\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0084\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"Correct sentence: Where did you go last weekend?\",\"ar\":{\"question\":\"أكمل: ⁨Where did you⁩ ___ ⁨last weekend?⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: Where did you go last weekend?\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l01-ex04",
+      "lesson_id": "eng-a2-u06-l01",
+      "question": "Choose the expression for: Ask whether the trip was by rail.",
+      "correct_answer": "Did you travel by train?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"No, I took the bus.\",\"Was the weather warm?\",\"Did you travel by train?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0086\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"This sentence expresses: Ask whether the trip was by rail.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: هل سافرت بالقطار؟\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: هل سافرت بالقطار؟\"},\"option_audio\":[{\"text\":\"No, I took the bus.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/66f30ecd63dc80876f9df783deaefca7fab91b0362f8467fbbb378ff4c7eb081.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3bbbd67515135224840929cb10355eb223ca6e284f1a7756b42a0963eab85d64.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Was the weather warm?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c44c274a4c24922e946614115cf0f413903fc6baffba2b42e8fef00f288391e0.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0d16099c5c8cc97a8533905f774f0d6157802827ccc95ca31d3f56011ad9a5cd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Did you travel by train?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8e5ddbb2d1646fd732446518ac85c049f593a5f9ca01dc7d0089d815a5560c57.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/78d82732676abd73fd5e03a4e7caec246dbe0dfbdd3c199a6f54dd9b6e85beea.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l01-ex05",
+      "lesson_id": "eng-a2-u06-l01",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Where did you go last weekend?\",\"إلى أين ذهبت في عطلة الأسبوع الماضية؟\",\"I went to the coast.\",\"ذهبت إلى الساحل.\",\"Did you travel by train?\",\"هل سافرت بالقطار؟\",\"No, I took the bus.\",\"لا، استقللت الحافلة.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0084\",\"eng-a2-v0085\",\"eng-a2-v0086\",\"eng-a2-v0087\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Where did you go last weekend?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/be623f6b1a4ebf9410cbca9fcd1ffdfa9910b0e18c160af9aa3b9443369ec41f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f1c7f6a9c773b2bb9859bfa4224e9dc32ed72a6a95c2ca1bca2680980cdcc9fe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I went to the coast.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bae634f9a382101a72bc50a69281511b801729164cf8b6a38d782ca6931f13cf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bec3ed97eb2f92a8942b9df2670b6715e892bd179a643eae2d002067f3cad25d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Did you travel by train?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8e5ddbb2d1646fd732446518ac85c049f593a5f9ca01dc7d0089d815a5560c57.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/78d82732676abd73fd5e03a4e7caec246dbe0dfbdd3c199a6f54dd9b6e85beea.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"No, I took the bus.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/66f30ecd63dc80876f9df783deaefca7fab91b0362f8467fbbb378ff4c7eb081.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3bbbd67515135224840929cb10355eb223ca6e284f1a7756b42a0963eab85d64.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l01-ex06",
+      "lesson_id": "eng-a2-u06-l01",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "No, I took the bus.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/66f30ecd63dc80876f9df783deaefca7fab91b0362f8467fbbb378ff4c7eb081.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"We stayed in a small hotel.\",\"Our flight arrived late.\",\"No, I took the bus.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0087\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"The speaker uses: No, I took the bus.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨No, I took the bus.⁩\"},\"audio_text\":\"No, I took the bus.\",\"transcript\":\"No, I took the bus.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3bbbd67515135224840929cb10355eb223ca6e284f1a7756b42a0963eab85d64.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"No, I took the bus.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"We stayed in a small hotel.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/51ba92ac1f4f7490ee9e5e429378acd5430ddab82208b15311cdee2670365e63.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2e6eeecbb3346f14aa6aaa2cb9d355a2dac3da5e8673659264edf4b7add68429.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Our flight arrived late.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/59afd08773afb06940941513f4e540b6b0b7dbe23aa0f92302bd6974978f6c1a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8d6577976b5085e0c60cff09fda320321c479a8f22dc56c1588c41a1f82d0367.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"No, I took the bus.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/66f30ecd63dc80876f9df783deaefca7fab91b0362f8467fbbb378ff4c7eb081.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3bbbd67515135224840929cb10355eb223ca6e284f1a7756b42a0963eab85d64.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l01-ex07",
+      "lesson_id": "eng-a2-u06-l01",
+      "question": "Choose the missing form: I ___ the bus yesterday.",
+      "correct_answer": "took",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"taken\",\"take\",\"took\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0085\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"Correct sentence: I took the bus yesterday.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨I⁩ ___ ⁨the bus yesterday.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: I took the bus yesterday.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l01-ex08",
+      "lesson_id": "eng-a2-u06-l01",
+      "question": "Build the sentence. Start with: Where",
+      "correct_answer": "Where did you go last weekend?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"did\",\"you\",\"go\",\"last\",\"weekend\",\"Where\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0084\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"The completed sentence is: Where did you go last weekend?\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Where⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Where did you go last weekend?⁩\"},\"word_order_tokens\":[\"Where\",\"did\",\"you\",\"go\",\"last\",\"weekend\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l01-ex09",
+      "lesson_id": "eng-a2-u06-l01",
+      "question": "Read “Where did you go last weekend?”. It means: Ask about a completed weekend trip.",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0084\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"The target sentence means: Ask about a completed weekend trip.\",\"ar\":{\"question\":\"اقرأ «⁨Where did you go last weekend?⁩». معناها: إلى أين ذهبت في عطلة الأسبوع الماضية؟\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: إلى أين ذهبت في عطلة الأسبوع الماضية؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l01-ex10",
+      "lesson_id": "eng-a2-u06-l01",
+      "question": "Earlier-unit review. Choose: Ask for the number of eggs.",
+      "correct_answer": "How many eggs do we need?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"We need a few eggs.\",\"How much milk is there?\",\"There is only a little milk.\",\"How many eggs do we need?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0069\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"The expression means: Ask for the number of eggs.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: كم بيضة نحتاج؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: كم بيضة نحتاج؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l01-ex11",
+      "lesson_id": "eng-a2-u06-l01",
+      "question": "Earlier-unit review. Choose: Say that a small number of eggs is needed.",
+      "correct_answer": "We need a few eggs.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"How much milk is there?\",\"There is only a little milk.\",\"How many eggs do we need?\",\"We need a few eggs.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0070\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"The expression means: Say that a small number of eggs is needed.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: نحتاج إلى بضع بيضات.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: نحتاج إلى بضع بيضات.\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l01-ex12",
+      "lesson_id": "eng-a2-u06-l01",
+      "question": "Say: Yes, it was warm all day.",
+      "correct_answer": "Yes, it was warm all day.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4db616cecdeeef578a8479a0669f35166c91fae1d4f9770d0a024245b046cf22.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Yes, it was warm all day.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0091\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Yes, it was warm all day.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Yes, it was warm all day.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ce71b00994e731d1649ecfb3750c49ea16ea6c8998bdd8f9dde8a41f552c44d8.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Yes, it was warm all day.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "eng-a2-u06-l02",
+      "unit_id": "eng-a2-u06",
+      "title": "Build and Compare",
+      "title_ar": "كوّن الجمل وقارن",
+      "title_target": "Practice — Travel and Holidays",
+      "description": "Build statements and questions and compare the forms. Use the past simple for completed events at a finished time. Regular verbs add -ed; learn irregular forms such as go–went, take–took, buy–bought and see–saw. After did or didn't, use the base verb. Was and were form their own questions without did.",
+      "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. نستخدم الماضي البسيط لحدث انتهى في وقت انتهى. نضيف ⁨ed⁩ إلى الأفعال المنتظمة، ونتعلّم الصيغ غير المنتظمة مثل ⁨go⁩ ثمّ ⁨went.⁩ بعد ⁨did⁩ أو ⁨didn't⁩ نستخدم الفعل المجرّد. لتكوين سؤال مع ⁨was⁩ أو ⁨were⁩ لا نستخدم ⁨did.⁩",
+      "order_number": 2,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l02-ex01",
+      "lesson_id": "eng-a2-u06-l02",
+      "question": "Choose the expression for: Describe the group's past accommodation.",
+      "correct_answer": "We stayed in a small hotel.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"I lost my map at the station.\",\"Did you travel by train?\",\"We stayed in a small hotel.\",\"She bought a ticket yesterday.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0092\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"The expression matches the situation: Describe the group's past accommodation.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: أقمنا في فندق صغير.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨We stayed in a small hotel.⁩\"},\"option_audio\":[{\"text\":\"I lost my map at the station.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/89991fbf827e9961e23a2ad800429f54edeb09f49a3eaeae934bf77b2fd2c7ae.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1a8d1ebbc3749d43f5cf71f48ba653e7d27816f7fe422f69c97ef0c1fefbdd85.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Did you travel by train?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8e5ddbb2d1646fd732446518ac85c049f593a5f9ca01dc7d0089d815a5560c57.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/78d82732676abd73fd5e03a4e7caec246dbe0dfbdd3c199a6f54dd9b6e85beea.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We stayed in a small hotel.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/51ba92ac1f4f7490ee9e5e429378acd5430ddab82208b15311cdee2670365e63.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2e6eeecbb3346f14aa6aaa2cb9d355a2dac3da5e8673659264edf4b7add68429.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"She bought a ticket yesterday.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a742d3db52fb6b50cf1398eb273deb0ff56e48d114cb5c72e5a9d0b3185df738.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ba127f73e3f2918278e873d8c15c4476ec091bbac8d2aa30173f4fcce103b403.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l02-ex02",
+      "lesson_id": "eng-a2-u06-l02",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "She bought a ticket yesterday.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a742d3db52fb6b50cf1398eb273deb0ff56e48d114cb5c72e5a9d0b3185df738.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Our flight arrived late.\",\"She bought a ticket yesterday.\",\"I went to the coast.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0093\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"The recording says: She bought a ticket yesterday.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨She bought a ticket yesterday.⁩\"},\"audio_text\":\"She bought a ticket yesterday.\",\"transcript\":\"She bought a ticket yesterday.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ba127f73e3f2918278e873d8c15c4476ec091bbac8d2aa30173f4fcce103b403.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"She bought a ticket yesterday.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Our flight arrived late.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/59afd08773afb06940941513f4e540b6b0b7dbe23aa0f92302bd6974978f6c1a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8d6577976b5085e0c60cff09fda320321c479a8f22dc56c1588c41a1f82d0367.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"She bought a ticket yesterday.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a742d3db52fb6b50cf1398eb273deb0ff56e48d114cb5c72e5a9d0b3185df738.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ba127f73e3f2918278e873d8c15c4476ec091bbac8d2aa30173f4fcce103b403.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I went to the coast.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bae634f9a382101a72bc50a69281511b801729164cf8b6a38d782ca6931f13cf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bec3ed97eb2f92a8942b9df2670b6715e892bd179a643eae2d002067f3cad25d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l02-ex03",
+      "lesson_id": "eng-a2-u06-l02",
+      "question": "Complete: I ___ the bus yesterday.",
+      "correct_answer": "took",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"took\",\"take\",\"taken\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0092\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"Correct sentence: I took the bus yesterday.\",\"ar\":{\"question\":\"أكمل: ⁨I⁩ ___ ⁨the bus yesterday.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: I took the bus yesterday.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l02-ex04",
+      "lesson_id": "eng-a2-u06-l02",
+      "question": "Choose the expression for: Say the museum visit did not happen.",
+      "correct_answer": "They didn't visit the museum.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Did he bring his camera?\",\"We came home on Sunday.\",\"They didn't visit the museum.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0094\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"This sentence expresses: Say the museum visit did not happen.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: لم يزوروا المتحف.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: لم يزوروا المتحف.\"},\"option_audio\":[{\"text\":\"Did he bring his camera?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/748195b6f1eeab0cd85e31eb201130892dd527fd8ac68370d3ad7f59c2b33039.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/231856e6e7faf98f5009e5fbbb0e14a49d0eb4156017a3fd6409edbc1b9d7243.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We came home on Sunday.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/858016c99f16477c2449d6dd1dd1fb4a6bf76af327b13cef35f4864bd480a65b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/96a529292347416dfac5a46ae75defb357dd7f73461230e36a667ef05c879bcd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"They didn't visit the museum.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dc0ea71291b162d50d1900a221fe33ea4f372dff2cffe03c1d3b944b56835065.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b7ffb60eb7b66c02007538d43305715ec36bda4add6b280f31a17d0db5732c63.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l02-ex05",
+      "lesson_id": "eng-a2-u06-l02",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"We stayed in a small hotel.\",\"أقمنا في فندق صغير.\",\"She bought a ticket yesterday.\",\"اشترت تذكرة أمس.\",\"They didn't visit the museum.\",\"لم يزوروا المتحف.\",\"Did he bring his camera?\",\"هل أحضر كاميرته؟\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0092\",\"eng-a2-v0093\",\"eng-a2-v0094\",\"eng-a2-v0095\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"We stayed in a small hotel.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/51ba92ac1f4f7490ee9e5e429378acd5430ddab82208b15311cdee2670365e63.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2e6eeecbb3346f14aa6aaa2cb9d355a2dac3da5e8673659264edf4b7add68429.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"She bought a ticket yesterday.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a742d3db52fb6b50cf1398eb273deb0ff56e48d114cb5c72e5a9d0b3185df738.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ba127f73e3f2918278e873d8c15c4476ec091bbac8d2aa30173f4fcce103b403.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"They didn't visit the museum.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dc0ea71291b162d50d1900a221fe33ea4f372dff2cffe03c1d3b944b56835065.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b7ffb60eb7b66c02007538d43305715ec36bda4add6b280f31a17d0db5732c63.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Did he bring his camera?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/748195b6f1eeab0cd85e31eb201130892dd527fd8ac68370d3ad7f59c2b33039.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/231856e6e7faf98f5009e5fbbb0e14a49d0eb4156017a3fd6409edbc1b9d7243.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l02-ex06",
+      "lesson_id": "eng-a2-u06-l02",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Did he bring his camera?",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/748195b6f1eeab0cd85e31eb201130892dd527fd8ac68370d3ad7f59c2b33039.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"I went to the coast.\",\"I walked on the beach and saw the sunset.\",\"Did he bring his camera?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0095\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"The speaker uses: Did he bring his camera?\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Did he bring his camera?⁩\"},\"audio_text\":\"Did he bring his camera?\",\"transcript\":\"Did he bring his camera?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/231856e6e7faf98f5009e5fbbb0e14a49d0eb4156017a3fd6409edbc1b9d7243.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Did he bring his camera?\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"I went to the coast.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bae634f9a382101a72bc50a69281511b801729164cf8b6a38d782ca6931f13cf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bec3ed97eb2f92a8942b9df2670b6715e892bd179a643eae2d002067f3cad25d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I walked on the beach and saw the sunset.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ee608d4e8e53ac90a77a44b06c917e26c374d8374bbbb6c30a625ee90354fae2.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/44fb1476a09f5e33e0be1c71e9d1a7b85b28e4af9a11867e1e092905cd81694f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Did he bring his camera?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/748195b6f1eeab0cd85e31eb201130892dd527fd8ac68370d3ad7f59c2b33039.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/231856e6e7faf98f5009e5fbbb0e14a49d0eb4156017a3fd6409edbc1b9d7243.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l02-ex07",
+      "lesson_id": "eng-a2-u06-l02",
+      "question": "Choose the missing form: They didn't ___ the museum.",
+      "correct_answer": "visit",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"visiting\",\"visited\",\"visit\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0093\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"Correct sentence: They didn't visit the museum.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨They didn't⁩ ___ ⁨the museum.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: They didn't visit the museum.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l02-ex08",
+      "lesson_id": "eng-a2-u06-l02",
+      "question": "Build the sentence. Start with: I",
+      "correct_answer": "I walked on the beach and saw the sunset.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"walked\",\"on\",\"the\",\"beach\",\"and\",\"saw\",\"the\",\"sunset\",\"I\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0089\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"The completed sentence is: I walked on the beach and saw the sunset.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨I⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨I walked on the beach and saw the sunset.⁩\"},\"word_order_tokens\":[\"I\",\"walked\",\"on\",\"the\",\"beach\",\"and\",\"saw\",\"the\",\"sunset\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l02-ex09",
+      "lesson_id": "eng-a2-u06-l02",
+      "question": "Read “We stayed in a small hotel.”. It means: Describe a completed trip to the seaside.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0092\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"The target sentence means: Describe the group's past accommodation.\",\"ar\":{\"question\":\"اقرأ «⁨We stayed in a small hotel.⁩». معناها: ذهبت إلى الساحل.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: أقمنا في فندق صغير.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l02-ex10",
+      "lesson_id": "eng-a2-u06-l02",
+      "question": "Earlier-unit review. Choose: Ask about the quantity of milk.",
+      "correct_answer": "How much milk is there?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"There is only a little milk.\",\"How many eggs do we need?\",\"We need a few eggs.\",\"How much milk is there?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0071\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"The expression means: Ask about the quantity of milk.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: كم من الحليب يوجد؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: كم من الحليب يوجد؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l02-ex11",
+      "lesson_id": "eng-a2-u06-l02",
+      "question": "Earlier-unit review. Choose: Report a small amount of milk.",
+      "correct_answer": "There is only a little milk.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"How many eggs do we need?\",\"We need a few eggs.\",\"How much milk is there?\",\"There is only a little milk.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0072\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"The expression means: Report a small amount of milk.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: يوجد قليل من الحليب فقط.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: يوجد قليل من الحليب فقط.\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l02-ex12",
+      "lesson_id": "eng-a2-u06-l02",
+      "question": "Say: No, I took the bus.",
+      "correct_answer": "No, I took the bus.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/66f30ecd63dc80876f9df783deaefca7fab91b0362f8467fbbb378ff4c7eb081.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"No, I took the bus.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0087\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨No, I took the bus.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"No, I took the bus.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3bbbd67515135224840929cb10355eb223ca6e284f1a7756b42a0963eab85d64.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"No, I took the bus.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "eng-a2-u06-l03",
+      "unit_id": "eng-a2-u06",
+      "title": "A Friendly Conversation",
+      "title_ar": "محادثة ودّية",
+      "title_target": "Use — Travel and Holidays",
+      "description": "Use the expressions in a short polite conversation. Use the past simple for completed events at a finished time. Regular verbs add -ed; learn irregular forms such as go–went, take–took, buy–bought and see–saw. After did or didn't, use the base verb. Was and were form their own questions without did.",
+      "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. نستخدم الماضي البسيط لحدث انتهى في وقت انتهى. نضيف ⁨ed⁩ إلى الأفعال المنتظمة، ونتعلّم الصيغ غير المنتظمة مثل ⁨go⁩ ثمّ ⁨went.⁩ بعد ⁨did⁩ أو ⁨didn't⁩ نستخدم الفعل المجرّد. لتكوين سؤال مع ⁨was⁩ أو ⁨were⁩ لا نستخدم ⁨did.⁩",
+      "order_number": 3,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l03-ex01",
+      "lesson_id": "eng-a2-u06-l03",
+      "question": "Choose the expression for: Report a delayed arrival.",
+      "correct_answer": "Our flight arrived late.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Was the weather warm?\",\"Our flight arrived late.\",\"I lost my map at the station.\",\"Did you travel by train?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0096\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"The expression matches the situation: Report a delayed arrival.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: وصلت رحلتنا متأخّرة.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Our flight arrived late.⁩\"},\"option_audio\":[{\"text\":\"Was the weather warm?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c44c274a4c24922e946614115cf0f413903fc6baffba2b42e8fef00f288391e0.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0d16099c5c8cc97a8533905f774f0d6157802827ccc95ca31d3f56011ad9a5cd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Our flight arrived late.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/59afd08773afb06940941513f4e540b6b0b7dbe23aa0f92302bd6974978f6c1a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8d6577976b5085e0c60cff09fda320321c479a8f22dc56c1588c41a1f82d0367.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I lost my map at the station.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/89991fbf827e9961e23a2ad800429f54edeb09f49a3eaeae934bf77b2fd2c7ae.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1a8d1ebbc3749d43f5cf71f48ba653e7d27816f7fe422f69c97ef0c1fefbdd85.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Did you travel by train?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8e5ddbb2d1646fd732446518ac85c049f593a5f9ca01dc7d0089d815a5560c57.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/78d82732676abd73fd5e03a4e7caec246dbe0dfbdd3c199a6f54dd9b6e85beea.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l03-ex02",
+      "lesson_id": "eng-a2-u06-l03",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "I lost my map at the station.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/89991fbf827e9961e23a2ad800429f54edeb09f49a3eaeae934bf77b2fd2c7ae.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"I went to the coast.\",\"I lost my map at the station.\",\"I walked on the beach and saw the sunset.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0097\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"The recording says: I lost my map at the station.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨I lost my map at the station.⁩\"},\"audio_text\":\"I lost my map at the station.\",\"transcript\":\"I lost my map at the station.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1a8d1ebbc3749d43f5cf71f48ba653e7d27816f7fe422f69c97ef0c1fefbdd85.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"I lost my map at the station.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"I went to the coast.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bae634f9a382101a72bc50a69281511b801729164cf8b6a38d782ca6931f13cf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bec3ed97eb2f92a8942b9df2670b6715e892bd179a643eae2d002067f3cad25d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I lost my map at the station.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/89991fbf827e9961e23a2ad800429f54edeb09f49a3eaeae934bf77b2fd2c7ae.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1a8d1ebbc3749d43f5cf71f48ba653e7d27816f7fe422f69c97ef0c1fefbdd85.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I walked on the beach and saw the sunset.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ee608d4e8e53ac90a77a44b06c917e26c374d8374bbbb6c30a625ee90354fae2.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/44fb1476a09f5e33e0be1c71e9d1a7b85b28e4af9a11867e1e092905cd81694f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l03-ex03",
+      "lesson_id": "eng-a2-u06-l03",
+      "question": "Complete: They didn't ___ the museum.",
+      "correct_answer": "visit",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"visit\",\"visited\",\"visiting\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0096\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"Correct sentence: They didn't visit the museum.\",\"ar\":{\"question\":\"أكمل: ⁨They didn't⁩ ___ ⁨the museum.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: They didn't visit the museum.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l03-ex04",
+      "lesson_id": "eng-a2-u06-l03",
+      "question": "Choose the expression for: State the group's return day.",
+      "correct_answer": "We came home on Sunday.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Where did you go last weekend?\",\"No, I took the bus.\",\"We came home on Sunday.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0098\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"This sentence expresses: State the group's return day.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: عدنا إلى البيت يوم الأحد.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: عدنا إلى البيت يوم الأحد.\"},\"option_audio\":[{\"text\":\"Where did you go last weekend?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/be623f6b1a4ebf9410cbca9fcd1ffdfa9910b0e18c160af9aa3b9443369ec41f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f1c7f6a9c773b2bb9859bfa4224e9dc32ed72a6a95c2ca1bca2680980cdcc9fe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"No, I took the bus.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/66f30ecd63dc80876f9df783deaefca7fab91b0362f8467fbbb378ff4c7eb081.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3bbbd67515135224840929cb10355eb223ca6e284f1a7756b42a0963eab85d64.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We came home on Sunday.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/858016c99f16477c2449d6dd1dd1fb4a6bf76af327b13cef35f4864bd480a65b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/96a529292347416dfac5a46ae75defb357dd7f73461230e36a667ef05c879bcd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l03-ex05",
+      "lesson_id": "eng-a2-u06-l03",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Our flight arrived late.\",\"وصلت رحلتنا متأخّرة.\",\"I lost my map at the station.\",\"أضعت خريطتي في المحطّة.\",\"We came home on Sunday.\",\"عدنا إلى البيت يوم الأحد.\",\"Where did you go last weekend?\",\"إلى أين ذهبت في عطلة الأسبوع الماضية؟\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0096\",\"eng-a2-v0097\",\"eng-a2-v0098\",\"eng-a2-v0084\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Our flight arrived late.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/59afd08773afb06940941513f4e540b6b0b7dbe23aa0f92302bd6974978f6c1a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8d6577976b5085e0c60cff09fda320321c479a8f22dc56c1588c41a1f82d0367.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I lost my map at the station.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/89991fbf827e9961e23a2ad800429f54edeb09f49a3eaeae934bf77b2fd2c7ae.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1a8d1ebbc3749d43f5cf71f48ba653e7d27816f7fe422f69c97ef0c1fefbdd85.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We came home on Sunday.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/858016c99f16477c2449d6dd1dd1fb4a6bf76af327b13cef35f4864bd480a65b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/96a529292347416dfac5a46ae75defb357dd7f73461230e36a667ef05c879bcd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Where did you go last weekend?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/be623f6b1a4ebf9410cbca9fcd1ffdfa9910b0e18c160af9aa3b9443369ec41f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f1c7f6a9c773b2bb9859bfa4224e9dc32ed72a6a95c2ca1bca2680980cdcc9fe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l03-ex06",
+      "lesson_id": "eng-a2-u06-l03",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Where did you go last weekend?",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/be623f6b1a4ebf9410cbca9fcd1ffdfa9910b0e18c160af9aa3b9443369ec41f.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"I walked on the beach and saw the sunset.\",\"She bought a ticket yesterday.\",\"Where did you go last weekend?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0084\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"The speaker uses: Where did you go last weekend?\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Where did you go last weekend?⁩\"},\"audio_text\":\"Where did you go last weekend?\",\"transcript\":\"Where did you go last weekend?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f1c7f6a9c773b2bb9859bfa4224e9dc32ed72a6a95c2ca1bca2680980cdcc9fe.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Where did you go last weekend?\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"I walked on the beach and saw the sunset.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ee608d4e8e53ac90a77a44b06c917e26c374d8374bbbb6c30a625ee90354fae2.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/44fb1476a09f5e33e0be1c71e9d1a7b85b28e4af9a11867e1e092905cd81694f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"She bought a ticket yesterday.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a742d3db52fb6b50cf1398eb273deb0ff56e48d114cb5c72e5a9d0b3185df738.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ba127f73e3f2918278e873d8c15c4476ec091bbac8d2aa30173f4fcce103b403.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Where did you go last weekend?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/be623f6b1a4ebf9410cbca9fcd1ffdfa9910b0e18c160af9aa3b9443369ec41f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f1c7f6a9c773b2bb9859bfa4224e9dc32ed72a6a95c2ca1bca2680980cdcc9fe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l03-ex07",
+      "lesson_id": "eng-a2-u06-l03",
+      "question": "Choose the missing form: ___ the weather warm?",
+      "correct_answer": "Was",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"Were\",\"Did\",\"Was\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0097\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"Correct sentence: Was the weather warm?\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ___ ⁨the weather warm?⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: Was the weather warm?\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l03-ex08",
+      "lesson_id": "eng-a2-u06-l03",
+      "question": "Build the sentence. Start with: We",
+      "correct_answer": "We stayed in a small hotel.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"stayed\",\"in\",\"a\",\"small\",\"hotel\",\"We\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0092\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"The completed sentence is: We stayed in a small hotel.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨We⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨We stayed in a small hotel.⁩\"},\"word_order_tokens\":[\"We\",\"stayed\",\"in\",\"a\",\"small\",\"hotel\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l03-ex09",
+      "lesson_id": "eng-a2-u06-l03",
+      "question": "Read “Our flight arrived late.”. It means: Report a delayed arrival.",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0096\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"The target sentence means: Report a delayed arrival.\",\"ar\":{\"question\":\"اقرأ «⁨Our flight arrived late.⁩». معناها: وصلت رحلتنا متأخّرة.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: وصلت رحلتنا متأخّرة.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l03-ex10",
+      "lesson_id": "eng-a2-u06-l03",
+      "question": "Earlier-unit review. Choose: Ask for the number of eggs.",
+      "correct_answer": "How many eggs do we need?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"We need a few eggs.\",\"How much milk is there?\",\"There is only a little milk.\",\"How many eggs do we need?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0069\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"The expression means: Ask for the number of eggs.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: كم بيضة نحتاج؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: كم بيضة نحتاج؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l03-ex11",
+      "lesson_id": "eng-a2-u06-l03",
+      "question": "Earlier-unit review. Choose: Say that a small number of eggs is needed.",
+      "correct_answer": "We need a few eggs.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"How much milk is there?\",\"There is only a little milk.\",\"How many eggs do we need?\",\"We need a few eggs.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0070\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"The expression means: Say that a small number of eggs is needed.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: نحتاج إلى بضع بيضات.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: نحتاج إلى بضع بيضات.\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l03-ex12",
+      "lesson_id": "eng-a2-u06-l03",
+      "question": "Say: Yes, it was warm all day.",
+      "correct_answer": "Yes, it was warm all day.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4db616cecdeeef578a8479a0669f35166c91fae1d4f9770d0a024245b046cf22.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Yes, it was warm all day.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0091\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Yes, it was warm all day.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Yes, it was warm all day.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ce71b00994e731d1649ecfb3750c49ea16ea6c8998bdd8f9dde8a41f552c44d8.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Yes, it was warm all day.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "eng-a2-u06-l04",
+      "unit_id": "eng-a2-u06",
+      "title": "Unit 6 Practical Checkpoint",
+      "title_ar": "الاختبار العملي للوحدة 2",
+      "title_target": "Checkpoint — Travel and Holidays",
+      "description": "Use the unit language in a mixed practical check. Use the past simple for completed events at a finished time. Regular verbs add -ed; learn irregular forms such as go–went, take–took, buy–bought and see–saw. After did or didn't, use the base verb. Was and were form their own questions without did.",
+      "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. نستخدم الماضي البسيط لحدث انتهى في وقت انتهى. نضيف ⁨ed⁩ إلى الأفعال المنتظمة، ونتعلّم الصيغ غير المنتظمة مثل ⁨go⁩ ثمّ ⁨went.⁩ بعد ⁨did⁩ أو ⁨didn't⁩ نستخدم الفعل المجرّد. لتكوين سؤال مع ⁨was⁩ أو ⁨were⁩ لا نستخدم ⁨did.⁩",
+      "order_number": 4,
+      "type": "checkpoint",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 60
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l04-ex01",
+      "lesson_id": "eng-a2-u06-l04",
+      "question": "Choose the expression for: Ask about a completed weekend trip.",
+      "correct_answer": "Where did you go last weekend?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Where did you go last weekend?\",\"I went to the coast.\",\"I walked on the beach and saw the sunset.\",\"She bought a ticket yesterday.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0084\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"The expression matches the situation: Ask about a completed weekend trip.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: إلى أين ذهبت في عطلة الأسبوع الماضية؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Where did you go last weekend?⁩\"},\"option_audio\":[{\"text\":\"Where did you go last weekend?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/be623f6b1a4ebf9410cbca9fcd1ffdfa9910b0e18c160af9aa3b9443369ec41f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f1c7f6a9c773b2bb9859bfa4224e9dc32ed72a6a95c2ca1bca2680980cdcc9fe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I went to the coast.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bae634f9a382101a72bc50a69281511b801729164cf8b6a38d782ca6931f13cf.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bec3ed97eb2f92a8942b9df2670b6715e892bd179a643eae2d002067f3cad25d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I walked on the beach and saw the sunset.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ee608d4e8e53ac90a77a44b06c917e26c374d8374bbbb6c30a625ee90354fae2.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/44fb1476a09f5e33e0be1c71e9d1a7b85b28e4af9a11867e1e092905cd81694f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"She bought a ticket yesterday.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a742d3db52fb6b50cf1398eb273deb0ff56e48d114cb5c72e5a9d0b3185df738.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ba127f73e3f2918278e873d8c15c4476ec091bbac8d2aa30173f4fcce103b403.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l04-ex02",
+      "lesson_id": "eng-a2-u06-l04",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "No, I took the bus.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/66f30ecd63dc80876f9df783deaefca7fab91b0362f8467fbbb378ff4c7eb081.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Was the weather warm?\",\"No, I took the bus.\",\"They didn't visit the museum.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0087\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"The recording says: No, I took the bus.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨No, I took the bus.⁩\"},\"audio_text\":\"No, I took the bus.\",\"transcript\":\"No, I took the bus.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3bbbd67515135224840929cb10355eb223ca6e284f1a7756b42a0963eab85d64.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"No, I took the bus.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Was the weather warm?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c44c274a4c24922e946614115cf0f413903fc6baffba2b42e8fef00f288391e0.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0d16099c5c8cc97a8533905f774f0d6157802827ccc95ca31d3f56011ad9a5cd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"No, I took the bus.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/66f30ecd63dc80876f9df783deaefca7fab91b0362f8467fbbb378ff4c7eb081.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3bbbd67515135224840929cb10355eb223ca6e284f1a7756b42a0963eab85d64.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"They didn't visit the museum.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dc0ea71291b162d50d1900a221fe33ea4f372dff2cffe03c1d3b944b56835065.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b7ffb60eb7b66c02007538d43305715ec36bda4add6b280f31a17d0db5732c63.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l04-ex03",
+      "lesson_id": "eng-a2-u06-l04",
+      "question": "Complete: ___ the weather warm?",
+      "correct_answer": "Was",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"Was\",\"Did\",\"Were\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0084\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"Correct sentence: Was the weather warm?\",\"ar\":{\"question\":\"أكمل: ___ ⁨the weather warm?⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: Was the weather warm?\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l04-ex04",
+      "lesson_id": "eng-a2-u06-l04",
+      "question": "Choose the expression for: Describe a walk and a sunset viewing.",
+      "correct_answer": "I walked on the beach and saw the sunset.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Was the weather warm?\",\"She bought a ticket yesterday.\",\"I walked on the beach and saw the sunset.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0089\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"This sentence expresses: Describe a walk and a sunset viewing.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: مشيت على الشاطئ وشاهدت الغروب.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: مشيت على الشاطئ وشاهدت الغروب.\"},\"option_audio\":[{\"text\":\"Was the weather warm?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c44c274a4c24922e946614115cf0f413903fc6baffba2b42e8fef00f288391e0.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0d16099c5c8cc97a8533905f774f0d6157802827ccc95ca31d3f56011ad9a5cd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"She bought a ticket yesterday.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a742d3db52fb6b50cf1398eb273deb0ff56e48d114cb5c72e5a9d0b3185df738.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ba127f73e3f2918278e873d8c15c4476ec091bbac8d2aa30173f4fcce103b403.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I walked on the beach and saw the sunset.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ee608d4e8e53ac90a77a44b06c917e26c374d8374bbbb6c30a625ee90354fae2.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/44fb1476a09f5e33e0be1c71e9d1a7b85b28e4af9a11867e1e092905cd81694f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l04-ex05",
+      "lesson_id": "eng-a2-u06-l04",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Where did you go last weekend?\",\"إلى أين ذهبت في عطلة الأسبوع الماضية؟\",\"No, I took the bus.\",\"لا، استقللت الحافلة.\",\"I walked on the beach and saw the sunset.\",\"مشيت على الشاطئ وشاهدت الغروب.\",\"We stayed in a small hotel.\",\"أقمنا في فندق صغير.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0084\",\"eng-a2-v0087\",\"eng-a2-v0089\",\"eng-a2-v0092\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Where did you go last weekend?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/be623f6b1a4ebf9410cbca9fcd1ffdfa9910b0e18c160af9aa3b9443369ec41f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f1c7f6a9c773b2bb9859bfa4224e9dc32ed72a6a95c2ca1bca2680980cdcc9fe.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"No, I took the bus.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/66f30ecd63dc80876f9df783deaefca7fab91b0362f8467fbbb378ff4c7eb081.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3bbbd67515135224840929cb10355eb223ca6e284f1a7756b42a0963eab85d64.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"I walked on the beach and saw the sunset.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ee608d4e8e53ac90a77a44b06c917e26c374d8374bbbb6c30a625ee90354fae2.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/44fb1476a09f5e33e0be1c71e9d1a7b85b28e4af9a11867e1e092905cd81694f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We stayed in a small hotel.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/51ba92ac1f4f7490ee9e5e429378acd5430ddab82208b15311cdee2670365e63.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2e6eeecbb3346f14aa6aaa2cb9d355a2dac3da5e8673659264edf4b7add68429.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l04-ex06",
+      "lesson_id": "eng-a2-u06-l04",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "We stayed in a small hotel.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/51ba92ac1f4f7490ee9e5e429378acd5430ddab82208b15311cdee2670365e63.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"I lost my map at the station.\",\"Did you travel by train?\",\"We stayed in a small hotel.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0092\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"The speaker uses: We stayed in a small hotel.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨We stayed in a small hotel.⁩\"},\"audio_text\":\"We stayed in a small hotel.\",\"transcript\":\"We stayed in a small hotel.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2e6eeecbb3346f14aa6aaa2cb9d355a2dac3da5e8673659264edf4b7add68429.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"We stayed in a small hotel.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"I lost my map at the station.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/89991fbf827e9961e23a2ad800429f54edeb09f49a3eaeae934bf77b2fd2c7ae.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1a8d1ebbc3749d43f5cf71f48ba653e7d27816f7fe422f69c97ef0c1fefbdd85.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Did you travel by train?\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8e5ddbb2d1646fd732446518ac85c049f593a5f9ca01dc7d0089d815a5560c57.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/78d82732676abd73fd5e03a4e7caec246dbe0dfbdd3c199a6f54dd9b6e85beea.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"We stayed in a small hotel.\",\"lang\":\"en-US\",\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/51ba92ac1f4f7490ee9e5e429378acd5430ddab82208b15311cdee2670365e63.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2e6eeecbb3346f14aa6aaa2cb9d355a2dac3da5e8673659264edf4b7add68429.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l04-ex07",
+      "lesson_id": "eng-a2-u06-l04",
+      "question": "Choose the missing form: Where did you ___ last weekend?",
+      "correct_answer": "go",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"going\",\"went\",\"go\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0087\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"Correct sentence: Where did you go last weekend?\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Where did you⁩ ___ ⁨last weekend?⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: Where did you go last weekend?\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l04-ex08",
+      "lesson_id": "eng-a2-u06-l04",
+      "question": "Build the sentence. Start with: We",
+      "correct_answer": "We came home on Sunday.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"came\",\"home\",\"on\",\"Sunday\",\"We\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0098\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"The completed sentence is: We came home on Sunday.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨We⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨We came home on Sunday.⁩\"},\"word_order_tokens\":[\"We\",\"came\",\"home\",\"on\",\"Sunday\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l04-ex09",
+      "lesson_id": "eng-a2-u06-l04",
+      "question": "Read “Where did you go last weekend?”. It means: Describe the group's past accommodation.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0084\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"The target sentence means: Ask about a completed weekend trip.\",\"ar\":{\"question\":\"اقرأ «⁨Where did you go last weekend?⁩». معناها: أقمنا في فندق صغير.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: إلى أين ذهبت في عطلة الأسبوع الماضية؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l04-ex10",
+      "lesson_id": "eng-a2-u06-l04",
+      "question": "Earlier-unit review. Choose: Ask about the quantity of milk.",
+      "correct_answer": "How much milk is there?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"There is only a little milk.\",\"How many eggs do we need?\",\"We need a few eggs.\",\"How much milk is there?\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0071\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd2\",\"feedback\":\"The expression means: Ask about the quantity of milk.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: كم من الحليب يوجد؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: كم من الحليب يوجد؟\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l04-ex11",
+      "lesson_id": "eng-a2-u06-l04",
+      "question": "Earlier-unit review. Choose: Report a small amount of milk.",
+      "correct_answer": "There is only a little milk.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"How many eggs do we need?\",\"We need a few eggs.\",\"How much milk is there?\",\"There is only a little milk.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0072\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"eng-a2-u06-cd3\",\"feedback\":\"The expression means: Report a small amount of milk.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: يوجد قليل من الحليب فقط.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: يوجد قليل من الحليب فقط.\"},\"prerequisite_course_id\":\"english-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "eng-a2-u06-l04-ex12",
+      "lesson_id": "eng-a2-u06-l04",
+      "question": "Say: We came home on Sunday.",
+      "correct_answer": "We came home on Sunday.",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/858016c99f16477c2449d6dd1dd1fb4a6bf76af327b13cef35f4864bd480a65b.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"We came home on Sunday.\"]",
+      "metadata": "{\"lang\":\"en-US\",\"vocab_ids\":[\"eng-a2-v0098\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"eng-a2-u06-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨We came home on Sunday.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"We came home on Sunday.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/96a529292347416dfac5a46ae75defb357dd7f73461230e36a667ef05c879bcd.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"We came home on Sunday.\",\"voice\":\"XrExE9yKIg1WjnnlVkGX\",\"locale\":\"en-US\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "guidebooks",
+    "row": {
+      "id": "eng-a2-u06-gb",
+      "unit_id": "eng-a2-u06",
+      "title": "Travel and Holidays — A2",
+      "title_ar": "السفر والعطلات — A2",
+      "grammar_notes": "Use the past simple for completed events at a finished time. Regular verbs add -ed; learn irregular forms such as go–went, take–took, buy–bought and see–saw. After did or didn't, use the base verb. Was and were form their own questions without did.\n\nExamples\nI went to the coast. — Describe a completed trip to the seaside. — ذهبت إلى الساحل.\nNo, I took the bus. — Say the journey was by bus instead. — لا، استقللت الحافلة.\nWe stayed in a small hotel. — Describe the group's past accommodation. — أقمنا في فندق صغير.\nShe bought a ticket yesterday. — Report a woman's ticket purchase yesterday. — اشترت تذكرة أمس.\nOur flight arrived late. — Report a delayed arrival. — وصلت رحلتنا متأخّرة.\nWe came home on Sunday. — State the group's return day. — عدنا إلى البيت يوم الأحد.\n\nPractice tip\nUse the situation and the speaker’s intention to choose the form. Read the complete sentence before answering.",
+      "grammar_notes_ar": "نستخدم الماضي البسيط لحدث انتهى في وقت انتهى. نضيف ⁨ed⁩ إلى الأفعال المنتظمة، ونتعلّم الصيغ غير المنتظمة مثل ⁨go⁩ ثمّ ⁨went.⁩ بعد ⁨did⁩ أو ⁨didn't⁩ نستخدم الفعل المجرّد. لتكوين سؤال مع ⁨was⁩ أو ⁨were⁩ لا نستخدم ⁨did.⁩\n\nأمثلة\n⁨I went to the coast.⁩ — ذهبت إلى الساحل.\n⁨No, I took the bus.⁩ — لا، استقللت الحافلة.\n⁨We stayed in a small hotel.⁩ — أقمنا في فندق صغير.\n⁨She bought a ticket yesterday.⁩ — اشترت تذكرة أمس.\n⁨Our flight arrived late.⁩ — وصلت رحلتنا متأخّرة.\n⁨We came home on Sunday.⁩ — عدنا إلى البيت يوم الأحد.\n\nللتدرّب\nاستعن بالموقف وقصد المتحدّث لاختيار الصيغة. اقرأ الجملة كاملة قبل الإجابة.",
+      "key_phrases": "[{\"phrase\":\"Where did you go last weekend?\",\"translation\":\"Ask about a completed weekend trip.\",\"translation_ar\":\"إلى أين ذهبت في عطلة الأسبوع الماضية؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/be623f6b1a4ebf9410cbca9fcd1ffdfa9910b0e18c160af9aa3b9443369ec41f.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f1c7f6a9c773b2bb9859bfa4224e9dc32ed72a6a95c2ca1bca2680980cdcc9fe.mp3\"},{\"phrase\":\"I went to the coast.\",\"translation\":\"Describe a completed trip to the seaside.\",\"translation_ar\":\"ذهبت إلى الساحل.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bae634f9a382101a72bc50a69281511b801729164cf8b6a38d782ca6931f13cf.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bec3ed97eb2f92a8942b9df2670b6715e892bd179a643eae2d002067f3cad25d.mp3\"},{\"phrase\":\"Did you travel by train?\",\"translation\":\"Ask whether the trip was by rail.\",\"translation_ar\":\"هل سافرت بالقطار؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8e5ddbb2d1646fd732446518ac85c049f593a5f9ca01dc7d0089d815a5560c57.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/78d82732676abd73fd5e03a4e7caec246dbe0dfbdd3c199a6f54dd9b6e85beea.mp3\"},{\"phrase\":\"No, I took the bus.\",\"translation\":\"Say the journey was by bus instead.\",\"translation_ar\":\"لا، استقللت الحافلة.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/66f30ecd63dc80876f9df783deaefca7fab91b0362f8467fbbb378ff4c7eb081.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3bbbd67515135224840929cb10355eb223ca6e284f1a7756b42a0963eab85d64.mp3\"},{\"phrase\":\"What did you do there?\",\"translation\":\"Ask about activities during the visit.\",\"translation_ar\":\"ماذا فعلت هناك؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5ec02a7346a1ce510972d8386dc8b8b20a94250895a79f98c6497a7a6f2825e2.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cdbf425f9058c3d705932a027d5d47f84f8eda2950ea0a5c73e2589b1f12bf64.mp3\"},{\"phrase\":\"I walked on the beach and saw the sunset.\",\"translation\":\"Describe a walk and a sunset viewing.\",\"translation_ar\":\"مشيت على الشاطئ وشاهدت الغروب.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ee608d4e8e53ac90a77a44b06c917e26c374d8374bbbb6c30a625ee90354fae2.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/44fb1476a09f5e33e0be1c71e9d1a7b85b28e4af9a11867e1e092905cd81694f.mp3\"},{\"phrase\":\"Was the weather warm?\",\"translation\":\"Ask about the temperature during the trip.\",\"translation_ar\":\"هل كان الطقس دافئًا؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c44c274a4c24922e946614115cf0f413903fc6baffba2b42e8fef00f288391e0.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0d16099c5c8cc97a8533905f774f0d6157802827ccc95ca31d3f56011ad9a5cd.mp3\"},{\"phrase\":\"Yes, it was warm all day.\",\"translation\":\"Describe a warm day.\",\"translation_ar\":\"نعم، كان دافئًا طوال اليوم.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4db616cecdeeef578a8479a0669f35166c91fae1d4f9770d0a024245b046cf22.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ce71b00994e731d1649ecfb3750c49ea16ea6c8998bdd8f9dde8a41f552c44d8.mp3\"}]",
+      "key_phrases_ar": "[{\"phrase\":\"Where did you go last weekend?\",\"translation\":\"إلى أين ذهبت في عطلة الأسبوع الماضية؟\",\"translation_ar\":\"إلى أين ذهبت في عطلة الأسبوع الماضية؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/be623f6b1a4ebf9410cbca9fcd1ffdfa9910b0e18c160af9aa3b9443369ec41f.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f1c7f6a9c773b2bb9859bfa4224e9dc32ed72a6a95c2ca1bca2680980cdcc9fe.mp3\"},{\"phrase\":\"I went to the coast.\",\"translation\":\"ذهبت إلى الساحل.\",\"translation_ar\":\"ذهبت إلى الساحل.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bae634f9a382101a72bc50a69281511b801729164cf8b6a38d782ca6931f13cf.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bec3ed97eb2f92a8942b9df2670b6715e892bd179a643eae2d002067f3cad25d.mp3\"},{\"phrase\":\"Did you travel by train?\",\"translation\":\"هل سافرت بالقطار؟\",\"translation_ar\":\"هل سافرت بالقطار؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8e5ddbb2d1646fd732446518ac85c049f593a5f9ca01dc7d0089d815a5560c57.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/78d82732676abd73fd5e03a4e7caec246dbe0dfbdd3c199a6f54dd9b6e85beea.mp3\"},{\"phrase\":\"No, I took the bus.\",\"translation\":\"لا، استقللت الحافلة.\",\"translation_ar\":\"لا، استقللت الحافلة.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/66f30ecd63dc80876f9df783deaefca7fab91b0362f8467fbbb378ff4c7eb081.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3bbbd67515135224840929cb10355eb223ca6e284f1a7756b42a0963eab85d64.mp3\"},{\"phrase\":\"What did you do there?\",\"translation\":\"ماذا فعلت هناك؟\",\"translation_ar\":\"ماذا فعلت هناك؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5ec02a7346a1ce510972d8386dc8b8b20a94250895a79f98c6497a7a6f2825e2.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/cdbf425f9058c3d705932a027d5d47f84f8eda2950ea0a5c73e2589b1f12bf64.mp3\"},{\"phrase\":\"I walked on the beach and saw the sunset.\",\"translation\":\"مشيت على الشاطئ وشاهدت الغروب.\",\"translation_ar\":\"مشيت على الشاطئ وشاهدت الغروب.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ee608d4e8e53ac90a77a44b06c917e26c374d8374bbbb6c30a625ee90354fae2.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/44fb1476a09f5e33e0be1c71e9d1a7b85b28e4af9a11867e1e092905cd81694f.mp3\"},{\"phrase\":\"Was the weather warm?\",\"translation\":\"هل كان الطقس دافئًا؟\",\"translation_ar\":\"هل كان الطقس دافئًا؟\",\"lang\":\"en-US\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c44c274a4c24922e946614115cf0f413903fc6baffba2b42e8fef00f288391e0.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0d16099c5c8cc97a8533905f774f0d6157802827ccc95ca31d3f56011ad9a5cd.mp3\"},{\"phrase\":\"Yes, it was warm all day.\",\"translation\":\"نعم، كان دافئًا طوال اليوم.\",\"translation_ar\":\"نعم، كان دافئًا طوال اليوم.\",\"lang\":\"en-US\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4db616cecdeeef578a8479a0669f35166c91fae1d4f9770d0a024245b046cf22.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ce71b00994e731d1649ecfb3750c49ea16ea6c8998bdd8f9dde8a41f552c44d8.mp3\"}]",
+      "tips": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png\",\"title\":\"Travel and Holidays\",\"text\":\"Connect the new pattern with familiar everyday language.\"},{\"title\":\"Listen in context\",\"text\":\"Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase.\"},{\"title\":\"Polite conversation\",\"text\":\"Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance.\"}]",
+      "tips_ar": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png\",\"title\":\"السفر والعطلات\",\"text\":\"اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.\"},{\"title\":\"استمع في السياق\",\"text\":\"ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً.\"},{\"title\":\"محادثة مهذّبة\",\"text\":\"اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه.\"}]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "stories",
+    "row": {
+      "id": "read-eng-a2-u06-01",
+      "course_id": "english-a2",
+      "unit_id": "eng-a2-u06",
+      "title": "Travel and Holidays: A Practical Conversation",
+      "title_ar": "السفر والعطلات: حوار عمليّ",
+      "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+      "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+      "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+      "difficulty": 2,
+      "xp_reward": 0,
+      "order_number": 7,
+      "is_published": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u06-01-ln01",
+      "story_id": "read-eng-a2-u06-01",
+      "speaker": "Sara",
+      "line_text": "Where did you go last weekend?",
+      "line_translation": "إلى أين ذهبت في عطلة الأسبوع الماضية؟",
+      "translation": "إلى أين ذهبت في عطلة الأسبوع الماضية؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/be623f6b1a4ebf9410cbca9fcd1ffdfa9910b0e18c160af9aa3b9443369ec41f.mp3",
+      "order_number": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u06-01-ln01",
+      "lang": "ar",
+      "text": "إلى أين ذهبت في عطلة الأسبوع الماضية؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u06-01-ln02",
+      "story_id": "read-eng-a2-u06-01",
+      "speaker": "Alex",
+      "line_text": "I went to the coast.",
+      "line_translation": "ذهبت إلى الساحل.",
+      "translation": "ذهبت إلى الساحل.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/bae634f9a382101a72bc50a69281511b801729164cf8b6a38d782ca6931f13cf.mp3",
+      "order_number": 2
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u06-01-ln02",
+      "lang": "ar",
+      "text": "ذهبت إلى الساحل."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u06-01-ln03",
+      "story_id": "read-eng-a2-u06-01",
+      "speaker": "Sara",
+      "line_text": "Did you travel by train?",
+      "line_translation": "هل سافرت بالقطار؟",
+      "translation": "هل سافرت بالقطار؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8e5ddbb2d1646fd732446518ac85c049f593a5f9ca01dc7d0089d815a5560c57.mp3",
+      "order_number": 3
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u06-01-ln03",
+      "lang": "ar",
+      "text": "هل سافرت بالقطار؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u06-01-ln04",
+      "story_id": "read-eng-a2-u06-01",
+      "speaker": "Alex",
+      "line_text": "No, I took the bus.",
+      "line_translation": "لا، استقللت الحافلة.",
+      "translation": "لا، استقللت الحافلة.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/66f30ecd63dc80876f9df783deaefca7fab91b0362f8467fbbb378ff4c7eb081.mp3",
+      "order_number": 4
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u06-01-ln04",
+      "lang": "ar",
+      "text": "لا، استقللت الحافلة."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u06-01-ln05",
+      "story_id": "read-eng-a2-u06-01",
+      "speaker": "Sara",
+      "line_text": "What did you do there?",
+      "line_translation": "ماذا فعلت هناك؟",
+      "translation": "ماذا فعلت هناك؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5ec02a7346a1ce510972d8386dc8b8b20a94250895a79f98c6497a7a6f2825e2.mp3",
+      "order_number": 5
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u06-01-ln05",
+      "lang": "ar",
+      "text": "ماذا فعلت هناك؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u06-01-ln06",
+      "story_id": "read-eng-a2-u06-01",
+      "speaker": "Alex",
+      "line_text": "I walked on the beach and saw the sunset.",
+      "line_translation": "مشيت على الشاطئ وشاهدت الغروب.",
+      "translation": "مشيت على الشاطئ وشاهدت الغروب.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/ee608d4e8e53ac90a77a44b06c917e26c374d8374bbbb6c30a625ee90354fae2.mp3",
+      "order_number": 6
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u06-01-ln06",
+      "lang": "ar",
+      "text": "مشيت على الشاطئ وشاهدت الغروب."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u06-01-ln07",
+      "story_id": "read-eng-a2-u06-01",
+      "speaker": "Sara",
+      "line_text": "Was the weather warm?",
+      "line_translation": "هل كان الطقس دافئًا؟",
+      "translation": "هل كان الطقس دافئًا؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c44c274a4c24922e946614115cf0f413903fc6baffba2b42e8fef00f288391e0.mp3",
+      "order_number": 7
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u06-01-ln07",
+      "lang": "ar",
+      "text": "هل كان الطقس دافئًا؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-eng-a2-u06-01-ln08",
+      "story_id": "read-eng-a2-u06-01",
+      "speaker": "Alex",
+      "line_text": "Yes, it was warm all day.",
+      "line_translation": "نعم، كان دافئًا طوال اليوم.",
+      "translation": "نعم، كان دافئًا طوال اليوم.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/4db616cecdeeef578a8479a0669f35166c91fae1d4f9770d0a024245b046cf22.mp3",
+      "order_number": 8
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-eng-a2-u06-01-ln08",
+      "lang": "ar",
+      "text": "نعم، كان دافئًا طوال اليوم."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_learning_meta",
+    "row": {
+      "story_id": "read-eng-a2-u06-01",
+      "level_label": "A2 · Unit 6",
+      "scene": "home",
+      "image_index": 0,
+      "questions": "[{\"en\":\"What does Alex say in line 2?\",\"ar\":\"ماذا يقول Alex في السطر 2؟\",\"options_en\":[\"Describe a completed trip to the seaside.\",\"Say the journey was by bus instead.\",\"Describe a walk and a sunset viewing.\"],\"options_ar\":[\"ذهبت إلى الساحل.\",\"لا، استقللت الحافلة.\",\"مشيت على الشاطئ وشاهدت الغروب.\"],\"correct\":0},{\"en\":\"What does Alex say in line 4?\",\"ar\":\"ماذا يقول Alex في السطر 4؟\",\"options_en\":[\"Describe a walk and a sunset viewing.\",\"Describe a warm day.\",\"Say the journey was by bus instead.\"],\"options_ar\":[\"مشيت على الشاطئ وشاهدت الغروب.\",\"نعم، كان دافئًا طوال اليوم.\",\"لا، استقللت الحافلة.\"],\"correct\":2},{\"en\":\"What does Alex say in line 8?\",\"ar\":\"ماذا يقول Alex في السطر 8؟\",\"options_en\":[\"Say the journey was by bus instead.\",\"Describe a warm day.\",\"Describe a completed trip to the seaside.\"],\"options_ar\":[\"لا، استقللت الحافلة.\",\"نعم، كان دافئًا طوال اليوم.\",\"ذهبت إلى الساحل.\"],\"correct\":1}]"
+    }
+  }
+]

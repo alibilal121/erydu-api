@@ -1,0 +1,3519 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-JA-LEVEL2-U12",
+  "code": "JA",
+  "course": {
+    "id": "japanese-n4",
+    "language": "Japanese",
+    "name": "Japanese N4 — Elementary",
+    "name_ar": "اليابانية ⁨N4⁩ — المستوى الثاني",
+    "name_target": "日本語 N4",
+    "description": "Unpublished curriculum draft. Audio and independent language review are pending.",
+    "description_ar": "مسودة منهج غير منشورة؛ التسجيلات والمراجعة اللغوية المستقلة قيد الإعداد.",
+    "icon": "🇯🇵",
+    "level": "N4",
+    "language_ar": "اليابانية",
+    "level_ar": "⁨N4⁩ · المستوى الثاني",
+    "is_published": 0,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "japanese-n4",
+  "locale": "ja-JP",
+  "units": [
+    {
+      "id": "jpn-n4-u12",
+      "course_id": "japanese-n4",
+      "title": "Everyday Independence",
+      "title_ar": "الاعتماد على النفس في الحياة اليومية",
+      "title_target": "自立した毎日の生活",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 12,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "jpn-n4-u12-cd1",
+          "en": "Explain a practical problem using familiar language.",
+          "ar": "شرح مشكلة عملية باستخدام لغة مألوفة."
+        },
+        {
+          "id": "jpn-n4-u12-cd2",
+          "en": "Ask for information and compare alternatives.",
+          "ar": "طلب المعلومات والمقارنة بين البدائل."
+        },
+        {
+          "id": "jpn-n4-u12-cd3",
+          "en": "Agree on the next action in a complete exchange.",
+          "ar": "الاتفاق على الإجراء التالي في حوار متكامل."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "jpn-n4-u12-l01",
+          "unit_id": "jpn-n4-u12",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "見つける — 自立した毎日の生活",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Review polite requests, permission, ability, intentions, conditional clauses and opinions in a travel problem. Explain what happened, choose an alternative and confirm the next action. Use the forms already introduced.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. راجع الطلب المهذّب والإذن والقدرة والنية والشرط والرأي في مشكلة سفر. اشرح ما حدث واختر بديلًا وأكّد الخطوة المقبلة باستخدام التراكيب المدروسة.",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "jpn-n4-v0166",
+            "jpn-n4-v0167",
+            "jpn-n4-v0168",
+            "jpn-n4-v0169",
+            "jpn-n4-v0170",
+            "jpn-n4-v0171",
+            "jpn-n4-v0172",
+            "jpn-n4-v0173"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n4-u12-l01-ex01",
+              "lesson_id": "jpn-n4-u12-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Were you able to buy tomorrow's tickets?",
+              "options": [
+                "いいえ、サイトが使えませんでした。",
+                "はい、二人分の席を予約したいです。",
+                "駅の入口で待っています。",
+                "明日の切符は買えましたか。"
+              ],
+              "correct_answer": "明日の切符は買えましたか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0166"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "The expression matches the situation: Were you able to buy tomorrow's tickets?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل تمكنتِ من شراء تذاكر الغد؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨明日の切符は買えましたか。⁩ — هل تمكنتِ من شراء تذاكر الغد؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "いいえ、サイトが使えませんでした。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b23a92a50c21601174c1139175e8965670b5812d12e9e638e4f0f9c11afdaf2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/645dea05f2c70bad5119fff73578f537924a4988996fe75ad67a3b2c994ce367.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "はい、二人分の席を予約したいです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb09fd9c996dc6fd968b1a9e61b3ddaa159236ad90f581ff4901e42b09fbb2a2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b97bf0f4c5c74e4d13df384b927d1345ec1d2b2a9a0654cbac8f28fb97a835d4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "駅の入口で待っています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8d8fcc4022bd8913c286dc74b8af136c5b5d48f986c6e538b96edb36bbb5fe72.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/54a80fef0bdec0412459f3be24e7743f649a907f04656f5f04a522317f0a0bb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "明日の切符は買えましたか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5b26c9af029095f24763d8a3ab973a6659c5b7d9c99afbac46f11771a634cfc1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0b3c2fedb8f11dfed2af4766a3f2045dc4ddb619e4ff54582d548ee17b82f0bf.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l01-ex02",
+              "lesson_id": "jpn-n4-u12-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "昼休みに電話してもいいと思います。",
+                "いいえ、サイトが使えませんでした。",
+                "出発の時間を教えてください。"
+              ],
+              "correct_answer": "いいえ、サイトが使えませんでした。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b23a92a50c21601174c1139175e8965670b5812d12e9e638e4f0f9c11afdaf2.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0167"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "The recording says: いいえ、サイトが使えませんでした。",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨いいえ、サイトが使えませんでした。⁩ — لا، لم أتمكن من استخدام الموقع."
+                },
+                "audio_text": "いいえ、サイトが使えませんでした。",
+                "transcript": "いいえ、サイトが使えませんでした。",
+                "reading": "いいえ、サイトが つかえませんでした。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/645dea05f2c70bad5119fff73578f537924a4988996fe75ad67a3b2c994ce367.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "いいえ、サイトが使えませんでした。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "昼休みに電話してもいいと思います。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bd9419ef96dd7a82608ff6df148432aa387833dd79c431f0bd467fd768ce2514.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5ac7d977249dc6bb6e4f14ac3ee0ee9527020ca7917070812a500fcd85bc61a4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、サイトが使えませんでした。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b23a92a50c21601174c1139175e8965670b5812d12e9e638e4f0f9c11afdaf2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/645dea05f2c70bad5119fff73578f537924a4988996fe75ad67a3b2c994ce367.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "出発の時間を教えてください。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a593e45fb4ab04ab040afe8582c9f047dfa058ac825dac7ba3628dcf7581d2b4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5904a4599f4e4ce96c3b805caa9ba40f0b2b6270594ccf04382c7589efab064a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l01-ex03",
+              "lesson_id": "jpn-n4-u12-l01",
+              "type": "fill-blank",
+              "question": "Complete: 着い___、電話してください。",
+              "options": [
+                "たら",
+                "ます",
+                "ている"
+              ],
+              "correct_answer": "たら",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0166"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "Correct sentence: 着いたら、電話してください。",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨着い___、電話してください。⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨着いたら、電話してください。⁩"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l01-ex04",
+              "lesson_id": "jpn-n4-u12-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I think you should buy them at the station today.",
+              "options": [
+                "そうします。でも、十二時まで仕事があります。",
+                "電車がなかったら、バスで行きましょう。",
+                "今日、駅で買ったほうがいいと思います。"
+              ],
+              "correct_answer": "今日、駅で買ったほうがいいと思います。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0168"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "This sentence expresses: I think you should buy them at the station today.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أعتقد أنه ينبغي أن تشتريها من المحطة اليوم.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨今日、駅で買ったほうがいいと思います。⁩ — أعتقد أنه ينبغي أن تشتريها من المحطة اليوم."
+                },
+                "option_audio": [
+                  {
+                    "text": "そうします。でも、十二時まで仕事があります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ba2d173e9cb5434eb2144b5878103648ab4a90322ddab595799b682c7fd81c18.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ca0abd202a3d2d4a316f1f22e487448d01d2d15f15ac9c65fd19767e25a907e1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "電車がなかったら、バスで行きましょう。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/c2418ea8f43ca836d2c6affd1a58c300a333f25d3a4bbcc4f0f3b21f50093af8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bf28eec33ab88a82ea9ed8b9d045ed6aabbb923c9a32c6fd93bf241bb1923ea7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "今日、駅で買ったほうがいいと思います。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/46d2f293aa93dd492754ac929411da9a9226ac6d46e9d15617ba051cbf975625.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e2da34e0d1d0f564039f96edf32d22056edf182dfac8d14ba40fe6b682bb7298.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l01-ex05",
+              "lesson_id": "jpn-n4-u12-l01",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "明日の切符は買えましたか。",
+                "هل تمكنتِ من شراء تذاكر الغد؟",
+                "いいえ、サイトが使えませんでした。",
+                "لا، لم أتمكن من استخدام الموقع.",
+                "今日、駅で買ったほうがいいと思います。",
+                "أعتقد أنه ينبغي أن تشتريها من المحطة اليوم.",
+                "そうします。でも、十二時まで仕事があります。",
+                "سأفعل ذلك، لكنني أعمل حتى الثانية عشرة."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0166",
+                  "jpn-n4-v0167",
+                  "jpn-n4-v0168",
+                  "jpn-n4-v0169"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "明日の切符は買えましたか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5b26c9af029095f24763d8a3ab973a6659c5b7d9c99afbac46f11771a634cfc1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0b3c2fedb8f11dfed2af4766a3f2045dc4ddb619e4ff54582d548ee17b82f0bf.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、サイトが使えませんでした。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b23a92a50c21601174c1139175e8965670b5812d12e9e638e4f0f9c11afdaf2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/645dea05f2c70bad5119fff73578f537924a4988996fe75ad67a3b2c994ce367.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "今日、駅で買ったほうがいいと思います。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/46d2f293aa93dd492754ac929411da9a9226ac6d46e9d15617ba051cbf975625.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e2da34e0d1d0f564039f96edf32d22056edf182dfac8d14ba40fe6b682bb7298.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "そうします。でも、十二時まで仕事があります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ba2d173e9cb5434eb2144b5878103648ab4a90322ddab595799b682c7fd81c18.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ca0abd202a3d2d4a316f1f22e487448d01d2d15f15ac9c65fd19767e25a907e1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l01-ex06",
+              "lesson_id": "jpn-n4-u12-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "出発の時間を教えてください。",
+                "着いたら、電話してください。",
+                "そうします。でも、十二時まで仕事があります。"
+              ],
+              "correct_answer": "そうします。でも、十二時まで仕事があります。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ba2d173e9cb5434eb2144b5878103648ab4a90322ddab595799b682c7fd81c18.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0169"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "The speaker uses: そうします。でも、十二時まで仕事があります。",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨そうします。でも、十二時まで仕事があります。⁩ — سأفعل ذلك، لكنني أعمل حتى الثانية عشرة."
+                },
+                "audio_text": "そうします。でも、十二時まで仕事があります。",
+                "transcript": "そうします。でも、十二時まで仕事があります。",
+                "reading": "そうします。でも、じゅうにじまで しごとが あります。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ca0abd202a3d2d4a316f1f22e487448d01d2d15f15ac9c65fd19767e25a907e1.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "そうします。でも、十二時まで仕事があります。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "出発の時間を教えてください。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a593e45fb4ab04ab040afe8582c9f047dfa058ac825dac7ba3628dcf7581d2b4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5904a4599f4e4ce96c3b805caa9ba40f0b2b6270594ccf04382c7589efab064a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "着いたら、電話してください。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ea71e220fa03f7df6a0deb71ab92edd41fb4de98e5a3d3354b6b7f653d09ec01.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1902a01e611aba4aa32f7abc4fb3502581bee60e8bcc5d0ca80276b3e75c1471.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "そうします。でも、十二時まで仕事があります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ba2d173e9cb5434eb2144b5878103648ab4a90322ddab595799b682c7fd81c18.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ca0abd202a3d2d4a316f1f22e487448d01d2d15f15ac9c65fd19767e25a907e1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l01-ex07",
+              "lesson_id": "jpn-n4-u12-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: 必要な物を準備___つもりです。",
+              "options": [
+                "して",
+                "します",
+                "する"
+              ],
+              "correct_answer": "する",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0167"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "Correct sentence: 必要な物を準備するつもりです。",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨必要な物を準備___つもりです。⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨必要な物を準備するつもりです。⁩"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l01-ex08",
+              "lesson_id": "jpn-n4-u12-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: いいえ",
+              "options": [
+                "サイト",
+                "が",
+                "使",
+                "え",
+                "ま",
+                "せん",
+                "で",
+                "した",
+                "いいえ"
+              ],
+              "correct_answer": "いいえサイトが使えませんでした",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0167"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "The completed sentence is: いいえ、サイトが使えませんでした。",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨いいえ⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨いいえ、サイトが使えませんでした。⁩"
+                },
+                "word_order_tokens": [
+                  "いいえ",
+                  "サイト",
+                  "が",
+                  "使",
+                  "え",
+                  "ま",
+                  "せん",
+                  "で",
+                  "した"
+                ],
+                "accepted": [
+                  "いいえ、サイトが使えませんでした。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l01-ex09",
+              "lesson_id": "jpn-n4-u12-l01",
+              "type": "true-false",
+              "question": "Read “明日の切符は買えましたか。”. It means: Were you able to buy tomorrow's tickets?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0166"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "The target sentence means: Were you able to buy tomorrow's tickets?",
+                "ar": {
+                  "question": "اقرأ «明日の切符は買えましたか。». معناها: هل تمكنتِ من شراء تذاكر الغد؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل تمكنتِ من شراء تذاكر الغد؟"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l01-ex10",
+              "lesson_id": "jpn-n4-u12-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: What are you doing now?",
+              "options": [
+                "本を読んでいます。",
+                "ここでパソコンを使ってもいいですか。",
+                "はい、使ってもいいです。",
+                "いま、何をしていますか。"
+              ],
+              "correct_answer": "いま、何をしていますか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0001"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "The expression means: What are you doing now?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: ماذا تفعل الآن؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨いま、何をしていますか。⁩ — ماذا تفعل الآن؟"
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l01-ex11",
+              "lesson_id": "jpn-n4-u12-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I am reading a book.",
+              "options": [
+                "ここでパソコンを使ってもいいですか。",
+                "はい、使ってもいいです。",
+                "日本料理が作れますか。",
+                "本を読んでいます。"
+              ],
+              "correct_answer": "本を読んでいます。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0002"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "The expression means: I am reading a book.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أقرأ كتابًا.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨本を読んでいます。⁩ — أقرأ كتابًا."
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l01-ex12",
+              "lesson_id": "jpn-n4-u12-l01",
+              "type": "speak",
+              "question": "Say: わかりました。後で連絡します。",
+              "options": [
+                "わかりました。後で連絡します。"
+              ],
+              "correct_answer": "わかりました。後で連絡します。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/57ab78bd5eacd5c1c2043cba7cd349926401517d1cb861e759cda0de3fd3716b.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0173"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨わかりました。後で連絡します。⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "わかりました。後で連絡します。",
+                "reading": "わかりました。あとで れんらくします。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f4ff400deef5772101e244247025323f1135e0adf0b1df296a8f0b26dc6c1871.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "わかりました。後で連絡します。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n4-u12-l02",
+          "unit_id": "jpn-n4-u12",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "練習する — 自立した毎日の生活",
+          "description": "Build statements and questions and compare the forms. Review polite requests, permission, ability, intentions, conditional clauses and opinions in a travel problem. Explain what happened, choose an alternative and confirm the next action. Use the forms already introduced.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. راجع الطلب المهذّب والإذن والقدرة والنية والشرط والرأي في مشكلة سفر. اشرح ما حدث واختر بديلًا وأكّد الخطوة المقبلة باستخدام التراكيب المدروسة.",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "jpn-n4-v0174",
+            "jpn-n4-v0175",
+            "jpn-n4-v0176",
+            "jpn-n4-v0177"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n4-u12-l02-ex01",
+              "lesson_id": "jpn-n4-u12-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Please tell me the departure time.",
+              "options": [
+                "もう一度時間を確認したほうがいいです。",
+                "今日、駅で買ったほうがいいと思います。",
+                "出発の時間を教えてください。",
+                "駅の入口で待っています。"
+              ],
+              "correct_answer": "出発の時間を教えてください。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0174"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "The expression matches the situation: Please tell me the departure time.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أخبرني بوقت المغادرة من فضلك.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨出発の時間を教えてください。⁩ — أخبرني بوقت المغادرة من فضلك."
+                },
+                "option_audio": [
+                  {
+                    "text": "もう一度時間を確認したほうがいいです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cc9339514b5e652a7ed94e3c5a7c3cc80ae9b2141e09a982c0546c6915f382b1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4fe3feae1c48a82acdb75b45d0b21b064d92741c606a6de7b6f6afd76008a182.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "今日、駅で買ったほうがいいと思います。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/46d2f293aa93dd492754ac929411da9a9226ac6d46e9d15617ba051cbf975625.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e2da34e0d1d0f564039f96edf32d22056edf182dfac8d14ba40fe6b682bb7298.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "出発の時間を教えてください。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a593e45fb4ab04ab040afe8582c9f047dfa058ac825dac7ba3628dcf7581d2b4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5904a4599f4e4ce96c3b805caa9ba40f0b2b6270594ccf04382c7589efab064a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "駅の入口で待っています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8d8fcc4022bd8913c286dc74b8af136c5b5d48f986c6e538b96edb36bbb5fe72.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/54a80fef0bdec0412459f3be24e7743f649a907f04656f5f04a522317f0a0bb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l02-ex02",
+              "lesson_id": "jpn-n4-u12-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "着いたら、電話してください。",
+                "駅の入口で待っています。",
+                "いいえ、サイトが使えませんでした。"
+              ],
+              "correct_answer": "駅の入口で待っています。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8d8fcc4022bd8913c286dc74b8af136c5b5d48f986c6e538b96edb36bbb5fe72.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0175"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "The recording says: 駅の入口で待っています。",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨駅の入口で待っています。⁩ — أنا أنتظر عند مدخل المحطة."
+                },
+                "audio_text": "駅の入口で待っています。",
+                "transcript": "駅の入口で待っています。",
+                "reading": "えきの いりぐちで まって います。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/54a80fef0bdec0412459f3be24e7743f649a907f04656f5f04a522317f0a0bb8.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "駅の入口で待っています。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "着いたら、電話してください。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ea71e220fa03f7df6a0deb71ab92edd41fb4de98e5a3d3354b6b7f653d09ec01.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1902a01e611aba4aa32f7abc4fb3502581bee60e8bcc5d0ca80276b3e75c1471.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "駅の入口で待っています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8d8fcc4022bd8913c286dc74b8af136c5b5d48f986c6e538b96edb36bbb5fe72.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/54a80fef0bdec0412459f3be24e7743f649a907f04656f5f04a522317f0a0bb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、サイトが使えませんでした。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b23a92a50c21601174c1139175e8965670b5812d12e9e638e4f0f9c11afdaf2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/645dea05f2c70bad5119fff73578f537924a4988996fe75ad67a3b2c994ce367.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l02-ex03",
+              "lesson_id": "jpn-n4-u12-l02",
+              "type": "fill-blank",
+              "question": "Complete: 必要な物を準備___つもりです。",
+              "options": [
+                "する",
+                "します",
+                "して"
+              ],
+              "correct_answer": "する",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0174"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "Correct sentence: 必要な物を準備するつもりです。",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨必要な物を準備___つもりです。⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨必要な物を準備するつもりです。⁩"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l02-ex04",
+              "lesson_id": "jpn-n4-u12-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I think this route is shorter.",
+              "options": [
+                "今晩、必要な物を準備するつもりです。",
+                "ここで切符を買うことができます。",
+                "この道のほうが短いと思います。"
+              ],
+              "correct_answer": "この道のほうが短いと思います。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0176"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "This sentence expresses: I think this route is shorter.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أعتقد أن هذا الطريق أقصر.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨この道のほうが短いと思います。⁩ — أعتقد أن هذا الطريق أقصر."
+                },
+                "option_audio": [
+                  {
+                    "text": "今晩、必要な物を準備するつもりです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/41daea1b4620f59fcb0a6d7a768b27813231b767ad256c21fc919d5f1367b3a9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/82db3a259dc7130905249d14ea4d9e035e8628f8d02af402f2bf25e428f98b17.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "ここで切符を買うことができます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4e010e5c0cca8caf8afd931595d07014734a870e1e7beb261f7ebfa33229425d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4ed19f9d3608f5ba93dbbf5b70c3675e5105efec18b92c859a1fe37cd5a62fe2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "この道のほうが短いと思います。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d3a97e72fb2b81a58dcd8db797a27e8d64b498cda60510c9ea80daf1fc54413d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/6f9a473df59d24a74e2e837ecfb5b0f0f1d158bea5126bd50ffa4be3c20129a0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l02-ex05",
+              "lesson_id": "jpn-n4-u12-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "出発の時間を教えてください。",
+                "أخبرني بوقت المغادرة من فضلك.",
+                "駅の入口で待っています。",
+                "أنا أنتظر عند مدخل المحطة.",
+                "この道のほうが短いと思います。",
+                "أعتقد أن هذا الطريق أقصر.",
+                "今晩、必要な物を準備するつもりです。",
+                "أنوي تجهيز ما أحتاجه هذا المساء."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0174",
+                  "jpn-n4-v0175",
+                  "jpn-n4-v0176",
+                  "jpn-n4-v0177"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "出発の時間を教えてください。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a593e45fb4ab04ab040afe8582c9f047dfa058ac825dac7ba3628dcf7581d2b4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5904a4599f4e4ce96c3b805caa9ba40f0b2b6270594ccf04382c7589efab064a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "駅の入口で待っています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8d8fcc4022bd8913c286dc74b8af136c5b5d48f986c6e538b96edb36bbb5fe72.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/54a80fef0bdec0412459f3be24e7743f649a907f04656f5f04a522317f0a0bb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "この道のほうが短いと思います。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d3a97e72fb2b81a58dcd8db797a27e8d64b498cda60510c9ea80daf1fc54413d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/6f9a473df59d24a74e2e837ecfb5b0f0f1d158bea5126bd50ffa4be3c20129a0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "今晩、必要な物を準備するつもりです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/41daea1b4620f59fcb0a6d7a768b27813231b767ad256c21fc919d5f1367b3a9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/82db3a259dc7130905249d14ea4d9e035e8628f8d02af402f2bf25e428f98b17.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l02-ex06",
+              "lesson_id": "jpn-n4-u12-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "いいえ、サイトが使えませんでした。",
+                "はい、二人分の席を予約したいです。",
+                "今晩、必要な物を準備するつもりです。"
+              ],
+              "correct_answer": "今晩、必要な物を準備するつもりです。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/41daea1b4620f59fcb0a6d7a768b27813231b767ad256c21fc919d5f1367b3a9.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0177"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "The speaker uses: 今晩、必要な物を準備するつもりです。",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨今晩、必要な物を準備するつもりです。⁩ — أنوي تجهيز ما أحتاجه هذا المساء."
+                },
+                "audio_text": "今晩、必要な物を準備するつもりです。",
+                "transcript": "今晩、必要な物を準備するつもりです。",
+                "reading": "こんばん、ひつような ものを じゅんびする つもりです。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/82db3a259dc7130905249d14ea4d9e035e8628f8d02af402f2bf25e428f98b17.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "今晩、必要な物を準備するつもりです。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "いいえ、サイトが使えませんでした。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b23a92a50c21601174c1139175e8965670b5812d12e9e638e4f0f9c11afdaf2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/645dea05f2c70bad5119fff73578f537924a4988996fe75ad67a3b2c994ce367.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "はい、二人分の席を予約したいです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb09fd9c996dc6fd968b1a9e61b3ddaa159236ad90f581ff4901e42b09fbb2a2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b97bf0f4c5c74e4d13df384b927d1345ec1d2b2a9a0654cbac8f28fb97a835d4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "今晩、必要な物を準備するつもりです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/41daea1b4620f59fcb0a6d7a768b27813231b767ad256c21fc919d5f1367b3a9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/82db3a259dc7130905249d14ea4d9e035e8628f8d02af402f2bf25e428f98b17.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l02-ex07",
+              "lesson_id": "jpn-n4-u12-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: 出発の時間を___ください。",
+              "options": [
+                "教えた",
+                "教える",
+                "教えて"
+              ],
+              "correct_answer": "教えて",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0175"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "Correct sentence: 出発の時間を教えてください。",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨出発の時間を___ください。⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨出発の時間を教えてください。⁩"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l02-ex08",
+              "lesson_id": "jpn-n4-u12-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: 駅",
+              "options": [
+                "の",
+                "入口",
+                "で",
+                "待",
+                "って",
+                "い",
+                "ます",
+                "駅"
+              ],
+              "correct_answer": "駅の入口で待っています",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0175"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "The completed sentence is: 駅の入口で待っています。",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨駅⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨駅の入口で待っています。⁩"
+                },
+                "word_order_tokens": [
+                  "駅",
+                  "の",
+                  "入口",
+                  "で",
+                  "待",
+                  "って",
+                  "い",
+                  "ます"
+                ],
+                "accepted": [
+                  "駅の入口で待っています。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l02-ex09",
+              "lesson_id": "jpn-n4-u12-l02",
+              "type": "true-false",
+              "question": "Read “出発の時間を教えてください。”. It means: No, I could not use the website.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0174"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "The target sentence means: Please tell me the departure time.",
+                "ar": {
+                  "question": "اقرأ «出発の時間を教えてください。». معناها: لا، لم أتمكن من استخدام الموقع.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: أخبرني بوقت المغادرة من فضلك."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l02-ex10",
+              "lesson_id": "jpn-n4-u12-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: May I use a computer here?",
+              "options": [
+                "はい、使ってもいいです。",
+                "日本料理が作れますか。",
+                "はい、簡単な料理が作れます。",
+                "ここでパソコンを使ってもいいですか。"
+              ],
+              "correct_answer": "ここでパソコンを使ってもいいですか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0031"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "The expression means: May I use a computer here?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل يمكنني استخدام الحاسوب هنا؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨ここでパソコンを使ってもいいですか。⁩ — هل يمكنني استخدام الحاسوب هنا؟"
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l02-ex11",
+              "lesson_id": "jpn-n4-u12-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, you may use one.",
+              "options": [
+                "日本料理が作れますか。",
+                "はい、簡単な料理が作れます。",
+                "映画と音楽では、どちらが好きですか。",
+                "はい、使ってもいいです。"
+              ],
+              "correct_answer": "はい、使ってもいいです。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0032"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "The expression means: Yes, you may use one.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، يمكنك استخدامه.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨はい、使ってもいいです。⁩ — نعم، يمكنك استخدامه."
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l02-ex12",
+              "lesson_id": "jpn-n4-u12-l02",
+              "type": "speak",
+              "question": "Say: そうします。でも、十二時まで仕事があります。",
+              "options": [
+                "そうします。でも、十二時まで仕事があります。"
+              ],
+              "correct_answer": "そうします。でも、十二時まで仕事があります。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ba2d173e9cb5434eb2144b5878103648ab4a90322ddab595799b682c7fd81c18.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0169"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨そうします。でも、十二時まで仕事があります。⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "そうします。でも、十二時まで仕事があります。",
+                "reading": "そうします。でも、じゅうにじまで しごとが あります。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ca0abd202a3d2d4a316f1f22e487448d01d2d15f15ac9c65fd19767e25a907e1.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "そうします。でも、十二時まで仕事があります。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n4-u12-l03",
+          "unit_id": "jpn-n4-u12",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "使う — 自立した毎日の生活",
+          "description": "Use the expressions in a short polite conversation. Review polite requests, permission, ability, intentions, conditional clauses and opinions in a travel problem. Explain what happened, choose an alternative and confirm the next action. Use the forms already introduced.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. راجع الطلب المهذّب والإذن والقدرة والنية والشرط والرأي في مشكلة سفر. اشرح ما حدث واختر بديلًا وأكّد الخطوة المقبلة باستخدام التراكيب المدروسة.",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "jpn-n4-v0178",
+            "jpn-n4-v0179",
+            "jpn-n4-v0180"
+          ],
+          "exercises": [
+            {
+              "id": "jpn-n4-u12-l03-ex01",
+              "lesson_id": "jpn-n4-u12-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Please call when you arrive.",
+              "options": [
+                "電車がなかったら、バスで行きましょう。",
+                "着いたら、電話してください。",
+                "もう一度時間を確認したほうがいいです。",
+                "今日、駅で買ったほうがいいと思います。"
+              ],
+              "correct_answer": "着いたら、電話してください。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0178"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "The expression matches the situation: Please call when you arrive.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: اتصل عندما تصل من فضلك.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨着いたら、電話してください。⁩ — اتصل عندما تصل من فضلك."
+                },
+                "option_audio": [
+                  {
+                    "text": "電車がなかったら、バスで行きましょう。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/c2418ea8f43ca836d2c6affd1a58c300a333f25d3a4bbcc4f0f3b21f50093af8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bf28eec33ab88a82ea9ed8b9d045ed6aabbb923c9a32c6fd93bf241bb1923ea7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "着いたら、電話してください。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ea71e220fa03f7df6a0deb71ab92edd41fb4de98e5a3d3354b6b7f653d09ec01.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1902a01e611aba4aa32f7abc4fb3502581bee60e8bcc5d0ca80276b3e75c1471.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "もう一度時間を確認したほうがいいです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cc9339514b5e652a7ed94e3c5a7c3cc80ae9b2141e09a982c0546c6915f382b1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4fe3feae1c48a82acdb75b45d0b21b064d92741c606a6de7b6f6afd76008a182.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "今日、駅で買ったほうがいいと思います。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/46d2f293aa93dd492754ac929411da9a9226ac6d46e9d15617ba051cbf975625.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e2da34e0d1d0f564039f96edf32d22056edf182dfac8d14ba40fe6b682bb7298.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l03-ex02",
+              "lesson_id": "jpn-n4-u12-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "いいえ、サイトが使えませんでした。",
+                "もう一度時間を確認したほうがいいです。",
+                "はい、二人分の席を予約したいです。"
+              ],
+              "correct_answer": "もう一度時間を確認したほうがいいです。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cc9339514b5e652a7ed94e3c5a7c3cc80ae9b2141e09a982c0546c6915f382b1.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0179"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "The recording says: もう一度時間を確認したほうがいいです。",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨もう一度時間を確認したほうがいいです。⁩ — ينبغي أن تتحقق من الوقت مرة أخرى."
+                },
+                "audio_text": "もう一度時間を確認したほうがいいです。",
+                "transcript": "もう一度時間を確認したほうがいいです。",
+                "reading": "もう いちど じかんを かくにんした ほうが いいです。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4fe3feae1c48a82acdb75b45d0b21b064d92741c606a6de7b6f6afd76008a182.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "もう一度時間を確認したほうがいいです。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "いいえ、サイトが使えませんでした。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b23a92a50c21601174c1139175e8965670b5812d12e9e638e4f0f9c11afdaf2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/645dea05f2c70bad5119fff73578f537924a4988996fe75ad67a3b2c994ce367.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "もう一度時間を確認したほうがいいです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cc9339514b5e652a7ed94e3c5a7c3cc80ae9b2141e09a982c0546c6915f382b1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4fe3feae1c48a82acdb75b45d0b21b064d92741c606a6de7b6f6afd76008a182.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "はい、二人分の席を予約したいです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb09fd9c996dc6fd968b1a9e61b3ddaa159236ad90f581ff4901e42b09fbb2a2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b97bf0f4c5c74e4d13df384b927d1345ec1d2b2a9a0654cbac8f28fb97a835d4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l03-ex03",
+              "lesson_id": "jpn-n4-u12-l03",
+              "type": "fill-blank",
+              "question": "Complete: 出発の時間を___ください。",
+              "options": [
+                "教えて",
+                "教える",
+                "教えた"
+              ],
+              "correct_answer": "教えて",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0178"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "Correct sentence: 出発の時間を教えてください。",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨出発の時間を___ください。⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨出発の時間を教えてください。⁩"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l03-ex04",
+              "lesson_id": "jpn-n4-u12-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: You can buy tickets here.",
+              "options": [
+                "明日の切符は買えましたか。",
+                "そうします。でも、十二時まで仕事があります。",
+                "ここで切符を買うことができます。"
+              ],
+              "correct_answer": "ここで切符を買うことができます。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0180"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "This sentence expresses: You can buy tickets here.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: يمكن شراء التذاكر هنا.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨ここで切符を買うことができます。⁩ — يمكن شراء التذاكر هنا."
+                },
+                "option_audio": [
+                  {
+                    "text": "明日の切符は買えましたか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5b26c9af029095f24763d8a3ab973a6659c5b7d9c99afbac46f11771a634cfc1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0b3c2fedb8f11dfed2af4766a3f2045dc4ddb619e4ff54582d548ee17b82f0bf.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "そうします。でも、十二時まで仕事があります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ba2d173e9cb5434eb2144b5878103648ab4a90322ddab595799b682c7fd81c18.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ca0abd202a3d2d4a316f1f22e487448d01d2d15f15ac9c65fd19767e25a907e1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "ここで切符を買うことができます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4e010e5c0cca8caf8afd931595d07014734a870e1e7beb261f7ebfa33229425d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4ed19f9d3608f5ba93dbbf5b70c3675e5105efec18b92c859a1fe37cd5a62fe2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l03-ex05",
+              "lesson_id": "jpn-n4-u12-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "着いたら、電話してください。",
+                "اتصل عندما تصل من فضلك.",
+                "もう一度時間を確認したほうがいいです。",
+                "ينبغي أن تتحقق من الوقت مرة أخرى.",
+                "ここで切符を買うことができます。",
+                "يمكن شراء التذاكر هنا.",
+                "明日の切符は買えましたか。",
+                "هل تمكنتِ من شراء تذاكر الغد؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0178",
+                  "jpn-n4-v0179",
+                  "jpn-n4-v0180",
+                  "jpn-n4-v0166"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "着いたら、電話してください。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ea71e220fa03f7df6a0deb71ab92edd41fb4de98e5a3d3354b6b7f653d09ec01.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1902a01e611aba4aa32f7abc4fb3502581bee60e8bcc5d0ca80276b3e75c1471.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "もう一度時間を確認したほうがいいです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cc9339514b5e652a7ed94e3c5a7c3cc80ae9b2141e09a982c0546c6915f382b1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4fe3feae1c48a82acdb75b45d0b21b064d92741c606a6de7b6f6afd76008a182.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "ここで切符を買うことができます。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4e010e5c0cca8caf8afd931595d07014734a870e1e7beb261f7ebfa33229425d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4ed19f9d3608f5ba93dbbf5b70c3675e5105efec18b92c859a1fe37cd5a62fe2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "明日の切符は買えましたか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5b26c9af029095f24763d8a3ab973a6659c5b7d9c99afbac46f11771a634cfc1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0b3c2fedb8f11dfed2af4766a3f2045dc4ddb619e4ff54582d548ee17b82f0bf.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l03-ex06",
+              "lesson_id": "jpn-n4-u12-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "はい、二人分の席を予約したいです。",
+                "駅の入口で待っています。",
+                "明日の切符は買えましたか。"
+              ],
+              "correct_answer": "明日の切符は買えましたか。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5b26c9af029095f24763d8a3ab973a6659c5b7d9c99afbac46f11771a634cfc1.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0166"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "The speaker uses: 明日の切符は買えましたか。",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨明日の切符は買えましたか。⁩ — هل تمكنتِ من شراء تذاكر الغد؟"
+                },
+                "audio_text": "明日の切符は買えましたか。",
+                "transcript": "明日の切符は買えましたか。",
+                "reading": "あしたの きっぷは かえましたか。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0b3c2fedb8f11dfed2af4766a3f2045dc4ddb619e4ff54582d548ee17b82f0bf.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "明日の切符は買えましたか。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "はい、二人分の席を予約したいです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb09fd9c996dc6fd968b1a9e61b3ddaa159236ad90f581ff4901e42b09fbb2a2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b97bf0f4c5c74e4d13df384b927d1345ec1d2b2a9a0654cbac8f28fb97a835d4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "駅の入口で待っています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8d8fcc4022bd8913c286dc74b8af136c5b5d48f986c6e538b96edb36bbb5fe72.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/54a80fef0bdec0412459f3be24e7743f649a907f04656f5f04a522317f0a0bb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "明日の切符は買えましたか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5b26c9af029095f24763d8a3ab973a6659c5b7d9c99afbac46f11771a634cfc1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0b3c2fedb8f11dfed2af4766a3f2045dc4ddb619e4ff54582d548ee17b82f0bf.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l03-ex07",
+              "lesson_id": "jpn-n4-u12-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: この道は短い___思います。",
+              "options": [
+                "に",
+                "を",
+                "と"
+              ],
+              "correct_answer": "と",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0179"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "Correct sentence: この道は短いと思います。",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨この道は短い___思います。⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨この道は短いと思います。⁩"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l03-ex08",
+              "lesson_id": "jpn-n4-u12-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: もう一度",
+              "options": [
+                "時間",
+                "を",
+                "確認",
+                "した",
+                "ほうが",
+                "いい",
+                "です",
+                "もう一度"
+              ],
+              "correct_answer": "もう一度時間を確認したほうがいいです",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0179"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "The completed sentence is: もう一度時間を確認したほうがいいです。",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨もう一度⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨もう一度時間を確認したほうがいいです。⁩"
+                },
+                "word_order_tokens": [
+                  "もう一度",
+                  "時間",
+                  "を",
+                  "確認",
+                  "した",
+                  "ほうが",
+                  "いい",
+                  "です"
+                ],
+                "accepted": [
+                  "もう一度時間を確認したほうがいいです。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l03-ex09",
+              "lesson_id": "jpn-n4-u12-l03",
+              "type": "true-false",
+              "question": "Read “着いたら、電話してください。”. It means: Please call when you arrive.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0178"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "The target sentence means: Please call when you arrive.",
+                "ar": {
+                  "question": "اقرأ «着いたら、電話してください。». معناها: اتصل عندما تصل من فضلك.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: اتصل عندما تصل من فضلك."
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l03-ex10",
+              "lesson_id": "jpn-n4-u12-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Can you cook Japanese food?",
+              "options": [
+                "はい、簡単な料理が作れます。",
+                "映画と音楽では、どちらが好きですか。",
+                "音楽のほうが好きです。",
+                "日本料理が作れますか。"
+              ],
+              "correct_answer": "日本料理が作れますか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0061"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "The expression means: Can you cook Japanese food?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل تستطيعين إعداد الطعام الياباني؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨日本料理が作れますか。⁩ — هل تستطيعين إعداد الطعام الياباني؟"
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l03-ex11",
+              "lesson_id": "jpn-n4-u12-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, I can make simple dishes.",
+              "options": [
+                "映画と音楽では、どちらが好きですか。",
+                "音楽のほうが好きです。",
+                "いま、何をしていますか。",
+                "はい、簡単な料理が作れます。"
+              ],
+              "correct_answer": "はい、簡単な料理が作れます。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0062"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "The expression means: Yes, I can make simple dishes.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، أستطيع إعداد أطباق بسيطة.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨はい、簡単な料理が作れます。⁩ — نعم، أستطيع إعداد أطباق بسيطة."
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l03-ex12",
+              "lesson_id": "jpn-n4-u12-l03",
+              "type": "speak",
+              "question": "Say: わかりました。後で連絡します。",
+              "options": [
+                "わかりました。後で連絡します。"
+              ],
+              "correct_answer": "わかりました。後で連絡します。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/57ab78bd5eacd5c1c2043cba7cd349926401517d1cb861e759cda0de3fd3716b.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0173"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨わかりました。後で連絡します。⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "わかりました。後で連絡します。",
+                "reading": "わかりました。あとで れんらくします。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f4ff400deef5772101e244247025323f1135e0adf0b1df296a8f0b26dc6c1871.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "わかりました。後で連絡します。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "jpn-n4-u12-l04",
+          "unit_id": "jpn-n4-u12",
+          "title": "Unit 12 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "チェック — 自立した毎日の生活",
+          "description": "Use the unit language in a mixed practical check. Review polite requests, permission, ability, intentions, conditional clauses and opinions in a travel problem. Explain what happened, choose an alternative and confirm the next action. Use the forms already introduced.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. راجع الطلب المهذّب والإذن والقدرة والنية والشرط والرأي في مشكلة سفر. اشرح ما حدث واختر بديلًا وأكّد الخطوة المقبلة باستخدام التراكيب المدروسة.",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "jpn-n4-u12-l04-ex01",
+              "lesson_id": "jpn-n4-u12-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Were you able to buy tomorrow's tickets?",
+              "options": [
+                "明日の切符は買えましたか。",
+                "いいえ、サイトが使えませんでした。",
+                "はい、二人分の席を予約したいです。",
+                "駅の入口で待っています。"
+              ],
+              "correct_answer": "明日の切符は買えましたか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0166"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "The expression matches the situation: Were you able to buy tomorrow's tickets?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل تمكنتِ من شراء تذاكر الغد؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨明日の切符は買えましたか。⁩ — هل تمكنتِ من شراء تذاكر الغد؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "明日の切符は買えましたか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5b26c9af029095f24763d8a3ab973a6659c5b7d9c99afbac46f11771a634cfc1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0b3c2fedb8f11dfed2af4766a3f2045dc4ddb619e4ff54582d548ee17b82f0bf.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "いいえ、サイトが使えませんでした。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b23a92a50c21601174c1139175e8965670b5812d12e9e638e4f0f9c11afdaf2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/645dea05f2c70bad5119fff73578f537924a4988996fe75ad67a3b2c994ce367.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "はい、二人分の席を予約したいです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb09fd9c996dc6fd968b1a9e61b3ddaa159236ad90f581ff4901e42b09fbb2a2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b97bf0f4c5c74e4d13df384b927d1345ec1d2b2a9a0654cbac8f28fb97a835d4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "駅の入口で待っています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8d8fcc4022bd8913c286dc74b8af136c5b5d48f986c6e538b96edb36bbb5fe72.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/54a80fef0bdec0412459f3be24e7743f649a907f04656f5f04a522317f0a0bb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l04-ex02",
+              "lesson_id": "jpn-n4-u12-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "電車がなかったら、バスで行きましょう。",
+                "そうします。でも、十二時まで仕事があります。",
+                "この道のほうが短いと思います。"
+              ],
+              "correct_answer": "そうします。でも、十二時まで仕事があります。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ba2d173e9cb5434eb2144b5878103648ab4a90322ddab595799b682c7fd81c18.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0169"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "The recording says: そうします。でも、十二時まで仕事があります。",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨そうします。でも、十二時まで仕事があります。⁩ — سأفعل ذلك، لكنني أعمل حتى الثانية عشرة."
+                },
+                "audio_text": "そうします。でも、十二時まで仕事があります。",
+                "transcript": "そうします。でも、十二時まで仕事があります。",
+                "reading": "そうします。でも、じゅうにじまで しごとが あります。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ca0abd202a3d2d4a316f1f22e487448d01d2d15f15ac9c65fd19767e25a907e1.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "そうします。でも、十二時まで仕事があります。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "電車がなかったら、バスで行きましょう。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/c2418ea8f43ca836d2c6affd1a58c300a333f25d3a4bbcc4f0f3b21f50093af8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bf28eec33ab88a82ea9ed8b9d045ed6aabbb923c9a32c6fd93bf241bb1923ea7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "そうします。でも、十二時まで仕事があります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ba2d173e9cb5434eb2144b5878103648ab4a90322ddab595799b682c7fd81c18.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ca0abd202a3d2d4a316f1f22e487448d01d2d15f15ac9c65fd19767e25a907e1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "この道のほうが短いと思います。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d3a97e72fb2b81a58dcd8db797a27e8d64b498cda60510c9ea80daf1fc54413d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/6f9a473df59d24a74e2e837ecfb5b0f0f1d158bea5126bd50ffa4be3c20129a0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l04-ex03",
+              "lesson_id": "jpn-n4-u12-l04",
+              "type": "fill-blank",
+              "question": "Complete: この道は短い___思います。",
+              "options": [
+                "と",
+                "を",
+                "に"
+              ],
+              "correct_answer": "と",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0166"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "Correct sentence: この道は短いと思います。",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨この道は短い___思います。⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨この道は短いと思います。⁩"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l04-ex04",
+              "lesson_id": "jpn-n4-u12-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Yes, I would like to book seats for two.",
+              "options": [
+                "電車がなかったら、バスで行きましょう。",
+                "駅の入口で待っています。",
+                "はい、二人分の席を予約したいです。"
+              ],
+              "correct_answer": "はい、二人分の席を予約したいです。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0171"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "This sentence expresses: Yes, I would like to book seats for two.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: نعم، أود حجز مقعدين لشخصين.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨はい、二人分の席を予約したいです。⁩ — نعم، أود حجز مقعدين لشخصين."
+                },
+                "option_audio": [
+                  {
+                    "text": "電車がなかったら、バスで行きましょう。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/c2418ea8f43ca836d2c6affd1a58c300a333f25d3a4bbcc4f0f3b21f50093af8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bf28eec33ab88a82ea9ed8b9d045ed6aabbb923c9a32c6fd93bf241bb1923ea7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "駅の入口で待っています。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8d8fcc4022bd8913c286dc74b8af136c5b5d48f986c6e538b96edb36bbb5fe72.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/54a80fef0bdec0412459f3be24e7743f649a907f04656f5f04a522317f0a0bb8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "はい、二人分の席を予約したいです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb09fd9c996dc6fd968b1a9e61b3ddaa159236ad90f581ff4901e42b09fbb2a2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b97bf0f4c5c74e4d13df384b927d1345ec1d2b2a9a0654cbac8f28fb97a835d4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l04-ex05",
+              "lesson_id": "jpn-n4-u12-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "明日の切符は買えましたか。",
+                "هل تمكنتِ من شراء تذاكر الغد؟",
+                "そうします。でも、十二時まで仕事があります。",
+                "سأفعل ذلك، لكنني أعمل حتى الثانية عشرة.",
+                "はい、二人分の席を予約したいです。",
+                "نعم، أود حجز مقعدين لشخصين.",
+                "出発の時間を教えてください。",
+                "أخبرني بوقت المغادرة من فضلك."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0166",
+                  "jpn-n4-v0169",
+                  "jpn-n4-v0171",
+                  "jpn-n4-v0174"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "明日の切符は買えましたか。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5b26c9af029095f24763d8a3ab973a6659c5b7d9c99afbac46f11771a634cfc1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0b3c2fedb8f11dfed2af4766a3f2045dc4ddb619e4ff54582d548ee17b82f0bf.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "そうします。でも、十二時まで仕事があります。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ba2d173e9cb5434eb2144b5878103648ab4a90322ddab595799b682c7fd81c18.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ca0abd202a3d2d4a316f1f22e487448d01d2d15f15ac9c65fd19767e25a907e1.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "はい、二人分の席を予約したいです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb09fd9c996dc6fd968b1a9e61b3ddaa159236ad90f581ff4901e42b09fbb2a2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b97bf0f4c5c74e4d13df384b927d1345ec1d2b2a9a0654cbac8f28fb97a835d4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "出発の時間を教えてください。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a593e45fb4ab04ab040afe8582c9f047dfa058ac825dac7ba3628dcf7581d2b4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5904a4599f4e4ce96c3b805caa9ba40f0b2b6270594ccf04382c7589efab064a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l04-ex06",
+              "lesson_id": "jpn-n4-u12-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "もう一度時間を確認したほうがいいです。",
+                "今日、駅で買ったほうがいいと思います。",
+                "出発の時間を教えてください。"
+              ],
+              "correct_answer": "出発の時間を教えてください。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a593e45fb4ab04ab040afe8582c9f047dfa058ac825dac7ba3628dcf7581d2b4.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0174"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "The speaker uses: 出発の時間を教えてください。",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨出発の時間を教えてください。⁩ — أخبرني بوقت المغادرة من فضلك."
+                },
+                "audio_text": "出発の時間を教えてください。",
+                "transcript": "出発の時間を教えてください。",
+                "reading": "しゅっぱつの じかんを おしえて ください。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5904a4599f4e4ce96c3b805caa9ba40f0b2b6270594ccf04382c7589efab064a.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "出発の時間を教えてください。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "もう一度時間を確認したほうがいいです。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cc9339514b5e652a7ed94e3c5a7c3cc80ae9b2141e09a982c0546c6915f382b1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4fe3feae1c48a82acdb75b45d0b21b064d92741c606a6de7b6f6afd76008a182.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "今日、駅で買ったほうがいいと思います。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/46d2f293aa93dd492754ac929411da9a9226ac6d46e9d15617ba051cbf975625.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e2da34e0d1d0f564039f96edf32d22056edf182dfac8d14ba40fe6b682bb7298.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "出発の時間を教えてください。",
+                    "lang": "ja-JP",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a593e45fb4ab04ab040afe8582c9f047dfa058ac825dac7ba3628dcf7581d2b4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5904a4599f4e4ce96c3b805caa9ba40f0b2b6270594ccf04382c7589efab064a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l04-ex07",
+              "lesson_id": "jpn-n4-u12-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: 着い___、電話してください。",
+              "options": [
+                "ている",
+                "ます",
+                "たら"
+              ],
+              "correct_answer": "たら",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0169"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "Correct sentence: 着いたら、電話してください。",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨着い___、電話してください。⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨着いたら、電話してください。⁩"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l04-ex08",
+              "lesson_id": "jpn-n4-u12-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: ここ",
+              "options": [
+                "で",
+                "切符",
+                "を",
+                "買う",
+                "こと",
+                "が",
+                "でき",
+                "ます",
+                "ここ"
+              ],
+              "correct_answer": "ここで切符を買うことができます",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0180"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "The completed sentence is: ここで切符を買うことができます。",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨ここ⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨ここで切符を買うことができます。⁩"
+                },
+                "word_order_tokens": [
+                  "ここ",
+                  "で",
+                  "切符",
+                  "を",
+                  "買う",
+                  "こと",
+                  "が",
+                  "でき",
+                  "ます"
+                ],
+                "accepted": [
+                  "ここで切符を買うことができます。"
+                ]
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l04-ex09",
+              "lesson_id": "jpn-n4-u12-l04",
+              "type": "true-false",
+              "question": "Read “明日の切符は買えましたか。”. It means: Please tell me the departure time.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0166"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "The target sentence means: Were you able to buy tomorrow's tickets?",
+                "ar": {
+                  "question": "اقرأ «明日の切符は買えましたか。». معناها: أخبرني بوقت المغادرة من فضلك.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل تمكنتِ من شراء تذاكر الغد؟"
+                }
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l04-ex10",
+              "lesson_id": "jpn-n4-u12-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Which do you prefer, films or music?",
+              "options": [
+                "音楽のほうが好きです。",
+                "いま、何をしていますか。",
+                "本を読んでいます。",
+                "映画と音楽では、どちらが好きですか。"
+              ],
+              "correct_answer": "映画と音楽では、どちらが好きですか。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0106"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd2",
+                "feedback": "The expression means: Which do you prefer, films or music?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أيهما تفضلين، الأفلام أم الموسيقى؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨映画と音楽では、どちらが好きですか。⁩ — أيهما تفضلين، الأفلام أم الموسيقى؟"
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l04-ex11",
+              "lesson_id": "jpn-n4-u12-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I prefer music.",
+              "options": [
+                "いま、何をしていますか。",
+                "本を読んでいます。",
+                "ここでパソコンを使ってもいいですか。",
+                "音楽のほうが好きです。"
+              ],
+              "correct_answer": "音楽のほうが好きです。",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0107"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "jpn-n4-u12-cd3",
+                "feedback": "The expression means: I prefer music.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أفضل الموسيقى.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨音楽のほうが好きです。⁩ — أفضل الموسيقى."
+                },
+                "prerequisite_course_id": "japanese-n4"
+              }
+            },
+            {
+              "id": "jpn-n4-u12-l04-ex12",
+              "lesson_id": "jpn-n4-u12-l04",
+              "type": "speak",
+              "question": "Say: ここで切符を買うことができます。",
+              "options": [
+                "ここで切符を買うことができます。"
+              ],
+              "correct_answer": "ここで切符を買うことができます。",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4e010e5c0cca8caf8afd931595d07014734a870e1e7beb261f7ebfa33229425d.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ja-JP",
+                "vocab_ids": [
+                  "jpn-n4-v0180"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "jpn-n4-u12-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨ここで切符を買うことができます。⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "ここで切符を買うことができます。",
+                "reading": "ここで きっぷを かう ことが できます。",
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4ed19f9d3608f5ba93dbbf5b70c3675e5105efec18b92c859a1fe37cd5a62fe2.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "ここで切符を買うことができます。",
+                  "voice": "3JDquces8E8bkmvbh6Bc",
+                  "locale": "ja-JP",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "jpn-n4-v0001",
+        "jpn-n4-v0002",
+        "jpn-n4-v0031",
+        "jpn-n4-v0032",
+        "jpn-n4-v0061",
+        "jpn-n4-v0062",
+        "jpn-n4-v0106",
+        "jpn-n4-v0107"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "jpn-n4-v0166",
+      "course_id": "japanese-n4",
+      "word": "明日の切符は買えましたか。",
+      "translation": "Were you able to buy tomorrow's tickets?",
+      "translation_ar": "هل تمكنتِ من شراء تذاكر الغد؟",
+      "pronunciation": "あしたの きっぷは かえましたか。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "明日の切符は買えましたか。",
+      "example_translation": "Were you able to buy tomorrow's tickets?",
+      "example_translation_ar": "هل تمكنتِ من شراء تذاكر الغد؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5b26c9af029095f24763d8a3ab973a6659c5b7d9c99afbac46f11771a634cfc1.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 166,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0b3c2fedb8f11dfed2af4766a3f2045dc4ddb619e4ff54582d548ee17b82f0bf.mp3"
+    },
+    {
+      "id": "jpn-n4-v0167",
+      "course_id": "japanese-n4",
+      "word": "いいえ、サイトが使えませんでした。",
+      "translation": "No, I could not use the website.",
+      "translation_ar": "لا، لم أتمكن من استخدام الموقع.",
+      "pronunciation": "いいえ、サイトが つかえませんでした。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "いいえ、サイトが使えませんでした。",
+      "example_translation": "No, I could not use the website.",
+      "example_translation_ar": "لا، لم أتمكن من استخدام الموقع.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b23a92a50c21601174c1139175e8965670b5812d12e9e638e4f0f9c11afdaf2.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 167,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/645dea05f2c70bad5119fff73578f537924a4988996fe75ad67a3b2c994ce367.mp3"
+    },
+    {
+      "id": "jpn-n4-v0168",
+      "course_id": "japanese-n4",
+      "word": "今日、駅で買ったほうがいいと思います。",
+      "translation": "I think you should buy them at the station today.",
+      "translation_ar": "أعتقد أنه ينبغي أن تشتريها من المحطة اليوم.",
+      "pronunciation": "きょう、えきで かった ほうが いいと おもいます。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "今日、駅で買ったほうがいいと思います。",
+      "example_translation": "I think you should buy them at the station today.",
+      "example_translation_ar": "أعتقد أنه ينبغي أن تشتريها من المحطة اليوم.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/46d2f293aa93dd492754ac929411da9a9226ac6d46e9d15617ba051cbf975625.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 168,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e2da34e0d1d0f564039f96edf32d22056edf182dfac8d14ba40fe6b682bb7298.mp3"
+    },
+    {
+      "id": "jpn-n4-v0169",
+      "course_id": "japanese-n4",
+      "word": "そうします。でも、十二時まで仕事があります。",
+      "translation": "I will do that, but I have work until twelve.",
+      "translation_ar": "سأفعل ذلك، لكنني أعمل حتى الثانية عشرة.",
+      "pronunciation": "そうします。でも、じゅうにじまで しごとが あります。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "そうします。でも、十二時まで仕事があります。",
+      "example_translation": "I will do that, but I have work until twelve.",
+      "example_translation_ar": "سأفعل ذلك، لكنني أعمل حتى الثانية عشرة.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ba2d173e9cb5434eb2144b5878103648ab4a90322ddab595799b682c7fd81c18.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 169,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ca0abd202a3d2d4a316f1f22e487448d01d2d15f15ac9c65fd19767e25a907e1.mp3"
+    },
+    {
+      "id": "jpn-n4-v0170",
+      "course_id": "japanese-n4",
+      "word": "昼休みに電話してもいいと思います。",
+      "translation": "I think it would be all right to call during your lunch break.",
+      "translation_ar": "أعتقد أنه يمكن الاتصال خلال استراحة الغداء.",
+      "pronunciation": "ひるやすみに でんわしても いいと おもいます。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "昼休みに電話してもいいと思います。",
+      "example_translation": "I think it would be all right to call during your lunch break.",
+      "example_translation_ar": "أعتقد أنه يمكن الاتصال خلال استراحة الغداء.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bd9419ef96dd7a82608ff6df148432aa387833dd79c431f0bd467fd768ce2514.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 170,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5ac7d977249dc6bb6e4f14ac3ee0ee9527020ca7917070812a500fcd85bc61a4.mp3"
+    },
+    {
+      "id": "jpn-n4-v0171",
+      "course_id": "japanese-n4",
+      "word": "はい、二人分の席を予約したいです。",
+      "translation": "Yes, I would like to book seats for two.",
+      "translation_ar": "نعم، أود حجز مقعدين لشخصين.",
+      "pronunciation": "はい、ふたりぶんの せきを よやくしたいです。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "はい、二人分の席を予約したいです。",
+      "example_translation": "Yes, I would like to book seats for two.",
+      "example_translation_ar": "نعم، أود حجز مقعدين لشخصين.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb09fd9c996dc6fd968b1a9e61b3ddaa159236ad90f581ff4901e42b09fbb2a2.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 171,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b97bf0f4c5c74e4d13df384b927d1345ec1d2b2a9a0654cbac8f28fb97a835d4.mp3"
+    },
+    {
+      "id": "jpn-n4-v0172",
+      "course_id": "japanese-n4",
+      "word": "電車がなかったら、バスで行きましょう。",
+      "translation": "If there is no train, let's go by bus.",
+      "translation_ar": "إذا لم يوجد قطار، فلنذهب بالحافلة.",
+      "pronunciation": "でんしゃが なかったら、バスで いきましょう。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "電車がなかったら、バスで行きましょう。",
+      "example_translation": "If there is no train, let's go by bus.",
+      "example_translation_ar": "إذا لم يوجد قطار، فلنذهب بالحافلة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/c2418ea8f43ca836d2c6affd1a58c300a333f25d3a4bbcc4f0f3b21f50093af8.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 172,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bf28eec33ab88a82ea9ed8b9d045ed6aabbb923c9a32c6fd93bf241bb1923ea7.mp3"
+    },
+    {
+      "id": "jpn-n4-v0173",
+      "course_id": "japanese-n4",
+      "word": "わかりました。後で連絡します。",
+      "translation": "Understood. I will contact you later.",
+      "translation_ar": "فهمت، سأتواصل معك لاحقًا.",
+      "pronunciation": "わかりました。あとで れんらくします。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "わかりました。後で連絡します。",
+      "example_translation": "Understood. I will contact you later.",
+      "example_translation_ar": "فهمت، سأتواصل معك لاحقًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/57ab78bd5eacd5c1c2043cba7cd349926401517d1cb861e759cda0de3fd3716b.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 173,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f4ff400deef5772101e244247025323f1135e0adf0b1df296a8f0b26dc6c1871.mp3"
+    },
+    {
+      "id": "jpn-n4-v0174",
+      "course_id": "japanese-n4",
+      "word": "出発の時間を教えてください。",
+      "translation": "Please tell me the departure time.",
+      "translation_ar": "أخبرني بوقت المغادرة من فضلك.",
+      "pronunciation": "しゅっぱつの じかんを おしえて ください。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "出発の時間を教えてください。",
+      "example_translation": "Please tell me the departure time.",
+      "example_translation_ar": "أخبرني بوقت المغادرة من فضلك.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/a593e45fb4ab04ab040afe8582c9f047dfa058ac825dac7ba3628dcf7581d2b4.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 174,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5904a4599f4e4ce96c3b805caa9ba40f0b2b6270594ccf04382c7589efab064a.mp3"
+    },
+    {
+      "id": "jpn-n4-v0175",
+      "course_id": "japanese-n4",
+      "word": "駅の入口で待っています。",
+      "translation": "I am waiting at the station entrance.",
+      "translation_ar": "أنا أنتظر عند مدخل المحطة.",
+      "pronunciation": "えきの いりぐちで まって います。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "駅の入口で待っています。",
+      "example_translation": "I am waiting at the station entrance.",
+      "example_translation_ar": "أنا أنتظر عند مدخل المحطة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8d8fcc4022bd8913c286dc74b8af136c5b5d48f986c6e538b96edb36bbb5fe72.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 175,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/54a80fef0bdec0412459f3be24e7743f649a907f04656f5f04a522317f0a0bb8.mp3"
+    },
+    {
+      "id": "jpn-n4-v0176",
+      "course_id": "japanese-n4",
+      "word": "この道のほうが短いと思います。",
+      "translation": "I think this route is shorter.",
+      "translation_ar": "أعتقد أن هذا الطريق أقصر.",
+      "pronunciation": "この みちの ほうが みじかいと おもいます。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "この道のほうが短いと思います。",
+      "example_translation": "I think this route is shorter.",
+      "example_translation_ar": "أعتقد أن هذا الطريق أقصر.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/d3a97e72fb2b81a58dcd8db797a27e8d64b498cda60510c9ea80daf1fc54413d.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 176,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/6f9a473df59d24a74e2e837ecfb5b0f0f1d158bea5126bd50ffa4be3c20129a0.mp3"
+    },
+    {
+      "id": "jpn-n4-v0177",
+      "course_id": "japanese-n4",
+      "word": "今晩、必要な物を準備するつもりです。",
+      "translation": "I intend to prepare what I need this evening.",
+      "translation_ar": "أنوي تجهيز ما أحتاجه هذا المساء.",
+      "pronunciation": "こんばん、ひつような ものを じゅんびする つもりです。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "今晩、必要な物を準備するつもりです。",
+      "example_translation": "I intend to prepare what I need this evening.",
+      "example_translation_ar": "أنوي تجهيز ما أحتاجه هذا المساء.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/41daea1b4620f59fcb0a6d7a768b27813231b767ad256c21fc919d5f1367b3a9.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 177,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/82db3a259dc7130905249d14ea4d9e035e8628f8d02af402f2bf25e428f98b17.mp3"
+    },
+    {
+      "id": "jpn-n4-v0178",
+      "course_id": "japanese-n4",
+      "word": "着いたら、電話してください。",
+      "translation": "Please call when you arrive.",
+      "translation_ar": "اتصل عندما تصل من فضلك.",
+      "pronunciation": "ついたら、でんわして ください。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "着いたら、電話してください。",
+      "example_translation": "Please call when you arrive.",
+      "example_translation_ar": "اتصل عندما تصل من فضلك.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ea71e220fa03f7df6a0deb71ab92edd41fb4de98e5a3d3354b6b7f653d09ec01.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 178,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/1902a01e611aba4aa32f7abc4fb3502581bee60e8bcc5d0ca80276b3e75c1471.mp3"
+    },
+    {
+      "id": "jpn-n4-v0179",
+      "course_id": "japanese-n4",
+      "word": "もう一度時間を確認したほうがいいです。",
+      "translation": "You should check the time once more.",
+      "translation_ar": "ينبغي أن تتحقق من الوقت مرة أخرى.",
+      "pronunciation": "もう いちど じかんを かくにんした ほうが いいです。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "もう一度時間を確認したほうがいいです。",
+      "example_translation": "You should check the time once more.",
+      "example_translation_ar": "ينبغي أن تتحقق من الوقت مرة أخرى.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/cc9339514b5e652a7ed94e3c5a7c3cc80ae9b2141e09a982c0546c6915f382b1.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 179,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4fe3feae1c48a82acdb75b45d0b21b064d92741c606a6de7b6f6afd76008a182.mp3"
+    },
+    {
+      "id": "jpn-n4-v0180",
+      "course_id": "japanese-n4",
+      "word": "ここで切符を買うことができます。",
+      "translation": "You can buy tickets here.",
+      "translation_ar": "يمكن شراء التذاكر هنا.",
+      "pronunciation": "ここで きっぷを かう ことが できます。",
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "ここで切符を買うことができます。",
+      "example_translation": "You can buy tickets here.",
+      "example_translation_ar": "يمكن شراء التذاكر هنا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4e010e5c0cca8caf8afd931595d07014734a870e1e7beb261f7ebfa33229425d.mp3",
+      "tags": [
+        "n4",
+        "unit12",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 180,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/4ed19f9d3608f5ba93dbbf5b70c3675e5105efec18b92c859a1fe37cd5a62fe2.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "jpn-n4-u12-gb",
+    "unit_id": "jpn-n4-u12",
+    "title": "Everyday Independence — N4",
+    "title_ar": "الاعتماد على النفس في الحياة اليومية — N4",
+    "grammar_notes": "Review polite requests, permission, ability, intentions, conditional clauses and opinions in a travel problem. Explain what happened, choose an alternative and confirm the next action. Use the forms already introduced.\n\nExamples\nいいえ、サイトが使えませんでした。 — No, I could not use the website. — لا، لم أتمكن من استخدام الموقع.\nそうします。でも、十二時まで仕事があります。 — I will do that, but I have work until twelve. — سأفعل ذلك، لكنني أعمل حتى الثانية عشرة.\n出発の時間を教えてください。 — Please tell me the departure time. — أخبرني بوقت المغادرة من فضلك.\n駅の入口で待っています。 — I am waiting at the station entrance. — أنا أنتظر عند مدخل المحطة.\n着いたら、電話してください。 — Please call when you arrive. — اتصل عندما تصل من فضلك.\nここで切符を買うことができます。 — You can buy tickets here. — يمكن شراء التذاكر هنا.\n\nPractice\nRead the situation, identify the speaker and time, then select the form. Practise the dialogue with a partner and change one detail.\n\nReading support\n明日の切符は買えましたか。 — あしたの きっぷは かえましたか。\nいいえ、サイトが使えませんでした。 — いいえ、サイトが つかえませんでした。\n今日、駅で買ったほうがいいと思います。 — きょう、えきで かった ほうが いいと おもいます。\nそうします。でも、十二時まで仕事があります。 — そうします。でも、じゅうにじまで しごとが あります。\n昼休みに電話してもいいと思います。 — ひるやすみに でんわしても いいと おもいます。\nはい、二人分の席を予約したいです。 — はい、ふたりぶんの せきを よやくしたいです。\n電車がなかったら、バスで行きましょう。 — でんしゃが なかったら、バスで いきましょう。\nわかりました。後で連絡します。 — わかりました。あとで れんらくします。\n出発の時間を教えてください。 — しゅっぱつの じかんを おしえて ください。\n駅の入口で待っています。 — えきの いりぐちで まって います。\nこの道のほうが短いと思います。 — この みちの ほうが みじかいと おもいます。\n今晩、必要な物を準備するつもりです。 — こんばん、ひつような ものを じゅんびする つもりです。\n着いたら、電話してください。 — ついたら、でんわして ください。\nもう一度時間を確認したほうがいいです。 — もう いちど じかんを かくにんした ほうが いいです。\nここで切符を買うことができます。 — ここで きっぷを かう ことが できます。",
+    "grammar_notes_ar": "راجع الطلب المهذّب والإذن والقدرة والنية والشرط والرأي في مشكلة سفر. اشرح ما حدث واختر بديلًا وأكّد الخطوة المقبلة باستخدام التراكيب المدروسة.\n\nأمثلة\nいいえ、サイトが使えませんでした。 — لا، لم أتمكن من استخدام الموقع.\nそうします。でも、十二時まで仕事があります。 — سأفعل ذلك، لكنني أعمل حتى الثانية عشرة.\n出発の時間を教えてください。 — أخبرني بوقت المغادرة من فضلك.\n駅の入口で待っています。 — أنا أنتظر عند مدخل المحطة.\n着いたら、電話してください。 — اتصل عندما تصل من فضلك.\nここで切符を買うことができます。 — يمكن شراء التذاكر هنا.\n\nللتدرّب\nاقرأ الموقف وحدّد المتحدّث والزمن ثم اختر الصيغة. تدرّب على الحوار مع زميل وغيّر تفصيلًا واحدًا.\n\nمساعدة على القراءة\n⁨明日の切符は買えましたか。⁩ — ⁨あしたの きっぷは かえましたか。⁩\n⁨いいえ、サイトが使えませんでした。⁩ — ⁨いいえ、サイトが つかえませんでした。⁩\n⁨今日、駅で買ったほうがいいと思います。⁩ — ⁨きょう、えきで かった ほうが いいと おもいます。⁩\n⁨そうします。でも、十二時まで仕事があります。⁩ — ⁨そうします。でも、じゅうにじまで しごとが あります。⁩\n⁨昼休みに電話してもいいと思います。⁩ — ⁨ひるやすみに でんわしても いいと おもいます。⁩\n⁨はい、二人分の席を予約したいです。⁩ — ⁨はい、ふたりぶんの せきを よやくしたいです。⁩\n⁨電車がなかったら、バスで行きましょう。⁩ — ⁨でんしゃが なかったら、バスで いきましょう。⁩\n⁨わかりました。後で連絡します。⁩ — ⁨わかりました。あとで れんらくします。⁩\n⁨出発の時間を教えてください。⁩ — ⁨しゅっぱつの じかんを おしえて ください。⁩\n⁨駅の入口で待っています。⁩ — ⁨えきの いりぐちで まって います。⁩\n⁨この道のほうが短いと思います。⁩ — ⁨この みちの ほうが みじかいと おもいます。⁩\n⁨今晩、必要な物を準備するつもりです。⁩ — ⁨こんばん、ひつような ものを じゅんびする つもりです。⁩\n⁨着いたら、電話してください。⁩ — ⁨ついたら、でんわして ください。⁩\n⁨もう一度時間を確認したほうがいいです。⁩ — ⁨もう いちど じかんを かくにんした ほうが いいです。⁩\n⁨ここで切符を買うことができます。⁩ — ⁨ここで きっぷを かう ことが できます。⁩",
+    "key_phrases": [
+      {
+        "phrase": "明日の切符は買えましたか。",
+        "translation": "Were you able to buy tomorrow's tickets?",
+        "translation_ar": "هل تمكنتِ من شراء تذاكر الغد؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": "あしたの きっぷは かえましたか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5b26c9af029095f24763d8a3ab973a6659c5b7d9c99afbac46f11771a634cfc1.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0b3c2fedb8f11dfed2af4766a3f2045dc4ddb619e4ff54582d548ee17b82f0bf.mp3"
+      },
+      {
+        "phrase": "いいえ、サイトが使えませんでした。",
+        "translation": "No, I could not use the website.",
+        "translation_ar": "لا، لم أتمكن من استخدام الموقع.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "A ticket representing an everyday travel task.",
+        "reading": "いいえ、サイトが つかえませんでした。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b23a92a50c21601174c1139175e8965670b5812d12e9e638e4f0f9c11afdaf2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/645dea05f2c70bad5119fff73578f537924a4988996fe75ad67a3b2c994ce367.mp3"
+      },
+      {
+        "phrase": "今日、駅で買ったほうがいいと思います。",
+        "translation": "I think you should buy them at the station today.",
+        "translation_ar": "أعتقد أنه ينبغي أن تشتريها من المحطة اليوم.",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": "きょう、えきで かった ほうが いいと おもいます。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/46d2f293aa93dd492754ac929411da9a9226ac6d46e9d15617ba051cbf975625.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e2da34e0d1d0f564039f96edf32d22056edf182dfac8d14ba40fe6b682bb7298.mp3"
+      },
+      {
+        "phrase": "そうします。でも、十二時まで仕事があります。",
+        "translation": "I will do that, but I have work until twelve.",
+        "translation_ar": "سأفعل ذلك، لكنني أعمل حتى الثانية عشرة.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "A ticket representing an everyday travel task.",
+        "reading": "そうします。でも、じゅうにじまで しごとが あります。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ba2d173e9cb5434eb2144b5878103648ab4a90322ddab595799b682c7fd81c18.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ca0abd202a3d2d4a316f1f22e487448d01d2d15f15ac9c65fd19767e25a907e1.mp3"
+      },
+      {
+        "phrase": "昼休みに電話してもいいと思います。",
+        "translation": "I think it would be all right to call during your lunch break.",
+        "translation_ar": "أعتقد أنه يمكن الاتصال خلال استراحة الغداء.",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": "ひるやすみに でんわしても いいと おもいます。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bd9419ef96dd7a82608ff6df148432aa387833dd79c431f0bd467fd768ce2514.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5ac7d977249dc6bb6e4f14ac3ee0ee9527020ca7917070812a500fcd85bc61a4.mp3"
+      },
+      {
+        "phrase": "はい、二人分の席を予約したいです。",
+        "translation": "Yes, I would like to book seats for two.",
+        "translation_ar": "نعم، أود حجز مقعدين لشخصين.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "A ticket representing an everyday travel task.",
+        "reading": "はい、ふたりぶんの せきを よやくしたいです。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb09fd9c996dc6fd968b1a9e61b3ddaa159236ad90f581ff4901e42b09fbb2a2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b97bf0f4c5c74e4d13df384b927d1345ec1d2b2a9a0654cbac8f28fb97a835d4.mp3"
+      },
+      {
+        "phrase": "電車がなかったら、バスで行きましょう。",
+        "translation": "If there is no train, let's go by bus.",
+        "translation_ar": "إذا لم يوجد قطار، فلنذهب بالحافلة.",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": "でんしゃが なかったら、バスで いきましょう。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/c2418ea8f43ca836d2c6affd1a58c300a333f25d3a4bbcc4f0f3b21f50093af8.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bf28eec33ab88a82ea9ed8b9d045ed6aabbb923c9a32c6fd93bf241bb1923ea7.mp3"
+      },
+      {
+        "phrase": "わかりました。後で連絡します。",
+        "translation": "Understood. I will contact you later.",
+        "translation_ar": "فهمت، سأتواصل معك لاحقًا.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "A ticket representing an everyday travel task.",
+        "reading": "わかりました。あとで れんらくします。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/57ab78bd5eacd5c1c2043cba7cd349926401517d1cb861e759cda0de3fd3716b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f4ff400deef5772101e244247025323f1135e0adf0b1df296a8f0b26dc6c1871.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "明日の切符は買えましたか。",
+        "translation": "هل تمكنتِ من شراء تذاكر الغد؟",
+        "translation_ar": "هل تمكنتِ من شراء تذاكر الغد؟",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "あしたの きっぷは かえましたか。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5b26c9af029095f24763d8a3ab973a6659c5b7d9c99afbac46f11771a634cfc1.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0b3c2fedb8f11dfed2af4766a3f2045dc4ddb619e4ff54582d548ee17b82f0bf.mp3"
+      },
+      {
+        "phrase": "いいえ、サイトが使えませんでした。",
+        "translation": "لا، لم أتمكن من استخدام الموقع.",
+        "translation_ar": "لا، لم أتمكن من استخدام الموقع.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "تذكرة ترمز إلى مهمة سفر من الحياة اليومية.",
+        "reading": "いいえ、サイトが つかえませんでした。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/8b23a92a50c21601174c1139175e8965670b5812d12e9e638e4f0f9c11afdaf2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/645dea05f2c70bad5119fff73578f537924a4988996fe75ad67a3b2c994ce367.mp3"
+      },
+      {
+        "phrase": "今日、駅で買ったほうがいいと思います。",
+        "translation": "أعتقد أنه ينبغي أن تشتريها من المحطة اليوم.",
+        "translation_ar": "أعتقد أنه ينبغي أن تشتريها من المحطة اليوم.",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "きょう、えきで かった ほうが いいと おもいます。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/46d2f293aa93dd492754ac929411da9a9226ac6d46e9d15617ba051cbf975625.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e2da34e0d1d0f564039f96edf32d22056edf182dfac8d14ba40fe6b682bb7298.mp3"
+      },
+      {
+        "phrase": "そうします。でも、十二時まで仕事があります。",
+        "translation": "سأفعل ذلك، لكنني أعمل حتى الثانية عشرة.",
+        "translation_ar": "سأفعل ذلك، لكنني أعمل حتى الثانية عشرة.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "تذكرة ترمز إلى مهمة سفر من الحياة اليومية.",
+        "reading": "そうします。でも、じゅうにじまで しごとが あります。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ba2d173e9cb5434eb2144b5878103648ab4a90322ddab595799b682c7fd81c18.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/ca0abd202a3d2d4a316f1f22e487448d01d2d15f15ac9c65fd19767e25a907e1.mp3"
+      },
+      {
+        "phrase": "昼休みに電話してもいいと思います。",
+        "translation": "أعتقد أنه يمكن الاتصال خلال استراحة الغداء.",
+        "translation_ar": "أعتقد أنه يمكن الاتصال خلال استراحة الغداء.",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "ひるやすみに でんわしても いいと おもいます。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bd9419ef96dd7a82608ff6df148432aa387833dd79c431f0bd467fd768ce2514.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5ac7d977249dc6bb6e4f14ac3ee0ee9527020ca7917070812a500fcd85bc61a4.mp3"
+      },
+      {
+        "phrase": "はい、二人分の席を予約したいです。",
+        "translation": "نعم، أود حجز مقعدين لشخصين.",
+        "translation_ar": "نعم، أود حجز مقعدين لشخصين.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "تذكرة ترمز إلى مهمة سفر من الحياة اليومية.",
+        "reading": "はい、ふたりぶんの せきを よやくしたいです。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/eb09fd9c996dc6fd968b1a9e61b3ddaa159236ad90f581ff4901e42b09fbb2a2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/b97bf0f4c5c74e4d13df384b927d1345ec1d2b2a9a0654cbac8f28fb97a835d4.mp3"
+      },
+      {
+        "phrase": "電車がなかったら、バスで行きましょう。",
+        "translation": "إذا لم يوجد قطار، فلنذهب بالحافلة.",
+        "translation_ar": "إذا لم يوجد قطار، فلنذهب بالحافلة.",
+        "lang": "ja-JP",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": "でんしゃが なかったら、バスで いきましょう。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/c2418ea8f43ca836d2c6affd1a58c300a333f25d3a4bbcc4f0f3b21f50093af8.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bf28eec33ab88a82ea9ed8b9d045ed6aabbb923c9a32c6fd93bf241bb1923ea7.mp3"
+      },
+      {
+        "phrase": "わかりました。後で連絡します。",
+        "translation": "فهمت، سأتواصل معك لاحقًا.",
+        "translation_ar": "فهمت، سأتواصل معك لاحقًا.",
+        "lang": "ja-JP",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "image_alt": "تذكرة ترمز إلى مهمة سفر من الحياة اليومية.",
+        "reading": "わかりました。あとで れんらくします。",
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/57ab78bd5eacd5c1c2043cba7cd349926401517d1cb861e759cda0de3fd3716b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/f4ff400deef5772101e244247025323f1135e0adf0b1df296a8f0b26dc6c1871.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "title": "Everyday Independence",
+        "text": "Connect the new pattern with familiar everyday language.",
+        "image_alt": "A ticket representing an everyday travel task."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+        "title": "الاعتماد على النفس في الحياة اليومية",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.",
+        "image_alt": "تذكرة ترمز إلى مهمة سفر من الحياة اليومية."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ]
+  },
+  "story": {
+    "id": "read-jpn-n4-u12-01",
+    "title": "Everyday Independence: A Practical Conversation",
+    "title_ar": "الاعتماد على النفس في الحياة اليومية: حوار عملي",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u12.png",
+    "cast": [
+      {
+        "name": "大谷先生",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "name": "ゆき",
+        "age": 28,
+        "voice_index": 1,
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-jpn-n4-u12-01-ln01",
+        "speaker": "大谷先生",
+        "text": "明日の切符は買えましたか。",
+        "translation": "هل تمكنتِ من شراء تذاكر الغد؟",
+        "translation_en": "Were you able to buy tomorrow's tickets?",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5b26c9af029095f24763d8a3ab973a6659c5b7d9c99afbac46f11771a634cfc1.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/0b3c2fedb8f11dfed2af4766a3f2045dc4ddb619e4ff54582d548ee17b82f0bf.mp3",
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "id": "read-jpn-n4-u12-01-ln02",
+        "speaker": "ゆき",
+        "text": "いいえ、サイトが使えませんでした。",
+        "translation": "لا، لم أتمكن من استخدام الموقع.",
+        "translation_en": "No, I could not use the website.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/8b23a92a50c21601174c1139175e8965670b5812d12e9e638e4f0f9c11afdaf2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/645dea05f2c70bad5119fff73578f537924a4988996fe75ad67a3b2c994ce367.mp3",
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      },
+      {
+        "id": "read-jpn-n4-u12-01-ln03",
+        "speaker": "大谷先生",
+        "text": "今日、駅で買ったほうがいいと思います。",
+        "translation": "أعتقد أنه ينبغي أن تشتريها من المحطة اليوم.",
+        "translation_en": "I think you should buy them at the station today.",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/46d2f293aa93dd492754ac929411da9a9226ac6d46e9d15617ba051cbf975625.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/e2da34e0d1d0f564039f96edf32d22056edf182dfac8d14ba40fe6b682bb7298.mp3",
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "id": "read-jpn-n4-u12-01-ln04",
+        "speaker": "ゆき",
+        "text": "そうします。でも、十二時まで仕事があります。",
+        "translation": "سأفعل ذلك، لكنني أعمل حتى الثانية عشرة.",
+        "translation_en": "I will do that, but I have work until twelve.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/ba2d173e9cb5434eb2144b5878103648ab4a90322ddab595799b682c7fd81c18.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/ca0abd202a3d2d4a316f1f22e487448d01d2d15f15ac9c65fd19767e25a907e1.mp3",
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      },
+      {
+        "id": "read-jpn-n4-u12-01-ln05",
+        "speaker": "大谷先生",
+        "text": "昼休みに電話してもいいと思います。",
+        "translation": "أعتقد أنه يمكن الاتصال خلال استراحة الغداء.",
+        "translation_en": "I think it would be all right to call during your lunch break.",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bd9419ef96dd7a82608ff6df148432aa387833dd79c431f0bd467fd768ce2514.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/5ac7d977249dc6bb6e4f14ac3ee0ee9527020ca7917070812a500fcd85bc61a4.mp3",
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "id": "read-jpn-n4-u12-01-ln06",
+        "speaker": "ゆき",
+        "text": "はい、二人分の席を予約したいです。",
+        "translation": "نعم، أود حجز مقعدين لشخصين.",
+        "translation_en": "Yes, I would like to book seats for two.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/eb09fd9c996dc6fd968b1a9e61b3ddaa159236ad90f581ff4901e42b09fbb2a2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/b97bf0f4c5c74e4d13df384b927d1345ec1d2b2a9a0654cbac8f28fb97a835d4.mp3",
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      },
+      {
+        "id": "read-jpn-n4-u12-01-ln07",
+        "speaker": "大谷先生",
+        "text": "電車がなかったら、バスで行きましょう。",
+        "translation": "إذا لم يوجد قطار، فلنذهب بالحافلة.",
+        "translation_en": "If there is no train, let's go by bus.",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/c2418ea8f43ca836d2c6affd1a58c300a333f25d3a4bbcc4f0f3b21f50093af8.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/3JDquces8E8bkmvbh6Bc-multilingual-v2-natural-v1/bf28eec33ab88a82ea9ed8b9d045ed6aabbb923c9a32c6fd93bf241bb1923ea7.mp3",
+        "voice_id": "3JDquces8E8bkmvbh6Bc"
+      },
+      {
+        "id": "read-jpn-n4-u12-01-ln08",
+        "speaker": "ゆき",
+        "text": "わかりました。後で連絡します。",
+        "translation": "فهمت، سأتواصل معك لاحقًا.",
+        "translation_en": "Understood. I will contact you later.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/57ab78bd5eacd5c1c2043cba7cd349926401517d1cb861e759cda0de3fd3716b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ja-JP/4lOQ7A2l7HPuG7UIHiKA-multilingual-v2-natural-v1/f4ff400deef5772101e244247025323f1135e0adf0b1df296a8f0b26dc6c1871.mp3",
+        "voice_id": "4lOQ7A2l7HPuG7UIHiKA"
+      }
+    ],
+    "questions": [
+      {
+        "en": "Were you able to buy tomorrow's tickets?",
+        "ar": "هل تمكنتِ من شراء تذاكر الغد؟",
+        "options_en": [
+          "No, I could not use the website.",
+          "I will do that, but I have work until twelve.",
+          "Yes, I would like to book seats for two."
+        ],
+        "options_ar": [
+          "لا، لم أتمكن من استخدام الموقع.",
+          "سأفعل ذلك، لكنني أعمل حتى الثانية عشرة.",
+          "نعم، أود حجز مقعدين لشخصين."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "What does ゆき say in line 4?",
+        "ar": "ماذا يقول ゆき في السطر 4؟",
+        "options_en": [
+          "Yes, I would like to book seats for two.",
+          "Understood. I will contact you later.",
+          "I will do that, but I have work until twelve."
+        ],
+        "options_ar": [
+          "نعم، أود حجز مقعدين لشخصين.",
+          "فهمت، سأتواصل معك لاحقًا.",
+          "سأفعل ذلك، لكنني أعمل حتى الثانية عشرة."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "What does ゆき say in line 8?",
+        "ar": "ماذا يقول ゆき في السطر 8؟",
+        "options_en": [
+          "I will do that, but I have work until twelve.",
+          "Understood. I will contact you later.",
+          "No, I could not use the website."
+        ],
+        "options_ar": [
+          "سأفعل ذلك، لكنني أعمل حتى الثانية عشرة.",
+          "فهمت، سأتواصل معك لاحقًا.",
+          "لا، لم أتمكن من استخدام الموقع."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 12 draft",
+    "planned_units": 12,
+    "published": false,
+    "full_level_complete": false,
+    "media_status": "planned URLs only; recordings pending"
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false,
+    "audio": false
+  },
+  "audio_policy": {
+    "primary_voice": "3JDquces8E8bkmvbh6Bc",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

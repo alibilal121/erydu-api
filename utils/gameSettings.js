@@ -27,10 +27,10 @@ const FIELDS = {
   // 1 = paid language courses require a course_access row server-side
   // (services/entitlementService.js). 0 = not enforced (legacy behaviour).
   enforce_paid_courses: { def: 0, min: 0, max: 1 },
-  // Free accounts can open this many NEW lessons per day (Pro, staff and
-  // purchased courses are exempt). 0 = no limit (default, so nothing changes
-  // until the owner sets it in the admin panel).
-  free_daily_lessons: { def: 0, min: 0, max: 50 },
+  // One NEW lesson per day across School + language courses for Free.
+  // A learner may reopen their selected lesson; Pro and staff are unlimited.
+  // 0 is an intentional admin override to disable the cap.
+  free_daily_lessons: { def: 1, min: 0, max: 50 },
   // Days a Pro member keeps access after a failed renewal while the card is retried.
   pro_grace_days: { def: 3, min: 0, max: 30 },
   // The learner's "day" starts at midnight at this UTC offset (hours). 3 = Baghdad.
