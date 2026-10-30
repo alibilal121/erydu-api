@@ -208,9 +208,28 @@ router.post('/finish-session', finishLimiter, wrap(async (req, res) => {
 const { getGatePayload } = require('../../services/adventure/questionPickerService');
 router.get('/gate/:lessonId', wrap(async (req, res) => {
   const userId = uid(req);
-  const payload = await getGatePayload(req.params.lessonId, String(userId));
+  const payload = await getGatePayload(req.params.lessonId, String(userId), req.query.book || null);
   if (!payload) return res.status(404).json({ error: 'Lesson not found' });
   res.json(payload);
+}));
+
+// Validate native book answers against the same authorized lesson payload.
+// This checks the gate only; it does not grant lesson-task XP.
+router.post('/gate/:lessonId/check', wrap(async (req, res) => {
+  const payload = await getGatePayload(req.params.lessonId, String(uid(req)), req.query.book || null);
+  if (!payload) return res.status(404).json({error:'Lesson not found'});
+  const body = req.body || {};
+  const question = [...(payload.bookPairs || []), ...(payload.bookTasks || [])].find(q => q.id === body.question_id);
+  if (!question) return res.status(400).json({error:'Question does not belong to this gate'});
+  if (payload.gameType === 'book_math') {
+    const result = require('../../services/school/lessonActivityPolicy').grade({quiz:question.quiz}, body.answer);
+    const q=question.quiz;
+    const expected=q.mode==='radical'?'i√('+q.radicand+')':q.expected[0]+(q.expected[1]<0?' - ':' + ')+Math.abs(q.expected[1])+'i';
+    return res.json({isCorrect:result.isCorrect,answer:expected});
+  }
+  const selected = (payload.bookPairs || []).find(q => q.id === body.answer?.answer_id);
+  if (!selected) return res.status(400).json({error:'Answer does not belong to this gate'});
+  return res.json({isCorrect:selected.answer===question.answer,answer:question.answer});
 }));
 
 // ─── Adventure questions grouped by game type ─────────────────

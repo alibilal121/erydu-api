@@ -27,10 +27,12 @@ describe('assessmentService.submitAttempt', () => {
   test('own open attempt is scored and the update is scoped to owner + open', async () => {
     db.query
       .mockResolvedValueOnce([[{ id: '9001', user_id: 6, submitted_at: null, answers_json: '{"item_ids":[]}' }]])
+      .mockResolvedValueOnce([[]]) // no rubric skills for an empty assessment
       .mockResolvedValueOnce([{ affectedRows: 1 }]);
     const r = await svc.submitAttempt('9001', [], 6);
     expect(r.attempt_id).toBe('9001');
-    const [sql, params] = db.query.mock.calls[1];
+    const [sql, params] = db.query.mock.calls.find(([query]) =>
+      String(query).includes('UPDATE school_assessment_attempts'));
     expect(sql).toMatch(/WHERE id = \? AND user_id = \? AND submitted_at IS NULL/);
     expect(params.slice(-2)).toEqual(['9001', 6]);
   });

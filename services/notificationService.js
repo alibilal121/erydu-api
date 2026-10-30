@@ -192,7 +192,7 @@ async function notify(userId, opts = {}) {
         const pushResult = await PushService.sendToUser(
           userId,
           pushPayload,
-          { type, category, action_url: actionUrl || '' },
+          { ...data, type, category, action_url: actionUrl || '' },
           null
         );
         results.push = pushResult;

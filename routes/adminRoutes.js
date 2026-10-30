@@ -93,9 +93,9 @@ router.post('/impersonate/:userId', async (req, res) => {
     if (['admin', 'developer'].includes(user.role)) {
       return res.status(403).json({ error: 'Admin and developer accounts cannot be impersonated' });
     }
-    const token = jwt.sign(
+    const token = await require('../services/sessionTokens').issue(
       { userId: user.id, username: user.username, role: user.role, impersonated: true, adminId: req.user.userId },
-      process.env.JWT_SECRET,
+      
       { expiresIn: '1h' }
     );
     await db.query(

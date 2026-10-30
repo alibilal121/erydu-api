@@ -1,0 +1,944 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-EN-A2-U01-L01",
+  "course_id": "english-a2",
+  "course": {
+    "id": "english-a2",
+    "language": "English",
+    "language_ar": "الإنجليزية",
+    "name": "English A2 — Elementary",
+    "name_ar": "الإنجليزية ⁨A2⁩ — المستوى الأساسي",
+    "name_target": "English A2 — Elementary",
+    "description": "Build on A1 with everyday experiences and conversations. Unit 1, Lesson 1 is available to try.",
+    "description_ar": "واصل بعد ⁨A1⁩ وتعلّم الحديث عن التجارب والمواقف اليومية. الدرس 1 من الوحدة 1 متاح للتجربة.",
+    "icon": "🇬🇧",
+    "level": "A2 · Elementary",
+    "level_ar": "⁨A2⁩ · أساسي",
+    "parent_course_id": null,
+    "is_published": 1,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD",
+    "prerequisite_course_id": "english-essentials"
+  },
+  "locale": "en-US",
+  "status": "Review pilot: only Unit 1 Lesson 1 authored; independent human reviews pending",
+  "scope": {
+    "published_lessons": 1,
+    "planned_unit_lessons": 4,
+    "planned_course_units": 12
+  },
+  "units": [
+    {
+      "id": "eng-a2-u01",
+      "course_id": "english-a2",
+      "title": "My Life and Experiences",
+      "title_ar": "حياتي وتجاربي",
+      "title_target": "My Life and Experiences",
+      "description": "Talk about experiences and ask Have you ever…? Lesson 1 is available; more lessons will follow.",
+      "description_ar": "تحدّث عن تجاربك واسأل باستخدام ⁨Have you ever…?⁩ الدرس 1 متاح، وستُضاف بقيّة الدروس لاحقًا.",
+      "order_number": 1,
+      "vocab_count": 8,
+      "new_vocabulary": [
+        "eng-a2-v0001",
+        "eng-a2-v0002",
+        "eng-a2-v0003",
+        "eng-a2-v0004",
+        "eng-a2-v0005",
+        "eng-a2-v0006",
+        "eng-a2-v0007",
+        "eng-a2-v0008"
+      ],
+      "review_vocabulary_ids": [
+        "eng-a1-v102",
+        "eng-a1-v134",
+        "eng-a1-v187",
+        "eng-a1-v338",
+        "eng-a1-v382",
+        "eng-a1-v432"
+      ],
+      "can_do": [
+        {
+          "id": "eng-a2-u01-cd1",
+          "en": "Recognize and form simple experience statements with have/has.",
+          "ar": "فهم جمل بسيطة عن التجارب وتكوينها."
+        },
+        {
+          "id": "eng-a2-u01-cd2",
+          "en": "Ask Have you ever…? and understand a short experience answer.",
+          "ar": "السؤال عن تجربة وفهم إجابة قصيرة عنها."
+        },
+        {
+          "id": "eng-a2-u01-cd3",
+          "en": "Distinguish a life experience from a daily routine.",
+          "ar": "التمييز بين التجربة الحياتية والعادة اليومية."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "eng-a2-u01-l01",
+          "unit_id": "eng-a2-u01",
+          "title": "Have You Ever…?",
+          "title_ar": "هل سبق أن…؟",
+          "title_target": "Have You Ever…?",
+          "description": "Ask about life experiences. Use have or has + visited, tried or cooked: I have visited this park before. Ask Have you ever…?; answer Yes, I have or No, I haven't. Never means the experience has not happened before now.",
+          "description_ar": "تعلّم السؤال عن التجارب. استخدم ⁨have⁩ أو ⁨has⁩ ثمّ ⁨visited⁩ أو ⁨tried⁩ أو ⁨cooked: I have visited this park before.⁩ اسأل باستخدام ⁨Have you ever…?⁩ وأجب ⁨Yes, I have⁩ أو ⁨No, I haven't.⁩ تعني ⁨never⁩ أنّ التجربة لم تحدث من قبل.",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "eng-a2-v0001",
+            "eng-a2-v0002",
+            "eng-a2-v0003",
+            "eng-a2-v0004",
+            "eng-a2-v0005",
+            "eng-a2-v0006",
+            "eng-a2-v0007",
+            "eng-a2-v0008"
+          ],
+          "exercises": [
+            {
+              "id": "eng-a2-u01-l01-ex01",
+              "lesson_id": "eng-a2-u01-l01",
+              "type": "multiple-choice",
+              "question": "Read: \"I have visited this park before.\" What does the speaker mean?",
+              "options": [
+                "The visit is a plan for tomorrow.",
+                "The speaker visits the park every day.",
+                "The visit has happened at least once."
+              ],
+              "correct_answer": "The visit has happened at least once.",
+              "audio_url": null,
+              "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+              "hint": "Decide whether this is an experience, a routine or a future plan.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0002",
+                  "eng-a2-v0007"
+                ],
+                "source": "new",
+                "can_do": "eng-a2-u01-cd1",
+                "skill": "reading",
+                "feedback": "Have visited describes an experience up to now; no exact date is given.",
+                "ar": {
+                  "question": "اقرأ: «⁨I have visited this park before.⁩» ماذا يقصد المتحدّث؟",
+                  "hint": "حدّد إن كانت الجملة تصف تجربة أو عادة أو خطة للمستقبل.",
+                  "feedback": "تصف ⁨have visited⁩ تجربة حدثت قبل الآن، دون تحديد تاريخ."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l01-ex02",
+              "lesson_id": "eng-a2-u01-l01",
+              "type": "listening",
+              "question": "Listen. What has the speaker tried?",
+              "options": [
+                "this food",
+                "this sport",
+                "this game"
+              ],
+              "correct_answer": "this food",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Listen for the noun after the action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0003",
+                  "eng-a2-v0007"
+                ],
+                "source": "new",
+                "can_do": "eng-a2-u01-cd2",
+                "skill": "listening",
+                "feedback": "The speaker says, “I have tried this food before.”",
+                "ar": {
+                  "question": "استمع. ما الذي سبق أن جرّبه المتحدّث؟",
+                  "hint": "انتبه إلى الاسم الذي يأتي بعد الفعل.",
+                  "feedback": "يقول المتحدّث: «⁨I have tried this food before.⁩»"
+                },
+                "audio_text": "I have tried this food before."
+              }
+            },
+            {
+              "id": "eng-a2-u01-l01-ex03",
+              "lesson_id": "eng-a2-u01-l01",
+              "type": "fill-blank",
+              "question": "Complete the experience sentence: She ___ visited this park before.",
+              "options": [
+                "have",
+                "is",
+                "has"
+              ],
+              "correct_answer": "has",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Choose the helper verb that agrees with a single female subject.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0002",
+                  "eng-a2-v0007"
+                ],
+                "source": "review",
+                "can_do": "eng-a2-u01-cd1",
+                "skill": "reading",
+                "feedback": "Use has with she: She has visited this park before.",
+                "ar": {
+                  "question": "أكمل جملة التجربة: ⁨She⁩ ___ ⁨visited this park before.⁩",
+                  "hint": "اختر الفعل المساعد المناسب لضمير الغائبة المفردة.",
+                  "feedback": "نستخدم ⁨has⁩ مع ⁨she: She has visited this park before.⁩"
+                },
+                "review_vocabulary_ids": [
+                  "eng-a1-v102",
+                  "eng-a1-v432"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l01-ex04",
+              "lesson_id": "eng-a2-u01-l01",
+              "type": "multiple-choice",
+              "question": "You want to ask whether a friend has cooked rice at any time in their life. Choose the question.",
+              "options": [
+                "Do you cook rice every day?",
+                "Have you ever cooked rice?",
+                "Are you cooking rice now?"
+              ],
+              "correct_answer": "Have you ever cooked rice?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Ask about an experience, rather than a habit or an action happening now.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0004",
+                  "eng-a2-v0005"
+                ],
+                "source": "new",
+                "can_do": "eng-a2-u01-cd2",
+                "skill": "reading",
+                "feedback": "Have you ever…? asks about an experience at any time up to now.",
+                "ar": {
+                  "question": "تريد أن تسأل صديقًا إن كان قد طبخ الأرز في أيّ وقت من حياته. اختر السؤال.",
+                  "hint": "اسأل عن تجربة، وليس عن عادة أو فعل يحدث الآن.",
+                  "feedback": "نسأل عن تجربة في أيّ وقت قبل الآن باستخدام ⁨Have you ever…?⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l01-ex05",
+              "lesson_id": "eng-a2-u01-l01",
+              "type": "matching",
+              "question": "Match each expression to its Arabic meaning.",
+              "options": [
+                "have visited",
+                "سبق أن زرت",
+                "have tried",
+                "سبق أن جرّبت",
+                "never",
+                "لم يحدث قطّ",
+                "once",
+                "مرّة واحدة",
+                "experience",
+                "تجربة"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Separate the action expressions from the words about frequency.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0002",
+                  "eng-a2-v0003",
+                  "eng-a2-v0006",
+                  "eng-a2-v0008",
+                  "eng-a2-v0001"
+                ],
+                "source": "new",
+                "can_do": "eng-a2-u01-cd1",
+                "skill": "reading",
+                "feedback": "Visited and tried describe actions; never means no times and once means one time.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "ميّز بين عبارات الأفعال والكلمات التي تعبّر عن عدد المرّات.",
+                  "feedback": "تصف ⁨visited⁩ و⁨tried⁩ فعلين، وتعني ⁨never⁩ عدم حدوث الفعل، وتعني ⁨once⁩ حدوثه مرّة واحدة."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l01-ex06",
+              "lesson_id": "eng-a2-u01-l01",
+              "type": "listening",
+              "question": "Listen. How many times has the speaker visited the park?",
+              "options": [
+                "twice",
+                "once",
+                "never"
+              ],
+              "correct_answer": "once",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Listen for the word that tells you the number of visits.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0002",
+                  "eng-a2-v0008"
+                ],
+                "source": "new",
+                "can_do": "eng-a2-u01-cd2",
+                "skill": "listening",
+                "feedback": "Once means one time.",
+                "ar": {
+                  "question": "استمع. كم مرّة زار المتحدّث الحديقة؟",
+                  "hint": "انتبه إلى الكلمة التي تحدّد عدد الزيارات.",
+                  "feedback": "تعني ⁨once⁩ مرّة واحدة."
+                },
+                "audio_text": "I have visited this park once."
+              }
+            },
+            {
+              "id": "eng-a2-u01-l01-ex07",
+              "lesson_id": "eng-a2-u01-l01",
+              "type": "fill-blank",
+              "question": "Complete the meaning: I have ___ tried this food. This is my first time.",
+              "options": [
+                "never",
+                "often",
+                "always"
+              ],
+              "correct_answer": "never",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "The second sentence tells you there was no earlier experience.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0003",
+                  "eng-a2-v0006"
+                ],
+                "source": "new",
+                "can_do": "eng-a2-u01-cd1",
+                "skill": "reading",
+                "feedback": "Never goes between have and tried. It means the experience has not happened before.",
+                "ar": {
+                  "question": "أكمل المعنى: ⁨I have⁩ ___ ⁨tried this food. This is my first time.⁩",
+                  "hint": "توضّح الجملة الثانية عدم وجود تجربة سابقة.",
+                  "feedback": "تأتي ⁨never⁩ بين ⁨have⁩ و⁨tried⁩، وتعني أنّ التجربة لم تحدث من قبل."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l01-ex08",
+              "lesson_id": "eng-a2-u01-l01",
+              "type": "word-order",
+              "question": "Build a question about a life experience.",
+              "options": [
+                "rice",
+                "ever",
+                "you",
+                "cooked",
+                "Have"
+              ],
+              "correct_answer": "Have you ever cooked rice?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Start with the helper verb, then the subject.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0004",
+                  "eng-a2-v0005"
+                ],
+                "source": "new",
+                "can_do": "eng-a2-u01-cd2",
+                "skill": "reading",
+                "feedback": "Question pattern: Have + you + ever + past participle + the rest.",
+                "ar": {
+                  "question": "رتّب الكلمات لتكوين سؤال عن تجربة حياتية.",
+                  "hint": "ابدأ بالفعل المساعد، ثمّ الضمير.",
+                  "feedback": "ترتيب السؤال: ⁨Have⁩ ثمّ ⁨you⁩ ثمّ ⁨ever⁩ ثمّ التصريف الثالث وبقيّة الجملة."
+                },
+                "word_order_tokens": [
+                  "Have",
+                  "you",
+                  "ever",
+                  "cooked",
+                  "rice"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u01-l01-ex09",
+              "lesson_id": "eng-a2-u01-l01",
+              "type": "true-false",
+              "question": "“She has visited this park before” tells us about an experience without giving an exact date.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Look for a named day or date in the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0002",
+                  "eng-a2-v0007"
+                ],
+                "source": "new",
+                "can_do": "eng-a2-u01-cd1",
+                "skill": "reading",
+                "feedback": "The experience is stated, but its exact time is not.",
+                "ar": {
+                  "question": "تصف «⁨She has visited this park before⁩» تجربة دون تحديد تاريخ دقيق.",
+                  "hint": "ابحث عن يوم أو تاريخ محدّد في الجملة.",
+                  "feedback": "تذكر الجملة التجربة، لكنّها لا تحدّد وقتها بدقّة."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l01-ex10",
+              "lesson_id": "eng-a2-u01-l01",
+              "type": "true-false",
+              "question": "“I have never cooked rice” means I have cooked rice many times.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check whether the frequency word means zero times or several times.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0004",
+                  "eng-a2-v0006"
+                ],
+                "source": "new",
+                "can_do": "eng-a2-u01-cd1",
+                "skill": "reading",
+                "feedback": "Never means the experience has not happened at any time before now.",
+                "ar": {
+                  "question": "تعني «⁨I have never cooked rice⁩» أنّني طبخت الأرز مرّات كثيرة.",
+                  "hint": "تحقّق إن كانت كلمة التكرار تعني عدم حدوث الفعل أو حدوثه مرّات عدّة.",
+                  "feedback": "تعني ⁨never⁩ أنّ التجربة لم تحدث في أيّ وقت قبل الآن."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l01-ex11",
+              "lesson_id": "eng-a2-u01-l01",
+              "type": "multiple-choice",
+              "question": "A1 review: Which sentence describes a daily routine?",
+              "options": [
+                "I have visited the park once.",
+                "I go to the park every day.",
+                "I am going to visit the park tomorrow."
+              ],
+              "correct_answer": "I go to the park every day.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Find the sentence with a repeated action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a1-v134",
+                  "eng-a1-v382"
+                ],
+                "source": "review",
+                "can_do": "eng-a2-u01-cd3",
+                "skill": "reading",
+                "feedback": "The present simple with every day describes a routine.",
+                "ar": {
+                  "question": "مراجعة ⁨A1:⁩ أيّ جملة تصف عادة يومية؟",
+                  "hint": "ابحث عن الجملة التي تصف فعلًا متكرّرًا.",
+                  "feedback": "يصف المضارع البسيط مع ⁨every day⁩ عادةً يومية."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u01-l01-ex12",
+              "lesson_id": "eng-a2-u01-l01",
+              "type": "speak",
+              "question": "Say the experience question: Have you ever cooked rice?",
+              "options": [
+                "Have you ever cooked rice?"
+              ],
+              "correct_answer": "Have you ever cooked rice?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the helper verb and subject together; say the whole question.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0004",
+                  "eng-a2-v0005"
+                ],
+                "source": "new",
+                "can_do": "eng-a2-u01-cd2",
+                "skill": "speaking",
+                "feedback": "Use Have you ever…? to ask about an experience.",
+                "ar": {
+                  "question": "قل السؤال عن التجربة: ⁨Have you ever cooked rice?⁩",
+                  "hint": "انطق الفعل المساعد والضمير معًا، ثمّ أكمل السؤال.",
+                  "feedback": "استخدم ⁨Have you ever…?⁩ للسؤال عن تجربة."
+                },
+                "audio_text": "Have you ever cooked rice?"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "eng-a2-v0001",
+      "course_id": "english-a2",
+      "word": "experience",
+      "translation": "something you have done in your life",
+      "translation_ar": "تجربة",
+      "pronunciation": null,
+      "part_of_speech": "noun",
+      "gender": null,
+      "example_sentence": "I have an interesting experience to share.",
+      "example_translation": "I have an interesting experience to share.",
+      "example_translation_ar": "لديّ تجربة ممتعة أودّ مشاركتها.",
+      "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/identity.png",
+      "audio_url": null,
+      "tags": [
+        "a2",
+        "unit01",
+        "lesson01",
+        "source:daybook",
+        "experience-patterns"
+      ],
+      "order_number": 1,
+      "level_source": {
+        "source": "Daybook original pedagogical selection",
+        "level": "A2 introductory experience pattern",
+        "reference": "Cambridge A2 Key handbook, Language specifications: present perfect simple, indefinite past with ever/never",
+        "individual_evp_lookup": false
+      }
+    },
+    {
+      "id": "eng-a2-v0002",
+      "course_id": "english-a2",
+      "word": "have visited",
+      "translation": "have been to a place",
+      "translation_ar": "سبق أن زرت",
+      "pronunciation": null,
+      "part_of_speech": "verb phrase",
+      "gender": null,
+      "example_sentence": "I have visited this park before.",
+      "example_translation": "I have visited this park before.",
+      "example_translation_ar": "سبق أن زرت هذه الحديقة.",
+      "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+      "audio_url": null,
+      "tags": [
+        "a2",
+        "unit01",
+        "lesson01",
+        "source:daybook",
+        "experience-patterns"
+      ],
+      "order_number": 2,
+      "level_source": {
+        "source": "Daybook original pedagogical selection",
+        "level": "A2 introductory experience pattern",
+        "reference": "Cambridge A2 Key handbook, Language specifications: present perfect simple, indefinite past with ever/never",
+        "individual_evp_lookup": false
+      }
+    },
+    {
+      "id": "eng-a2-v0003",
+      "course_id": "english-a2",
+      "word": "have tried",
+      "translation": "have tasted or done something to see what it is like",
+      "translation_ar": "سبق أن جرّبت",
+      "pronunciation": null,
+      "part_of_speech": "verb phrase",
+      "gender": null,
+      "example_sentence": "I have tried this food before.",
+      "example_translation": "I have tried this food before.",
+      "example_translation_ar": "سبق أن جرّبت هذا الطعام.",
+      "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+      "audio_url": null,
+      "tags": [
+        "a2",
+        "unit01",
+        "lesson01",
+        "source:daybook",
+        "experience-patterns"
+      ],
+      "order_number": 3,
+      "level_source": {
+        "source": "Daybook original pedagogical selection",
+        "level": "A2 introductory experience pattern",
+        "reference": "Cambridge A2 Key handbook, Language specifications: present perfect simple, indefinite past with ever/never",
+        "individual_evp_lookup": false
+      }
+    },
+    {
+      "id": "eng-a2-v0004",
+      "course_id": "english-a2",
+      "word": "have cooked",
+      "translation": "have prepared food",
+      "translation_ar": "سبق أن طبخت",
+      "pronunciation": null,
+      "part_of_speech": "verb phrase",
+      "gender": null,
+      "example_sentence": "I have cooked rice before.",
+      "example_translation": "I have cooked rice before.",
+      "example_translation_ar": "سبق أن طبخت الأرز.",
+      "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+      "audio_url": null,
+      "tags": [
+        "a2",
+        "unit01",
+        "lesson01",
+        "source:daybook",
+        "experience-patterns"
+      ],
+      "order_number": 4,
+      "level_source": {
+        "source": "Daybook original pedagogical selection",
+        "level": "A2 introductory experience pattern",
+        "reference": "Cambridge A2 Key handbook, Language specifications: present perfect simple, indefinite past with ever/never",
+        "individual_evp_lookup": false
+      }
+    },
+    {
+      "id": "eng-a2-v0005",
+      "course_id": "english-a2",
+      "word": "ever",
+      "translation": "at any time in your life, in an experience question",
+      "translation_ar": "في أيّ وقت من حياتك",
+      "pronunciation": null,
+      "part_of_speech": "adverb",
+      "gender": null,
+      "example_sentence": "Have you ever cooked rice?",
+      "example_translation": "Have you ever cooked rice?",
+      "example_translation_ar": "هل سبق أن طبخت الأرز؟",
+      "image_url": null,
+      "audio_url": null,
+      "tags": [
+        "a2",
+        "unit01",
+        "lesson01",
+        "source:daybook",
+        "experience-patterns"
+      ],
+      "order_number": 5,
+      "level_source": {
+        "source": "Daybook original pedagogical selection",
+        "level": "A2 introductory experience pattern",
+        "reference": "Cambridge A2 Key handbook, Language specifications: present perfect simple, indefinite past with ever/never",
+        "individual_evp_lookup": false
+      }
+    },
+    {
+      "id": "eng-a2-v0006",
+      "course_id": "english-a2",
+      "word": "never",
+      "translation": "not at any time",
+      "translation_ar": "لم يحدث قطّ",
+      "pronunciation": null,
+      "part_of_speech": "adverb",
+      "gender": null,
+      "example_sentence": "I have never tried this food.",
+      "example_translation": "I have never tried this food.",
+      "example_translation_ar": "لم أجرّب هذا الطعام قطّ.",
+      "image_url": null,
+      "audio_url": null,
+      "tags": [
+        "a2",
+        "unit01",
+        "lesson01",
+        "source:daybook",
+        "experience-patterns"
+      ],
+      "order_number": 6,
+      "level_source": {
+        "source": "Daybook original pedagogical selection",
+        "level": "A2 introductory experience pattern",
+        "reference": "Cambridge A2 Key handbook, Language specifications: present perfect simple, indefinite past with ever/never",
+        "individual_evp_lookup": false
+      }
+    },
+    {
+      "id": "eng-a2-v0007",
+      "course_id": "english-a2",
+      "word": "before",
+      "translation": "at an earlier time",
+      "translation_ar": "من قبل",
+      "pronunciation": null,
+      "part_of_speech": "adverb",
+      "gender": null,
+      "example_sentence": "She has visited this park before.",
+      "example_translation": "She has visited this park before.",
+      "example_translation_ar": "سبق أن زارت هذه الحديقة.",
+      "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+      "audio_url": null,
+      "tags": [
+        "a2",
+        "unit01",
+        "lesson01",
+        "source:daybook",
+        "experience-patterns"
+      ],
+      "order_number": 7,
+      "level_source": {
+        "source": "Daybook original pedagogical selection",
+        "level": "A2 introductory experience pattern",
+        "reference": "Cambridge A2 Key handbook, Language specifications: present perfect simple, indefinite past with ever/never",
+        "individual_evp_lookup": false
+      }
+    },
+    {
+      "id": "eng-a2-v0008",
+      "course_id": "english-a2",
+      "word": "once",
+      "translation": "one time",
+      "translation_ar": "مرّة واحدة",
+      "pronunciation": null,
+      "part_of_speech": "adverb",
+      "gender": null,
+      "example_sentence": "I have visited this park once.",
+      "example_translation": "I have visited this park once.",
+      "example_translation_ar": "زرت هذه الحديقة مرّة واحدة.",
+      "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+      "audio_url": null,
+      "tags": [
+        "a2",
+        "unit01",
+        "lesson01",
+        "source:daybook",
+        "experience-patterns"
+      ],
+      "order_number": 8,
+      "level_source": {
+        "source": "Daybook original pedagogical selection",
+        "level": "A2 introductory experience pattern",
+        "reference": "Cambridge A2 Key handbook, Language specifications: present perfect simple, indefinite past with ever/never",
+        "individual_evp_lookup": false
+      }
+    }
+  ],
+  "guidebook": {
+    "id": "eng-a2-u01-gb",
+    "unit_id": "eng-a2-u01",
+    "title": "My Life and Experiences — Lesson 1",
+    "title_ar": "حياتي وتجاربي — الدرس 1",
+    "grammar_notes": "1. Talk about experiences\nUse have/has + the past participle to say an experience has happened before now, without naming an exact finished time.\nI have visited this park before. — سبق أن زرت هذه الحديقة.\nShe has tried this food. — سبق أن جرّبت هذا الطعام.\nUse have with I/you/we/they; has with he/she/it. Here, have is a helper verb, not possession.\nCommon mistake: She have visited → She has visited.\n\n2. Three familiar verbs, one new pattern\nvisit → visited; try → tried; cook → cooked. These are the past participles used here. For these regular verbs, the participle looks like the past-simple form.\nI have cooked rice before. — سبق أن طبخت الأرز.\nI have tried this food before. — سبق أن جرّبت هذا الطعام.\nCommon mistake: I have cook → I have cooked.\n\n3. Ask with ever; answer briefly\nHave you ever cooked rice? — هل سبق أن طبخت الأرز؟\nYes, I have. — نعم، سبق أن فعلت ذلك.\nNo, I haven't. — لا، لم أفعل ذلك من قبل.\nEver asks about any time up to now. Begin the question with Have, then you.\nCommon mistake: Do you ever cooked…? → Have you ever cooked…?\n\n4. Say an experience has not happened\nPut never between have/has and the participle. Never already gives a negative meaning.\nI have never tried this food. — لم أجرّب هذا الطعام قطّ.\nI have never cooked rice. — لم أطبخ الأرز قطّ.\nCommon mistake: I haven't never tried → I have never tried.\n\n5. Experience or routine?\nI have visited this park once. — زرت هذه الحديقة مرّة واحدة.\nI go to the park every day. — أذهب إلى الحديقة كلّ يوم.\nThe first is an experience; the second is a routine. Once means one time. Before means at an earlier time. With an exact finished time, use the past simple: I visited the park yesterday.\nCommon mistake: I have visited yesterday → I visited yesterday.",
+    "grammar_notes_ar": "1. الحديث عن التجارب\nاستخدم ⁨have⁩ أو ⁨has⁩ ثمّ التصريف الثالث للفعل لتقول إنّ تجربة حدثت قبل الآن، دون ذكر وقت ماضٍ محدّد ومنتهٍ.\n⁨I have visited this park before.⁩ — سبق أن زرت هذه الحديقة.\n⁨She has tried this food.⁩ — سبق أن جرّبت هذا الطعام.\nنستخدم ⁨have⁩ مع ⁨I⁩ و⁨you⁩ و⁨we⁩ و⁨they⁩، و⁨has⁩ مع ⁨he⁩ و⁨she⁩ و⁨it.⁩ هنا ⁨have⁩ فعل مساعد، ولا يدلّ على الملكية.\nخطأ شائع: ⁨She have visited⁩ والصواب ⁨She has visited.⁩\n\n2. ثلاثة أفعال مألوفة في تركيب جديد\n⁨visit⁩ → ⁨visited⁩؛ ⁨try⁩ → ⁨tried⁩؛ ⁨cook⁩ → ⁨cooked.⁩ هذه صيغ التصريف الثالث المستخدمة هنا، وهي تشبه صيغة الماضي البسيط في هذه الأفعال المنتظمة.\n⁨I have cooked rice before.⁩ — سبق أن طبخت الأرز.\n⁨I have tried this food before.⁩ — سبق أن جرّبت هذا الطعام.\nخطأ شائع: ⁨I have cook⁩ والصواب ⁨I have cooked.⁩\n\n3. السؤال باستخدام ⁨ever⁩ والإجابة المختصرة\n⁨Have you ever cooked rice?⁩ — هل سبق أن طبخت الأرز؟\n⁨Yes, I have.⁩ — نعم، سبق أن فعلت ذلك.\n⁨No, I haven't.⁩ — لا، لم أفعل ذلك من قبل.\nتدلّ ⁨ever⁩ في السؤال على أيّ وقت قبل الآن. ابدأ السؤال بالفعل ⁨Have⁩ ثمّ الضمير ⁨you.⁩\nخطأ شائع: ⁨Do you ever cooked…?⁩ والصواب ⁨Have you ever cooked…?⁩\n\n4. التعبير عن تجربة لم تحدث\nضع ⁨never⁩ بين ⁨have⁩ أو ⁨has⁩ والتصريف الثالث. تحمل ⁨never⁩ معنى النفي، فلا تضف نفيًا آخر معها.\n⁨I have never tried this food.⁩ — لم أجرّب هذا الطعام قطّ.\n⁨I have never cooked rice.⁩ — لم أطبخ الأرز قطّ.\nخطأ شائع: ⁨I haven't never tried⁩ والصواب ⁨I have never tried.⁩\n\n5. تجربة أم عادة؟\n⁨I have visited this park once.⁩ — زرت هذه الحديقة مرّة واحدة.\n⁨I go to the park every day.⁩ — أذهب إلى الحديقة كلّ يوم.\nالأولى تجربة، والثانية عادة. تعني ⁨once⁩ مرّة واحدة، وتعني ⁨before⁩ من قبل. مع وقت ماضٍ محدّد ومنتهٍ نستخدم الماضي البسيط: ⁨I visited the park yesterday.⁩\nخطأ شائع: ⁨I have visited yesterday⁩ والصواب ⁨I visited yesterday.⁩",
+    "key_phrases": [
+      {
+        "phrase": "I have visited this park before.",
+        "translation": "I have visited this park before.",
+        "translation_ar": "سبق أن زرت هذه الحديقة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "An illustration of the experience"
+      },
+      {
+        "phrase": "She has visited this park before.",
+        "translation": "She has visited this park before.",
+        "translation_ar": "سبق أن زارت هذه الحديقة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "An illustration of the experience"
+      },
+      {
+        "phrase": "I have tried this food before.",
+        "translation": "I have tried this food before.",
+        "translation_ar": "سبق أن جرّبت هذا الطعام.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+        "image_alt": "An illustration of the experience"
+      },
+      {
+        "phrase": "I have never tried this food.",
+        "translation": "I have never tried this food.",
+        "translation_ar": "لم أجرّب هذا الطعام قطّ.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+        "image_alt": "An illustration of the experience"
+      },
+      {
+        "phrase": "Have you ever cooked rice?",
+        "translation": "Have you ever cooked rice?",
+        "translation_ar": "هل سبق أن طبخت الأرز؟",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+        "image_alt": "An illustration of the experience"
+      },
+      {
+        "phrase": "Yes, I have.",
+        "translation": "Yes, I have.",
+        "translation_ar": "نعم، سبق أن فعلت ذلك.",
+        "lang": "en-US"
+      },
+      {
+        "phrase": "No, I haven't.",
+        "translation": "No, I haven't.",
+        "translation_ar": "لا، لم أفعل ذلك من قبل.",
+        "lang": "en-US"
+      },
+      {
+        "phrase": "I have visited this park once.",
+        "translation": "I have visited this park once.",
+        "translation_ar": "زرت هذه الحديقة مرّة واحدة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "An illustration of the experience"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "I have visited this park before.",
+        "translation": "سبق أن زرت هذه الحديقة.",
+        "translation_ar": "سبق أن زرت هذه الحديقة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "رسم توضيحي للتجربة"
+      },
+      {
+        "phrase": "She has visited this park before.",
+        "translation": "سبق أن زارت هذه الحديقة.",
+        "translation_ar": "سبق أن زارت هذه الحديقة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "رسم توضيحي للتجربة"
+      },
+      {
+        "phrase": "I have tried this food before.",
+        "translation": "سبق أن جرّبت هذا الطعام.",
+        "translation_ar": "سبق أن جرّبت هذا الطعام.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+        "image_alt": "رسم توضيحي للتجربة"
+      },
+      {
+        "phrase": "I have never tried this food.",
+        "translation": "لم أجرّب هذا الطعام قطّ.",
+        "translation_ar": "لم أجرّب هذا الطعام قطّ.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+        "image_alt": "رسم توضيحي للتجربة"
+      },
+      {
+        "phrase": "Have you ever cooked rice?",
+        "translation": "هل سبق أن طبخت الأرز؟",
+        "translation_ar": "هل سبق أن طبخت الأرز؟",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u12-20261015/cafe.png",
+        "image_alt": "رسم توضيحي للتجربة"
+      },
+      {
+        "phrase": "Yes, I have.",
+        "translation": "نعم، سبق أن فعلت ذلك.",
+        "translation_ar": "نعم، سبق أن فعلت ذلك.",
+        "lang": "en-US"
+      },
+      {
+        "phrase": "No, I haven't.",
+        "translation": "لا، لم أفعل ذلك من قبل.",
+        "translation_ar": "لا، لم أفعل ذلك من قبل.",
+        "lang": "en-US"
+      },
+      {
+        "phrase": "I have visited this park once.",
+        "translation": "زرت هذه الحديقة مرّة واحدة.",
+        "translation_ar": "زرت هذه الحديقة مرّة واحدة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "رسم توضيحي للتجربة"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "A map for talking about places you have visited",
+        "title": "My Life and Experiences",
+        "text": "Ask about a familiar experience, then listen to the answer."
+      },
+      {
+        "title": "Listen to the ending",
+        "text": "Visited has an extra final syllable: vis-it-id. Tried and cooked have different -ed endings. Listen to the recordings and repeat."
+      },
+      {
+        "title": "Be interested, not judgmental",
+        "text": "An experience question starts a friendly conversation. A short yes or no answer is enough; people have different opportunities."
+      },
+      {
+        "title": "Arabic and English",
+        "text": "Arabic can express the same idea with سبق أن or من قبل. In English, keep both the helper have/has and the participle."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/english-u11-20261014/map.png",
+        "image_alt": "خريطة للحديث عن الأماكن التي زرتها",
+        "title": "حياتي وتجاربي",
+        "text": "اسأل عن تجربة مألوفة، ثمّ استمع إلى الإجابة."
+      },
+      {
+        "title": "استمع إلى نهاية الفعل",
+        "text": "تضيف نهاية ⁨visited⁩ مقطعًا صوتيًا، بينما تختلف نهاية ⁨tried⁩ عن نهاية ⁨cooked.⁩ استمع إلى التسجيلات وكرّر."
+      },
+      {
+        "title": "اهتمام دون أحكام",
+        "text": "يفتح السؤال عن التجارب حديثًا ودّيًا. تكفي إجابة قصيرة بنعم أو لا، ففرص الناس وتجاربهم تختلف."
+      },
+      {
+        "title": "العربية والإنجليزية",
+        "text": "نعبّر بالعربية عن الفكرة باستخدام «سبق أن» أو «من قبل». أمّا بالإنجليزية، فحافظ على الفعل المساعد ⁨have⁩ أو ⁨has⁩ والتصريف الثالث معًا."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1555 @@
+[
+  {
+    "type": "update",
+    "table": "courses",
+    "id": "spanish-a2",
+    "row": {
+      "description": "Continue learning with everyday situations. Units 1–3 are available; later units are in preparation.",
+      "description_ar": "الوحدات من 1 إلى 3 متاحة، وبقيّة الوحدات قيد الإعداد."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "units",
+    "row": {
+      "id": "spa-a2-u03",
+      "course_id": "spanish-a2",
+      "title": "Work and Study",
+      "title_ar": "العمل والدراسة",
+      "title_target": "Work and Study",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 3,
+      "vocab_count": 15
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0031",
+      "course_id": "spanish-a2",
+      "word": "¿A qué hora empiezas?",
+      "translation": "What time do you start?",
+      "translation_ar": "في أيّ ساعة تبدأ؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿A qué hora empiezas?",
+      "example_translation": "What time do you start?",
+      "example_translation_ar": "في أيّ ساعة تبدأ؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f3db06c44124f6445ba76da59e1eff29fa78d27dba4043cfe3cd1e69600f72eb.mp3",
+      "order_number": 31,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0032",
+      "course_id": "spanish-a2",
+      "word": "Empiezo a las nueve.",
+      "translation": "I start at nine.",
+      "translation_ar": "أبدأ في التاسعة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Empiezo a las nueve.",
+      "example_translation": "I start at nine.",
+      "example_translation_ar": "أبدأ في التاسعة.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b63296eca4152d365381917d138da64efbeea53350bde507e81aa0ba58cb2a6.mp3",
+      "order_number": 32,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0033",
+      "course_id": "spanish-a2",
+      "word": "¿Tienes que trabajar hoy?",
+      "translation": "Do you have to work today?",
+      "translation_ar": "هل عليك أن تعمل اليوم؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Tienes que trabajar hoy?",
+      "example_translation": "Do you have to work today?",
+      "example_translation_ar": "هل عليك أن تعمل اليوم؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b71b9277e61fad2704a4a5c6121248333275dea482c581999a4ae944fbd6dbcb.mp3",
+      "order_number": 33,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0034",
+      "course_id": "spanish-a2",
+      "word": "Sí, tengo que terminar un informe.",
+      "translation": "Yes, I have to finish a report.",
+      "translation_ar": "نعم، عليّ أن أنهي تقريرًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sí, tengo que terminar un informe.",
+      "example_translation": "Yes, I have to finish a report.",
+      "example_translation_ar": "نعم، عليّ أن أنهي تقريرًا.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9ddaef6a597b2c936a583aa3823e922061ec281d8c41b5326edd14e70d89aa7.mp3",
+      "order_number": 34,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0035",
+      "course_id": "spanish-a2",
+      "word": "¿Puedes ayudarme después?",
+      "translation": "Can you help me afterwards?",
+      "translation_ar": "هل يمكنك مساعدتي بعد ذلك؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Puedes ayudarme después?",
+      "example_translation": "Can you help me afterwards?",
+      "example_translation_ar": "هل يمكنك مساعدتي بعد ذلك؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/75630c977e520ceb8fe1c4c2b253811718e615aac77011779975245a99b253f4.mp3",
+      "order_number": 35,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0036",
+      "course_id": "spanish-a2",
+      "word": "Sí, podemos estudiar juntos.",
+      "translation": "Yes, we can study together.",
+      "translation_ar": "نعم، يمكننا أن ندرس معًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sí, podemos estudiar juntos.",
+      "example_translation": "Yes, we can study together.",
+      "example_translation_ar": "نعم، يمكننا أن ندرس معًا.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/da5713159d3c1d46c08b27fc45838af5c46ea0771ad026e143f59b4ae8db0b2b.mp3",
+      "order_number": 36,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0037",
+      "course_id": "spanish-a2",
+      "word": "¿Qué debemos preparar?",
+      "translation": "What should we prepare?",
+      "translation_ar": "ماذا ينبغي أن نجهّز؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Qué debemos preparar?",
+      "example_translation": "What should we prepare?",
+      "example_translation_ar": "ماذا ينبغي أن نجهّز؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c8cf232ac5f77b0f32eae5d9407e823b709e2cd23767c7142e2de2f05fcfdb03.mp3",
+      "order_number": 37,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0038",
+      "course_id": "spanish-a2",
+      "word": "Hay que leer el primer capítulo.",
+      "translation": "We need to read the first chapter.",
+      "translation_ar": "علينا قراءة الفصل الأوّل.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Hay que leer el primer capítulo.",
+      "example_translation": "We need to read the first chapter.",
+      "example_translation_ar": "علينا قراءة الفصل الأوّل.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c2f08dc2904364ba8273c0745e28bf16efced74d434d81c9ff6e9e527c69b334.mp3",
+      "order_number": 38,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0039",
+      "course_id": "spanish-a2",
+      "word": "Ella pide ayuda al profesor.",
+      "translation": "She asks the teacher for help.",
+      "translation_ar": "هي تطلب المساعدة من المعلّم.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ella pide ayuda al profesor.",
+      "example_translation": "She asks the teacher for help.",
+      "example_translation_ar": "هي تطلب المساعدة من المعلّم.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3af1755fac9ff92579f2eb52b98dead72a03fa0bf348f2128c4137c8bd578f2e.mp3",
+      "order_number": 39,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0040",
+      "course_id": "spanish-a2",
+      "word": "Nosotros pensamos en el examen.",
+      "translation": "We are thinking about the exam.",
+      "translation_ar": "نحن نفكّر في الامتحان.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Nosotros pensamos en el examen.",
+      "example_translation": "We are thinking about the exam.",
+      "example_translation_ar": "نحن نفكّر في الامتحان.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b3dfc7f1e12efeec874e0e36ba2f044f455ab7281514f77bf7d292646a6d6a0c.mp3",
+      "order_number": 40,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0041",
+      "course_id": "spanish-a2",
+      "word": "Debes llegar a tiempo.",
+      "translation": "You should arrive on time.",
+      "translation_ar": "ينبغي أن تصل في الوقت المحدّد.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Debes llegar a tiempo.",
+      "example_translation": "You should arrive on time.",
+      "example_translation_ar": "ينبغي أن تصل في الوقت المحدّد.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/73fe46ac9cde9032834933d38c92d7983089af58e2fbd960bb8a32a336a08e64.mp3",
+      "order_number": 41,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0042",
+      "course_id": "spanish-a2",
+      "word": "No puedo venir mañana.",
+      "translation": "I cannot come tomorrow.",
+      "translation_ar": "لا أستطيع المجيء غدًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "No puedo venir mañana.",
+      "example_translation": "I cannot come tomorrow.",
+      "example_translation_ar": "لا أستطيع المجيء غدًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ae2595c27d7636d6a6ad358033c4ccb030428ecd45f9ba11035db53364baf7c4.mp3",
+      "order_number": 42,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0043",
+      "course_id": "spanish-a2",
+      "word": "Ellos tienen que practicar más.",
+      "translation": "They have to practise more.",
+      "translation_ar": "عليهم أن يتدرّبوا أكثر.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ellos tienen que practicar más.",
+      "example_translation": "They have to practise more.",
+      "example_translation_ar": "عليهم أن يتدرّبوا أكثر.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bc60a38bad1d6da2654eb357fe2f5f36ba8567fef8f8090e75860c6df6e801b3.mp3",
+      "order_number": 43,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0044",
+      "course_id": "spanish-a2",
+      "word": "¿Podemos usar este ordenador?",
+      "translation": "Can we use this computer?",
+      "translation_ar": "هل يمكننا استخدام هذا الحاسوب؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Podemos usar este ordenador?",
+      "example_translation": "Can we use this computer?",
+      "example_translation_ar": "هل يمكننا استخدام هذا الحاسوب؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14ce0387b451c519423949913c2f01a37610f395bdad3a0c9eda956aaf242e3f.mp3",
+      "order_number": 44,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0045",
+      "course_id": "spanish-a2",
+      "word": "Siempre pido permiso primero.",
+      "translation": "I always ask permission first.",
+      "translation_ar": "أطلب الإذن أوّلًا دائمًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Siempre pido permiso primero.",
+      "example_translation": "I always ask permission first.",
+      "example_translation_ar": "أطلب الإذن أوّلًا دائمًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/020073a6c4dc5515494fa26f46edc5437d40fdfc1d15785be104f555f1a77ae9.mp3",
+      "order_number": 45,
+      "tags": "[\"a2\",\"unit03\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u03-l01",
+      "unit_id": "spa-a2-u03",
+      "title": "Discover the Pattern",
+      "title_ar": "اكتشف التركيب",
+      "title_target": "Descubrir — Work and Study",
+      "description": "Recognize the new pattern and listen to it in short exchanges. Stem-changing verbs change their stem in stressed present-tense forms: pensar–pienso, poder–puedo, pedir–pido. Nosotros forms keep the original stem: pensamos, podemos, pedimos. Tener que + infinitive gives a personal obligation; hay que + infinitive gives a general requirement; deber + infinitive can express duty or advice.",
+      "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. يتغيّر جذر بعض الأفعال في صيغ المضارع المنبورة: ⁨pienso⁩ و⁨puedo⁩ و⁨pido.⁩ تبقى صيغ ⁨nosotros⁩ مثل ⁨pensamos⁩ و⁨podemos⁩ و⁨pedimos⁩ دون هذا التغيير. نستخدم ⁨tener que⁩ مع مصدر لواجب شخصيّ، و⁨hay que⁩ لضرورة عامّة، و⁨deber⁩ للواجب أو النصيحة.",
+      "order_number": 1,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l01-ex01",
+      "lesson_id": "spa-a2-u03-l01",
+      "question": "Choose the expression for: What time do you start?",
+      "correct_answer": "¿A qué hora empiezas?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Empiezo a las nueve.\",\"Sí, podemos estudiar juntos.\",\"Nosotros pensamos en el examen.\",\"¿A qué hora empiezas?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0031\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"The expression matches the situation: What time do you start?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: في أيّ ساعة تبدأ؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ¿⁨A qu⁩é ⁨hora empiezas?⁩\"},\"option_audio\":[{\"text\":\"Empiezo a las nueve.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b63296eca4152d365381917d138da64efbeea53350bde507e81aa0ba58cb2a6.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/768045f2d86ea799d1ae1511ec280f847be7249b707912fede7e78f25f59002e.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, podemos estudiar juntos.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/da5713159d3c1d46c08b27fc45838af5c46ea0771ad026e143f59b4ae8db0b2b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14b10d028186dc5cd54bfeff2e1e8bbcbb9203369bec027be61da96ccb8f09a6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Nosotros pensamos en el examen.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b3dfc7f1e12efeec874e0e36ba2f044f455ab7281514f77bf7d292646a6d6a0c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f0b3e187cc645c20fac23b57d962f51029ffa201b9d28ea70df95bae1a82ae38.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿A qué hora empiezas?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f3db06c44124f6445ba76da59e1eff29fa78d27dba4043cfe3cd1e69600f72eb.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1b68d451001d767c0ced1b9a7d0b49db251c9c67d5dd5e391b90b8dc032f2389.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l01-ex02",
+      "lesson_id": "spa-a2-u03-l01",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Empiezo a las nueve.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b63296eca4152d365381917d138da64efbeea53350bde507e81aa0ba58cb2a6.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"¿Puedes ayudarme después?\",\"Empiezo a las nueve.\",\"Ella pide ayuda al profesor.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0032\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"The recording says: Empiezo a las nueve.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Empiezo a las nueve.⁩\"},\"audio_text\":\"Empiezo a las nueve.\",\"transcript\":\"Empiezo a las nueve.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/768045f2d86ea799d1ae1511ec280f847be7249b707912fede7e78f25f59002e.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Empiezo a las nueve.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"¿Puedes ayudarme después?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/75630c977e520ceb8fe1c4c2b253811718e615aac77011779975245a99b253f4.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9a20bab7827130c8c8cfdbab81b8ecf0dec9e6d8b4127ca8e6701e381b13489a.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Empiezo a las nueve.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b63296eca4152d365381917d138da64efbeea53350bde507e81aa0ba58cb2a6.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/768045f2d86ea799d1ae1511ec280f847be7249b707912fede7e78f25f59002e.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Ella pide ayuda al profesor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3af1755fac9ff92579f2eb52b98dead72a03fa0bf348f2128c4137c8bd578f2e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/61c713595b94347990ec908ba31b55948d2acd185890aec710e3995281b00778.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l01-ex03",
+      "lesson_id": "spa-a2-u03-l01",
+      "question": "Complete: Yo ___ a las nueve.",
+      "correct_answer": "empiezo",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"empiezo\",\"empiezas\",\"empezamos\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0031\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"Correct sentence: Yo empiezo a las nueve.\",\"ar\":{\"question\":\"أكمل: ⁨Yo⁩ ___ ⁨a las nueve.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Yo empiezo a las nueve.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l01-ex04",
+      "lesson_id": "spa-a2-u03-l01",
+      "question": "Choose the expression for: Do you have to work today?",
+      "correct_answer": "¿Tienes que trabajar hoy?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Sí, tengo que terminar un informe.\",\"¿Qué debemos preparar?\",\"¿Tienes que trabajar hoy?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0033\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"This sentence expresses: Do you have to work today?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: هل عليك أن تعمل اليوم؟\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: هل عليك أن تعمل اليوم؟\"},\"option_audio\":[{\"text\":\"Sí, tengo que terminar un informe.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9ddaef6a597b2c936a583aa3823e922061ec281d8c41b5326edd14e70d89aa7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f752b3ee1a2209a6ae14fffd95185bade525e4fe63099157645c2cce2ceaa022.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Qué debemos preparar?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c8cf232ac5f77b0f32eae5d9407e823b709e2cd23767c7142e2de2f05fcfdb03.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/20c2edc196009de17cec70c9cf4b324ab032efaf0e17be4db1a9c6aeae76ad0f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Tienes que trabajar hoy?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b71b9277e61fad2704a4a5c6121248333275dea482c581999a4ae944fbd6dbcb.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7cfdebcc66515b26664540b23659a287067cb1edd0a917d19301c6723586605e.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l01-ex05",
+      "lesson_id": "spa-a2-u03-l01",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"¿A qué hora empiezas?\",\"في أيّ ساعة تبدأ؟\",\"Empiezo a las nueve.\",\"أبدأ في التاسعة.\",\"¿Tienes que trabajar hoy?\",\"هل عليك أن تعمل اليوم؟\",\"Sí, tengo que terminar un informe.\",\"نعم، عليّ أن أنهي تقريرًا.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0031\",\"spa-a2-v0032\",\"spa-a2-v0033\",\"spa-a2-v0034\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"¿A qué hora empiezas?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f3db06c44124f6445ba76da59e1eff29fa78d27dba4043cfe3cd1e69600f72eb.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1b68d451001d767c0ced1b9a7d0b49db251c9c67d5dd5e391b90b8dc032f2389.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Empiezo a las nueve.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b63296eca4152d365381917d138da64efbeea53350bde507e81aa0ba58cb2a6.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/768045f2d86ea799d1ae1511ec280f847be7249b707912fede7e78f25f59002e.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Tienes que trabajar hoy?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b71b9277e61fad2704a4a5c6121248333275dea482c581999a4ae944fbd6dbcb.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7cfdebcc66515b26664540b23659a287067cb1edd0a917d19301c6723586605e.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, tengo que terminar un informe.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9ddaef6a597b2c936a583aa3823e922061ec281d8c41b5326edd14e70d89aa7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f752b3ee1a2209a6ae14fffd95185bade525e4fe63099157645c2cce2ceaa022.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l01-ex06",
+      "lesson_id": "spa-a2-u03-l01",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Sí, tengo que terminar un informe.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9ddaef6a597b2c936a583aa3823e922061ec281d8c41b5326edd14e70d89aa7.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Ella pide ayuda al profesor.\",\"Ellos tienen que practicar más.\",\"Sí, tengo que terminar un informe.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0034\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"The speaker uses: Sí, tengo que terminar un informe.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨S⁩í, ⁨tengo que terminar un informe.⁩\"},\"audio_text\":\"Sí, tengo que terminar un informe.\",\"transcript\":\"Sí, tengo que terminar un informe.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f752b3ee1a2209a6ae14fffd95185bade525e4fe63099157645c2cce2ceaa022.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, tengo que terminar un informe.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Ella pide ayuda al profesor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3af1755fac9ff92579f2eb52b98dead72a03fa0bf348f2128c4137c8bd578f2e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/61c713595b94347990ec908ba31b55948d2acd185890aec710e3995281b00778.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Ellos tienen que practicar más.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bc60a38bad1d6da2654eb357fe2f5f36ba8567fef8f8090e75860c6df6e801b3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/cac6e28127c9b2486435c4c96c8313a996df6a71c3dac2f02f8e737176f18c40.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, tengo que terminar un informe.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9ddaef6a597b2c936a583aa3823e922061ec281d8c41b5326edd14e70d89aa7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f752b3ee1a2209a6ae14fffd95185bade525e4fe63099157645c2cce2ceaa022.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l01-ex07",
+      "lesson_id": "spa-a2-u03-l01",
+      "question": "Choose the missing form: Nosotros ___ estudiar juntos.",
+      "correct_answer": "podemos",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"puedes\",\"puedo\",\"podemos\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0032\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"Correct sentence: Nosotros podemos estudiar juntos.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Nosotros⁩ ___ ⁨estudiar juntos.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Nosotros podemos estudiar juntos.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l01-ex08",
+      "lesson_id": "spa-a2-u03-l01",
+      "question": "Build the sentence. Start with: Empiezo",
+      "correct_answer": "Empiezo a las nueve",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"a\",\"las\",\"nueve\",\"Empiezo\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0032\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"The completed sentence is: Empiezo a las nueve.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Empiezo⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Empiezo a las nueve.⁩\"},\"word_order_tokens\":[\"Empiezo\",\"a\",\"las\",\"nueve\"],\"accepted\":[\"Empiezo a las nueve.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l01-ex09",
+      "lesson_id": "spa-a2-u03-l01",
+      "question": "Read “¿A qué hora empiezas?”. It means: What time do you start?",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0031\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"The target sentence means: What time do you start?\",\"ar\":{\"question\":\"اقرأ «¿⁨A qu⁩é ⁨hora empiezas?⁩». معناها: في أيّ ساعة تبدأ؟\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: في أيّ ساعة تبدأ؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l01-ex10",
+      "lesson_id": "spa-a2-u03-l01",
+      "question": "Earlier-unit review. Choose: Which apartment is bigger?",
+      "correct_answer": "¿Qué piso es más grande?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Este piso es más grande que el otro.\",\"¿Es más barato que el otro?\",\"No, es más caro.\",\"¿Qué piso es más grande?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0016\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"The expression means: Which apartment is bigger?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: أيّ شقّة أكبر؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: أيّ شقّة أكبر؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l01-ex11",
+      "lesson_id": "spa-a2-u03-l01",
+      "question": "Earlier-unit review. Choose: This apartment is bigger than the other one.",
+      "correct_answer": "Este piso es más grande que el otro.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Es más barato que el otro?\",\"No, es más caro.\",\"¿Qué piso es más grande?\",\"Este piso es más grande que el otro.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0017\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"The expression means: This apartment is bigger than the other one.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هذه الشقّة أكبر من الأخرى.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: هذه الشقّة أكبر من الأخرى.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l01-ex12",
+      "lesson_id": "spa-a2-u03-l01",
+      "question": "Say: Hay que leer el primer capítulo.",
+      "correct_answer": "Hay que leer el primer capítulo.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c2f08dc2904364ba8273c0745e28bf16efced74d434d81c9ff6e9e527c69b334.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Hay que leer el primer capítulo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0038\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Hay que leer el primer cap⁩í⁨tulo.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Hay que leer el primer capítulo.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d57d9ccb8cf4793387e1d90a992844d9d975ebff59f91246c4a417d6ca148305.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Hay que leer el primer capítulo.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u03-l02",
+      "unit_id": "spa-a2-u03",
+      "title": "Build and Compare",
+      "title_ar": "كوّن الجمل وقارن",
+      "title_target": "Practicar — Work and Study",
+      "description": "Build statements and questions and compare the forms. Stem-changing verbs change their stem in stressed present-tense forms: pensar–pienso, poder–puedo, pedir–pido. Nosotros forms keep the original stem: pensamos, podemos, pedimos. Tener que + infinitive gives a personal obligation; hay que + infinitive gives a general requirement; deber + infinitive can express duty or advice.",
+      "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. يتغيّر جذر بعض الأفعال في صيغ المضارع المنبورة: ⁨pienso⁩ و⁨puedo⁩ و⁨pido.⁩ تبقى صيغ ⁨nosotros⁩ مثل ⁨pensamos⁩ و⁨podemos⁩ و⁨pedimos⁩ دون هذا التغيير. نستخدم ⁨tener que⁩ مع مصدر لواجب شخصيّ، و⁨hay que⁩ لضرورة عامّة، و⁨deber⁩ للواجب أو النصيحة.",
+      "order_number": 2,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l02-ex01",
+      "lesson_id": "spa-a2-u03-l02",
+      "question": "Choose the expression for: She asks the teacher for help.",
+      "correct_answer": "Ella pide ayuda al profesor.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"¿Podemos usar este ordenador?\",\"¿Tienes que trabajar hoy?\",\"Ella pide ayuda al profesor.\",\"Nosotros pensamos en el examen.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0039\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"The expression matches the situation: She asks the teacher for help.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: هي تطلب المساعدة من المعلّم.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Ella pide ayuda al profesor.⁩\"},\"option_audio\":[{\"text\":\"¿Podemos usar este ordenador?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14ce0387b451c519423949913c2f01a37610f395bdad3a0c9eda956aaf242e3f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/09c4b15c239733204fdc4bcf39cc7d2ebd2737af5724786d46ec48ce9d0b3ef7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Tienes que trabajar hoy?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b71b9277e61fad2704a4a5c6121248333275dea482c581999a4ae944fbd6dbcb.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7cfdebcc66515b26664540b23659a287067cb1edd0a917d19301c6723586605e.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Ella pide ayuda al profesor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3af1755fac9ff92579f2eb52b98dead72a03fa0bf348f2128c4137c8bd578f2e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/61c713595b94347990ec908ba31b55948d2acd185890aec710e3995281b00778.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Nosotros pensamos en el examen.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b3dfc7f1e12efeec874e0e36ba2f044f455ab7281514f77bf7d292646a6d6a0c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f0b3e187cc645c20fac23b57d962f51029ffa201b9d28ea70df95bae1a82ae38.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l02-ex02",
+      "lesson_id": "spa-a2-u03-l02",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Nosotros pensamos en el examen.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b3dfc7f1e12efeec874e0e36ba2f044f455ab7281514f77bf7d292646a6d6a0c.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Ellos tienen que practicar más.\",\"Nosotros pensamos en el examen.\",\"Empiezo a las nueve.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0040\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"The recording says: Nosotros pensamos en el examen.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Nosotros pensamos en el examen.⁩\"},\"audio_text\":\"Nosotros pensamos en el examen.\",\"transcript\":\"Nosotros pensamos en el examen.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f0b3e187cc645c20fac23b57d962f51029ffa201b9d28ea70df95bae1a82ae38.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Nosotros pensamos en el examen.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Ellos tienen que practicar más.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bc60a38bad1d6da2654eb357fe2f5f36ba8567fef8f8090e75860c6df6e801b3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/cac6e28127c9b2486435c4c96c8313a996df6a71c3dac2f02f8e737176f18c40.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Nosotros pensamos en el examen.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b3dfc7f1e12efeec874e0e36ba2f044f455ab7281514f77bf7d292646a6d6a0c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f0b3e187cc645c20fac23b57d962f51029ffa201b9d28ea70df95bae1a82ae38.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Empiezo a las nueve.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b63296eca4152d365381917d138da64efbeea53350bde507e81aa0ba58cb2a6.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/768045f2d86ea799d1ae1511ec280f847be7249b707912fede7e78f25f59002e.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l02-ex03",
+      "lesson_id": "spa-a2-u03-l02",
+      "question": "Complete: Nosotros ___ estudiar juntos.",
+      "correct_answer": "podemos",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"podemos\",\"puedo\",\"puedes\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0039\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"Correct sentence: Nosotros podemos estudiar juntos.\",\"ar\":{\"question\":\"أكمل: ⁨Nosotros⁩ ___ ⁨estudiar juntos.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Nosotros podemos estudiar juntos.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l02-ex04",
+      "lesson_id": "spa-a2-u03-l02",
+      "question": "Choose the expression for: You should arrive on time.",
+      "correct_answer": "Debes llegar a tiempo.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"No puedo venir mañana.\",\"Siempre pido permiso primero.\",\"Debes llegar a tiempo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0041\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"This sentence expresses: You should arrive on time.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: ينبغي أن تصل في الوقت المحدّد.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: ينبغي أن تصل في الوقت المحدّد.\"},\"option_audio\":[{\"text\":\"No puedo venir mañana.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ae2595c27d7636d6a6ad358033c4ccb030428ecd45f9ba11035db53364baf7c4.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7794bf55e61e6bdc9ec04098408bc70d1b63af8b0d6cb6d93b5584b78d7883a9.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Siempre pido permiso primero.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/020073a6c4dc5515494fa26f46edc5437d40fdfc1d15785be104f555f1a77ae9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4935b36a31a54f1a6463737754c3540a9262cbdc63d518234b0b09b3aa128222.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Debes llegar a tiempo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/73fe46ac9cde9032834933d38c92d7983089af58e2fbd960bb8a32a336a08e64.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e8338c50a3f9b472612c681c39ab21c5758c5bda1dc3b882ba54335394e99833.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l02-ex05",
+      "lesson_id": "spa-a2-u03-l02",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Ella pide ayuda al profesor.\",\"هي تطلب المساعدة من المعلّم.\",\"Nosotros pensamos en el examen.\",\"نحن نفكّر في الامتحان.\",\"Debes llegar a tiempo.\",\"ينبغي أن تصل في الوقت المحدّد.\",\"No puedo venir mañana.\",\"لا أستطيع المجيء غدًا.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0039\",\"spa-a2-v0040\",\"spa-a2-v0041\",\"spa-a2-v0042\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Ella pide ayuda al profesor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3af1755fac9ff92579f2eb52b98dead72a03fa0bf348f2128c4137c8bd578f2e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/61c713595b94347990ec908ba31b55948d2acd185890aec710e3995281b00778.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Nosotros pensamos en el examen.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b3dfc7f1e12efeec874e0e36ba2f044f455ab7281514f77bf7d292646a6d6a0c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f0b3e187cc645c20fac23b57d962f51029ffa201b9d28ea70df95bae1a82ae38.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Debes llegar a tiempo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/73fe46ac9cde9032834933d38c92d7983089af58e2fbd960bb8a32a336a08e64.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e8338c50a3f9b472612c681c39ab21c5758c5bda1dc3b882ba54335394e99833.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"No puedo venir mañana.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ae2595c27d7636d6a6ad358033c4ccb030428ecd45f9ba11035db53364baf7c4.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7794bf55e61e6bdc9ec04098408bc70d1b63af8b0d6cb6d93b5584b78d7883a9.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l02-ex06",
+      "lesson_id": "spa-a2-u03-l02",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "No puedo venir mañana.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ae2595c27d7636d6a6ad358033c4ccb030428ecd45f9ba11035db53364baf7c4.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Empiezo a las nueve.\",\"Sí, podemos estudiar juntos.\",\"No puedo venir mañana.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0042\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"The speaker uses: No puedo venir mañana.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨No puedo venir ma⁩ñ⁨ana.⁩\"},\"audio_text\":\"No puedo venir mañana.\",\"transcript\":\"No puedo venir mañana.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7794bf55e61e6bdc9ec04098408bc70d1b63af8b0d6cb6d93b5584b78d7883a9.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"No puedo venir mañana.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Empiezo a las nueve.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b63296eca4152d365381917d138da64efbeea53350bde507e81aa0ba58cb2a6.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/768045f2d86ea799d1ae1511ec280f847be7249b707912fede7e78f25f59002e.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, podemos estudiar juntos.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/da5713159d3c1d46c08b27fc45838af5c46ea0771ad026e143f59b4ae8db0b2b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14b10d028186dc5cd54bfeff2e1e8bbcbb9203369bec027be61da96ccb8f09a6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"No puedo venir mañana.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ae2595c27d7636d6a6ad358033c4ccb030428ecd45f9ba11035db53364baf7c4.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7794bf55e61e6bdc9ec04098408bc70d1b63af8b0d6cb6d93b5584b78d7883a9.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l02-ex07",
+      "lesson_id": "spa-a2-u03-l02",
+      "question": "Choose the missing form: Tengo ___ terminar un informe.",
+      "correct_answer": "que",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"a\",\"de\",\"que\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0040\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"Correct sentence: Tengo que terminar un informe.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Tengo⁩ ___ ⁨terminar un informe.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Tengo que terminar un informe.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l02-ex08",
+      "lesson_id": "spa-a2-u03-l02",
+      "question": "Build the sentence. Start with: Nosotros",
+      "correct_answer": "Nosotros pensamos en el examen",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"pensamos\",\"en\",\"el\",\"examen\",\"Nosotros\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0040\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"The completed sentence is: Nosotros pensamos en el examen.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Nosotros⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Nosotros pensamos en el examen.⁩\"},\"word_order_tokens\":[\"Nosotros\",\"pensamos\",\"en\",\"el\",\"examen\"],\"accepted\":[\"Nosotros pensamos en el examen.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l02-ex09",
+      "lesson_id": "spa-a2-u03-l02",
+      "question": "Read “Ella pide ayuda al profesor.”. It means: I start at nine.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0039\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"The target sentence means: She asks the teacher for help.\",\"ar\":{\"question\":\"اقرأ «⁨Ella pide ayuda al profesor.⁩». معناها: أبدأ في التاسعة.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: هي تطلب المساعدة من المعلّم.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l02-ex10",
+      "lesson_id": "spa-a2-u03-l02",
+      "question": "Earlier-unit review. Choose: Is it cheaper than the other one?",
+      "correct_answer": "¿Es más barato que el otro?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"No, es más caro.\",\"¿Qué piso es más grande?\",\"Este piso es más grande que el otro.\",\"¿Es más barato que el otro?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0018\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"The expression means: Is it cheaper than the other one?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل هي أرخص من الأخرى؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل هي أرخص من الأخرى؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l02-ex11",
+      "lesson_id": "spa-a2-u03-l02",
+      "question": "Earlier-unit review. Choose: No, it is more expensive.",
+      "correct_answer": "No, es más caro.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Qué piso es más grande?\",\"Este piso es más grande que el otro.\",\"¿Es más barato que el otro?\",\"No, es más caro.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0019\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"The expression means: No, it is more expensive.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: لا، هي أغلى.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: لا، هي أغلى.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l02-ex12",
+      "lesson_id": "spa-a2-u03-l02",
+      "question": "Say: Sí, tengo que terminar un informe.",
+      "correct_answer": "Sí, tengo que terminar un informe.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9ddaef6a597b2c936a583aa3823e922061ec281d8c41b5326edd14e70d89aa7.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Sí, tengo que terminar un informe.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0034\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨S⁩í, ⁨tengo que terminar un informe.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Sí, tengo que terminar un informe.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f752b3ee1a2209a6ae14fffd95185bade525e4fe63099157645c2cce2ceaa022.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, tengo que terminar un informe.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u03-l03",
+      "unit_id": "spa-a2-u03",
+      "title": "A Friendly Conversation",
+      "title_ar": "محادثة ودّية",
+      "title_target": "Usar — Work and Study",
+      "description": "Use the expressions in a short polite conversation. Stem-changing verbs change their stem in stressed present-tense forms: pensar–pienso, poder–puedo, pedir–pido. Nosotros forms keep the original stem: pensamos, podemos, pedimos. Tener que + infinitive gives a personal obligation; hay que + infinitive gives a general requirement; deber + infinitive can express duty or advice.",
+      "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. يتغيّر جذر بعض الأفعال في صيغ المضارع المنبورة: ⁨pienso⁩ و⁨puedo⁩ و⁨pido.⁩ تبقى صيغ ⁨nosotros⁩ مثل ⁨pensamos⁩ و⁨podemos⁩ و⁨pedimos⁩ دون هذا التغيير. نستخدم ⁨tener que⁩ مع مصدر لواجب شخصيّ، و⁨hay que⁩ لضرورة عامّة، و⁨deber⁩ للواجب أو النصيحة.",
+      "order_number": 3,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l03-ex01",
+      "lesson_id": "spa-a2-u03-l03",
+      "question": "Choose the expression for: They have to practise more.",
+      "correct_answer": "Ellos tienen que practicar más.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"¿Qué debemos preparar?\",\"Ellos tienen que practicar más.\",\"¿Podemos usar este ordenador?\",\"¿Tienes que trabajar hoy?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0043\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"The expression matches the situation: They have to practise more.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: عليهم أن يتدرّبوا أكثر.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Ellos tienen que practicar m⁩á⁨s.⁩\"},\"option_audio\":[{\"text\":\"¿Qué debemos preparar?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c8cf232ac5f77b0f32eae5d9407e823b709e2cd23767c7142e2de2f05fcfdb03.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/20c2edc196009de17cec70c9cf4b324ab032efaf0e17be4db1a9c6aeae76ad0f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Ellos tienen que practicar más.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bc60a38bad1d6da2654eb357fe2f5f36ba8567fef8f8090e75860c6df6e801b3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/cac6e28127c9b2486435c4c96c8313a996df6a71c3dac2f02f8e737176f18c40.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Podemos usar este ordenador?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14ce0387b451c519423949913c2f01a37610f395bdad3a0c9eda956aaf242e3f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/09c4b15c239733204fdc4bcf39cc7d2ebd2737af5724786d46ec48ce9d0b3ef7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Tienes que trabajar hoy?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b71b9277e61fad2704a4a5c6121248333275dea482c581999a4ae944fbd6dbcb.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7cfdebcc66515b26664540b23659a287067cb1edd0a917d19301c6723586605e.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l03-ex02",
+      "lesson_id": "spa-a2-u03-l03",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "¿Podemos usar este ordenador?",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14ce0387b451c519423949913c2f01a37610f395bdad3a0c9eda956aaf242e3f.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Empiezo a las nueve.\",\"¿Podemos usar este ordenador?\",\"Sí, podemos estudiar juntos.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0044\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"The recording says: ¿Podemos usar este ordenador?\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ¿⁨Podemos usar este ordenador?⁩\"},\"audio_text\":\"¿Podemos usar este ordenador?\",\"transcript\":\"¿Podemos usar este ordenador?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/09c4b15c239733204fdc4bcf39cc7d2ebd2737af5724786d46ec48ce9d0b3ef7.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"¿Podemos usar este ordenador?\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Empiezo a las nueve.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b63296eca4152d365381917d138da64efbeea53350bde507e81aa0ba58cb2a6.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/768045f2d86ea799d1ae1511ec280f847be7249b707912fede7e78f25f59002e.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Podemos usar este ordenador?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14ce0387b451c519423949913c2f01a37610f395bdad3a0c9eda956aaf242e3f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/09c4b15c239733204fdc4bcf39cc7d2ebd2737af5724786d46ec48ce9d0b3ef7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, podemos estudiar juntos.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/da5713159d3c1d46c08b27fc45838af5c46ea0771ad026e143f59b4ae8db0b2b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14b10d028186dc5cd54bfeff2e1e8bbcbb9203369bec027be61da96ccb8f09a6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l03-ex03",
+      "lesson_id": "spa-a2-u03-l03",
+      "question": "Complete: Tengo ___ terminar un informe.",
+      "correct_answer": "que",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"que\",\"de\",\"a\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0043\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"Correct sentence: Tengo que terminar un informe.\",\"ar\":{\"question\":\"أكمل: ⁨Tengo⁩ ___ ⁨terminar un informe.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Tengo que terminar un informe.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l03-ex04",
+      "lesson_id": "spa-a2-u03-l03",
+      "question": "Choose the expression for: I always ask permission first.",
+      "correct_answer": "Siempre pido permiso primero.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"¿A qué hora empiezas?\",\"Sí, tengo que terminar un informe.\",\"Siempre pido permiso primero.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0045\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"This sentence expresses: I always ask permission first.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: أطلب الإذن أوّلًا دائمًا.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: أطلب الإذن أوّلًا دائمًا.\"},\"option_audio\":[{\"text\":\"¿A qué hora empiezas?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f3db06c44124f6445ba76da59e1eff29fa78d27dba4043cfe3cd1e69600f72eb.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1b68d451001d767c0ced1b9a7d0b49db251c9c67d5dd5e391b90b8dc032f2389.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, tengo que terminar un informe.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9ddaef6a597b2c936a583aa3823e922061ec281d8c41b5326edd14e70d89aa7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f752b3ee1a2209a6ae14fffd95185bade525e4fe63099157645c2cce2ceaa022.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Siempre pido permiso primero.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/020073a6c4dc5515494fa26f46edc5437d40fdfc1d15785be104f555f1a77ae9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4935b36a31a54f1a6463737754c3540a9262cbdc63d518234b0b09b3aa128222.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l03-ex05",
+      "lesson_id": "spa-a2-u03-l03",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Ellos tienen que practicar más.\",\"عليهم أن يتدرّبوا أكثر.\",\"¿Podemos usar este ordenador?\",\"هل يمكننا استخدام هذا الحاسوب؟\",\"Siempre pido permiso primero.\",\"أطلب الإذن أوّلًا دائمًا.\",\"¿A qué hora empiezas?\",\"في أيّ ساعة تبدأ؟\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0043\",\"spa-a2-v0044\",\"spa-a2-v0045\",\"spa-a2-v0031\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Ellos tienen que practicar más.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bc60a38bad1d6da2654eb357fe2f5f36ba8567fef8f8090e75860c6df6e801b3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/cac6e28127c9b2486435c4c96c8313a996df6a71c3dac2f02f8e737176f18c40.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Podemos usar este ordenador?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14ce0387b451c519423949913c2f01a37610f395bdad3a0c9eda956aaf242e3f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/09c4b15c239733204fdc4bcf39cc7d2ebd2737af5724786d46ec48ce9d0b3ef7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Siempre pido permiso primero.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/020073a6c4dc5515494fa26f46edc5437d40fdfc1d15785be104f555f1a77ae9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4935b36a31a54f1a6463737754c3540a9262cbdc63d518234b0b09b3aa128222.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿A qué hora empiezas?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f3db06c44124f6445ba76da59e1eff29fa78d27dba4043cfe3cd1e69600f72eb.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1b68d451001d767c0ced1b9a7d0b49db251c9c67d5dd5e391b90b8dc032f2389.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l03-ex06",
+      "lesson_id": "spa-a2-u03-l03",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "¿A qué hora empiezas?",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f3db06c44124f6445ba76da59e1eff29fa78d27dba4043cfe3cd1e69600f72eb.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Sí, podemos estudiar juntos.\",\"Nosotros pensamos en el examen.\",\"¿A qué hora empiezas?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0031\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"The speaker uses: ¿A qué hora empiezas?\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ¿⁨A qu⁩é ⁨hora empiezas?⁩\"},\"audio_text\":\"¿A qué hora empiezas?\",\"transcript\":\"¿A qué hora empiezas?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1b68d451001d767c0ced1b9a7d0b49db251c9c67d5dd5e391b90b8dc032f2389.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"¿A qué hora empiezas?\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Sí, podemos estudiar juntos.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/da5713159d3c1d46c08b27fc45838af5c46ea0771ad026e143f59b4ae8db0b2b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14b10d028186dc5cd54bfeff2e1e8bbcbb9203369bec027be61da96ccb8f09a6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Nosotros pensamos en el examen.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b3dfc7f1e12efeec874e0e36ba2f044f455ab7281514f77bf7d292646a6d6a0c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f0b3e187cc645c20fac23b57d962f51029ffa201b9d28ea70df95bae1a82ae38.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿A qué hora empiezas?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f3db06c44124f6445ba76da59e1eff29fa78d27dba4043cfe3cd1e69600f72eb.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1b68d451001d767c0ced1b9a7d0b49db251c9c67d5dd5e391b90b8dc032f2389.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l03-ex07",
+      "lesson_id": "spa-a2-u03-l03",
+      "question": "Choose the missing form: Ella ___ ayuda al profesor.",
+      "correct_answer": "pide",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"pedimos\",\"pido\",\"pide\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0044\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"Correct sentence: Ella pide ayuda al profesor.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Ella⁩ ___ ⁨ayuda al profesor.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Ella pide ayuda al profesor.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l03-ex08",
+      "lesson_id": "spa-a2-u03-l03",
+      "question": "Build the sentence. Start with: Podemos",
+      "correct_answer": "Podemos usar este ordenador",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"usar\",\"este\",\"ordenador\",\"Podemos\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0044\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"The completed sentence is: ¿Podemos usar este ordenador?\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Podemos⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ¿⁨Podemos usar este ordenador?⁩\"},\"word_order_tokens\":[\"Podemos\",\"usar\",\"este\",\"ordenador\"],\"accepted\":[\"¿Podemos usar este ordenador?\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l03-ex09",
+      "lesson_id": "spa-a2-u03-l03",
+      "question": "Read “Ellos tienen que practicar más.”. It means: They have to practise more.",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0043\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"The target sentence means: They have to practise more.\",\"ar\":{\"question\":\"اقرأ «⁨Ellos tienen que practicar m⁩á⁨s.⁩». معناها: عليهم أن يتدرّبوا أكثر.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: عليهم أن يتدرّبوا أكثر.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l03-ex10",
+      "lesson_id": "spa-a2-u03-l03",
+      "question": "Earlier-unit review. Choose: Which apartment is bigger?",
+      "correct_answer": "¿Qué piso es más grande?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Este piso es más grande que el otro.\",\"¿Es más barato que el otro?\",\"No, es más caro.\",\"¿Qué piso es más grande?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0016\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"The expression means: Which apartment is bigger?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: أيّ شقّة أكبر؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: أيّ شقّة أكبر؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l03-ex11",
+      "lesson_id": "spa-a2-u03-l03",
+      "question": "Earlier-unit review. Choose: This apartment is bigger than the other one.",
+      "correct_answer": "Este piso es más grande que el otro.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Es más barato que el otro?\",\"No, es más caro.\",\"¿Qué piso es más grande?\",\"Este piso es más grande que el otro.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0017\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"The expression means: This apartment is bigger than the other one.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هذه الشقّة أكبر من الأخرى.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: هذه الشقّة أكبر من الأخرى.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l03-ex12",
+      "lesson_id": "spa-a2-u03-l03",
+      "question": "Say: Hay que leer el primer capítulo.",
+      "correct_answer": "Hay que leer el primer capítulo.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c2f08dc2904364ba8273c0745e28bf16efced74d434d81c9ff6e9e527c69b334.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Hay que leer el primer capítulo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0038\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Hay que leer el primer cap⁩í⁨tulo.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Hay que leer el primer capítulo.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d57d9ccb8cf4793387e1d90a992844d9d975ebff59f91246c4a417d6ca148305.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Hay que leer el primer capítulo.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u03-l04",
+      "unit_id": "spa-a2-u03",
+      "title": "Unit 3 Practical Checkpoint",
+      "title_ar": "الاختبار العملي للوحدة 2",
+      "title_target": "Repaso — Work and Study",
+      "description": "Use the unit language in a mixed practical check. Stem-changing verbs change their stem in stressed present-tense forms: pensar–pienso, poder–puedo, pedir–pido. Nosotros forms keep the original stem: pensamos, podemos, pedimos. Tener que + infinitive gives a personal obligation; hay que + infinitive gives a general requirement; deber + infinitive can express duty or advice.",
+      "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. يتغيّر جذر بعض الأفعال في صيغ المضارع المنبورة: ⁨pienso⁩ و⁨puedo⁩ و⁨pido.⁩ تبقى صيغ ⁨nosotros⁩ مثل ⁨pensamos⁩ و⁨podemos⁩ و⁨pedimos⁩ دون هذا التغيير. نستخدم ⁨tener que⁩ مع مصدر لواجب شخصيّ، و⁨hay que⁩ لضرورة عامّة، و⁨deber⁩ للواجب أو النصيحة.",
+      "order_number": 4,
+      "type": "checkpoint",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 60
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l04-ex01",
+      "lesson_id": "spa-a2-u03-l04",
+      "question": "Choose the expression for: What time do you start?",
+      "correct_answer": "¿A qué hora empiezas?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"¿A qué hora empiezas?\",\"Empiezo a las nueve.\",\"Sí, podemos estudiar juntos.\",\"Nosotros pensamos en el examen.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0031\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"The expression matches the situation: What time do you start?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: في أيّ ساعة تبدأ؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ¿⁨A qu⁩é ⁨hora empiezas?⁩\"},\"option_audio\":[{\"text\":\"¿A qué hora empiezas?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f3db06c44124f6445ba76da59e1eff29fa78d27dba4043cfe3cd1e69600f72eb.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1b68d451001d767c0ced1b9a7d0b49db251c9c67d5dd5e391b90b8dc032f2389.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Empiezo a las nueve.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b63296eca4152d365381917d138da64efbeea53350bde507e81aa0ba58cb2a6.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/768045f2d86ea799d1ae1511ec280f847be7249b707912fede7e78f25f59002e.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, podemos estudiar juntos.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/da5713159d3c1d46c08b27fc45838af5c46ea0771ad026e143f59b4ae8db0b2b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14b10d028186dc5cd54bfeff2e1e8bbcbb9203369bec027be61da96ccb8f09a6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Nosotros pensamos en el examen.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b3dfc7f1e12efeec874e0e36ba2f044f455ab7281514f77bf7d292646a6d6a0c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f0b3e187cc645c20fac23b57d962f51029ffa201b9d28ea70df95bae1a82ae38.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l04-ex02",
+      "lesson_id": "spa-a2-u03-l04",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Sí, tengo que terminar un informe.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9ddaef6a597b2c936a583aa3823e922061ec281d8c41b5326edd14e70d89aa7.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"¿Qué debemos preparar?\",\"Sí, tengo que terminar un informe.\",\"Debes llegar a tiempo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0034\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"The recording says: Sí, tengo que terminar un informe.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨S⁩í, ⁨tengo que terminar un informe.⁩\"},\"audio_text\":\"Sí, tengo que terminar un informe.\",\"transcript\":\"Sí, tengo que terminar un informe.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f752b3ee1a2209a6ae14fffd95185bade525e4fe63099157645c2cce2ceaa022.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, tengo que terminar un informe.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"¿Qué debemos preparar?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c8cf232ac5f77b0f32eae5d9407e823b709e2cd23767c7142e2de2f05fcfdb03.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/20c2edc196009de17cec70c9cf4b324ab032efaf0e17be4db1a9c6aeae76ad0f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, tengo que terminar un informe.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9ddaef6a597b2c936a583aa3823e922061ec281d8c41b5326edd14e70d89aa7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f752b3ee1a2209a6ae14fffd95185bade525e4fe63099157645c2cce2ceaa022.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Debes llegar a tiempo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/73fe46ac9cde9032834933d38c92d7983089af58e2fbd960bb8a32a336a08e64.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/e8338c50a3f9b472612c681c39ab21c5758c5bda1dc3b882ba54335394e99833.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l04-ex03",
+      "lesson_id": "spa-a2-u03-l04",
+      "question": "Complete: Ella ___ ayuda al profesor.",
+      "correct_answer": "pide",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"pide\",\"pido\",\"pedimos\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0031\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"Correct sentence: Ella pide ayuda al profesor.\",\"ar\":{\"question\":\"أكمل: ⁨Ella⁩ ___ ⁨ayuda al profesor.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Ella pide ayuda al profesor.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l04-ex04",
+      "lesson_id": "spa-a2-u03-l04",
+      "question": "Choose the expression for: Yes, we can study together.",
+      "correct_answer": "Sí, podemos estudiar juntos.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"¿Qué debemos preparar?\",\"Nosotros pensamos en el examen.\",\"Sí, podemos estudiar juntos.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0036\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"This sentence expresses: Yes, we can study together.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: نعم، يمكننا أن ندرس معًا.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: نعم، يمكننا أن ندرس معًا.\"},\"option_audio\":[{\"text\":\"¿Qué debemos preparar?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c8cf232ac5f77b0f32eae5d9407e823b709e2cd23767c7142e2de2f05fcfdb03.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/20c2edc196009de17cec70c9cf4b324ab032efaf0e17be4db1a9c6aeae76ad0f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Nosotros pensamos en el examen.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b3dfc7f1e12efeec874e0e36ba2f044f455ab7281514f77bf7d292646a6d6a0c.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f0b3e187cc645c20fac23b57d962f51029ffa201b9d28ea70df95bae1a82ae38.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, podemos estudiar juntos.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/da5713159d3c1d46c08b27fc45838af5c46ea0771ad026e143f59b4ae8db0b2b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14b10d028186dc5cd54bfeff2e1e8bbcbb9203369bec027be61da96ccb8f09a6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l04-ex05",
+      "lesson_id": "spa-a2-u03-l04",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"¿A qué hora empiezas?\",\"في أيّ ساعة تبدأ؟\",\"Sí, tengo que terminar un informe.\",\"نعم، عليّ أن أنهي تقريرًا.\",\"Sí, podemos estudiar juntos.\",\"نعم، يمكننا أن ندرس معًا.\",\"Ella pide ayuda al profesor.\",\"هي تطلب المساعدة من المعلّم.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0031\",\"spa-a2-v0034\",\"spa-a2-v0036\",\"spa-a2-v0039\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"¿A qué hora empiezas?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f3db06c44124f6445ba76da59e1eff29fa78d27dba4043cfe3cd1e69600f72eb.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1b68d451001d767c0ced1b9a7d0b49db251c9c67d5dd5e391b90b8dc032f2389.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, tengo que terminar un informe.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9ddaef6a597b2c936a583aa3823e922061ec281d8c41b5326edd14e70d89aa7.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f752b3ee1a2209a6ae14fffd95185bade525e4fe63099157645c2cce2ceaa022.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, podemos estudiar juntos.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/da5713159d3c1d46c08b27fc45838af5c46ea0771ad026e143f59b4ae8db0b2b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14b10d028186dc5cd54bfeff2e1e8bbcbb9203369bec027be61da96ccb8f09a6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Ella pide ayuda al profesor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3af1755fac9ff92579f2eb52b98dead72a03fa0bf348f2128c4137c8bd578f2e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/61c713595b94347990ec908ba31b55948d2acd185890aec710e3995281b00778.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l04-ex06",
+      "lesson_id": "spa-a2-u03-l04",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Ella pide ayuda al profesor.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3af1755fac9ff92579f2eb52b98dead72a03fa0bf348f2128c4137c8bd578f2e.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"¿Podemos usar este ordenador?\",\"¿Tienes que trabajar hoy?\",\"Ella pide ayuda al profesor.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0039\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"The speaker uses: Ella pide ayuda al profesor.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Ella pide ayuda al profesor.⁩\"},\"audio_text\":\"Ella pide ayuda al profesor.\",\"transcript\":\"Ella pide ayuda al profesor.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/61c713595b94347990ec908ba31b55948d2acd185890aec710e3995281b00778.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Ella pide ayuda al profesor.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"¿Podemos usar este ordenador?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14ce0387b451c519423949913c2f01a37610f395bdad3a0c9eda956aaf242e3f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/09c4b15c239733204fdc4bcf39cc7d2ebd2737af5724786d46ec48ce9d0b3ef7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Tienes que trabajar hoy?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b71b9277e61fad2704a4a5c6121248333275dea482c581999a4ae944fbd6dbcb.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7cfdebcc66515b26664540b23659a287067cb1edd0a917d19301c6723586605e.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Ella pide ayuda al profesor.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3af1755fac9ff92579f2eb52b98dead72a03fa0bf348f2128c4137c8bd578f2e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/61c713595b94347990ec908ba31b55948d2acd185890aec710e3995281b00778.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l04-ex07",
+      "lesson_id": "spa-a2-u03-l04",
+      "question": "Choose the missing form: Yo ___ a las nueve.",
+      "correct_answer": "empiezo",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"empezamos\",\"empiezas\",\"empiezo\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0034\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"Correct sentence: Yo empiezo a las nueve.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Yo⁩ ___ ⁨a las nueve.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Yo empiezo a las nueve.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l04-ex08",
+      "lesson_id": "spa-a2-u03-l04",
+      "question": "Build the sentence. Start with: Siempre",
+      "correct_answer": "Siempre pido permiso primero",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"pido\",\"permiso\",\"primero\",\"Siempre\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0045\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"The completed sentence is: Siempre pido permiso primero.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Siempre⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Siempre pido permiso primero.⁩\"},\"word_order_tokens\":[\"Siempre\",\"pido\",\"permiso\",\"primero\"],\"accepted\":[\"Siempre pido permiso primero.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l04-ex09",
+      "lesson_id": "spa-a2-u03-l04",
+      "question": "Read “¿A qué hora empiezas?”. It means: She asks the teacher for help.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0031\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"The target sentence means: What time do you start?\",\"ar\":{\"question\":\"اقرأ «¿⁨A qu⁩é ⁨hora empiezas?⁩». معناها: هي تطلب المساعدة من المعلّم.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: في أيّ ساعة تبدأ؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l04-ex10",
+      "lesson_id": "spa-a2-u03-l04",
+      "question": "Earlier-unit review. Choose: Is it cheaper than the other one?",
+      "correct_answer": "¿Es más barato que el otro?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"No, es más caro.\",\"¿Qué piso es más grande?\",\"Este piso es más grande que el otro.\",\"¿Es más barato que el otro?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0018\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd2\",\"feedback\":\"The expression means: Is it cheaper than the other one?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل هي أرخص من الأخرى؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل هي أرخص من الأخرى؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l04-ex11",
+      "lesson_id": "spa-a2-u03-l04",
+      "question": "Earlier-unit review. Choose: No, it is more expensive.",
+      "correct_answer": "No, es más caro.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Qué piso es más grande?\",\"Este piso es más grande que el otro.\",\"¿Es más barato que el otro?\",\"No, es más caro.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0019\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u03-cd3\",\"feedback\":\"The expression means: No, it is more expensive.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: لا، هي أغلى.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: لا، هي أغلى.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u03-l04-ex12",
+      "lesson_id": "spa-a2-u03-l04",
+      "question": "Say: Siempre pido permiso primero.",
+      "correct_answer": "Siempre pido permiso primero.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/020073a6c4dc5515494fa26f46edc5437d40fdfc1d15785be104f555f1a77ae9.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Siempre pido permiso primero.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0045\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u03-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Siempre pido permiso primero.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Siempre pido permiso primero.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4935b36a31a54f1a6463737754c3540a9262cbdc63d518234b0b09b3aa128222.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Siempre pido permiso primero.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "guidebooks",
+    "row": {
+      "id": "spa-a2-u03-gb",
+      "unit_id": "spa-a2-u03",
+      "title": "Work and Study — A2",
+      "title_ar": "العمل والدراسة — A2",
+      "grammar_notes": "Stem-changing verbs change their stem in stressed present-tense forms: pensar–pienso, poder–puedo, pedir–pido. Nosotros forms keep the original stem: pensamos, podemos, pedimos. Tener que + infinitive gives a personal obligation; hay que + infinitive gives a general requirement; deber + infinitive can express duty or advice.\n\nExamples\nEmpiezo a las nueve. — I start at nine. — أبدأ في التاسعة.\nSí, tengo que terminar un informe. — Yes, I have to finish a report. — نعم، عليّ أن أنهي تقريرًا.\nElla pide ayuda al profesor. — She asks the teacher for help. — هي تطلب المساعدة من المعلّم.\nNosotros pensamos en el examen. — We are thinking about the exam. — نحن نفكّر في الامتحان.\nEllos tienen que practicar más. — They have to practise more. — عليهم أن يتدرّبوا أكثر.\nSiempre pido permiso primero. — I always ask permission first. — أطلب الإذن أوّلًا دائمًا.\n\nPractice tip\nUse the situation and the speaker’s intention to choose the form. Read the complete sentence before answering.",
+      "grammar_notes_ar": "يتغيّر جذر بعض الأفعال في صيغ المضارع المنبورة: ⁨pienso⁩ و⁨puedo⁩ و⁨pido.⁩ تبقى صيغ ⁨nosotros⁩ مثل ⁨pensamos⁩ و⁨podemos⁩ و⁨pedimos⁩ دون هذا التغيير. نستخدم ⁨tener que⁩ مع مصدر لواجب شخصيّ، و⁨hay que⁩ لضرورة عامّة، و⁨deber⁩ للواجب أو النصيحة.\n\nأمثلة\n⁨Empiezo a las nueve.⁩ — أبدأ في التاسعة.\n⁨S⁩í, ⁨tengo que terminar un informe.⁩ — نعم، عليّ أن أنهي تقريرًا.\n⁨Ella pide ayuda al profesor.⁩ — هي تطلب المساعدة من المعلّم.\n⁨Nosotros pensamos en el examen.⁩ — نحن نفكّر في الامتحان.\n⁨Ellos tienen que practicar m⁩á⁨s.⁩ — عليهم أن يتدرّبوا أكثر.\n⁨Siempre pido permiso primero.⁩ — أطلب الإذن أوّلًا دائمًا.\n\nللتدرّب\nاستعن بالموقف وقصد المتحدّث لاختيار الصيغة. اقرأ الجملة كاملة قبل الإجابة.",
+      "key_phrases": "[{\"phrase\":\"¿A qué hora empiezas?\",\"translation\":\"What time do you start?\",\"translation_ar\":\"في أيّ ساعة تبدأ؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f3db06c44124f6445ba76da59e1eff29fa78d27dba4043cfe3cd1e69600f72eb.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1b68d451001d767c0ced1b9a7d0b49db251c9c67d5dd5e391b90b8dc032f2389.mp3\"},{\"phrase\":\"Empiezo a las nueve.\",\"translation\":\"I start at nine.\",\"translation_ar\":\"أبدأ في التاسعة.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b63296eca4152d365381917d138da64efbeea53350bde507e81aa0ba58cb2a6.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/768045f2d86ea799d1ae1511ec280f847be7249b707912fede7e78f25f59002e.mp3\"},{\"phrase\":\"¿Tienes que trabajar hoy?\",\"translation\":\"Do you have to work today?\",\"translation_ar\":\"هل عليك أن تعمل اليوم؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b71b9277e61fad2704a4a5c6121248333275dea482c581999a4ae944fbd6dbcb.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7cfdebcc66515b26664540b23659a287067cb1edd0a917d19301c6723586605e.mp3\"},{\"phrase\":\"Sí, tengo que terminar un informe.\",\"translation\":\"Yes, I have to finish a report.\",\"translation_ar\":\"نعم، عليّ أن أنهي تقريرًا.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9ddaef6a597b2c936a583aa3823e922061ec281d8c41b5326edd14e70d89aa7.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f752b3ee1a2209a6ae14fffd95185bade525e4fe63099157645c2cce2ceaa022.mp3\"},{\"phrase\":\"¿Puedes ayudarme después?\",\"translation\":\"Can you help me afterwards?\",\"translation_ar\":\"هل يمكنك مساعدتي بعد ذلك؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/75630c977e520ceb8fe1c4c2b253811718e615aac77011779975245a99b253f4.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9a20bab7827130c8c8cfdbab81b8ecf0dec9e6d8b4127ca8e6701e381b13489a.mp3\"},{\"phrase\":\"Sí, podemos estudiar juntos.\",\"translation\":\"Yes, we can study together.\",\"translation_ar\":\"نعم، يمكننا أن ندرس معًا.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/da5713159d3c1d46c08b27fc45838af5c46ea0771ad026e143f59b4ae8db0b2b.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14b10d028186dc5cd54bfeff2e1e8bbcbb9203369bec027be61da96ccb8f09a6.mp3\"},{\"phrase\":\"¿Qué debemos preparar?\",\"translation\":\"What should we prepare?\",\"translation_ar\":\"ماذا ينبغي أن نجهّز؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c8cf232ac5f77b0f32eae5d9407e823b709e2cd23767c7142e2de2f05fcfdb03.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/20c2edc196009de17cec70c9cf4b324ab032efaf0e17be4db1a9c6aeae76ad0f.mp3\"},{\"phrase\":\"Hay que leer el primer capítulo.\",\"translation\":\"We need to read the first chapter.\",\"translation_ar\":\"علينا قراءة الفصل الأوّل.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c2f08dc2904364ba8273c0745e28bf16efced74d434d81c9ff6e9e527c69b334.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d57d9ccb8cf4793387e1d90a992844d9d975ebff59f91246c4a417d6ca148305.mp3\"}]",
+      "key_phrases_ar": "[{\"phrase\":\"¿A qué hora empiezas?\",\"translation\":\"في أيّ ساعة تبدأ؟\",\"translation_ar\":\"في أيّ ساعة تبدأ؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f3db06c44124f6445ba76da59e1eff29fa78d27dba4043cfe3cd1e69600f72eb.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1b68d451001d767c0ced1b9a7d0b49db251c9c67d5dd5e391b90b8dc032f2389.mp3\"},{\"phrase\":\"Empiezo a las nueve.\",\"translation\":\"أبدأ في التاسعة.\",\"translation_ar\":\"أبدأ في التاسعة.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b63296eca4152d365381917d138da64efbeea53350bde507e81aa0ba58cb2a6.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/768045f2d86ea799d1ae1511ec280f847be7249b707912fede7e78f25f59002e.mp3\"},{\"phrase\":\"¿Tienes que trabajar hoy?\",\"translation\":\"هل عليك أن تعمل اليوم؟\",\"translation_ar\":\"هل عليك أن تعمل اليوم؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b71b9277e61fad2704a4a5c6121248333275dea482c581999a4ae944fbd6dbcb.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7cfdebcc66515b26664540b23659a287067cb1edd0a917d19301c6723586605e.mp3\"},{\"phrase\":\"Sí, tengo que terminar un informe.\",\"translation\":\"نعم، عليّ أن أنهي تقريرًا.\",\"translation_ar\":\"نعم، عليّ أن أنهي تقريرًا.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a9ddaef6a597b2c936a583aa3823e922061ec281d8c41b5326edd14e70d89aa7.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f752b3ee1a2209a6ae14fffd95185bade525e4fe63099157645c2cce2ceaa022.mp3\"},{\"phrase\":\"¿Puedes ayudarme después?\",\"translation\":\"هل يمكنك مساعدتي بعد ذلك؟\",\"translation_ar\":\"هل يمكنك مساعدتي بعد ذلك؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/75630c977e520ceb8fe1c4c2b253811718e615aac77011779975245a99b253f4.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9a20bab7827130c8c8cfdbab81b8ecf0dec9e6d8b4127ca8e6701e381b13489a.mp3\"},{\"phrase\":\"Sí, podemos estudiar juntos.\",\"translation\":\"نعم، يمكننا أن ندرس معًا.\",\"translation_ar\":\"نعم، يمكننا أن ندرس معًا.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/da5713159d3c1d46c08b27fc45838af5c46ea0771ad026e143f59b4ae8db0b2b.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/14b10d028186dc5cd54bfeff2e1e8bbcbb9203369bec027be61da96ccb8f09a6.mp3\"},{\"phrase\":\"¿Qué debemos preparar?\",\"translation\":\"ماذا ينبغي أن نجهّز؟\",\"translation_ar\":\"ماذا ينبغي أن نجهّز؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c8cf232ac5f77b0f32eae5d9407e823b709e2cd23767c7142e2de2f05fcfdb03.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/20c2edc196009de17cec70c9cf4b324ab032efaf0e17be4db1a9c6aeae76ad0f.mp3\"},{\"phrase\":\"Hay que leer el primer capítulo.\",\"translation\":\"علينا قراءة الفصل الأوّل.\",\"translation_ar\":\"علينا قراءة الفصل الأوّل.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c2f08dc2904364ba8273c0745e28bf16efced74d434d81c9ff6e9e527c69b334.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d57d9ccb8cf4793387e1d90a992844d9d975ebff59f91246c4a417d6ca148305.mp3\"}]",
+      "tips": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png\",\"title\":\"Work and Study\",\"text\":\"Connect the new pattern with familiar everyday language.\"},{\"title\":\"Listen in context\",\"text\":\"Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase.\"},{\"title\":\"Polite conversation\",\"text\":\"Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance.\"}]",
+      "tips_ar": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png\",\"title\":\"العمل والدراسة\",\"text\":\"اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.\"},{\"title\":\"استمع في السياق\",\"text\":\"ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً.\"},{\"title\":\"محادثة مهذّبة\",\"text\":\"اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه.\"}]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "stories",
+    "row": {
+      "id": "read-spa-a2-u03-01",
+      "course_id": "spanish-a2",
+      "unit_id": "spa-a2-u03",
+      "title": "Work and Study: A Practical Conversation",
+      "title_ar": "العمل والدراسة: حوار عمليّ",
+      "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+      "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+      "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+      "difficulty": 2,
+      "xp_reward": 0,
+      "order_number": 3,
+      "is_published": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u03-01-ln01",
+      "story_id": "read-spa-a2-u03-01",
+      "speaker": "Lucía",
+      "line_text": "¿A qué hora empiezas?",
+      "line_translation": "في أيّ ساعة تبدأ؟",
+      "translation": "في أيّ ساعة تبدأ؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f3db06c44124f6445ba76da59e1eff29fa78d27dba4043cfe3cd1e69600f72eb.mp3",
+      "order_number": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u03-01-ln01",
+      "lang": "ar",
+      "text": "في أيّ ساعة تبدأ؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u03-01-ln02",
+      "story_id": "read-spa-a2-u03-01",
+      "speaker": "Diego",
+      "line_text": "Empiezo a las nueve.",
+      "line_translation": "أبدأ في التاسعة.",
+      "translation": "أبدأ في التاسعة.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/6b63296eca4152d365381917d138da64efbeea53350bde507e81aa0ba58cb2a6.mp3",
+      "order_number": 2
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u03-01-ln02",
+      "lang": "ar",
+      "text": "أبدأ في التاسعة."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u03-01-ln03",
+      "story_id": "read-spa-a2-u03-01",
+      "speaker": "Lucía",
+      "line_text": "¿Tienes que trabajar hoy?",
+      "line_translation": "هل عليك أن تعمل اليوم؟",
+      "translation": "هل عليك أن تعمل اليوم؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b71b9277e61fad2704a4a5c6121248333275dea482c581999a4ae944fbd6dbcb.mp3",
+      "order_number": 3
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u03-01-ln03",
+      "lang": "ar",
+      "text": "هل عليك أن تعمل اليوم؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u03-01-ln04",
+      "story_id": "read-spa-a2-u03-01",
+      "speaker": "Diego",
+      "line_text": "Sí, tengo que terminar un informe.",
+      "line_translation": "نعم، عليّ أن أنهي تقريرًا.",
+      "translation": "نعم، عليّ أن أنهي تقريرًا.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/a9ddaef6a597b2c936a583aa3823e922061ec281d8c41b5326edd14e70d89aa7.mp3",
+      "order_number": 4
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u03-01-ln04",
+      "lang": "ar",
+      "text": "نعم، عليّ أن أنهي تقريرًا."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u03-01-ln05",
+      "story_id": "read-spa-a2-u03-01",
+      "speaker": "Lucía",
+      "line_text": "¿Puedes ayudarme después?",
+      "line_translation": "هل يمكنك مساعدتي بعد ذلك؟",
+      "translation": "هل يمكنك مساعدتي بعد ذلك؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/75630c977e520ceb8fe1c4c2b253811718e615aac77011779975245a99b253f4.mp3",
+      "order_number": 5
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u03-01-ln05",
+      "lang": "ar",
+      "text": "هل يمكنك مساعدتي بعد ذلك؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u03-01-ln06",
+      "story_id": "read-spa-a2-u03-01",
+      "speaker": "Diego",
+      "line_text": "Sí, podemos estudiar juntos.",
+      "line_translation": "نعم، يمكننا أن ندرس معًا.",
+      "translation": "نعم، يمكننا أن ندرس معًا.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/da5713159d3c1d46c08b27fc45838af5c46ea0771ad026e143f59b4ae8db0b2b.mp3",
+      "order_number": 6
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u03-01-ln06",
+      "lang": "ar",
+      "text": "نعم، يمكننا أن ندرس معًا."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u03-01-ln07",
+      "story_id": "read-spa-a2-u03-01",
+      "speaker": "Lucía",
+      "line_text": "¿Qué debemos preparar?",
+      "line_translation": "ماذا ينبغي أن نجهّز؟",
+      "translation": "ماذا ينبغي أن نجهّز؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c8cf232ac5f77b0f32eae5d9407e823b709e2cd23767c7142e2de2f05fcfdb03.mp3",
+      "order_number": 7
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u03-01-ln07",
+      "lang": "ar",
+      "text": "ماذا ينبغي أن نجهّز؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u03-01-ln08",
+      "story_id": "read-spa-a2-u03-01",
+      "speaker": "Diego",
+      "line_text": "Hay que leer el primer capítulo.",
+      "line_translation": "علينا قراءة الفصل الأوّل.",
+      "translation": "علينا قراءة الفصل الأوّل.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/c2f08dc2904364ba8273c0745e28bf16efced74d434d81c9ff6e9e527c69b334.mp3",
+      "order_number": 8
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u03-01-ln08",
+      "lang": "ar",
+      "text": "علينا قراءة الفصل الأوّل."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_learning_meta",
+    "row": {
+      "story_id": "read-spa-a2-u03-01",
+      "level_label": "A2 · Unit 3",
+      "scene": "home",
+      "image_index": 0,
+      "questions": "[{\"en\":\"What does Diego say in line 2?\",\"ar\":\"ماذا يقول Diego في السطر 2؟\",\"options_en\":[\"I start at nine.\",\"Yes, I have to finish a report.\",\"Yes, we can study together.\"],\"options_ar\":[\"أبدأ في التاسعة.\",\"نعم، عليّ أن أنهي تقريرًا.\",\"نعم، يمكننا أن ندرس معًا.\"],\"correct\":0},{\"en\":\"What does Diego say in line 4?\",\"ar\":\"ماذا يقول Diego في السطر 4؟\",\"options_en\":[\"Yes, we can study together.\",\"We need to read the first chapter.\",\"Yes, I have to finish a report.\"],\"options_ar\":[\"نعم، يمكننا أن ندرس معًا.\",\"علينا قراءة الفصل الأوّل.\",\"نعم، عليّ أن أنهي تقريرًا.\"],\"correct\":2},{\"en\":\"What does Diego say in line 8?\",\"ar\":\"ماذا يقول Diego في السطر 8؟\",\"options_en\":[\"Yes, I have to finish a report.\",\"We need to read the first chapter.\",\"I start at nine.\"],\"options_ar\":[\"نعم، عليّ أن أنهي تقريرًا.\",\"علينا قراءة الفصل الأوّل.\",\"أبدأ في التاسعة.\"],\"correct\":1}]"
+    }
+  }
+]

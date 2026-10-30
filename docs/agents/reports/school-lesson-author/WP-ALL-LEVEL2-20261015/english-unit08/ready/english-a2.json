@@ -1,0 +1,3496 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-EN-A2-U02",
+  "code": "EN",
+  "course": {
+    "id": "english-a2",
+    "language": "English",
+    "name": "English A2 — Elementary",
+    "name_ar": "الإنجليزية ⁨A2⁩ — المستوى الثاني",
+    "name_target": "English A2 — Elementary",
+    "description": "Continue learning with everyday situations. Units 1–8 are available; later units are in preparation.",
+    "description_ar": "الوحدات من 1 إلى 8 متاحة، وبقيّة الوحدات قيد الإعداد.",
+    "icon": "🇬🇧",
+    "level": "A2",
+    "language_ar": "الإنجليزية",
+    "level_ar": "⁨A2⁩ · المستوى الثاني",
+    "is_published": 1,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "english-a2",
+  "locale": "en-US",
+  "units": [
+    {
+      "id": "eng-a2-u08",
+      "course_id": "english-a2",
+      "title": "Leisure and Culture",
+      "title_ar": "الترفيه والثقافة",
+      "title_target": "Leisure and Culture",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 8,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "eng-a2-u08-cd1",
+          "en": "Understand the unit forms in a familiar situation.",
+          "ar": "فهم تراكيب الوحدة في موقف مألوف."
+        },
+        {
+          "id": "eng-a2-u08-cd2",
+          "en": "Build a short statement or question with the unit pattern.",
+          "ar": "تكوين جملة أو سؤال قصير بتركيب الوحدة."
+        },
+        {
+          "id": "eng-a2-u08-cd3",
+          "en": "Follow and take part in a short polite exchange.",
+          "ar": "فهم حوار قصير مهذّب والمشاركة فيه."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "eng-a2-u08-l01",
+          "unit_id": "eng-a2-u08",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "Discover — Leisure and Culture",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Enjoy and avoid are followed by -ing. Want, decide and hope are followed by to + base verb. Like and love can be followed by -ing or a to-infinitive, so do not treat one of those two grammatical alternatives as wrong without a clear task constraint. Would like takes a to-infinitive.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. يأتي بعد ⁨enjoy⁩ و⁨avoid⁩ فعل ينتهي بـ⁨ing⁩، وبعد ⁨want⁩ و⁨decide⁩ و⁨hope⁩ نستخدم ⁨to⁩ والفعل المجرّد. يمكن أن يأتي بعد ⁨like⁩ و⁨love⁩ كلا التركيبين؛ فلا نعدّ أحدهما خطأ دون قيد واضح في السؤال. يأتي بعد ⁨would like⁩ تركيب ⁨to⁩ مع الفعل.",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "eng-a2-v0114",
+            "eng-a2-v0115",
+            "eng-a2-v0116",
+            "eng-a2-v0117",
+            "eng-a2-v0118",
+            "eng-a2-v0119",
+            "eng-a2-v0120",
+            "eng-a2-v0121"
+          ],
+          "exercises": [
+            {
+              "id": "eng-a2-u08-l01-ex01",
+              "lesson_id": "eng-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Ask about enjoyment of museum visits.",
+              "options": [
+                "Yes, I enjoy learning about history.",
+                "Yes, I hope to book them tonight.",
+                "We enjoy listening to live music.",
+                "Do you enjoy visiting museums?"
+              ],
+              "correct_answer": "Do you enjoy visiting museums?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "The expression matches the situation: Ask about enjoyment of museum visits.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل تستمتع بزيارة المتاحف؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨Do you enjoy visiting museums?⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "Yes, I enjoy learning about history.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff8473b4286280d569ac642194adbd893d85b63207af15efc4e832a1570b0d78.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dba633fa788ee2f62764a54008e322f065075290816d2ba809c3727bb72f3631.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I hope to book them tonight.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/42b7aa1cd26778a7714e25162954de72943065040194423c2d96b5cd3bd2e148.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/56142583d42b1dcb9874b893e8c85190d5d5a273d1cae4af6ec8f37f4fc44339.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We enjoy listening to live music.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b04179c861a8dcd124cfc7d46ec2aaccdb4ac48bf73c20bea26ef6cdfd4fa033.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de9e14ecefa223211d8c0813b5b6868133b2168cb6aba887c64479ef79f10e4b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Do you enjoy visiting museums?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/abc531f6a11821ce40209d804ef740d953920b5d69513b18bece06288954bfc6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6e9c22109554f40bcd412fc9517f07c41452213c17ae3e470ab78b5db763d144.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l01-ex02",
+              "lesson_id": "eng-a2-u08-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Do we need to book tickets?",
+                "Yes, I enjoy learning about history.",
+                "She decided to join the art class."
+              ],
+              "correct_answer": "Yes, I enjoy learning about history.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff8473b4286280d569ac642194adbd893d85b63207af15efc4e832a1570b0d78.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0115"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "The recording says: Yes, I enjoy learning about history.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨Yes, I enjoy learning about history.⁩"
+                },
+                "audio_text": "Yes, I enjoy learning about history.",
+                "transcript": "Yes, I enjoy learning about history.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dba633fa788ee2f62764a54008e322f065075290816d2ba809c3727bb72f3631.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Yes, I enjoy learning about history.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Do we need to book tickets?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/834d89e827e944ca56ef575d4b1b85e2672e6bbfaeed4ee9a1506f491738d863.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8dc4d122189774aac7ff605159a99c3db01c34906bf546573ed38284ce46a837.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I enjoy learning about history.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff8473b4286280d569ac642194adbd893d85b63207af15efc4e832a1570b0d78.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dba633fa788ee2f62764a54008e322f065075290816d2ba809c3727bb72f3631.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "She decided to join the art class.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fe9ea4dd7a05870c9bde7eca1c97cf8bfe89866cae1221a26d87dbf027a99d96.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/45b0beeb903dd235de1fca5b63ef47ea1ff2a3dbd4d02a18769d04182903322f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l01-ex03",
+              "lesson_id": "eng-a2-u08-l01",
+              "type": "fill-blank",
+              "question": "Complete: I enjoy ___ about history.",
+              "options": [
+                "learning",
+                "learn",
+                "to learn"
+              ],
+              "correct_answer": "learning",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "Correct sentence: I enjoy learning about history.",
+                "ar": {
+                  "question": "أكمل: ⁨I enjoy⁩ ___ ⁨about history.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨I enjoy learning about history.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u08-l01-ex04",
+              "lesson_id": "eng-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Invite someone to visit on Saturday.",
+              "options": [
+                "Yes, I want to see the new exhibition.",
+                "Shall we take the bus?",
+                "Would you like to go on Saturday?"
+              ],
+              "correct_answer": "Would you like to go on Saturday?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0116"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "This sentence expresses: Invite someone to visit on Saturday.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل تودّ الذهاب يوم السبت؟",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: هل تودّ الذهاب يوم السبت؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Yes, I want to see the new exhibition.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/87733a40af5fd51185fb74b3ceae3cf8b05ad60145361c095c17a4c442d0faf5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/95bf828fc1245679e0d0347e3a35728d95a112e8ed066f95a49b4209897e5c56.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Shall we take the bus?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b3ce6c16421f4ab7e73592f03cc270ab360ddb06f3b80996ea471bdd0d11d003.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40ff8fba5abeae1c5253e9bb9a0dcbc0ea575e2ee386334b171794ffd08b9eee.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Would you like to go on Saturday?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8071734e21b12a9adbc7b01430b1bab75dd8c3386039296a8db86de3d4efd979.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1c399da12061f80c2bb1c0dac12a694ade244cb183ca1a2579a50c7fbed0276d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l01-ex05",
+              "lesson_id": "eng-a2-u08-l01",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Do you enjoy visiting museums?",
+                "هل تستمتع بزيارة المتاحف؟",
+                "Yes, I enjoy learning about history.",
+                "نعم، أستمتع بالتعلّم عن التاريخ.",
+                "Would you like to go on Saturday?",
+                "هل تودّ الذهاب يوم السبت؟",
+                "Yes, I want to see the new exhibition.",
+                "نعم، أريد مشاهدة المعرض الجديد."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0114",
+                  "eng-a2-v0115",
+                  "eng-a2-v0116",
+                  "eng-a2-v0117"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Do you enjoy visiting museums?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/abc531f6a11821ce40209d804ef740d953920b5d69513b18bece06288954bfc6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6e9c22109554f40bcd412fc9517f07c41452213c17ae3e470ab78b5db763d144.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I enjoy learning about history.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff8473b4286280d569ac642194adbd893d85b63207af15efc4e832a1570b0d78.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dba633fa788ee2f62764a54008e322f065075290816d2ba809c3727bb72f3631.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Would you like to go on Saturday?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8071734e21b12a9adbc7b01430b1bab75dd8c3386039296a8db86de3d4efd979.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1c399da12061f80c2bb1c0dac12a694ade244cb183ca1a2579a50c7fbed0276d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I want to see the new exhibition.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/87733a40af5fd51185fb74b3ceae3cf8b05ad60145361c095c17a4c442d0faf5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/95bf828fc1245679e0d0347e3a35728d95a112e8ed066f95a49b4209897e5c56.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l01-ex06",
+              "lesson_id": "eng-a2-u08-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "She decided to join the art class.",
+                "I avoid buying tickets at the door.",
+                "Yes, I want to see the new exhibition."
+              ],
+              "correct_answer": "Yes, I want to see the new exhibition.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/87733a40af5fd51185fb74b3ceae3cf8b05ad60145361c095c17a4c442d0faf5.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0117"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "The speaker uses: Yes, I want to see the new exhibition.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨Yes, I want to see the new exhibition.⁩"
+                },
+                "audio_text": "Yes, I want to see the new exhibition.",
+                "transcript": "Yes, I want to see the new exhibition.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/95bf828fc1245679e0d0347e3a35728d95a112e8ed066f95a49b4209897e5c56.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Yes, I want to see the new exhibition.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "She decided to join the art class.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fe9ea4dd7a05870c9bde7eca1c97cf8bfe89866cae1221a26d87dbf027a99d96.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/45b0beeb903dd235de1fca5b63ef47ea1ff2a3dbd4d02a18769d04182903322f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I avoid buying tickets at the door.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6d384f81400898a6afb6cef232983dcc95d0557dc69f5f8f0fb70c621969fb38.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a78dd490af72f3e2a6a13aa52d58cb90913aa4fb7bd539d7789d5eafea33bc85.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I want to see the new exhibition.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/87733a40af5fd51185fb74b3ceae3cf8b05ad60145361c095c17a4c442d0faf5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/95bf828fc1245679e0d0347e3a35728d95a112e8ed066f95a49b4209897e5c56.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l01-ex07",
+              "lesson_id": "eng-a2-u08-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: She decided ___ join the art class.",
+              "options": [
+                "at",
+                "for",
+                "to"
+              ],
+              "correct_answer": "to",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0115"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "Correct sentence: She decided to join the art class.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨She decided⁩ ___ ⁨join the art class.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨She decided to join the art class.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u08-l01-ex08",
+              "lesson_id": "eng-a2-u08-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Do",
+              "options": [
+                "you",
+                "enjoy",
+                "visiting",
+                "museums",
+                "Do"
+              ],
+              "correct_answer": "Do you enjoy visiting museums?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "The completed sentence is: Do you enjoy visiting museums?",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Do⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨Do you enjoy visiting museums?⁩"
+                },
+                "word_order_tokens": [
+                  "Do",
+                  "you",
+                  "enjoy",
+                  "visiting",
+                  "museums"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l01-ex09",
+              "lesson_id": "eng-a2-u08-l01",
+              "type": "true-false",
+              "question": "Read “Do you enjoy visiting museums?”. It means: Ask about enjoyment of museum visits.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "The target sentence means: Ask about enjoyment of museum visits.",
+                "ar": {
+                  "question": "اقرأ «⁨Do you enjoy visiting museums?⁩». معناها: هل تستمتع بزيارة المتاحف؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل تستمتع بزيارة المتاحف؟"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u08-l01-ex10",
+              "lesson_id": "eng-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Describe tiredness after a working day.",
+              "options": [
+                "You should take a break.",
+                "Should I finish everything tonight?",
+                "No, you shouldn't stay up too late.",
+                "I feel tired after work."
+              ],
+              "correct_answer": "I feel tired after work.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0099"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "The expression means: Describe tiredness after a working day.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أشعر بالتعب بعد العمل.",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: أشعر بالتعب بعد العمل."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u08-l01-ex11",
+              "lesson_id": "eng-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Suggest a rest.",
+              "options": [
+                "Should I finish everything tonight?",
+                "No, you shouldn't stay up too late.",
+                "I feel tired after work.",
+                "You should take a break."
+              ],
+              "correct_answer": "You should take a break.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0100"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "The expression means: Suggest a rest.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: ينبغي أن تأخذ استراحة.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: ينبغي أن تأخذ استراحة."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u08-l01-ex12",
+              "lesson_id": "eng-a2-u08-l01",
+              "type": "speak",
+              "question": "Say: Yes, I want to avoid driving there.",
+              "options": [
+                "Yes, I want to avoid driving there."
+              ],
+              "correct_answer": "Yes, I want to avoid driving there.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ce3a873b19510f671c938633ad276e0d4e7ea2b3fb513123b38ba1f9a667633f.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0121"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Yes, I want to avoid driving there.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Yes, I want to avoid driving there.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/29b996e530a48e505cb970ffecda6c5d7515db68d7f60378d4dd65a35f36eb23.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Yes, I want to avoid driving there.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "eng-a2-u08-l02",
+          "unit_id": "eng-a2-u08",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "Practice — Leisure and Culture",
+          "description": "Build statements and questions and compare the forms. Enjoy and avoid are followed by -ing. Want, decide and hope are followed by to + base verb. Like and love can be followed by -ing or a to-infinitive, so do not treat one of those two grammatical alternatives as wrong without a clear task constraint. Would like takes a to-infinitive.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. يأتي بعد ⁨enjoy⁩ و⁨avoid⁩ فعل ينتهي بـ⁨ing⁩، وبعد ⁨want⁩ و⁨decide⁩ و⁨hope⁩ نستخدم ⁨to⁩ والفعل المجرّد. يمكن أن يأتي بعد ⁨like⁩ و⁨love⁩ كلا التركيبين؛ فلا نعدّ أحدهما خطأ دون قيد واضح في السؤال. يأتي بعد ⁨would like⁩ تركيب ⁨to⁩ مع الفعل.",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "eng-a2-v0122",
+            "eng-a2-v0123",
+            "eng-a2-v0124",
+            "eng-a2-v0125"
+          ],
+          "exercises": [
+            {
+              "id": "eng-a2-u08-l02-ex01",
+              "lesson_id": "eng-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Report a woman's decision to join an art class.",
+              "options": [
+                "Would you like to watch a film?",
+                "Would you like to go on Saturday?",
+                "She decided to join the art class.",
+                "We enjoy listening to live music."
+              ],
+              "correct_answer": "She decided to join the art class.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0122"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "The expression matches the situation: Report a woman's decision to join an art class.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: قرّرت الانضمام إلى درس الفنّ.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨She decided to join the art class.⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "Would you like to watch a film?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e032990bd9558d122171e0ee519a47275839016fff5d11c7afff574a224de1c0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0c34856e0dc6d9203cf61fe4189b75018a3dd8d563695c59af48c3d3cddbea79.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Would you like to go on Saturday?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8071734e21b12a9adbc7b01430b1bab75dd8c3386039296a8db86de3d4efd979.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1c399da12061f80c2bb1c0dac12a694ade244cb183ca1a2579a50c7fbed0276d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "She decided to join the art class.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fe9ea4dd7a05870c9bde7eca1c97cf8bfe89866cae1221a26d87dbf027a99d96.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/45b0beeb903dd235de1fca5b63ef47ea1ff2a3dbd4d02a18769d04182903322f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We enjoy listening to live music.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b04179c861a8dcd124cfc7d46ec2aaccdb4ac48bf73c20bea26ef6cdfd4fa033.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de9e14ecefa223211d8c0813b5b6868133b2168cb6aba887c64479ef79f10e4b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l02-ex02",
+              "lesson_id": "eng-a2-u08-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "I avoid buying tickets at the door.",
+                "We enjoy listening to live music.",
+                "Yes, I enjoy learning about history."
+              ],
+              "correct_answer": "We enjoy listening to live music.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b04179c861a8dcd124cfc7d46ec2aaccdb4ac48bf73c20bea26ef6cdfd4fa033.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0123"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "The recording says: We enjoy listening to live music.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨We enjoy listening to live music.⁩"
+                },
+                "audio_text": "We enjoy listening to live music.",
+                "transcript": "We enjoy listening to live music.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de9e14ecefa223211d8c0813b5b6868133b2168cb6aba887c64479ef79f10e4b.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "We enjoy listening to live music.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "I avoid buying tickets at the door.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6d384f81400898a6afb6cef232983dcc95d0557dc69f5f8f0fb70c621969fb38.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a78dd490af72f3e2a6a13aa52d58cb90913aa4fb7bd539d7789d5eafea33bc85.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We enjoy listening to live music.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b04179c861a8dcd124cfc7d46ec2aaccdb4ac48bf73c20bea26ef6cdfd4fa033.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de9e14ecefa223211d8c0813b5b6868133b2168cb6aba887c64479ef79f10e4b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I enjoy learning about history.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff8473b4286280d569ac642194adbd893d85b63207af15efc4e832a1570b0d78.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dba633fa788ee2f62764a54008e322f065075290816d2ba809c3727bb72f3631.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l02-ex03",
+              "lesson_id": "eng-a2-u08-l02",
+              "type": "fill-blank",
+              "question": "Complete: She decided ___ join the art class.",
+              "options": [
+                "to",
+                "for",
+                "at"
+              ],
+              "correct_answer": "to",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0122"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "Correct sentence: She decided to join the art class.",
+                "ar": {
+                  "question": "أكمل: ⁨She decided⁩ ___ ⁨join the art class.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨She decided to join the art class.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u08-l02-ex04",
+              "lesson_id": "eng-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Describe a man's wish to learn an instrument.",
+              "options": [
+                "They hope to meet the artist.",
+                "We decided to stay until the end.",
+                "He wants to learn the guitar."
+              ],
+              "correct_answer": "He wants to learn the guitar.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0124"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "This sentence expresses: Describe a man's wish to learn an instrument.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: يريد تعلّم العزف على الغيتار.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: يريد تعلّم العزف على الغيتار."
+                },
+                "option_audio": [
+                  {
+                    "text": "They hope to meet the artist.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ccbecf2869d401fa663c4df3fdd80868730461950b773ee3b8a7e492abf74614.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/666ccd569187b64211e728ddbf16eb918800fde0fa84492af13dc7faa532773d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We decided to stay until the end.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f142fcdc74c2f370d29f35e11add1821d7c8dfdbf3549f280c83ba44d6c1431d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/df5e954718ad3c2a228fc215078e222ee2c22a347a4ec9e031af2f0a5f51d040.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "He wants to learn the guitar.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/244ee53a4a9897fe6bef1126b01b21edbece0b5bdc00e48348591b8cbb381538.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ed1ae504a758932283e85c507799b585ea270b9eb0767ab0f968fa79aaec2087.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l02-ex05",
+              "lesson_id": "eng-a2-u08-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "She decided to join the art class.",
+                "قرّرت الانضمام إلى درس الفنّ.",
+                "We enjoy listening to live music.",
+                "نستمتع بالاستماع إلى الموسيقى الحيّة.",
+                "He wants to learn the guitar.",
+                "يريد تعلّم العزف على الغيتار.",
+                "They hope to meet the artist.",
+                "يأملون لقاء الفنّان."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0122",
+                  "eng-a2-v0123",
+                  "eng-a2-v0124",
+                  "eng-a2-v0125"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "She decided to join the art class.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fe9ea4dd7a05870c9bde7eca1c97cf8bfe89866cae1221a26d87dbf027a99d96.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/45b0beeb903dd235de1fca5b63ef47ea1ff2a3dbd4d02a18769d04182903322f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We enjoy listening to live music.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b04179c861a8dcd124cfc7d46ec2aaccdb4ac48bf73c20bea26ef6cdfd4fa033.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de9e14ecefa223211d8c0813b5b6868133b2168cb6aba887c64479ef79f10e4b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "He wants to learn the guitar.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/244ee53a4a9897fe6bef1126b01b21edbece0b5bdc00e48348591b8cbb381538.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ed1ae504a758932283e85c507799b585ea270b9eb0767ab0f968fa79aaec2087.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "They hope to meet the artist.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ccbecf2869d401fa663c4df3fdd80868730461950b773ee3b8a7e492abf74614.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/666ccd569187b64211e728ddbf16eb918800fde0fa84492af13dc7faa532773d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l02-ex06",
+              "lesson_id": "eng-a2-u08-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Yes, I enjoy learning about history.",
+                "Yes, I hope to book them tonight.",
+                "They hope to meet the artist."
+              ],
+              "correct_answer": "They hope to meet the artist.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ccbecf2869d401fa663c4df3fdd80868730461950b773ee3b8a7e492abf74614.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0125"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "The speaker uses: They hope to meet the artist.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨They hope to meet the artist.⁩"
+                },
+                "audio_text": "They hope to meet the artist.",
+                "transcript": "They hope to meet the artist.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/666ccd569187b64211e728ddbf16eb918800fde0fa84492af13dc7faa532773d.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "They hope to meet the artist.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Yes, I enjoy learning about history.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff8473b4286280d569ac642194adbd893d85b63207af15efc4e832a1570b0d78.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dba633fa788ee2f62764a54008e322f065075290816d2ba809c3727bb72f3631.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I hope to book them tonight.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/42b7aa1cd26778a7714e25162954de72943065040194423c2d96b5cd3bd2e148.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/56142583d42b1dcb9874b893e8c85190d5d5a273d1cae4af6ec8f37f4fc44339.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "They hope to meet the artist.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ccbecf2869d401fa663c4df3fdd80868730461950b773ee3b8a7e492abf74614.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/666ccd569187b64211e728ddbf16eb918800fde0fa84492af13dc7faa532773d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l02-ex07",
+              "lesson_id": "eng-a2-u08-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: I want to avoid ___ there.",
+              "options": [
+                "to drive",
+                "drive",
+                "driving"
+              ],
+              "correct_answer": "driving",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0123"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "Correct sentence: I want to avoid driving there.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨I want to avoid⁩ ___ ⁨there.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨I want to avoid driving there.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u08-l02-ex08",
+              "lesson_id": "eng-a2-u08-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Yes",
+              "options": [
+                "I",
+                "hope",
+                "to",
+                "book",
+                "them",
+                "tonight",
+                "Yes"
+              ],
+              "correct_answer": "Yes, I hope to book them tonight.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0119"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "The completed sentence is: Yes, I hope to book them tonight.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Yes⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨Yes, I hope to book them tonight.⁩"
+                },
+                "word_order_tokens": [
+                  "Yes",
+                  "I",
+                  "hope",
+                  "to",
+                  "book",
+                  "them",
+                  "tonight"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l02-ex09",
+              "lesson_id": "eng-a2-u08-l02",
+              "type": "true-false",
+              "question": "Read “She decided to join the art class.”. It means: Describe enjoyment of learning history.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0122"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "The target sentence means: Report a woman's decision to join an art class.",
+                "ar": {
+                  "question": "اقرأ «⁨She decided to join the art class.⁩». معناها: نعم، أستمتع بالتعلّم عن التاريخ.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: قرّرت الانضمام إلى درس الفنّ."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u08-l02-ex10",
+              "lesson_id": "eng-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Ask whether all the work should be finished tonight.",
+              "options": [
+                "No, you shouldn't stay up too late.",
+                "I feel tired after work.",
+                "You should take a break.",
+                "Should I finish everything tonight?"
+              ],
+              "correct_answer": "Should I finish everything tonight?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0101"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "The expression means: Ask whether all the work should be finished tonight.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل ينبغي أن أنهي كلّ شيء الليلة؟",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: هل ينبغي أن أنهي كلّ شيء الليلة؟"
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u08-l02-ex11",
+              "lesson_id": "eng-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Advise against a very late bedtime.",
+              "options": [
+                "I feel tired after work.",
+                "You should take a break.",
+                "Should I finish everything tonight?",
+                "No, you shouldn't stay up too late."
+              ],
+              "correct_answer": "No, you shouldn't stay up too late.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0102"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "The expression means: Advise against a very late bedtime.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: لا، لا ينبغي أن تسهر كثيرًا.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: لا، لا ينبغي أن تسهر كثيرًا."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u08-l02-ex12",
+              "lesson_id": "eng-a2-u08-l02",
+              "type": "speak",
+              "question": "Say: Yes, I want to see the new exhibition.",
+              "options": [
+                "Yes, I want to see the new exhibition."
+              ],
+              "correct_answer": "Yes, I want to see the new exhibition.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/87733a40af5fd51185fb74b3ceae3cf8b05ad60145361c095c17a4c442d0faf5.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0117"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Yes, I want to see the new exhibition.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Yes, I want to see the new exhibition.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/95bf828fc1245679e0d0347e3a35728d95a112e8ed066f95a49b4209897e5c56.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Yes, I want to see the new exhibition.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "eng-a2-u08-l03",
+          "unit_id": "eng-a2-u08",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "Use — Leisure and Culture",
+          "description": "Use the expressions in a short polite conversation. Enjoy and avoid are followed by -ing. Want, decide and hope are followed by to + base verb. Like and love can be followed by -ing or a to-infinitive, so do not treat one of those two grammatical alternatives as wrong without a clear task constraint. Would like takes a to-infinitive.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. يأتي بعد ⁨enjoy⁩ و⁨avoid⁩ فعل ينتهي بـ⁨ing⁩، وبعد ⁨want⁩ و⁨decide⁩ و⁨hope⁩ نستخدم ⁨to⁩ والفعل المجرّد. يمكن أن يأتي بعد ⁨like⁩ و⁨love⁩ كلا التركيبين؛ فلا نعدّ أحدهما خطأ دون قيد واضح في السؤال. يأتي بعد ⁨would like⁩ تركيب ⁨to⁩ مع الفعل.",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "eng-a2-v0126",
+            "eng-a2-v0127",
+            "eng-a2-v0128"
+          ],
+          "exercises": [
+            {
+              "id": "eng-a2-u08-l03-ex01",
+              "lesson_id": "eng-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Describe avoiding last-minute ticket purchases at the entrance.",
+              "options": [
+                "Shall we take the bus?",
+                "I avoid buying tickets at the door.",
+                "Would you like to watch a film?",
+                "Would you like to go on Saturday?"
+              ],
+              "correct_answer": "I avoid buying tickets at the door.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0126"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "The expression matches the situation: Describe avoiding last-minute ticket purchases at the entrance.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أتجنّب شراء التذاكر عند الباب.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨I avoid buying tickets at the door.⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "Shall we take the bus?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b3ce6c16421f4ab7e73592f03cc270ab360ddb06f3b80996ea471bdd0d11d003.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40ff8fba5abeae1c5253e9bb9a0dcbc0ea575e2ee386334b171794ffd08b9eee.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I avoid buying tickets at the door.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6d384f81400898a6afb6cef232983dcc95d0557dc69f5f8f0fb70c621969fb38.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a78dd490af72f3e2a6a13aa52d58cb90913aa4fb7bd539d7789d5eafea33bc85.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Would you like to watch a film?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e032990bd9558d122171e0ee519a47275839016fff5d11c7afff574a224de1c0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0c34856e0dc6d9203cf61fe4189b75018a3dd8d563695c59af48c3d3cddbea79.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Would you like to go on Saturday?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8071734e21b12a9adbc7b01430b1bab75dd8c3386039296a8db86de3d4efd979.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1c399da12061f80c2bb1c0dac12a694ade244cb183ca1a2579a50c7fbed0276d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l03-ex02",
+              "lesson_id": "eng-a2-u08-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Yes, I enjoy learning about history.",
+                "Would you like to watch a film?",
+                "Yes, I hope to book them tonight."
+              ],
+              "correct_answer": "Would you like to watch a film?",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e032990bd9558d122171e0ee519a47275839016fff5d11c7afff574a224de1c0.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0127"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "The recording says: Would you like to watch a film?",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨Would you like to watch a film?⁩"
+                },
+                "audio_text": "Would you like to watch a film?",
+                "transcript": "Would you like to watch a film?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0c34856e0dc6d9203cf61fe4189b75018a3dd8d563695c59af48c3d3cddbea79.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Would you like to watch a film?",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Yes, I enjoy learning about history.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff8473b4286280d569ac642194adbd893d85b63207af15efc4e832a1570b0d78.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dba633fa788ee2f62764a54008e322f065075290816d2ba809c3727bb72f3631.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Would you like to watch a film?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e032990bd9558d122171e0ee519a47275839016fff5d11c7afff574a224de1c0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0c34856e0dc6d9203cf61fe4189b75018a3dd8d563695c59af48c3d3cddbea79.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I hope to book them tonight.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/42b7aa1cd26778a7714e25162954de72943065040194423c2d96b5cd3bd2e148.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/56142583d42b1dcb9874b893e8c85190d5d5a273d1cae4af6ec8f37f4fc44339.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l03-ex03",
+              "lesson_id": "eng-a2-u08-l03",
+              "type": "fill-blank",
+              "question": "Complete: I want to avoid ___ there.",
+              "options": [
+                "driving",
+                "drive",
+                "to drive"
+              ],
+              "correct_answer": "driving",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0126"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "Correct sentence: I want to avoid driving there.",
+                "ar": {
+                  "question": "أكمل: ⁨I want to avoid⁩ ___ ⁨there.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨I want to avoid driving there.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u08-l03-ex04",
+              "lesson_id": "eng-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Report a decision to remain for the whole event.",
+              "options": [
+                "Do you enjoy visiting museums?",
+                "Yes, I want to see the new exhibition.",
+                "We decided to stay until the end."
+              ],
+              "correct_answer": "We decided to stay until the end.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0128"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "This sentence expresses: Report a decision to remain for the whole event.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: قرّرنا البقاء حتى النهاية.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: قرّرنا البقاء حتى النهاية."
+                },
+                "option_audio": [
+                  {
+                    "text": "Do you enjoy visiting museums?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/abc531f6a11821ce40209d804ef740d953920b5d69513b18bece06288954bfc6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6e9c22109554f40bcd412fc9517f07c41452213c17ae3e470ab78b5db763d144.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I want to see the new exhibition.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/87733a40af5fd51185fb74b3ceae3cf8b05ad60145361c095c17a4c442d0faf5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/95bf828fc1245679e0d0347e3a35728d95a112e8ed066f95a49b4209897e5c56.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We decided to stay until the end.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f142fcdc74c2f370d29f35e11add1821d7c8dfdbf3549f280c83ba44d6c1431d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/df5e954718ad3c2a228fc215078e222ee2c22a347a4ec9e031af2f0a5f51d040.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l03-ex05",
+              "lesson_id": "eng-a2-u08-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "I avoid buying tickets at the door.",
+                "أتجنّب شراء التذاكر عند الباب.",
+                "Would you like to watch a film?",
+                "هل تودّ مشاهدة فيلم؟",
+                "We decided to stay until the end.",
+                "قرّرنا البقاء حتى النهاية.",
+                "Do you enjoy visiting museums?",
+                "هل تستمتع بزيارة المتاحف؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0126",
+                  "eng-a2-v0127",
+                  "eng-a2-v0128",
+                  "eng-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "I avoid buying tickets at the door.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6d384f81400898a6afb6cef232983dcc95d0557dc69f5f8f0fb70c621969fb38.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a78dd490af72f3e2a6a13aa52d58cb90913aa4fb7bd539d7789d5eafea33bc85.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Would you like to watch a film?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e032990bd9558d122171e0ee519a47275839016fff5d11c7afff574a224de1c0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0c34856e0dc6d9203cf61fe4189b75018a3dd8d563695c59af48c3d3cddbea79.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We decided to stay until the end.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f142fcdc74c2f370d29f35e11add1821d7c8dfdbf3549f280c83ba44d6c1431d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/df5e954718ad3c2a228fc215078e222ee2c22a347a4ec9e031af2f0a5f51d040.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Do you enjoy visiting museums?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/abc531f6a11821ce40209d804ef740d953920b5d69513b18bece06288954bfc6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6e9c22109554f40bcd412fc9517f07c41452213c17ae3e470ab78b5db763d144.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l03-ex06",
+              "lesson_id": "eng-a2-u08-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Yes, I hope to book them tonight.",
+                "We enjoy listening to live music.",
+                "Do you enjoy visiting museums?"
+              ],
+              "correct_answer": "Do you enjoy visiting museums?",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/abc531f6a11821ce40209d804ef740d953920b5d69513b18bece06288954bfc6.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "The speaker uses: Do you enjoy visiting museums?",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨Do you enjoy visiting museums?⁩"
+                },
+                "audio_text": "Do you enjoy visiting museums?",
+                "transcript": "Do you enjoy visiting museums?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6e9c22109554f40bcd412fc9517f07c41452213c17ae3e470ab78b5db763d144.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Do you enjoy visiting museums?",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Yes, I hope to book them tonight.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/42b7aa1cd26778a7714e25162954de72943065040194423c2d96b5cd3bd2e148.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/56142583d42b1dcb9874b893e8c85190d5d5a273d1cae4af6ec8f37f4fc44339.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We enjoy listening to live music.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b04179c861a8dcd124cfc7d46ec2aaccdb4ac48bf73c20bea26ef6cdfd4fa033.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de9e14ecefa223211d8c0813b5b6868133b2168cb6aba887c64479ef79f10e4b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Do you enjoy visiting museums?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/abc531f6a11821ce40209d804ef740d953920b5d69513b18bece06288954bfc6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6e9c22109554f40bcd412fc9517f07c41452213c17ae3e470ab78b5db763d144.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l03-ex07",
+              "lesson_id": "eng-a2-u08-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Would you like ___ watch a film?",
+              "options": [
+                "at",
+                "for",
+                "to"
+              ],
+              "correct_answer": "to",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0127"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "Correct sentence: Would you like to watch a film?",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨Would you like⁩ ___ ⁨watch a film?⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Would you like to watch a film?⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u08-l03-ex08",
+              "lesson_id": "eng-a2-u08-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: She",
+              "options": [
+                "decided",
+                "to",
+                "join",
+                "the",
+                "art",
+                "class",
+                "She"
+              ],
+              "correct_answer": "She decided to join the art class.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0122"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "The completed sentence is: She decided to join the art class.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨She⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨She decided to join the art class.⁩"
+                },
+                "word_order_tokens": [
+                  "She",
+                  "decided",
+                  "to",
+                  "join",
+                  "the",
+                  "art",
+                  "class"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l03-ex09",
+              "lesson_id": "eng-a2-u08-l03",
+              "type": "true-false",
+              "question": "Read “I avoid buying tickets at the door.”. It means: Describe avoiding last-minute ticket purchases at the entrance.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0126"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "The target sentence means: Describe avoiding last-minute ticket purchases at the entrance.",
+                "ar": {
+                  "question": "اقرأ «⁨I avoid buying tickets at the door.⁩». معناها: أتجنّب شراء التذاكر عند الباب.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: أتجنّب شراء التذاكر عند الباب."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u08-l03-ex10",
+              "lesson_id": "eng-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Describe tiredness after a working day.",
+              "options": [
+                "You should take a break.",
+                "Should I finish everything tonight?",
+                "No, you shouldn't stay up too late.",
+                "I feel tired after work."
+              ],
+              "correct_answer": "I feel tired after work.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0099"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "The expression means: Describe tiredness after a working day.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أشعر بالتعب بعد العمل.",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: أشعر بالتعب بعد العمل."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u08-l03-ex11",
+              "lesson_id": "eng-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Suggest a rest.",
+              "options": [
+                "Should I finish everything tonight?",
+                "No, you shouldn't stay up too late.",
+                "I feel tired after work.",
+                "You should take a break."
+              ],
+              "correct_answer": "You should take a break.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0100"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "The expression means: Suggest a rest.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: ينبغي أن تأخذ استراحة.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: ينبغي أن تأخذ استراحة."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u08-l03-ex12",
+              "lesson_id": "eng-a2-u08-l03",
+              "type": "speak",
+              "question": "Say: Yes, I want to avoid driving there.",
+              "options": [
+                "Yes, I want to avoid driving there."
+              ],
+              "correct_answer": "Yes, I want to avoid driving there.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ce3a873b19510f671c938633ad276e0d4e7ea2b3fb513123b38ba1f9a667633f.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0121"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Yes, I want to avoid driving there.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Yes, I want to avoid driving there.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/29b996e530a48e505cb970ffecda6c5d7515db68d7f60378d4dd65a35f36eb23.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Yes, I want to avoid driving there.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "eng-a2-u08-l04",
+          "unit_id": "eng-a2-u08",
+          "title": "Unit 8 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "Checkpoint — Leisure and Culture",
+          "description": "Use the unit language in a mixed practical check. Enjoy and avoid are followed by -ing. Want, decide and hope are followed by to + base verb. Like and love can be followed by -ing or a to-infinitive, so do not treat one of those two grammatical alternatives as wrong without a clear task constraint. Would like takes a to-infinitive.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. يأتي بعد ⁨enjoy⁩ و⁨avoid⁩ فعل ينتهي بـ⁨ing⁩، وبعد ⁨want⁩ و⁨decide⁩ و⁨hope⁩ نستخدم ⁨to⁩ والفعل المجرّد. يمكن أن يأتي بعد ⁨like⁩ و⁨love⁩ كلا التركيبين؛ فلا نعدّ أحدهما خطأ دون قيد واضح في السؤال. يأتي بعد ⁨would like⁩ تركيب ⁨to⁩ مع الفعل.",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "eng-a2-u08-l04-ex01",
+              "lesson_id": "eng-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Ask about enjoyment of museum visits.",
+              "options": [
+                "Do you enjoy visiting museums?",
+                "Yes, I enjoy learning about history.",
+                "Yes, I hope to book them tonight.",
+                "We enjoy listening to live music."
+              ],
+              "correct_answer": "Do you enjoy visiting museums?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "The expression matches the situation: Ask about enjoyment of museum visits.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل تستمتع بزيارة المتاحف؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨Do you enjoy visiting museums?⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "Do you enjoy visiting museums?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/abc531f6a11821ce40209d804ef740d953920b5d69513b18bece06288954bfc6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6e9c22109554f40bcd412fc9517f07c41452213c17ae3e470ab78b5db763d144.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I enjoy learning about history.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff8473b4286280d569ac642194adbd893d85b63207af15efc4e832a1570b0d78.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dba633fa788ee2f62764a54008e322f065075290816d2ba809c3727bb72f3631.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I hope to book them tonight.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/42b7aa1cd26778a7714e25162954de72943065040194423c2d96b5cd3bd2e148.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/56142583d42b1dcb9874b893e8c85190d5d5a273d1cae4af6ec8f37f4fc44339.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We enjoy listening to live music.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b04179c861a8dcd124cfc7d46ec2aaccdb4ac48bf73c20bea26ef6cdfd4fa033.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de9e14ecefa223211d8c0813b5b6868133b2168cb6aba887c64479ef79f10e4b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l04-ex02",
+              "lesson_id": "eng-a2-u08-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Shall we take the bus?",
+                "Yes, I want to see the new exhibition.",
+                "He wants to learn the guitar."
+              ],
+              "correct_answer": "Yes, I want to see the new exhibition.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/87733a40af5fd51185fb74b3ceae3cf8b05ad60145361c095c17a4c442d0faf5.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0117"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "The recording says: Yes, I want to see the new exhibition.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨Yes, I want to see the new exhibition.⁩"
+                },
+                "audio_text": "Yes, I want to see the new exhibition.",
+                "transcript": "Yes, I want to see the new exhibition.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/95bf828fc1245679e0d0347e3a35728d95a112e8ed066f95a49b4209897e5c56.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Yes, I want to see the new exhibition.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Shall we take the bus?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b3ce6c16421f4ab7e73592f03cc270ab360ddb06f3b80996ea471bdd0d11d003.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40ff8fba5abeae1c5253e9bb9a0dcbc0ea575e2ee386334b171794ffd08b9eee.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I want to see the new exhibition.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/87733a40af5fd51185fb74b3ceae3cf8b05ad60145361c095c17a4c442d0faf5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/95bf828fc1245679e0d0347e3a35728d95a112e8ed066f95a49b4209897e5c56.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "He wants to learn the guitar.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/244ee53a4a9897fe6bef1126b01b21edbece0b5bdc00e48348591b8cbb381538.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ed1ae504a758932283e85c507799b585ea270b9eb0767ab0f968fa79aaec2087.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l04-ex03",
+              "lesson_id": "eng-a2-u08-l04",
+              "type": "fill-blank",
+              "question": "Complete: Would you like ___ watch a film?",
+              "options": [
+                "to",
+                "for",
+                "at"
+              ],
+              "correct_answer": "to",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "Correct sentence: Would you like to watch a film?",
+                "ar": {
+                  "question": "أكمل: ⁨Would you like⁩ ___ ⁨watch a film?⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Would you like to watch a film?⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u08-l04-ex04",
+              "lesson_id": "eng-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Express a plan you hope to complete tonight.",
+              "options": [
+                "Shall we take the bus?",
+                "We enjoy listening to live music.",
+                "Yes, I hope to book them tonight."
+              ],
+              "correct_answer": "Yes, I hope to book them tonight.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0119"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "This sentence expresses: Express a plan you hope to complete tonight.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: نعم، آمل أن أحجزها الليلة.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: نعم، آمل أن أحجزها الليلة."
+                },
+                "option_audio": [
+                  {
+                    "text": "Shall we take the bus?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b3ce6c16421f4ab7e73592f03cc270ab360ddb06f3b80996ea471bdd0d11d003.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40ff8fba5abeae1c5253e9bb9a0dcbc0ea575e2ee386334b171794ffd08b9eee.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We enjoy listening to live music.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b04179c861a8dcd124cfc7d46ec2aaccdb4ac48bf73c20bea26ef6cdfd4fa033.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de9e14ecefa223211d8c0813b5b6868133b2168cb6aba887c64479ef79f10e4b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I hope to book them tonight.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/42b7aa1cd26778a7714e25162954de72943065040194423c2d96b5cd3bd2e148.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/56142583d42b1dcb9874b893e8c85190d5d5a273d1cae4af6ec8f37f4fc44339.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l04-ex05",
+              "lesson_id": "eng-a2-u08-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Do you enjoy visiting museums?",
+                "هل تستمتع بزيارة المتاحف؟",
+                "Yes, I want to see the new exhibition.",
+                "نعم، أريد مشاهدة المعرض الجديد.",
+                "Yes, I hope to book them tonight.",
+                "نعم، آمل أن أحجزها الليلة.",
+                "She decided to join the art class.",
+                "قرّرت الانضمام إلى درس الفنّ."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0114",
+                  "eng-a2-v0117",
+                  "eng-a2-v0119",
+                  "eng-a2-v0122"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Do you enjoy visiting museums?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/abc531f6a11821ce40209d804ef740d953920b5d69513b18bece06288954bfc6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6e9c22109554f40bcd412fc9517f07c41452213c17ae3e470ab78b5db763d144.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I want to see the new exhibition.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/87733a40af5fd51185fb74b3ceae3cf8b05ad60145361c095c17a4c442d0faf5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/95bf828fc1245679e0d0347e3a35728d95a112e8ed066f95a49b4209897e5c56.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, I hope to book them tonight.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/42b7aa1cd26778a7714e25162954de72943065040194423c2d96b5cd3bd2e148.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/56142583d42b1dcb9874b893e8c85190d5d5a273d1cae4af6ec8f37f4fc44339.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "She decided to join the art class.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fe9ea4dd7a05870c9bde7eca1c97cf8bfe89866cae1221a26d87dbf027a99d96.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/45b0beeb903dd235de1fca5b63ef47ea1ff2a3dbd4d02a18769d04182903322f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l04-ex06",
+              "lesson_id": "eng-a2-u08-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Would you like to watch a film?",
+                "Would you like to go on Saturday?",
+                "She decided to join the art class."
+              ],
+              "correct_answer": "She decided to join the art class.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fe9ea4dd7a05870c9bde7eca1c97cf8bfe89866cae1221a26d87dbf027a99d96.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0122"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "The speaker uses: She decided to join the art class.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨She decided to join the art class.⁩"
+                },
+                "audio_text": "She decided to join the art class.",
+                "transcript": "She decided to join the art class.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/45b0beeb903dd235de1fca5b63ef47ea1ff2a3dbd4d02a18769d04182903322f.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "She decided to join the art class.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Would you like to watch a film?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e032990bd9558d122171e0ee519a47275839016fff5d11c7afff574a224de1c0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0c34856e0dc6d9203cf61fe4189b75018a3dd8d563695c59af48c3d3cddbea79.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Would you like to go on Saturday?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8071734e21b12a9adbc7b01430b1bab75dd8c3386039296a8db86de3d4efd979.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1c399da12061f80c2bb1c0dac12a694ade244cb183ca1a2579a50c7fbed0276d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "She decided to join the art class.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fe9ea4dd7a05870c9bde7eca1c97cf8bfe89866cae1221a26d87dbf027a99d96.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/45b0beeb903dd235de1fca5b63ef47ea1ff2a3dbd4d02a18769d04182903322f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l04-ex07",
+              "lesson_id": "eng-a2-u08-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: I enjoy ___ about history.",
+              "options": [
+                "to learn",
+                "learn",
+                "learning"
+              ],
+              "correct_answer": "learning",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0117"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "Correct sentence: I enjoy learning about history.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨I enjoy⁩ ___ ⁨about history.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨I enjoy learning about history.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u08-l04-ex08",
+              "lesson_id": "eng-a2-u08-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: We",
+              "options": [
+                "decided",
+                "to",
+                "stay",
+                "until",
+                "the",
+                "end",
+                "We"
+              ],
+              "correct_answer": "We decided to stay until the end.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0128"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "The completed sentence is: We decided to stay until the end.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨We⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨We decided to stay until the end.⁩"
+                },
+                "word_order_tokens": [
+                  "We",
+                  "decided",
+                  "to",
+                  "stay",
+                  "until",
+                  "the",
+                  "end"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u08-l04-ex09",
+              "lesson_id": "eng-a2-u08-l04",
+              "type": "true-false",
+              "question": "Read “Do you enjoy visiting museums?”. It means: Report a woman's decision to join an art class.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "The target sentence means: Ask about enjoyment of museum visits.",
+                "ar": {
+                  "question": "اقرأ «⁨Do you enjoy visiting museums?⁩». معناها: قرّرت الانضمام إلى درس الفنّ.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل تستمتع بزيارة المتاحف؟"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u08-l04-ex10",
+              "lesson_id": "eng-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Ask whether all the work should be finished tonight.",
+              "options": [
+                "No, you shouldn't stay up too late.",
+                "I feel tired after work.",
+                "You should take a break.",
+                "Should I finish everything tonight?"
+              ],
+              "correct_answer": "Should I finish everything tonight?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0101"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd2",
+                "feedback": "The expression means: Ask whether all the work should be finished tonight.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل ينبغي أن أنهي كلّ شيء الليلة؟",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: هل ينبغي أن أنهي كلّ شيء الليلة؟"
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u08-l04-ex11",
+              "lesson_id": "eng-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Advise against a very late bedtime.",
+              "options": [
+                "I feel tired after work.",
+                "You should take a break.",
+                "Should I finish everything tonight?",
+                "No, you shouldn't stay up too late."
+              ],
+              "correct_answer": "No, you shouldn't stay up too late.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0102"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u08-cd3",
+                "feedback": "The expression means: Advise against a very late bedtime.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: لا، لا ينبغي أن تسهر كثيرًا.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: لا، لا ينبغي أن تسهر كثيرًا."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u08-l04-ex12",
+              "lesson_id": "eng-a2-u08-l04",
+              "type": "speak",
+              "question": "Say: We decided to stay until the end.",
+              "options": [
+                "We decided to stay until the end."
+              ],
+              "correct_answer": "We decided to stay until the end.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f142fcdc74c2f370d29f35e11add1821d7c8dfdbf3549f280c83ba44d6c1431d.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0128"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨We decided to stay until the end.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "We decided to stay until the end.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/df5e954718ad3c2a228fc215078e222ee2c22a347a4ec9e031af2f0a5f51d040.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "We decided to stay until the end.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "eng-a2-v0099",
+        "eng-a2-v0100",
+        "eng-a2-v0101",
+        "eng-a2-v0102"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "eng-a2-v0114",
+      "course_id": "english-a2",
+      "word": "Do you enjoy visiting museums?",
+      "translation": "Ask about enjoyment of museum visits.",
+      "translation_ar": "هل تستمتع بزيارة المتاحف؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Do you enjoy visiting museums?",
+      "example_translation": "Ask about enjoyment of museum visits.",
+      "example_translation_ar": "هل تستمتع بزيارة المتاحف؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/abc531f6a11821ce40209d804ef740d953920b5d69513b18bece06288954bfc6.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 114,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6e9c22109554f40bcd412fc9517f07c41452213c17ae3e470ab78b5db763d144.mp3"
+    },
+    {
+      "id": "eng-a2-v0115",
+      "course_id": "english-a2",
+      "word": "Yes, I enjoy learning about history.",
+      "translation": "Describe enjoyment of learning history.",
+      "translation_ar": "نعم، أستمتع بالتعلّم عن التاريخ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes, I enjoy learning about history.",
+      "example_translation": "Describe enjoyment of learning history.",
+      "example_translation_ar": "نعم، أستمتع بالتعلّم عن التاريخ.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff8473b4286280d569ac642194adbd893d85b63207af15efc4e832a1570b0d78.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 115,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dba633fa788ee2f62764a54008e322f065075290816d2ba809c3727bb72f3631.mp3"
+    },
+    {
+      "id": "eng-a2-v0116",
+      "course_id": "english-a2",
+      "word": "Would you like to go on Saturday?",
+      "translation": "Invite someone to visit on Saturday.",
+      "translation_ar": "هل تودّ الذهاب يوم السبت؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Would you like to go on Saturday?",
+      "example_translation": "Invite someone to visit on Saturday.",
+      "example_translation_ar": "هل تودّ الذهاب يوم السبت؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8071734e21b12a9adbc7b01430b1bab75dd8c3386039296a8db86de3d4efd979.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 116,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1c399da12061f80c2bb1c0dac12a694ade244cb183ca1a2579a50c7fbed0276d.mp3"
+    },
+    {
+      "id": "eng-a2-v0117",
+      "course_id": "english-a2",
+      "word": "Yes, I want to see the new exhibition.",
+      "translation": "Accept and express interest in the new exhibition.",
+      "translation_ar": "نعم، أريد مشاهدة المعرض الجديد.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes, I want to see the new exhibition.",
+      "example_translation": "Accept and express interest in the new exhibition.",
+      "example_translation_ar": "نعم، أريد مشاهدة المعرض الجديد.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/87733a40af5fd51185fb74b3ceae3cf8b05ad60145361c095c17a4c442d0faf5.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 117,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/95bf828fc1245679e0d0347e3a35728d95a112e8ed066f95a49b4209897e5c56.mp3"
+    },
+    {
+      "id": "eng-a2-v0118",
+      "course_id": "english-a2",
+      "word": "Do we need to book tickets?",
+      "translation": "Ask whether reservations are necessary.",
+      "translation_ar": "هل نحتاج إلى حجز تذاكر؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Do we need to book tickets?",
+      "example_translation": "Ask whether reservations are necessary.",
+      "example_translation_ar": "هل نحتاج إلى حجز تذاكر؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/834d89e827e944ca56ef575d4b1b85e2672e6bbfaeed4ee9a1506f491738d863.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 118,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8dc4d122189774aac7ff605159a99c3db01c34906bf546573ed38284ce46a837.mp3"
+    },
+    {
+      "id": "eng-a2-v0119",
+      "course_id": "english-a2",
+      "word": "Yes, I hope to book them tonight.",
+      "translation": "Express a plan you hope to complete tonight.",
+      "translation_ar": "نعم، آمل أن أحجزها الليلة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes, I hope to book them tonight.",
+      "example_translation": "Express a plan you hope to complete tonight.",
+      "example_translation_ar": "نعم، آمل أن أحجزها الليلة.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/42b7aa1cd26778a7714e25162954de72943065040194423c2d96b5cd3bd2e148.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 119,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/56142583d42b1dcb9874b893e8c85190d5d5a273d1cae4af6ec8f37f4fc44339.mp3"
+    },
+    {
+      "id": "eng-a2-v0120",
+      "course_id": "english-a2",
+      "word": "Shall we take the bus?",
+      "translation": "Suggest travelling by bus.",
+      "translation_ar": "هل نستقلّ الحافلة؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Shall we take the bus?",
+      "example_translation": "Suggest travelling by bus.",
+      "example_translation_ar": "هل نستقلّ الحافلة؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b3ce6c16421f4ab7e73592f03cc270ab360ddb06f3b80996ea471bdd0d11d003.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 120,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40ff8fba5abeae1c5253e9bb9a0dcbc0ea575e2ee386334b171794ffd08b9eee.mp3"
+    },
+    {
+      "id": "eng-a2-v0121",
+      "course_id": "english-a2",
+      "word": "Yes, I want to avoid driving there.",
+      "translation": "Explain a wish not to drive to that place.",
+      "translation_ar": "نعم، أريد تجنّب القيادة إلى هناك.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes, I want to avoid driving there.",
+      "example_translation": "Explain a wish not to drive to that place.",
+      "example_translation_ar": "نعم، أريد تجنّب القيادة إلى هناك.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ce3a873b19510f671c938633ad276e0d4e7ea2b3fb513123b38ba1f9a667633f.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 121,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/29b996e530a48e505cb970ffecda6c5d7515db68d7f60378d4dd65a35f36eb23.mp3"
+    },
+    {
+      "id": "eng-a2-v0122",
+      "course_id": "english-a2",
+      "word": "She decided to join the art class.",
+      "translation": "Report a woman's decision to join an art class.",
+      "translation_ar": "قرّرت الانضمام إلى درس الفنّ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "She decided to join the art class.",
+      "example_translation": "Report a woman's decision to join an art class.",
+      "example_translation_ar": "قرّرت الانضمام إلى درس الفنّ.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/fe9ea4dd7a05870c9bde7eca1c97cf8bfe89866cae1221a26d87dbf027a99d96.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 122,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/45b0beeb903dd235de1fca5b63ef47ea1ff2a3dbd4d02a18769d04182903322f.mp3"
+    },
+    {
+      "id": "eng-a2-v0123",
+      "course_id": "english-a2",
+      "word": "We enjoy listening to live music.",
+      "translation": "Describe enjoyment of live performances.",
+      "translation_ar": "نستمتع بالاستماع إلى الموسيقى الحيّة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "We enjoy listening to live music.",
+      "example_translation": "Describe enjoyment of live performances.",
+      "example_translation_ar": "نستمتع بالاستماع إلى الموسيقى الحيّة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b04179c861a8dcd124cfc7d46ec2aaccdb4ac48bf73c20bea26ef6cdfd4fa033.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 123,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/de9e14ecefa223211d8c0813b5b6868133b2168cb6aba887c64479ef79f10e4b.mp3"
+    },
+    {
+      "id": "eng-a2-v0124",
+      "course_id": "english-a2",
+      "word": "He wants to learn the guitar.",
+      "translation": "Describe a man's wish to learn an instrument.",
+      "translation_ar": "يريد تعلّم العزف على الغيتار.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "He wants to learn the guitar.",
+      "example_translation": "Describe a man's wish to learn an instrument.",
+      "example_translation_ar": "يريد تعلّم العزف على الغيتار.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/244ee53a4a9897fe6bef1126b01b21edbece0b5bdc00e48348591b8cbb381538.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 124,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ed1ae504a758932283e85c507799b585ea270b9eb0767ab0f968fa79aaec2087.mp3"
+    },
+    {
+      "id": "eng-a2-v0125",
+      "course_id": "english-a2",
+      "word": "They hope to meet the artist.",
+      "translation": "Describe a group's hope of meeting an artist.",
+      "translation_ar": "يأملون لقاء الفنّان.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "They hope to meet the artist.",
+      "example_translation": "Describe a group's hope of meeting an artist.",
+      "example_translation_ar": "يأملون لقاء الفنّان.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ccbecf2869d401fa663c4df3fdd80868730461950b773ee3b8a7e492abf74614.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 125,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/666ccd569187b64211e728ddbf16eb918800fde0fa84492af13dc7faa532773d.mp3"
+    },
+    {
+      "id": "eng-a2-v0126",
+      "course_id": "english-a2",
+      "word": "I avoid buying tickets at the door.",
+      "translation": "Describe avoiding last-minute ticket purchases at the entrance.",
+      "translation_ar": "أتجنّب شراء التذاكر عند الباب.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I avoid buying tickets at the door.",
+      "example_translation": "Describe avoiding last-minute ticket purchases at the entrance.",
+      "example_translation_ar": "أتجنّب شراء التذاكر عند الباب.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6d384f81400898a6afb6cef232983dcc95d0557dc69f5f8f0fb70c621969fb38.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 126,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a78dd490af72f3e2a6a13aa52d58cb90913aa4fb7bd539d7789d5eafea33bc85.mp3"
+    },
+    {
+      "id": "eng-a2-v0127",
+      "course_id": "english-a2",
+      "word": "Would you like to watch a film?",
+      "translation": "Invite someone to watch a film.",
+      "translation_ar": "هل تودّ مشاهدة فيلم؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Would you like to watch a film?",
+      "example_translation": "Invite someone to watch a film.",
+      "example_translation_ar": "هل تودّ مشاهدة فيلم؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/e032990bd9558d122171e0ee519a47275839016fff5d11c7afff574a224de1c0.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 127,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/0c34856e0dc6d9203cf61fe4189b75018a3dd8d563695c59af48c3d3cddbea79.mp3"
+    },
+    {
+      "id": "eng-a2-v0128",
+      "course_id": "english-a2",
+      "word": "We decided to stay until the end.",
+      "translation": "Report a decision to remain for the whole event.",
+      "translation_ar": "قرّرنا البقاء حتى النهاية.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "We decided to stay until the end.",
+      "example_translation": "Report a decision to remain for the whole event.",
+      "example_translation_ar": "قرّرنا البقاء حتى النهاية.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/f142fcdc74c2f370d29f35e11add1821d7c8dfdbf3549f280c83ba44d6c1431d.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 128,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/df5e954718ad3c2a228fc215078e222ee2c22a347a4ec9e031af2f0a5f51d040.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "eng-a2-u08-gb",
+    "unit_id": "eng-a2-u08",
+    "title": "Leisure and Culture — A2",
+    "title_ar": "الترفيه والثقافة — A2",
+    "grammar_notes": "Enjoy and avoid are followed by -ing. Want, decide and hope are followed by to + base verb. Like and love can be followed by -ing or a to-infinitive, so do not treat one of those two grammatical alternatives as wrong without a clear task constraint. Would like takes a to-infinitive.\n\nExamples\nYes, I enjoy learning about history. — Describe enjoyment of learning history. — نعم، أستمتع بالتعلّم عن التاريخ.\nYes, I want to see the new exhibition. — Accept and express interest in the new exhibition. — نعم، أريد مشاهدة المعرض الجديد.\nShe decided to join the art class. — Report a woman's decision to join an art class. — قرّرت الانضمام إلى درس الفنّ.\nWe enjoy listening to live music. — Describe enjoyment of live performances. — نستمتع بالاستماع إلى الموسيقى الحيّة.\nI avoid buying tickets at the door. — Describe avoiding last-minute ticket purchases at the entrance. — أتجنّب شراء التذاكر عند الباب.\nWe decided to stay until the end. — Report a decision to remain for the whole event. — قرّرنا البقاء حتى النهاية.\n\nPractice tip\nUse the situation and the speaker’s intention to choose the form. Read the complete sentence before answering.",
+    "grammar_notes_ar": "يأتي بعد ⁨enjoy⁩ و⁨avoid⁩ فعل ينتهي بـ⁨ing⁩، وبعد ⁨want⁩ و⁨decide⁩ و⁨hope⁩ نستخدم ⁨to⁩ والفعل المجرّد. يمكن أن يأتي بعد ⁨like⁩ و⁨love⁩ كلا التركيبين؛ فلا نعدّ أحدهما خطأ دون قيد واضح في السؤال. يأتي بعد ⁨would like⁩ تركيب ⁨to⁩ مع الفعل.\n\nأمثلة\n⁨Yes, I enjoy learning about history.⁩ — نعم، أستمتع بالتعلّم عن التاريخ.\n⁨Yes, I want to see the new exhibition.⁩ — نعم، أريد مشاهدة المعرض الجديد.\n⁨She decided to join the art class.⁩ — قرّرت الانضمام إلى درس الفنّ.\n⁨We enjoy listening to live music.⁩ — نستمتع بالاستماع إلى الموسيقى الحيّة.\n⁨I avoid buying tickets at the door.⁩ — أتجنّب شراء التذاكر عند الباب.\n⁨We decided to stay until the end.⁩ — قرّرنا البقاء حتى النهاية.\n\nللتدرّب\nاستعن بالموقف وقصد المتحدّث لاختيار الصيغة. اقرأ الجملة كاملة قبل الإجابة.",
+    "key_phrases": [
+      {
+        "phrase": "Do you enjoy visiting museums?",
+        "translation": "Ask about enjoyment of museum visits.",
+        "translation_ar": "هل تستمتع بزيارة المتاحف؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/abc531f6a11821ce40209d804ef740d953920b5d69513b18bece06288954bfc6.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6e9c22109554f40bcd412fc9517f07c41452213c17ae3e470ab78b5db763d144.mp3"
+      },
+      {
+        "phrase": "Yes, I enjoy learning about history.",
+        "translation": "Describe enjoyment of learning history.",
+        "translation_ar": "نعم، أستمتع بالتعلّم عن التاريخ.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff8473b4286280d569ac642194adbd893d85b63207af15efc4e832a1570b0d78.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dba633fa788ee2f62764a54008e322f065075290816d2ba809c3727bb72f3631.mp3"
+      },
+      {
+        "phrase": "Would you like to go on Saturday?",
+        "translation": "Invite someone to visit on Saturday.",
+        "translation_ar": "هل تودّ الذهاب يوم السبت؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8071734e21b12a9adbc7b01430b1bab75dd8c3386039296a8db86de3d4efd979.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1c399da12061f80c2bb1c0dac12a694ade244cb183ca1a2579a50c7fbed0276d.mp3"
+      },
+      {
+        "phrase": "Yes, I want to see the new exhibition.",
+        "translation": "Accept and express interest in the new exhibition.",
+        "translation_ar": "نعم، أريد مشاهدة المعرض الجديد.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/87733a40af5fd51185fb74b3ceae3cf8b05ad60145361c095c17a4c442d0faf5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/95bf828fc1245679e0d0347e3a35728d95a112e8ed066f95a49b4209897e5c56.mp3"
+      },
+      {
+        "phrase": "Do we need to book tickets?",
+        "translation": "Ask whether reservations are necessary.",
+        "translation_ar": "هل نحتاج إلى حجز تذاكر؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/834d89e827e944ca56ef575d4b1b85e2672e6bbfaeed4ee9a1506f491738d863.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8dc4d122189774aac7ff605159a99c3db01c34906bf546573ed38284ce46a837.mp3"
+      },
+      {
+        "phrase": "Yes, I hope to book them tonight.",
+        "translation": "Express a plan you hope to complete tonight.",
+        "translation_ar": "نعم، آمل أن أحجزها الليلة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/42b7aa1cd26778a7714e25162954de72943065040194423c2d96b5cd3bd2e148.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/56142583d42b1dcb9874b893e8c85190d5d5a273d1cae4af6ec8f37f4fc44339.mp3"
+      },
+      {
+        "phrase": "Shall we take the bus?",
+        "translation": "Suggest travelling by bus.",
+        "translation_ar": "هل نستقلّ الحافلة؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b3ce6c16421f4ab7e73592f03cc270ab360ddb06f3b80996ea471bdd0d11d003.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40ff8fba5abeae1c5253e9bb9a0dcbc0ea575e2ee386334b171794ffd08b9eee.mp3"
+      },
+      {
+        "phrase": "Yes, I want to avoid driving there.",
+        "translation": "Explain a wish not to drive to that place.",
+        "translation_ar": "نعم، أريد تجنّب القيادة إلى هناك.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ce3a873b19510f671c938633ad276e0d4e7ea2b3fb513123b38ba1f9a667633f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/29b996e530a48e505cb970ffecda6c5d7515db68d7f60378d4dd65a35f36eb23.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "Do you enjoy visiting museums?",
+        "translation": "هل تستمتع بزيارة المتاحف؟",
+        "translation_ar": "هل تستمتع بزيارة المتاحف؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/abc531f6a11821ce40209d804ef740d953920b5d69513b18bece06288954bfc6.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6e9c22109554f40bcd412fc9517f07c41452213c17ae3e470ab78b5db763d144.mp3"
+      },
+      {
+        "phrase": "Yes, I enjoy learning about history.",
+        "translation": "نعم، أستمتع بالتعلّم عن التاريخ.",
+        "translation_ar": "نعم، أستمتع بالتعلّم عن التاريخ.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff8473b4286280d569ac642194adbd893d85b63207af15efc4e832a1570b0d78.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/dba633fa788ee2f62764a54008e322f065075290816d2ba809c3727bb72f3631.mp3"
+      },
+      {
+        "phrase": "Would you like to go on Saturday?",
+        "translation": "هل تودّ الذهاب يوم السبت؟",
+        "translation_ar": "هل تودّ الذهاب يوم السبت؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8071734e21b12a9adbc7b01430b1bab75dd8c3386039296a8db86de3d4efd979.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1c399da12061f80c2bb1c0dac12a694ade244cb183ca1a2579a50c7fbed0276d.mp3"
+      },
+      {
+        "phrase": "Yes, I want to see the new exhibition.",
+        "translation": "نعم، أريد مشاهدة المعرض الجديد.",
+        "translation_ar": "نعم، أريد مشاهدة المعرض الجديد.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/87733a40af5fd51185fb74b3ceae3cf8b05ad60145361c095c17a4c442d0faf5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/95bf828fc1245679e0d0347e3a35728d95a112e8ed066f95a49b4209897e5c56.mp3"
+      },
+      {
+        "phrase": "Do we need to book tickets?",
+        "translation": "هل نحتاج إلى حجز تذاكر؟",
+        "translation_ar": "هل نحتاج إلى حجز تذاكر؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/834d89e827e944ca56ef575d4b1b85e2672e6bbfaeed4ee9a1506f491738d863.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8dc4d122189774aac7ff605159a99c3db01c34906bf546573ed38284ce46a837.mp3"
+      },
+      {
+        "phrase": "Yes, I hope to book them tonight.",
+        "translation": "نعم، آمل أن أحجزها الليلة.",
+        "translation_ar": "نعم، آمل أن أحجزها الليلة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/42b7aa1cd26778a7714e25162954de72943065040194423c2d96b5cd3bd2e148.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/56142583d42b1dcb9874b893e8c85190d5d5a273d1cae4af6ec8f37f4fc44339.mp3"
+      },
+      {
+        "phrase": "Shall we take the bus?",
+        "translation": "هل نستقلّ الحافلة؟",
+        "translation_ar": "هل نستقلّ الحافلة؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b3ce6c16421f4ab7e73592f03cc270ab360ddb06f3b80996ea471bdd0d11d003.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40ff8fba5abeae1c5253e9bb9a0dcbc0ea575e2ee386334b171794ffd08b9eee.mp3"
+      },
+      {
+        "phrase": "Yes, I want to avoid driving there.",
+        "translation": "نعم، أريد تجنّب القيادة إلى هناك.",
+        "translation_ar": "نعم، أريد تجنّب القيادة إلى هناك.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ce3a873b19510f671c938633ad276e0d4e7ea2b3fb513123b38ba1f9a667633f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/29b996e530a48e505cb970ffecda6c5d7515db68d7f60378d4dd65a35f36eb23.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "title": "Leisure and Culture",
+        "text": "Connect the new pattern with familiar everyday language."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "title": "الترفيه والثقافة",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ],
+    "asset_attribution": {
+      "provider": "Microsoft Corporation — Fluent UI Emoji",
+      "licence": "MIT",
+      "source": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Artist%20palette/3D/artist_palette_3d.png"
+    }
+  },
+  "story": {
+    "id": "read-eng-a2-u08-01",
+    "title": "Leisure and Culture: A Practical Conversation",
+    "title_ar": "الترفيه والثقافة: حوار عمليّ",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+    "cast": [
+      {
+        "name": "Sara",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "name": "Alex",
+        "age": 45,
+        "voice_index": 1,
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-eng-a2-u08-01-ln01",
+        "speaker": "Sara",
+        "text": "Do you enjoy visiting museums?",
+        "translation": "هل تستمتع بزيارة المتاحف؟",
+        "translation_en": "Ask about enjoyment of museum visits.",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/abc531f6a11821ce40209d804ef740d953920b5d69513b18bece06288954bfc6.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6e9c22109554f40bcd412fc9517f07c41452213c17ae3e470ab78b5db763d144.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u08-01-ln02",
+        "speaker": "Alex",
+        "text": "Yes, I enjoy learning about history.",
+        "translation": "نعم، أستمتع بالتعلّم عن التاريخ.",
+        "translation_en": "Describe enjoyment of learning history.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/ff8473b4286280d569ac642194adbd893d85b63207af15efc4e832a1570b0d78.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/dba633fa788ee2f62764a54008e322f065075290816d2ba809c3727bb72f3631.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      },
+      {
+        "id": "read-eng-a2-u08-01-ln03",
+        "speaker": "Sara",
+        "text": "Would you like to go on Saturday?",
+        "translation": "هل تودّ الذهاب يوم السبت؟",
+        "translation_en": "Invite someone to visit on Saturday.",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8071734e21b12a9adbc7b01430b1bab75dd8c3386039296a8db86de3d4efd979.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1c399da12061f80c2bb1c0dac12a694ade244cb183ca1a2579a50c7fbed0276d.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u08-01-ln04",
+        "speaker": "Alex",
+        "text": "Yes, I want to see the new exhibition.",
+        "translation": "نعم، أريد مشاهدة المعرض الجديد.",
+        "translation_en": "Accept and express interest in the new exhibition.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/87733a40af5fd51185fb74b3ceae3cf8b05ad60145361c095c17a4c442d0faf5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/95bf828fc1245679e0d0347e3a35728d95a112e8ed066f95a49b4209897e5c56.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      },
+      {
+        "id": "read-eng-a2-u08-01-ln05",
+        "speaker": "Sara",
+        "text": "Do we need to book tickets?",
+        "translation": "هل نحتاج إلى حجز تذاكر؟",
+        "translation_en": "Ask whether reservations are necessary.",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/834d89e827e944ca56ef575d4b1b85e2672e6bbfaeed4ee9a1506f491738d863.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8dc4d122189774aac7ff605159a99c3db01c34906bf546573ed38284ce46a837.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u08-01-ln06",
+        "speaker": "Alex",
+        "text": "Yes, I hope to book them tonight.",
+        "translation": "نعم، آمل أن أحجزها الليلة.",
+        "translation_en": "Express a plan you hope to complete tonight.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/42b7aa1cd26778a7714e25162954de72943065040194423c2d96b5cd3bd2e148.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/56142583d42b1dcb9874b893e8c85190d5d5a273d1cae4af6ec8f37f4fc44339.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      },
+      {
+        "id": "read-eng-a2-u08-01-ln07",
+        "speaker": "Sara",
+        "text": "Shall we take the bus?",
+        "translation": "هل نستقلّ الحافلة؟",
+        "translation_en": "Suggest travelling by bus.",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b3ce6c16421f4ab7e73592f03cc270ab360ddb06f3b80996ea471bdd0d11d003.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40ff8fba5abeae1c5253e9bb9a0dcbc0ea575e2ee386334b171794ffd08b9eee.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u08-01-ln08",
+        "speaker": "Alex",
+        "text": "Yes, I want to avoid driving there.",
+        "translation": "نعم، أريد تجنّب القيادة إلى هناك.",
+        "translation_en": "Explain a wish not to drive to that place.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/ce3a873b19510f671c938633ad276e0d4e7ea2b3fb513123b38ba1f9a667633f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/29b996e530a48e505cb970ffecda6c5d7515db68d7f60378d4dd65a35f36eb23.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      }
+    ],
+    "questions": [
+      {
+        "en": "What does Alex say in line 2?",
+        "ar": "ماذا يقول Alex في السطر 2؟",
+        "options_en": [
+          "Describe enjoyment of learning history.",
+          "Accept and express interest in the new exhibition.",
+          "Express a plan you hope to complete tonight."
+        ],
+        "options_ar": [
+          "نعم، أستمتع بالتعلّم عن التاريخ.",
+          "نعم، أريد مشاهدة المعرض الجديد.",
+          "نعم، آمل أن أحجزها الليلة."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "What does Alex say in line 4?",
+        "ar": "ماذا يقول Alex في السطر 4؟",
+        "options_en": [
+          "Express a plan you hope to complete tonight.",
+          "Explain a wish not to drive to that place.",
+          "Accept and express interest in the new exhibition."
+        ],
+        "options_ar": [
+          "نعم، آمل أن أحجزها الليلة.",
+          "نعم، أريد تجنّب القيادة إلى هناك.",
+          "نعم، أريد مشاهدة المعرض الجديد."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "What does Alex say in line 8?",
+        "ar": "ماذا يقول Alex في السطر 8؟",
+        "options_en": [
+          "Accept and express interest in the new exhibition.",
+          "Explain a wish not to drive to that place.",
+          "Describe enjoyment of learning history."
+        ],
+        "options_ar": [
+          "نعم، أريد مشاهدة المعرض الجديد.",
+          "نعم، أريد تجنّب القيادة إلى هناك.",
+          "نعم، أستمتع بالتعلّم عن التاريخ."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 8 full lesson sequence",
+    "planned_units": 12,
+    "published_units_after_release": 8,
+    "full_level_complete": false,
+    "completion_scope": "Planned Daybook curriculum; not an external proficiency certification",
+    "planned_unit_sequence_complete": false,
+    "review_gates_pending": [
+      "independent language and level review",
+      "native Arabic review",
+      "human pronunciation review",
+      "complete device walkthrough"
+    ]
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false
+  },
+  "audio_policy": {
+    "primary_voice": "XrExE9yKIg1WjnnlVkGX",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

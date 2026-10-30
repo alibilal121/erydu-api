@@ -1,3 +1,5 @@
+// This suite isolates content localization; auth behavior is covered by authGuard.test.js.
+jest.mock('../middleware/auth', () => (req, res, next) => { req.user = { userId: 1, role: 'admin' }; next(); });
 jest.mock('fs', () => ({ ...jest.requireActual('fs'), mkdirSync: jest.fn() }));
 jest.mock('../config/database', () => ({ query: jest.fn() }));
 const express = require('express');

@@ -7,6 +7,7 @@
  */
 
 const nodemailer = require('nodemailer');
+const { renderEmail } = require('./emailDesign');
 const db = require('../config/database');
 const EmailSettingsService = require('./emailSettingsService');
 const EmailTemplateService = require('./emailTemplateService');
@@ -75,7 +76,7 @@ class MailService {
         from: s.smtpFrom,
         to,
         subject,
-        html,
+        html: renderEmail(html),
       });
       console.log(`📧 Sent: ${subject} → ${to} (${info.messageId})`);
       await logSend(userId, to, subject, type, { sent: true, messageId: info.messageId });

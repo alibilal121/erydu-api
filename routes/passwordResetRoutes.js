@@ -45,11 +45,11 @@ router.post('/forgot', passwordResetLimiter, async (req, res) => {
       [u.id, hashToken(token), expiresAt]
     );
 
-    await Mail.sendPasswordReset(email, u.username, token, u.id);
+    setImmediate(() => Mail.sendPasswordReset(email, u.username, token, u.id).catch(() => {}));
     res.json({ success: true });
   } catch (e) {
     console.error('forgot:', e);
-    res.status(500).json({ error: e.message });
+    res.status(e.status || 500).json({ error: e.message });
   }
 });
 
@@ -62,17 +62,18 @@ router.get('/verify/:token', async (req, res) => {
       [hashToken(req.params.token)]
     );
     res.json({ valid: rows.length > 0 });
-  } catch (e) { res.status(500).json({ error: e.message }); }
+  } catch (e) { res.status(e.status || 500).json({ error: e.message }); }
 });
 
 // Reset password
 router.post('/reset', resetSubmitLimiter, async (req, res) => {
   try {
     const { token, password } = req.body;
-    if (!token || !password || password.length < 6) {
-      return res.status(400).json({ error: 'token + password (min 6) required' });
+    if (!token || typeof password !== 'string') {
+      return res.status(400).json({ error: 'token and password required' });
     }
 
+    require('../services/passwordPolicy').validateNewPassword(password);
     const [rows] = await db.query(
       `SELECT id, user_id FROM password_resets
        WHERE token = ? AND expires_at > NOW() AND used = FALSE`,
@@ -103,7 +104,7 @@ router.post('/reset', resetSubmitLimiter, async (req, res) => {
     }
 
     res.json({ success: true });
-  } catch (e) { res.status(500).json({ error: e.message }); }
+  } catch (e) { res.status(e.status || 500).json({ error: e.message }); }
 });
 
 module.exports = router;

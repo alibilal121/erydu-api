@@ -16,8 +16,8 @@ const PLAIN = new Set(['heading', 'paragraph', 'divider', 'custom.image', 'custo
 
 function main() {
   const file = process.argv[2];
+  const lecture = process.argv.includes('--lecture'); // lecture/reference only: no practice games required
   if (!file) { console.error('usage: node scripts/audit-school-lesson.js <lesson.json>'); process.exit(2); }
-  const lecture = process.argv.includes('--lecture'); // lecture-only lesson: no practice blocks expected
   const fails = []; const warns = [];
   let j;
   try { j = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { console.log(`FAIL  not valid JSON: ${e.message}`); process.exit(1); }
@@ -27,8 +27,7 @@ function main() {
   const interactive = Object.keys(types).filter((t) => !PLAIN.has(t));
   const L = j.layout || {}; const html = L.html || ''; const css = L.css || '';
   // Quality bar (gold lesson: 19 blocks, 17 interactive types, hero, objectives, closing question)
-  if (lecture) { if (blocks.length < 3) fails.push(`only ${blocks.length} blocks`); }
-  else if (blocks.length < 12) fails.push(`only ${blocks.length} blocks (bar: at least 12; gold lesson has 19)`);
+  if (blocks.length < 12) fails.push(`only ${blocks.length} blocks (bar: at least 12; gold lesson has 19)`);
   if (!lecture && interactive.length < 6) fails.push(`only ${interactive.length} distinct interactive block types (bar: at least 6; gold lesson has 16)`);
   if (!lecture && !blocks.some((b) => b.type === 'custom.callout')) warns.push('no callout block (the gold lesson opens with a hook question)');
   if (!html) fails.push('no layout.html');
@@ -37,7 +36,11 @@ function main() {
     if (!/<h2\b/i.test(html)) warns.push('layout has no section headings');
     const ph = [...html.matchAll(/data-block="([^"]+)"/g)].map((m) => m[1]); const ids = new Set(blocks.map((b) => b.id));
     ph.filter((i) => !ids.has(i)).forEach((i) => fails.push(`layout places block "${i}" which does not exist`));
-    blocks.filter((b) => !ph.includes(b.id)).forEach((b) => warns.push(`block "${b.id}" (${b.type}) is not placed in the layout`));
+    // Scanned/illustrated page assets may be laid out as real <img> tags;
+    // corresponding image blocks remain as a fallback if the custom layout fails.
+    blocks.filter((b) => !ph.includes(b.id) &&
+      !(b.type === 'custom.image' && b.props && b.props.url && html.includes(b.props.url))
+    ).forEach((b) => warns.push(`block "${b.id}" (${b.type}) is not placed in the layout`));
   }
   if (!css) fails.push('no layout.css');
   else {

@@ -144,18 +144,19 @@ router.get('/books/:id/preview', wrap(async (req, res) => {
 router.get('/books/:id/lessons/:lessonId', auth, wrap(async (req, res) => {
   const r = await svc.getReadableLesson(req.user.userId, req.params.id, req.params.lessonId);
   if (r.error === 'not_found') return res.status(404).json({ error: 'Lesson not found' });
-  if (r.error === 'locked') return res.status(403).json({ error: 'Get this book to read this lesson', code: 'BOOK_NOT_OWNED' });
+  if (r.error === 'locked') return res.status(403).json({ error: 'Add this book or upgrade to Pro to read this lesson', code: 'BOOK_NOT_OWNED' });
   res.json(r);
 }));
 
 // ── Reader: the file behind a PDF / EPUB / text lesson (same access rule as the lesson; Range requests work) ──
 router.get('/books/:id/lessons/:lessonId/file', auth, wrap(async (req, res) => {
   const f = await svc.getLessonFile(req.user.userId, req.params.id, req.params.lessonId);
-  if (f.error === 'locked') return res.status(403).json({ error: 'Get this book to read this lesson', code: 'BOOK_NOT_OWNED' });
+  if (f.error === 'locked') return res.status(403).json({ error: 'Add this book or upgrade to Pro to read this lesson', code: 'BOOK_NOT_OWNED' });
   if (f.error) return res.status(404).json({ error: 'File not found' });
   res.setHeader('Content-Type', f.type);
   res.setHeader('X-Content-Type-Options', 'nosniff');
-  res.setHeader('Cache-Control', 'private, max-age=3600');
+  // Files behind Pro should be reauthorized on every new request.
+  res.setHeader('Cache-Control', 'private, no-store');
   res.setHeader('Content-Disposition', 'inline');
   res.sendFile(f.path, { dotfiles: 'deny' }, (err) => {
     if (err && !res.headersSent) res.status(err.statusCode === 404 || err.code === 'ENOENT' ? 404 : 500).json({ error: 'File not available' });

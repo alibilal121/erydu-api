@@ -1,0 +1,1555 @@
+[
+  {
+    "type": "update",
+    "table": "courses",
+    "id": "spanish-a2",
+    "row": {
+      "description": "Continue learning with everyday situations. Units 1–10 are available; later units are in preparation.",
+      "description_ar": "الوحدات من 1 إلى 10 متاحة، وبقيّة الوحدات قيد الإعداد."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "units",
+    "row": {
+      "id": "spa-a2-u10",
+      "course_id": "spanish-a2",
+      "title": "Tomorrow and Plans",
+      "title_ar": "الغد والخطط",
+      "title_target": "Tomorrow and Plans",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 10,
+      "vocab_count": 15
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0136",
+      "course_id": "spanish-a2",
+      "word": "¿Qué vas a hacer el viernes?",
+      "translation": "What are you going to do on Friday?",
+      "translation_ar": "ماذا ستفعل يوم الجمعة؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Qué vas a hacer el viernes?",
+      "example_translation": "What are you going to do on Friday?",
+      "example_translation_ar": "ماذا ستفعل يوم الجمعة؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/71d060a1bda165485d9649530c951230837382c1d3094621eeec13cfede0b794.mp3",
+      "order_number": 136,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0137",
+      "course_id": "spanish-a2",
+      "word": "Voy a visitar a mis padres.",
+      "translation": "I am going to visit my parents.",
+      "translation_ar": "سأزور والديّ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Voy a visitar a mis padres.",
+      "example_translation": "I am going to visit my parents.",
+      "example_translation_ar": "سأزور والديّ.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c7875b217b56bb149171533e9a8815376a3149fc4a636c10b7a04bf4726a97ae.mp3",
+      "order_number": 137,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0138",
+      "course_id": "spanish-a2",
+      "word": "¿Cómo piensas ir?",
+      "translation": "How do you intend to go?",
+      "translation_ar": "كيف تنوي الذهاب؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Cómo piensas ir?",
+      "example_translation": "How do you intend to go?",
+      "example_translation_ar": "كيف تنوي الذهاب؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ebfa4603848aa1e5f9b4cf7e2699cd44ad934017185cbb56686c18d6083c7621.mp3",
+      "order_number": 138,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0139",
+      "course_id": "spanish-a2",
+      "word": "Pienso ir en tren.",
+      "translation": "I intend to go by train.",
+      "translation_ar": "أنوي الذهاب بالقطار.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Pienso ir en tren.",
+      "example_translation": "I intend to go by train.",
+      "example_translation_ar": "أنوي الذهاب بالقطار.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4c16a51dc9ea2b78201fbef1fd92366b7f2bb7b4dbfe0deab6c037c004c34175.mp3",
+      "order_number": 139,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0140",
+      "course_id": "spanish-a2",
+      "word": "¿Vas a volver el mismo día?",
+      "translation": "Are you going to return the same day?",
+      "translation_ar": "هل ستعود في اليوم نفسه؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Vas a volver el mismo día?",
+      "example_translation": "Are you going to return the same day?",
+      "example_translation_ar": "هل ستعود في اليوم نفسه؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/41da8039a089c2af21018e885494bc088659c9061c395971a3fdefa6e074a12d.mp3",
+      "order_number": 140,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0141",
+      "course_id": "spanish-a2",
+      "word": "Sí, llegaré a casa por la noche.",
+      "translation": "Yes, I will arrive home at night.",
+      "translation_ar": "نعم، سأصل إلى البيت ليلًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sí, llegaré a casa por la noche.",
+      "example_translation": "Yes, I will arrive home at night.",
+      "example_translation_ar": "نعم، سأصل إلى البيت ليلًا.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fabb895d6b11f0bd2dd161bf0f789173a101b5ed78982e93b9a13a00e672055e.mp3",
+      "order_number": 141,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0142",
+      "course_id": "spanish-a2",
+      "word": "¿Me llamarás desde la estación?",
+      "translation": "Will you call me from the station?",
+      "translation_ar": "هل ستتّصل بي من المحطّة؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Me llamarás desde la estación?",
+      "example_translation": "Will you call me from the station?",
+      "example_translation_ar": "هل ستتّصل بي من المحطّة؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9df0caef206bddeb7b0171b6982c2acc1fc67f8bf3d548dd2d7357835aba1a5f.mp3",
+      "order_number": 142,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0143",
+      "course_id": "spanish-a2",
+      "word": "Sí, te llamaré desde la estación.",
+      "translation": "Yes, I will call you from the station.",
+      "translation_ar": "نعم، سأتّصل بك من المحطّة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sí, te llamaré desde la estación.",
+      "example_translation": "Yes, I will call you from the station.",
+      "example_translation_ar": "نعم، سأتّصل بك من المحطّة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5476e92f7862a7aba241e32964df3e3c356a9e1bfd131fe048bbbfdd323fd003.mp3",
+      "order_number": 143,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0144",
+      "course_id": "spanish-a2",
+      "word": "Vamos a comprar los billetes hoy.",
+      "translation": "We are going to buy the tickets today.",
+      "translation_ar": "سنشتري التذاكر اليوم.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Vamos a comprar los billetes hoy.",
+      "example_translation": "We are going to buy the tickets today.",
+      "example_translation_ar": "سنشتري التذاكر اليوم.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/53cf9b0eb59b1deb6eff46d02225de4f40d8ef77325bc5071f7a0b96e5b167e3.mp3",
+      "order_number": 144,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0145",
+      "course_id": "spanish-a2",
+      "word": "Mañana tendré más tiempo.",
+      "translation": "Tomorrow I will have more time.",
+      "translation_ar": "سيكون لديّ وقت أكثر غدًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Mañana tendré más tiempo.",
+      "example_translation": "Tomorrow I will have more time.",
+      "example_translation_ar": "سيكون لديّ وقت أكثر غدًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbb542dfccde5752b383fb4fdb9986bcdb7bec730a4902743eea1d85736f8c45.mp3",
+      "order_number": 145,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0146",
+      "course_id": "spanish-a2",
+      "word": "Haré la reserva esta tarde.",
+      "translation": "I will make the booking this afternoon.",
+      "translation_ar": "سأجري الحجز بعد ظهر اليوم.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Haré la reserva esta tarde.",
+      "example_translation": "I will make the booking this afternoon.",
+      "example_translation_ar": "سأجري الحجز بعد ظهر اليوم.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/813618895208626303c5a8526aa61e74d120d0d8af928b6b79268050ad001c0e.mp3",
+      "order_number": 146,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0147",
+      "course_id": "spanish-a2",
+      "word": "No pensamos quedarnos allí.",
+      "translation": "We do not intend to stay there.",
+      "translation_ar": "لا ننوي البقاء هناك.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "No pensamos quedarnos allí.",
+      "example_translation": "We do not intend to stay there.",
+      "example_translation_ar": "لا ننوي البقاء هناك.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/2a5231e3caabe9559a845d9728400f608f1652fbdf4b8da9e2ef49b481386ff6.mp3",
+      "order_number": 147,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0148",
+      "course_id": "spanish-a2",
+      "word": "Ellos viajarán el próximo mes.",
+      "translation": "They will travel next month.",
+      "translation_ar": "سيسافرون الشهر المقبل.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ellos viajarán el próximo mes.",
+      "example_translation": "They will travel next month.",
+      "example_translation_ar": "سيسافرون الشهر المقبل.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d5f7a634ef20f2f3ff7a469a09ecf1a6649e019deaf940e3d2869107c7274a65.mp3",
+      "order_number": 148,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0149",
+      "course_id": "spanish-a2",
+      "word": "Te enviaré la dirección mañana.",
+      "translation": "I will send you the address tomorrow.",
+      "translation_ar": "سأرسل إليك العنوان غدًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Te enviaré la dirección mañana.",
+      "example_translation": "I will send you the address tomorrow.",
+      "example_translation_ar": "سأرسل إليك العنوان غدًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a7e0b2f1c7baf006114106fc1dc20600262c14465e6f69e9f7836f810a6b8e09.mp3",
+      "order_number": 149,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0150",
+      "course_id": "spanish-a2",
+      "word": "¿Vais a traer las maletas?",
+      "translation": "Are you going to bring the suitcases?",
+      "translation_ar": "هل ستحضرون الحقائب؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Vais a traer las maletas?",
+      "example_translation": "Are you going to bring the suitcases?",
+      "example_translation_ar": "هل ستحضرون الحقائب؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/04669856e77e2f1e9c7304847a282ba0d03f1ee31f8580d977e7e0b72f685821.mp3",
+      "order_number": 150,
+      "tags": "[\"a2\",\"unit10\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u10-l01",
+      "unit_id": "spa-a2-u10",
+      "title": "Discover the Pattern",
+      "title_ar": "اكتشف التركيب",
+      "title_target": "Descubrir — Tomorrow and Plans",
+      "description": "Recognize the new pattern and listen to it in short exchanges. Ir a + infinitive describes a plan or intention. Pensar + infinitive means intend to do something; do not add en for this meaning. The simple future uses endings on the infinitive, such as viajaré and llegaremos. Learn common irregular stems such as haré and tendré. The future can express a promise or prediction.",
+      "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. تعبّر ⁨ir a⁩ مع المصدر عن خطّة أو نيّة. وتعني ⁨pensar⁩ مع المصدر العزم على فعل شيء، دون ⁨en⁩ بهذا المعنى. نضيف نهايات المستقبل إلى المصدر مثل ⁨viajar⁩é و⁨llegaremos⁩، مع جذور غير منتظمة شائعة مثل ⁨har⁩é و⁨tendr⁩é. يمكن أن يعبّر المستقبل عن وعد أو توقّع.",
+      "order_number": 1,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l01-ex01",
+      "lesson_id": "spa-a2-u10-l01",
+      "question": "Choose the expression for: What are you going to do on Friday?",
+      "correct_answer": "¿Qué vas a hacer el viernes?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Voy a visitar a mis padres.\",\"Sí, llegaré a casa por la noche.\",\"Mañana tendré más tiempo.\",\"¿Qué vas a hacer el viernes?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0136\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"The expression matches the situation: What are you going to do on Friday?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: ماذا ستفعل يوم الجمعة؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ¿⁨Qu⁩é ⁨vas a hacer el viernes?⁩\"},\"option_audio\":[{\"text\":\"Voy a visitar a mis padres.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c7875b217b56bb149171533e9a8815376a3149fc4a636c10b7a04bf4726a97ae.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b6deb437bf01891a0bacc8709ebca2243e910f99876f946aeed72cae87b40c23.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, llegaré a casa por la noche.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fabb895d6b11f0bd2dd161bf0f789173a101b5ed78982e93b9a13a00e672055e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58090fbe0a0966cce8439f0cfbd1b0a2b23fe6fa44e3e37c81077735098830ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Mañana tendré más tiempo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbb542dfccde5752b383fb4fdb9986bcdb7bec730a4902743eea1d85736f8c45.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/554711aec46c9eba4ca466d1f34f6d5049ca60e00ec27040a2ef105c75636c18.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Qué vas a hacer el viernes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/71d060a1bda165485d9649530c951230837382c1d3094621eeec13cfede0b794.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84a0795606e04bf99b28decfc8c78301dde7d789ff58a223cd06f22273eed520.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l01-ex02",
+      "lesson_id": "spa-a2-u10-l01",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Voy a visitar a mis padres.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c7875b217b56bb149171533e9a8815376a3149fc4a636c10b7a04bf4726a97ae.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"¿Vas a volver el mismo día?\",\"Voy a visitar a mis padres.\",\"Vamos a comprar los billetes hoy.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0137\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"The recording says: Voy a visitar a mis padres.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Voy a visitar a mis padres.⁩\"},\"audio_text\":\"Voy a visitar a mis padres.\",\"transcript\":\"Voy a visitar a mis padres.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b6deb437bf01891a0bacc8709ebca2243e910f99876f946aeed72cae87b40c23.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Voy a visitar a mis padres.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"¿Vas a volver el mismo día?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/41da8039a089c2af21018e885494bc088659c9061c395971a3fdefa6e074a12d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fff51abaafab43b80b35913a97b5a71e1035b22a72f5c07b34b8d20c307f53e.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Voy a visitar a mis padres.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c7875b217b56bb149171533e9a8815376a3149fc4a636c10b7a04bf4726a97ae.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b6deb437bf01891a0bacc8709ebca2243e910f99876f946aeed72cae87b40c23.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Vamos a comprar los billetes hoy.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/53cf9b0eb59b1deb6eff46d02225de4f40d8ef77325bc5071f7a0b96e5b167e3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/37872d21d2decdcb46e48e587e9287bc8fa1981be2f895b0ab2b1546de6e8c7c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l01-ex03",
+      "lesson_id": "spa-a2-u10-l01",
+      "question": "Complete: Voy ___ visitar a mis padres.",
+      "correct_answer": "a",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"a\",\"de\",\"en\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0136\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"Correct sentence: Voy a visitar a mis padres.\",\"ar\":{\"question\":\"أكمل: ⁨Voy⁩ ___ ⁨visitar a mis padres.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Voy a visitar a mis padres.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l01-ex04",
+      "lesson_id": "spa-a2-u10-l01",
+      "question": "Choose the expression for: How do you intend to go?",
+      "correct_answer": "¿Cómo piensas ir?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Pienso ir en tren.\",\"¿Me llamarás desde la estación?\",\"¿Cómo piensas ir?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0138\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"This sentence expresses: How do you intend to go?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: كيف تنوي الذهاب؟\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: كيف تنوي الذهاب؟\"},\"option_audio\":[{\"text\":\"Pienso ir en tren.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4c16a51dc9ea2b78201fbef1fd92366b7f2bb7b4dbfe0deab6c037c004c34175.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c01daf7484f270e95f05753621456fe176c7f09a5174020a9059b82a593323b1.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Me llamarás desde la estación?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9df0caef206bddeb7b0171b6982c2acc1fc67f8bf3d548dd2d7357835aba1a5f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/2dbb8b4498c57455194327dfb78da099158688cb0f7fe19dc1d77ad1d851b5ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Cómo piensas ir?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ebfa4603848aa1e5f9b4cf7e2699cd44ad934017185cbb56686c18d6083c7621.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d2b8480473d5a62b546101772a59c541d7be40b5c5c41e1ca5c55a7f70f574a4.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l01-ex05",
+      "lesson_id": "spa-a2-u10-l01",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"¿Qué vas a hacer el viernes?\",\"ماذا ستفعل يوم الجمعة؟\",\"Voy a visitar a mis padres.\",\"سأزور والديّ.\",\"¿Cómo piensas ir?\",\"كيف تنوي الذهاب؟\",\"Pienso ir en tren.\",\"أنوي الذهاب بالقطار.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0136\",\"spa-a2-v0137\",\"spa-a2-v0138\",\"spa-a2-v0139\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"¿Qué vas a hacer el viernes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/71d060a1bda165485d9649530c951230837382c1d3094621eeec13cfede0b794.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84a0795606e04bf99b28decfc8c78301dde7d789ff58a223cd06f22273eed520.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Voy a visitar a mis padres.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c7875b217b56bb149171533e9a8815376a3149fc4a636c10b7a04bf4726a97ae.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b6deb437bf01891a0bacc8709ebca2243e910f99876f946aeed72cae87b40c23.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Cómo piensas ir?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ebfa4603848aa1e5f9b4cf7e2699cd44ad934017185cbb56686c18d6083c7621.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d2b8480473d5a62b546101772a59c541d7be40b5c5c41e1ca5c55a7f70f574a4.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Pienso ir en tren.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4c16a51dc9ea2b78201fbef1fd92366b7f2bb7b4dbfe0deab6c037c004c34175.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c01daf7484f270e95f05753621456fe176c7f09a5174020a9059b82a593323b1.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l01-ex06",
+      "lesson_id": "spa-a2-u10-l01",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Pienso ir en tren.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4c16a51dc9ea2b78201fbef1fd92366b7f2bb7b4dbfe0deab6c037c004c34175.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Vamos a comprar los billetes hoy.\",\"Ellos viajarán el próximo mes.\",\"Pienso ir en tren.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0139\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"The speaker uses: Pienso ir en tren.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Pienso ir en tren.⁩\"},\"audio_text\":\"Pienso ir en tren.\",\"transcript\":\"Pienso ir en tren.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c01daf7484f270e95f05753621456fe176c7f09a5174020a9059b82a593323b1.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Pienso ir en tren.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Vamos a comprar los billetes hoy.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/53cf9b0eb59b1deb6eff46d02225de4f40d8ef77325bc5071f7a0b96e5b167e3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/37872d21d2decdcb46e48e587e9287bc8fa1981be2f895b0ab2b1546de6e8c7c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Ellos viajarán el próximo mes.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d5f7a634ef20f2f3ff7a469a09ecf1a6649e019deaf940e3d2869107c7274a65.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/28124fc801c36feb1c2cd027abb7886312e453dc8d3b928b86e160ecda6ae25c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Pienso ir en tren.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4c16a51dc9ea2b78201fbef1fd92366b7f2bb7b4dbfe0deab6c037c004c34175.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c01daf7484f270e95f05753621456fe176c7f09a5174020a9059b82a593323b1.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l01-ex07",
+      "lesson_id": "spa-a2-u10-l01",
+      "question": "Choose the missing form: Pienso ___ en tren.",
+      "correct_answer": "ir",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"vamos\",\"voy\",\"ir\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0137\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"Correct sentence: Pienso ir en tren.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Pienso⁩ ___ ⁨en tren.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Pienso ir en tren.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l01-ex08",
+      "lesson_id": "spa-a2-u10-l01",
+      "question": "Build the sentence. Start with: Voy",
+      "correct_answer": "Voy a visitar a mis padres",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"a\",\"visitar\",\"a\",\"mis\",\"padres\",\"Voy\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0137\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"The completed sentence is: Voy a visitar a mis padres.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Voy⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Voy a visitar a mis padres.⁩\"},\"word_order_tokens\":[\"Voy\",\"a\",\"visitar\",\"a\",\"mis\",\"padres\"],\"accepted\":[\"Voy a visitar a mis padres.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l01-ex09",
+      "lesson_id": "spa-a2-u10-l01",
+      "question": "Read “¿Qué vas a hacer el viernes?”. It means: What are you going to do on Friday?",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0136\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"The target sentence means: What are you going to do on Friday?\",\"ar\":{\"question\":\"اقرأ «¿⁨Qu⁩é ⁨vas a hacer el viernes?⁩». معناها: ماذا ستفعل يوم الجمعة؟\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: ماذا ستفعل يوم الجمعة؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l01-ex10",
+      "lesson_id": "spa-a2-u10-l01",
+      "question": "Earlier-unit review. Choose: Where did you use to live?",
+      "correct_answer": "¿Dónde vivías antes?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Vivía cerca de la universidad.\",\"¿Cómo ibas a clase?\",\"Normalmente iba a pie.\",\"¿Dónde vivías antes?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0121\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"The expression means: Where did you use to live?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: أين كنت تسكن سابقًا؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: أين كنت تسكن سابقًا؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l01-ex11",
+      "lesson_id": "spa-a2-u10-l01",
+      "question": "Earlier-unit review. Choose: I used to live near the university.",
+      "correct_answer": "Vivía cerca de la universidad.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Cómo ibas a clase?\",\"Normalmente iba a pie.\",\"¿Dónde vivías antes?\",\"Vivía cerca de la universidad.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0122\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"The expression means: I used to live near the university.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: كنت أسكن قرب الجامعة.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: كنت أسكن قرب الجامعة.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l01-ex12",
+      "lesson_id": "spa-a2-u10-l01",
+      "question": "Say: Sí, te llamaré desde la estación.",
+      "correct_answer": "Sí, te llamaré desde la estación.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5476e92f7862a7aba241e32964df3e3c356a9e1bfd131fe048bbbfdd323fd003.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Sí, te llamaré desde la estación.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0143\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨S⁩í, ⁨te llamar⁩é ⁨desde la estaci⁩ó⁨n.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Sí, te llamaré desde la estación.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/462d5781b508b01ab66acba907749f77cc2a271ab0a2cef8cfd3cab3bf4d3963.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, te llamaré desde la estación.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u10-l02",
+      "unit_id": "spa-a2-u10",
+      "title": "Build and Compare",
+      "title_ar": "كوّن الجمل وقارن",
+      "title_target": "Practicar — Tomorrow and Plans",
+      "description": "Build statements and questions and compare the forms. Ir a + infinitive describes a plan or intention. Pensar + infinitive means intend to do something; do not add en for this meaning. The simple future uses endings on the infinitive, such as viajaré and llegaremos. Learn common irregular stems such as haré and tendré. The future can express a promise or prediction.",
+      "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. تعبّر ⁨ir a⁩ مع المصدر عن خطّة أو نيّة. وتعني ⁨pensar⁩ مع المصدر العزم على فعل شيء، دون ⁨en⁩ بهذا المعنى. نضيف نهايات المستقبل إلى المصدر مثل ⁨viajar⁩é و⁨llegaremos⁩، مع جذور غير منتظمة شائعة مثل ⁨har⁩é و⁨tendr⁩é. يمكن أن يعبّر المستقبل عن وعد أو توقّع.",
+      "order_number": 2,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l02-ex01",
+      "lesson_id": "spa-a2-u10-l02",
+      "question": "Choose the expression for: We are going to buy the tickets today.",
+      "correct_answer": "Vamos a comprar los billetes hoy.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Te enviaré la dirección mañana.\",\"¿Cómo piensas ir?\",\"Vamos a comprar los billetes hoy.\",\"Mañana tendré más tiempo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0144\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"The expression matches the situation: We are going to buy the tickets today.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: سنشتري التذاكر اليوم.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Vamos a comprar los billetes hoy.⁩\"},\"option_audio\":[{\"text\":\"Te enviaré la dirección mañana.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a7e0b2f1c7baf006114106fc1dc20600262c14465e6f69e9f7836f810a6b8e09.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9f0eb98c928582e45eb65ab690da831177c22953250b172510f0fb8be505fd46.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Cómo piensas ir?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ebfa4603848aa1e5f9b4cf7e2699cd44ad934017185cbb56686c18d6083c7621.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d2b8480473d5a62b546101772a59c541d7be40b5c5c41e1ca5c55a7f70f574a4.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Vamos a comprar los billetes hoy.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/53cf9b0eb59b1deb6eff46d02225de4f40d8ef77325bc5071f7a0b96e5b167e3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/37872d21d2decdcb46e48e587e9287bc8fa1981be2f895b0ab2b1546de6e8c7c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Mañana tendré más tiempo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbb542dfccde5752b383fb4fdb9986bcdb7bec730a4902743eea1d85736f8c45.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/554711aec46c9eba4ca466d1f34f6d5049ca60e00ec27040a2ef105c75636c18.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l02-ex02",
+      "lesson_id": "spa-a2-u10-l02",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Mañana tendré más tiempo.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbb542dfccde5752b383fb4fdb9986bcdb7bec730a4902743eea1d85736f8c45.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Ellos viajarán el próximo mes.\",\"Mañana tendré más tiempo.\",\"Voy a visitar a mis padres.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0145\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"The recording says: Mañana tendré más tiempo.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Ma⁩ñ⁨ana tendr⁩é ⁨m⁩á⁨s tiempo.⁩\"},\"audio_text\":\"Mañana tendré más tiempo.\",\"transcript\":\"Mañana tendré más tiempo.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/554711aec46c9eba4ca466d1f34f6d5049ca60e00ec27040a2ef105c75636c18.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Mañana tendré más tiempo.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Ellos viajarán el próximo mes.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d5f7a634ef20f2f3ff7a469a09ecf1a6649e019deaf940e3d2869107c7274a65.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/28124fc801c36feb1c2cd027abb7886312e453dc8d3b928b86e160ecda6ae25c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Mañana tendré más tiempo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbb542dfccde5752b383fb4fdb9986bcdb7bec730a4902743eea1d85736f8c45.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/554711aec46c9eba4ca466d1f34f6d5049ca60e00ec27040a2ef105c75636c18.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Voy a visitar a mis padres.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c7875b217b56bb149171533e9a8815376a3149fc4a636c10b7a04bf4726a97ae.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b6deb437bf01891a0bacc8709ebca2243e910f99876f946aeed72cae87b40c23.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l02-ex03",
+      "lesson_id": "spa-a2-u10-l02",
+      "question": "Complete: Pienso ___ en tren.",
+      "correct_answer": "ir",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"ir\",\"voy\",\"vamos\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0144\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"Correct sentence: Pienso ir en tren.\",\"ar\":{\"question\":\"أكمل: ⁨Pienso⁩ ___ ⁨en tren.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Pienso ir en tren.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l02-ex04",
+      "lesson_id": "spa-a2-u10-l02",
+      "question": "Choose the expression for: I will make the booking this afternoon.",
+      "correct_answer": "Haré la reserva esta tarde.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"No pensamos quedarnos allí.\",\"¿Vais a traer las maletas?\",\"Haré la reserva esta tarde.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0146\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"This sentence expresses: I will make the booking this afternoon.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: سأجري الحجز بعد ظهر اليوم.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: سأجري الحجز بعد ظهر اليوم.\"},\"option_audio\":[{\"text\":\"No pensamos quedarnos allí.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/2a5231e3caabe9559a845d9728400f608f1652fbdf4b8da9e2ef49b481386ff6.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0571618d42796a375510c54f3e49beafb0357ccbf4de0870c0eb8aac51c162d9.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Vais a traer las maletas?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/04669856e77e2f1e9c7304847a282ba0d03f1ee31f8580d977e7e0b72f685821.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/22136042ea92a52e1a412d714c07e66dc638705981f12b1e5751557b7caf0761.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Haré la reserva esta tarde.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/813618895208626303c5a8526aa61e74d120d0d8af928b6b79268050ad001c0e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/332d7e4ea334d5a175fc8ace2083c03d5e9110c026522ef0d20d65df2c64ee72.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l02-ex05",
+      "lesson_id": "spa-a2-u10-l02",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Vamos a comprar los billetes hoy.\",\"سنشتري التذاكر اليوم.\",\"Mañana tendré más tiempo.\",\"سيكون لديّ وقت أكثر غدًا.\",\"Haré la reserva esta tarde.\",\"سأجري الحجز بعد ظهر اليوم.\",\"No pensamos quedarnos allí.\",\"لا ننوي البقاء هناك.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0144\",\"spa-a2-v0145\",\"spa-a2-v0146\",\"spa-a2-v0147\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Vamos a comprar los billetes hoy.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/53cf9b0eb59b1deb6eff46d02225de4f40d8ef77325bc5071f7a0b96e5b167e3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/37872d21d2decdcb46e48e587e9287bc8fa1981be2f895b0ab2b1546de6e8c7c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Mañana tendré más tiempo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbb542dfccde5752b383fb4fdb9986bcdb7bec730a4902743eea1d85736f8c45.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/554711aec46c9eba4ca466d1f34f6d5049ca60e00ec27040a2ef105c75636c18.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Haré la reserva esta tarde.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/813618895208626303c5a8526aa61e74d120d0d8af928b6b79268050ad001c0e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/332d7e4ea334d5a175fc8ace2083c03d5e9110c026522ef0d20d65df2c64ee72.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"No pensamos quedarnos allí.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/2a5231e3caabe9559a845d9728400f608f1652fbdf4b8da9e2ef49b481386ff6.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0571618d42796a375510c54f3e49beafb0357ccbf4de0870c0eb8aac51c162d9.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l02-ex06",
+      "lesson_id": "spa-a2-u10-l02",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "No pensamos quedarnos allí.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/2a5231e3caabe9559a845d9728400f608f1652fbdf4b8da9e2ef49b481386ff6.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Voy a visitar a mis padres.\",\"Sí, llegaré a casa por la noche.\",\"No pensamos quedarnos allí.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0147\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"The speaker uses: No pensamos quedarnos allí.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨No pensamos quedarnos all⁩í.\"},\"audio_text\":\"No pensamos quedarnos allí.\",\"transcript\":\"No pensamos quedarnos allí.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0571618d42796a375510c54f3e49beafb0357ccbf4de0870c0eb8aac51c162d9.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"No pensamos quedarnos allí.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Voy a visitar a mis padres.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c7875b217b56bb149171533e9a8815376a3149fc4a636c10b7a04bf4726a97ae.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b6deb437bf01891a0bacc8709ebca2243e910f99876f946aeed72cae87b40c23.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, llegaré a casa por la noche.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fabb895d6b11f0bd2dd161bf0f789173a101b5ed78982e93b9a13a00e672055e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58090fbe0a0966cce8439f0cfbd1b0a2b23fe6fa44e3e37c81077735098830ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"No pensamos quedarnos allí.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/2a5231e3caabe9559a845d9728400f608f1652fbdf4b8da9e2ef49b481386ff6.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0571618d42796a375510c54f3e49beafb0357ccbf4de0870c0eb8aac51c162d9.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l02-ex07",
+      "lesson_id": "spa-a2-u10-l02",
+      "question": "Choose the missing form: Mañana yo ___ más tiempo.",
+      "correct_answer": "tendré",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"tendrán\",\"tendrá\",\"tendré\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0145\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"Correct sentence: Mañana yo tendré más tiempo.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Ma⁩ñ⁨ana yo⁩ ___ ⁨m⁩á⁨s tiempo.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Mañana yo tendré más tiempo.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l02-ex08",
+      "lesson_id": "spa-a2-u10-l02",
+      "question": "Build the sentence. Start with: Mañana",
+      "correct_answer": "Mañana tendré más tiempo",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"tendré\",\"más\",\"tiempo\",\"Mañana\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0145\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"The completed sentence is: Mañana tendré más tiempo.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Ma⁩ñ⁨ana⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Ma⁩ñ⁨ana tendr⁩é ⁨m⁩á⁨s tiempo.⁩\"},\"word_order_tokens\":[\"Mañana\",\"tendré\",\"más\",\"tiempo\"],\"accepted\":[\"Mañana tendré más tiempo.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l02-ex09",
+      "lesson_id": "spa-a2-u10-l02",
+      "question": "Read “Vamos a comprar los billetes hoy.”. It means: I am going to visit my parents.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0144\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"The target sentence means: We are going to buy the tickets today.\",\"ar\":{\"question\":\"اقرأ «⁨Vamos a comprar los billetes hoy.⁩». معناها: سأزور والديّ.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: سنشتري التذاكر اليوم.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l02-ex10",
+      "lesson_id": "spa-a2-u10-l02",
+      "question": "Earlier-unit review. Choose: How did you use to get to class?",
+      "correct_answer": "¿Cómo ibas a clase?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Normalmente iba a pie.\",\"¿Dónde vivías antes?\",\"Vivía cerca de la universidad.\",\"¿Cómo ibas a clase?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0123\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"The expression means: How did you use to get to class?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: كيف كنت تذهب إلى الدرس؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: كيف كنت تذهب إلى الدرس؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l02-ex11",
+      "lesson_id": "spa-a2-u10-l02",
+      "question": "Earlier-unit review. Choose: I usually used to walk.",
+      "correct_answer": "Normalmente iba a pie.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Dónde vivías antes?\",\"Vivía cerca de la universidad.\",\"¿Cómo ibas a clase?\",\"Normalmente iba a pie.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0124\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"The expression means: I usually used to walk.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: كنت أذهب مشيًا عادةً.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: كنت أذهب مشيًا عادةً.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l02-ex12",
+      "lesson_id": "spa-a2-u10-l02",
+      "question": "Say: Pienso ir en tren.",
+      "correct_answer": "Pienso ir en tren.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4c16a51dc9ea2b78201fbef1fd92366b7f2bb7b4dbfe0deab6c037c004c34175.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Pienso ir en tren.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0139\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Pienso ir en tren.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Pienso ir en tren.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c01daf7484f270e95f05753621456fe176c7f09a5174020a9059b82a593323b1.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Pienso ir en tren.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u10-l03",
+      "unit_id": "spa-a2-u10",
+      "title": "A Friendly Conversation",
+      "title_ar": "محادثة ودّية",
+      "title_target": "Usar — Tomorrow and Plans",
+      "description": "Use the expressions in a short polite conversation. Ir a + infinitive describes a plan or intention. Pensar + infinitive means intend to do something; do not add en for this meaning. The simple future uses endings on the infinitive, such as viajaré and llegaremos. Learn common irregular stems such as haré and tendré. The future can express a promise or prediction.",
+      "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. تعبّر ⁨ir a⁩ مع المصدر عن خطّة أو نيّة. وتعني ⁨pensar⁩ مع المصدر العزم على فعل شيء، دون ⁨en⁩ بهذا المعنى. نضيف نهايات المستقبل إلى المصدر مثل ⁨viajar⁩é و⁨llegaremos⁩، مع جذور غير منتظمة شائعة مثل ⁨har⁩é و⁨tendr⁩é. يمكن أن يعبّر المستقبل عن وعد أو توقّع.",
+      "order_number": 3,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l03-ex01",
+      "lesson_id": "spa-a2-u10-l03",
+      "question": "Choose the expression for: They will travel next month.",
+      "correct_answer": "Ellos viajarán el próximo mes.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"¿Me llamarás desde la estación?\",\"Ellos viajarán el próximo mes.\",\"Te enviaré la dirección mañana.\",\"¿Cómo piensas ir?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0148\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"The expression matches the situation: They will travel next month.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: سيسافرون الشهر المقبل.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Ellos viajar⁩á⁨n el pr⁩ó⁨ximo mes.⁩\"},\"option_audio\":[{\"text\":\"¿Me llamarás desde la estación?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9df0caef206bddeb7b0171b6982c2acc1fc67f8bf3d548dd2d7357835aba1a5f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/2dbb8b4498c57455194327dfb78da099158688cb0f7fe19dc1d77ad1d851b5ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Ellos viajarán el próximo mes.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d5f7a634ef20f2f3ff7a469a09ecf1a6649e019deaf940e3d2869107c7274a65.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/28124fc801c36feb1c2cd027abb7886312e453dc8d3b928b86e160ecda6ae25c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Te enviaré la dirección mañana.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a7e0b2f1c7baf006114106fc1dc20600262c14465e6f69e9f7836f810a6b8e09.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9f0eb98c928582e45eb65ab690da831177c22953250b172510f0fb8be505fd46.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Cómo piensas ir?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ebfa4603848aa1e5f9b4cf7e2699cd44ad934017185cbb56686c18d6083c7621.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d2b8480473d5a62b546101772a59c541d7be40b5c5c41e1ca5c55a7f70f574a4.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l03-ex02",
+      "lesson_id": "spa-a2-u10-l03",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Te enviaré la dirección mañana.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a7e0b2f1c7baf006114106fc1dc20600262c14465e6f69e9f7836f810a6b8e09.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Voy a visitar a mis padres.\",\"Te enviaré la dirección mañana.\",\"Sí, llegaré a casa por la noche.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0149\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"The recording says: Te enviaré la dirección mañana.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Te enviar⁩é ⁨la direcci⁩ó⁨n ma⁩ñ⁨ana.⁩\"},\"audio_text\":\"Te enviaré la dirección mañana.\",\"transcript\":\"Te enviaré la dirección mañana.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9f0eb98c928582e45eb65ab690da831177c22953250b172510f0fb8be505fd46.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Te enviaré la dirección mañana.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Voy a visitar a mis padres.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c7875b217b56bb149171533e9a8815376a3149fc4a636c10b7a04bf4726a97ae.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b6deb437bf01891a0bacc8709ebca2243e910f99876f946aeed72cae87b40c23.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Te enviaré la dirección mañana.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a7e0b2f1c7baf006114106fc1dc20600262c14465e6f69e9f7836f810a6b8e09.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9f0eb98c928582e45eb65ab690da831177c22953250b172510f0fb8be505fd46.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, llegaré a casa por la noche.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fabb895d6b11f0bd2dd161bf0f789173a101b5ed78982e93b9a13a00e672055e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58090fbe0a0966cce8439f0cfbd1b0a2b23fe6fa44e3e37c81077735098830ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l03-ex03",
+      "lesson_id": "spa-a2-u10-l03",
+      "question": "Complete: Mañana yo ___ más tiempo.",
+      "correct_answer": "tendré",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"tendré\",\"tendrá\",\"tendrán\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0148\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"Correct sentence: Mañana yo tendré más tiempo.\",\"ar\":{\"question\":\"أكمل: ⁨Ma⁩ñ⁨ana yo⁩ ___ ⁨m⁩á⁨s tiempo.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Mañana yo tendré más tiempo.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l03-ex04",
+      "lesson_id": "spa-a2-u10-l03",
+      "question": "Choose the expression for: Are you going to bring the suitcases?",
+      "correct_answer": "¿Vais a traer las maletas?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"¿Qué vas a hacer el viernes?\",\"Pienso ir en tren.\",\"¿Vais a traer las maletas?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0150\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"This sentence expresses: Are you going to bring the suitcases?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: هل ستحضرون الحقائب؟\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: هل ستحضرون الحقائب؟\"},\"option_audio\":[{\"text\":\"¿Qué vas a hacer el viernes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/71d060a1bda165485d9649530c951230837382c1d3094621eeec13cfede0b794.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84a0795606e04bf99b28decfc8c78301dde7d789ff58a223cd06f22273eed520.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Pienso ir en tren.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4c16a51dc9ea2b78201fbef1fd92366b7f2bb7b4dbfe0deab6c037c004c34175.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c01daf7484f270e95f05753621456fe176c7f09a5174020a9059b82a593323b1.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Vais a traer las maletas?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/04669856e77e2f1e9c7304847a282ba0d03f1ee31f8580d977e7e0b72f685821.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/22136042ea92a52e1a412d714c07e66dc638705981f12b1e5751557b7caf0761.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l03-ex05",
+      "lesson_id": "spa-a2-u10-l03",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Ellos viajarán el próximo mes.\",\"سيسافرون الشهر المقبل.\",\"Te enviaré la dirección mañana.\",\"سأرسل إليك العنوان غدًا.\",\"¿Vais a traer las maletas?\",\"هل ستحضرون الحقائب؟\",\"¿Qué vas a hacer el viernes?\",\"ماذا ستفعل يوم الجمعة؟\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0148\",\"spa-a2-v0149\",\"spa-a2-v0150\",\"spa-a2-v0136\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Ellos viajarán el próximo mes.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d5f7a634ef20f2f3ff7a469a09ecf1a6649e019deaf940e3d2869107c7274a65.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/28124fc801c36feb1c2cd027abb7886312e453dc8d3b928b86e160ecda6ae25c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Te enviaré la dirección mañana.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a7e0b2f1c7baf006114106fc1dc20600262c14465e6f69e9f7836f810a6b8e09.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9f0eb98c928582e45eb65ab690da831177c22953250b172510f0fb8be505fd46.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Vais a traer las maletas?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/04669856e77e2f1e9c7304847a282ba0d03f1ee31f8580d977e7e0b72f685821.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/22136042ea92a52e1a412d714c07e66dc638705981f12b1e5751557b7caf0761.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Qué vas a hacer el viernes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/71d060a1bda165485d9649530c951230837382c1d3094621eeec13cfede0b794.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84a0795606e04bf99b28decfc8c78301dde7d789ff58a223cd06f22273eed520.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l03-ex06",
+      "lesson_id": "spa-a2-u10-l03",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "¿Qué vas a hacer el viernes?",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/71d060a1bda165485d9649530c951230837382c1d3094621eeec13cfede0b794.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Sí, llegaré a casa por la noche.\",\"Mañana tendré más tiempo.\",\"¿Qué vas a hacer el viernes?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0136\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"The speaker uses: ¿Qué vas a hacer el viernes?\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ¿⁨Qu⁩é ⁨vas a hacer el viernes?⁩\"},\"audio_text\":\"¿Qué vas a hacer el viernes?\",\"transcript\":\"¿Qué vas a hacer el viernes?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84a0795606e04bf99b28decfc8c78301dde7d789ff58a223cd06f22273eed520.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"¿Qué vas a hacer el viernes?\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Sí, llegaré a casa por la noche.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fabb895d6b11f0bd2dd161bf0f789173a101b5ed78982e93b9a13a00e672055e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58090fbe0a0966cce8439f0cfbd1b0a2b23fe6fa44e3e37c81077735098830ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Mañana tendré más tiempo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbb542dfccde5752b383fb4fdb9986bcdb7bec730a4902743eea1d85736f8c45.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/554711aec46c9eba4ca466d1f34f6d5049ca60e00ec27040a2ef105c75636c18.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Qué vas a hacer el viernes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/71d060a1bda165485d9649530c951230837382c1d3094621eeec13cfede0b794.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84a0795606e04bf99b28decfc8c78301dde7d789ff58a223cd06f22273eed520.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l03-ex07",
+      "lesson_id": "spa-a2-u10-l03",
+      "question": "Choose the missing form: Ellos ___ el próximo mes.",
+      "correct_answer": "viajarán",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"viajarás\",\"viajaré\",\"viajarán\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0149\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"Correct sentence: Ellos viajarán el próximo mes.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Ellos⁩ ___ ⁨el pr⁩ó⁨ximo mes.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Ellos viajarán el próximo mes.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l03-ex08",
+      "lesson_id": "spa-a2-u10-l03",
+      "question": "Build the sentence. Start with: Te",
+      "correct_answer": "Te enviaré la dirección mañana",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"enviaré\",\"la\",\"dirección\",\"mañana\",\"Te\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0149\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"The completed sentence is: Te enviaré la dirección mañana.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Te⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Te enviar⁩é ⁨la direcci⁩ó⁨n ma⁩ñ⁨ana.⁩\"},\"word_order_tokens\":[\"Te\",\"enviaré\",\"la\",\"dirección\",\"mañana\"],\"accepted\":[\"Te enviaré la dirección mañana.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l03-ex09",
+      "lesson_id": "spa-a2-u10-l03",
+      "question": "Read “Ellos viajarán el próximo mes.”. It means: They will travel next month.",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0148\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"The target sentence means: They will travel next month.\",\"ar\":{\"question\":\"اقرأ «⁨Ellos viajar⁩á⁨n el pr⁩ó⁨ximo mes.⁩». معناها: سيسافرون الشهر المقبل.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: سيسافرون الشهر المقبل.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l03-ex10",
+      "lesson_id": "spa-a2-u10-l03",
+      "question": "Earlier-unit review. Choose: Where did you use to live?",
+      "correct_answer": "¿Dónde vivías antes?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Vivía cerca de la universidad.\",\"¿Cómo ibas a clase?\",\"Normalmente iba a pie.\",\"¿Dónde vivías antes?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0121\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"The expression means: Where did you use to live?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: أين كنت تسكن سابقًا؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: أين كنت تسكن سابقًا؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l03-ex11",
+      "lesson_id": "spa-a2-u10-l03",
+      "question": "Earlier-unit review. Choose: I used to live near the university.",
+      "correct_answer": "Vivía cerca de la universidad.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Cómo ibas a clase?\",\"Normalmente iba a pie.\",\"¿Dónde vivías antes?\",\"Vivía cerca de la universidad.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0122\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"The expression means: I used to live near the university.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: كنت أسكن قرب الجامعة.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: كنت أسكن قرب الجامعة.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l03-ex12",
+      "lesson_id": "spa-a2-u10-l03",
+      "question": "Say: Sí, te llamaré desde la estación.",
+      "correct_answer": "Sí, te llamaré desde la estación.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5476e92f7862a7aba241e32964df3e3c356a9e1bfd131fe048bbbfdd323fd003.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Sí, te llamaré desde la estación.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0143\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨S⁩í, ⁨te llamar⁩é ⁨desde la estaci⁩ó⁨n.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Sí, te llamaré desde la estación.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/462d5781b508b01ab66acba907749f77cc2a271ab0a2cef8cfd3cab3bf4d3963.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, te llamaré desde la estación.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u10-l04",
+      "unit_id": "spa-a2-u10",
+      "title": "Unit 10 Practical Checkpoint",
+      "title_ar": "الاختبار العملي للوحدة 2",
+      "title_target": "Repaso — Tomorrow and Plans",
+      "description": "Use the unit language in a mixed practical check. Ir a + infinitive describes a plan or intention. Pensar + infinitive means intend to do something; do not add en for this meaning. The simple future uses endings on the infinitive, such as viajaré and llegaremos. Learn common irregular stems such as haré and tendré. The future can express a promise or prediction.",
+      "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. تعبّر ⁨ir a⁩ مع المصدر عن خطّة أو نيّة. وتعني ⁨pensar⁩ مع المصدر العزم على فعل شيء، دون ⁨en⁩ بهذا المعنى. نضيف نهايات المستقبل إلى المصدر مثل ⁨viajar⁩é و⁨llegaremos⁩، مع جذور غير منتظمة شائعة مثل ⁨har⁩é و⁨tendr⁩é. يمكن أن يعبّر المستقبل عن وعد أو توقّع.",
+      "order_number": 4,
+      "type": "checkpoint",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 60
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l04-ex01",
+      "lesson_id": "spa-a2-u10-l04",
+      "question": "Choose the expression for: What are you going to do on Friday?",
+      "correct_answer": "¿Qué vas a hacer el viernes?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"¿Qué vas a hacer el viernes?\",\"Voy a visitar a mis padres.\",\"Sí, llegaré a casa por la noche.\",\"Mañana tendré más tiempo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0136\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"The expression matches the situation: What are you going to do on Friday?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: ماذا ستفعل يوم الجمعة؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ¿⁨Qu⁩é ⁨vas a hacer el viernes?⁩\"},\"option_audio\":[{\"text\":\"¿Qué vas a hacer el viernes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/71d060a1bda165485d9649530c951230837382c1d3094621eeec13cfede0b794.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84a0795606e04bf99b28decfc8c78301dde7d789ff58a223cd06f22273eed520.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Voy a visitar a mis padres.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c7875b217b56bb149171533e9a8815376a3149fc4a636c10b7a04bf4726a97ae.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b6deb437bf01891a0bacc8709ebca2243e910f99876f946aeed72cae87b40c23.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, llegaré a casa por la noche.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fabb895d6b11f0bd2dd161bf0f789173a101b5ed78982e93b9a13a00e672055e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58090fbe0a0966cce8439f0cfbd1b0a2b23fe6fa44e3e37c81077735098830ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Mañana tendré más tiempo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbb542dfccde5752b383fb4fdb9986bcdb7bec730a4902743eea1d85736f8c45.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/554711aec46c9eba4ca466d1f34f6d5049ca60e00ec27040a2ef105c75636c18.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l04-ex02",
+      "lesson_id": "spa-a2-u10-l04",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Pienso ir en tren.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4c16a51dc9ea2b78201fbef1fd92366b7f2bb7b4dbfe0deab6c037c004c34175.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"¿Me llamarás desde la estación?\",\"Pienso ir en tren.\",\"Haré la reserva esta tarde.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0139\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"The recording says: Pienso ir en tren.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Pienso ir en tren.⁩\"},\"audio_text\":\"Pienso ir en tren.\",\"transcript\":\"Pienso ir en tren.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c01daf7484f270e95f05753621456fe176c7f09a5174020a9059b82a593323b1.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Pienso ir en tren.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"¿Me llamarás desde la estación?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9df0caef206bddeb7b0171b6982c2acc1fc67f8bf3d548dd2d7357835aba1a5f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/2dbb8b4498c57455194327dfb78da099158688cb0f7fe19dc1d77ad1d851b5ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Pienso ir en tren.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4c16a51dc9ea2b78201fbef1fd92366b7f2bb7b4dbfe0deab6c037c004c34175.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c01daf7484f270e95f05753621456fe176c7f09a5174020a9059b82a593323b1.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Haré la reserva esta tarde.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/813618895208626303c5a8526aa61e74d120d0d8af928b6b79268050ad001c0e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/332d7e4ea334d5a175fc8ace2083c03d5e9110c026522ef0d20d65df2c64ee72.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l04-ex03",
+      "lesson_id": "spa-a2-u10-l04",
+      "question": "Complete: Ellos ___ el próximo mes.",
+      "correct_answer": "viajarán",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"viajarán\",\"viajaré\",\"viajarás\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0136\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"Correct sentence: Ellos viajarán el próximo mes.\",\"ar\":{\"question\":\"أكمل: ⁨Ellos⁩ ___ ⁨el pr⁩ó⁨ximo mes.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Ellos viajarán el próximo mes.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l04-ex04",
+      "lesson_id": "spa-a2-u10-l04",
+      "question": "Choose the expression for: Yes, I will arrive home at night.",
+      "correct_answer": "Sí, llegaré a casa por la noche.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"¿Me llamarás desde la estación?\",\"Mañana tendré más tiempo.\",\"Sí, llegaré a casa por la noche.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0141\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"This sentence expresses: Yes, I will arrive home at night.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: نعم، سأصل إلى البيت ليلًا.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: نعم، سأصل إلى البيت ليلًا.\"},\"option_audio\":[{\"text\":\"¿Me llamarás desde la estación?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9df0caef206bddeb7b0171b6982c2acc1fc67f8bf3d548dd2d7357835aba1a5f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/2dbb8b4498c57455194327dfb78da099158688cb0f7fe19dc1d77ad1d851b5ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Mañana tendré más tiempo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bbb542dfccde5752b383fb4fdb9986bcdb7bec730a4902743eea1d85736f8c45.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/554711aec46c9eba4ca466d1f34f6d5049ca60e00ec27040a2ef105c75636c18.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, llegaré a casa por la noche.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fabb895d6b11f0bd2dd161bf0f789173a101b5ed78982e93b9a13a00e672055e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58090fbe0a0966cce8439f0cfbd1b0a2b23fe6fa44e3e37c81077735098830ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l04-ex05",
+      "lesson_id": "spa-a2-u10-l04",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"¿Qué vas a hacer el viernes?\",\"ماذا ستفعل يوم الجمعة؟\",\"Pienso ir en tren.\",\"أنوي الذهاب بالقطار.\",\"Sí, llegaré a casa por la noche.\",\"نعم، سأصل إلى البيت ليلًا.\",\"Vamos a comprar los billetes hoy.\",\"سنشتري التذاكر اليوم.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0136\",\"spa-a2-v0139\",\"spa-a2-v0141\",\"spa-a2-v0144\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"¿Qué vas a hacer el viernes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/71d060a1bda165485d9649530c951230837382c1d3094621eeec13cfede0b794.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84a0795606e04bf99b28decfc8c78301dde7d789ff58a223cd06f22273eed520.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Pienso ir en tren.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4c16a51dc9ea2b78201fbef1fd92366b7f2bb7b4dbfe0deab6c037c004c34175.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c01daf7484f270e95f05753621456fe176c7f09a5174020a9059b82a593323b1.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, llegaré a casa por la noche.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fabb895d6b11f0bd2dd161bf0f789173a101b5ed78982e93b9a13a00e672055e.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58090fbe0a0966cce8439f0cfbd1b0a2b23fe6fa44e3e37c81077735098830ee.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Vamos a comprar los billetes hoy.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/53cf9b0eb59b1deb6eff46d02225de4f40d8ef77325bc5071f7a0b96e5b167e3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/37872d21d2decdcb46e48e587e9287bc8fa1981be2f895b0ab2b1546de6e8c7c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l04-ex06",
+      "lesson_id": "spa-a2-u10-l04",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Vamos a comprar los billetes hoy.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/53cf9b0eb59b1deb6eff46d02225de4f40d8ef77325bc5071f7a0b96e5b167e3.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Te enviaré la dirección mañana.\",\"¿Cómo piensas ir?\",\"Vamos a comprar los billetes hoy.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0144\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"The speaker uses: Vamos a comprar los billetes hoy.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Vamos a comprar los billetes hoy.⁩\"},\"audio_text\":\"Vamos a comprar los billetes hoy.\",\"transcript\":\"Vamos a comprar los billetes hoy.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/37872d21d2decdcb46e48e587e9287bc8fa1981be2f895b0ab2b1546de6e8c7c.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Vamos a comprar los billetes hoy.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Te enviaré la dirección mañana.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a7e0b2f1c7baf006114106fc1dc20600262c14465e6f69e9f7836f810a6b8e09.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9f0eb98c928582e45eb65ab690da831177c22953250b172510f0fb8be505fd46.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Cómo piensas ir?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ebfa4603848aa1e5f9b4cf7e2699cd44ad934017185cbb56686c18d6083c7621.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d2b8480473d5a62b546101772a59c541d7be40b5c5c41e1ca5c55a7f70f574a4.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Vamos a comprar los billetes hoy.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/53cf9b0eb59b1deb6eff46d02225de4f40d8ef77325bc5071f7a0b96e5b167e3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/37872d21d2decdcb46e48e587e9287bc8fa1981be2f895b0ab2b1546de6e8c7c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l04-ex07",
+      "lesson_id": "spa-a2-u10-l04",
+      "question": "Choose the missing form: Voy ___ visitar a mis padres.",
+      "correct_answer": "a",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"en\",\"de\",\"a\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0139\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"Correct sentence: Voy a visitar a mis padres.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Voy⁩ ___ ⁨visitar a mis padres.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Voy a visitar a mis padres.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l04-ex08",
+      "lesson_id": "spa-a2-u10-l04",
+      "question": "Build the sentence. Start with: Vais",
+      "correct_answer": "Vais a traer las maletas",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"a\",\"traer\",\"las\",\"maletas\",\"Vais\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0150\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"The completed sentence is: ¿Vais a traer las maletas?\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Vais⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ¿⁨Vais a traer las maletas?⁩\"},\"word_order_tokens\":[\"Vais\",\"a\",\"traer\",\"las\",\"maletas\"],\"accepted\":[\"¿Vais a traer las maletas?\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l04-ex09",
+      "lesson_id": "spa-a2-u10-l04",
+      "question": "Read “¿Qué vas a hacer el viernes?”. It means: We are going to buy the tickets today.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0136\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"The target sentence means: What are you going to do on Friday?\",\"ar\":{\"question\":\"اقرأ «¿⁨Qu⁩é ⁨vas a hacer el viernes?⁩». معناها: سنشتري التذاكر اليوم.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: ماذا ستفعل يوم الجمعة؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l04-ex10",
+      "lesson_id": "spa-a2-u10-l04",
+      "question": "Earlier-unit review. Choose: How did you use to get to class?",
+      "correct_answer": "¿Cómo ibas a clase?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Normalmente iba a pie.\",\"¿Dónde vivías antes?\",\"Vivía cerca de la universidad.\",\"¿Cómo ibas a clase?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0123\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd2\",\"feedback\":\"The expression means: How did you use to get to class?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: كيف كنت تذهب إلى الدرس؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: كيف كنت تذهب إلى الدرس؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l04-ex11",
+      "lesson_id": "spa-a2-u10-l04",
+      "question": "Earlier-unit review. Choose: I usually used to walk.",
+      "correct_answer": "Normalmente iba a pie.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Dónde vivías antes?\",\"Vivía cerca de la universidad.\",\"¿Cómo ibas a clase?\",\"Normalmente iba a pie.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0124\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u10-cd3\",\"feedback\":\"The expression means: I usually used to walk.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: كنت أذهب مشيًا عادةً.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: كنت أذهب مشيًا عادةً.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u10-l04-ex12",
+      "lesson_id": "spa-a2-u10-l04",
+      "question": "Say: ¿Vais a traer las maletas?",
+      "correct_answer": "¿Vais a traer las maletas?",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/04669856e77e2f1e9c7304847a282ba0d03f1ee31f8580d977e7e0b72f685821.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"¿Vais a traer las maletas?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0150\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u10-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ¿⁨Vais a traer las maletas?⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"¿Vais a traer las maletas?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/22136042ea92a52e1a412d714c07e66dc638705981f12b1e5751557b7caf0761.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"¿Vais a traer las maletas?\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "guidebooks",
+    "row": {
+      "id": "spa-a2-u10-gb",
+      "unit_id": "spa-a2-u10",
+      "title": "Tomorrow and Plans — A2",
+      "title_ar": "الغد والخطط — A2",
+      "grammar_notes": "Ir a + infinitive describes a plan or intention. Pensar + infinitive means intend to do something; do not add en for this meaning. The simple future uses endings on the infinitive, such as viajaré and llegaremos. Learn common irregular stems such as haré and tendré. The future can express a promise or prediction.\n\nExamples\nVoy a visitar a mis padres. — I am going to visit my parents. — سأزور والديّ.\nPienso ir en tren. — I intend to go by train. — أنوي الذهاب بالقطار.\nVamos a comprar los billetes hoy. — We are going to buy the tickets today. — سنشتري التذاكر اليوم.\nMañana tendré más tiempo. — Tomorrow I will have more time. — سيكون لديّ وقت أكثر غدًا.\nEllos viajarán el próximo mes. — They will travel next month. — سيسافرون الشهر المقبل.\n¿Vais a traer las maletas? — Are you going to bring the suitcases? — هل ستحضرون الحقائب؟\n\nPractice tip\nUse the situation and the speaker’s intention to choose the form. Read the complete sentence before answering.",
+      "grammar_notes_ar": "تعبّر ⁨ir a⁩ مع المصدر عن خطّة أو نيّة. وتعني ⁨pensar⁩ مع المصدر العزم على فعل شيء، دون ⁨en⁩ بهذا المعنى. نضيف نهايات المستقبل إلى المصدر مثل ⁨viajar⁩é و⁨llegaremos⁩، مع جذور غير منتظمة شائعة مثل ⁨har⁩é و⁨tendr⁩é. يمكن أن يعبّر المستقبل عن وعد أو توقّع.\n\nأمثلة\n⁨Voy a visitar a mis padres.⁩ — سأزور والديّ.\n⁨Pienso ir en tren.⁩ — أنوي الذهاب بالقطار.\n⁨Vamos a comprar los billetes hoy.⁩ — سنشتري التذاكر اليوم.\n⁨Ma⁩ñ⁨ana tendr⁩é ⁨m⁩á⁨s tiempo.⁩ — سيكون لديّ وقت أكثر غدًا.\n⁨Ellos viajar⁩á⁨n el pr⁩ó⁨ximo mes.⁩ — سيسافرون الشهر المقبل.\n¿⁨Vais a traer las maletas?⁩ — هل ستحضرون الحقائب؟\n\nللتدرّب\nاستعن بالموقف وقصد المتحدّث لاختيار الصيغة. اقرأ الجملة كاملة قبل الإجابة.",
+      "key_phrases": "[{\"phrase\":\"¿Qué vas a hacer el viernes?\",\"translation\":\"What are you going to do on Friday?\",\"translation_ar\":\"ماذا ستفعل يوم الجمعة؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/71d060a1bda165485d9649530c951230837382c1d3094621eeec13cfede0b794.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84a0795606e04bf99b28decfc8c78301dde7d789ff58a223cd06f22273eed520.mp3\"},{\"phrase\":\"Voy a visitar a mis padres.\",\"translation\":\"I am going to visit my parents.\",\"translation_ar\":\"سأزور والديّ.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c7875b217b56bb149171533e9a8815376a3149fc4a636c10b7a04bf4726a97ae.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b6deb437bf01891a0bacc8709ebca2243e910f99876f946aeed72cae87b40c23.mp3\"},{\"phrase\":\"¿Cómo piensas ir?\",\"translation\":\"How do you intend to go?\",\"translation_ar\":\"كيف تنوي الذهاب؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ebfa4603848aa1e5f9b4cf7e2699cd44ad934017185cbb56686c18d6083c7621.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d2b8480473d5a62b546101772a59c541d7be40b5c5c41e1ca5c55a7f70f574a4.mp3\"},{\"phrase\":\"Pienso ir en tren.\",\"translation\":\"I intend to go by train.\",\"translation_ar\":\"أنوي الذهاب بالقطار.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4c16a51dc9ea2b78201fbef1fd92366b7f2bb7b4dbfe0deab6c037c004c34175.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c01daf7484f270e95f05753621456fe176c7f09a5174020a9059b82a593323b1.mp3\"},{\"phrase\":\"¿Vas a volver el mismo día?\",\"translation\":\"Are you going to return the same day?\",\"translation_ar\":\"هل ستعود في اليوم نفسه؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/41da8039a089c2af21018e885494bc088659c9061c395971a3fdefa6e074a12d.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fff51abaafab43b80b35913a97b5a71e1035b22a72f5c07b34b8d20c307f53e.mp3\"},{\"phrase\":\"Sí, llegaré a casa por la noche.\",\"translation\":\"Yes, I will arrive home at night.\",\"translation_ar\":\"نعم، سأصل إلى البيت ليلًا.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fabb895d6b11f0bd2dd161bf0f789173a101b5ed78982e93b9a13a00e672055e.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58090fbe0a0966cce8439f0cfbd1b0a2b23fe6fa44e3e37c81077735098830ee.mp3\"},{\"phrase\":\"¿Me llamarás desde la estación?\",\"translation\":\"Will you call me from the station?\",\"translation_ar\":\"هل ستتّصل بي من المحطّة؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9df0caef206bddeb7b0171b6982c2acc1fc67f8bf3d548dd2d7357835aba1a5f.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/2dbb8b4498c57455194327dfb78da099158688cb0f7fe19dc1d77ad1d851b5ee.mp3\"},{\"phrase\":\"Sí, te llamaré desde la estación.\",\"translation\":\"Yes, I will call you from the station.\",\"translation_ar\":\"نعم، سأتّصل بك من المحطّة.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5476e92f7862a7aba241e32964df3e3c356a9e1bfd131fe048bbbfdd323fd003.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/462d5781b508b01ab66acba907749f77cc2a271ab0a2cef8cfd3cab3bf4d3963.mp3\"}]",
+      "key_phrases_ar": "[{\"phrase\":\"¿Qué vas a hacer el viernes?\",\"translation\":\"ماذا ستفعل يوم الجمعة؟\",\"translation_ar\":\"ماذا ستفعل يوم الجمعة؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/71d060a1bda165485d9649530c951230837382c1d3094621eeec13cfede0b794.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84a0795606e04bf99b28decfc8c78301dde7d789ff58a223cd06f22273eed520.mp3\"},{\"phrase\":\"Voy a visitar a mis padres.\",\"translation\":\"سأزور والديّ.\",\"translation_ar\":\"سأزور والديّ.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c7875b217b56bb149171533e9a8815376a3149fc4a636c10b7a04bf4726a97ae.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b6deb437bf01891a0bacc8709ebca2243e910f99876f946aeed72cae87b40c23.mp3\"},{\"phrase\":\"¿Cómo piensas ir?\",\"translation\":\"كيف تنوي الذهاب؟\",\"translation_ar\":\"كيف تنوي الذهاب؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ebfa4603848aa1e5f9b4cf7e2699cd44ad934017185cbb56686c18d6083c7621.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d2b8480473d5a62b546101772a59c541d7be40b5c5c41e1ca5c55a7f70f574a4.mp3\"},{\"phrase\":\"Pienso ir en tren.\",\"translation\":\"أنوي الذهاب بالقطار.\",\"translation_ar\":\"أنوي الذهاب بالقطار.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4c16a51dc9ea2b78201fbef1fd92366b7f2bb7b4dbfe0deab6c037c004c34175.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c01daf7484f270e95f05753621456fe176c7f09a5174020a9059b82a593323b1.mp3\"},{\"phrase\":\"¿Vas a volver el mismo día?\",\"translation\":\"هل ستعود في اليوم نفسه؟\",\"translation_ar\":\"هل ستعود في اليوم نفسه؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/41da8039a089c2af21018e885494bc088659c9061c395971a3fdefa6e074a12d.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fff51abaafab43b80b35913a97b5a71e1035b22a72f5c07b34b8d20c307f53e.mp3\"},{\"phrase\":\"Sí, llegaré a casa por la noche.\",\"translation\":\"نعم، سأصل إلى البيت ليلًا.\",\"translation_ar\":\"نعم، سأصل إلى البيت ليلًا.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fabb895d6b11f0bd2dd161bf0f789173a101b5ed78982e93b9a13a00e672055e.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58090fbe0a0966cce8439f0cfbd1b0a2b23fe6fa44e3e37c81077735098830ee.mp3\"},{\"phrase\":\"¿Me llamarás desde la estación?\",\"translation\":\"هل ستتّصل بي من المحطّة؟\",\"translation_ar\":\"هل ستتّصل بي من المحطّة؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9df0caef206bddeb7b0171b6982c2acc1fc67f8bf3d548dd2d7357835aba1a5f.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/2dbb8b4498c57455194327dfb78da099158688cb0f7fe19dc1d77ad1d851b5ee.mp3\"},{\"phrase\":\"Sí, te llamaré desde la estación.\",\"translation\":\"نعم، سأتّصل بك من المحطّة.\",\"translation_ar\":\"نعم، سأتّصل بك من المحطّة.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5476e92f7862a7aba241e32964df3e3c356a9e1bfd131fe048bbbfdd323fd003.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/462d5781b508b01ab66acba907749f77cc2a271ab0a2cef8cfd3cab3bf4d3963.mp3\"}]",
+      "tips": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png\",\"title\":\"Tomorrow and Plans\",\"text\":\"Connect the new pattern with familiar everyday language.\"},{\"title\":\"Listen in context\",\"text\":\"Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase.\"},{\"title\":\"Polite conversation\",\"text\":\"Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance.\"}]",
+      "tips_ar": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png\",\"title\":\"الغد والخطط\",\"text\":\"اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.\"},{\"title\":\"استمع في السياق\",\"text\":\"ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً.\"},{\"title\":\"محادثة مهذّبة\",\"text\":\"اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه.\"}]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "stories",
+    "row": {
+      "id": "read-spa-a2-u10-01",
+      "course_id": "spanish-a2",
+      "unit_id": "spa-a2-u10",
+      "title": "Tomorrow and Plans: A Practical Conversation",
+      "title_ar": "الغد والخطط: حوار عمليّ",
+      "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+      "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+      "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u10.png",
+      "difficulty": 2,
+      "xp_reward": 0,
+      "order_number": 10,
+      "is_published": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u10-01-ln01",
+      "story_id": "read-spa-a2-u10-01",
+      "speaker": "Lucía",
+      "line_text": "¿Qué vas a hacer el viernes?",
+      "line_translation": "ماذا ستفعل يوم الجمعة؟",
+      "translation": "ماذا ستفعل يوم الجمعة؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/71d060a1bda165485d9649530c951230837382c1d3094621eeec13cfede0b794.mp3",
+      "order_number": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u10-01-ln01",
+      "lang": "ar",
+      "text": "ماذا ستفعل يوم الجمعة؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u10-01-ln02",
+      "story_id": "read-spa-a2-u10-01",
+      "speaker": "Diego",
+      "line_text": "Voy a visitar a mis padres.",
+      "line_translation": "سأزور والديّ.",
+      "translation": "سأزور والديّ.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/c7875b217b56bb149171533e9a8815376a3149fc4a636c10b7a04bf4726a97ae.mp3",
+      "order_number": 2
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u10-01-ln02",
+      "lang": "ar",
+      "text": "سأزور والديّ."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u10-01-ln03",
+      "story_id": "read-spa-a2-u10-01",
+      "speaker": "Lucía",
+      "line_text": "¿Cómo piensas ir?",
+      "line_translation": "كيف تنوي الذهاب؟",
+      "translation": "كيف تنوي الذهاب؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ebfa4603848aa1e5f9b4cf7e2699cd44ad934017185cbb56686c18d6083c7621.mp3",
+      "order_number": 3
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u10-01-ln03",
+      "lang": "ar",
+      "text": "كيف تنوي الذهاب؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u10-01-ln04",
+      "story_id": "read-spa-a2-u10-01",
+      "speaker": "Diego",
+      "line_text": "Pienso ir en tren.",
+      "line_translation": "أنوي الذهاب بالقطار.",
+      "translation": "أنوي الذهاب بالقطار.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/4c16a51dc9ea2b78201fbef1fd92366b7f2bb7b4dbfe0deab6c037c004c34175.mp3",
+      "order_number": 4
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u10-01-ln04",
+      "lang": "ar",
+      "text": "أنوي الذهاب بالقطار."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u10-01-ln05",
+      "story_id": "read-spa-a2-u10-01",
+      "speaker": "Lucía",
+      "line_text": "¿Vas a volver el mismo día?",
+      "line_translation": "هل ستعود في اليوم نفسه؟",
+      "translation": "هل ستعود في اليوم نفسه؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/41da8039a089c2af21018e885494bc088659c9061c395971a3fdefa6e074a12d.mp3",
+      "order_number": 5
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u10-01-ln05",
+      "lang": "ar",
+      "text": "هل ستعود في اليوم نفسه؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u10-01-ln06",
+      "story_id": "read-spa-a2-u10-01",
+      "speaker": "Diego",
+      "line_text": "Sí, llegaré a casa por la noche.",
+      "line_translation": "نعم، سأصل إلى البيت ليلًا.",
+      "translation": "نعم، سأصل إلى البيت ليلًا.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/fabb895d6b11f0bd2dd161bf0f789173a101b5ed78982e93b9a13a00e672055e.mp3",
+      "order_number": 6
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u10-01-ln06",
+      "lang": "ar",
+      "text": "نعم، سأصل إلى البيت ليلًا."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u10-01-ln07",
+      "story_id": "read-spa-a2-u10-01",
+      "speaker": "Lucía",
+      "line_text": "¿Me llamarás desde la estación?",
+      "line_translation": "هل ستتّصل بي من المحطّة؟",
+      "translation": "هل ستتّصل بي من المحطّة؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9df0caef206bddeb7b0171b6982c2acc1fc67f8bf3d548dd2d7357835aba1a5f.mp3",
+      "order_number": 7
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u10-01-ln07",
+      "lang": "ar",
+      "text": "هل ستتّصل بي من المحطّة؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u10-01-ln08",
+      "story_id": "read-spa-a2-u10-01",
+      "speaker": "Diego",
+      "line_text": "Sí, te llamaré desde la estación.",
+      "line_translation": "نعم، سأتّصل بك من المحطّة.",
+      "translation": "نعم، سأتّصل بك من المحطّة.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/5476e92f7862a7aba241e32964df3e3c356a9e1bfd131fe048bbbfdd323fd003.mp3",
+      "order_number": 8
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u10-01-ln08",
+      "lang": "ar",
+      "text": "نعم، سأتّصل بك من المحطّة."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_learning_meta",
+    "row": {
+      "story_id": "read-spa-a2-u10-01",
+      "level_label": "A2 · Unit 10",
+      "scene": "home",
+      "image_index": 0,
+      "questions": "[{\"en\":\"What does Diego say in line 2?\",\"ar\":\"ماذا يقول Diego في السطر 2؟\",\"options_en\":[\"I am going to visit my parents.\",\"I intend to go by train.\",\"Yes, I will arrive home at night.\"],\"options_ar\":[\"سأزور والديّ.\",\"أنوي الذهاب بالقطار.\",\"نعم، سأصل إلى البيت ليلًا.\"],\"correct\":0},{\"en\":\"What does Diego say in line 4?\",\"ar\":\"ماذا يقول Diego في السطر 4؟\",\"options_en\":[\"Yes, I will arrive home at night.\",\"Yes, I will call you from the station.\",\"I intend to go by train.\"],\"options_ar\":[\"نعم، سأصل إلى البيت ليلًا.\",\"نعم، سأتّصل بك من المحطّة.\",\"أنوي الذهاب بالقطار.\"],\"correct\":2},{\"en\":\"What does Diego say in line 8?\",\"ar\":\"ماذا يقول Diego في السطر 8؟\",\"options_en\":[\"I intend to go by train.\",\"Yes, I will call you from the station.\",\"I am going to visit my parents.\"],\"options_ar\":[\"أنوي الذهاب بالقطار.\",\"نعم، سأتّصل بك من المحطّة.\",\"سأزور والديّ.\"],\"correct\":1}]"
+    }
+  }
+]

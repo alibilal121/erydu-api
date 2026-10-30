@@ -1,3 +1,4 @@
+const { renderEmail } = require('./emailDesign');
 /**
  * emailTemplateService.js
  * -----------------------
@@ -41,7 +42,7 @@ const VARS = {
 // Default HTML templates (used to seed DB and reset)
 const DEFAULTS = {
   welcome: {
-    subject: 'Welcome to Daybook 🎉',
+    subject: 'Welcome to Erydu 🎉',
     description: 'Sent when a new user registers',
     html: `<!DOCTYPE html>
 <html><head><meta charset="utf-8">
@@ -56,16 +57,16 @@ const DEFAULTS = {
 </style></head>
 <body>
   <div class="card">
-    <div class="header"><h1>Welcome to Daybook 🎉</h1></div>
+    <div class="header"><h1>Welcome to Erydu 🎉</h1></div>
     <div class="body">
       <p>Hi <strong>{username}</strong>,</p>
       <p>You're all set. Start your first lesson and build your streak:</p>
       <p style="text-align:center">
         <a class="btn" href="{app_url}/app/">Start learning →</a>
       </p>
-      <p>— The Daybook team</p>
+      <p>— The Erydu team</p>
     </div>
-    <div class="footer">© {year} Daybook · erydu.com</div>
+    <div class="footer">© {year} Erydu · erydu.com</div>
   </div>
 </body></html>`,
   },
@@ -96,13 +97,13 @@ const DEFAULTS = {
       <p style="font-size:12px;color:#888;word-break:break-all">{link}</p>
       <p>If you didn't request this, you can safely ignore this email.</p>
     </div>
-    <div class="footer">© {year} Daybook · erydu.com</div>
+    <div class="footer">© {year} Erydu · erydu.com</div>
   </div>
 </body></html>`,
   },
 
   password_changed: {
-    subject: 'Your Daybook password was changed',
+    subject: 'Your Erydu password was changed',
     description: 'Sent after a password reset completes',
     html: `<!DOCTYPE html>
 <html><head><meta charset="utf-8">
@@ -120,13 +121,13 @@ const DEFAULTS = {
     <div class="header"><h1>Password changed</h1></div>
     <div class="body">
       <p>Hi <strong>{username}</strong>,</p>
-      <p>Your Daybook password was just changed.</p>
+      <p>Your Erydu password was just changed.</p>
       <p>If this wasn't you, reset your password immediately:</p>
       <p style="text-align:center">
         <a class="btn" href="{link}">Secure my account →</a>
       </p>
     </div>
-    <div class="footer">© {year} Daybook · erydu.com</div>
+    <div class="footer">© {year} Erydu · erydu.com</div>
   </div>
 </body></html>`,
   },
@@ -155,13 +156,13 @@ const DEFAULTS = {
         <a class="btn" href="{link}">Continue learning →</a>
       </p>
     </div>
-    <div class="footer">© {year} Daybook · erydu.com</div>
+    <div class="footer">© {year} Erydu · erydu.com</div>
   </div>
 </body></html>`,
   },
 
   test: {
-    subject: 'Daybook SMTP test ✅',
+    subject: 'Erydu SMTP test ✅',
     description: 'Sent when admin clicks "Send test"',
     html: `<!DOCTYPE html>
 <html><head><meta charset="utf-8">
@@ -175,14 +176,14 @@ const DEFAULTS = {
 </style></head>
 <body>
   <div class="card">
-    <div class="header"><h1>Daybook SMTP test ✅</h1></div>
+    <div class="header"><h1>Erydu SMTP test ✅</h1></div>
     <div class="body">
       <p>If you're reading this, your SMTP settings are working.</p>
       <p><strong>Host:</strong> {smtp_host}:{smtp_port}</p>
       <p><strong>From:</strong> {smtp_from}</p>
-      <p>— Sent from the Daybook admin panel</p>
+      <p>— Sent from the Erydu admin panel</p>
     </div>
-    <div class="footer">© {year} Daybook · erydu.com</div>
+    <div class="footer">© {year} Erydu · erydu.com</div>
   </div>
 </body></html>`,
   },
@@ -261,7 +262,7 @@ class EmailTemplateService {
 
   /** Replace {var} placeholders in a string. */
   static render(str, vars) {
-    return String(str || '').replace(/\{(\w+)\}/g, (m, key) => {
+    return String(str || '').replace(/\bDaybook\b/gi, 'Erydu').replace(/دايبوك|داي بوك|إيريدو|إريدو/g, 'اريدو').replace(/\{(\w+)\}/g, (m, key) => {
       return vars[key] !== undefined ? String(vars[key]) : m;
     });
   }
@@ -274,7 +275,7 @@ class EmailTemplateService {
     const fullVars = { year: new Date().getFullYear(), ...vars };
     return {
       subject: this.render(tpl.subject, fullVars),
-      html: this.render(tpl.htmlBody, fullVars),
+      html: renderEmail(this.render(tpl.htmlBody, fullVars)),
     };
   }
 }

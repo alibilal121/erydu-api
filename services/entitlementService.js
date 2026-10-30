@@ -60,6 +60,8 @@ async function hasCourseAccess(user, courseId) {
   if (user && BYPASS_ROLES.has(user.role)) return true;
   if (await isCourseFree(courseId)) return true;
   if (!user?.userId) return false;
+  // Pro membership includes the complete language catalog.
+  if (await SubscriptionService.isPro(user.userId)) return true;
   return PaymentService.userHasAccess(user.userId, courseId);
 }
 
@@ -154,56 +156,108 @@ async function hasCompletedLesson(userId, lessonId) {
   }
 }
 
-function requireDailyLessonSlot(resolveLessonId) {
+// A single free-tier allowance applies to language and School lessons.
+// Different namespaces prevent a school lesson and a language lesson with
+// equal IDs from sharing an unlock. A DB advisory lock serializes concurrent
+// requests for the same account/day (otherwise COUNT + INSERT can overbook).
+async function canReplaySchoolLesson(userId, lessonId) {
+  const [[done]] = await db.query(
+    'SELECT 1 AS ok FROM school_lesson_completions WHERE user_id = ? AND lesson_id = ? LIMIT 1',
+    [userId, lessonId]
+  );
+  return !!done;
+}
+
+async function authorizeDailyLesson(user, lessonId, { kind = 'language' } = {}) {
+  const settings = await getGameSettings();
+  const limit = Number(settings.free_daily_lessons) || 0;
+  if (!limit || !lessonId || !user?.userId ||
+      DAILY_EXEMPT_ROLES.has(user.role) || await SubscriptionService.isPro(user.userId)) {
+    return { allowed: true, unlimited: true };
+  }
+  // Bought courses/books are independently entitled; never consume free slots.
+  if (kind === 'language') {
+    const courseId = await courseIdForLesson(lessonId);
+    if (courseId && !(await isCourseFree(courseId)) &&
+        await PaymentService.userHasAccess(user.userId, courseId)) {
+      return { allowed: true, paid: true };
+    }
+    if (await hasCompletedLesson(user.userId, lessonId)) return { allowed: true, replay: true };
+  } else if (kind === 'school') {
+    if (await canReplaySchoolLesson(user.userId, lessonId)) return { allowed: true, replay: true };
+  } else if (kind === 'marketplace') {
+    return { allowed: true, separately_entitled: true };
+  }
+
+  const day = learnerDay(settings.daily_reset_utc_offset);
+  const unlockId = kind === 'school' ? 'school:' + lessonId : 'lang:' + lessonId;
+  // Reopening a lesson first started on a previous day isn't a NEW lesson.
+  // This also lets Free learners finish an in-progress lesson without
+  // spending a second day's allowance.
+  const [[prior]] = await db.query(
+    'SELECT 1 AS ok FROM lesson_daily_unlocks WHERE user_id = ? AND lesson_id IN (?, ?) AND day < ? LIMIT 1',
+    [user.userId, unlockId, lessonId, day]
+  );
+  if (prior) return { allowed: true, replay: true };
+  const lockName = 'erydu_lesson_' + user.userId + '_' + day;
+  const conn = await db.getConnection();
+  let acquired = false;
+  try {
+    const [[lock]] = await conn.query('SELECT GET_LOCK(?, 5) AS ok', [lockName]);
+    if (Number(lock?.ok) !== 1) throw new Error('Daily lesson lock unavailable');
+    acquired = true;
+    const [[existing]] = await conn.query(
+      'SELECT 1 AS ok FROM lesson_daily_unlocks WHERE user_id = ? AND day = ? AND lesson_id IN (?, ?) LIMIT 1',
+      [user.userId, day, unlockId, lessonId]
+    );
+    if (existing) return { allowed: true, reopened: true };
+
+    const [[counter]] = await conn.query(
+      'SELECT COUNT(*) AS n FROM lesson_daily_unlocks WHERE user_id = ? AND day = ?',
+      [user.userId, day]
+    );
+    const used = Number(counter?.n || 0);
+    if (used >= limit) {
+      return {
+        allowed: false, code: 'DAILY_LESSON_LIMIT', limit, used,
+        resets_at: nextResetIso(settings.daily_reset_utc_offset), upgrade: true,
+      };
+    }
+    await conn.query(
+      'INSERT INTO lesson_daily_unlocks (user_id, day, lesson_id) VALUES (?, ?, ?)',
+      [user.userId, day, unlockId]
+    );
+    return { allowed: true, opened: true };
+  } finally {
+    if (acquired) {
+      try { await conn.query('SELECT RELEASE_LOCK(?)', [lockName]); }
+      catch (e) { console.error('[daily-limit] release lock failed:', e.message); }
+    }
+    conn.release();
+  }
+}
+
+function requireDailyLessonSlot(resolveLessonId, { kind = 'language' } = {}) {
   return async (req, res, next) => {
     try {
-      const s = await getGameSettings();
-      const limit = Number(s.free_daily_lessons) || 0;
-      if (!limit) return next();
-      const user = req.user;
-      if (!user?.userId || DAILY_EXEMPT_ROLES.has(user.role)) return next();
       const lessonId = await resolveLessonId(req);
       if (!lessonId) return next();
-      if (await SubscriptionService.isPro(user.userId)) return next();
-      // The allowance is for NEW lessons: replaying a finished lesson (or one the level setup opened past) is free.
-      if (await hasCompletedLesson(user.userId, lessonId)) return next();
-      // Lessons of a course the learner bought are not part of the free allowance.
-      const courseId = await courseIdForLesson(lessonId);
-      if (courseId && !(await isCourseFree(courseId)) && (await PaymentService.userHasAccess(user.userId, courseId))) return next();
-
-      const day = learnerDay(s.daily_reset_utc_offset);
-      let allowed;
-      try {
-        const [ins] = await db.query(
-          `INSERT IGNORE INTO lesson_daily_unlocks (user_id, day, lesson_id)
-           SELECT ?, ?, ? FROM DUAL
-           WHERE (SELECT COUNT(*) FROM lesson_daily_unlocks WHERE user_id = ? AND day = ?) < ?`,
-          [user.userId, day, lessonId, user.userId, day, limit]
-        );
-        allowed = !!(ins && ins.affectedRows > 0);
-        if (!allowed) {
-          const [[again]] = await db.query(
-            'SELECT 1 AS x FROM lesson_daily_unlocks WHERE user_id = ? AND day = ? AND lesson_id = ?',
-            [user.userId, day, lessonId]
-          );
-          allowed = !!again;
-        }
-      } catch (e) {
-        if (e.code === 'ER_NO_SUCH_TABLE') return next(); // migration not applied yet: do not block learners
-        throw e;
-      }
-      if (allowed) return next();
+      // The School lesson player also serves purchased Marketplace lessons.
+      // Those must be checked against their book entitlement, not the daily quota.
+      const actualKind = kind === 'school' && String(lessonId).startsWith('ml_')
+        ? 'marketplace' : kind;
+      const access = await authorizeDailyLesson(req.user, lessonId, { kind: actualKind });
+      if (access.allowed) return next();
       return res.status(403).json({
-        error: 'You have used your free lesson for today. Come back tomorrow or go Pro.',
-        code: 'DAILY_LESSON_LIMIT',
-        limit,
-        used: limit,
-        resets_at: nextResetIso(s.daily_reset_utc_offset),
-        upgrade: true,
+        error: 'Your free lesson for today is used. Return tomorrow or get Pro.',
+        ...access,
       });
     } catch (e) {
       console.error('[daily-limit]', e.message);
-      return res.status(500).json({ error: 'Could not verify lesson access' });
+      return res.status(503).json({
+        error: 'Could not verify lesson access. Please retry.',
+        code: 'LESSON_ACCESS_UNAVAILABLE',
+      });
     }
   };
 }
@@ -222,6 +276,7 @@ module.exports = {
   fromLessonParam,
   fromExerciseParam,
   requireDailyLessonSlot,
+  authorizeDailyLesson,
   dailyStatus,
   lessonFromParam,
   lessonFromExerciseParam,

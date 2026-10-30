@@ -77,12 +77,13 @@ describe('admin middleware', () => {
     expect(r.status).toBe(403);
   });
 
-  test('admin without 2FA passes; admin with 2FA but no verification is asked for it', async () => {
+  test('admin must enroll and then verify 2FA before access', async () => {
     db.query
       .mockResolvedValueOnce([[{ role: 'admin', feature_access: null }]])
       .mockResolvedValueOnce([[]]);
     let r = await request(app({ userId: 1, role: 'admin' })).get('/api/admin/users');
-    expect(r.status).toBe(200);
+    expect(r.status).toBe(403);
+    expect(r.body.requires_2fa_setup).toBe(true);
 
     admin._caches.staffCache.clear();
     admin._caches.twofaCache.clear();

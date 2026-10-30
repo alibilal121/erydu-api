@@ -27,12 +27,14 @@ async function upsertAssessmentTranslations(code, translations) {
 // Falls back to school_assessments.title_en if no translation row exists.
 function localizedSelect(lang = 'en') {
   return `
-    SELECT a.*,
+    SELECT a.*, p.marketplace_book_id, p.year AS exam_year, p.round_code,
+           p.ai_enabled, p.human_required, JSON_LENGTH(p.paper_json, '$.groups') AS paper_group_count,
            COALESCE(tt.trans_value, te.trans_value, ${SL.cols('a', 'title', lang, ['ar', 'en'])}, a.code) AS title,
            (SELECT COUNT(*) FROM school_assessment_blueprints b WHERE b.assessment_id = a.id) AS blueprint_count,
            (SELECT COUNT(*) FROM school_assessment_attempts at WHERE at.assessment_id = a.id) AS attempt_count,
            (SELECT COUNT(*) FROM school_assessment_attempts at WHERE at.assessment_id = a.id AND at.submitted_at IS NOT NULL) AS completed_count
     FROM school_assessments a
+    LEFT JOIN school_assessment_papers p ON p.assessment_id = a.id
     LEFT JOIN translations tt
       ON tt.trans_key = CONCAT('school.assessment.', a.code, '.title')
      AND tt.lang_code = ?
@@ -77,7 +79,7 @@ async function getById(id, lang = 'en') {
     [id]
   );
 
-  return { ...rows[0], blueprints };
+  return { ...rows[0], blueprints, paper_config: await require('./writtenPaperService').get(id) };
 }
 
 async function create(d) {
@@ -156,6 +158,7 @@ async function removeBlueprint(blueprintId) {
 async function autoSelectItems(assessmentId) {
   const assessment = await getById(assessmentId);
   if (!assessment) throw new Error('Assessment not found');
+  if (assessment.paper_config) return { items: [{item_id:`paper:${assessmentId}`,template_code:'written_paper',code:assessment.code}],warnings:[],total:1 };
   if (!assessment.blueprints || assessment.blueprints.length === 0) {
     return { items: [], warnings: ['No blueprints defined'] };
   }
@@ -246,6 +249,8 @@ async function startAttempt(userId, assessmentId) {
   if (!assessment) throw new Error('Assessment not found');
   if (assessment.status !== 'published') throw new Error('Assessment not published');
 
+  await require('./assessmentAccess').assertAccess(userId, assessment);
+
   // Look for an existing unfinished attempt
   const [existing] = await db.query(`
     SELECT id, started_at, answers_json
@@ -275,7 +280,7 @@ async function startAttempt(userId, assessmentId) {
     INSERT INTO school_assessment_attempts
       (id, assessment_id, user_id, started_at, answers_json)
     VALUES (?, ?, ?, NOW(), ?)
-  `, [id, assessmentId, userId, JSON.stringify({ item_ids: items.map(i => i.item_id), answers: [] })]);
+  `, [id, assessmentId, userId, JSON.stringify({ item_ids: items.map(i => i.item_id), answers: [], ...(assessment.paper_config ? {paper_snapshot:assessment.paper_config.paper} : {}) })]);
 
   return {
     attempt_id: id,
@@ -303,6 +308,11 @@ async function getAttempt(attemptId, lang = 'en') {
   // Load item payloads (projected to lang)
   const items = [];
   for (const id of itemIds) {
+    if (id.startsWith('paper:')) {
+      const cfg = await require('./writtenPaperService').get(attempt.assessment_id);
+      if (cfg) items.push({id,code:attempt.assessment_id,template_code:'written_paper',payload:require('./writtenPaperService').publicPaper(stored.paper_snapshot || cfg.paper)});
+      continue;
+    }
     const item = await itemSvc.getById(id, lang);
     if (!item) continue;
     items.push({
@@ -354,7 +364,7 @@ async function saveProgress(attemptId, userId, answers) {
     .map(a => ({ item_id: a.item_id, answer_json: a.answer_json || {} }));
   await db.query(
     `UPDATE school_assessment_attempts SET answers_json = ? WHERE id = ? AND user_id = ? AND submitted_at IS NULL`,
-    [JSON.stringify({ item_ids: stored.item_ids || [], answers: clean }), attemptId, userId]
+    [JSON.stringify({ ...stored, item_ids: stored.item_ids || [], answers: clean }), attemptId, userId]
   );
   return { ok: true, saved: clean.length };
 }
@@ -373,6 +383,10 @@ async function submitAttempt(attemptId, answers, userId, lang = 'en') {
   try { stored = typeof attempt.answers_json === 'string'
           ? JSON.parse(attempt.answers_json) : (attempt.answers_json || {}); }
   catch { stored = {}; }
+
+  if (stored.paper_snapshot || (await require('./writtenPaperService').get(attempt.assessment_id))) {
+    return require('./writtenPaperService').submit(attempt, answers, userId);
+  }
 
   const itemIds = stored.item_ids || [];
   const items = [];

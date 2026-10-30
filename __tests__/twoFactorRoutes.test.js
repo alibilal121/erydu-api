@@ -1,8 +1,8 @@
 // 2FA routes: turning 2FA off must need a valid code; an active admin
 // secret must never be handed out again.
-jest.mock('../config/database', () => ({ query: jest.fn() }));
+jest.mock('../config/database', () => ({ query: jest.fn(),getConnection:jest.fn() }));
 jest.mock('../middleware/auth', () => (req, res, next) => { req.user = { userId: 7, role: 'admin' }; next(); });
-jest.mock('../middleware/admin', () => (req, res, next) => next());
+jest.mock('../middleware/admin', () => Object.assign((req,res,next)=>next(),{forget:jest.fn()}));
 jest.mock('../services/user2faService', () => ({
   verify: jest.fn(), verifyBackup: jest.fn(), disable: jest.fn(),
 }));
@@ -19,7 +19,7 @@ function mount(path, router) {
   return a;
 }
 
-beforeEach(() => jest.resetAllMocks());
+beforeEach(() => {jest.resetAllMocks();db.getConnection.mockResolvedValue({query:db.query,beginTransaction:jest.fn(),commit:jest.fn(),rollback:jest.fn(),release:jest.fn()});});
 
 describe('POST /2fa/disable (users)', () => {
   const app = () => mount('/2fa', require('../routes/user2faRoutes'));
@@ -73,9 +73,9 @@ describe('admin 2FA', () => {
 
   test('setup never returns the secret of an active 2FA', async () => {
     db.query
-      .mockResolvedValueOnce([[{ username: 'boss' }]])
+      .mockResolvedValueOnce([[{ username: 'boss',password_hash:require('bcryptjs').hashSync('test-password-confirmation',4) }]])
       .mockResolvedValueOnce([[{ secret: 'JBSWY3DPEHPK3PXP', enabled: 1 }]]);
-    const r = await request(app()).post('/admin/2fa/setup');
+    const r = await request(app()).post('/admin/2fa/setup').send({currentPassword:'test-password-confirmation'});
     expect(r.status).toBe(409);
     expect(JSON.stringify(r.body)).not.toContain('JBSWY3DPEHPK3PXP');
   });

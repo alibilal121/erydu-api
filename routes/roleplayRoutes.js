@@ -63,7 +63,9 @@ async function checkUserAccess(userId) {
   // Access granted if ANY condition passes
   const meetsXp = userState.totalXp >= rules.min_total_xp;
   const meetsStreak = userState.streak >= rules.min_streak;
-  const meetsSub = hasSubscription && rules.require_subscription;
+  // Pro unlocks roleplay irrespective of the XP/streak thresholds.
+  // Free learners keep the admin's current progress-based rules.
+  const meetsSub = hasSubscription;
 
   const hasAccess = meetsXp || meetsStreak || meetsSub;
 
@@ -75,6 +77,7 @@ async function checkUserAccess(userId) {
   );
 
   const sessionLimitReached =
+    !hasSubscription &&
     rules.daily_session_limit > 0 &&
     Number(sessions_today) >= rules.daily_session_limit;
 

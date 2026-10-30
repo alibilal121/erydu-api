@@ -77,3 +77,11 @@ French reference-level descriptions (A1-B2); DELF/DALF specifications; common FL
 ## 9. Open decisions
 
 D11 (start French or not); ENG-13 readiness; D9 (audio); D10 (native reviewers); variety (France or Canada).
+
+### Live Level 2 update — 2026-10-15
+
+- Course `french-a2`: 2/12 planned units published; 8 lessons and 96 exercises.
+- Each released unit has a bilingual guidebook, normal/slow primary recordings and a fixed two-person story cast. Additional complete lesson voice packs remain deferred.
+- This supersedes earlier pilot/proposal availability statements above. The original frameworks and source limitations still apply.
+- Automated structural, answer-grading and audio-file checks passed. Independent language/level review, native Arabic review, human pronunciation review and a full signed-in device walkthrough remain pending. Planned coverage is not a certification of proficiency.
+- Remaining unpublished units: 3–12. See `docs/agents/reports/school-lesson-author/WP-ALL-LEVEL2-20261015/level2-curriculum-plan.json`.

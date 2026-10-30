@@ -37,7 +37,8 @@ app.use(cors({
   },
   credentials: true,
 }));
-app.use(morgan('combined'));
+morgan.token('safe-url', req => String(req.originalUrl || req.url).split('?')[0].replace(/(\/verify\/)[^/]+/g, '$1[redacted]'));
+app.use(morgan(':remote-addr :method :safe-url :status :response-time ms'));
 
 // Stripe webhook needs raw body — register BEFORE express.json
 app.use('/api/payments/webhook/stripe', express.raw({ type: 'application/json' }));
@@ -66,6 +67,9 @@ const limiter = rateLimit({
 });
 app.use('/api/', limiter);
 
+app.use('/api', require('./middleware/browserSession').middleware);
+app.use('/api/auth/browser', require('./middleware/browserSession').router);
+
 app.use('/api/legal', require('./routes/legalRoutes'));
 app.use('/api/admin/legal', require('./routes/adminLegalRoutes'));
 app.use('/api', routes);
@@ -88,6 +92,7 @@ const io = new Server(server, {
   path: '/api/chat/socket',
   cors: {
     origin: ALLOWED_ORIGINS,
+    credentials:true,
     methods: ['GET', 'POST'],
   },
   // A2 Apache proxy doesn't support WS upgrade → use polling first

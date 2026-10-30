@@ -3,12 +3,33 @@ const router = express.Router();
 const auth = require('../../middleware/auth');
 const admin = require('../../middleware/admin');
 const svc = require('../../services/school/curriculumService');
+const db = require('../../config/database');
 
 router.use(auth, admin);
 const wrap = (fn) => (req, res) => fn(req, res).catch((e) => {
   console.error('[curriculum]', e.message);
-  res.status(500).json({ error: e.message });
+  res.status(e.status || 500).json({ error: e.message });
 });
+
+
+// Counts must not use list endpoints: lesson lists are capped at 500 rows.
+router.get('/overview', wrap(async (req, res) => {
+  const [[counts]] = await db.query(`
+    SELECT
+      (SELECT COUNT(*) FROM school_stages) AS stages,
+      (SELECT COUNT(*) FROM school_grades) AS grades,
+      (SELECT COUNT(*) FROM school_branches) AS branches,
+      (SELECT COUNT(*) FROM school_subjects) AS subjects,
+      (SELECT COUNT(*) FROM school_terms) AS terms,
+      (SELECT COUNT(*) FROM school_units) AS units,
+      (SELECT COUNT(*) FROM school_lessons) AS lessons
+  `);
+  res.json(counts);
+}));
+
+router.get('/overview/report', wrap(async (req, res) => {
+  res.json(await require('../../services/school/curriculumReportService').report({days:req.query.days}));
+}));
 
 function crud(prefix, ops) {
   router.get(prefix, wrap(async (req, res) => res.json(await ops.list(req.query))));
@@ -61,6 +82,10 @@ router.get('/lessons-list/by-status', wrap(async (req, res) => {
   const r = await svc.Lessons.listByStatus({
     status: req.query.status,
     unit_id: req.query.unit_id,
+    term_id: req.query.term_id,
+    subject_id: req.query.subject_id,
+    grade_id: req.query.grade_id,
+    stage_id: req.query.stage_id,
     scheduled_only: req.query.scheduled_only === '1',
   });
   res.json(r);
@@ -94,10 +119,21 @@ router.post('/lessons/:id/unpublish', wrap(async (req, res) => {
   res.status(ok ? 200 : 404).json({ ok });
 }));
 
+router.get('/grades/:gradeId/subjects/:subjectId/lesson-tree', wrap(async (req, res) => {
+  const studentService = require('../../services/school/studentService');
+  res.json(await studentService.subjectTree(req.params.gradeId, req.params.subjectId, req.query.lang || 'en', null));
+}));
+
 router.get('/grades/:gradeId/tree', wrap(async (req, res) => {
   const tree = await svc.getGradeTree(req.params.gradeId, req.query.lang || 'en');
   if (!tree) return res.status(404).json({ error: 'grade not found' });
   res.json(tree);
 }));
 
+const lessonReviews=require('../../services/school/lessonWrittenReviewService');
+router.get('/written-reviews',wrap(async(req,res)=>res.json(await lessonReviews.list(req.query.status,req.query.page))));
+router.get('/written-review-settings',wrap(async(req,res)=>res.json(await lessonReviews.settings())));
+router.put('/written-review-settings',wrap(async(req,res)=>res.json(await lessonReviews.settings(req.body.ai_enabled))));
+router.post('/written-reviews/:id/review',wrap(async(req,res)=>res.json(await lessonReviews.human(req.params.id,req.user.userId,req.body))));
+router.post('/written-reviews/:id/ai',wrap(async(req,res)=>res.json(await lessonReviews.ai(req.params.id,req.body))));
 module.exports = router;

@@ -110,14 +110,16 @@ async function status(userId) {
   const u = await one('SELECT school_mode, weekly_word_goal, daily_goal_minutes, onboarding_complete FROM users WHERE id = ?', [userId]);
   if (!u) return null;
   const [cur] = await db.query('SELECT grade_id, branch_id FROM school_student_curriculum WHERE user_id = ? LIMIT 1', [userId]);
+  const gradeAvailable = !cur[0]?.grade_id || await require('./school/gradeAvailability').isActive(cur[0].grade_id);
   const [courses] = await db.query('SELECT course_id, is_active, start_level FROM user_courses WHERE user_id = ?', [userId]);
   const hasProgress = !!(await one("SELECT 1 AS x FROM learning_progress WHERE user_id = ? AND completed_lessons IS NOT NULL AND completed_lessons NOT IN ('', '[]') LIMIT 1", [userId]));
   return {
     // Learners who finished the older setup are not asked again; school_mode null = unchanged behaviour.
     setupComplete: !!u.onboarding_complete || courses.length > 0 || cur.length > 0 || hasProgress,
-    schoolMode: u.school_mode || null,
-    gradeId: cur[0]?.grade_id || null,
-    branchId: cur[0]?.branch_id || null,
+    schoolMode: gradeAvailable ? (u.school_mode || null) : 'none',
+    gradeDisabled: !gradeAvailable,
+    gradeId: gradeAvailable ? (cur[0]?.grade_id || null) : null,
+    branchId: gradeAvailable ? (cur[0]?.branch_id || null) : null,
     weeklyWordGoal: u.weekly_word_goal || null,
     wordsThisWeek: await wordsThisWeek(userId),
     dailyGoalMinutes: u.daily_goal_minutes || 10,

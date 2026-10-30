@@ -13,12 +13,12 @@ router.get('/enrolled', async (req, res) => {
   try {
     const userId = req.user.userId;
     const [rows] = await db.query(
-      `SELECT uc.course_id, uc.is_active, uc.enrolled_at,
+      `SELECT uc.course_id, uc.is_active, uc.enrolled_at, uc.last_active_at,
               c.language, c.name, c.description, c.icon, c.level
        FROM user_courses uc
        JOIN courses c ON c.id = uc.course_id
        WHERE uc.user_id = ?
-       ORDER BY uc.enrolled_at ASC`,
+       ORDER BY uc.is_active DESC, COALESCE(uc.last_active_at, uc.enrolled_at) DESC, uc.enrolled_at DESC`,
       [userId]
     );
     const active = rows.find(r => r.is_active) || null;
@@ -37,6 +37,8 @@ router.post('/enroll', requireCourseAccess((req) => req.body?.courseId || null),
   const conn = await db.getConnection();
   try {
     await conn.beginTransaction();
+    // Serialize course switches across a user's devices.
+    await conn.query('SELECT id FROM users WHERE id = ? FOR UPDATE', [userId]);
     await conn.query(
       `INSERT IGNORE INTO user_courses (user_id, course_id, is_active)
        VALUES (?, ?, FALSE)`,
@@ -47,7 +49,7 @@ router.post('/enroll', requireCourseAccess((req) => req.body?.courseId || null),
       [userId]
     );
     await conn.query(
-      'UPDATE user_courses SET is_active = TRUE WHERE user_id = ? AND course_id = ?',
+      'UPDATE user_courses SET is_active = TRUE, last_active_at = NOW() WHERE user_id = ? AND course_id = ?',
       [userId, courseId]
     );
     await conn.commit();
@@ -67,12 +69,31 @@ router.post('/activate', async (req, res) => {
   if (!courseId) return res.status(400).json({ error: 'courseId required' });
 
   try {
-    await db.query('UPDATE user_courses SET is_active = FALSE WHERE user_id = ?', [userId]);
-    await db.query(
-      'UPDATE user_courses SET is_active = TRUE WHERE user_id = ? AND course_id = ?',
-      [userId, courseId]
-    );
-    res.json({ success: true });
+    const connection = await db.getConnection();
+    try {
+      await connection.beginTransaction();
+      await connection.query('SELECT id FROM users WHERE id = ? FOR UPDATE', [userId]);
+      const [enrolled] = await connection.query(
+        'SELECT course_id FROM user_courses WHERE user_id = ? AND course_id = ? FOR UPDATE',
+        [userId, courseId]
+      );
+      if (!enrolled.length) {
+        await connection.rollback();
+        return res.status(404).json({ error: 'Course not enrolled' });
+      }
+      await connection.query('UPDATE user_courses SET is_active = FALSE WHERE user_id = ?', [userId]);
+      await connection.query(
+        'UPDATE user_courses SET is_active = TRUE, last_active_at = NOW() WHERE user_id = ? AND course_id = ?',
+        [userId, courseId]
+      );
+      await connection.commit();
+      res.json({ success: true, activeCourseId: courseId });
+    } catch (error) {
+      await connection.rollback();
+      throw error;
+    } finally {
+      connection.release();
+    }
   } catch (e) {
     res.status(500).json({ error: e.message });
   }
@@ -80,31 +101,43 @@ router.post('/activate', async (req, res) => {
 
 // Unenroll from a course
 router.delete('/enroll/:courseId', async (req, res) => {
+  const userId = req.user.userId;
+  const { courseId } = req.params;
+  const conn = await db.getConnection();
   try {
-    const userId = req.user.userId;
-    const { courseId } = req.params;
-
-    await db.query(
-      'DELETE FROM user_courses WHERE user_id = ? AND course_id = ?',
-      [userId, courseId]
-    );
-
-    // If the removed one was active, pick another (or none)
-    const [remaining] = await db.query(
-      'SELECT course_id FROM user_courses WHERE user_id = ? ORDER BY enrolled_at ASC LIMIT 1',
-      [userId]
-    );
-    if (remaining.length > 0) {
-      await db.query(
-        'UPDATE user_courses SET is_active = TRUE WHERE user_id = ? AND course_id = ?',
-        [userId, remaining[0].course_id]
-      );
+    await conn.beginTransaction();
+    await conn.query('SELECT id FROM users WHERE id = ? FOR UPDATE', [userId]);
+    const [selected] = await conn.query(
+      'SELECT is_active FROM user_courses WHERE user_id = ? AND course_id = ? FOR UPDATE',
+      [userId, courseId]);
+    if (!selected.length) {
+      await conn.rollback();
+      return res.status(404).json({ error: 'Course not saved' });
     }
-
-    res.json({ success: true });
-  } catch (e) {
-    res.status(500).json({ error: e.message });
-  }
+    await conn.query('DELETE FROM user_courses WHERE user_id = ? AND course_id = ?', [userId, courseId]);
+    let activeCourseId = null;
+    if (selected[0].is_active) {
+      const [remaining] = await conn.query(
+        `SELECT course_id FROM user_courses WHERE user_id = ?
+         ORDER BY COALESCE(last_active_at, enrolled_at) DESC, enrolled_at DESC LIMIT 1`, [userId]);
+      if (remaining.length) {
+        activeCourseId = remaining[0].course_id;
+        await conn.query(
+          'UPDATE user_courses SET is_active = TRUE, last_active_at = NOW() WHERE user_id = ? AND course_id = ?',
+          [userId, activeCourseId]);
+      }
+    } else {
+      const [current] = await conn.query(
+        'SELECT course_id FROM user_courses WHERE user_id = ? AND is_active = TRUE LIMIT 1', [userId]);
+      activeCourseId = current[0]?.course_id || null;
+    }
+    await conn.commit();
+    // Removing an enrollment does not delete earned XP, completed lessons or reviews.
+    res.json({ success: true, activeCourseId });
+  } catch (error) {
+    await conn.rollback();
+    res.status(500).json({ error: error.message });
+  } finally { conn.release(); }
 });
 
 // Combined "learn path" — active course + its units + lessons + user progress

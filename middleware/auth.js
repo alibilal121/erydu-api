@@ -46,9 +46,12 @@ module.exports = async function (req, res, next) {
     return res.status(401).json({ error: 'Token carries no user identity' });
   }
   try {
-    req.user = await tokenGuard.check(user);
+    const path = String(req.originalUrl || '').split('?')[0].replace(/\/$/, '');
+    const recovery = new Set(['/api/users/me','/api/users/profile','/api/users/me/email-status','/api/users/resend-verification','/api/users/me/logout-all','/api/auth/browser/migrate','/api/auth/browser/session']);
+    const allowUnverified = (recovery.has(path) && ((req.method === 'GET' && !path.endsWith('/resend-verification')) || (req.method === 'POST' && (path.endsWith('/resend-verification') || path.endsWith('/logout-all') || path.endsWith('/browser/migrate'))))) || path.startsWith('/api/admin/') || /^\/api\/(payments|subscriptions|payment-methods|support)\/admin(?:\/|$)/.test(path) || /^\/api\/support\/contributions\/admin(?:\/|$)/.test(path);
+    req.user = await tokenGuard.check(user, { allowUnverified });
   } catch (err) {
-    return res.status(err.status || 401).json({ error: err.message });
+    return res.status(err.status || 401).json({ error: err.message, ...(err.code ? {code:err.code} : {}) });
   }
   next();
 };

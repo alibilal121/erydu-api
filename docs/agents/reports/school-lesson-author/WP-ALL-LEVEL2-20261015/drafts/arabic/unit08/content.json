@@ -1,0 +1,3487 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-AR-LEVEL2-U08",
+  "code": "AR",
+  "course": {
+    "id": "arabic-a2",
+    "language": "Arabic",
+    "name": "Arabic A2 — Elementary",
+    "name_ar": "العربية ⁨A2⁩ — المستوى الثاني",
+    "name_target": "العربية A2",
+    "description": "Unpublished curriculum draft. Audio and independent language review are pending.",
+    "description_ar": "مسودة منهج غير منشورة؛ التسجيلات والمراجعة اللغوية المستقلة قيد الإعداد.",
+    "icon": "🇸🇦",
+    "level": "A2",
+    "language_ar": "العربية",
+    "level_ar": "⁨A2⁩ · المستوى الثاني",
+    "is_published": 0,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "arabic-a2",
+  "locale": "ar",
+  "units": [
+    {
+      "id": "ara-a2-u08",
+      "course_id": "arabic-a2",
+      "title": "Leisure and Culture",
+      "title_ar": "الترفيه والثقافة",
+      "title_target": "الترفيه والثقافة",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 8,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "ara-a2-u08-cd1",
+          "en": "Understand a conversation about leisure activities.",
+          "ar": "فهم حوار عن أنشطة وقت الفراغ."
+        },
+        {
+          "id": "ara-a2-u08-cd2",
+          "en": "Describe activities and preferences using the unit forms.",
+          "ar": "وصف الأنشطة والتفضيلات باستخدام تراكيب الوحدة."
+        },
+        {
+          "id": "ara-a2-u08-cd3",
+          "en": "Make or respond to a plan for a shared activity.",
+          "ar": "اقتراح خطة لنشاط مشترك أو الرد عليها."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ara-a2-u08-l01",
+          "unit_id": "ara-a2-u08",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "اكتشف — الترفيه والثقافة",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Recognize common Form II verbs such as علّم and جرّب and Form III verbs such as شارك and شاهد. The doubled middle consonant is audible in Form II. Practise complete phrases in a leisure-course context rather than guessing the meaning of every derived verb.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. تعرّف إلى أفعال شائعة على وزن فعّل مثل علّم وجرّب، وعلى وزن فاعل مثل شارك وشاهد. انطق الشدّة بوضوح، وتعلّم معنى كل فعل في عبارته وسياقه.",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "ara-a2-v0106",
+            "ara-a2-v0107",
+            "ara-a2-v0108",
+            "ara-a2-v0109",
+            "ara-a2-v0110",
+            "ara-a2-v0111",
+            "ara-a2-v0112",
+            "ara-a2-v0113"
+          ],
+          "exercises": [
+            {
+              "id": "ara-a2-u08-l01-ex01",
+              "lesson_id": "ara-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Are you taking part in the photography course?",
+              "options": [
+                "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+                "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟"
+              ],
+              "correct_answer": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "The expression matches the situation: Are you taking part in the photography course?",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨Are you taking part in the photography course?⁩",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟ — هل تشاركين في دورة التصوير؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8eda3f272292a8e8761ab25be513c0d183225a62cf1bcb07be5aaa3d35cdaabd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/26825956b62c5eca616ce74d8109fe2c28f02c020ed40fb625df17923484f17a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f40269a515abd3ae8e8d1cca200169e95c2ec1fe41355ca2bec7a8a425ceb60c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/83f60c0dbdb425366cf63ed62b0ea83c9ba92d10a6dedc057b31c17df97b7fc0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/562756fb1f39281d99c67cf0e71fb5d786513fa879b2ec07cdc9fa1e0fd1a3c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/feba4ebf78828daa485bbf1519e1e62575a72c322c2ae331477235a5c12a7ad4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5bd62d0e3ed90fe6bd725cf93a40bab4ce97908029ef446f3257498d5f94268d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/251040caa991c75cdff88a33e7ddaa805d1c8a7440e037898f1e7377e8b76bc3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l01-ex02",
+              "lesson_id": "ara-a2-u08-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "هَلْ جَرَّبْتِ تَصْوِيرَ الطُّيُورِ؟",
+                "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً."
+              ],
+              "correct_answer": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8eda3f272292a8e8761ab25be513c0d183225a62cf1bcb07be5aaa3d35cdaabd.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0107"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "The recording says: نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ. — نعم، أشارك فيها كل سبت."
+                },
+                "audio_text": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                "transcript": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/26825956b62c5eca616ce74d8109fe2c28f02c020ed40fb625df17923484f17a.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "هَلْ جَرَّبْتِ تَصْوِيرَ الطُّيُورِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/1db3b53e42af1882a589b4726be92931d1e383410985a9c00d1c5b311d90fc34.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6e49beca244c9b040722ea7ff944397aa22581c70e5d22ced0557ca208ab3c21.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8eda3f272292a8e8761ab25be513c0d183225a62cf1bcb07be5aaa3d35cdaabd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/26825956b62c5eca616ce74d8109fe2c28f02c020ed40fb625df17923484f17a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/225d94099bf6a1c8d92d5256e5285b3067d6e4300dbf0203109b9e8500754f5b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98f133d6acc8da15d182ce14c911933bcab1502dd662040bab11b292321f8fc7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l01-ex03",
+              "lesson_id": "ara-a2-u08-l01",
+              "type": "fill-blank",
+              "question": "Complete: أَنَا ___ فِي دَوْرَةِ التَّصْوِيرِ.",
+              "options": [
+                "أُشَارِكُ",
+                "تُشَارِكِينَ",
+                "نُشَارِكُ"
+              ],
+              "correct_answer": "أُشَارِكُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "Correct sentence: أَنَا أُشَارِكُ فِي دَوْرَةِ التَّصْوِيرِ.",
+                "ar": {
+                  "question": "أكمل الجملة: أَنَا ___ فِي دَوْرَةِ التَّصْوِيرِ.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: أَنَا أُشَارِكُ فِي دَوْرَةِ التَّصْوِيرِ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u08-l01-ex04",
+              "lesson_id": "ara-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Who teaches you photography?",
+              "options": [
+                "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                "مَاذَا سَتَفْعَلُونَ الْأُسْبُوعَ الْمُقْبِلَ؟",
+                "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟"
+              ],
+              "correct_answer": "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0108"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "This sentence expresses: Who teaches you photography?",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨Who teaches you photography?⁩",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟ — من يعلمكم التصوير؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4f659960015f0e79c3c69a93b07e62144293c496f9bbc1ef40b6ddf473dd7245.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/16b6fc9b14b19abd2d60717ed82909f4fbfa77d93f7ef7d19b402a6761c7684a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "مَاذَا سَتَفْعَلُونَ الْأُسْبُوعَ الْمُقْبِلَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ee2a49b965d8fd66ca282978d527d590c0c681dca26e8ebf1d381fd1d400321f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9b9f69c6fbc6df42dcbd29ef6991d5c2cfb145cfd5e940f2a7a6706a0b5e35d3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/7df050c154bd778e6c12c259c279b3a1b3c479b11aa5dc6a6cc8c7b632970f46.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/74c1548930c70b640d498a8c46f8d0f09f90a6f8a45143232a15789b5cbb3fe0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l01-ex05",
+              "lesson_id": "ara-a2-u08-l01",
+              "type": "matching",
+              "question": "Match each Arabic expression to its English meaning.",
+              "options": [
+                "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                "Are you taking part in the photography course?",
+                "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                "Yes, I take part in it every Saturday.",
+                "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+                "Who teaches you photography?",
+                "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                "A photographer who works in the city teaches us."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0106",
+                  "ara-a2-v0107",
+                  "ara-a2-v0108",
+                  "ara-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة عربية بمعناها باللغة الإنجليزية.",
+                  "hint": "قارن معنى العبارة كاملة، لا شكل الكلمات فقط.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5bd62d0e3ed90fe6bd725cf93a40bab4ce97908029ef446f3257498d5f94268d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/251040caa991c75cdff88a33e7ddaa805d1c8a7440e037898f1e7377e8b76bc3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8eda3f272292a8e8761ab25be513c0d183225a62cf1bcb07be5aaa3d35cdaabd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/26825956b62c5eca616ce74d8109fe2c28f02c020ed40fb625df17923484f17a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/7df050c154bd778e6c12c259c279b3a1b3c479b11aa5dc6a6cc8c7b632970f46.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/74c1548930c70b640d498a8c46f8d0f09f90a6f8a45143232a15789b5cbb3fe0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4f659960015f0e79c3c69a93b07e62144293c496f9bbc1ef40b6ddf473dd7245.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/16b6fc9b14b19abd2d60717ed82909f4fbfa77d93f7ef7d19b402a6761c7684a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l01-ex06",
+              "lesson_id": "ara-a2-u08-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                "يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.",
+                "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ."
+              ],
+              "correct_answer": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4f659960015f0e79c3c69a93b07e62144293c496f9bbc1ef40b6ddf473dd7245.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "The speaker uses: تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ. — تعلمنا مصورة تعمل في المدينة."
+                },
+                "audio_text": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                "transcript": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/16b6fc9b14b19abd2d60717ed82909f4fbfa77d93f7ef7d19b402a6761c7684a.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/225d94099bf6a1c8d92d5256e5285b3067d6e4300dbf0203109b9e8500754f5b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98f133d6acc8da15d182ce14c911933bcab1502dd662040bab11b292321f8fc7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/728cbbcd217a2f603334fa79d0886415be72210178584eb651f27f1ec96cfeb1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/36a14611e4d3f4673d09d6c208c803cd5a5c2555fde2640987067858d67f2bf5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4f659960015f0e79c3c69a93b07e62144293c496f9bbc1ef40b6ddf473dd7245.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/16b6fc9b14b19abd2d60717ed82909f4fbfa77d93f7ef7d19b402a6761c7684a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l01-ex07",
+              "lesson_id": "ara-a2-u08-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: هُوَ ___ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+              "options": [
+                "نُدَرِّبُ",
+                "أُدَرِّبُ",
+                "يُدَرِّبُ"
+              ],
+              "correct_answer": "يُدَرِّبُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0107"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "Correct sentence: هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                "ar": {
+                  "question": "أكمل الجملة: هُوَ ___ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u08-l01-ex08",
+              "lesson_id": "ara-a2-u08-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: نَعَمْ،",
+              "options": [
+                "أُشَارِكُ",
+                "فِيهَا",
+                "كُلَّ",
+                "سَبْتٍ",
+                "نَعَمْ،"
+              ],
+              "correct_answer": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0107"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "The completed sentence is: نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ نَعَمْ،",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ."
+                },
+                "word_order_tokens": [
+                  "نَعَمْ،",
+                  "أُشَارِكُ",
+                  "فِيهَا",
+                  "كُلَّ",
+                  "سَبْتٍ"
+                ],
+                "accepted": [
+                  "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ."
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l01-ex09",
+              "lesson_id": "ara-a2-u08-l01",
+              "type": "true-false",
+              "question": "Read “هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟”. It means: Are you taking part in the photography course?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "The target sentence means: Are you taking part in the photography course?",
+                "ar": {
+                  "question": "اقرأ «هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟». معناها: هل تشاركين في دورة التصوير؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل تشاركين في دورة التصوير؟"
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u08-l01-ex10",
+              "lesson_id": "ara-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: How do you feel today?",
+              "options": [
+                "أَشْعُرُ بِالتَّعَبِ وَيُؤْلِمُنِي رَأْسِي.",
+                "يَنْبَغِي أَنْ تَسْتَرِيحِي قَلِيلًا.",
+                "هَلْ نُلْغِي نُزْهَةَ الْيَوْمِ؟",
+                "كَيْفَ تَشْعُرِينَ الْيَوْمَ؟"
+              ],
+              "correct_answer": "كَيْفَ تَشْعُرِينَ الْيَوْمَ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0091"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "The expression means: How do you feel today?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: كيف تشعرين اليوم؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: كَيْفَ تَشْعُرِينَ الْيَوْمَ؟ — كيف تشعرين اليوم؟"
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u08-l01-ex11",
+              "lesson_id": "ara-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I feel tired and my head hurts.",
+              "options": [
+                "يَنْبَغِي أَنْ تَسْتَرِيحِي قَلِيلًا.",
+                "هَلْ نُلْغِي نُزْهَةَ الْيَوْمِ؟",
+                "كَيْفَ تَشْعُرِينَ الْيَوْمَ؟",
+                "أَشْعُرُ بِالتَّعَبِ وَيُؤْلِمُنِي رَأْسِي."
+              ],
+              "correct_answer": "أَشْعُرُ بِالتَّعَبِ وَيُؤْلِمُنِي رَأْسِي.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0092"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "The expression means: I feel tired and my head hurts.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أشعر بالتعب ويؤلمني رأسي.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: أَشْعُرُ بِالتَّعَبِ وَيُؤْلِمُنِي رَأْسِي. — أشعر بالتعب ويؤلمني رأسي."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u08-l01-ex12",
+              "lesson_id": "ara-a2-u08-l01",
+              "type": "speak",
+              "question": "Say: سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+              "options": [
+                "سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ."
+              ],
+              "correct_answer": "سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8a0f729a332df5641bcaaf3a1f8109848a42e24d5dc97a4ba3c1f0d4f93c11e0.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0113"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d9b05261a20109192e2dcfbdd8f29e06d0953b258a7deee20e89c803ce9edc17.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ara-a2-u08-l02",
+          "unit_id": "ara-a2-u08",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "تدرّب — الترفيه والثقافة",
+          "description": "Build statements and questions and compare the forms. Recognize common Form II verbs such as علّم and جرّب and Form III verbs such as شارك and شاهد. The doubled middle consonant is audible in Form II. Practise complete phrases in a leisure-course context rather than guessing the meaning of every derived verb.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. تعرّف إلى أفعال شائعة على وزن فعّل مثل علّم وجرّب، وعلى وزن فاعل مثل شارك وشاهد. انطق الشدّة بوضوح، وتعلّم معنى كل فعل في عبارته وسياقه.",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "ara-a2-v0114",
+            "ara-a2-v0115",
+            "ara-a2-v0116",
+            "ara-a2-v0117"
+          ],
+          "exercises": [
+            {
+              "id": "ara-a2-u08-l02-ex01",
+              "lesson_id": "ara-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I like trying a new hobby.",
+              "options": [
+                "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+                "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ."
+              ],
+              "correct_answer": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "The expression matches the situation: I like trying a new hobby.",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨I like trying a new hobby.⁩",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً. — أحب أن أجرب هواية جديدة."
+                },
+                "option_audio": [
+                  {
+                    "text": "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8751ff7a240e7e0da25ad50fcb6611fb1679061d9654f8ab3a66451e9ef1fa90.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/28a78c7eabce8db1b73bbeffdd45a9d3f92b4176d9ecdcfc6514c5dbd55deb7d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/7df050c154bd778e6c12c259c279b3a1b3c479b11aa5dc6a6cc8c7b632970f46.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/74c1548930c70b640d498a8c46f8d0f09f90a6f8a45143232a15789b5cbb3fe0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/225d94099bf6a1c8d92d5256e5285b3067d6e4300dbf0203109b9e8500754f5b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98f133d6acc8da15d182ce14c911933bcab1502dd662040bab11b292321f8fc7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/562756fb1f39281d99c67cf0e71fb5d786513fa879b2ec07cdc9fa1e0fd1a3c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/feba4ebf78828daa485bbf1519e1e62575a72c322c2ae331477235a5c12a7ad4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l02-ex02",
+              "lesson_id": "ara-a2-u08-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.",
+                "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ."
+              ],
+              "correct_answer": "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/562756fb1f39281d99c67cf0e71fb5d786513fa879b2ec07cdc9fa1e0fd1a3c1.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0115"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "The recording says: هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ. — هو يدرب الفريق كل أسبوع."
+                },
+                "audio_text": "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                "transcript": "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/feba4ebf78828daa485bbf1519e1e62575a72c322c2ae331477235a5c12a7ad4.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/728cbbcd217a2f603334fa79d0886415be72210178584eb651f27f1ec96cfeb1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/36a14611e4d3f4673d09d6c208c803cd5a5c2555fde2640987067858d67f2bf5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/562756fb1f39281d99c67cf0e71fb5d786513fa879b2ec07cdc9fa1e0fd1a3c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/feba4ebf78828daa485bbf1519e1e62575a72c322c2ae331477235a5c12a7ad4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8eda3f272292a8e8761ab25be513c0d183225a62cf1bcb07be5aaa3d35cdaabd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/26825956b62c5eca616ce74d8109fe2c28f02c020ed40fb625df17923484f17a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l02-ex03",
+              "lesson_id": "ara-a2-u08-l02",
+              "type": "fill-blank",
+              "question": "Complete: هُوَ ___ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+              "options": [
+                "يُدَرِّبُ",
+                "أُدَرِّبُ",
+                "نُدَرِّبُ"
+              ],
+              "correct_answer": "يُدَرِّبُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "Correct sentence: هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                "ar": {
+                  "question": "أكمل الجملة: هُوَ ___ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u08-l02-ex04",
+              "lesson_id": "ara-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: We take part in cultural activities.",
+              "options": [
+                "هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+                "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+                "نَحْنُ نُشَارِكُ فِي الْأَنْشِطَةِ الثَّقَافِيَّةِ."
+              ],
+              "correct_answer": "نَحْنُ نُشَارِكُ فِي الْأَنْشِطَةِ الثَّقَافِيَّةِ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0116"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "This sentence expresses: We take part in cultural activities.",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨We take part in cultural activities.⁩",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: نَحْنُ نُشَارِكُ فِي الْأَنْشِطَةِ الثَّقَافِيَّةِ. — نحن نشارك في الأنشطة الثقافية."
+                },
+                "option_audio": [
+                  {
+                    "text": "هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/63d94419432ce069442f8799f3d52131d07cc2f7a300bab712a0fb7eac3f6220.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f55019e5ec090d31fe2a1d02fff3728f7bc9c49020364abfc61321d6a17ef0f0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/772eee05378cab3422ce0941996363265c49e4485253e22b06e8300868c2d76c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f1af8f2e00bfcd0bb7becedeb1b523e1be462fa35777c2a7f2115c8f1b53271c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَحْنُ نُشَارِكُ فِي الْأَنْشِطَةِ الثَّقَافِيَّةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4deb12e05fc56a5270ea5e61c43cececc748b94635906197d7fbfa4386fb20eb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/33c4759b8d1efa6b442973533f1d3cddb416cb8dc685e39f2e9e8e0403063827.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l02-ex05",
+              "lesson_id": "ara-a2-u08-l02",
+              "type": "matching",
+              "question": "Match each Arabic expression to its English meaning.",
+              "options": [
+                "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                "I like trying a new hobby.",
+                "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                "He coaches the team every week.",
+                "نَحْنُ نُشَارِكُ فِي الْأَنْشِطَةِ الثَّقَافِيَّةِ.",
+                "We take part in cultural activities.",
+                "هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+                "She is watching a film with her friend."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0114",
+                  "ara-a2-v0115",
+                  "ara-a2-v0116",
+                  "ara-a2-v0117"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة عربية بمعناها باللغة الإنجليزية.",
+                  "hint": "قارن معنى العبارة كاملة، لا شكل الكلمات فقط.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/225d94099bf6a1c8d92d5256e5285b3067d6e4300dbf0203109b9e8500754f5b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98f133d6acc8da15d182ce14c911933bcab1502dd662040bab11b292321f8fc7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/562756fb1f39281d99c67cf0e71fb5d786513fa879b2ec07cdc9fa1e0fd1a3c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/feba4ebf78828daa485bbf1519e1e62575a72c322c2ae331477235a5c12a7ad4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَحْنُ نُشَارِكُ فِي الْأَنْشِطَةِ الثَّقَافِيَّةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4deb12e05fc56a5270ea5e61c43cececc748b94635906197d7fbfa4386fb20eb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/33c4759b8d1efa6b442973533f1d3cddb416cb8dc685e39f2e9e8e0403063827.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/63d94419432ce069442f8799f3d52131d07cc2f7a300bab712a0fb7eac3f6220.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f55019e5ec090d31fe2a1d02fff3728f7bc9c49020364abfc61321d6a17ef0f0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l02-ex06",
+              "lesson_id": "ara-a2-u08-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+                "هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا."
+              ],
+              "correct_answer": "هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/63d94419432ce069442f8799f3d52131d07cc2f7a300bab712a0fb7eac3f6220.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0117"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "The speaker uses: هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا. — هي تشاهد فيلمًا مع صديقتها."
+                },
+                "audio_text": "هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+                "transcript": "هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f55019e5ec090d31fe2a1d02fff3728f7bc9c49020364abfc61321d6a17ef0f0.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8eda3f272292a8e8761ab25be513c0d183225a62cf1bcb07be5aaa3d35cdaabd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/26825956b62c5eca616ce74d8109fe2c28f02c020ed40fb625df17923484f17a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f40269a515abd3ae8e8d1cca200169e95c2ec1fe41355ca2bec7a8a425ceb60c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/83f60c0dbdb425366cf63ed62b0ea83c9ba92d10a6dedc057b31c17df97b7fc0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/63d94419432ce069442f8799f3d52131d07cc2f7a300bab712a0fb7eac3f6220.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f55019e5ec090d31fe2a1d02fff3728f7bc9c49020364abfc61321d6a17ef0f0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l02-ex07",
+              "lesson_id": "ara-a2-u08-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: نَحْنُ ___ الْمَشْيَ فِي الْحَدِيقَةِ.",
+              "options": [
+                "تُفَضِّلِينَ",
+                "أُفَضِّلُ",
+                "نُفَضِّلُ"
+              ],
+              "correct_answer": "نُفَضِّلُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0115"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "Correct sentence: نَحْنُ نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                "ar": {
+                  "question": "أكمل الجملة: نَحْنُ ___ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: نَحْنُ نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u08-l02-ex08",
+              "lesson_id": "ara-a2-u08-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: أُحِبُّ",
+              "options": [
+                "أَنْ",
+                "أُجَرِّبَ",
+                "هِوَايَةً",
+                "جَدِيدَةً",
+                "أُحِبُّ"
+              ],
+              "correct_answer": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "The completed sentence is: أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ أُحِبُّ",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً."
+                },
+                "word_order_tokens": [
+                  "أُحِبُّ",
+                  "أَنْ",
+                  "أُجَرِّبَ",
+                  "هِوَايَةً",
+                  "جَدِيدَةً"
+                ],
+                "accepted": [
+                  "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً."
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l02-ex09",
+              "lesson_id": "ara-a2-u08-l02",
+              "type": "true-false",
+              "question": "Read “أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.”. It means: Yes, I take part in it every Saturday.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "The target sentence means: I like trying a new hobby.",
+                "ar": {
+                  "question": "اقرأ «أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.». معناها: نعم، أشارك فيها كل سبت.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: أحب أن أجرب هواية جديدة."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u08-l02-ex10",
+              "lesson_id": "ara-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: You should rest a little.",
+              "options": [
+                "هَلْ نُلْغِي نُزْهَةَ الْيَوْمِ؟",
+                "كَيْفَ تَشْعُرِينَ الْيَوْمَ؟",
+                "أَشْعُرُ بِالتَّعَبِ وَيُؤْلِمُنِي رَأْسِي.",
+                "يَنْبَغِي أَنْ تَسْتَرِيحِي قَلِيلًا."
+              ],
+              "correct_answer": "يَنْبَغِي أَنْ تَسْتَرِيحِي قَلِيلًا.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0093"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "The expression means: You should rest a little.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: ينبغي أن تستريحي قليلًا.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: يَنْبَغِي أَنْ تَسْتَرِيحِي قَلِيلًا. — ينبغي أن تستريحي قليلًا."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u08-l02-ex11",
+              "lesson_id": "ara-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Shall we cancel today's walk?",
+              "options": [
+                "كَيْفَ تَشْعُرِينَ الْيَوْمَ؟",
+                "أَشْعُرُ بِالتَّعَبِ وَيُؤْلِمُنِي رَأْسِي.",
+                "يَنْبَغِي أَنْ تَسْتَرِيحِي قَلِيلًا.",
+                "هَلْ نُلْغِي نُزْهَةَ الْيَوْمِ؟"
+              ],
+              "correct_answer": "هَلْ نُلْغِي نُزْهَةَ الْيَوْمِ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0094"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "The expression means: Shall we cancel today's walk?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل نلغي نزهة اليوم؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: هَلْ نُلْغِي نُزْهَةَ الْيَوْمِ؟ — هل نلغي نزهة اليوم؟"
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u08-l02-ex12",
+              "lesson_id": "ara-a2-u08-l02",
+              "type": "speak",
+              "question": "Say: تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+              "options": [
+                "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ."
+              ],
+              "correct_answer": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4f659960015f0e79c3c69a93b07e62144293c496f9bbc1ef40b6ddf473dd7245.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/16b6fc9b14b19abd2d60717ed82909f4fbfa77d93f7ef7d19b402a6761c7684a.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ara-a2-u08-l03",
+          "unit_id": "ara-a2-u08",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "استخدم — الترفيه والثقافة",
+          "description": "Use the expressions in a short polite conversation. Recognize common Form II verbs such as علّم and جرّب and Form III verbs such as شارك and شاهد. The doubled middle consonant is audible in Form II. Practise complete phrases in a leisure-course context rather than guessing the meaning of every derived verb.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. تعرّف إلى أفعال شائعة على وزن فعّل مثل علّم وجرّب، وعلى وزن فاعل مثل شارك وشاهد. انطق الشدّة بوضوح، وتعلّم معنى كل فعل في عبارته وسياقه.",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "ara-a2-v0118",
+            "ara-a2-v0119",
+            "ara-a2-v0120"
+          ],
+          "exercises": [
+            {
+              "id": "ara-a2-u08-l03-ex01",
+              "lesson_id": "ara-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: My brother arranges the books on the shelf.",
+              "options": [
+                "مَاذَا سَتَفْعَلُونَ الْأُسْبُوعَ الْمُقْبِلَ؟",
+                "يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.",
+                "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟"
+              ],
+              "correct_answer": "يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0118"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "The expression matches the situation: My brother arranges the books on the shelf.",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨My brother arranges the books on the shelf.⁩",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ. — يرتب أخي الكتب على الرف."
+                },
+                "option_audio": [
+                  {
+                    "text": "مَاذَا سَتَفْعَلُونَ الْأُسْبُوعَ الْمُقْبِلَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ee2a49b965d8fd66ca282978d527d590c0c681dca26e8ebf1d381fd1d400321f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9b9f69c6fbc6df42dcbd29ef6991d5c2cfb145cfd5e940f2a7a6706a0b5e35d3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/728cbbcd217a2f603334fa79d0886415be72210178584eb651f27f1ec96cfeb1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/36a14611e4d3f4673d09d6c208c803cd5a5c2555fde2640987067858d67f2bf5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8751ff7a240e7e0da25ad50fcb6611fb1679061d9654f8ab3a66451e9ef1fa90.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/28a78c7eabce8db1b73bbeffdd45a9d3f92b4176d9ecdcfc6514c5dbd55deb7d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/7df050c154bd778e6c12c259c279b3a1b3c479b11aa5dc6a6cc8c7b632970f46.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/74c1548930c70b640d498a8c46f8d0f09f90a6f8a45143232a15789b5cbb3fe0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l03-ex02",
+              "lesson_id": "ara-a2-u08-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي."
+              ],
+              "correct_answer": "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8751ff7a240e7e0da25ad50fcb6611fb1679061d9654f8ab3a66451e9ef1fa90.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0119"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "The recording says: نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ. — نفضل المشي في الحديقة."
+                },
+                "audio_text": "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                "transcript": "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/28a78c7eabce8db1b73bbeffdd45a9d3f92b4176d9ecdcfc6514c5dbd55deb7d.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8eda3f272292a8e8761ab25be513c0d183225a62cf1bcb07be5aaa3d35cdaabd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/26825956b62c5eca616ce74d8109fe2c28f02c020ed40fb625df17923484f17a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8751ff7a240e7e0da25ad50fcb6611fb1679061d9654f8ab3a66451e9ef1fa90.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/28a78c7eabce8db1b73bbeffdd45a9d3f92b4176d9ecdcfc6514c5dbd55deb7d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f40269a515abd3ae8e8d1cca200169e95c2ec1fe41355ca2bec7a8a425ceb60c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/83f60c0dbdb425366cf63ed62b0ea83c9ba92d10a6dedc057b31c17df97b7fc0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l03-ex03",
+              "lesson_id": "ara-a2-u08-l03",
+              "type": "fill-blank",
+              "question": "Complete: نَحْنُ ___ الْمَشْيَ فِي الْحَدِيقَةِ.",
+              "options": [
+                "نُفَضِّلُ",
+                "أُفَضِّلُ",
+                "تُفَضِّلِينَ"
+              ],
+              "correct_answer": "نُفَضِّلُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0118"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "Correct sentence: نَحْنُ نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                "ar": {
+                  "question": "أكمل الجملة: نَحْنُ ___ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: نَحْنُ نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u08-l03-ex04",
+              "lesson_id": "ara-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Will you help me with this activity?",
+              "options": [
+                "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟"
+              ],
+              "correct_answer": "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0120"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "This sentence expresses: Will you help me with this activity?",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨Will you help me with this activity?⁩",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟ — هل تساعدني في هذا النشاط؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5bd62d0e3ed90fe6bd725cf93a40bab4ce97908029ef446f3257498d5f94268d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/251040caa991c75cdff88a33e7ddaa805d1c8a7440e037898f1e7377e8b76bc3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4f659960015f0e79c3c69a93b07e62144293c496f9bbc1ef40b6ddf473dd7245.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/16b6fc9b14b19abd2d60717ed82909f4fbfa77d93f7ef7d19b402a6761c7684a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/772eee05378cab3422ce0941996363265c49e4485253e22b06e8300868c2d76c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f1af8f2e00bfcd0bb7becedeb1b523e1be462fa35777c2a7f2115c8f1b53271c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l03-ex05",
+              "lesson_id": "ara-a2-u08-l03",
+              "type": "matching",
+              "question": "Match each Arabic expression to its English meaning.",
+              "options": [
+                "يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.",
+                "My brother arranges the books on the shelf.",
+                "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                "We prefer walking in the park.",
+                "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+                "Will you help me with this activity?",
+                "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                "Are you taking part in the photography course?"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0118",
+                  "ara-a2-v0119",
+                  "ara-a2-v0120",
+                  "ara-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة عربية بمعناها باللغة الإنجليزية.",
+                  "hint": "قارن معنى العبارة كاملة، لا شكل الكلمات فقط.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/728cbbcd217a2f603334fa79d0886415be72210178584eb651f27f1ec96cfeb1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/36a14611e4d3f4673d09d6c208c803cd5a5c2555fde2640987067858d67f2bf5.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8751ff7a240e7e0da25ad50fcb6611fb1679061d9654f8ab3a66451e9ef1fa90.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/28a78c7eabce8db1b73bbeffdd45a9d3f92b4176d9ecdcfc6514c5dbd55deb7d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/772eee05378cab3422ce0941996363265c49e4485253e22b06e8300868c2d76c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f1af8f2e00bfcd0bb7becedeb1b523e1be462fa35777c2a7f2115c8f1b53271c.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5bd62d0e3ed90fe6bd725cf93a40bab4ce97908029ef446f3257498d5f94268d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/251040caa991c75cdff88a33e7ddaa805d1c8a7440e037898f1e7377e8b76bc3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l03-ex06",
+              "lesson_id": "ara-a2-u08-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+                "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟"
+              ],
+              "correct_answer": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5bd62d0e3ed90fe6bd725cf93a40bab4ce97908029ef446f3257498d5f94268d.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "The speaker uses: هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟ — هل تشاركين في دورة التصوير؟"
+                },
+                "audio_text": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                "transcript": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/251040caa991c75cdff88a33e7ddaa805d1c8a7440e037898f1e7377e8b76bc3.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f40269a515abd3ae8e8d1cca200169e95c2ec1fe41355ca2bec7a8a425ceb60c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/83f60c0dbdb425366cf63ed62b0ea83c9ba92d10a6dedc057b31c17df97b7fc0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/562756fb1f39281d99c67cf0e71fb5d786513fa879b2ec07cdc9fa1e0fd1a3c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/feba4ebf78828daa485bbf1519e1e62575a72c322c2ae331477235a5c12a7ad4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5bd62d0e3ed90fe6bd725cf93a40bab4ce97908029ef446f3257498d5f94268d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/251040caa991c75cdff88a33e7ddaa805d1c8a7440e037898f1e7377e8b76bc3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l03-ex07",
+              "lesson_id": "ara-a2-u08-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: هِيَ ___ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+              "options": [
+                "أُشَاهِدُ",
+                "نُشَاهِدُ",
+                "تُشَاهِدُ"
+              ],
+              "correct_answer": "تُشَاهِدُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0119"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "Correct sentence: هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+                "ar": {
+                  "question": "أكمل الجملة: هِيَ ___ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u08-l03-ex08",
+              "lesson_id": "ara-a2-u08-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: يُرَتِّبُ",
+              "options": [
+                "أَخِي",
+                "الْكُتُبَ",
+                "عَلَى",
+                "الرَّفِّ",
+                "يُرَتِّبُ"
+              ],
+              "correct_answer": "يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0118"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "The completed sentence is: يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ يُرَتِّبُ",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ."
+                },
+                "word_order_tokens": [
+                  "يُرَتِّبُ",
+                  "أَخِي",
+                  "الْكُتُبَ",
+                  "عَلَى",
+                  "الرَّفِّ"
+                ],
+                "accepted": [
+                  "يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ."
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l03-ex09",
+              "lesson_id": "ara-a2-u08-l03",
+              "type": "true-false",
+              "question": "Read “يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.”. It means: My brother arranges the books on the shelf.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0118"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "The target sentence means: My brother arranges the books on the shelf.",
+                "ar": {
+                  "question": "اقرأ «يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.». معناها: يرتب أخي الكتب على الرف.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: يرتب أخي الكتب على الرف."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u08-l03-ex10",
+              "lesson_id": "ara-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: How do you feel today?",
+              "options": [
+                "أَشْعُرُ بِالتَّعَبِ وَيُؤْلِمُنِي رَأْسِي.",
+                "يَنْبَغِي أَنْ تَسْتَرِيحِي قَلِيلًا.",
+                "هَلْ نُلْغِي نُزْهَةَ الْيَوْمِ؟",
+                "كَيْفَ تَشْعُرِينَ الْيَوْمَ؟"
+              ],
+              "correct_answer": "كَيْفَ تَشْعُرِينَ الْيَوْمَ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0091"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "The expression means: How do you feel today?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: كيف تشعرين اليوم؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: كَيْفَ تَشْعُرِينَ الْيَوْمَ؟ — كيف تشعرين اليوم؟"
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u08-l03-ex11",
+              "lesson_id": "ara-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I feel tired and my head hurts.",
+              "options": [
+                "يَنْبَغِي أَنْ تَسْتَرِيحِي قَلِيلًا.",
+                "هَلْ نُلْغِي نُزْهَةَ الْيَوْمِ؟",
+                "كَيْفَ تَشْعُرِينَ الْيَوْمَ؟",
+                "أَشْعُرُ بِالتَّعَبِ وَيُؤْلِمُنِي رَأْسِي."
+              ],
+              "correct_answer": "أَشْعُرُ بِالتَّعَبِ وَيُؤْلِمُنِي رَأْسِي.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0092"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "The expression means: I feel tired and my head hurts.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أشعر بالتعب ويؤلمني رأسي.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: أَشْعُرُ بِالتَّعَبِ وَيُؤْلِمُنِي رَأْسِي. — أشعر بالتعب ويؤلمني رأسي."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u08-l03-ex12",
+              "lesson_id": "ara-a2-u08-l03",
+              "type": "speak",
+              "question": "Say: سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+              "options": [
+                "سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ."
+              ],
+              "correct_answer": "سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8a0f729a332df5641bcaaf3a1f8109848a42e24d5dc97a4ba3c1f0d4f93c11e0.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0113"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d9b05261a20109192e2dcfbdd8f29e06d0953b258a7deee20e89c803ce9edc17.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ara-a2-u08-l04",
+          "unit_id": "ara-a2-u08",
+          "title": "Unit 8 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "اختبر — الترفيه والثقافة",
+          "description": "Use the unit language in a mixed practical check. Recognize common Form II verbs such as علّم and جرّب and Form III verbs such as شارك and شاهد. The doubled middle consonant is audible in Form II. Practise complete phrases in a leisure-course context rather than guessing the meaning of every derived verb.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. تعرّف إلى أفعال شائعة على وزن فعّل مثل علّم وجرّب، وعلى وزن فاعل مثل شارك وشاهد. انطق الشدّة بوضوح، وتعلّم معنى كل فعل في عبارته وسياقه.",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "ara-a2-u08-l04-ex01",
+              "lesson_id": "ara-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Are you taking part in the photography course?",
+              "options": [
+                "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+                "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ."
+              ],
+              "correct_answer": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "The expression matches the situation: Are you taking part in the photography course?",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨Are you taking part in the photography course?⁩",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟ — هل تشاركين في دورة التصوير؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5bd62d0e3ed90fe6bd725cf93a40bab4ce97908029ef446f3257498d5f94268d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/251040caa991c75cdff88a33e7ddaa805d1c8a7440e037898f1e7377e8b76bc3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8eda3f272292a8e8761ab25be513c0d183225a62cf1bcb07be5aaa3d35cdaabd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/26825956b62c5eca616ce74d8109fe2c28f02c020ed40fb625df17923484f17a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f40269a515abd3ae8e8d1cca200169e95c2ec1fe41355ca2bec7a8a425ceb60c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/83f60c0dbdb425366cf63ed62b0ea83c9ba92d10a6dedc057b31c17df97b7fc0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/562756fb1f39281d99c67cf0e71fb5d786513fa879b2ec07cdc9fa1e0fd1a3c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/feba4ebf78828daa485bbf1519e1e62575a72c322c2ae331477235a5c12a7ad4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l04-ex02",
+              "lesson_id": "ara-a2-u08-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "مَاذَا سَتَفْعَلُونَ الْأُسْبُوعَ الْمُقْبِلَ؟",
+                "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                "نَحْنُ نُشَارِكُ فِي الْأَنْشِطَةِ الثَّقَافِيَّةِ."
+              ],
+              "correct_answer": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4f659960015f0e79c3c69a93b07e62144293c496f9bbc1ef40b6ddf473dd7245.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "The recording says: تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ. — تعلمنا مصورة تعمل في المدينة."
+                },
+                "audio_text": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                "transcript": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/16b6fc9b14b19abd2d60717ed82909f4fbfa77d93f7ef7d19b402a6761c7684a.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "مَاذَا سَتَفْعَلُونَ الْأُسْبُوعَ الْمُقْبِلَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ee2a49b965d8fd66ca282978d527d590c0c681dca26e8ebf1d381fd1d400321f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9b9f69c6fbc6df42dcbd29ef6991d5c2cfb145cfd5e940f2a7a6706a0b5e35d3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4f659960015f0e79c3c69a93b07e62144293c496f9bbc1ef40b6ddf473dd7245.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/16b6fc9b14b19abd2d60717ed82909f4fbfa77d93f7ef7d19b402a6761c7684a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَحْنُ نُشَارِكُ فِي الْأَنْشِطَةِ الثَّقَافِيَّةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4deb12e05fc56a5270ea5e61c43cececc748b94635906197d7fbfa4386fb20eb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/33c4759b8d1efa6b442973533f1d3cddb416cb8dc685e39f2e9e8e0403063827.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l04-ex03",
+              "lesson_id": "ara-a2-u08-l04",
+              "type": "fill-blank",
+              "question": "Complete: هِيَ ___ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+              "options": [
+                "تُشَاهِدُ",
+                "نُشَاهِدُ",
+                "أُشَاهِدُ"
+              ],
+              "correct_answer": "تُشَاهِدُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "Correct sentence: هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+                "ar": {
+                  "question": "أكمل الجملة: هِيَ ___ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u08-l04-ex04",
+              "lesson_id": "ara-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Yes, but I prefer photographing buildings.",
+              "options": [
+                "مَاذَا سَتَفْعَلُونَ الْأُسْبُوعَ الْمُقْبِلَ؟",
+                "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي."
+              ],
+              "correct_answer": "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0111"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "This sentence expresses: Yes, but I prefer photographing buildings.",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨Yes, but I prefer photographing buildings.⁩",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي. — نعم، لكنني أفضل تصوير المباني."
+                },
+                "option_audio": [
+                  {
+                    "text": "مَاذَا سَتَفْعَلُونَ الْأُسْبُوعَ الْمُقْبِلَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ee2a49b965d8fd66ca282978d527d590c0c681dca26e8ebf1d381fd1d400321f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9b9f69c6fbc6df42dcbd29ef6991d5c2cfb145cfd5e940f2a7a6706a0b5e35d3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/562756fb1f39281d99c67cf0e71fb5d786513fa879b2ec07cdc9fa1e0fd1a3c1.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/feba4ebf78828daa485bbf1519e1e62575a72c322c2ae331477235a5c12a7ad4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f40269a515abd3ae8e8d1cca200169e95c2ec1fe41355ca2bec7a8a425ceb60c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/83f60c0dbdb425366cf63ed62b0ea83c9ba92d10a6dedc057b31c17df97b7fc0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l04-ex05",
+              "lesson_id": "ara-a2-u08-l04",
+              "type": "matching",
+              "question": "Match each Arabic expression to its English meaning.",
+              "options": [
+                "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                "Are you taking part in the photography course?",
+                "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                "A photographer who works in the city teaches us.",
+                "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+                "Yes, but I prefer photographing buildings.",
+                "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                "I like trying a new hobby."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0106",
+                  "ara-a2-v0109",
+                  "ara-a2-v0111",
+                  "ara-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة عربية بمعناها باللغة الإنجليزية.",
+                  "hint": "قارن معنى العبارة كاملة، لا شكل الكلمات فقط.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5bd62d0e3ed90fe6bd725cf93a40bab4ce97908029ef446f3257498d5f94268d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/251040caa991c75cdff88a33e7ddaa805d1c8a7440e037898f1e7377e8b76bc3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4f659960015f0e79c3c69a93b07e62144293c496f9bbc1ef40b6ddf473dd7245.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/16b6fc9b14b19abd2d60717ed82909f4fbfa77d93f7ef7d19b402a6761c7684a.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f40269a515abd3ae8e8d1cca200169e95c2ec1fe41355ca2bec7a8a425ceb60c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/83f60c0dbdb425366cf63ed62b0ea83c9ba92d10a6dedc057b31c17df97b7fc0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/225d94099bf6a1c8d92d5256e5285b3067d6e4300dbf0203109b9e8500754f5b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98f133d6acc8da15d182ce14c911933bcab1502dd662040bab11b292321f8fc7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l04-ex06",
+              "lesson_id": "ara-a2-u08-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+                "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً."
+              ],
+              "correct_answer": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/225d94099bf6a1c8d92d5256e5285b3067d6e4300dbf0203109b9e8500754f5b.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "The speaker uses: أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً. — أحب أن أجرب هواية جديدة."
+                },
+                "audio_text": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                "transcript": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98f133d6acc8da15d182ce14c911933bcab1502dd662040bab11b292321f8fc7.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8751ff7a240e7e0da25ad50fcb6611fb1679061d9654f8ab3a66451e9ef1fa90.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/28a78c7eabce8db1b73bbeffdd45a9d3f92b4176d9ecdcfc6514c5dbd55deb7d.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/7df050c154bd778e6c12c259c279b3a1b3c479b11aa5dc6a6cc8c7b632970f46.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/74c1548930c70b640d498a8c46f8d0f09f90a6f8a45143232a15789b5cbb3fe0.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/225d94099bf6a1c8d92d5256e5285b3067d6e4300dbf0203109b9e8500754f5b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98f133d6acc8da15d182ce14c911933bcab1502dd662040bab11b292321f8fc7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l04-ex07",
+              "lesson_id": "ara-a2-u08-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: أَنَا ___ فِي دَوْرَةِ التَّصْوِيرِ.",
+              "options": [
+                "نُشَارِكُ",
+                "تُشَارِكِينَ",
+                "أُشَارِكُ"
+              ],
+              "correct_answer": "أُشَارِكُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "Correct sentence: أَنَا أُشَارِكُ فِي دَوْرَةِ التَّصْوِيرِ.",
+                "ar": {
+                  "question": "أكمل الجملة: أَنَا ___ فِي دَوْرَةِ التَّصْوِيرِ.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: أَنَا أُشَارِكُ فِي دَوْرَةِ التَّصْوِيرِ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u08-l04-ex08",
+              "lesson_id": "ara-a2-u08-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: هَلْ",
+              "options": [
+                "تُسَاعِدُنِي",
+                "فِي",
+                "هَذَا",
+                "النَّشَاطِ",
+                "هَلْ"
+              ],
+              "correct_answer": "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0120"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "The completed sentence is: هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ هَلْ",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟"
+                },
+                "word_order_tokens": [
+                  "هَلْ",
+                  "تُسَاعِدُنِي",
+                  "فِي",
+                  "هَذَا",
+                  "النَّشَاطِ"
+                ],
+                "accepted": [
+                  "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟"
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u08-l04-ex09",
+              "lesson_id": "ara-a2-u08-l04",
+              "type": "true-false",
+              "question": "Read “هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟”. It means: I like trying a new hobby.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "The target sentence means: Are you taking part in the photography course?",
+                "ar": {
+                  "question": "اقرأ «هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟». معناها: أحب أن أجرب هواية جديدة.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل تشاركين في دورة التصوير؟"
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u08-l04-ex10",
+              "lesson_id": "ara-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: You should rest a little.",
+              "options": [
+                "هَلْ نُلْغِي نُزْهَةَ الْيَوْمِ؟",
+                "كَيْفَ تَشْعُرِينَ الْيَوْمَ؟",
+                "أَشْعُرُ بِالتَّعَبِ وَيُؤْلِمُنِي رَأْسِي.",
+                "يَنْبَغِي أَنْ تَسْتَرِيحِي قَلِيلًا."
+              ],
+              "correct_answer": "يَنْبَغِي أَنْ تَسْتَرِيحِي قَلِيلًا.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0093"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd2",
+                "feedback": "The expression means: You should rest a little.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: ينبغي أن تستريحي قليلًا.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: يَنْبَغِي أَنْ تَسْتَرِيحِي قَلِيلًا. — ينبغي أن تستريحي قليلًا."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u08-l04-ex11",
+              "lesson_id": "ara-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Shall we cancel today's walk?",
+              "options": [
+                "كَيْفَ تَشْعُرِينَ الْيَوْمَ؟",
+                "أَشْعُرُ بِالتَّعَبِ وَيُؤْلِمُنِي رَأْسِي.",
+                "يَنْبَغِي أَنْ تَسْتَرِيحِي قَلِيلًا.",
+                "هَلْ نُلْغِي نُزْهَةَ الْيَوْمِ؟"
+              ],
+              "correct_answer": "هَلْ نُلْغِي نُزْهَةَ الْيَوْمِ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0094"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u08-cd3",
+                "feedback": "The expression means: Shall we cancel today's walk?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل نلغي نزهة اليوم؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: هَلْ نُلْغِي نُزْهَةَ الْيَوْمِ؟ — هل نلغي نزهة اليوم؟"
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u08-l04-ex12",
+              "lesson_id": "ara-a2-u08-l04",
+              "type": "speak",
+              "question": "Say: هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+              "options": [
+                "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟"
+              ],
+              "correct_answer": "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/772eee05378cab3422ce0941996363265c49e4485253e22b06e8300868c2d76c.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0120"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "ara-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f1af8f2e00bfcd0bb7becedeb1b523e1be462fa35777c2a7f2115c8f1b53271c.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "ara-a2-v0091",
+        "ara-a2-v0092",
+        "ara-a2-v0093",
+        "ara-a2-v0094"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "ara-a2-v0106",
+      "course_id": "arabic-a2",
+      "word": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+      "translation": "Are you taking part in the photography course?",
+      "translation_ar": "هل تشاركين في دورة التصوير؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+      "example_translation": "Are you taking part in the photography course?",
+      "example_translation_ar": "هل تشاركين في دورة التصوير؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5bd62d0e3ed90fe6bd725cf93a40bab4ce97908029ef446f3257498d5f94268d.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 106,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/251040caa991c75cdff88a33e7ddaa805d1c8a7440e037898f1e7377e8b76bc3.mp3"
+    },
+    {
+      "id": "ara-a2-v0107",
+      "course_id": "arabic-a2",
+      "word": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+      "translation": "Yes, I take part in it every Saturday.",
+      "translation_ar": "نعم، أشارك فيها كل سبت.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+      "example_translation": "Yes, I take part in it every Saturday.",
+      "example_translation_ar": "نعم، أشارك فيها كل سبت.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8eda3f272292a8e8761ab25be513c0d183225a62cf1bcb07be5aaa3d35cdaabd.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 107,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/26825956b62c5eca616ce74d8109fe2c28f02c020ed40fb625df17923484f17a.mp3"
+    },
+    {
+      "id": "ara-a2-v0108",
+      "course_id": "arabic-a2",
+      "word": "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+      "translation": "Who teaches you photography?",
+      "translation_ar": "من يعلمكم التصوير؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+      "example_translation": "Who teaches you photography?",
+      "example_translation_ar": "من يعلمكم التصوير؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/7df050c154bd778e6c12c259c279b3a1b3c479b11aa5dc6a6cc8c7b632970f46.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 108,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/74c1548930c70b640d498a8c46f8d0f09f90a6f8a45143232a15789b5cbb3fe0.mp3"
+    },
+    {
+      "id": "ara-a2-v0109",
+      "course_id": "arabic-a2",
+      "word": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+      "translation": "A photographer who works in the city teaches us.",
+      "translation_ar": "تعلمنا مصورة تعمل في المدينة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+      "example_translation": "A photographer who works in the city teaches us.",
+      "example_translation_ar": "تعلمنا مصورة تعمل في المدينة.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4f659960015f0e79c3c69a93b07e62144293c496f9bbc1ef40b6ddf473dd7245.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 109,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/16b6fc9b14b19abd2d60717ed82909f4fbfa77d93f7ef7d19b402a6761c7684a.mp3"
+    },
+    {
+      "id": "ara-a2-v0110",
+      "course_id": "arabic-a2",
+      "word": "هَلْ جَرَّبْتِ تَصْوِيرَ الطُّيُورِ؟",
+      "translation": "Have you tried photographing birds?",
+      "translation_ar": "هل جربت تصوير الطيور؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هَلْ جَرَّبْتِ تَصْوِيرَ الطُّيُورِ؟",
+      "example_translation": "Have you tried photographing birds?",
+      "example_translation_ar": "هل جربت تصوير الطيور؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/1db3b53e42af1882a589b4726be92931d1e383410985a9c00d1c5b311d90fc34.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 110,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6e49beca244c9b040722ea7ff944397aa22581c70e5d22ced0557ca208ab3c21.mp3"
+    },
+    {
+      "id": "ara-a2-v0111",
+      "course_id": "arabic-a2",
+      "word": "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+      "translation": "Yes, but I prefer photographing buildings.",
+      "translation_ar": "نعم، لكنني أفضل تصوير المباني.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+      "example_translation": "Yes, but I prefer photographing buildings.",
+      "example_translation_ar": "نعم، لكنني أفضل تصوير المباني.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f40269a515abd3ae8e8d1cca200169e95c2ec1fe41355ca2bec7a8a425ceb60c.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 111,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/83f60c0dbdb425366cf63ed62b0ea83c9ba92d10a6dedc057b31c17df97b7fc0.mp3"
+    },
+    {
+      "id": "ara-a2-v0112",
+      "course_id": "arabic-a2",
+      "word": "مَاذَا سَتَفْعَلُونَ الْأُسْبُوعَ الْمُقْبِلَ؟",
+      "translation": "What will you do next week?",
+      "translation_ar": "ماذا ستفعلون الأسبوع المقبل؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "مَاذَا سَتَفْعَلُونَ الْأُسْبُوعَ الْمُقْبِلَ؟",
+      "example_translation": "What will you do next week?",
+      "example_translation_ar": "ماذا ستفعلون الأسبوع المقبل؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ee2a49b965d8fd66ca282978d527d590c0c681dca26e8ebf1d381fd1d400321f.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 112,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9b9f69c6fbc6df42dcbd29ef6991d5c2cfb145cfd5e940f2a7a6706a0b5e35d3.mp3"
+    },
+    {
+      "id": "ara-a2-v0113",
+      "course_id": "arabic-a2",
+      "word": "سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+      "translation": "We will view an exhibition and discuss the photos.",
+      "translation_ar": "سنشاهد معرضًا ونناقش الصور.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+      "example_translation": "We will view an exhibition and discuss the photos.",
+      "example_translation_ar": "سنشاهد معرضًا ونناقش الصور.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8a0f729a332df5641bcaaf3a1f8109848a42e24d5dc97a4ba3c1f0d4f93c11e0.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 113,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d9b05261a20109192e2dcfbdd8f29e06d0953b258a7deee20e89c803ce9edc17.mp3"
+    },
+    {
+      "id": "ara-a2-v0114",
+      "course_id": "arabic-a2",
+      "word": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+      "translation": "I like trying a new hobby.",
+      "translation_ar": "أحب أن أجرب هواية جديدة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "أُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً.",
+      "example_translation": "I like trying a new hobby.",
+      "example_translation_ar": "أحب أن أجرب هواية جديدة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/225d94099bf6a1c8d92d5256e5285b3067d6e4300dbf0203109b9e8500754f5b.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 114,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/98f133d6acc8da15d182ce14c911933bcab1502dd662040bab11b292321f8fc7.mp3"
+    },
+    {
+      "id": "ara-a2-v0115",
+      "course_id": "arabic-a2",
+      "word": "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+      "translation": "He coaches the team every week.",
+      "translation_ar": "هو يدرب الفريق كل أسبوع.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ.",
+      "example_translation": "He coaches the team every week.",
+      "example_translation_ar": "هو يدرب الفريق كل أسبوع.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/562756fb1f39281d99c67cf0e71fb5d786513fa879b2ec07cdc9fa1e0fd1a3c1.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 115,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/feba4ebf78828daa485bbf1519e1e62575a72c322c2ae331477235a5c12a7ad4.mp3"
+    },
+    {
+      "id": "ara-a2-v0116",
+      "course_id": "arabic-a2",
+      "word": "نَحْنُ نُشَارِكُ فِي الْأَنْشِطَةِ الثَّقَافِيَّةِ.",
+      "translation": "We take part in cultural activities.",
+      "translation_ar": "نحن نشارك في الأنشطة الثقافية.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "نَحْنُ نُشَارِكُ فِي الْأَنْشِطَةِ الثَّقَافِيَّةِ.",
+      "example_translation": "We take part in cultural activities.",
+      "example_translation_ar": "نحن نشارك في الأنشطة الثقافية.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4deb12e05fc56a5270ea5e61c43cececc748b94635906197d7fbfa4386fb20eb.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 116,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/33c4759b8d1efa6b442973533f1d3cddb416cb8dc685e39f2e9e8e0403063827.mp3"
+    },
+    {
+      "id": "ara-a2-v0117",
+      "course_id": "arabic-a2",
+      "word": "هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+      "translation": "She is watching a film with her friend.",
+      "translation_ar": "هي تشاهد فيلمًا مع صديقتها.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هِيَ تُشَاهِدُ فِيلْمًا مَعَ صَدِيقَتِهَا.",
+      "example_translation": "She is watching a film with her friend.",
+      "example_translation_ar": "هي تشاهد فيلمًا مع صديقتها.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/63d94419432ce069442f8799f3d52131d07cc2f7a300bab712a0fb7eac3f6220.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 117,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f55019e5ec090d31fe2a1d02fff3728f7bc9c49020364abfc61321d6a17ef0f0.mp3"
+    },
+    {
+      "id": "ara-a2-v0118",
+      "course_id": "arabic-a2",
+      "word": "يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.",
+      "translation": "My brother arranges the books on the shelf.",
+      "translation_ar": "يرتب أخي الكتب على الرف.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "يُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ.",
+      "example_translation": "My brother arranges the books on the shelf.",
+      "example_translation_ar": "يرتب أخي الكتب على الرف.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/728cbbcd217a2f603334fa79d0886415be72210178584eb651f27f1ec96cfeb1.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 118,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/36a14611e4d3f4673d09d6c208c803cd5a5c2555fde2640987067858d67f2bf5.mp3"
+    },
+    {
+      "id": "ara-a2-v0119",
+      "course_id": "arabic-a2",
+      "word": "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+      "translation": "We prefer walking in the park.",
+      "translation_ar": "نفضل المشي في الحديقة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "نُفَضِّلُ الْمَشْيَ فِي الْحَدِيقَةِ.",
+      "example_translation": "We prefer walking in the park.",
+      "example_translation_ar": "نفضل المشي في الحديقة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8751ff7a240e7e0da25ad50fcb6611fb1679061d9654f8ab3a66451e9ef1fa90.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 119,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/28a78c7eabce8db1b73bbeffdd45a9d3f92b4176d9ecdcfc6514c5dbd55deb7d.mp3"
+    },
+    {
+      "id": "ara-a2-v0120",
+      "course_id": "arabic-a2",
+      "word": "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+      "translation": "Will you help me with this activity?",
+      "translation_ar": "هل تساعدني في هذا النشاط؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟",
+      "example_translation": "Will you help me with this activity?",
+      "example_translation_ar": "هل تساعدني في هذا النشاط؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/772eee05378cab3422ce0941996363265c49e4485253e22b06e8300868c2d76c.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 120,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f1af8f2e00bfcd0bb7becedeb1b523e1be462fa35777c2a7f2115c8f1b53271c.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "ara-a2-u08-gb",
+    "unit_id": "ara-a2-u08",
+    "title": "Leisure and Culture — A2",
+    "title_ar": "الترفيه والثقافة — A2",
+    "grammar_notes": "Recognize common Form II verbs such as علّم and جرّب and Form III verbs such as شارك and شاهد. The doubled middle consonant is audible in Form II. Practise complete phrases in a leisure-course context rather than guessing the meaning of every derived verb.\n\nExamples\nنَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ. — Yes, I take part in it every Saturday. — نعم، أشارك فيها كل سبت.\nتُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ. — A photographer who works in the city teaches us. — تعلمنا مصورة تعمل في المدينة.\nأُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً. — I like trying a new hobby. — أحب أن أجرب هواية جديدة.\nهُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ. — He coaches the team every week. — هو يدرب الفريق كل أسبوع.\nيُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ. — My brother arranges the books on the shelf. — يرتب أخي الكتب على الرف.\nهَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟ — Will you help me with this activity? — هل تساعدني في هذا النشاط؟\n\nPractice\nRead the situation, identify the speaker and time, then select the form. Practise the dialogue with a partner and change one detail.",
+    "grammar_notes_ar": "تعرّف إلى أفعال شائعة على وزن فعّل مثل علّم وجرّب، وعلى وزن فاعل مثل شارك وشاهد. انطق الشدّة بوضوح، وتعلّم معنى كل فعل في عبارته وسياقه.\n\nأمثلة\nنَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ. — نعم، أشارك فيها كل سبت.\nتُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ. — تعلمنا مصورة تعمل في المدينة.\nأُحِبُّ أَنْ أُجَرِّبَ هِوَايَةً جَدِيدَةً. — أحب أن أجرب هواية جديدة.\nهُوَ يُدَرِّبُ الْفَرِيقَ كُلَّ أُسْبُوعٍ. — هو يدرب الفريق كل أسبوع.\nيُرَتِّبُ أَخِي الْكُتُبَ عَلَى الرَّفِّ. — يرتب أخي الكتب على الرف.\nهَلْ تُسَاعِدُنِي فِي هَذَا النَّشَاطِ؟ — هل تساعدني في هذا النشاط؟\n\nللتدرّب\nاقرأ الموقف وحدّد المتحدّث والزمن ثم اختر الصيغة. تدرّب على الحوار مع زميل وغيّر تفصيلًا واحدًا.",
+    "key_phrases": [
+      {
+        "phrase": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+        "translation": "Are you taking part in the photography course?",
+        "translation_ar": "هل تشاركين في دورة التصوير؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5bd62d0e3ed90fe6bd725cf93a40bab4ce97908029ef446f3257498d5f94268d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/251040caa991c75cdff88a33e7ddaa805d1c8a7440e037898f1e7377e8b76bc3.mp3"
+      },
+      {
+        "phrase": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+        "translation": "Yes, I take part in it every Saturday.",
+        "translation_ar": "نعم، أشارك فيها كل سبت.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An artist palette representing leisure and culture.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8eda3f272292a8e8761ab25be513c0d183225a62cf1bcb07be5aaa3d35cdaabd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/26825956b62c5eca616ce74d8109fe2c28f02c020ed40fb625df17923484f17a.mp3"
+      },
+      {
+        "phrase": "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+        "translation": "Who teaches you photography?",
+        "translation_ar": "من يعلمكم التصوير؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/7df050c154bd778e6c12c259c279b3a1b3c479b11aa5dc6a6cc8c7b632970f46.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/74c1548930c70b640d498a8c46f8d0f09f90a6f8a45143232a15789b5cbb3fe0.mp3"
+      },
+      {
+        "phrase": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+        "translation": "A photographer who works in the city teaches us.",
+        "translation_ar": "تعلمنا مصورة تعمل في المدينة.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An artist palette representing leisure and culture.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4f659960015f0e79c3c69a93b07e62144293c496f9bbc1ef40b6ddf473dd7245.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/16b6fc9b14b19abd2d60717ed82909f4fbfa77d93f7ef7d19b402a6761c7684a.mp3"
+      },
+      {
+        "phrase": "هَلْ جَرَّبْتِ تَصْوِيرَ الطُّيُورِ؟",
+        "translation": "Have you tried photographing birds?",
+        "translation_ar": "هل جربت تصوير الطيور؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/1db3b53e42af1882a589b4726be92931d1e383410985a9c00d1c5b311d90fc34.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6e49beca244c9b040722ea7ff944397aa22581c70e5d22ced0557ca208ab3c21.mp3"
+      },
+      {
+        "phrase": "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+        "translation": "Yes, but I prefer photographing buildings.",
+        "translation_ar": "نعم، لكنني أفضل تصوير المباني.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An artist palette representing leisure and culture.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f40269a515abd3ae8e8d1cca200169e95c2ec1fe41355ca2bec7a8a425ceb60c.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/83f60c0dbdb425366cf63ed62b0ea83c9ba92d10a6dedc057b31c17df97b7fc0.mp3"
+      },
+      {
+        "phrase": "مَاذَا سَتَفْعَلُونَ الْأُسْبُوعَ الْمُقْبِلَ؟",
+        "translation": "What will you do next week?",
+        "translation_ar": "ماذا ستفعلون الأسبوع المقبل؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ee2a49b965d8fd66ca282978d527d590c0c681dca26e8ebf1d381fd1d400321f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9b9f69c6fbc6df42dcbd29ef6991d5c2cfb145cfd5e940f2a7a6706a0b5e35d3.mp3"
+      },
+      {
+        "phrase": "سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+        "translation": "We will view an exhibition and discuss the photos.",
+        "translation_ar": "سنشاهد معرضًا ونناقش الصور.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An artist palette representing leisure and culture.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8a0f729a332df5641bcaaf3a1f8109848a42e24d5dc97a4ba3c1f0d4f93c11e0.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d9b05261a20109192e2dcfbdd8f29e06d0953b258a7deee20e89c803ce9edc17.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+        "translation": "هل تشاركين في دورة التصوير؟",
+        "translation_ar": "هل تشاركين في دورة التصوير؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5bd62d0e3ed90fe6bd725cf93a40bab4ce97908029ef446f3257498d5f94268d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/251040caa991c75cdff88a33e7ddaa805d1c8a7440e037898f1e7377e8b76bc3.mp3"
+      },
+      {
+        "phrase": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+        "translation": "نعم، أشارك فيها كل سبت.",
+        "translation_ar": "نعم، أشارك فيها كل سبت.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8eda3f272292a8e8761ab25be513c0d183225a62cf1bcb07be5aaa3d35cdaabd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/26825956b62c5eca616ce74d8109fe2c28f02c020ed40fb625df17923484f17a.mp3"
+      },
+      {
+        "phrase": "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+        "translation": "من يعلمكم التصوير؟",
+        "translation_ar": "من يعلمكم التصوير؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/7df050c154bd778e6c12c259c279b3a1b3c479b11aa5dc6a6cc8c7b632970f46.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/74c1548930c70b640d498a8c46f8d0f09f90a6f8a45143232a15789b5cbb3fe0.mp3"
+      },
+      {
+        "phrase": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+        "translation": "تعلمنا مصورة تعمل في المدينة.",
+        "translation_ar": "تعلمنا مصورة تعمل في المدينة.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/4f659960015f0e79c3c69a93b07e62144293c496f9bbc1ef40b6ddf473dd7245.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/16b6fc9b14b19abd2d60717ed82909f4fbfa77d93f7ef7d19b402a6761c7684a.mp3"
+      },
+      {
+        "phrase": "هَلْ جَرَّبْتِ تَصْوِيرَ الطُّيُورِ؟",
+        "translation": "هل جربت تصوير الطيور؟",
+        "translation_ar": "هل جربت تصوير الطيور؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/1db3b53e42af1882a589b4726be92931d1e383410985a9c00d1c5b311d90fc34.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6e49beca244c9b040722ea7ff944397aa22581c70e5d22ced0557ca208ab3c21.mp3"
+      },
+      {
+        "phrase": "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+        "translation": "نعم، لكنني أفضل تصوير المباني.",
+        "translation_ar": "نعم، لكنني أفضل تصوير المباني.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f40269a515abd3ae8e8d1cca200169e95c2ec1fe41355ca2bec7a8a425ceb60c.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/83f60c0dbdb425366cf63ed62b0ea83c9ba92d10a6dedc057b31c17df97b7fc0.mp3"
+      },
+      {
+        "phrase": "مَاذَا سَتَفْعَلُونَ الْأُسْبُوعَ الْمُقْبِلَ؟",
+        "translation": "ماذا ستفعلون الأسبوع المقبل؟",
+        "translation_ar": "ماذا ستفعلون الأسبوع المقبل؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ee2a49b965d8fd66ca282978d527d590c0c681dca26e8ebf1d381fd1d400321f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9b9f69c6fbc6df42dcbd29ef6991d5c2cfb145cfd5e940f2a7a6706a0b5e35d3.mp3"
+      },
+      {
+        "phrase": "سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+        "translation": "سنشاهد معرضًا ونناقش الصور.",
+        "translation_ar": "سنشاهد معرضًا ونناقش الصور.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/8a0f729a332df5641bcaaf3a1f8109848a42e24d5dc97a4ba3c1f0d4f93c11e0.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d9b05261a20109192e2dcfbdd8f29e06d0953b258a7deee20e89c803ce9edc17.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "title": "Leisure and Culture",
+        "text": "Connect the new pattern with familiar everyday language.",
+        "image_alt": "An artist palette representing leisure and culture."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "title": "الترفيه والثقافة",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ]
+  },
+  "story": {
+    "id": "read-ara-a2-u08-01",
+    "title": "Leisure and Culture: A Practical Conversation",
+    "title_ar": "الترفيه والثقافة: حوار عملي",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+    "cast": [
+      {
+        "name": "مازن",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "name": "ليلى",
+        "age": 28,
+        "voice_index": 1,
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-ara-a2-u08-01-ln01",
+        "speaker": "مازن",
+        "text": "هَلْ تُشَارِكِينَ فِي دَوْرَةِ التَّصْوِيرِ؟",
+        "translation": "هل تشاركين في دورة التصوير؟",
+        "translation_en": "Are you taking part in the photography course?",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/5bd62d0e3ed90fe6bd725cf93a40bab4ce97908029ef446f3257498d5f94268d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/251040caa991c75cdff88a33e7ddaa805d1c8a7440e037898f1e7377e8b76bc3.mp3",
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "id": "read-ara-a2-u08-01-ln02",
+        "speaker": "ليلى",
+        "text": "نَعَمْ، أُشَارِكُ فِيهَا كُلَّ سَبْتٍ.",
+        "translation": "نعم، أشارك فيها كل سبت.",
+        "translation_en": "Yes, I take part in it every Saturday.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/8eda3f272292a8e8761ab25be513c0d183225a62cf1bcb07be5aaa3d35cdaabd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/26825956b62c5eca616ce74d8109fe2c28f02c020ed40fb625df17923484f17a.mp3",
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      },
+      {
+        "id": "read-ara-a2-u08-01-ln03",
+        "speaker": "مازن",
+        "text": "مَنْ يُعَلِّمُكُمُ التَّصْوِيرَ؟",
+        "translation": "من يعلمكم التصوير؟",
+        "translation_en": "Who teaches you photography?",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/7df050c154bd778e6c12c259c279b3a1b3c479b11aa5dc6a6cc8c7b632970f46.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/74c1548930c70b640d498a8c46f8d0f09f90a6f8a45143232a15789b5cbb3fe0.mp3",
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "id": "read-ara-a2-u08-01-ln04",
+        "speaker": "ليلى",
+        "text": "تُعَلِّمُنَا مُصَوِّرَةٌ تَعْمَلُ فِي الْمَدِينَةِ.",
+        "translation": "تعلمنا مصورة تعمل في المدينة.",
+        "translation_en": "A photographer who works in the city teaches us.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/4f659960015f0e79c3c69a93b07e62144293c496f9bbc1ef40b6ddf473dd7245.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/16b6fc9b14b19abd2d60717ed82909f4fbfa77d93f7ef7d19b402a6761c7684a.mp3",
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      },
+      {
+        "id": "read-ara-a2-u08-01-ln05",
+        "speaker": "مازن",
+        "text": "هَلْ جَرَّبْتِ تَصْوِيرَ الطُّيُورِ؟",
+        "translation": "هل جربت تصوير الطيور؟",
+        "translation_en": "Have you tried photographing birds?",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/1db3b53e42af1882a589b4726be92931d1e383410985a9c00d1c5b311d90fc34.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6e49beca244c9b040722ea7ff944397aa22581c70e5d22ced0557ca208ab3c21.mp3",
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "id": "read-ara-a2-u08-01-ln06",
+        "speaker": "ليلى",
+        "text": "نَعَمْ، وَلَكِنَّنِي أُفَضِّلُ تَصْوِيرَ الْمَبَانِي.",
+        "translation": "نعم، لكنني أفضل تصوير المباني.",
+        "translation_en": "Yes, but I prefer photographing buildings.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/f40269a515abd3ae8e8d1cca200169e95c2ec1fe41355ca2bec7a8a425ceb60c.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/83f60c0dbdb425366cf63ed62b0ea83c9ba92d10a6dedc057b31c17df97b7fc0.mp3",
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      },
+      {
+        "id": "read-ara-a2-u08-01-ln07",
+        "speaker": "مازن",
+        "text": "مَاذَا سَتَفْعَلُونَ الْأُسْبُوعَ الْمُقْبِلَ؟",
+        "translation": "ماذا ستفعلون الأسبوع المقبل؟",
+        "translation_en": "What will you do next week?",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ee2a49b965d8fd66ca282978d527d590c0c681dca26e8ebf1d381fd1d400321f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9b9f69c6fbc6df42dcbd29ef6991d5c2cfb145cfd5e940f2a7a6706a0b5e35d3.mp3",
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "id": "read-ara-a2-u08-01-ln08",
+        "speaker": "ليلى",
+        "text": "سَنُشَاهِدُ مَعْرِضًا وَنُنَاقِشُ الصُّوَرَ.",
+        "translation": "سنشاهد معرضًا ونناقش الصور.",
+        "translation_en": "We will view an exhibition and discuss the photos.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/8a0f729a332df5641bcaaf3a1f8109848a42e24d5dc97a4ba3c1f0d4f93c11e0.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/d9b05261a20109192e2dcfbdd8f29e06d0953b258a7deee20e89c803ce9edc17.mp3",
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      }
+    ],
+    "questions": [
+      {
+        "en": "Are you taking part in the photography course?",
+        "ar": "هل تشاركين في دورة التصوير؟",
+        "options_en": [
+          "Yes, I take part in it every Saturday.",
+          "A photographer who works in the city teaches us.",
+          "Yes, but I prefer photographing buildings."
+        ],
+        "options_ar": [
+          "نعم، أشارك فيها كل سبت.",
+          "تعلمنا مصورة تعمل في المدينة.",
+          "نعم، لكنني أفضل تصوير المباني."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "Who teaches you photography?",
+        "ar": "من يعلمكم التصوير؟",
+        "options_en": [
+          "Yes, but I prefer photographing buildings.",
+          "We will view an exhibition and discuss the photos.",
+          "A photographer who works in the city teaches us."
+        ],
+        "options_ar": [
+          "نعم، لكنني أفضل تصوير المباني.",
+          "سنشاهد معرضًا ونناقش الصور.",
+          "تعلمنا مصورة تعمل في المدينة."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "What will you do next week?",
+        "ar": "ماذا ستفعلون الأسبوع المقبل؟",
+        "options_en": [
+          "A photographer who works in the city teaches us.",
+          "We will view an exhibition and discuss the photos.",
+          "Yes, I take part in it every Saturday."
+        ],
+        "options_ar": [
+          "تعلمنا مصورة تعمل في المدينة.",
+          "سنشاهد معرضًا ونناقش الصور.",
+          "نعم، أشارك فيها كل سبت."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 8 draft",
+    "planned_units": 12,
+    "published": false,
+    "full_level_complete": false,
+    "media_status": "planned URLs only; recordings pending"
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false,
+    "audio": false
+  },
+  "audio_policy": {
+    "primary_voice": "rPNcQ53R703tTmtue1AT",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

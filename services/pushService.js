@@ -22,6 +22,23 @@ if (getApps().length === 0) {
   console.log('🔔 Firebase Admin initialized');
 }
 
+function buildMessage(token, notification, data = {}) {
+  let link;
+  try { link = new URL(notification.clickUrl || data.action_url || '/notifications', 'https://erydu.com'); }
+  catch { link = new URL('https://erydu.com/notifications'); }
+  if (link.origin !== 'https://erydu.com') link = new URL('https://erydu.com/notifications');
+  const details = Object.fromEntries(Object.entries(data).filter(([,v]) => v != null).map(([k,v]) => [k,String(v)]));
+  details.action_url = link.pathname + link.search + link.hash;
+  const notice = { title: String(notification.title || 'اريدو'), body: String(notification.body || '') };
+  if (typeof notification.imageUrl === 'string' && notification.imageUrl.startsWith('https://')) notice.imageUrl = notification.imageUrl;
+  return {
+    token, notification: notice, data: details,
+    android: { priority: 'high', notification: { sound: 'default' } },
+    apns: { headers: { 'apns-push-type': 'alert', 'apns-priority': '10' }, payload: { aps: { sound: 'default' } } },
+    webpush: { notification: { icon: 'https://erydu.com/icons/Icon-192.png', badge: 'https://erydu.com/icons/Icon-192.png' }, fcmOptions: { link: link.href } }
+  };
+}
+
 class PushService {
   /**
    * Register a device token for a user.
@@ -71,27 +88,7 @@ class PushService {
    * Send a push to a single token.
    */
   static async sendToToken(token, notification, data = {}) {
-    const message = {
-      token,
-      notification: {
-        title: notification.title,
-        body: notification.body,
-        imageUrl: notification.imageUrl,
-      },
-      webpush: {
-        notification: {
-          icon: notification.icon || undefined,
-          badge: '/badge.png',
-          click_action: notification.clickUrl || '/',
-        },
-        fcmOptions: {
-          link: notification.clickUrl || '/',
-        },
-      },
-      data: Object.fromEntries(
-        Object.entries(data).map(([k, v]) => [k, String(v)])
-      ),
-    };
+    const message = buildMessage(token, notification, data);
 
     try {
       const response = await getMessaging().send(message);
@@ -107,29 +104,15 @@ class PushService {
   static async sendToTokens(tokens, notification, data = {}) {
     if (!tokens || tokens.length === 0) return { sent: 0, failed: 0 };
 
-    const messages = tokens.map(token => ({
-      token,
-      notification: {
-        title: notification.title,
-        body: notification.body,
-        imageUrl: notification.imageUrl,
-      },
-      webpush: {
-        notification: {
-          icon: notification.icon || undefined,
-          click_action: notification.clickUrl || '/',
-        },
-        fcmOptions: {
-          link: notification.clickUrl || '/',
-        },
-      },
-      data: Object.fromEntries(
-        Object.entries(data).map(([k, v]) => [k, String(v)])
-      ),
-    }));
+    const messages = tokens.map(token => buildMessage(token, notification, data));
 
     try {
-      const response = await getMessaging().sendEach(messages);
+      const responses = [];
+      for (let i = 0; i < messages.length; i += 500) {
+        const batch = await getMessaging().sendEach(messages.slice(i, i + 500));
+        responses.push(...batch.responses);
+      }
+      const response = { responses, successCount: responses.filter(r => r.success).length, failureCount: responses.filter(r => !r.success).length };
       return {
         sent: response.successCount,
         failed: response.failureCount,
@@ -157,6 +140,10 @@ class PushService {
     // Log the attempt
     for (let i = 0; i < tokens.length; i++) {
       const ok = result.responses?.[i]?.success;
+      const code = result.responses?.[i]?.error?.code;
+      if (code === 'messaging/registration-token-not-registered' || code === 'messaging/invalid-registration-token') {
+        await db.query('UPDATE push_tokens SET is_active = FALSE WHERE user_id = ? AND token = ?', [userId, tokens[i]]);
+      }
       await db.query(
         `INSERT INTO push_log
          (campaign_id, user_id, token_used, title, body, status, error_message)
