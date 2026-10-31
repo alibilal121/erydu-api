@@ -1,0 +1,376 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "id": "lesson-g12-phys-1-3-14-intro",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "intro",
+        "title": "دوائر التوازي وطرائق حلها",
+        "text": "شرح الكتاب وأسئلته ورسومه، مع أدوات للاستذكار وتجارب توضح علاقات الدرس.",
+        "symbol": "AC",
+        "unit": "التيار المتناوب"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "دوائر التوازي وطرائق حلها"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-p202-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "notes",
+        "title": "قوانين ربط التوازي: أولًا مخطط التيارات",
+        "items": [
+          "الفولطية واحدة على الفروع: VT = VL = VR = VC.",
+          "المحور الأفقي تيار المقاومة IR، والشاقولي محصلة IC − IL.",
+          "IT² = IR² + (IC − IL)².",
+          "فرق طور التيار بالنسبة للجهد: tan φI = (IC − IL)/IR؛ أما زاوية الجهد بالنسبة إلى التيار فعكس إشارتها.",
+          "PF = cos φ = IR/IT.",
+          "إذا IL > IC فالدائرة حثية ومحصلة التيار أسفل محور الجهد، ويكون XC > XL.",
+          "إذا IC > IL فالدائرة سعوية ومحصلة التيار أعلى محور الجهد، ويكون XC < XL.",
+          "تصحيحات المصدر: صُحح كسر جيب التمام المنسوخ من الظل، ومتباينة الرسم السعوي، ورمز ضلع التيار المحصل."
+        ],
+        "page": 202,
+        "sourcePdfPage": 202
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "قوانين ربط التوازي: أولًا مخطط التيارات"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-p202-s0-native-audit-figure-2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "sourceItem",
+        "sourcePdfPage": 202,
+        "sourceItemId": "p202-s0-native-audit-figure-2",
+        "title": "مخطط التيار السعوي في التوازي"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مخطط التيار السعوي في التوازي"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-p202-s0-native-audit-figure-1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "sourceItem",
+        "sourcePdfPage": 202,
+        "sourceItemId": "p202-s0-native-audit-figure-1",
+        "title": "مخطط التيار الحثي في التوازي"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مخطط التيار الحثي في التوازي"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-p202-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "ثانيًا: الرادات",
+        "headers": [
+          "البند",
+          "العلاقة أو التوضيح"
+        ],
+        "rows": [
+          [
+            "رادة الحث",
+            "XL = ωL = 2πfL"
+          ],
+          [
+            "رادة السعة",
+            "XC = 1/(ωC) = 1/(2πfC)"
+          ]
+        ],
+        "text": "",
+        "page": 202,
+        "sourcePdfPage": 202
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ثانيًا: الرادات"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-p202-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "ثالثًا: قانون أوم",
+        "headers": [
+          "البند",
+          "العلاقة أو التوضيح"
+        ],
+        "rows": [
+          [
+            "الممانعة الكلية",
+            "Z = V/IT"
+          ],
+          [
+            "المقاومة",
+            "R = V/IR"
+          ],
+          [
+            "رادة الحث",
+            "XL = V/IL"
+          ],
+          [
+            "رادة السعة",
+            "XC = V/IC"
+          ]
+        ],
+        "text": "يستعمل مقدار الجهد نفسه على الفروع، مع قيم تيار متناظرة مؤثرة أو عظمى.",
+        "page": 202,
+        "sourcePdfPage": 202
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ثالثًا: قانون أوم"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-p202-s3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "القدرات في التوازي",
+        "headers": [
+          "البند",
+          "العلاقة أو التوضيح"
+        ],
+        "rows": [
+          [
+            "القدرة الظاهرية",
+            "Papp = VT,eff IT,eff بوحدة VA"
+          ],
+          [
+            "القدرة الحقيقية",
+            "Preal = IR,eff²R = Veff IR,eff بوحدة W"
+          ]
+        ],
+        "text": "تصحيح تحريري: صُححت تسميتا الظاهرية والحقيقية المتبادلتان في المصدر، وتيار القدرة الحرارية هو تيار فرع المقاومة لا التيار الكلي عمومًا.",
+        "page": 202,
+        "sourcePdfPage": 202
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "القدرات في التوازي"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-p203-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "notes",
+        "title": "طرق حل مسائل التوازي",
+        "items": [
+          "في الطريقة الأولى عند إعطاء الفولطية ومقادير الفروع: IL = V/XL؛ IR = V/R؛ IC = V/XC.",
+          "تحسب المحصلة: IT = √[IR² + (IC − IL)²]، ثم Z = V/IT."
+        ],
+        "page": 203,
+        "sourcePdfPage": 203
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "طرق حل مسائل التوازي"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-p203-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "notes",
+        "title": "ملاحظات حل مسائل التوازي",
+        "items": [
+          "1. ابحث عن تيارات الفروع؛ واستخرج تيارًا من كل معلومة مناسبة.",
+          "2. عامل القدرة أو القدرة الحقيقية قد يكونان مفتاح الحل: PF = IR/IT؛ Preal = Veff IR,eff = IR,eff²R.",
+          "3. من C والتردد تستخرج XC ثم IC؛ ومن L والتردد تستخرج XL ثم IL.",
+          "4. باختيار الجهد أفقيًا: المحصلة حثية سالبة إذا IL > IC، وسعوية موجبة إذا IC > IL.",
+          "5. إذا كان أحد تيارات الفروع مجهولًا يستخرج من مخطط التيارات وفيثاغورس، مع مراعاة شروط السؤال."
+        ],
+        "page": 203,
+        "sourcePdfPage": 203
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ملاحظات حل مسائل التوازي"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-p203-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "أمثلة الكتاب للفصل الثالث",
+        "text": "أمثلة المقاومة الصرف والمحث الصرف والمتسعة الصرف.",
+        "page": 203,
+        "sourcePdfPage": 203
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "أمثلة الكتاب للفصل الثالث"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-p203-s3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "مثال (1): مقاومة صرف R = 100 Ω موصولة بمصدر متناوب، وجهدها VR = 424.2 sin(ωt) V. احسب: 1. الفولطية المؤثرة. 2. التيار المؤثر. 3. القدرة المتوسطة.",
+        "answer": [
+          "Vm = 424.2 V.",
+          "1. Veff = Vm/√2 = 424.2/1.414 = 300 V وفق تقريب المصدر.",
+          "2. Ieff = Veff/R = 300/100 = 3 A.",
+          "3. Pav = Veff Ieff = 300 × 3 = 900 W."
+        ],
+        "page": 203,
+        "sourcePdfPage": 203
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مثال (1): مقاومة صرف R = 100 Ω موصولة بمصدر متناوب، وجهدها VR = 424.2 sin(ωt) V. احسب: 1. الفولطية المؤثرة. 2. التيار المؤثر. 3. القدرة المتوسطة."
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-lab0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "labV2",
+        "title": "راسم الإشارة وفرق الطور",
+        "experiment": "ac",
+        "text": "نموذج تعليمي نسبي مرتبط بشرح الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "راسم الإشارة وفرق الطور"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-formula0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "V = Vmax sin(ωt)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-formula1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xₗ = 2πfL",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-formula2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xc = 1/(2πfC)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-14-formula3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Z² = R² + (Xₗ − Xc)²",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "theme": "physlab",
+    "html": "<div data-physlab=\"1\"></div>",
+    "css": "",
+    "physicsChapter": 3,
+    "physicsLessonId": "lesson-g12-phys-1-3-14",
+    "themeVersion": 2
+  },
+  "physicsBook": {
+    "title": "الفيزياء · السادس العلمي · الجزء الأول",
+    "sourceFile": "مؤيد سليم الجزء الأول 2027.pdf",
+    "sourceSha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57",
+    "pdfPages": [
+      202,
+      203
+    ],
+    "printedPages": [
+      199,
+      200
+    ],
+    "lessonKey": "lesson-g12-phys-1-3-14",
+    "edition": "2027"
+  },
+  "sourceBook": {
+    "subject": "physics",
+    "grade": 12,
+    "part": 1,
+    "pdfPages": [
+      202,
+      203
+    ],
+    "sha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57"
+  }
+}
