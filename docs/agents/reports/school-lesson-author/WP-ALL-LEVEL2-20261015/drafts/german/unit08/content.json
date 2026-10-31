@@ -1,0 +1,3499 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-DE-LEVEL2-U08",
+  "code": "DE",
+  "course": {
+    "id": "german-a2",
+    "language": "German",
+    "name": "German A2 — Elementary",
+    "name_ar": "الألمانية ⁨A2⁩ — المستوى الثاني",
+    "name_target": "Deutsch A2",
+    "description": "Unpublished curriculum draft. Audio and independent language review are pending.",
+    "description_ar": "مسودة منهج غير منشورة؛ التسجيلات والمراجعة اللغوية المستقلة قيد الإعداد.",
+    "icon": "🇩🇪",
+    "level": "A2",
+    "language_ar": "الألمانية",
+    "level_ar": "⁨A2⁩ · المستوى الثاني",
+    "is_published": 0,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "german-a2",
+  "locale": "de-DE",
+  "units": [
+    {
+      "id": "deu-a2-u08",
+      "course_id": "german-a2",
+      "title": "Leisure and Culture",
+      "title_ar": "الترفيه والثقافة",
+      "title_target": "Freizeit und Kultur",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 8,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "deu-a2-u08-cd1",
+          "en": "Understand a conversation about leisure activities.",
+          "ar": "فهم حوار عن أنشطة وقت الفراغ."
+        },
+        {
+          "id": "deu-a2-u08-cd2",
+          "en": "Describe activities and preferences using the unit forms.",
+          "ar": "وصف الأنشطة والتفضيلات باستخدام تراكيب الوحدة."
+        },
+        {
+          "id": "deu-a2-u08-cd3",
+          "en": "Make or respond to a plan for a shared activity.",
+          "ar": "اقتراح خطة لنشاط مشترك أو الرد عليها."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "deu-a2-u08-l01",
+          "unit_id": "deu-a2-u08",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "Entdecken — Freizeit und Kultur",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Practise adjective endings in common nominative, accusative and dative noun phrases: ein schöner Film, einen schönen Film, mit einem alten Freund. After a definite article, compare der neue Film and den neuen Film.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. تدرّب على نهايات الصفات في عبارات اسمية شائعة بحسب حالة الاسم وأداة التعريف أو التنكير. قارن وصف الفيلم في الرفع والنصب، ووصف الصديق بعد ⁨mit⁩ التي تتطلب الداتيف.",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "deu-a2-v0106",
+            "deu-a2-v0107",
+            "deu-a2-v0108",
+            "deu-a2-v0109",
+            "deu-a2-v0110",
+            "deu-a2-v0111",
+            "deu-a2-v0112",
+            "deu-a2-v0113"
+          ],
+          "exercises": [
+            {
+              "id": "deu-a2-u08-l01-ex01",
+              "lesson_id": "deu-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Did you see an interesting film on Saturday?",
+              "options": [
+                "Ja, ich habe den neuen Film im Kino gesehen.",
+                "Die Geschichte war spannend und die Musik war schön.",
+                "Wir besuchen eine neue Ausstellung.",
+                "Hast du am Samstag einen interessanten Film gesehen?"
+              ],
+              "correct_answer": "Hast du am Samstag einen interessanten Film gesehen?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "The expression matches the situation: Did you see an interesting film on Saturday?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل شاهدت فيلمًا ممتعًا يوم السبت؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Hast du am Samstag einen interessanten Film gesehen?⁩ — هل شاهدت فيلمًا ممتعًا يوم السبت؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Ja, ich habe den neuen Film im Kino gesehen.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b5894e571b420723f1476a79146ee6a5ac6eb34a02618bf37d812477e1d5c93c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f77efeccca0bfd197d84c383ab12bfff07fbd95cd791e6ff7ef8789aeaad0df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Die Geschichte war spannend und die Musik war schön.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d6f38abea81a951d6de816415cb470390001ee5da46df3c35e5f0393729037d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0cb204e8fa1ae0286180b2b7a08ec16c52c4a6c3fa62dd1196a9d7b64c6ccd2f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Wir besuchen eine neue Ausstellung.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d0f76b59b594f51205f66ed2e178c55e9613572a6c2c88a217642331087e3f4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5e08dfd7b2e5901ca97afa29d10cf07db5cf65f170245a1233d5c16ec8ac1d56.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Hast du am Samstag einen interessanten Film gesehen?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/17c11394a24268a0799aa3d97a31267424c99c199e3b82c66ac00f9e372fdb5a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f7d55cb13d3cf9561efee848e3490af88be2666f99df4efbf6ecca219f1da04b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l01-ex02",
+              "lesson_id": "deu-a2-u08-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Wie war der Film?",
+                "Ja, ich habe den neuen Film im Kino gesehen.",
+                "Ein schöner Abend ist schnell vorbei."
+              ],
+              "correct_answer": "Ja, ich habe den neuen Film im Kino gesehen.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b5894e571b420723f1476a79146ee6a5ac6eb34a02618bf37d812477e1d5c93c.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0107"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "The recording says: Ja, ich habe den neuen Film im Kino gesehen.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Ja, ich habe den neuen Film im Kino gesehen.⁩ — نعم، شاهدت الفيلم الجديد في السينما."
+                },
+                "audio_text": "Ja, ich habe den neuen Film im Kino gesehen.",
+                "transcript": "Ja, ich habe den neuen Film im Kino gesehen.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f77efeccca0bfd197d84c383ab12bfff07fbd95cd791e6ff7ef8789aeaad0df.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Ja, ich habe den neuen Film im Kino gesehen.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Wie war der Film?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/174b8ababee8e4cac04bbb3d7483272c6a30924b90cffb54c88b191b0561a3e0.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/723dbf9d42372b05edaf3ca4193d2fed2189166a2ef93f81fe3beac763e1143b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ja, ich habe den neuen Film im Kino gesehen.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b5894e571b420723f1476a79146ee6a5ac6eb34a02618bf37d812477e1d5c93c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f77efeccca0bfd197d84c383ab12bfff07fbd95cd791e6ff7ef8789aeaad0df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ein schöner Abend ist schnell vorbei.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6335ebb70a9ea7be837d823cda5994fc800c427ab4f8a5e42be2e72c6550dfa6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/418960a7c06b35e05ae327159079e4b4d6961cea7266ed2dc6c30b2213d18450.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l01-ex03",
+              "lesson_id": "deu-a2-u08-l01",
+              "type": "fill-blank",
+              "question": "Complete: Ich sehe einen ___ Film.",
+              "options": [
+                "interessanten",
+                "interessant",
+                "interessantes"
+              ],
+              "correct_answer": "interessanten",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "Correct sentence: Ich sehe einen interessanten Film.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Ich sehe einen ___ Film.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Ich sehe einen interessanten Film.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u08-l01-ex04",
+              "lesson_id": "deu-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Were you there with an old friend?",
+              "options": [
+                "Ja, danach waren wir in einem kleinen Café.",
+                "Kannst du mir ein gutes Kino empfehlen?",
+                "Warst du mit einem alten Freund dort?"
+              ],
+              "correct_answer": "Warst du mit einem alten Freund dort?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0108"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "This sentence expresses: Were you there with an old friend?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل كنت هناك مع صديق قديم؟",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Warst du mit einem alten Freund dort?⁩ — هل كنت هناك مع صديق قديم؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Ja, danach waren wir in einem kleinen Café.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3739dd0c1dc6a1c57f7f7fee7a9597a4fc6966dec484d4ce035aae6254382d04.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2c271cc995eb7869080e2f7e04316259473e9db8de6ec13a08ee10edc98e00f2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Kannst du mir ein gutes Kino empfehlen?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/bb520d44e687a5645d8be244eb649216cf06358b2ba721611202332b61482b0f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8ff2e5a464ea753b312a7d6be67134dadf07d9598fdf7c59e753c06198c35e3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Warst du mit einem alten Freund dort?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/11395b3c381ff6269249711b23f396e898972c9a2d5e2a32d1efc6ba3a5f7e98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/db66d1b2a2999943866206164bb464de95a86cd0033784090aa786a443d7d8b6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l01-ex05",
+              "lesson_id": "deu-a2-u08-l01",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Hast du am Samstag einen interessanten Film gesehen?",
+                "هل شاهدت فيلمًا ممتعًا يوم السبت؟",
+                "Ja, ich habe den neuen Film im Kino gesehen.",
+                "نعم، شاهدت الفيلم الجديد في السينما.",
+                "Warst du mit einem alten Freund dort?",
+                "هل كنت هناك مع صديق قديم؟",
+                "Ja, danach waren wir in einem kleinen Café.",
+                "نعم، وبعد ذلك ذهبنا إلى مقهى صغير."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0106",
+                  "deu-a2-v0107",
+                  "deu-a2-v0108",
+                  "deu-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Hast du am Samstag einen interessanten Film gesehen?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/17c11394a24268a0799aa3d97a31267424c99c199e3b82c66ac00f9e372fdb5a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f7d55cb13d3cf9561efee848e3490af88be2666f99df4efbf6ecca219f1da04b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ja, ich habe den neuen Film im Kino gesehen.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b5894e571b420723f1476a79146ee6a5ac6eb34a02618bf37d812477e1d5c93c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f77efeccca0bfd197d84c383ab12bfff07fbd95cd791e6ff7ef8789aeaad0df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Warst du mit einem alten Freund dort?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/11395b3c381ff6269249711b23f396e898972c9a2d5e2a32d1efc6ba3a5f7e98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/db66d1b2a2999943866206164bb464de95a86cd0033784090aa786a443d7d8b6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ja, danach waren wir in einem kleinen Café.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3739dd0c1dc6a1c57f7f7fee7a9597a4fc6966dec484d4ce035aae6254382d04.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2c271cc995eb7869080e2f7e04316259473e9db8de6ec13a08ee10edc98e00f2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l01-ex06",
+              "lesson_id": "deu-a2-u08-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Ein schöner Abend ist schnell vorbei.",
+                "Der neue Kurs beginnt am Montag.",
+                "Ja, danach waren wir in einem kleinen Café."
+              ],
+              "correct_answer": "Ja, danach waren wir in einem kleinen Café.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3739dd0c1dc6a1c57f7f7fee7a9597a4fc6966dec484d4ce035aae6254382d04.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "The speaker uses: Ja, danach waren wir in einem kleinen Café.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Ja, danach waren wir in einem kleinen Café.⁩ — نعم، وبعد ذلك ذهبنا إلى مقهى صغير."
+                },
+                "audio_text": "Ja, danach waren wir in einem kleinen Café.",
+                "transcript": "Ja, danach waren wir in einem kleinen Café.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2c271cc995eb7869080e2f7e04316259473e9db8de6ec13a08ee10edc98e00f2.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Ja, danach waren wir in einem kleinen Café.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Ein schöner Abend ist schnell vorbei.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6335ebb70a9ea7be837d823cda5994fc800c427ab4f8a5e42be2e72c6550dfa6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/418960a7c06b35e05ae327159079e4b4d6961cea7266ed2dc6c30b2213d18450.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Der neue Kurs beginnt am Montag.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8936b95ba9349f142d1cd9ef35a59e63136ba1a23c37816385bbe32f9c686b89.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/d1435c203402ee22364bdb482f7f9feb2728b103c7949b3a75fbedadaa3c2075.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ja, danach waren wir in einem kleinen Café.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3739dd0c1dc6a1c57f7f7fee7a9597a4fc6966dec484d4ce035aae6254382d04.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2c271cc995eb7869080e2f7e04316259473e9db8de6ec13a08ee10edc98e00f2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l01-ex07",
+              "lesson_id": "deu-a2-u08-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Wir sind in einem ___ Café.",
+              "options": [
+                "kleine",
+                "kleines",
+                "kleinen"
+              ],
+              "correct_answer": "kleinen",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0107"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "Correct sentence: Wir sind in einem kleinen Café.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Wir sind in einem ___ Café.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Wir sind in einem kleinen Café.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u08-l01-ex08",
+              "lesson_id": "deu-a2-u08-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Ja",
+              "options": [
+                "ich",
+                "habe",
+                "den",
+                "neuen",
+                "Film",
+                "im",
+                "Kino",
+                "gesehen",
+                "Ja"
+              ],
+              "correct_answer": "Ja ich habe den neuen Film im Kino gesehen",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0107"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "The completed sentence is: Ja, ich habe den neuen Film im Kino gesehen.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Ja⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Ja, ich habe den neuen Film im Kino gesehen.⁩"
+                },
+                "word_order_tokens": [
+                  "Ja",
+                  "ich",
+                  "habe",
+                  "den",
+                  "neuen",
+                  "Film",
+                  "im",
+                  "Kino",
+                  "gesehen"
+                ],
+                "accepted": [
+                  "Ja, ich habe den neuen Film im Kino gesehen."
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l01-ex09",
+              "lesson_id": "deu-a2-u08-l01",
+              "type": "true-false",
+              "question": "Read “Hast du am Samstag einen interessanten Film gesehen?”. It means: Did you see an interesting film on Saturday?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "The target sentence means: Did you see an interesting film on Saturday?",
+                "ar": {
+                  "question": "اقرأ «⁨Hast du am Samstag einen interessanten Film gesehen?⁩». معناها: هل شاهدت فيلمًا ممتعًا يوم السبت؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل شاهدت فيلمًا ممتعًا يوم السبت؟"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u08-l01-ex10",
+              "lesson_id": "deu-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: How do you feel today?",
+              "options": [
+                "Ich fühle mich müde und habe Kopfschmerzen.",
+                "Möchtest du dich ein bisschen ausruhen?",
+                "Ja, ich ruhe mich zu Hause aus.",
+                "Wie fühlst du dich heute?"
+              ],
+              "correct_answer": "Wie fühlst du dich heute?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0091"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "The expression means: How do you feel today?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: كيف تشعر اليوم؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Wie fühlst du dich heute?⁩ — كيف تشعر اليوم؟"
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u08-l01-ex11",
+              "lesson_id": "deu-a2-u08-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I feel tired and have a headache.",
+              "options": [
+                "Möchtest du dich ein bisschen ausruhen?",
+                "Ja, ich ruhe mich zu Hause aus.",
+                "Wie fühlst du dich heute?",
+                "Ich fühle mich müde und habe Kopfschmerzen."
+              ],
+              "correct_answer": "Ich fühle mich müde und habe Kopfschmerzen.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0092"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "The expression means: I feel tired and have a headache.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أشعر بالتعب ولدي صداع.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ich fühle mich müde und habe Kopfschmerzen.⁩ — أشعر بالتعب ولدي صداع."
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u08-l01-ex12",
+              "lesson_id": "deu-a2-u08-l01",
+              "type": "speak",
+              "question": "Say: Das kleine Kino am Markt hat bequeme Sitze.",
+              "options": [
+                "Das kleine Kino am Markt hat bequeme Sitze."
+              ],
+              "correct_answer": "Das kleine Kino am Markt hat bequeme Sitze.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d6702a3b743ddeb6d5d99d4ebc12d3c6c72a848a36031304175a6db3fd58a1f.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0113"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Das kleine Kino am Markt hat bequeme Sitze.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Das kleine Kino am Markt hat bequeme Sitze.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/12e96e325a5b0d8b953e5d3e5398e99aab5f2774318b1ab3e6b42b6649218afe.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Das kleine Kino am Markt hat bequeme Sitze.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "deu-a2-u08-l02",
+          "unit_id": "deu-a2-u08",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "Üben — Freizeit und Kultur",
+          "description": "Build statements and questions and compare the forms. Practise adjective endings in common nominative, accusative and dative noun phrases: ein schöner Film, einen schönen Film, mit einem alten Freund. After a definite article, compare der neue Film and den neuen Film.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. تدرّب على نهايات الصفات في عبارات اسمية شائعة بحسب حالة الاسم وأداة التعريف أو التنكير. قارن وصف الفيلم في الرفع والنصب، ووصف الصديق بعد ⁨mit⁩ التي تتطلب الداتيف.",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "deu-a2-v0114",
+            "deu-a2-v0115",
+            "deu-a2-v0116",
+            "deu-a2-v0117"
+          ],
+          "exercises": [
+            {
+              "id": "deu-a2-u08-l02-ex01",
+              "lesson_id": "deu-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: A lovely evening passes quickly.",
+              "options": [
+                "Ich lese ein interessantes Buch.",
+                "Warst du mit einem alten Freund dort?",
+                "Ein schöner Abend ist schnell vorbei.",
+                "Wir besuchen eine neue Ausstellung."
+              ],
+              "correct_answer": "Ein schöner Abend ist schnell vorbei.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "The expression matches the situation: A lovely evening passes quickly.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: تمر الأمسية الجميلة سريعًا.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ein schöner Abend ist schnell vorbei.⁩ — تمر الأمسية الجميلة سريعًا."
+                },
+                "option_audio": [
+                  {
+                    "text": "Ich lese ein interessantes Buch.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1288127c147a8104216b0b9b21a0a196a7640e791246ac5b60bcbb63d38c4c4a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/93f6eff7c9e3429206f92505cdd3a484d6c4f00ab40a85d3dece82aa4c85dee3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Warst du mit einem alten Freund dort?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/11395b3c381ff6269249711b23f396e898972c9a2d5e2a32d1efc6ba3a5f7e98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/db66d1b2a2999943866206164bb464de95a86cd0033784090aa786a443d7d8b6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ein schöner Abend ist schnell vorbei.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6335ebb70a9ea7be837d823cda5994fc800c427ab4f8a5e42be2e72c6550dfa6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/418960a7c06b35e05ae327159079e4b4d6961cea7266ed2dc6c30b2213d18450.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Wir besuchen eine neue Ausstellung.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d0f76b59b594f51205f66ed2e178c55e9613572a6c2c88a217642331087e3f4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5e08dfd7b2e5901ca97afa29d10cf07db5cf65f170245a1233d5c16ec8ac1d56.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l02-ex02",
+              "lesson_id": "deu-a2-u08-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Der neue Kurs beginnt am Montag.",
+                "Wir besuchen eine neue Ausstellung.",
+                "Ja, ich habe den neuen Film im Kino gesehen."
+              ],
+              "correct_answer": "Wir besuchen eine neue Ausstellung.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d0f76b59b594f51205f66ed2e178c55e9613572a6c2c88a217642331087e3f4.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0115"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "The recording says: Wir besuchen eine neue Ausstellung.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Wir besuchen eine neue Ausstellung.⁩ — سنزور معرضًا جديدًا."
+                },
+                "audio_text": "Wir besuchen eine neue Ausstellung.",
+                "transcript": "Wir besuchen eine neue Ausstellung.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5e08dfd7b2e5901ca97afa29d10cf07db5cf65f170245a1233d5c16ec8ac1d56.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Wir besuchen eine neue Ausstellung.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Der neue Kurs beginnt am Montag.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8936b95ba9349f142d1cd9ef35a59e63136ba1a23c37816385bbe32f9c686b89.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/d1435c203402ee22364bdb482f7f9feb2728b103c7949b3a75fbedadaa3c2075.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Wir besuchen eine neue Ausstellung.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d0f76b59b594f51205f66ed2e178c55e9613572a6c2c88a217642331087e3f4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5e08dfd7b2e5901ca97afa29d10cf07db5cf65f170245a1233d5c16ec8ac1d56.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ja, ich habe den neuen Film im Kino gesehen.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b5894e571b420723f1476a79146ee6a5ac6eb34a02618bf37d812477e1d5c93c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f77efeccca0bfd197d84c383ab12bfff07fbd95cd791e6ff7ef8789aeaad0df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l02-ex03",
+              "lesson_id": "deu-a2-u08-l02",
+              "type": "fill-blank",
+              "question": "Complete: Wir sind in einem ___ Café.",
+              "options": [
+                "kleinen",
+                "kleines",
+                "kleine"
+              ],
+              "correct_answer": "kleinen",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "Correct sentence: Wir sind in einem kleinen Café.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Wir sind in einem ___ Café.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Wir sind in einem kleinen Café.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u08-l02-ex04",
+              "lesson_id": "deu-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I like listening to calm music.",
+              "options": [
+                "Sie spielt in einer kleinen Band.",
+                "Wir treffen uns mit unseren guten Freunden.",
+                "Ich höre gern ruhige Musik."
+              ],
+              "correct_answer": "Ich höre gern ruhige Musik.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0116"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "This sentence expresses: I like listening to calm music.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: أحب الاستماع إلى الموسيقى الهادئة.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ich höre gern ruhige Musik.⁩ — أحب الاستماع إلى الموسيقى الهادئة."
+                },
+                "option_audio": [
+                  {
+                    "text": "Sie spielt in einer kleinen Band.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/86571127c9dcc4344ebfe37d091c503d7d3e92ba791265096078e17704d81e11.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0819c11a3f7c2f7c08794f6db152110533b238999a4afe0a35e245db648b62f4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Wir treffen uns mit unseren guten Freunden.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f836aa7021a27252f815fcf9529014088912023e0c1ac12ae3aac879f424a090.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/4525bc03247494e47a2a70fc88fe3a73bc087b56917377840686541f553f5ad7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich höre gern ruhige Musik.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/c31842ad2f90816d62de21bcd3311dfd327aa196f3735a0a48caeb4a8646a2ea.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/e8ca1b33dd6529ff4db29b86e12567cc0fd3aacd7c14a9b2488338b46dae783e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l02-ex05",
+              "lesson_id": "deu-a2-u08-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Ein schöner Abend ist schnell vorbei.",
+                "تمر الأمسية الجميلة سريعًا.",
+                "Wir besuchen eine neue Ausstellung.",
+                "سنزور معرضًا جديدًا.",
+                "Ich höre gern ruhige Musik.",
+                "أحب الاستماع إلى الموسيقى الهادئة.",
+                "Sie spielt in einer kleinen Band.",
+                "تعزف في فرقة صغيرة."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0114",
+                  "deu-a2-v0115",
+                  "deu-a2-v0116",
+                  "deu-a2-v0117"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Ein schöner Abend ist schnell vorbei.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6335ebb70a9ea7be837d823cda5994fc800c427ab4f8a5e42be2e72c6550dfa6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/418960a7c06b35e05ae327159079e4b4d6961cea7266ed2dc6c30b2213d18450.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Wir besuchen eine neue Ausstellung.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d0f76b59b594f51205f66ed2e178c55e9613572a6c2c88a217642331087e3f4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5e08dfd7b2e5901ca97afa29d10cf07db5cf65f170245a1233d5c16ec8ac1d56.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich höre gern ruhige Musik.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/c31842ad2f90816d62de21bcd3311dfd327aa196f3735a0a48caeb4a8646a2ea.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/e8ca1b33dd6529ff4db29b86e12567cc0fd3aacd7c14a9b2488338b46dae783e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Sie spielt in einer kleinen Band.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/86571127c9dcc4344ebfe37d091c503d7d3e92ba791265096078e17704d81e11.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0819c11a3f7c2f7c08794f6db152110533b238999a4afe0a35e245db648b62f4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l02-ex06",
+              "lesson_id": "deu-a2-u08-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Ja, ich habe den neuen Film im Kino gesehen.",
+                "Die Geschichte war spannend und die Musik war schön.",
+                "Sie spielt in einer kleinen Band."
+              ],
+              "correct_answer": "Sie spielt in einer kleinen Band.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/86571127c9dcc4344ebfe37d091c503d7d3e92ba791265096078e17704d81e11.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0117"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "The speaker uses: Sie spielt in einer kleinen Band.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Sie spielt in einer kleinen Band.⁩ — تعزف في فرقة صغيرة."
+                },
+                "audio_text": "Sie spielt in einer kleinen Band.",
+                "transcript": "Sie spielt in einer kleinen Band.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0819c11a3f7c2f7c08794f6db152110533b238999a4afe0a35e245db648b62f4.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Sie spielt in einer kleinen Band.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Ja, ich habe den neuen Film im Kino gesehen.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b5894e571b420723f1476a79146ee6a5ac6eb34a02618bf37d812477e1d5c93c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f77efeccca0bfd197d84c383ab12bfff07fbd95cd791e6ff7ef8789aeaad0df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Die Geschichte war spannend und die Musik war schön.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d6f38abea81a951d6de816415cb470390001ee5da46df3c35e5f0393729037d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0cb204e8fa1ae0286180b2b7a08ec16c52c4a6c3fa62dd1196a9d7b64c6ccd2f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Sie spielt in einer kleinen Band.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/86571127c9dcc4344ebfe37d091c503d7d3e92ba791265096078e17704d81e11.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0819c11a3f7c2f7c08794f6db152110533b238999a4afe0a35e245db648b62f4.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l02-ex07",
+              "lesson_id": "deu-a2-u08-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Ich lese ein ___ Buch.",
+              "options": [
+                "interessante",
+                "interessanten",
+                "interessantes"
+              ],
+              "correct_answer": "interessantes",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0115"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "Correct sentence: Ich lese ein interessantes Buch.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Ich lese ein ___ Buch.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Ich lese ein interessantes Buch.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u08-l02-ex08",
+              "lesson_id": "deu-a2-u08-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Wir",
+              "options": [
+                "besuchen",
+                "eine",
+                "neue",
+                "Ausstellung",
+                "Wir"
+              ],
+              "correct_answer": "Wir besuchen eine neue Ausstellung",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0115"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "The completed sentence is: Wir besuchen eine neue Ausstellung.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Wir⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Wir besuchen eine neue Ausstellung.⁩"
+                },
+                "word_order_tokens": [
+                  "Wir",
+                  "besuchen",
+                  "eine",
+                  "neue",
+                  "Ausstellung"
+                ],
+                "accepted": [
+                  "Wir besuchen eine neue Ausstellung."
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l02-ex09",
+              "lesson_id": "deu-a2-u08-l02",
+              "type": "true-false",
+              "question": "Read “Ein schöner Abend ist schnell vorbei.”. It means: Yes, I saw the new film at the cinema.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "The target sentence means: A lovely evening passes quickly.",
+                "ar": {
+                  "question": "اقرأ «⁨Ein sch⁩ö⁨ner Abend ist schnell vorbei.⁩». معناها: نعم، شاهدت الفيلم الجديد في السينما.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: تمر الأمسية الجميلة سريعًا."
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u08-l02-ex10",
+              "lesson_id": "deu-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Would you like to rest a little?",
+              "options": [
+                "Ja, ich ruhe mich zu Hause aus.",
+                "Wie fühlst du dich heute?",
+                "Ich fühle mich müde und habe Kopfschmerzen.",
+                "Möchtest du dich ein bisschen ausruhen?"
+              ],
+              "correct_answer": "Möchtest du dich ein bisschen ausruhen?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0093"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "The expression means: Would you like to rest a little?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل ترغب في الاستراحة قليلًا؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Möchtest du dich ein bisschen ausruhen?⁩ — هل ترغب في الاستراحة قليلًا؟"
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u08-l02-ex11",
+              "lesson_id": "deu-a2-u08-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, I am resting at home.",
+              "options": [
+                "Wie fühlst du dich heute?",
+                "Ich fühle mich müde und habe Kopfschmerzen.",
+                "Möchtest du dich ein bisschen ausruhen?",
+                "Ja, ich ruhe mich zu Hause aus."
+              ],
+              "correct_answer": "Ja, ich ruhe mich zu Hause aus.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0094"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "The expression means: Yes, I am resting at home.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، سأستريح في المنزل.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ja, ich ruhe mich zu Hause aus.⁩ — نعم، سأستريح في المنزل."
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u08-l02-ex12",
+              "lesson_id": "deu-a2-u08-l02",
+              "type": "speak",
+              "question": "Say: Ja, danach waren wir in einem kleinen Café.",
+              "options": [
+                "Ja, danach waren wir in einem kleinen Café."
+              ],
+              "correct_answer": "Ja, danach waren wir in einem kleinen Café.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3739dd0c1dc6a1c57f7f7fee7a9597a4fc6966dec484d4ce035aae6254382d04.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Ja, danach waren wir in einem kleinen Café.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Ja, danach waren wir in einem kleinen Café.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2c271cc995eb7869080e2f7e04316259473e9db8de6ec13a08ee10edc98e00f2.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Ja, danach waren wir in einem kleinen Café.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "deu-a2-u08-l03",
+          "unit_id": "deu-a2-u08",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "Anwenden — Freizeit und Kultur",
+          "description": "Use the expressions in a short polite conversation. Practise adjective endings in common nominative, accusative and dative noun phrases: ein schöner Film, einen schönen Film, mit einem alten Freund. After a definite article, compare der neue Film and den neuen Film.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. تدرّب على نهايات الصفات في عبارات اسمية شائعة بحسب حالة الاسم وأداة التعريف أو التنكير. قارن وصف الفيلم في الرفع والنصب، ووصف الصديق بعد ⁨mit⁩ التي تتطلب الداتيف.",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "deu-a2-v0118",
+            "deu-a2-v0119",
+            "deu-a2-v0120"
+          ],
+          "exercises": [
+            {
+              "id": "deu-a2-u08-l03-ex01",
+              "lesson_id": "deu-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: The new course starts on Monday.",
+              "options": [
+                "Kannst du mir ein gutes Kino empfehlen?",
+                "Der neue Kurs beginnt am Montag.",
+                "Ich lese ein interessantes Buch.",
+                "Warst du mit einem alten Freund dort?"
+              ],
+              "correct_answer": "Der neue Kurs beginnt am Montag.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0118"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "The expression matches the situation: The new course starts on Monday.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: تبدأ الدورة الجديدة يوم الاثنين.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Der neue Kurs beginnt am Montag.⁩ — تبدأ الدورة الجديدة يوم الاثنين."
+                },
+                "option_audio": [
+                  {
+                    "text": "Kannst du mir ein gutes Kino empfehlen?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/bb520d44e687a5645d8be244eb649216cf06358b2ba721611202332b61482b0f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8ff2e5a464ea753b312a7d6be67134dadf07d9598fdf7c59e753c06198c35e3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Der neue Kurs beginnt am Montag.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8936b95ba9349f142d1cd9ef35a59e63136ba1a23c37816385bbe32f9c686b89.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/d1435c203402ee22364bdb482f7f9feb2728b103c7949b3a75fbedadaa3c2075.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich lese ein interessantes Buch.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1288127c147a8104216b0b9b21a0a196a7640e791246ac5b60bcbb63d38c4c4a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/93f6eff7c9e3429206f92505cdd3a484d6c4f00ab40a85d3dece82aa4c85dee3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Warst du mit einem alten Freund dort?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/11395b3c381ff6269249711b23f396e898972c9a2d5e2a32d1efc6ba3a5f7e98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/db66d1b2a2999943866206164bb464de95a86cd0033784090aa786a443d7d8b6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l03-ex02",
+              "lesson_id": "deu-a2-u08-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Ja, ich habe den neuen Film im Kino gesehen.",
+                "Ich lese ein interessantes Buch.",
+                "Die Geschichte war spannend und die Musik war schön."
+              ],
+              "correct_answer": "Ich lese ein interessantes Buch.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1288127c147a8104216b0b9b21a0a196a7640e791246ac5b60bcbb63d38c4c4a.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0119"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "The recording says: Ich lese ein interessantes Buch.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Ich lese ein interessantes Buch.⁩ — أقرأ كتابًا ممتعًا."
+                },
+                "audio_text": "Ich lese ein interessantes Buch.",
+                "transcript": "Ich lese ein interessantes Buch.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/93f6eff7c9e3429206f92505cdd3a484d6c4f00ab40a85d3dece82aa4c85dee3.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Ich lese ein interessantes Buch.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Ja, ich habe den neuen Film im Kino gesehen.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b5894e571b420723f1476a79146ee6a5ac6eb34a02618bf37d812477e1d5c93c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f77efeccca0bfd197d84c383ab12bfff07fbd95cd791e6ff7ef8789aeaad0df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich lese ein interessantes Buch.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1288127c147a8104216b0b9b21a0a196a7640e791246ac5b60bcbb63d38c4c4a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/93f6eff7c9e3429206f92505cdd3a484d6c4f00ab40a85d3dece82aa4c85dee3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Die Geschichte war spannend und die Musik war schön.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d6f38abea81a951d6de816415cb470390001ee5da46df3c35e5f0393729037d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0cb204e8fa1ae0286180b2b7a08ec16c52c4a6c3fa62dd1196a9d7b64c6ccd2f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l03-ex03",
+              "lesson_id": "deu-a2-u08-l03",
+              "type": "fill-blank",
+              "question": "Complete: Ich lese ein ___ Buch.",
+              "options": [
+                "interessantes",
+                "interessanten",
+                "interessante"
+              ],
+              "correct_answer": "interessantes",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0118"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "Correct sentence: Ich lese ein interessantes Buch.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Ich lese ein ___ Buch.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Ich lese ein interessantes Buch.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u08-l03-ex04",
+              "lesson_id": "deu-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: We are meeting our good friends.",
+              "options": [
+                "Hast du am Samstag einen interessanten Film gesehen?",
+                "Ja, danach waren wir in einem kleinen Café.",
+                "Wir treffen uns mit unseren guten Freunden."
+              ],
+              "correct_answer": "Wir treffen uns mit unseren guten Freunden.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0120"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "This sentence expresses: We are meeting our good friends.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: سنلتقي بأصدقائنا الأعزاء.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Wir treffen uns mit unseren guten Freunden.⁩ — سنلتقي بأصدقائنا الأعزاء."
+                },
+                "option_audio": [
+                  {
+                    "text": "Hast du am Samstag einen interessanten Film gesehen?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/17c11394a24268a0799aa3d97a31267424c99c199e3b82c66ac00f9e372fdb5a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f7d55cb13d3cf9561efee848e3490af88be2666f99df4efbf6ecca219f1da04b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ja, danach waren wir in einem kleinen Café.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3739dd0c1dc6a1c57f7f7fee7a9597a4fc6966dec484d4ce035aae6254382d04.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2c271cc995eb7869080e2f7e04316259473e9db8de6ec13a08ee10edc98e00f2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Wir treffen uns mit unseren guten Freunden.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f836aa7021a27252f815fcf9529014088912023e0c1ac12ae3aac879f424a090.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/4525bc03247494e47a2a70fc88fe3a73bc087b56917377840686541f553f5ad7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l03-ex05",
+              "lesson_id": "deu-a2-u08-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Der neue Kurs beginnt am Montag.",
+                "تبدأ الدورة الجديدة يوم الاثنين.",
+                "Ich lese ein interessantes Buch.",
+                "أقرأ كتابًا ممتعًا.",
+                "Wir treffen uns mit unseren guten Freunden.",
+                "سنلتقي بأصدقائنا الأعزاء.",
+                "Hast du am Samstag einen interessanten Film gesehen?",
+                "هل شاهدت فيلمًا ممتعًا يوم السبت؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0118",
+                  "deu-a2-v0119",
+                  "deu-a2-v0120",
+                  "deu-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Der neue Kurs beginnt am Montag.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8936b95ba9349f142d1cd9ef35a59e63136ba1a23c37816385bbe32f9c686b89.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/d1435c203402ee22364bdb482f7f9feb2728b103c7949b3a75fbedadaa3c2075.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich lese ein interessantes Buch.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1288127c147a8104216b0b9b21a0a196a7640e791246ac5b60bcbb63d38c4c4a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/93f6eff7c9e3429206f92505cdd3a484d6c4f00ab40a85d3dece82aa4c85dee3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Wir treffen uns mit unseren guten Freunden.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f836aa7021a27252f815fcf9529014088912023e0c1ac12ae3aac879f424a090.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/4525bc03247494e47a2a70fc88fe3a73bc087b56917377840686541f553f5ad7.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Hast du am Samstag einen interessanten Film gesehen?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/17c11394a24268a0799aa3d97a31267424c99c199e3b82c66ac00f9e372fdb5a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f7d55cb13d3cf9561efee848e3490af88be2666f99df4efbf6ecca219f1da04b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l03-ex06",
+              "lesson_id": "deu-a2-u08-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Die Geschichte war spannend und die Musik war schön.",
+                "Wir besuchen eine neue Ausstellung.",
+                "Hast du am Samstag einen interessanten Film gesehen?"
+              ],
+              "correct_answer": "Hast du am Samstag einen interessanten Film gesehen?",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/17c11394a24268a0799aa3d97a31267424c99c199e3b82c66ac00f9e372fdb5a.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "The speaker uses: Hast du am Samstag einen interessanten Film gesehen?",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Hast du am Samstag einen interessanten Film gesehen?⁩ — هل شاهدت فيلمًا ممتعًا يوم السبت؟"
+                },
+                "audio_text": "Hast du am Samstag einen interessanten Film gesehen?",
+                "transcript": "Hast du am Samstag einen interessanten Film gesehen?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f7d55cb13d3cf9561efee848e3490af88be2666f99df4efbf6ecca219f1da04b.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Hast du am Samstag einen interessanten Film gesehen?",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Die Geschichte war spannend und die Musik war schön.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d6f38abea81a951d6de816415cb470390001ee5da46df3c35e5f0393729037d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0cb204e8fa1ae0286180b2b7a08ec16c52c4a6c3fa62dd1196a9d7b64c6ccd2f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Wir besuchen eine neue Ausstellung.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d0f76b59b594f51205f66ed2e178c55e9613572a6c2c88a217642331087e3f4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5e08dfd7b2e5901ca97afa29d10cf07db5cf65f170245a1233d5c16ec8ac1d56.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Hast du am Samstag einen interessanten Film gesehen?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/17c11394a24268a0799aa3d97a31267424c99c199e3b82c66ac00f9e372fdb5a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f7d55cb13d3cf9561efee848e3490af88be2666f99df4efbf6ecca219f1da04b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l03-ex07",
+              "lesson_id": "deu-a2-u08-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Der ___ Kurs beginnt am Montag.",
+              "options": [
+                "neues",
+                "neuen",
+                "neue"
+              ],
+              "correct_answer": "neue",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0119"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "Correct sentence: Der neue Kurs beginnt am Montag.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Der ___ Kurs beginnt am Montag.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Der neue Kurs beginnt am Montag.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u08-l03-ex08",
+              "lesson_id": "deu-a2-u08-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Ich",
+              "options": [
+                "lese",
+                "ein",
+                "interessantes",
+                "Buch",
+                "Ich"
+              ],
+              "correct_answer": "Ich lese ein interessantes Buch",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0119"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "The completed sentence is: Ich lese ein interessantes Buch.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Ich⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Ich lese ein interessantes Buch.⁩"
+                },
+                "word_order_tokens": [
+                  "Ich",
+                  "lese",
+                  "ein",
+                  "interessantes",
+                  "Buch"
+                ],
+                "accepted": [
+                  "Ich lese ein interessantes Buch."
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l03-ex09",
+              "lesson_id": "deu-a2-u08-l03",
+              "type": "true-false",
+              "question": "Read “Der neue Kurs beginnt am Montag.”. It means: The new course starts on Monday.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0118"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "The target sentence means: The new course starts on Monday.",
+                "ar": {
+                  "question": "اقرأ «⁨Der neue Kurs beginnt am Montag.⁩». معناها: تبدأ الدورة الجديدة يوم الاثنين.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: تبدأ الدورة الجديدة يوم الاثنين."
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u08-l03-ex10",
+              "lesson_id": "deu-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: How do you feel today?",
+              "options": [
+                "Ich fühle mich müde und habe Kopfschmerzen.",
+                "Möchtest du dich ein bisschen ausruhen?",
+                "Ja, ich ruhe mich zu Hause aus.",
+                "Wie fühlst du dich heute?"
+              ],
+              "correct_answer": "Wie fühlst du dich heute?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0091"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "The expression means: How do you feel today?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: كيف تشعر اليوم؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Wie fühlst du dich heute?⁩ — كيف تشعر اليوم؟"
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u08-l03-ex11",
+              "lesson_id": "deu-a2-u08-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: I feel tired and have a headache.",
+              "options": [
+                "Möchtest du dich ein bisschen ausruhen?",
+                "Ja, ich ruhe mich zu Hause aus.",
+                "Wie fühlst du dich heute?",
+                "Ich fühle mich müde und habe Kopfschmerzen."
+              ],
+              "correct_answer": "Ich fühle mich müde und habe Kopfschmerzen.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0092"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "The expression means: I feel tired and have a headache.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أشعر بالتعب ولدي صداع.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ich fühle mich müde und habe Kopfschmerzen.⁩ — أشعر بالتعب ولدي صداع."
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u08-l03-ex12",
+              "lesson_id": "deu-a2-u08-l03",
+              "type": "speak",
+              "question": "Say: Das kleine Kino am Markt hat bequeme Sitze.",
+              "options": [
+                "Das kleine Kino am Markt hat bequeme Sitze."
+              ],
+              "correct_answer": "Das kleine Kino am Markt hat bequeme Sitze.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d6702a3b743ddeb6d5d99d4ebc12d3c6c72a848a36031304175a6db3fd58a1f.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0113"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Das kleine Kino am Markt hat bequeme Sitze.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Das kleine Kino am Markt hat bequeme Sitze.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/12e96e325a5b0d8b953e5d3e5398e99aab5f2774318b1ab3e6b42b6649218afe.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Das kleine Kino am Markt hat bequeme Sitze.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "deu-a2-u08-l04",
+          "unit_id": "deu-a2-u08",
+          "title": "Unit 8 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "Lernkontrolle — Freizeit und Kultur",
+          "description": "Use the unit language in a mixed practical check. Practise adjective endings in common nominative, accusative and dative noun phrases: ein schöner Film, einen schönen Film, mit einem alten Freund. After a definite article, compare der neue Film and den neuen Film.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. تدرّب على نهايات الصفات في عبارات اسمية شائعة بحسب حالة الاسم وأداة التعريف أو التنكير. قارن وصف الفيلم في الرفع والنصب، ووصف الصديق بعد ⁨mit⁩ التي تتطلب الداتيف.",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "deu-a2-u08-l04-ex01",
+              "lesson_id": "deu-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Did you see an interesting film on Saturday?",
+              "options": [
+                "Hast du am Samstag einen interessanten Film gesehen?",
+                "Ja, ich habe den neuen Film im Kino gesehen.",
+                "Die Geschichte war spannend und die Musik war schön.",
+                "Wir besuchen eine neue Ausstellung."
+              ],
+              "correct_answer": "Hast du am Samstag einen interessanten Film gesehen?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "The expression matches the situation: Did you see an interesting film on Saturday?",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل شاهدت فيلمًا ممتعًا يوم السبت؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: ⁨Hast du am Samstag einen interessanten Film gesehen?⁩ — هل شاهدت فيلمًا ممتعًا يوم السبت؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "Hast du am Samstag einen interessanten Film gesehen?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/17c11394a24268a0799aa3d97a31267424c99c199e3b82c66ac00f9e372fdb5a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f7d55cb13d3cf9561efee848e3490af88be2666f99df4efbf6ecca219f1da04b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ja, ich habe den neuen Film im Kino gesehen.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b5894e571b420723f1476a79146ee6a5ac6eb34a02618bf37d812477e1d5c93c.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f77efeccca0bfd197d84c383ab12bfff07fbd95cd791e6ff7ef8789aeaad0df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Die Geschichte war spannend und die Musik war schön.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d6f38abea81a951d6de816415cb470390001ee5da46df3c35e5f0393729037d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0cb204e8fa1ae0286180b2b7a08ec16c52c4a6c3fa62dd1196a9d7b64c6ccd2f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Wir besuchen eine neue Ausstellung.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d0f76b59b594f51205f66ed2e178c55e9613572a6c2c88a217642331087e3f4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5e08dfd7b2e5901ca97afa29d10cf07db5cf65f170245a1233d5c16ec8ac1d56.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l04-ex02",
+              "lesson_id": "deu-a2-u08-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Kannst du mir ein gutes Kino empfehlen?",
+                "Ja, danach waren wir in einem kleinen Café.",
+                "Ich höre gern ruhige Musik."
+              ],
+              "correct_answer": "Ja, danach waren wir in einem kleinen Café.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3739dd0c1dc6a1c57f7f7fee7a9597a4fc6966dec484d4ce035aae6254382d04.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "The recording says: Ja, danach waren wir in einem kleinen Café.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: ⁨Ja, danach waren wir in einem kleinen Café.⁩ — نعم، وبعد ذلك ذهبنا إلى مقهى صغير."
+                },
+                "audio_text": "Ja, danach waren wir in einem kleinen Café.",
+                "transcript": "Ja, danach waren wir in einem kleinen Café.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2c271cc995eb7869080e2f7e04316259473e9db8de6ec13a08ee10edc98e00f2.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Ja, danach waren wir in einem kleinen Café.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Kannst du mir ein gutes Kino empfehlen?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/bb520d44e687a5645d8be244eb649216cf06358b2ba721611202332b61482b0f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8ff2e5a464ea753b312a7d6be67134dadf07d9598fdf7c59e753c06198c35e3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ja, danach waren wir in einem kleinen Café.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3739dd0c1dc6a1c57f7f7fee7a9597a4fc6966dec484d4ce035aae6254382d04.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2c271cc995eb7869080e2f7e04316259473e9db8de6ec13a08ee10edc98e00f2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ich höre gern ruhige Musik.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/c31842ad2f90816d62de21bcd3311dfd327aa196f3735a0a48caeb4a8646a2ea.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/e8ca1b33dd6529ff4db29b86e12567cc0fd3aacd7c14a9b2488338b46dae783e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l04-ex03",
+              "lesson_id": "deu-a2-u08-l04",
+              "type": "fill-blank",
+              "question": "Complete: Der ___ Kurs beginnt am Montag.",
+              "options": [
+                "neue",
+                "neuen",
+                "neues"
+              ],
+              "correct_answer": "neue",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "Correct sentence: Der neue Kurs beginnt am Montag.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Der ___ Kurs beginnt am Montag.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Der neue Kurs beginnt am Montag.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u08-l04-ex04",
+              "lesson_id": "deu-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: The story was exciting and the music was beautiful.",
+              "options": [
+                "Kannst du mir ein gutes Kino empfehlen?",
+                "Wir besuchen eine neue Ausstellung.",
+                "Die Geschichte war spannend und die Musik war schön."
+              ],
+              "correct_answer": "Die Geschichte war spannend und die Musik war schön.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0111"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "This sentence expresses: The story was exciting and the music was beautiful.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: كانت القصة مشوقة والموسيقى جميلة.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: ⁨Die Geschichte war spannend und die Musik war schön.⁩ — كانت القصة مشوقة والموسيقى جميلة."
+                },
+                "option_audio": [
+                  {
+                    "text": "Kannst du mir ein gutes Kino empfehlen?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/bb520d44e687a5645d8be244eb649216cf06358b2ba721611202332b61482b0f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8ff2e5a464ea753b312a7d6be67134dadf07d9598fdf7c59e753c06198c35e3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Wir besuchen eine neue Ausstellung.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d0f76b59b594f51205f66ed2e178c55e9613572a6c2c88a217642331087e3f4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5e08dfd7b2e5901ca97afa29d10cf07db5cf65f170245a1233d5c16ec8ac1d56.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Die Geschichte war spannend und die Musik war schön.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d6f38abea81a951d6de816415cb470390001ee5da46df3c35e5f0393729037d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0cb204e8fa1ae0286180b2b7a08ec16c52c4a6c3fa62dd1196a9d7b64c6ccd2f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l04-ex05",
+              "lesson_id": "deu-a2-u08-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Hast du am Samstag einen interessanten Film gesehen?",
+                "هل شاهدت فيلمًا ممتعًا يوم السبت؟",
+                "Ja, danach waren wir in einem kleinen Café.",
+                "نعم، وبعد ذلك ذهبنا إلى مقهى صغير.",
+                "Die Geschichte war spannend und die Musik war schön.",
+                "كانت القصة مشوقة والموسيقى جميلة.",
+                "Ein schöner Abend ist schnell vorbei.",
+                "تمر الأمسية الجميلة سريعًا."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0106",
+                  "deu-a2-v0109",
+                  "deu-a2-v0111",
+                  "deu-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Hast du am Samstag einen interessanten Film gesehen?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/17c11394a24268a0799aa3d97a31267424c99c199e3b82c66ac00f9e372fdb5a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f7d55cb13d3cf9561efee848e3490af88be2666f99df4efbf6ecca219f1da04b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ja, danach waren wir in einem kleinen Café.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3739dd0c1dc6a1c57f7f7fee7a9597a4fc6966dec484d4ce035aae6254382d04.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2c271cc995eb7869080e2f7e04316259473e9db8de6ec13a08ee10edc98e00f2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Die Geschichte war spannend und die Musik war schön.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d6f38abea81a951d6de816415cb470390001ee5da46df3c35e5f0393729037d.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0cb204e8fa1ae0286180b2b7a08ec16c52c4a6c3fa62dd1196a9d7b64c6ccd2f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ein schöner Abend ist schnell vorbei.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6335ebb70a9ea7be837d823cda5994fc800c427ab4f8a5e42be2e72c6550dfa6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/418960a7c06b35e05ae327159079e4b4d6961cea7266ed2dc6c30b2213d18450.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l04-ex06",
+              "lesson_id": "deu-a2-u08-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Ich lese ein interessantes Buch.",
+                "Warst du mit einem alten Freund dort?",
+                "Ein schöner Abend ist schnell vorbei."
+              ],
+              "correct_answer": "Ein schöner Abend ist schnell vorbei.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6335ebb70a9ea7be837d823cda5994fc800c427ab4f8a5e42be2e72c6550dfa6.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0114"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "The speaker uses: Ein schöner Abend ist schnell vorbei.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: ⁨Ein schöner Abend ist schnell vorbei.⁩ — تمر الأمسية الجميلة سريعًا."
+                },
+                "audio_text": "Ein schöner Abend ist schnell vorbei.",
+                "transcript": "Ein schöner Abend ist schnell vorbei.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/418960a7c06b35e05ae327159079e4b4d6961cea7266ed2dc6c30b2213d18450.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Ein schöner Abend ist schnell vorbei.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Ich lese ein interessantes Buch.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1288127c147a8104216b0b9b21a0a196a7640e791246ac5b60bcbb63d38c4c4a.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/93f6eff7c9e3429206f92505cdd3a484d6c4f00ab40a85d3dece82aa4c85dee3.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Warst du mit einem alten Freund dort?",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/11395b3c381ff6269249711b23f396e898972c9a2d5e2a32d1efc6ba3a5f7e98.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/db66d1b2a2999943866206164bb464de95a86cd0033784090aa786a443d7d8b6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Ein schöner Abend ist schnell vorbei.",
+                    "lang": "de-DE",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6335ebb70a9ea7be837d823cda5994fc800c427ab4f8a5e42be2e72c6550dfa6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/418960a7c06b35e05ae327159079e4b4d6961cea7266ed2dc6c30b2213d18450.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l04-ex07",
+              "lesson_id": "deu-a2-u08-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: Ich sehe einen ___ Film.",
+              "options": [
+                "interessantes",
+                "interessant",
+                "interessanten"
+              ],
+              "correct_answer": "interessanten",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0109"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "Correct sentence: Ich sehe einen interessanten Film.",
+                "ar": {
+                  "question": "أكمل الجملة: ⁨Ich sehe einen ___ Film.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Ich sehe einen interessanten Film.⁩"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u08-l04-ex08",
+              "lesson_id": "deu-a2-u08-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Wir",
+              "options": [
+                "treffen",
+                "uns",
+                "mit",
+                "unseren",
+                "guten",
+                "Freunden",
+                "Wir"
+              ],
+              "correct_answer": "Wir treffen uns mit unseren guten Freunden",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0120"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "The completed sentence is: Wir treffen uns mit unseren guten Freunden.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Wir⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: ⁨Wir treffen uns mit unseren guten Freunden.⁩"
+                },
+                "word_order_tokens": [
+                  "Wir",
+                  "treffen",
+                  "uns",
+                  "mit",
+                  "unseren",
+                  "guten",
+                  "Freunden"
+                ],
+                "accepted": [
+                  "Wir treffen uns mit unseren guten Freunden."
+                ]
+              }
+            },
+            {
+              "id": "deu-a2-u08-l04-ex09",
+              "lesson_id": "deu-a2-u08-l04",
+              "type": "true-false",
+              "question": "Read “Hast du am Samstag einen interessanten Film gesehen?”. It means: A lovely evening passes quickly.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0106"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "The target sentence means: Did you see an interesting film on Saturday?",
+                "ar": {
+                  "question": "اقرأ «⁨Hast du am Samstag einen interessanten Film gesehen?⁩». معناها: تمر الأمسية الجميلة سريعًا.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل شاهدت فيلمًا ممتعًا يوم السبت؟"
+                }
+              }
+            },
+            {
+              "id": "deu-a2-u08-l04-ex10",
+              "lesson_id": "deu-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Would you like to rest a little?",
+              "options": [
+                "Ja, ich ruhe mich zu Hause aus.",
+                "Wie fühlst du dich heute?",
+                "Ich fühle mich müde und habe Kopfschmerzen.",
+                "Möchtest du dich ein bisschen ausruhen?"
+              ],
+              "correct_answer": "Möchtest du dich ein bisschen ausruhen?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0093"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd2",
+                "feedback": "The expression means: Would you like to rest a little?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل ترغب في الاستراحة قليلًا؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Möchtest du dich ein bisschen ausruhen?⁩ — هل ترغب في الاستراحة قليلًا؟"
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u08-l04-ex11",
+              "lesson_id": "deu-a2-u08-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, I am resting at home.",
+              "options": [
+                "Wie fühlst du dich heute?",
+                "Ich fühle mich müde und habe Kopfschmerzen.",
+                "Möchtest du dich ein bisschen ausruhen?",
+                "Ja, ich ruhe mich zu Hause aus."
+              ],
+              "correct_answer": "Ja, ich ruhe mich zu Hause aus.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0094"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "deu-a2-u08-cd3",
+                "feedback": "The expression means: Yes, I am resting at home.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، سأستريح في المنزل.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: ⁨Ja, ich ruhe mich zu Hause aus.⁩ — نعم، سأستريح في المنزل."
+                },
+                "prerequisite_course_id": "german-a2"
+              }
+            },
+            {
+              "id": "deu-a2-u08-l04-ex12",
+              "lesson_id": "deu-a2-u08-l04",
+              "type": "speak",
+              "question": "Say: Wir treffen uns mit unseren guten Freunden.",
+              "options": [
+                "Wir treffen uns mit unseren guten Freunden."
+              ],
+              "correct_answer": "Wir treffen uns mit unseren guten Freunden.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f836aa7021a27252f815fcf9529014088912023e0c1ac12ae3aac879f424a090.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "de-DE",
+                "vocab_ids": [
+                  "deu-a2-v0120"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "deu-a2-u08-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨Wir treffen uns mit unseren guten Freunden.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "Wir treffen uns mit unseren guten Freunden.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/4525bc03247494e47a2a70fc88fe3a73bc087b56917377840686541f553f5ad7.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Wir treffen uns mit unseren guten Freunden.",
+                  "voice": "K75lPKuh15SyVhQC1LrE",
+                  "locale": "de-DE",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "deu-a2-v0091",
+        "deu-a2-v0092",
+        "deu-a2-v0093",
+        "deu-a2-v0094"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "deu-a2-v0106",
+      "course_id": "german-a2",
+      "word": "Hast du am Samstag einen interessanten Film gesehen?",
+      "translation": "Did you see an interesting film on Saturday?",
+      "translation_ar": "هل شاهدت فيلمًا ممتعًا يوم السبت؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Hast du am Samstag einen interessanten Film gesehen?",
+      "example_translation": "Did you see an interesting film on Saturday?",
+      "example_translation_ar": "هل شاهدت فيلمًا ممتعًا يوم السبت؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/17c11394a24268a0799aa3d97a31267424c99c199e3b82c66ac00f9e372fdb5a.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 106,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f7d55cb13d3cf9561efee848e3490af88be2666f99df4efbf6ecca219f1da04b.mp3"
+    },
+    {
+      "id": "deu-a2-v0107",
+      "course_id": "german-a2",
+      "word": "Ja, ich habe den neuen Film im Kino gesehen.",
+      "translation": "Yes, I saw the new film at the cinema.",
+      "translation_ar": "نعم، شاهدت الفيلم الجديد في السينما.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ja, ich habe den neuen Film im Kino gesehen.",
+      "example_translation": "Yes, I saw the new film at the cinema.",
+      "example_translation_ar": "نعم، شاهدت الفيلم الجديد في السينما.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b5894e571b420723f1476a79146ee6a5ac6eb34a02618bf37d812477e1d5c93c.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 107,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f77efeccca0bfd197d84c383ab12bfff07fbd95cd791e6ff7ef8789aeaad0df.mp3"
+    },
+    {
+      "id": "deu-a2-v0108",
+      "course_id": "german-a2",
+      "word": "Warst du mit einem alten Freund dort?",
+      "translation": "Were you there with an old friend?",
+      "translation_ar": "هل كنت هناك مع صديق قديم؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Warst du mit einem alten Freund dort?",
+      "example_translation": "Were you there with an old friend?",
+      "example_translation_ar": "هل كنت هناك مع صديق قديم؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/11395b3c381ff6269249711b23f396e898972c9a2d5e2a32d1efc6ba3a5f7e98.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 108,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/db66d1b2a2999943866206164bb464de95a86cd0033784090aa786a443d7d8b6.mp3"
+    },
+    {
+      "id": "deu-a2-v0109",
+      "course_id": "german-a2",
+      "word": "Ja, danach waren wir in einem kleinen Café.",
+      "translation": "Yes, afterwards we went to a small café.",
+      "translation_ar": "نعم، وبعد ذلك ذهبنا إلى مقهى صغير.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ja, danach waren wir in einem kleinen Café.",
+      "example_translation": "Yes, afterwards we went to a small café.",
+      "example_translation_ar": "نعم، وبعد ذلك ذهبنا إلى مقهى صغير.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3739dd0c1dc6a1c57f7f7fee7a9597a4fc6966dec484d4ce035aae6254382d04.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 109,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2c271cc995eb7869080e2f7e04316259473e9db8de6ec13a08ee10edc98e00f2.mp3"
+    },
+    {
+      "id": "deu-a2-v0110",
+      "course_id": "german-a2",
+      "word": "Wie war der Film?",
+      "translation": "What was the film like?",
+      "translation_ar": "كيف كان الفيلم؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Wie war der Film?",
+      "example_translation": "What was the film like?",
+      "example_translation_ar": "كيف كان الفيلم؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/174b8ababee8e4cac04bbb3d7483272c6a30924b90cffb54c88b191b0561a3e0.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 110,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/723dbf9d42372b05edaf3ca4193d2fed2189166a2ef93f81fe3beac763e1143b.mp3"
+    },
+    {
+      "id": "deu-a2-v0111",
+      "course_id": "german-a2",
+      "word": "Die Geschichte war spannend und die Musik war schön.",
+      "translation": "The story was exciting and the music was beautiful.",
+      "translation_ar": "كانت القصة مشوقة والموسيقى جميلة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Die Geschichte war spannend und die Musik war schön.",
+      "example_translation": "The story was exciting and the music was beautiful.",
+      "example_translation_ar": "كانت القصة مشوقة والموسيقى جميلة.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d6f38abea81a951d6de816415cb470390001ee5da46df3c35e5f0393729037d.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 111,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0cb204e8fa1ae0286180b2b7a08ec16c52c4a6c3fa62dd1196a9d7b64c6ccd2f.mp3"
+    },
+    {
+      "id": "deu-a2-v0112",
+      "course_id": "german-a2",
+      "word": "Kannst du mir ein gutes Kino empfehlen?",
+      "translation": "Can you recommend a good cinema?",
+      "translation_ar": "هل يمكنك ترشيح سينما جيدة لي؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Kannst du mir ein gutes Kino empfehlen?",
+      "example_translation": "Can you recommend a good cinema?",
+      "example_translation_ar": "هل يمكنك ترشيح سينما جيدة لي؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/bb520d44e687a5645d8be244eb649216cf06358b2ba721611202332b61482b0f.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 112,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8ff2e5a464ea753b312a7d6be67134dadf07d9598fdf7c59e753c06198c35e3b.mp3"
+    },
+    {
+      "id": "deu-a2-v0113",
+      "course_id": "german-a2",
+      "word": "Das kleine Kino am Markt hat bequeme Sitze.",
+      "translation": "The small cinema by the market has comfortable seats.",
+      "translation_ar": "توجد مقاعد مريحة في السينما الصغيرة بجانب السوق.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Das kleine Kino am Markt hat bequeme Sitze.",
+      "example_translation": "The small cinema by the market has comfortable seats.",
+      "example_translation_ar": "توجد مقاعد مريحة في السينما الصغيرة بجانب السوق.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d6702a3b743ddeb6d5d99d4ebc12d3c6c72a848a36031304175a6db3fd58a1f.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 113,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/12e96e325a5b0d8b953e5d3e5398e99aab5f2774318b1ab3e6b42b6649218afe.mp3"
+    },
+    {
+      "id": "deu-a2-v0114",
+      "course_id": "german-a2",
+      "word": "Ein schöner Abend ist schnell vorbei.",
+      "translation": "A lovely evening passes quickly.",
+      "translation_ar": "تمر الأمسية الجميلة سريعًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ein schöner Abend ist schnell vorbei.",
+      "example_translation": "A lovely evening passes quickly.",
+      "example_translation_ar": "تمر الأمسية الجميلة سريعًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/6335ebb70a9ea7be837d823cda5994fc800c427ab4f8a5e42be2e72c6550dfa6.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 114,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/418960a7c06b35e05ae327159079e4b4d6961cea7266ed2dc6c30b2213d18450.mp3"
+    },
+    {
+      "id": "deu-a2-v0115",
+      "course_id": "german-a2",
+      "word": "Wir besuchen eine neue Ausstellung.",
+      "translation": "We are visiting a new exhibition.",
+      "translation_ar": "سنزور معرضًا جديدًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Wir besuchen eine neue Ausstellung.",
+      "example_translation": "We are visiting a new exhibition.",
+      "example_translation_ar": "سنزور معرضًا جديدًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d0f76b59b594f51205f66ed2e178c55e9613572a6c2c88a217642331087e3f4.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 115,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5e08dfd7b2e5901ca97afa29d10cf07db5cf65f170245a1233d5c16ec8ac1d56.mp3"
+    },
+    {
+      "id": "deu-a2-v0116",
+      "course_id": "german-a2",
+      "word": "Ich höre gern ruhige Musik.",
+      "translation": "I like listening to calm music.",
+      "translation_ar": "أحب الاستماع إلى الموسيقى الهادئة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ich höre gern ruhige Musik.",
+      "example_translation": "I like listening to calm music.",
+      "example_translation_ar": "أحب الاستماع إلى الموسيقى الهادئة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/c31842ad2f90816d62de21bcd3311dfd327aa196f3735a0a48caeb4a8646a2ea.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 116,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/e8ca1b33dd6529ff4db29b86e12567cc0fd3aacd7c14a9b2488338b46dae783e.mp3"
+    },
+    {
+      "id": "deu-a2-v0117",
+      "course_id": "german-a2",
+      "word": "Sie spielt in einer kleinen Band.",
+      "translation": "She plays in a small band.",
+      "translation_ar": "تعزف في فرقة صغيرة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sie spielt in einer kleinen Band.",
+      "example_translation": "She plays in a small band.",
+      "example_translation_ar": "تعزف في فرقة صغيرة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/86571127c9dcc4344ebfe37d091c503d7d3e92ba791265096078e17704d81e11.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 117,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0819c11a3f7c2f7c08794f6db152110533b238999a4afe0a35e245db648b62f4.mp3"
+    },
+    {
+      "id": "deu-a2-v0118",
+      "course_id": "german-a2",
+      "word": "Der neue Kurs beginnt am Montag.",
+      "translation": "The new course starts on Monday.",
+      "translation_ar": "تبدأ الدورة الجديدة يوم الاثنين.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Der neue Kurs beginnt am Montag.",
+      "example_translation": "The new course starts on Monday.",
+      "example_translation_ar": "تبدأ الدورة الجديدة يوم الاثنين.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8936b95ba9349f142d1cd9ef35a59e63136ba1a23c37816385bbe32f9c686b89.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 118,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/d1435c203402ee22364bdb482f7f9feb2728b103c7949b3a75fbedadaa3c2075.mp3"
+    },
+    {
+      "id": "deu-a2-v0119",
+      "course_id": "german-a2",
+      "word": "Ich lese ein interessantes Buch.",
+      "translation": "I am reading an interesting book.",
+      "translation_ar": "أقرأ كتابًا ممتعًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ich lese ein interessantes Buch.",
+      "example_translation": "I am reading an interesting book.",
+      "example_translation_ar": "أقرأ كتابًا ممتعًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1288127c147a8104216b0b9b21a0a196a7640e791246ac5b60bcbb63d38c4c4a.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 119,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/93f6eff7c9e3429206f92505cdd3a484d6c4f00ab40a85d3dece82aa4c85dee3.mp3"
+    },
+    {
+      "id": "deu-a2-v0120",
+      "course_id": "german-a2",
+      "word": "Wir treffen uns mit unseren guten Freunden.",
+      "translation": "We are meeting our good friends.",
+      "translation_ar": "سنلتقي بأصدقائنا الأعزاء.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Wir treffen uns mit unseren guten Freunden.",
+      "example_translation": "We are meeting our good friends.",
+      "example_translation_ar": "سنلتقي بأصدقائنا الأعزاء.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f836aa7021a27252f815fcf9529014088912023e0c1ac12ae3aac879f424a090.mp3",
+      "tags": [
+        "a2",
+        "unit08",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 120,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/4525bc03247494e47a2a70fc88fe3a73bc087b56917377840686541f553f5ad7.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "deu-a2-u08-gb",
+    "unit_id": "deu-a2-u08",
+    "title": "Leisure and Culture — A2",
+    "title_ar": "الترفيه والثقافة — A2",
+    "grammar_notes": "Practise adjective endings in common nominative, accusative and dative noun phrases: ein schöner Film, einen schönen Film, mit einem alten Freund. After a definite article, compare der neue Film and den neuen Film.\n\nExamples\nJa, ich habe den neuen Film im Kino gesehen. — Yes, I saw the new film at the cinema. — نعم، شاهدت الفيلم الجديد في السينما.\nJa, danach waren wir in einem kleinen Café. — Yes, afterwards we went to a small café. — نعم، وبعد ذلك ذهبنا إلى مقهى صغير.\nEin schöner Abend ist schnell vorbei. — A lovely evening passes quickly. — تمر الأمسية الجميلة سريعًا.\nWir besuchen eine neue Ausstellung. — We are visiting a new exhibition. — سنزور معرضًا جديدًا.\nDer neue Kurs beginnt am Montag. — The new course starts on Monday. — تبدأ الدورة الجديدة يوم الاثنين.\nWir treffen uns mit unseren guten Freunden. — We are meeting our good friends. — سنلتقي بأصدقائنا الأعزاء.\n\nPractice\nRead the situation, identify the speaker and time, then select the form. Practise the dialogue with a partner and change one detail.",
+    "grammar_notes_ar": "تدرّب على نهايات الصفات في عبارات اسمية شائعة بحسب حالة الاسم وأداة التعريف أو التنكير. قارن وصف الفيلم في الرفع والنصب، ووصف الصديق بعد ⁨mit⁩ التي تتطلب الداتيف.\n\nأمثلة\n⁨Ja, ich habe den neuen Film im Kino gesehen.⁩ — نعم، شاهدت الفيلم الجديد في السينما.\n⁨Ja, danach waren wir in einem kleinen Caf⁩é. — نعم، وبعد ذلك ذهبنا إلى مقهى صغير.\n⁨Ein sch⁩ö⁨ner Abend ist schnell vorbei.⁩ — تمر الأمسية الجميلة سريعًا.\n⁨Wir besuchen eine neue Ausstellung.⁩ — سنزور معرضًا جديدًا.\n⁨Der neue Kurs beginnt am Montag.⁩ — تبدأ الدورة الجديدة يوم الاثنين.\n⁨Wir treffen uns mit unseren guten Freunden.⁩ — سنلتقي بأصدقائنا الأعزاء.\n\nللتدرّب\nاقرأ الموقف وحدّد المتحدّث والزمن ثم اختر الصيغة. تدرّب على الحوار مع زميل وغيّر تفصيلًا واحدًا.",
+    "key_phrases": [
+      {
+        "phrase": "Hast du am Samstag einen interessanten Film gesehen?",
+        "translation": "Did you see an interesting film on Saturday?",
+        "translation_ar": "هل شاهدت فيلمًا ممتعًا يوم السبت؟",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/17c11394a24268a0799aa3d97a31267424c99c199e3b82c66ac00f9e372fdb5a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f7d55cb13d3cf9561efee848e3490af88be2666f99df4efbf6ecca219f1da04b.mp3"
+      },
+      {
+        "phrase": "Ja, ich habe den neuen Film im Kino gesehen.",
+        "translation": "Yes, I saw the new film at the cinema.",
+        "translation_ar": "نعم، شاهدت الفيلم الجديد في السينما.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An artist palette representing leisure and culture.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b5894e571b420723f1476a79146ee6a5ac6eb34a02618bf37d812477e1d5c93c.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f77efeccca0bfd197d84c383ab12bfff07fbd95cd791e6ff7ef8789aeaad0df.mp3"
+      },
+      {
+        "phrase": "Warst du mit einem alten Freund dort?",
+        "translation": "Were you there with an old friend?",
+        "translation_ar": "هل كنت هناك مع صديق قديم؟",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/11395b3c381ff6269249711b23f396e898972c9a2d5e2a32d1efc6ba3a5f7e98.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/db66d1b2a2999943866206164bb464de95a86cd0033784090aa786a443d7d8b6.mp3"
+      },
+      {
+        "phrase": "Ja, danach waren wir in einem kleinen Café.",
+        "translation": "Yes, afterwards we went to a small café.",
+        "translation_ar": "نعم، وبعد ذلك ذهبنا إلى مقهى صغير.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An artist palette representing leisure and culture.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3739dd0c1dc6a1c57f7f7fee7a9597a4fc6966dec484d4ce035aae6254382d04.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2c271cc995eb7869080e2f7e04316259473e9db8de6ec13a08ee10edc98e00f2.mp3"
+      },
+      {
+        "phrase": "Wie war der Film?",
+        "translation": "What was the film like?",
+        "translation_ar": "كيف كان الفيلم؟",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/174b8ababee8e4cac04bbb3d7483272c6a30924b90cffb54c88b191b0561a3e0.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/723dbf9d42372b05edaf3ca4193d2fed2189166a2ef93f81fe3beac763e1143b.mp3"
+      },
+      {
+        "phrase": "Die Geschichte war spannend und die Musik war schön.",
+        "translation": "The story was exciting and the music was beautiful.",
+        "translation_ar": "كانت القصة مشوقة والموسيقى جميلة.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An artist palette representing leisure and culture.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d6f38abea81a951d6de816415cb470390001ee5da46df3c35e5f0393729037d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0cb204e8fa1ae0286180b2b7a08ec16c52c4a6c3fa62dd1196a9d7b64c6ccd2f.mp3"
+      },
+      {
+        "phrase": "Kannst du mir ein gutes Kino empfehlen?",
+        "translation": "Can you recommend a good cinema?",
+        "translation_ar": "هل يمكنك ترشيح سينما جيدة لي؟",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/bb520d44e687a5645d8be244eb649216cf06358b2ba721611202332b61482b0f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8ff2e5a464ea753b312a7d6be67134dadf07d9598fdf7c59e753c06198c35e3b.mp3"
+      },
+      {
+        "phrase": "Das kleine Kino am Markt hat bequeme Sitze.",
+        "translation": "The small cinema by the market has comfortable seats.",
+        "translation_ar": "توجد مقاعد مريحة في السينما الصغيرة بجانب السوق.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "An artist palette representing leisure and culture.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d6702a3b743ddeb6d5d99d4ebc12d3c6c72a848a36031304175a6db3fd58a1f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/12e96e325a5b0d8b953e5d3e5398e99aab5f2774318b1ab3e6b42b6649218afe.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "Hast du am Samstag einen interessanten Film gesehen?",
+        "translation": "هل شاهدت فيلمًا ممتعًا يوم السبت؟",
+        "translation_ar": "هل شاهدت فيلمًا ممتعًا يوم السبت؟",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/17c11394a24268a0799aa3d97a31267424c99c199e3b82c66ac00f9e372fdb5a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f7d55cb13d3cf9561efee848e3490af88be2666f99df4efbf6ecca219f1da04b.mp3"
+      },
+      {
+        "phrase": "Ja, ich habe den neuen Film im Kino gesehen.",
+        "translation": "نعم، شاهدت الفيلم الجديد في السينما.",
+        "translation_ar": "نعم، شاهدت الفيلم الجديد في السينما.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/b5894e571b420723f1476a79146ee6a5ac6eb34a02618bf37d812477e1d5c93c.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3f77efeccca0bfd197d84c383ab12bfff07fbd95cd791e6ff7ef8789aeaad0df.mp3"
+      },
+      {
+        "phrase": "Warst du mit einem alten Freund dort?",
+        "translation": "هل كنت هناك مع صديق قديم؟",
+        "translation_ar": "هل كنت هناك مع صديق قديم؟",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/11395b3c381ff6269249711b23f396e898972c9a2d5e2a32d1efc6ba3a5f7e98.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/db66d1b2a2999943866206164bb464de95a86cd0033784090aa786a443d7d8b6.mp3"
+      },
+      {
+        "phrase": "Ja, danach waren wir in einem kleinen Café.",
+        "translation": "نعم، وبعد ذلك ذهبنا إلى مقهى صغير.",
+        "translation_ar": "نعم، وبعد ذلك ذهبنا إلى مقهى صغير.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/3739dd0c1dc6a1c57f7f7fee7a9597a4fc6966dec484d4ce035aae6254382d04.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/2c271cc995eb7869080e2f7e04316259473e9db8de6ec13a08ee10edc98e00f2.mp3"
+      },
+      {
+        "phrase": "Wie war der Film?",
+        "translation": "كيف كان الفيلم؟",
+        "translation_ar": "كيف كان الفيلم؟",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/174b8ababee8e4cac04bbb3d7483272c6a30924b90cffb54c88b191b0561a3e0.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/723dbf9d42372b05edaf3ca4193d2fed2189166a2ef93f81fe3beac763e1143b.mp3"
+      },
+      {
+        "phrase": "Die Geschichte war spannend und die Musik war schön.",
+        "translation": "كانت القصة مشوقة والموسيقى جميلة.",
+        "translation_ar": "كانت القصة مشوقة والموسيقى جميلة.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/5d6f38abea81a951d6de816415cb470390001ee5da46df3c35e5f0393729037d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/0cb204e8fa1ae0286180b2b7a08ec16c52c4a6c3fa62dd1196a9d7b64c6ccd2f.mp3"
+      },
+      {
+        "phrase": "Kannst du mir ein gutes Kino empfehlen?",
+        "translation": "هل يمكنك ترشيح سينما جيدة لي؟",
+        "translation_ar": "هل يمكنك ترشيح سينما جيدة لي؟",
+        "lang": "de-DE",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/bb520d44e687a5645d8be244eb649216cf06358b2ba721611202332b61482b0f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8ff2e5a464ea753b312a7d6be67134dadf07d9598fdf7c59e753c06198c35e3b.mp3"
+      },
+      {
+        "phrase": "Das kleine Kino am Markt hat bequeme Sitze.",
+        "translation": "توجد مقاعد مريحة في السينما الصغيرة بجانب السوق.",
+        "translation_ar": "توجد مقاعد مريحة في السينما الصغيرة بجانب السوق.",
+        "lang": "de-DE",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/1d6702a3b743ddeb6d5d99d4ebc12d3c6c72a848a36031304175a6db3fd58a1f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/12e96e325a5b0d8b953e5d3e5398e99aab5f2774318b1ab3e6b42b6649218afe.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "title": "Leisure and Culture",
+        "text": "Connect the new pattern with familiar everyday language.",
+        "image_alt": "An artist palette representing leisure and culture."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+        "title": "الترفيه والثقافة",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.",
+        "image_alt": "لوحة ألوان ترمز إلى الترفيه والثقافة."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ]
+  },
+  "story": {
+    "id": "read-deu-a2-u08-01",
+    "title": "Leisure and Culture: A Practical Conversation",
+    "title_ar": "الترفيه والثقافة: حوار عملي",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u08.png",
+    "cast": [
+      {
+        "name": "Carola",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "K75lPKuh15SyVhQC1LrE"
+      },
+      {
+        "name": "Otto",
+        "age": 45,
+        "voice_index": 1,
+        "voice_id": "FTNCalFNG5bRnkkaP5Ug"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-deu-a2-u08-01-ln01",
+        "speaker": "Carola",
+        "text": "Hast du am Samstag einen interessanten Film gesehen?",
+        "translation": "هل شاهدت فيلمًا ممتعًا يوم السبت؟",
+        "translation_en": "Did you see an interesting film on Saturday?",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/17c11394a24268a0799aa3d97a31267424c99c199e3b82c66ac00f9e372fdb5a.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/f7d55cb13d3cf9561efee848e3490af88be2666f99df4efbf6ecca219f1da04b.mp3",
+        "voice_id": "K75lPKuh15SyVhQC1LrE"
+      },
+      {
+        "id": "read-deu-a2-u08-01-ln02",
+        "speaker": "Otto",
+        "text": "Ja, ich habe den neuen Film im Kino gesehen.",
+        "translation": "نعم، شاهدت الفيلم الجديد في السينما.",
+        "translation_en": "Yes, I saw the new film at the cinema.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/b5894e571b420723f1476a79146ee6a5ac6eb34a02618bf37d812477e1d5c93c.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/3f77efeccca0bfd197d84c383ab12bfff07fbd95cd791e6ff7ef8789aeaad0df.mp3",
+        "voice_id": "FTNCalFNG5bRnkkaP5Ug"
+      },
+      {
+        "id": "read-deu-a2-u08-01-ln03",
+        "speaker": "Carola",
+        "text": "Warst du mit einem alten Freund dort?",
+        "translation": "هل كنت هناك مع صديق قديم؟",
+        "translation_en": "Were you there with an old friend?",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/11395b3c381ff6269249711b23f396e898972c9a2d5e2a32d1efc6ba3a5f7e98.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/db66d1b2a2999943866206164bb464de95a86cd0033784090aa786a443d7d8b6.mp3",
+        "voice_id": "K75lPKuh15SyVhQC1LrE"
+      },
+      {
+        "id": "read-deu-a2-u08-01-ln04",
+        "speaker": "Otto",
+        "text": "Ja, danach waren wir in einem kleinen Café.",
+        "translation": "نعم، وبعد ذلك ذهبنا إلى مقهى صغير.",
+        "translation_en": "Yes, afterwards we went to a small café.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/3739dd0c1dc6a1c57f7f7fee7a9597a4fc6966dec484d4ce035aae6254382d04.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/2c271cc995eb7869080e2f7e04316259473e9db8de6ec13a08ee10edc98e00f2.mp3",
+        "voice_id": "FTNCalFNG5bRnkkaP5Ug"
+      },
+      {
+        "id": "read-deu-a2-u08-01-ln05",
+        "speaker": "Carola",
+        "text": "Wie war der Film?",
+        "translation": "كيف كان الفيلم؟",
+        "translation_en": "What was the film like?",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/174b8ababee8e4cac04bbb3d7483272c6a30924b90cffb54c88b191b0561a3e0.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/723dbf9d42372b05edaf3ca4193d2fed2189166a2ef93f81fe3beac763e1143b.mp3",
+        "voice_id": "K75lPKuh15SyVhQC1LrE"
+      },
+      {
+        "id": "read-deu-a2-u08-01-ln06",
+        "speaker": "Otto",
+        "text": "Die Geschichte war spannend und die Musik war schön.",
+        "translation": "كانت القصة مشوقة والموسيقى جميلة.",
+        "translation_en": "The story was exciting and the music was beautiful.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/5d6f38abea81a951d6de816415cb470390001ee5da46df3c35e5f0393729037d.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/0cb204e8fa1ae0286180b2b7a08ec16c52c4a6c3fa62dd1196a9d7b64c6ccd2f.mp3",
+        "voice_id": "FTNCalFNG5bRnkkaP5Ug"
+      },
+      {
+        "id": "read-deu-a2-u08-01-ln07",
+        "speaker": "Carola",
+        "text": "Kannst du mir ein gutes Kino empfehlen?",
+        "translation": "هل يمكنك ترشيح سينما جيدة لي؟",
+        "translation_en": "Can you recommend a good cinema?",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/bb520d44e687a5645d8be244eb649216cf06358b2ba721611202332b61482b0f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/K75lPKuh15SyVhQC1LrE-multilingual-v2-natural-v1/8ff2e5a464ea753b312a7d6be67134dadf07d9598fdf7c59e753c06198c35e3b.mp3",
+        "voice_id": "K75lPKuh15SyVhQC1LrE"
+      },
+      {
+        "id": "read-deu-a2-u08-01-ln08",
+        "speaker": "Otto",
+        "text": "Das kleine Kino am Markt hat bequeme Sitze.",
+        "translation": "توجد مقاعد مريحة في السينما الصغيرة بجانب السوق.",
+        "translation_en": "The small cinema by the market has comfortable seats.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/1d6702a3b743ddeb6d5d99d4ebc12d3c6c72a848a36031304175a6db3fd58a1f.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/de-DE/FTNCalFNG5bRnkkaP5Ug-multilingual-v2-natural-v1/12e96e325a5b0d8b953e5d3e5398e99aab5f2774318b1ab3e6b42b6649218afe.mp3",
+        "voice_id": "FTNCalFNG5bRnkkaP5Ug"
+      }
+    ],
+    "questions": [
+      {
+        "en": "Did you see an interesting film on Saturday?",
+        "ar": "هل شاهدت فيلمًا ممتعًا يوم السبت؟",
+        "options_en": [
+          "Yes, I saw the new film at the cinema.",
+          "Yes, afterwards we went to a small café.",
+          "The story was exciting and the music was beautiful."
+        ],
+        "options_ar": [
+          "نعم، شاهدت الفيلم الجديد في السينما.",
+          "نعم، وبعد ذلك ذهبنا إلى مقهى صغير.",
+          "كانت القصة مشوقة والموسيقى جميلة."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "Were you there with an old friend?",
+        "ar": "هل كنت هناك مع صديق قديم؟",
+        "options_en": [
+          "The story was exciting and the music was beautiful.",
+          "The small cinema by the market has comfortable seats.",
+          "Yes, afterwards we went to a small café."
+        ],
+        "options_ar": [
+          "كانت القصة مشوقة والموسيقى جميلة.",
+          "توجد مقاعد مريحة في السينما الصغيرة بجانب السوق.",
+          "نعم، وبعد ذلك ذهبنا إلى مقهى صغير."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "Can you recommend a good cinema?",
+        "ar": "هل يمكنك ترشيح سينما جيدة لي؟",
+        "options_en": [
+          "Yes, afterwards we went to a small café.",
+          "The small cinema by the market has comfortable seats.",
+          "Yes, I saw the new film at the cinema."
+        ],
+        "options_ar": [
+          "نعم، وبعد ذلك ذهبنا إلى مقهى صغير.",
+          "توجد مقاعد مريحة في السينما الصغيرة بجانب السوق.",
+          "نعم، شاهدت الفيلم الجديد في السينما."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 8 draft",
+    "planned_units": 12,
+    "published": false,
+    "full_level_complete": false,
+    "media_status": "planned URLs only; recordings pending"
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false,
+    "audio": false
+  },
+  "audio_policy": {
+    "primary_voice": "K75lPKuh15SyVhQC1LrE",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

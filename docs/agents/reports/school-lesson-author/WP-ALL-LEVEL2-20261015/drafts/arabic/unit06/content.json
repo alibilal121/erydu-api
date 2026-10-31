@@ -1,0 +1,3481 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-AR-LEVEL2-U06",
+  "code": "AR",
+  "course": {
+    "id": "arabic-a2",
+    "language": "Arabic",
+    "name": "Arabic A2 — Elementary",
+    "name_ar": "العربية ⁨A2⁩ — المستوى الثاني",
+    "name_target": "العربية A2",
+    "description": "Unpublished curriculum draft. Audio and independent language review are pending.",
+    "description_ar": "مسودة منهج غير منشورة؛ التسجيلات والمراجعة اللغوية المستقلة قيد الإعداد.",
+    "icon": "🇸🇦",
+    "level": "A2",
+    "language_ar": "العربية",
+    "level_ar": "⁨A2⁩ · المستوى الثاني",
+    "is_published": 0,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "arabic-a2",
+  "locale": "ar",
+  "units": [
+    {
+      "id": "ara-a2-u06",
+      "course_id": "arabic-a2",
+      "title": "Travel and Holidays",
+      "title_ar": "السفر والعطلات",
+      "title_target": "السفر والعطلات",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 6,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "ara-a2-u06-cd1",
+          "en": "Understand a short conversation about travel plans.",
+          "ar": "فهم حوار قصير عن خطط السفر."
+        },
+        {
+          "id": "ara-a2-u06-cd2",
+          "en": "Describe a destination, transport and duration.",
+          "ar": "وصف الوجهة ووسيلة النقل والمدة."
+        },
+        {
+          "id": "ara-a2-u06-cd3",
+          "en": "Ask for and give practical travel details.",
+          "ar": "طلب معلومات عملية للسفر وتقديمها."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ara-a2-u06-l01",
+          "unit_id": "ara-a2-u06",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "اكتشف — السفر والعطلات",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Use سـ directly before a present verb or سوف as a separate word to mark future actions. Practise future questions, duration and travel arrangements. لن + subjunctive present expresses a future negative.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. استخدم السين متصلة بالمضارع أو «سوف» منفصلة للتعبير عن المستقبل. تدرّب على أسئلة السفر والمدة والترتيبات، وعلى النفي بـ «لن» مع المضارع المنصوب.",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "ara-a2-v0076",
+            "ara-a2-v0077",
+            "ara-a2-v0078",
+            "ara-a2-v0079",
+            "ara-a2-v0080",
+            "ara-a2-v0081",
+            "ara-a2-v0082",
+            "ara-a2-v0083"
+          ],
+          "exercises": [
+            {
+              "id": "ara-a2-u06-l01-ex01",
+              "lesson_id": "ara-a2-u06-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Where will you travel during the holiday?",
+              "options": [
+                "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+                "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟"
+              ],
+              "correct_answer": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0076"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "The expression matches the situation: Where will you travel during the holiday?",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨Where will you travel during the holiday?⁩",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟ — إلى أين ستسافرين في العطلة؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b016edb091a5f6a618bdf7995087a4ae526fac26e8ae51b02f3e5ea49467b8cb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ac034f2487bdd0a2a4c18244afb6d0e1c213b7eba2547f2fb39da8fbb5b8f0eb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a2a60cfade723e87dd6578d94b34b150fb867ee5a7e7098094c58f53e628c2bd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/dab475f4c32649d4196cacf5a00bfe50263deaa8717f2d3bd5f666d9957765b2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/2aa19862d9e87bf506d0efdbaee883145db6df3f8f7407eb779040b2e282cda3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/278252c593c78913d417827f1fee2f8f4973994783f0e9859a5f7c18e1e95f66.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ece531f6cf926593d1c71e361ee78db4683ef28ec97eddbff2acd290c4d8fb25.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/21f27ae27d7b40d500c94ce4e99dc19bba74040169ecb8abb54f12204af53e2e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l01-ex02",
+              "lesson_id": "ara-a2-u06-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "هَلْ سَتَذْهَبُونَ بِالْقِطَارِ؟",
+                "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ."
+              ],
+              "correct_answer": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b016edb091a5f6a618bdf7995087a4ae526fac26e8ae51b02f3e5ea49467b8cb.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0077"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "The recording says: سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي. — سأسافر إلى البحر مع أسرتي."
+                },
+                "audio_text": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                "transcript": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ac034f2487bdd0a2a4c18244afb6d0e1c213b7eba2547f2fb39da8fbb5b8f0eb.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "هَلْ سَتَذْهَبُونَ بِالْقِطَارِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d7f90ee4850cbcb53876532796303bf8335360f605491dddc99e7ff3a91f2d23.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d5643684d182a1536dfd5ff05758b012b42fff47bc5cb2420deb129b67041fd2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b016edb091a5f6a618bdf7995087a4ae526fac26e8ae51b02f3e5ea49467b8cb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ac034f2487bdd0a2a4c18244afb6d0e1c213b7eba2547f2fb39da8fbb5b8f0eb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/35303d299c5c5271a04b4054807e68c7ee1e9f567041bb86c63c5a5380cd1a16.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/40c4ac72af19b1744bb18949ae3c32ed3a04839510712e8b85d716a1ba0b0007.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l01-ex03",
+              "lesson_id": "ara-a2-u06-l01",
+              "type": "fill-blank",
+              "question": "Complete: أَنَا ___ إِلَى الْبَحْرِ غَدًا.",
+              "options": [
+                "سَأُسَافِرُ",
+                "سَتُسَافِرِينَ",
+                "سَنُسَافِرُ"
+              ],
+              "correct_answer": "سَأُسَافِرُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0076"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "Correct sentence: أَنَا سَأُسَافِرُ إِلَى الْبَحْرِ غَدًا.",
+                "ar": {
+                  "question": "أكمل الجملة: أَنَا ___ إِلَى الْبَحْرِ غَدًا.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: أَنَا سَأُسَافِرُ إِلَى الْبَحْرِ غَدًا."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u06-l01-ex04",
+              "lesson_id": "ara-a2-u06-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: How many days will you stay there?",
+              "options": [
+                "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟",
+                "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟"
+              ],
+              "correct_answer": "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0078"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "This sentence expresses: How many days will you stay there?",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨How many days will you stay there?⁩",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟ — كم يومًا ستبقون هناك؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ce6e4b7535a417f3c1358c0253a723d0bd3217f4137a307a77fb0d996702efc5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f2be97c718f745949d80f97e14e1c09d3ef1dc7afe8dbc4c5e85507fdfd6f377.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9d51eae85ba3728519cb4f2f4fa8dd9cb77c02cb05a0d1e3e3b82cc9a336b168.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/508413dc3d79a1a4b57e685f2604070c11d605363f94fed68e963d2de89ba248.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/95cd92f3132ba83d3cf12b3e4383dbdf4b22768ce1b2ed5f430373eb5c3751b4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fd18a6d07ebe96f7d54d9662ca240f59887ab1944c00a31089fd1650fedc3b27.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l01-ex05",
+              "lesson_id": "ara-a2-u06-l01",
+              "type": "matching",
+              "question": "Match each Arabic expression to its English meaning.",
+              "options": [
+                "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                "Where will you travel during the holiday?",
+                "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                "I will travel to the seaside with my family.",
+                "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+                "How many days will you stay there?",
+                "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "We will stay for three days."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0076",
+                  "ara-a2-v0077",
+                  "ara-a2-v0078",
+                  "ara-a2-v0079"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة عربية بمعناها باللغة الإنجليزية.",
+                  "hint": "قارن معنى العبارة كاملة، لا شكل الكلمات فقط.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ece531f6cf926593d1c71e361ee78db4683ef28ec97eddbff2acd290c4d8fb25.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/21f27ae27d7b40d500c94ce4e99dc19bba74040169ecb8abb54f12204af53e2e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b016edb091a5f6a618bdf7995087a4ae526fac26e8ae51b02f3e5ea49467b8cb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ac034f2487bdd0a2a4c18244afb6d0e1c213b7eba2547f2fb39da8fbb5b8f0eb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/95cd92f3132ba83d3cf12b3e4383dbdf4b22768ce1b2ed5f430373eb5c3751b4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fd18a6d07ebe96f7d54d9662ca240f59887ab1944c00a31089fd1650fedc3b27.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ce6e4b7535a417f3c1358c0253a723d0bd3217f4137a307a77fb0d996702efc5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f2be97c718f745949d80f97e14e1c09d3ef1dc7afe8dbc4c5e85507fdfd6f377.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l01-ex06",
+              "lesson_id": "ara-a2-u06-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                "سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.",
+                "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ."
+              ],
+              "correct_answer": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ce6e4b7535a417f3c1358c0253a723d0bd3217f4137a307a77fb0d996702efc5.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0079"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "The speaker uses: سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: سَنَبْقَى ثَلَاثَةَ أَيَّامٍ. — سنبقى ثلاثة أيام."
+                },
+                "audio_text": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "transcript": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f2be97c718f745949d80f97e14e1c09d3ef1dc7afe8dbc4c5e85507fdfd6f377.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/35303d299c5c5271a04b4054807e68c7ee1e9f567041bb86c63c5a5380cd1a16.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/40c4ac72af19b1744bb18949ae3c32ed3a04839510712e8b85d716a1ba0b0007.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b6d1465b518a188745bae91b8fb23ee68b1d5913cc7317b3d7d632f2b85d6247.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/c89d50495d5ed3c4af8896f4840baf83c116f9c66dfaf5954983106b7c55eeca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ce6e4b7535a417f3c1358c0253a723d0bd3217f4137a307a77fb0d996702efc5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f2be97c718f745949d80f97e14e1c09d3ef1dc7afe8dbc4c5e85507fdfd6f377.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l01-ex07",
+              "lesson_id": "ara-a2-u06-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: نَحْنُ ___ ثَلَاثَةَ أَيَّامٍ.",
+              "options": [
+                "سَتَبْقِينَ",
+                "سَأَبْقَى",
+                "سَنَبْقَى"
+              ],
+              "correct_answer": "سَنَبْقَى",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0077"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "Correct sentence: نَحْنُ سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "ar": {
+                  "question": "أكمل الجملة: نَحْنُ ___ ثَلَاثَةَ أَيَّامٍ.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: نَحْنُ سَنَبْقَى ثَلَاثَةَ أَيَّامٍ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u06-l01-ex08",
+              "lesson_id": "ara-a2-u06-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: سَأُسَافِرُ",
+              "options": [
+                "إِلَى",
+                "الْبَحْرِ",
+                "مَعَ",
+                "أُسْرَتِي",
+                "سَأُسَافِرُ"
+              ],
+              "correct_answer": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0077"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "The completed sentence is: سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ سَأُسَافِرُ",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي."
+                },
+                "word_order_tokens": [
+                  "سَأُسَافِرُ",
+                  "إِلَى",
+                  "الْبَحْرِ",
+                  "مَعَ",
+                  "أُسْرَتِي"
+                ],
+                "accepted": [
+                  "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي."
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l01-ex09",
+              "lesson_id": "ara-a2-u06-l01",
+              "type": "true-false",
+              "question": "Read “إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟”. It means: Where will you travel during the holiday?",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0076"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "The target sentence means: Where will you travel during the holiday?",
+                "ar": {
+                  "question": "اقرأ «إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟». معناها: إلى أين ستسافرين في العطلة؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: إلى أين ستسافرين في العطلة؟"
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u06-l01-ex10",
+              "lesson_id": "ara-a2-u06-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: What do we need to prepare dinner?",
+              "options": [
+                "نَحْتَاجُ إِلَى ثَلَاثِ بَيْضَاتٍ وَأَرْبَعِ حَبَّاتِ طَمَاطِمَ.",
+                "وَهَلْ عِنْدَنَا أَرُزٌّ كَافٍ؟",
+                "نَعَمْ، عِنْدَنَا كِيسٌ صَغِيرٌ مِنَ الْأَرُزِّ.",
+                "مَاذَا نَحْتَاجُ لِإِعْدَادِ الْعَشَاءِ؟"
+              ],
+              "correct_answer": "مَاذَا نَحْتَاجُ لِإِعْدَادِ الْعَشَاءِ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0061"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "The expression means: What do we need to prepare dinner?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: ماذا نحتاج لإعداد العشاء؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: مَاذَا نَحْتَاجُ لِإِعْدَادِ الْعَشَاءِ؟ — ماذا نحتاج لإعداد العشاء؟"
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u06-l01-ex11",
+              "lesson_id": "ara-a2-u06-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: We need three eggs and four tomatoes.",
+              "options": [
+                "وَهَلْ عِنْدَنَا أَرُزٌّ كَافٍ؟",
+                "نَعَمْ، عِنْدَنَا كِيسٌ صَغِيرٌ مِنَ الْأَرُزِّ.",
+                "مَاذَا نَحْتَاجُ لِإِعْدَادِ الْعَشَاءِ؟",
+                "نَحْتَاجُ إِلَى ثَلَاثِ بَيْضَاتٍ وَأَرْبَعِ حَبَّاتِ طَمَاطِمَ."
+              ],
+              "correct_answer": "نَحْتَاجُ إِلَى ثَلَاثِ بَيْضَاتٍ وَأَرْبَعِ حَبَّاتِ طَمَاطِمَ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0062"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "The expression means: We need three eggs and four tomatoes.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نحتاج إلى ثلاث بيضات وأربع حبات طماطم.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: نَحْتَاجُ إِلَى ثَلَاثِ بَيْضَاتٍ وَأَرْبَعِ حَبَّاتِ طَمَاطِمَ. — نحتاج إلى ثلاث بيضات وأربع حبات طماطم."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u06-l01-ex12",
+              "lesson_id": "ara-a2-u06-l01",
+              "type": "speak",
+              "question": "Say: بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+              "options": [
+                "بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً."
+              ],
+              "correct_answer": "بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/43f2989208e78899e4b9d752cdb0e0bb60e069a1d2bb0f5dedbb8605a93ef8cc.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0083"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8cbdfe7dd9be1c5b3ee9229af6095c2900c872d933698b8e5488012c7bad5eb.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ara-a2-u06-l02",
+          "unit_id": "ara-a2-u06",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "تدرّب — السفر والعطلات",
+          "description": "Build statements and questions and compare the forms. Use سـ directly before a present verb or سوف as a separate word to mark future actions. Practise future questions, duration and travel arrangements. لن + subjunctive present expresses a future negative.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. استخدم السين متصلة بالمضارع أو «سوف» منفصلة للتعبير عن المستقبل. تدرّب على أسئلة السفر والمدة والترتيبات، وعلى النفي بـ «لن» مع المضارع المنصوب.",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "ara-a2-v0084",
+            "ara-a2-v0085",
+            "ara-a2-v0086",
+            "ara-a2-v0087"
+          ],
+          "exercises": [
+            {
+              "id": "ara-a2-u06-l02-ex01",
+              "lesson_id": "ara-a2-u06-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: We will book a room near the beach.",
+              "options": [
+                "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+                "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ."
+              ],
+              "correct_answer": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0084"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "The expression matches the situation: We will book a room near the beach.",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨We will book a room near the beach.⁩",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ. — سوف نحجز غرفة قرب الشاطئ."
+                },
+                "option_audio": [
+                  {
+                    "text": "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6b55e891575deb7a99354b85701ff581dcad3b29896b4ad1d2c4590743bd8e26.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9952d207f90f8f2a6db027dabd3905f0be59fc94e5596dabc4f13f89b501679f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/95cd92f3132ba83d3cf12b3e4383dbdf4b22768ce1b2ed5f430373eb5c3751b4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fd18a6d07ebe96f7d54d9662ca240f59887ab1944c00a31089fd1650fedc3b27.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/35303d299c5c5271a04b4054807e68c7ee1e9f567041bb86c63c5a5380cd1a16.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/40c4ac72af19b1744bb18949ae3c32ed3a04839510712e8b85d716a1ba0b0007.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/2aa19862d9e87bf506d0efdbaee883145db6df3f8f7407eb779040b2e282cda3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/278252c593c78913d417827f1fee2f8f4973994783f0e9859a5f7c18e1e95f66.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l02-ex02",
+              "lesson_id": "ara-a2-u06-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.",
+                "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي."
+              ],
+              "correct_answer": "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/2aa19862d9e87bf506d0efdbaee883145db6df3f8f7407eb779040b2e282cda3.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0085"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "The recording says: لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ. — لن نتأخر عن الموعد."
+                },
+                "audio_text": "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                "transcript": "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/278252c593c78913d417827f1fee2f8f4973994783f0e9859a5f7c18e1e95f66.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b6d1465b518a188745bae91b8fb23ee68b1d5913cc7317b3d7d632f2b85d6247.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/c89d50495d5ed3c4af8896f4840baf83c116f9c66dfaf5954983106b7c55eeca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/2aa19862d9e87bf506d0efdbaee883145db6df3f8f7407eb779040b2e282cda3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/278252c593c78913d417827f1fee2f8f4973994783f0e9859a5f7c18e1e95f66.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b016edb091a5f6a618bdf7995087a4ae526fac26e8ae51b02f3e5ea49467b8cb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ac034f2487bdd0a2a4c18244afb6d0e1c213b7eba2547f2fb39da8fbb5b8f0eb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l02-ex03",
+              "lesson_id": "ara-a2-u06-l02",
+              "type": "fill-blank",
+              "question": "Complete: نَحْنُ ___ ثَلَاثَةَ أَيَّامٍ.",
+              "options": [
+                "سَنَبْقَى",
+                "سَأَبْقَى",
+                "سَتَبْقِينَ"
+              ],
+              "correct_answer": "سَنَبْقَى",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0084"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "Correct sentence: نَحْنُ سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "ar": {
+                  "question": "أكمل الجملة: نَحْنُ ___ ثَلَاثَةَ أَيَّامٍ.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: نَحْنُ سَنَبْقَى ثَلَاثَةَ أَيَّامٍ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u06-l02-ex04",
+              "lesson_id": "ara-a2-u06-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: The train will arrive at nine.",
+              "options": [
+                "مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟",
+                "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+                "سَيَصِلُ الْقِطَارُ فِي السَّاعَةِ التَّاسِعَةِ."
+              ],
+              "correct_answer": "سَيَصِلُ الْقِطَارُ فِي السَّاعَةِ التَّاسِعَةِ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0086"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "This sentence expresses: The train will arrive at nine.",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨The train will arrive at nine.⁩",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: سَيَصِلُ الْقِطَارُ فِي السَّاعَةِ التَّاسِعَةِ. — سيصل القطار في الساعة التاسعة."
+                },
+                "option_audio": [
+                  {
+                    "text": "مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d9e3d7eaf47c658a566455211dbda218410b1eee5a7dd860d38788afb65f2d87.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6cd13dfe688dee664ddf109d0edbe14f2a7e406a3809d1e1ce5a3c332d127c3e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6782d0a86cce4609eadb3dc962560c190f8dfc74ef3dafa27831e672e04829e8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/413201858aa344a262620e45b3ea2e84662b3e9c3a417b25f76fdcf6906310ca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَيَصِلُ الْقِطَارُ فِي السَّاعَةِ التَّاسِعَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b7bac2110bbea2cc3b4d6a64ac1fb09586115f37b9a4f40746ccaeaec4c8f20e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e639753986020dced36001a2382c3841f44bd40f08a0c40c823ed0578d241acd.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l02-ex05",
+              "lesson_id": "ara-a2-u06-l02",
+              "type": "matching",
+              "question": "Match each Arabic expression to its English meaning.",
+              "options": [
+                "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                "We will book a room near the beach.",
+                "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                "We will not be late for the appointment.",
+                "سَيَصِلُ الْقِطَارُ فِي السَّاعَةِ التَّاسِعَةِ.",
+                "The train will arrive at nine.",
+                "مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟",
+                "When will you return to the city?"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0084",
+                  "ara-a2-v0085",
+                  "ara-a2-v0086",
+                  "ara-a2-v0087"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة عربية بمعناها باللغة الإنجليزية.",
+                  "hint": "قارن معنى العبارة كاملة، لا شكل الكلمات فقط.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/35303d299c5c5271a04b4054807e68c7ee1e9f567041bb86c63c5a5380cd1a16.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/40c4ac72af19b1744bb18949ae3c32ed3a04839510712e8b85d716a1ba0b0007.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/2aa19862d9e87bf506d0efdbaee883145db6df3f8f7407eb779040b2e282cda3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/278252c593c78913d417827f1fee2f8f4973994783f0e9859a5f7c18e1e95f66.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَيَصِلُ الْقِطَارُ فِي السَّاعَةِ التَّاسِعَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b7bac2110bbea2cc3b4d6a64ac1fb09586115f37b9a4f40746ccaeaec4c8f20e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e639753986020dced36001a2382c3841f44bd40f08a0c40c823ed0578d241acd.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d9e3d7eaf47c658a566455211dbda218410b1eee5a7dd860d38788afb65f2d87.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6cd13dfe688dee664ddf109d0edbe14f2a7e406a3809d1e1ce5a3c332d127c3e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l02-ex06",
+              "lesson_id": "ara-a2-u06-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+                "مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟"
+              ],
+              "correct_answer": "مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d9e3d7eaf47c658a566455211dbda218410b1eee5a7dd860d38788afb65f2d87.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0087"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "The speaker uses: مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟ — متى ستعودون إلى المدينة؟"
+                },
+                "audio_text": "مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟",
+                "transcript": "مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6cd13dfe688dee664ddf109d0edbe14f2a7e406a3809d1e1ce5a3c332d127c3e.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b016edb091a5f6a618bdf7995087a4ae526fac26e8ae51b02f3e5ea49467b8cb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ac034f2487bdd0a2a4c18244afb6d0e1c213b7eba2547f2fb39da8fbb5b8f0eb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a2a60cfade723e87dd6578d94b34b150fb867ee5a7e7098094c58f53e628c2bd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/dab475f4c32649d4196cacf5a00bfe50263deaa8717f2d3bd5f666d9957765b2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d9e3d7eaf47c658a566455211dbda218410b1eee5a7dd860d38788afb65f2d87.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6cd13dfe688dee664ddf109d0edbe14f2a7e406a3809d1e1ce5a3c332d127c3e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l02-ex07",
+              "lesson_id": "ara-a2-u06-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: نَحْنُ لَنْ ___ عَنِ الْمَوْعِدِ.",
+              "options": [
+                "أَتَأَخَّرَ",
+                "يَتَأَخَّرَ",
+                "نَتَأَخَّرَ"
+              ],
+              "correct_answer": "نَتَأَخَّرَ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0085"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "Correct sentence: نَحْنُ لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                "ar": {
+                  "question": "أكمل الجملة: نَحْنُ لَنْ ___ عَنِ الْمَوْعِدِ.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: نَحْنُ لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u06-l02-ex08",
+              "lesson_id": "ara-a2-u06-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: سَوْفَ",
+              "options": [
+                "نَحْجِزُ",
+                "غُرْفَةً",
+                "قُرْبَ",
+                "الشَّاطِئِ",
+                "سَوْفَ"
+              ],
+              "correct_answer": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0084"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "The completed sentence is: سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ سَوْفَ",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ."
+                },
+                "word_order_tokens": [
+                  "سَوْفَ",
+                  "نَحْجِزُ",
+                  "غُرْفَةً",
+                  "قُرْبَ",
+                  "الشَّاطِئِ"
+                ],
+                "accepted": [
+                  "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ."
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l02-ex09",
+              "lesson_id": "ara-a2-u06-l02",
+              "type": "true-false",
+              "question": "Read “سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.”. It means: I will travel to the seaside with my family.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0084"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "The target sentence means: We will book a room near the beach.",
+                "ar": {
+                  "question": "اقرأ «سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.». معناها: سأسافر إلى البحر مع أسرتي.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: سوف نحجز غرفة قرب الشاطئ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u06-l02-ex10",
+              "lesson_id": "ara-a2-u06-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: And do we have enough rice?",
+              "options": [
+                "نَعَمْ، عِنْدَنَا كِيسٌ صَغِيرٌ مِنَ الْأَرُزِّ.",
+                "مَاذَا نَحْتَاجُ لِإِعْدَادِ الْعَشَاءِ؟",
+                "نَحْتَاجُ إِلَى ثَلَاثِ بَيْضَاتٍ وَأَرْبَعِ حَبَّاتِ طَمَاطِمَ.",
+                "وَهَلْ عِنْدَنَا أَرُزٌّ كَافٍ؟"
+              ],
+              "correct_answer": "وَهَلْ عِنْدَنَا أَرُزٌّ كَافٍ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0063"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "The expression means: And do we have enough rice?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: وهل عندنا أرز كافٍ؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: وَهَلْ عِنْدَنَا أَرُزٌّ كَافٍ؟ — وهل عندنا أرز كافٍ؟"
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u06-l02-ex11",
+              "lesson_id": "ara-a2-u06-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, we have a small bag of rice.",
+              "options": [
+                "مَاذَا نَحْتَاجُ لِإِعْدَادِ الْعَشَاءِ؟",
+                "نَحْتَاجُ إِلَى ثَلَاثِ بَيْضَاتٍ وَأَرْبَعِ حَبَّاتِ طَمَاطِمَ.",
+                "وَهَلْ عِنْدَنَا أَرُزٌّ كَافٍ؟",
+                "نَعَمْ، عِنْدَنَا كِيسٌ صَغِيرٌ مِنَ الْأَرُزِّ."
+              ],
+              "correct_answer": "نَعَمْ، عِنْدَنَا كِيسٌ صَغِيرٌ مِنَ الْأَرُزِّ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0064"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "The expression means: Yes, we have a small bag of rice.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، عندنا كيس صغير من الأرز.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: نَعَمْ، عِنْدَنَا كِيسٌ صَغِيرٌ مِنَ الْأَرُزِّ. — نعم، عندنا كيس صغير من الأرز."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u06-l02-ex12",
+              "lesson_id": "ara-a2-u06-l02",
+              "type": "speak",
+              "question": "Say: سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+              "options": [
+                "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ."
+              ],
+              "correct_answer": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ce6e4b7535a417f3c1358c0253a723d0bd3217f4137a307a77fb0d996702efc5.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0079"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f2be97c718f745949d80f97e14e1c09d3ef1dc7afe8dbc4c5e85507fdfd6f377.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ara-a2-u06-l03",
+          "unit_id": "ara-a2-u06",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "استخدم — السفر والعطلات",
+          "description": "Use the expressions in a short polite conversation. Use سـ directly before a present verb or سوف as a separate word to mark future actions. Practise future questions, duration and travel arrangements. لن + subjunctive present expresses a future negative.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. استخدم السين متصلة بالمضارع أو «سوف» منفصلة للتعبير عن المستقبل. تدرّب على أسئلة السفر والمدة والترتيبات، وعلى النفي بـ «لن» مع المضارع المنصوب.",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "ara-a2-v0088",
+            "ara-a2-v0089",
+            "ara-a2-v0090"
+          ],
+          "exercises": [
+            {
+              "id": "ara-a2-u06-l03-ex01",
+              "lesson_id": "ara-a2-u06-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: I will buy the tickets this evening.",
+              "options": [
+                "هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟",
+                "سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.",
+                "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟"
+              ],
+              "correct_answer": "سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0088"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "The expression matches the situation: I will buy the tickets this evening.",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨I will buy the tickets this evening.⁩",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ. — سأشتري التذاكر هذا المساء."
+                },
+                "option_audio": [
+                  {
+                    "text": "هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9d51eae85ba3728519cb4f2f4fa8dd9cb77c02cb05a0d1e3e3b82cc9a336b168.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/508413dc3d79a1a4b57e685f2604070c11d605363f94fed68e963d2de89ba248.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b6d1465b518a188745bae91b8fb23ee68b1d5913cc7317b3d7d632f2b85d6247.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/c89d50495d5ed3c4af8896f4840baf83c116f9c66dfaf5954983106b7c55eeca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6b55e891575deb7a99354b85701ff581dcad3b29896b4ad1d2c4590743bd8e26.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9952d207f90f8f2a6db027dabd3905f0be59fc94e5596dabc4f13f89b501679f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/95cd92f3132ba83d3cf12b3e4383dbdf4b22768ce1b2ed5f430373eb5c3751b4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fd18a6d07ebe96f7d54d9662ca240f59887ab1944c00a31089fd1650fedc3b27.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l03-ex02",
+              "lesson_id": "ara-a2-u06-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ."
+              ],
+              "correct_answer": "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6b55e891575deb7a99354b85701ff581dcad3b29896b4ad1d2c4590743bd8e26.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0089"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "The recording says: لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: لَنْ أَنْسَى جَوَازَ سَفَرِي. — لن أنسى جواز سفري."
+                },
+                "audio_text": "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                "transcript": "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9952d207f90f8f2a6db027dabd3905f0be59fc94e5596dabc4f13f89b501679f.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b016edb091a5f6a618bdf7995087a4ae526fac26e8ae51b02f3e5ea49467b8cb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ac034f2487bdd0a2a4c18244afb6d0e1c213b7eba2547f2fb39da8fbb5b8f0eb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6b55e891575deb7a99354b85701ff581dcad3b29896b4ad1d2c4590743bd8e26.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9952d207f90f8f2a6db027dabd3905f0be59fc94e5596dabc4f13f89b501679f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a2a60cfade723e87dd6578d94b34b150fb867ee5a7e7098094c58f53e628c2bd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/dab475f4c32649d4196cacf5a00bfe50263deaa8717f2d3bd5f666d9957765b2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l03-ex03",
+              "lesson_id": "ara-a2-u06-l03",
+              "type": "fill-blank",
+              "question": "Complete: نَحْنُ لَنْ ___ عَنِ الْمَوْعِدِ.",
+              "options": [
+                "نَتَأَخَّرَ",
+                "يَتَأَخَّرَ",
+                "أَتَأَخَّرَ"
+              ],
+              "correct_answer": "نَتَأَخَّرَ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0088"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "Correct sentence: نَحْنُ لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                "ar": {
+                  "question": "أكمل الجملة: نَحْنُ لَنْ ___ عَنِ الْمَوْعِدِ.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: نَحْنُ لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u06-l03-ex04",
+              "lesson_id": "ara-a2-u06-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: We will meet in front of the station.",
+              "options": [
+                "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ."
+              ],
+              "correct_answer": "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0090"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "This sentence expresses: We will meet in front of the station.",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨We will meet in front of the station.⁩",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ. — سنلتقي أمام المحطة."
+                },
+                "option_audio": [
+                  {
+                    "text": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ece531f6cf926593d1c71e361ee78db4683ef28ec97eddbff2acd290c4d8fb25.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/21f27ae27d7b40d500c94ce4e99dc19bba74040169ecb8abb54f12204af53e2e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ce6e4b7535a417f3c1358c0253a723d0bd3217f4137a307a77fb0d996702efc5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f2be97c718f745949d80f97e14e1c09d3ef1dc7afe8dbc4c5e85507fdfd6f377.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6782d0a86cce4609eadb3dc962560c190f8dfc74ef3dafa27831e672e04829e8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/413201858aa344a262620e45b3ea2e84662b3e9c3a417b25f76fdcf6906310ca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l03-ex05",
+              "lesson_id": "ara-a2-u06-l03",
+              "type": "matching",
+              "question": "Match each Arabic expression to its English meaning.",
+              "options": [
+                "سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.",
+                "I will buy the tickets this evening.",
+                "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                "I will not forget my passport.",
+                "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+                "We will meet in front of the station.",
+                "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                "Where will you travel during the holiday?"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0088",
+                  "ara-a2-v0089",
+                  "ara-a2-v0090",
+                  "ara-a2-v0076"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة عربية بمعناها باللغة الإنجليزية.",
+                  "hint": "قارن معنى العبارة كاملة، لا شكل الكلمات فقط.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b6d1465b518a188745bae91b8fb23ee68b1d5913cc7317b3d7d632f2b85d6247.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/c89d50495d5ed3c4af8896f4840baf83c116f9c66dfaf5954983106b7c55eeca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6b55e891575deb7a99354b85701ff581dcad3b29896b4ad1d2c4590743bd8e26.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9952d207f90f8f2a6db027dabd3905f0be59fc94e5596dabc4f13f89b501679f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6782d0a86cce4609eadb3dc962560c190f8dfc74ef3dafa27831e672e04829e8.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/413201858aa344a262620e45b3ea2e84662b3e9c3a417b25f76fdcf6906310ca.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ece531f6cf926593d1c71e361ee78db4683ef28ec97eddbff2acd290c4d8fb25.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/21f27ae27d7b40d500c94ce4e99dc19bba74040169ecb8abb54f12204af53e2e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l03-ex06",
+              "lesson_id": "ara-a2-u06-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+                "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟"
+              ],
+              "correct_answer": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ece531f6cf926593d1c71e361ee78db4683ef28ec97eddbff2acd290c4d8fb25.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0076"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "The speaker uses: إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟ — إلى أين ستسافرين في العطلة؟"
+                },
+                "audio_text": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                "transcript": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/21f27ae27d7b40d500c94ce4e99dc19bba74040169ecb8abb54f12204af53e2e.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a2a60cfade723e87dd6578d94b34b150fb867ee5a7e7098094c58f53e628c2bd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/dab475f4c32649d4196cacf5a00bfe50263deaa8717f2d3bd5f666d9957765b2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/2aa19862d9e87bf506d0efdbaee883145db6df3f8f7407eb779040b2e282cda3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/278252c593c78913d417827f1fee2f8f4973994783f0e9859a5f7c18e1e95f66.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ece531f6cf926593d1c71e361ee78db4683ef28ec97eddbff2acd290c4d8fb25.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/21f27ae27d7b40d500c94ce4e99dc19bba74040169ecb8abb54f12204af53e2e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l03-ex07",
+              "lesson_id": "ara-a2-u06-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: هَلْ ___ إِلَيَّ صُورَةً؟ أَنْتِ تُحِبِّينَ التَّصْوِيرَ.",
+              "options": [
+                "سَأُرْسِلُ",
+                "سَيُرْسِلُ",
+                "سَتُرْسِلِينَ"
+              ],
+              "correct_answer": "سَتُرْسِلِينَ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0089"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "Correct sentence: هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟ أَنْتِ تُحِبِّينَ التَّصْوِيرَ.",
+                "ar": {
+                  "question": "أكمل الجملة: هَلْ ___ إِلَيَّ صُورَةً؟ أَنْتِ تُحِبِّينَ التَّصْوِيرَ.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟ أَنْتِ تُحِبِّينَ التَّصْوِيرَ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u06-l03-ex08",
+              "lesson_id": "ara-a2-u06-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: سَأَشْتَرِي",
+              "options": [
+                "التَّذَاكِرَ",
+                "هَذَا",
+                "الْمَسَاءَ",
+                "سَأَشْتَرِي"
+              ],
+              "correct_answer": "سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0088"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "The completed sentence is: سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ سَأَشْتَرِي",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ."
+                },
+                "word_order_tokens": [
+                  "سَأَشْتَرِي",
+                  "التَّذَاكِرَ",
+                  "هَذَا",
+                  "الْمَسَاءَ"
+                ],
+                "accepted": [
+                  "سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ."
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l03-ex09",
+              "lesson_id": "ara-a2-u06-l03",
+              "type": "true-false",
+              "question": "Read “سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.”. It means: I will buy the tickets this evening.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0088"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "The target sentence means: I will buy the tickets this evening.",
+                "ar": {
+                  "question": "اقرأ «سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.». معناها: سأشتري التذاكر هذا المساء.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: سأشتري التذاكر هذا المساء."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u06-l03-ex10",
+              "lesson_id": "ara-a2-u06-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: What do we need to prepare dinner?",
+              "options": [
+                "نَحْتَاجُ إِلَى ثَلَاثِ بَيْضَاتٍ وَأَرْبَعِ حَبَّاتِ طَمَاطِمَ.",
+                "وَهَلْ عِنْدَنَا أَرُزٌّ كَافٍ؟",
+                "نَعَمْ، عِنْدَنَا كِيسٌ صَغِيرٌ مِنَ الْأَرُزِّ.",
+                "مَاذَا نَحْتَاجُ لِإِعْدَادِ الْعَشَاءِ؟"
+              ],
+              "correct_answer": "مَاذَا نَحْتَاجُ لِإِعْدَادِ الْعَشَاءِ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0061"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "The expression means: What do we need to prepare dinner?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: ماذا نحتاج لإعداد العشاء؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: مَاذَا نَحْتَاجُ لِإِعْدَادِ الْعَشَاءِ؟ — ماذا نحتاج لإعداد العشاء؟"
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u06-l03-ex11",
+              "lesson_id": "ara-a2-u06-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: We need three eggs and four tomatoes.",
+              "options": [
+                "وَهَلْ عِنْدَنَا أَرُزٌّ كَافٍ؟",
+                "نَعَمْ، عِنْدَنَا كِيسٌ صَغِيرٌ مِنَ الْأَرُزِّ.",
+                "مَاذَا نَحْتَاجُ لِإِعْدَادِ الْعَشَاءِ؟",
+                "نَحْتَاجُ إِلَى ثَلَاثِ بَيْضَاتٍ وَأَرْبَعِ حَبَّاتِ طَمَاطِمَ."
+              ],
+              "correct_answer": "نَحْتَاجُ إِلَى ثَلَاثِ بَيْضَاتٍ وَأَرْبَعِ حَبَّاتِ طَمَاطِمَ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0062"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "The expression means: We need three eggs and four tomatoes.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نحتاج إلى ثلاث بيضات وأربع حبات طماطم.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: نَحْتَاجُ إِلَى ثَلَاثِ بَيْضَاتٍ وَأَرْبَعِ حَبَّاتِ طَمَاطِمَ. — نحتاج إلى ثلاث بيضات وأربع حبات طماطم."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u06-l03-ex12",
+              "lesson_id": "ara-a2-u06-l03",
+              "type": "speak",
+              "question": "Say: بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+              "options": [
+                "بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً."
+              ],
+              "correct_answer": "بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/43f2989208e78899e4b9d752cdb0e0bb60e069a1d2bb0f5dedbb8605a93ef8cc.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0083"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8cbdfe7dd9be1c5b3ee9229af6095c2900c872d933698b8e5488012c7bad5eb.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "ara-a2-u06-l04",
+          "unit_id": "ara-a2-u06",
+          "title": "Unit 6 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "اختبر — السفر والعطلات",
+          "description": "Use the unit language in a mixed practical check. Use سـ directly before a present verb or سوف as a separate word to mark future actions. Practise future questions, duration and travel arrangements. لن + subjunctive present expresses a future negative.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. استخدم السين متصلة بالمضارع أو «سوف» منفصلة للتعبير عن المستقبل. تدرّب على أسئلة السفر والمدة والترتيبات، وعلى النفي بـ «لن» مع المضارع المنصوب.",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "ara-a2-u06-l04-ex01",
+              "lesson_id": "ara-a2-u06-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Where will you travel during the holiday?",
+              "options": [
+                "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+                "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ."
+              ],
+              "correct_answer": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0076"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "The expression matches the situation: Where will you travel during the holiday?",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨Where will you travel during the holiday?⁩",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "الإجابة الصحيحة: إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟ — إلى أين ستسافرين في العطلة؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ece531f6cf926593d1c71e361ee78db4683ef28ec97eddbff2acd290c4d8fb25.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/21f27ae27d7b40d500c94ce4e99dc19bba74040169ecb8abb54f12204af53e2e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b016edb091a5f6a618bdf7995087a4ae526fac26e8ae51b02f3e5ea49467b8cb.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ac034f2487bdd0a2a4c18244afb6d0e1c213b7eba2547f2fb39da8fbb5b8f0eb.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a2a60cfade723e87dd6578d94b34b150fb867ee5a7e7098094c58f53e628c2bd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/dab475f4c32649d4196cacf5a00bfe50263deaa8717f2d3bd5f666d9957765b2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/2aa19862d9e87bf506d0efdbaee883145db6df3f8f7407eb779040b2e282cda3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/278252c593c78913d417827f1fee2f8f4973994783f0e9859a5f7c18e1e95f66.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l04-ex02",
+              "lesson_id": "ara-a2-u06-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟",
+                "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "سَيَصِلُ الْقِطَارُ فِي السَّاعَةِ التَّاسِعَةِ."
+              ],
+              "correct_answer": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ce6e4b7535a417f3c1358c0253a723d0bd3217f4137a307a77fb0d996702efc5.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0079"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "The recording says: سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "الجملة المسموعة: سَنَبْقَى ثَلَاثَةَ أَيَّامٍ. — سنبقى ثلاثة أيام."
+                },
+                "audio_text": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "transcript": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f2be97c718f745949d80f97e14e1c09d3ef1dc7afe8dbc4c5e85507fdfd6f377.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9d51eae85ba3728519cb4f2f4fa8dd9cb77c02cb05a0d1e3e3b82cc9a336b168.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/508413dc3d79a1a4b57e685f2604070c11d605363f94fed68e963d2de89ba248.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ce6e4b7535a417f3c1358c0253a723d0bd3217f4137a307a77fb0d996702efc5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f2be97c718f745949d80f97e14e1c09d3ef1dc7afe8dbc4c5e85507fdfd6f377.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَيَصِلُ الْقِطَارُ فِي السَّاعَةِ التَّاسِعَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b7bac2110bbea2cc3b4d6a64ac1fb09586115f37b9a4f40746ccaeaec4c8f20e.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e639753986020dced36001a2382c3841f44bd40f08a0c40c823ed0578d241acd.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l04-ex03",
+              "lesson_id": "ara-a2-u06-l04",
+              "type": "fill-blank",
+              "question": "Complete: هَلْ ___ إِلَيَّ صُورَةً؟ أَنْتِ تُحِبِّينَ التَّصْوِيرَ.",
+              "options": [
+                "سَتُرْسِلِينَ",
+                "سَيُرْسِلُ",
+                "سَأُرْسِلُ"
+              ],
+              "correct_answer": "سَتُرْسِلِينَ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the subject and the grammar pattern in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0076"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "Correct sentence: هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟ أَنْتِ تُحِبِّينَ التَّصْوِيرَ.",
+                "ar": {
+                  "question": "أكمل الجملة: هَلْ ___ إِلَيَّ صُورَةً؟ أَنْتِ تُحِبِّينَ التَّصْوِيرَ.",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟ أَنْتِ تُحِبِّينَ التَّصْوِيرَ."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u06-l04-ex04",
+              "lesson_id": "ara-a2-u06-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: No, we will go by bus.",
+              "options": [
+                "هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟",
+                "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ."
+              ],
+              "correct_answer": "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0081"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "This sentence expresses: No, we will go by bus.",
+                "ar": {
+                  "question": "اختر العبارة العربية المقابلة لهذا المعنى: ⁨No, we will go by bus.⁩",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "الإجابة الصحيحة: لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ. — لا، سوف نذهب بالحافلة."
+                },
+                "option_audio": [
+                  {
+                    "text": "هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9d51eae85ba3728519cb4f2f4fa8dd9cb77c02cb05a0d1e3e3b82cc9a336b168.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/508413dc3d79a1a4b57e685f2604070c11d605363f94fed68e963d2de89ba248.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/2aa19862d9e87bf506d0efdbaee883145db6df3f8f7407eb779040b2e282cda3.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/278252c593c78913d417827f1fee2f8f4973994783f0e9859a5f7c18e1e95f66.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a2a60cfade723e87dd6578d94b34b150fb867ee5a7e7098094c58f53e628c2bd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/dab475f4c32649d4196cacf5a00bfe50263deaa8717f2d3bd5f666d9957765b2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l04-ex05",
+              "lesson_id": "ara-a2-u06-l04",
+              "type": "matching",
+              "question": "Match each Arabic expression to its English meaning.",
+              "options": [
+                "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                "Where will you travel during the holiday?",
+                "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                "We will stay for three days.",
+                "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+                "No, we will go by bus.",
+                "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                "We will book a room near the beach."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0076",
+                  "ara-a2-v0079",
+                  "ara-a2-v0081",
+                  "ara-a2-v0084"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة عربية بمعناها باللغة الإنجليزية.",
+                  "hint": "قارن معنى العبارة كاملة، لا شكل الكلمات فقط.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ece531f6cf926593d1c71e361ee78db4683ef28ec97eddbff2acd290c4d8fb25.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/21f27ae27d7b40d500c94ce4e99dc19bba74040169ecb8abb54f12204af53e2e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ce6e4b7535a417f3c1358c0253a723d0bd3217f4137a307a77fb0d996702efc5.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f2be97c718f745949d80f97e14e1c09d3ef1dc7afe8dbc4c5e85507fdfd6f377.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a2a60cfade723e87dd6578d94b34b150fb867ee5a7e7098094c58f53e628c2bd.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/dab475f4c32649d4196cacf5a00bfe50263deaa8717f2d3bd5f666d9957765b2.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/35303d299c5c5271a04b4054807e68c7ee1e9f567041bb86c63c5a5380cd1a16.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/40c4ac72af19b1744bb18949ae3c32ed3a04839510712e8b85d716a1ba0b0007.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l04-ex06",
+              "lesson_id": "ara-a2-u06-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+                "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ."
+              ],
+              "correct_answer": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/35303d299c5c5271a04b4054807e68c7ee1e9f567041bb86c63c5a5380cd1a16.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0084"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "The speaker uses: سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "الجملة المسموعة: سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ. — سوف نحجز غرفة قرب الشاطئ."
+                },
+                "audio_text": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                "transcript": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/40c4ac72af19b1744bb18949ae3c32ed3a04839510712e8b85d716a1ba0b0007.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6b55e891575deb7a99354b85701ff581dcad3b29896b4ad1d2c4590743bd8e26.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9952d207f90f8f2a6db027dabd3905f0be59fc94e5596dabc4f13f89b501679f.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/95cd92f3132ba83d3cf12b3e4383dbdf4b22768ce1b2ed5f430373eb5c3751b4.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fd18a6d07ebe96f7d54d9662ca240f59887ab1944c00a31089fd1650fedc3b27.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+                    "lang": "ar",
+                    "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/35303d299c5c5271a04b4054807e68c7ee1e9f567041bb86c63c5a5380cd1a16.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/40c4ac72af19b1744bb18949ae3c32ed3a04839510712e8b85d716a1ba0b0007.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": false,
+                    "review_scope": "planned source mapping; audio not generated or decoded",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l04-ex07",
+              "lesson_id": "ara-a2-u06-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: أَنَا ___ إِلَى الْبَحْرِ غَدًا.",
+              "options": [
+                "سَنُسَافِرُ",
+                "سَتُسَافِرِينَ",
+                "سَأُسَافِرُ"
+              ],
+              "correct_answer": "سَأُسَافِرُ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Read the words on both sides of the gap before selecting.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0079"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "Correct sentence: أَنَا سَأُسَافِرُ إِلَى الْبَحْرِ غَدًا.",
+                "ar": {
+                  "question": "أكمل الجملة: أَنَا ___ إِلَى الْبَحْرِ غَدًا.",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: أَنَا سَأُسَافِرُ إِلَى الْبَحْرِ غَدًا."
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u06-l04-ex08",
+              "lesson_id": "ara-a2-u06-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: سَنَلْتَقِي",
+              "options": [
+                "أَمَامَ",
+                "الْمَحَطَّةِ",
+                "سَنَلْتَقِي"
+              ],
+              "correct_answer": "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0090"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "The completed sentence is: سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ سَنَلْتَقِي",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة الصحيحة: سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ."
+                },
+                "word_order_tokens": [
+                  "سَنَلْتَقِي",
+                  "أَمَامَ",
+                  "الْمَحَطَّةِ"
+                ],
+                "accepted": [
+                  "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ."
+                ]
+              }
+            },
+            {
+              "id": "ara-a2-u06-l04-ex09",
+              "lesson_id": "ara-a2-u06-l04",
+              "type": "true-false",
+              "question": "Read “إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟”. It means: We will book a room near the beach.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0076"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "The target sentence means: Where will you travel during the holiday?",
+                "ar": {
+                  "question": "اقرأ «إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟». معناها: سوف نحجز غرفة قرب الشاطئ.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: إلى أين ستسافرين في العطلة؟"
+                }
+              }
+            },
+            {
+              "id": "ara-a2-u06-l04-ex10",
+              "lesson_id": "ara-a2-u06-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: And do we have enough rice?",
+              "options": [
+                "نَعَمْ، عِنْدَنَا كِيسٌ صَغِيرٌ مِنَ الْأَرُزِّ.",
+                "مَاذَا نَحْتَاجُ لِإِعْدَادِ الْعَشَاءِ؟",
+                "نَحْتَاجُ إِلَى ثَلَاثِ بَيْضَاتٍ وَأَرْبَعِ حَبَّاتِ طَمَاطِمَ.",
+                "وَهَلْ عِنْدَنَا أَرُزٌّ كَافٍ؟"
+              ],
+              "correct_answer": "وَهَلْ عِنْدَنَا أَرُزٌّ كَافٍ؟",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0063"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd2",
+                "feedback": "The expression means: And do we have enough rice?",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: وهل عندنا أرز كافٍ؟",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: وَهَلْ عِنْدَنَا أَرُزٌّ كَافٍ؟ — وهل عندنا أرز كافٍ؟"
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u06-l04-ex11",
+              "lesson_id": "ara-a2-u06-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Yes, we have a small bag of rice.",
+              "options": [
+                "مَاذَا نَحْتَاجُ لِإِعْدَادِ الْعَشَاءِ؟",
+                "نَحْتَاجُ إِلَى ثَلَاثِ بَيْضَاتٍ وَأَرْبَعِ حَبَّاتِ طَمَاطِمَ.",
+                "وَهَلْ عِنْدَنَا أَرُزٌّ كَافٍ؟",
+                "نَعَمْ، عِنْدَنَا كِيسٌ صَغِيرٌ مِنَ الْأَرُزِّ."
+              ],
+              "correct_answer": "نَعَمْ، عِنْدَنَا كِيسٌ صَغِيرٌ مِنَ الْأَرُزِّ.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the meaning of this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0064"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "ara-a2-u06-cd3",
+                "feedback": "The expression means: Yes, we have a small bag of rice.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: نعم، عندنا كيس صغير من الأرز.",
+                  "hint": "استرجع معنى العبارة التي درستها في وحدة سابقة.",
+                  "feedback": "الإجابة الصحيحة: نَعَمْ، عِنْدَنَا كِيسٌ صَغِيرٌ مِنَ الْأَرُزِّ. — نعم، عندنا كيس صغير من الأرز."
+                },
+                "prerequisite_course_id": "arabic-a2"
+              }
+            },
+            {
+              "id": "ara-a2-u06-l04-ex12",
+              "lesson_id": "ara-a2-u06-l04",
+              "type": "speak",
+              "question": "Say: سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+              "options": [
+                "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ."
+              ],
+              "correct_answer": "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+              "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6782d0a86cce4609eadb3dc962560c190f8dfc74ef3dafa27831e672e04829e8.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "ar",
+                "vocab_ids": [
+                  "ara-a2-v0090"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "ara-a2-u06-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/413201858aa344a262620e45b3ea2e84662b3e9c3a417b25f76fdcf6906310ca.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+                  "voice": "rPNcQ53R703tTmtue1AT",
+                  "locale": "ar",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "ara-a2-v0061",
+        "ara-a2-v0062",
+        "ara-a2-v0063",
+        "ara-a2-v0064"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "ara-a2-v0076",
+      "course_id": "arabic-a2",
+      "word": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+      "translation": "Where will you travel during the holiday?",
+      "translation_ar": "إلى أين ستسافرين في العطلة؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+      "example_translation": "Where will you travel during the holiday?",
+      "example_translation_ar": "إلى أين ستسافرين في العطلة؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ece531f6cf926593d1c71e361ee78db4683ef28ec97eddbff2acd290c4d8fb25.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 76,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/21f27ae27d7b40d500c94ce4e99dc19bba74040169ecb8abb54f12204af53e2e.mp3"
+    },
+    {
+      "id": "ara-a2-v0077",
+      "course_id": "arabic-a2",
+      "word": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+      "translation": "I will travel to the seaside with my family.",
+      "translation_ar": "سأسافر إلى البحر مع أسرتي.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+      "example_translation": "I will travel to the seaside with my family.",
+      "example_translation_ar": "سأسافر إلى البحر مع أسرتي.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b016edb091a5f6a618bdf7995087a4ae526fac26e8ae51b02f3e5ea49467b8cb.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 77,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ac034f2487bdd0a2a4c18244afb6d0e1c213b7eba2547f2fb39da8fbb5b8f0eb.mp3"
+    },
+    {
+      "id": "ara-a2-v0078",
+      "course_id": "arabic-a2",
+      "word": "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+      "translation": "How many days will you stay there?",
+      "translation_ar": "كم يومًا ستبقون هناك؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+      "example_translation": "How many days will you stay there?",
+      "example_translation_ar": "كم يومًا ستبقون هناك؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/95cd92f3132ba83d3cf12b3e4383dbdf4b22768ce1b2ed5f430373eb5c3751b4.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 78,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fd18a6d07ebe96f7d54d9662ca240f59887ab1944c00a31089fd1650fedc3b27.mp3"
+    },
+    {
+      "id": "ara-a2-v0079",
+      "course_id": "arabic-a2",
+      "word": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+      "translation": "We will stay for three days.",
+      "translation_ar": "سنبقى ثلاثة أيام.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+      "example_translation": "We will stay for three days.",
+      "example_translation_ar": "سنبقى ثلاثة أيام.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ce6e4b7535a417f3c1358c0253a723d0bd3217f4137a307a77fb0d996702efc5.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 79,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f2be97c718f745949d80f97e14e1c09d3ef1dc7afe8dbc4c5e85507fdfd6f377.mp3"
+    },
+    {
+      "id": "ara-a2-v0080",
+      "course_id": "arabic-a2",
+      "word": "هَلْ سَتَذْهَبُونَ بِالْقِطَارِ؟",
+      "translation": "Will you go by train?",
+      "translation_ar": "هل ستذهبون بالقطار؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هَلْ سَتَذْهَبُونَ بِالْقِطَارِ؟",
+      "example_translation": "Will you go by train?",
+      "example_translation_ar": "هل ستذهبون بالقطار؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d7f90ee4850cbcb53876532796303bf8335360f605491dddc99e7ff3a91f2d23.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 80,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d5643684d182a1536dfd5ff05758b012b42fff47bc5cb2420deb129b67041fd2.mp3"
+    },
+    {
+      "id": "ara-a2-v0081",
+      "course_id": "arabic-a2",
+      "word": "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+      "translation": "No, we will go by bus.",
+      "translation_ar": "لا، سوف نذهب بالحافلة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+      "example_translation": "No, we will go by bus.",
+      "example_translation_ar": "لا، سوف نذهب بالحافلة.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a2a60cfade723e87dd6578d94b34b150fb867ee5a7e7098094c58f53e628c2bd.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 81,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/dab475f4c32649d4196cacf5a00bfe50263deaa8717f2d3bd5f666d9957765b2.mp3"
+    },
+    {
+      "id": "ara-a2-v0082",
+      "course_id": "arabic-a2",
+      "word": "هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟",
+      "translation": "Will you send me a photo?",
+      "translation_ar": "هل سترسلين إلي صورة؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟",
+      "example_translation": "Will you send me a photo?",
+      "example_translation_ar": "هل سترسلين إلي صورة؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9d51eae85ba3728519cb4f2f4fa8dd9cb77c02cb05a0d1e3e3b82cc9a336b168.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 82,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/508413dc3d79a1a4b57e685f2604070c11d605363f94fed68e963d2de89ba248.mp3"
+    },
+    {
+      "id": "ara-a2-v0083",
+      "course_id": "arabic-a2",
+      "word": "بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+      "translation": "Of course, I will take many photos.",
+      "translation_ar": "بالتأكيد، سألتقط صورًا كثيرة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+      "example_translation": "Of course, I will take many photos.",
+      "example_translation_ar": "بالتأكيد، سألتقط صورًا كثيرة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/43f2989208e78899e4b9d752cdb0e0bb60e069a1d2bb0f5dedbb8605a93ef8cc.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 83,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8cbdfe7dd9be1c5b3ee9229af6095c2900c872d933698b8e5488012c7bad5eb.mp3"
+    },
+    {
+      "id": "ara-a2-v0084",
+      "course_id": "arabic-a2",
+      "word": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+      "translation": "We will book a room near the beach.",
+      "translation_ar": "سوف نحجز غرفة قرب الشاطئ.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "سَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ.",
+      "example_translation": "We will book a room near the beach.",
+      "example_translation_ar": "سوف نحجز غرفة قرب الشاطئ.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/35303d299c5c5271a04b4054807e68c7ee1e9f567041bb86c63c5a5380cd1a16.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 84,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/40c4ac72af19b1744bb18949ae3c32ed3a04839510712e8b85d716a1ba0b0007.mp3"
+    },
+    {
+      "id": "ara-a2-v0085",
+      "course_id": "arabic-a2",
+      "word": "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+      "translation": "We will not be late for the appointment.",
+      "translation_ar": "لن نتأخر عن الموعد.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "لَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ.",
+      "example_translation": "We will not be late for the appointment.",
+      "example_translation_ar": "لن نتأخر عن الموعد.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/2aa19862d9e87bf506d0efdbaee883145db6df3f8f7407eb779040b2e282cda3.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 85,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/278252c593c78913d417827f1fee2f8f4973994783f0e9859a5f7c18e1e95f66.mp3"
+    },
+    {
+      "id": "ara-a2-v0086",
+      "course_id": "arabic-a2",
+      "word": "سَيَصِلُ الْقِطَارُ فِي السَّاعَةِ التَّاسِعَةِ.",
+      "translation": "The train will arrive at nine.",
+      "translation_ar": "سيصل القطار في الساعة التاسعة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "سَيَصِلُ الْقِطَارُ فِي السَّاعَةِ التَّاسِعَةِ.",
+      "example_translation": "The train will arrive at nine.",
+      "example_translation_ar": "سيصل القطار في الساعة التاسعة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b7bac2110bbea2cc3b4d6a64ac1fb09586115f37b9a4f40746ccaeaec4c8f20e.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 86,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e639753986020dced36001a2382c3841f44bd40f08a0c40c823ed0578d241acd.mp3"
+    },
+    {
+      "id": "ara-a2-v0087",
+      "course_id": "arabic-a2",
+      "word": "مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟",
+      "translation": "When will you return to the city?",
+      "translation_ar": "متى ستعودون إلى المدينة؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "مَتَى سَتَعُودُونَ إِلَى الْمَدِينَةِ؟",
+      "example_translation": "When will you return to the city?",
+      "example_translation_ar": "متى ستعودون إلى المدينة؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d9e3d7eaf47c658a566455211dbda218410b1eee5a7dd860d38788afb65f2d87.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 87,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6cd13dfe688dee664ddf109d0edbe14f2a7e406a3809d1e1ce5a3c332d127c3e.mp3"
+    },
+    {
+      "id": "ara-a2-v0088",
+      "course_id": "arabic-a2",
+      "word": "سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.",
+      "translation": "I will buy the tickets this evening.",
+      "translation_ar": "سأشتري التذاكر هذا المساء.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "سَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ.",
+      "example_translation": "I will buy the tickets this evening.",
+      "example_translation_ar": "سأشتري التذاكر هذا المساء.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b6d1465b518a188745bae91b8fb23ee68b1d5913cc7317b3d7d632f2b85d6247.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 88,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/c89d50495d5ed3c4af8896f4840baf83c116f9c66dfaf5954983106b7c55eeca.mp3"
+    },
+    {
+      "id": "ara-a2-v0089",
+      "course_id": "arabic-a2",
+      "word": "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+      "translation": "I will not forget my passport.",
+      "translation_ar": "لن أنسى جواز سفري.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "لَنْ أَنْسَى جَوَازَ سَفَرِي.",
+      "example_translation": "I will not forget my passport.",
+      "example_translation_ar": "لن أنسى جواز سفري.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6b55e891575deb7a99354b85701ff581dcad3b29896b4ad1d2c4590743bd8e26.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 89,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9952d207f90f8f2a6db027dabd3905f0be59fc94e5596dabc4f13f89b501679f.mp3"
+    },
+    {
+      "id": "ara-a2-v0090",
+      "course_id": "arabic-a2",
+      "word": "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+      "translation": "We will meet in front of the station.",
+      "translation_ar": "سنلتقي أمام المحطة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "سَنَلْتَقِي أَمَامَ الْمَحَطَّةِ.",
+      "example_translation": "We will meet in front of the station.",
+      "example_translation_ar": "سنلتقي أمام المحطة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/6782d0a86cce4609eadb3dc962560c190f8dfc74ef3dafa27831e672e04829e8.mp3",
+      "tags": [
+        "a2",
+        "unit06",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 90,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/413201858aa344a262620e45b3ea2e84662b3e9c3a417b25f76fdcf6906310ca.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "ara-a2-u06-gb",
+    "unit_id": "ara-a2-u06",
+    "title": "Travel and Holidays — A2",
+    "title_ar": "السفر والعطلات — A2",
+    "grammar_notes": "Use سـ directly before a present verb or سوف as a separate word to mark future actions. Practise future questions, duration and travel arrangements. لن + subjunctive present expresses a future negative.\n\nExamples\nسَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي. — I will travel to the seaside with my family. — سأسافر إلى البحر مع أسرتي.\nسَنَبْقَى ثَلَاثَةَ أَيَّامٍ. — We will stay for three days. — سنبقى ثلاثة أيام.\nسَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ. — We will book a room near the beach. — سوف نحجز غرفة قرب الشاطئ.\nلَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ. — We will not be late for the appointment. — لن نتأخر عن الموعد.\nسَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ. — I will buy the tickets this evening. — سأشتري التذاكر هذا المساء.\nسَنَلْتَقِي أَمَامَ الْمَحَطَّةِ. — We will meet in front of the station. — سنلتقي أمام المحطة.\n\nPractice\nRead the situation, identify the speaker and time, then select the form. Practise the dialogue with a partner and change one detail.",
+    "grammar_notes_ar": "استخدم السين متصلة بالمضارع أو «سوف» منفصلة للتعبير عن المستقبل. تدرّب على أسئلة السفر والمدة والترتيبات، وعلى النفي بـ «لن» مع المضارع المنصوب.\n\nأمثلة\nسَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي. — سأسافر إلى البحر مع أسرتي.\nسَنَبْقَى ثَلَاثَةَ أَيَّامٍ. — سنبقى ثلاثة أيام.\nسَوْفَ نَحْجِزُ غُرْفَةً قُرْبَ الشَّاطِئِ. — سوف نحجز غرفة قرب الشاطئ.\nلَنْ نَتَأَخَّرَ عَنِ الْمَوْعِدِ. — لن نتأخر عن الموعد.\nسَأَشْتَرِي التَّذَاكِرَ هَذَا الْمَسَاءَ. — سأشتري التذاكر هذا المساء.\nسَنَلْتَقِي أَمَامَ الْمَحَطَّةِ. — سنلتقي أمام المحطة.\n\nللتدرّب\nاقرأ الموقف وحدّد المتحدّث والزمن ثم اختر الصيغة. تدرّب على الحوار مع زميل وغيّر تفصيلًا واحدًا.",
+    "key_phrases": [
+      {
+        "phrase": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+        "translation": "Where will you travel during the holiday?",
+        "translation_ar": "إلى أين ستسافرين في العطلة؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ece531f6cf926593d1c71e361ee78db4683ef28ec97eddbff2acd290c4d8fb25.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/21f27ae27d7b40d500c94ce4e99dc19bba74040169ecb8abb54f12204af53e2e.mp3"
+      },
+      {
+        "phrase": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+        "translation": "I will travel to the seaside with my family.",
+        "translation_ar": "سأسافر إلى البحر مع أسرتي.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+        "image_alt": "A beach umbrella representing travel and holidays.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b016edb091a5f6a618bdf7995087a4ae526fac26e8ae51b02f3e5ea49467b8cb.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ac034f2487bdd0a2a4c18244afb6d0e1c213b7eba2547f2fb39da8fbb5b8f0eb.mp3"
+      },
+      {
+        "phrase": "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+        "translation": "How many days will you stay there?",
+        "translation_ar": "كم يومًا ستبقون هناك؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/95cd92f3132ba83d3cf12b3e4383dbdf4b22768ce1b2ed5f430373eb5c3751b4.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fd18a6d07ebe96f7d54d9662ca240f59887ab1944c00a31089fd1650fedc3b27.mp3"
+      },
+      {
+        "phrase": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+        "translation": "We will stay for three days.",
+        "translation_ar": "سنبقى ثلاثة أيام.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+        "image_alt": "A beach umbrella representing travel and holidays.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ce6e4b7535a417f3c1358c0253a723d0bd3217f4137a307a77fb0d996702efc5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f2be97c718f745949d80f97e14e1c09d3ef1dc7afe8dbc4c5e85507fdfd6f377.mp3"
+      },
+      {
+        "phrase": "هَلْ سَتَذْهَبُونَ بِالْقِطَارِ؟",
+        "translation": "Will you go by train?",
+        "translation_ar": "هل ستذهبون بالقطار؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d7f90ee4850cbcb53876532796303bf8335360f605491dddc99e7ff3a91f2d23.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d5643684d182a1536dfd5ff05758b012b42fff47bc5cb2420deb129b67041fd2.mp3"
+      },
+      {
+        "phrase": "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+        "translation": "No, we will go by bus.",
+        "translation_ar": "لا، سوف نذهب بالحافلة.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+        "image_alt": "A beach umbrella representing travel and holidays.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a2a60cfade723e87dd6578d94b34b150fb867ee5a7e7098094c58f53e628c2bd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/dab475f4c32649d4196cacf5a00bfe50263deaa8717f2d3bd5f666d9957765b2.mp3"
+      },
+      {
+        "phrase": "هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟",
+        "translation": "Will you send me a photo?",
+        "translation_ar": "هل سترسلين إلي صورة؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9d51eae85ba3728519cb4f2f4fa8dd9cb77c02cb05a0d1e3e3b82cc9a336b168.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/508413dc3d79a1a4b57e685f2604070c11d605363f94fed68e963d2de89ba248.mp3"
+      },
+      {
+        "phrase": "بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+        "translation": "Of course, I will take many photos.",
+        "translation_ar": "بالتأكيد، سألتقط صورًا كثيرة.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+        "image_alt": "A beach umbrella representing travel and holidays.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/43f2989208e78899e4b9d752cdb0e0bb60e069a1d2bb0f5dedbb8605a93ef8cc.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8cbdfe7dd9be1c5b3ee9229af6095c2900c872d933698b8e5488012c7bad5eb.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+        "translation": "إلى أين ستسافرين في العطلة؟",
+        "translation_ar": "إلى أين ستسافرين في العطلة؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ece531f6cf926593d1c71e361ee78db4683ef28ec97eddbff2acd290c4d8fb25.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/21f27ae27d7b40d500c94ce4e99dc19bba74040169ecb8abb54f12204af53e2e.mp3"
+      },
+      {
+        "phrase": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+        "translation": "سأسافر إلى البحر مع أسرتي.",
+        "translation_ar": "سأسافر إلى البحر مع أسرتي.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+        "image_alt": "مظلة شاطئ ترمز إلى السفر والعطلات.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/b016edb091a5f6a618bdf7995087a4ae526fac26e8ae51b02f3e5ea49467b8cb.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ac034f2487bdd0a2a4c18244afb6d0e1c213b7eba2547f2fb39da8fbb5b8f0eb.mp3"
+      },
+      {
+        "phrase": "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+        "translation": "كم يومًا ستبقون هناك؟",
+        "translation_ar": "كم يومًا ستبقون هناك؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/95cd92f3132ba83d3cf12b3e4383dbdf4b22768ce1b2ed5f430373eb5c3751b4.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fd18a6d07ebe96f7d54d9662ca240f59887ab1944c00a31089fd1650fedc3b27.mp3"
+      },
+      {
+        "phrase": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+        "translation": "سنبقى ثلاثة أيام.",
+        "translation_ar": "سنبقى ثلاثة أيام.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+        "image_alt": "مظلة شاطئ ترمز إلى السفر والعطلات.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ce6e4b7535a417f3c1358c0253a723d0bd3217f4137a307a77fb0d996702efc5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/f2be97c718f745949d80f97e14e1c09d3ef1dc7afe8dbc4c5e85507fdfd6f377.mp3"
+      },
+      {
+        "phrase": "هَلْ سَتَذْهَبُونَ بِالْقِطَارِ؟",
+        "translation": "هل ستذهبون بالقطار؟",
+        "translation_ar": "هل ستذهبون بالقطار؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d7f90ee4850cbcb53876532796303bf8335360f605491dddc99e7ff3a91f2d23.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d5643684d182a1536dfd5ff05758b012b42fff47bc5cb2420deb129b67041fd2.mp3"
+      },
+      {
+        "phrase": "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+        "translation": "لا، سوف نذهب بالحافلة.",
+        "translation_ar": "لا، سوف نذهب بالحافلة.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+        "image_alt": "مظلة شاطئ ترمز إلى السفر والعطلات.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/a2a60cfade723e87dd6578d94b34b150fb867ee5a7e7098094c58f53e628c2bd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/dab475f4c32649d4196cacf5a00bfe50263deaa8717f2d3bd5f666d9957765b2.mp3"
+      },
+      {
+        "phrase": "هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟",
+        "translation": "هل سترسلين إلي صورة؟",
+        "translation_ar": "هل سترسلين إلي صورة؟",
+        "lang": "ar",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9d51eae85ba3728519cb4f2f4fa8dd9cb77c02cb05a0d1e3e3b82cc9a336b168.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/508413dc3d79a1a4b57e685f2604070c11d605363f94fed68e963d2de89ba248.mp3"
+      },
+      {
+        "phrase": "بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+        "translation": "بالتأكيد، سألتقط صورًا كثيرة.",
+        "translation_ar": "بالتأكيد، سألتقط صورًا كثيرة.",
+        "lang": "ar",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+        "image_alt": "مظلة شاطئ ترمز إلى السفر والعطلات.",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/43f2989208e78899e4b9d752cdb0e0bb60e069a1d2bb0f5dedbb8605a93ef8cc.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/e8cbdfe7dd9be1c5b3ee9229af6095c2900c872d933698b8e5488012c7bad5eb.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+        "title": "Travel and Holidays",
+        "text": "Connect the new pattern with familiar everyday language.",
+        "image_alt": "A beach umbrella representing travel and holidays."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+        "title": "السفر والعطلات",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.",
+        "image_alt": "مظلة شاطئ ترمز إلى السفر والعطلات."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ]
+  },
+  "story": {
+    "id": "read-ara-a2-u06-01",
+    "title": "Travel and Holidays: A Practical Conversation",
+    "title_ar": "السفر والعطلات: حوار عملي",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u06.png",
+    "cast": [
+      {
+        "name": "مازن",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "name": "ليلى",
+        "age": 28,
+        "voice_index": 1,
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-ara-a2-u06-01-ln01",
+        "speaker": "مازن",
+        "text": "إِلَى أَيْنَ سَتُسَافِرِينَ فِي الْعُطْلَةِ؟",
+        "translation": "إلى أين ستسافرين في العطلة؟",
+        "translation_en": "Where will you travel during the holiday?",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/ece531f6cf926593d1c71e361ee78db4683ef28ec97eddbff2acd290c4d8fb25.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/21f27ae27d7b40d500c94ce4e99dc19bba74040169ecb8abb54f12204af53e2e.mp3",
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "id": "read-ara-a2-u06-01-ln02",
+        "speaker": "ليلى",
+        "text": "سَأُسَافِرُ إِلَى الْبَحْرِ مَعَ أُسْرَتِي.",
+        "translation": "سأسافر إلى البحر مع أسرتي.",
+        "translation_en": "I will travel to the seaside with my family.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/b016edb091a5f6a618bdf7995087a4ae526fac26e8ae51b02f3e5ea49467b8cb.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/ac034f2487bdd0a2a4c18244afb6d0e1c213b7eba2547f2fb39da8fbb5b8f0eb.mp3",
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      },
+      {
+        "id": "read-ara-a2-u06-01-ln03",
+        "speaker": "مازن",
+        "text": "كَمْ يَوْمًا سَتَبْقَوْنَ هُنَاكَ؟",
+        "translation": "كم يومًا ستبقون هناك؟",
+        "translation_en": "How many days will you stay there?",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/95cd92f3132ba83d3cf12b3e4383dbdf4b22768ce1b2ed5f430373eb5c3751b4.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/fd18a6d07ebe96f7d54d9662ca240f59887ab1944c00a31089fd1650fedc3b27.mp3",
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "id": "read-ara-a2-u06-01-ln04",
+        "speaker": "ليلى",
+        "text": "سَنَبْقَى ثَلَاثَةَ أَيَّامٍ.",
+        "translation": "سنبقى ثلاثة أيام.",
+        "translation_en": "We will stay for three days.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/ce6e4b7535a417f3c1358c0253a723d0bd3217f4137a307a77fb0d996702efc5.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/f2be97c718f745949d80f97e14e1c09d3ef1dc7afe8dbc4c5e85507fdfd6f377.mp3",
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      },
+      {
+        "id": "read-ara-a2-u06-01-ln05",
+        "speaker": "مازن",
+        "text": "هَلْ سَتَذْهَبُونَ بِالْقِطَارِ؟",
+        "translation": "هل ستذهبون بالقطار؟",
+        "translation_en": "Will you go by train?",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d7f90ee4850cbcb53876532796303bf8335360f605491dddc99e7ff3a91f2d23.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/d5643684d182a1536dfd5ff05758b012b42fff47bc5cb2420deb129b67041fd2.mp3",
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "id": "read-ara-a2-u06-01-ln06",
+        "speaker": "ليلى",
+        "text": "لَا، سَوْفَ نَذْهَبُ بِالْحَافِلَةِ.",
+        "translation": "لا، سوف نذهب بالحافلة.",
+        "translation_en": "No, we will go by bus.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/a2a60cfade723e87dd6578d94b34b150fb867ee5a7e7098094c58f53e628c2bd.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/dab475f4c32649d4196cacf5a00bfe50263deaa8717f2d3bd5f666d9957765b2.mp3",
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      },
+      {
+        "id": "read-ara-a2-u06-01-ln07",
+        "speaker": "مازن",
+        "text": "هَلْ سَتُرْسِلِينَ إِلَيَّ صُورَةً؟",
+        "translation": "هل سترسلين إلي صورة؟",
+        "translation_en": "Will you send me a photo?",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/9d51eae85ba3728519cb4f2f4fa8dd9cb77c02cb05a0d1e3e3b82cc9a336b168.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/rPNcQ53R703tTmtue1AT-multilingual-v2-natural-v1/508413dc3d79a1a4b57e685f2604070c11d605363f94fed68e963d2de89ba248.mp3",
+        "voice_id": "rPNcQ53R703tTmtue1AT"
+      },
+      {
+        "id": "read-ara-a2-u06-01-ln08",
+        "speaker": "ليلى",
+        "text": "بِالتَّأْكِيدِ، سَأَلْتَقِطُ صُورًا كَثِيرَةً.",
+        "translation": "بالتأكيد، سألتقط صورًا كثيرة.",
+        "translation_en": "Of course, I will take many photos.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/43f2989208e78899e4b9d752cdb0e0bb60e069a1d2bb0f5dedbb8605a93ef8cc.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/ar/XTa3iQyMA6f1qrI4F6kZ-multilingual-v2-natural-v1/e8cbdfe7dd9be1c5b3ee9229af6095c2900c872d933698b8e5488012c7bad5eb.mp3",
+        "voice_id": "XTa3iQyMA6f1qrI4F6kZ"
+      }
+    ],
+    "questions": [
+      {
+        "en": "Where will you travel during the holiday?",
+        "ar": "إلى أين ستسافرين في العطلة؟",
+        "options_en": [
+          "I will travel to the seaside with my family.",
+          "We will stay for three days.",
+          "No, we will go by bus."
+        ],
+        "options_ar": [
+          "سأسافر إلى البحر مع أسرتي.",
+          "سنبقى ثلاثة أيام.",
+          "لا، سوف نذهب بالحافلة."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "How many days will you stay there?",
+        "ar": "كم يومًا ستبقون هناك؟",
+        "options_en": [
+          "No, we will go by bus.",
+          "Of course, I will take many photos.",
+          "We will stay for three days."
+        ],
+        "options_ar": [
+          "لا، سوف نذهب بالحافلة.",
+          "بالتأكيد، سألتقط صورًا كثيرة.",
+          "سنبقى ثلاثة أيام."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "Will you send me a photo?",
+        "ar": "هل سترسلين إلي صورة؟",
+        "options_en": [
+          "We will stay for three days.",
+          "Of course, I will take many photos.",
+          "I will travel to the seaside with my family."
+        ],
+        "options_ar": [
+          "سنبقى ثلاثة أيام.",
+          "بالتأكيد، سألتقط صورًا كثيرة.",
+          "سأسافر إلى البحر مع أسرتي."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 6 draft",
+    "planned_units": 12,
+    "published": false,
+    "full_level_complete": false,
+    "media_status": "planned URLs only; recordings pending"
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false,
+    "audio": false
+  },
+  "audio_policy": {
+    "primary_voice": "rPNcQ53R703tTmtue1AT",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}

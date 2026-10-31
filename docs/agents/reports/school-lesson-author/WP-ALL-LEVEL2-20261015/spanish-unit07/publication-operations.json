@@ -1,0 +1,1555 @@
+[
+  {
+    "type": "update",
+    "table": "courses",
+    "id": "spanish-a2",
+    "row": {
+      "description": "Continue learning with everyday situations. Units 1–7 are available; later units are in preparation.",
+      "description_ar": "الوحدات من 1 إلى 7 متاحة، وبقيّة الوحدات قيد الإعداد."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "units",
+    "row": {
+      "id": "spa-a2-u07",
+      "course_id": "spanish-a2",
+      "title": "Health and Body",
+      "title_ar": "الصحة والجسم",
+      "title_target": "Health and Body",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 7,
+      "vocab_count": 15
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0091",
+      "course_id": "spanish-a2",
+      "word": "¿Qué te pasa?",
+      "translation": "What is wrong?",
+      "translation_ar": "ما بك؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Qué te pasa?",
+      "example_translation": "What is wrong?",
+      "example_translation_ar": "ما بك؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a85057c551e872b3b71c8fbb8482e3d9790e1ec10b54fe2c5d2a6962a3b550a.mp3",
+      "order_number": 91,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0092",
+      "course_id": "spanish-a2",
+      "word": "Me duele el hombro.",
+      "translation": "My shoulder hurts.",
+      "translation_ar": "يؤلمني كتفي.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Me duele el hombro.",
+      "example_translation": "My shoulder hurts.",
+      "example_translation_ar": "يؤلمني كتفي.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b101fa78ca3f995b38d437200e85233772dcd119f5da512240df70e77346b587.mp3",
+      "order_number": 92,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0093",
+      "course_id": "spanish-a2",
+      "word": "¿Quieres llamar a la clínica?",
+      "translation": "Do you want to call the clinic?",
+      "translation_ar": "هل تريد الاتّصال بالعيادة؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Quieres llamar a la clínica?",
+      "example_translation": "Do you want to call the clinic?",
+      "example_translation_ar": "هل تريد الاتّصال بالعيادة؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/293f44732333540f5319fb60ade6f594075c53dc547842a8b7cad3bf09339132.mp3",
+      "order_number": 93,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0094",
+      "course_id": "spanish-a2",
+      "word": "Sí, quiero pedir una cita.",
+      "translation": "Yes, I want to request an appointment.",
+      "translation_ar": "نعم، أريد حجز موعد.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sí, quiero pedir una cita.",
+      "example_translation": "Yes, I want to request an appointment.",
+      "example_translation_ar": "نعم، أريد حجز موعد.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/24dd83e2b51d3bc5831ffa0f1dd34816770943bdb382567c167710be62f4159d.mp3",
+      "order_number": 94,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0095",
+      "course_id": "spanish-a2",
+      "word": "¿Puedes explicar cómo te sientes?",
+      "translation": "Can you explain how you feel?",
+      "translation_ar": "هل يمكنك شرح ما تشعر به؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Puedes explicar cómo te sientes?",
+      "example_translation": "Can you explain how you feel?",
+      "example_translation_ar": "هل يمكنك شرح ما تشعر به؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/54d319e54457d86bb109bf760b6e7244eeccfb717e71799aaa501f9049811bff.mp3",
+      "order_number": 95,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0096",
+      "course_id": "spanish-a2",
+      "word": "Sí, me duele cuando lo muevo.",
+      "translation": "Yes, it hurts when I move it.",
+      "translation_ar": "نعم، يؤلمني عندما أحرّكه.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sí, me duele cuando lo muevo.",
+      "example_translation": "Yes, it hurts when I move it.",
+      "example_translation_ar": "نعم، يؤلمني عندما أحرّكه.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e184d89a535f443145ed4bb39f91f04787ff8c7f00aa32a829acec45c3cd79d.mp3",
+      "order_number": 96,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0097",
+      "course_id": "spanish-a2",
+      "word": "Te recomiendo escribir tus preguntas.",
+      "translation": "I recommend writing down your questions.",
+      "translation_ar": "أنصحك بكتابة أسئلتك.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Te recomiendo escribir tus preguntas.",
+      "example_translation": "I recommend writing down your questions.",
+      "example_translation_ar": "أنصحك بكتابة أسئلتك.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ce23defea06b67fa5c7ba32346cb8314fe84ee59b405f625f0a9ac5e001359ff.mp3",
+      "order_number": 97,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0098",
+      "course_id": "spanish-a2",
+      "word": "Buena idea. Voy a hacerlo ahora.",
+      "translation": "Good idea. I am going to do it now.",
+      "translation_ar": "فكرة جيّدة. سأفعل ذلك الآن.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Buena idea. Voy a hacerlo ahora.",
+      "example_translation": "Good idea. I am going to do it now.",
+      "example_translation_ar": "فكرة جيّدة. سأفعل ذلك الآن.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a8327f4314b7e2c97c7fa66e34a9f530817aa4446eeae0a0351cf67b4fc3526.mp3",
+      "order_number": 98,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0099",
+      "course_id": "spanish-a2",
+      "word": "Me duelen los pies.",
+      "translation": "My feet hurt.",
+      "translation_ar": "تؤلمني قدماي.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Me duelen los pies.",
+      "example_translation": "My feet hurt.",
+      "example_translation_ar": "تؤلمني قدماي.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d786fd2601faffad9babd3801a95c2282834cd7742bf87218032c88a89d5ef74.mp3",
+      "order_number": 99,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0100",
+      "course_id": "spanish-a2",
+      "word": "A ella le duele la cabeza.",
+      "translation": "Her head hurts.",
+      "translation_ar": "يؤلمها رأسها.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "A ella le duele la cabeza.",
+      "example_translation": "Her head hurts.",
+      "example_translation_ar": "يؤلمها رأسها.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d9866a3bd92063dd1458614e55a4339d5b0d5c98e3b2a0ff1ab939102b215fc3.mp3",
+      "order_number": 100,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0101",
+      "course_id": "spanish-a2",
+      "word": "Debes decirle al médico lo que sientes.",
+      "translation": "You should tell the doctor what you feel.",
+      "translation_ar": "ينبغي أن تخبر الطبيب بما تشعر به.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Debes decirle al médico lo que sientes.",
+      "example_translation": "You should tell the doctor what you feel.",
+      "example_translation_ar": "ينبغي أن تخبر الطبيب بما تشعر به.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84b3a764d8a39c92e3d21e0dff44bbaccc8acfd95fcc8bdedf1a0ae3f6846006.mp3",
+      "order_number": 101,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0102",
+      "course_id": "spanish-a2",
+      "word": "¿Le duelen las piernas?",
+      "translation": "Do your legs hurt?",
+      "translation_ar": "هل تؤلمك ساقاك؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Le duelen las piernas?",
+      "example_translation": "Do your legs hurt?",
+      "example_translation_ar": "هل تؤلمك ساقاك؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58a1458ea6303d5e8b8535d6ac3620f4adaaf629bc79ba85c2b4ce0def1bdeb3.mp3",
+      "order_number": 102,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0103",
+      "course_id": "spanish-a2",
+      "word": "No puedo mover bien el brazo.",
+      "translation": "I cannot move my arm well.",
+      "translation_ar": "لا أستطيع تحريك ذراعي جيّدًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "No puedo mover bien el brazo.",
+      "example_translation": "I cannot move my arm well.",
+      "example_translation_ar": "لا أستطيع تحريك ذراعي جيّدًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/40d1072faae4789feacb6160c64649841a3a0c6454109dc3a324c3ba3358ca14.mp3",
+      "order_number": 103,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0104",
+      "course_id": "spanish-a2",
+      "word": "Necesito hablar con una enfermera.",
+      "translation": "I need to speak to a nurse.",
+      "translation_ar": "أحتاج إلى التحدّث إلى ممرّضة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Necesito hablar con una enfermera.",
+      "example_translation": "I need to speak to a nurse.",
+      "example_translation_ar": "أحتاج إلى التحدّث إلى ممرّضة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/211beb8320abec1d9e413a9cbb767426ad1809e4a1e5dfa87251a8360efc37d0.mp3",
+      "order_number": 104,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0105",
+      "course_id": "spanish-a2",
+      "word": "Recomiendo pedir ayuda.",
+      "translation": "I recommend asking for help.",
+      "translation_ar": "أنصح بطلب المساعدة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Recomiendo pedir ayuda.",
+      "example_translation": "I recommend asking for help.",
+      "example_translation_ar": "أنصح بطلب المساعدة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b844adf68143d77e07bbe177cd83fca599484b272cbd9e9181c6f5e0907d76ef.mp3",
+      "order_number": 105,
+      "tags": "[\"a2\",\"unit07\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u07-l01",
+      "unit_id": "spa-a2-u07",
+      "title": "Discover the Pattern",
+      "title_ar": "اكتشف التركيب",
+      "title_target": "Descubrir — Health and Body",
+      "description": "Recognize the new pattern and listen to it in short exchanges. Doler agrees with the painful body part: me duele la cabeza, me duelen los pies. The pronoun shows who feels the pain. Use deber + infinitive or recomendar + infinitive for simple advice. These are communication examples, not medical diagnoses or treatment instructions.",
+      "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. يوافق ⁨doler⁩ عضو الجسم: ⁨me duele la cabeza⁩ للمفرد و⁨me duelen los pies⁩ للجمع. يحدّد الضمير من يشعر بالألم. استخدم ⁨deber⁩ أو ⁨recomendar⁩ مع المصدر لنصيحة بسيطة. الأمثلة للتواصل وليست تشخيصًا أو تعليمات علاجيّة.",
+      "order_number": 1,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l01-ex01",
+      "lesson_id": "spa-a2-u07-l01",
+      "question": "Choose the expression for: What is wrong?",
+      "correct_answer": "¿Qué te pasa?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Me duele el hombro.\",\"Sí, me duele cuando lo muevo.\",\"A ella le duele la cabeza.\",\"¿Qué te pasa?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0091\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"The expression matches the situation: What is wrong?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: ما بك؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ¿⁨Qu⁩é ⁨te pasa?⁩\"},\"option_audio\":[{\"text\":\"Me duele el hombro.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b101fa78ca3f995b38d437200e85233772dcd119f5da512240df70e77346b587.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f639ab4edc4e9302e66f9e7d26cce7f2b93e08aca77c5c8689a892fba98299b6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, me duele cuando lo muevo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e184d89a535f443145ed4bb39f91f04787ff8c7f00aa32a829acec45c3cd79d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66df465019468800d7500063de3e961fa218d9bbfe0ce9e35e012b293c53410.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"A ella le duele la cabeza.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d9866a3bd92063dd1458614e55a4339d5b0d5c98e3b2a0ff1ab939102b215fc3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bba91f4ce6fb27ab7fb013b5cf8eac16be301d79f9cdb5c6d12f861508ad4a1f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Qué te pasa?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a85057c551e872b3b71c8fbb8482e3d9790e1ec10b54fe2c5d2a6962a3b550a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3ed6e79d8c99c2815c773cfbb73e8bbb6cf9c57745cb74eb7e6b91a4a0f617cd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l01-ex02",
+      "lesson_id": "spa-a2-u07-l01",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Me duele el hombro.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b101fa78ca3f995b38d437200e85233772dcd119f5da512240df70e77346b587.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"¿Puedes explicar cómo te sientes?\",\"Me duele el hombro.\",\"Me duelen los pies.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0092\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"The recording says: Me duele el hombro.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Me duele el hombro.⁩\"},\"audio_text\":\"Me duele el hombro.\",\"transcript\":\"Me duele el hombro.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f639ab4edc4e9302e66f9e7d26cce7f2b93e08aca77c5c8689a892fba98299b6.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Me duele el hombro.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"¿Puedes explicar cómo te sientes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/54d319e54457d86bb109bf760b6e7244eeccfb717e71799aaa501f9049811bff.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a42350c8d16d1d829198f164859f4a3e6201208949a2339ed49ad3907a9ad9ce.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Me duele el hombro.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b101fa78ca3f995b38d437200e85233772dcd119f5da512240df70e77346b587.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f639ab4edc4e9302e66f9e7d26cce7f2b93e08aca77c5c8689a892fba98299b6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Me duelen los pies.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d786fd2601faffad9babd3801a95c2282834cd7742bf87218032c88a89d5ef74.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/873e7fac157cd083178fbf49b6c4f6c9ec1c7ea3dd274c94d2b23346a3e94284.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l01-ex03",
+      "lesson_id": "spa-a2-u07-l01",
+      "question": "Complete: Me ___ el hombro.",
+      "correct_answer": "duele",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"duele\",\"duelen\",\"duelo\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0091\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"Correct sentence: Me duele el hombro.\",\"ar\":{\"question\":\"أكمل: ⁨Me⁩ ___ ⁨el hombro.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Me duele el hombro.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l01-ex04",
+      "lesson_id": "spa-a2-u07-l01",
+      "question": "Choose the expression for: Do you want to call the clinic?",
+      "correct_answer": "¿Quieres llamar a la clínica?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Sí, quiero pedir una cita.\",\"Te recomiendo escribir tus preguntas.\",\"¿Quieres llamar a la clínica?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0093\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"This sentence expresses: Do you want to call the clinic?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: هل تريد الاتّصال بالعيادة؟\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: هل تريد الاتّصال بالعيادة؟\"},\"option_audio\":[{\"text\":\"Sí, quiero pedir una cita.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/24dd83e2b51d3bc5831ffa0f1dd34816770943bdb382567c167710be62f4159d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ced7b9cdedb82536527f1bb382b28f767c478da6cabfbe491e650bb1ee606aa2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Te recomiendo escribir tus preguntas.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ce23defea06b67fa5c7ba32346cb8314fe84ee59b405f625f0a9ac5e001359ff.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/db7f05a181a8cc84c1ce1d4014982c1560241bad7bc29e91b994b856fd91b2fb.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Quieres llamar a la clínica?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/293f44732333540f5319fb60ade6f594075c53dc547842a8b7cad3bf09339132.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ef51a1303ea2fc5d2e6d51b7a8ee1f959e196f3efb70cffdcfad98be86f02ff7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l01-ex05",
+      "lesson_id": "spa-a2-u07-l01",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"¿Qué te pasa?\",\"ما بك؟\",\"Me duele el hombro.\",\"يؤلمني كتفي.\",\"¿Quieres llamar a la clínica?\",\"هل تريد الاتّصال بالعيادة؟\",\"Sí, quiero pedir una cita.\",\"نعم، أريد حجز موعد.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0091\",\"spa-a2-v0092\",\"spa-a2-v0093\",\"spa-a2-v0094\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"¿Qué te pasa?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a85057c551e872b3b71c8fbb8482e3d9790e1ec10b54fe2c5d2a6962a3b550a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3ed6e79d8c99c2815c773cfbb73e8bbb6cf9c57745cb74eb7e6b91a4a0f617cd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Me duele el hombro.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b101fa78ca3f995b38d437200e85233772dcd119f5da512240df70e77346b587.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f639ab4edc4e9302e66f9e7d26cce7f2b93e08aca77c5c8689a892fba98299b6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Quieres llamar a la clínica?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/293f44732333540f5319fb60ade6f594075c53dc547842a8b7cad3bf09339132.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ef51a1303ea2fc5d2e6d51b7a8ee1f959e196f3efb70cffdcfad98be86f02ff7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, quiero pedir una cita.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/24dd83e2b51d3bc5831ffa0f1dd34816770943bdb382567c167710be62f4159d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ced7b9cdedb82536527f1bb382b28f767c478da6cabfbe491e650bb1ee606aa2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l01-ex06",
+      "lesson_id": "spa-a2-u07-l01",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Sí, quiero pedir una cita.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/24dd83e2b51d3bc5831ffa0f1dd34816770943bdb382567c167710be62f4159d.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Me duelen los pies.\",\"No puedo mover bien el brazo.\",\"Sí, quiero pedir una cita.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0094\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"The speaker uses: Sí, quiero pedir una cita.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨S⁩í, ⁨quiero pedir una cita.⁩\"},\"audio_text\":\"Sí, quiero pedir una cita.\",\"transcript\":\"Sí, quiero pedir una cita.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ced7b9cdedb82536527f1bb382b28f767c478da6cabfbe491e650bb1ee606aa2.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, quiero pedir una cita.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Me duelen los pies.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d786fd2601faffad9babd3801a95c2282834cd7742bf87218032c88a89d5ef74.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/873e7fac157cd083178fbf49b6c4f6c9ec1c7ea3dd274c94d2b23346a3e94284.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"No puedo mover bien el brazo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/40d1072faae4789feacb6160c64649841a3a0c6454109dc3a324c3ba3358ca14.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/837a8731eb2b1add64846cf64271b27d8f6bf8478f62c304afa4fe1614f9e7c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, quiero pedir una cita.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/24dd83e2b51d3bc5831ffa0f1dd34816770943bdb382567c167710be62f4159d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ced7b9cdedb82536527f1bb382b28f767c478da6cabfbe491e650bb1ee606aa2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l01-ex07",
+      "lesson_id": "spa-a2-u07-l01",
+      "question": "Choose the missing form: Me ___ los pies.",
+      "correct_answer": "duelen",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"dueles\",\"duele\",\"duelen\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0092\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"Correct sentence: Me duelen los pies.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Me⁩ ___ ⁨los pies.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Me duelen los pies.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l01-ex08",
+      "lesson_id": "spa-a2-u07-l01",
+      "question": "Build the sentence. Start with: Me",
+      "correct_answer": "Me duele el hombro",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"duele\",\"el\",\"hombro\",\"Me\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0092\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"The completed sentence is: Me duele el hombro.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Me⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Me duele el hombro.⁩\"},\"word_order_tokens\":[\"Me\",\"duele\",\"el\",\"hombro\"],\"accepted\":[\"Me duele el hombro.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l01-ex09",
+      "lesson_id": "spa-a2-u07-l01",
+      "question": "Read “¿Qué te pasa?”. It means: What is wrong?",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0091\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"The target sentence means: What is wrong?\",\"ar\":{\"question\":\"اقرأ «¿⁨Qu⁩é ⁨te pasa?⁩». معناها: ما بك؟\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: ما بك؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l01-ex10",
+      "lesson_id": "spa-a2-u07-l01",
+      "question": "Earlier-unit review. Choose: Where did you go on Saturday?",
+      "correct_answer": "¿Adónde fuiste el sábado?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Fui a la costa.\",\"¿Viajaste en tren?\",\"No, tomé el autobús.\",\"¿Adónde fuiste el sábado?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0076\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"The expression means: Where did you go on Saturday?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: إلى أين ذهبت يوم السبت؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: إلى أين ذهبت يوم السبت؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l01-ex11",
+      "lesson_id": "spa-a2-u07-l01",
+      "question": "Earlier-unit review. Choose: I went to the coast.",
+      "correct_answer": "Fui a la costa.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Viajaste en tren?\",\"No, tomé el autobús.\",\"¿Adónde fuiste el sábado?\",\"Fui a la costa.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0077\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"The expression means: I went to the coast.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: ذهبت إلى الساحل.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: ذهبت إلى الساحل.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l01-ex12",
+      "lesson_id": "spa-a2-u07-l01",
+      "question": "Say: Buena idea. Voy a hacerlo ahora.",
+      "correct_answer": "Buena idea. Voy a hacerlo ahora.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a8327f4314b7e2c97c7fa66e34a9f530817aa4446eeae0a0351cf67b4fc3526.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Buena idea. Voy a hacerlo ahora.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0098\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Buena idea. Voy a hacerlo ahora.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Buena idea. Voy a hacerlo ahora.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fc134ebf013a95ca93ea88023558f171ce9687f9f3ddb91914491327a1b56e07.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Buena idea. Voy a hacerlo ahora.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u07-l02",
+      "unit_id": "spa-a2-u07",
+      "title": "Build and Compare",
+      "title_ar": "كوّن الجمل وقارن",
+      "title_target": "Practicar — Health and Body",
+      "description": "Build statements and questions and compare the forms. Doler agrees with the painful body part: me duele la cabeza, me duelen los pies. The pronoun shows who feels the pain. Use deber + infinitive or recomendar + infinitive for simple advice. These are communication examples, not medical diagnoses or treatment instructions.",
+      "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. يوافق ⁨doler⁩ عضو الجسم: ⁨me duele la cabeza⁩ للمفرد و⁨me duelen los pies⁩ للجمع. يحدّد الضمير من يشعر بالألم. استخدم ⁨deber⁩ أو ⁨recomendar⁩ مع المصدر لنصيحة بسيطة. الأمثلة للتواصل وليست تشخيصًا أو تعليمات علاجيّة.",
+      "order_number": 2,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l02-ex01",
+      "lesson_id": "spa-a2-u07-l02",
+      "question": "Choose the expression for: My feet hurt.",
+      "correct_answer": "Me duelen los pies.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Necesito hablar con una enfermera.\",\"¿Quieres llamar a la clínica?\",\"Me duelen los pies.\",\"A ella le duele la cabeza.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0099\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"The expression matches the situation: My feet hurt.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: تؤلمني قدماي.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Me duelen los pies.⁩\"},\"option_audio\":[{\"text\":\"Necesito hablar con una enfermera.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/211beb8320abec1d9e413a9cbb767426ad1809e4a1e5dfa87251a8360efc37d0.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b034eb8a7ddb734c75e5b430969df9e077f30ca9038b76917507de1970abf236.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Quieres llamar a la clínica?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/293f44732333540f5319fb60ade6f594075c53dc547842a8b7cad3bf09339132.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ef51a1303ea2fc5d2e6d51b7a8ee1f959e196f3efb70cffdcfad98be86f02ff7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Me duelen los pies.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d786fd2601faffad9babd3801a95c2282834cd7742bf87218032c88a89d5ef74.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/873e7fac157cd083178fbf49b6c4f6c9ec1c7ea3dd274c94d2b23346a3e94284.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"A ella le duele la cabeza.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d9866a3bd92063dd1458614e55a4339d5b0d5c98e3b2a0ff1ab939102b215fc3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bba91f4ce6fb27ab7fb013b5cf8eac16be301d79f9cdb5c6d12f861508ad4a1f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l02-ex02",
+      "lesson_id": "spa-a2-u07-l02",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "A ella le duele la cabeza.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d9866a3bd92063dd1458614e55a4339d5b0d5c98e3b2a0ff1ab939102b215fc3.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"No puedo mover bien el brazo.\",\"A ella le duele la cabeza.\",\"Me duele el hombro.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0100\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"The recording says: A ella le duele la cabeza.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨A ella le duele la cabeza.⁩\"},\"audio_text\":\"A ella le duele la cabeza.\",\"transcript\":\"A ella le duele la cabeza.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bba91f4ce6fb27ab7fb013b5cf8eac16be301d79f9cdb5c6d12f861508ad4a1f.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"A ella le duele la cabeza.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"No puedo mover bien el brazo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/40d1072faae4789feacb6160c64649841a3a0c6454109dc3a324c3ba3358ca14.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/837a8731eb2b1add64846cf64271b27d8f6bf8478f62c304afa4fe1614f9e7c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"A ella le duele la cabeza.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d9866a3bd92063dd1458614e55a4339d5b0d5c98e3b2a0ff1ab939102b215fc3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bba91f4ce6fb27ab7fb013b5cf8eac16be301d79f9cdb5c6d12f861508ad4a1f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Me duele el hombro.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b101fa78ca3f995b38d437200e85233772dcd119f5da512240df70e77346b587.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f639ab4edc4e9302e66f9e7d26cce7f2b93e08aca77c5c8689a892fba98299b6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l02-ex03",
+      "lesson_id": "spa-a2-u07-l02",
+      "question": "Complete: Me ___ los pies.",
+      "correct_answer": "duelen",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"duelen\",\"duele\",\"dueles\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0099\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"Correct sentence: Me duelen los pies.\",\"ar\":{\"question\":\"أكمل: ⁨Me⁩ ___ ⁨los pies.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Me duelen los pies.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l02-ex04",
+      "lesson_id": "spa-a2-u07-l02",
+      "question": "Choose the expression for: You should tell the doctor what you feel.",
+      "correct_answer": "Debes decirle al médico lo que sientes.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"¿Le duelen las piernas?\",\"Recomiendo pedir ayuda.\",\"Debes decirle al médico lo que sientes.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0101\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"This sentence expresses: You should tell the doctor what you feel.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: ينبغي أن تخبر الطبيب بما تشعر به.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: ينبغي أن تخبر الطبيب بما تشعر به.\"},\"option_audio\":[{\"text\":\"¿Le duelen las piernas?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58a1458ea6303d5e8b8535d6ac3620f4adaaf629bc79ba85c2b4ce0def1bdeb3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b6d9ea2f6416bfcdf5f1194e905e119781e95177bd2a105b5b7adfa241e4722.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Recomiendo pedir ayuda.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b844adf68143d77e07bbe177cd83fca599484b272cbd9e9181c6f5e0907d76ef.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/76785d2ec7798c62e658a748e42c678243dd0056057873d621f8e705104e5bd9.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Debes decirle al médico lo que sientes.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84b3a764d8a39c92e3d21e0dff44bbaccc8acfd95fcc8bdedf1a0ae3f6846006.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/894f1ed1cac18893ca6f09075a2e37f33b6077a0048ecc67446c53766ce03bef.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l02-ex05",
+      "lesson_id": "spa-a2-u07-l02",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Me duelen los pies.\",\"تؤلمني قدماي.\",\"A ella le duele la cabeza.\",\"يؤلمها رأسها.\",\"Debes decirle al médico lo que sientes.\",\"ينبغي أن تخبر الطبيب بما تشعر به.\",\"¿Le duelen las piernas?\",\"هل تؤلمك ساقاك؟\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0099\",\"spa-a2-v0100\",\"spa-a2-v0101\",\"spa-a2-v0102\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Me duelen los pies.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d786fd2601faffad9babd3801a95c2282834cd7742bf87218032c88a89d5ef74.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/873e7fac157cd083178fbf49b6c4f6c9ec1c7ea3dd274c94d2b23346a3e94284.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"A ella le duele la cabeza.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d9866a3bd92063dd1458614e55a4339d5b0d5c98e3b2a0ff1ab939102b215fc3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bba91f4ce6fb27ab7fb013b5cf8eac16be301d79f9cdb5c6d12f861508ad4a1f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Debes decirle al médico lo que sientes.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84b3a764d8a39c92e3d21e0dff44bbaccc8acfd95fcc8bdedf1a0ae3f6846006.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/894f1ed1cac18893ca6f09075a2e37f33b6077a0048ecc67446c53766ce03bef.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Le duelen las piernas?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58a1458ea6303d5e8b8535d6ac3620f4adaaf629bc79ba85c2b4ce0def1bdeb3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b6d9ea2f6416bfcdf5f1194e905e119781e95177bd2a105b5b7adfa241e4722.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l02-ex06",
+      "lesson_id": "spa-a2-u07-l02",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "¿Le duelen las piernas?",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58a1458ea6303d5e8b8535d6ac3620f4adaaf629bc79ba85c2b4ce0def1bdeb3.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Me duele el hombro.\",\"Sí, me duele cuando lo muevo.\",\"¿Le duelen las piernas?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0102\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"The speaker uses: ¿Le duelen las piernas?\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ¿⁨Le duelen las piernas?⁩\"},\"audio_text\":\"¿Le duelen las piernas?\",\"transcript\":\"¿Le duelen las piernas?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b6d9ea2f6416bfcdf5f1194e905e119781e95177bd2a105b5b7adfa241e4722.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"¿Le duelen las piernas?\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Me duele el hombro.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b101fa78ca3f995b38d437200e85233772dcd119f5da512240df70e77346b587.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f639ab4edc4e9302e66f9e7d26cce7f2b93e08aca77c5c8689a892fba98299b6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, me duele cuando lo muevo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e184d89a535f443145ed4bb39f91f04787ff8c7f00aa32a829acec45c3cd79d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66df465019468800d7500063de3e961fa218d9bbfe0ce9e35e012b293c53410.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Le duelen las piernas?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/58a1458ea6303d5e8b8535d6ac3620f4adaaf629bc79ba85c2b4ce0def1bdeb3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6b6d9ea2f6416bfcdf5f1194e905e119781e95177bd2a105b5b7adfa241e4722.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l02-ex07",
+      "lesson_id": "spa-a2-u07-l02",
+      "question": "Choose the missing form: A ella ___ duele la cabeza.",
+      "correct_answer": "le",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"lo\",\"les\",\"le\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0100\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"Correct sentence: A ella le duele la cabeza.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨A ella⁩ ___ ⁨duele la cabeza.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨A ella le duele la cabeza.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l02-ex08",
+      "lesson_id": "spa-a2-u07-l02",
+      "question": "Build the sentence. Start with: A",
+      "correct_answer": "A ella le duele la cabeza",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"ella\",\"le\",\"duele\",\"la\",\"cabeza\",\"A\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0100\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"The completed sentence is: A ella le duele la cabeza.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨A⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨A ella le duele la cabeza.⁩\"},\"word_order_tokens\":[\"A\",\"ella\",\"le\",\"duele\",\"la\",\"cabeza\"],\"accepted\":[\"A ella le duele la cabeza.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l02-ex09",
+      "lesson_id": "spa-a2-u07-l02",
+      "question": "Read “Me duelen los pies.”. It means: My shoulder hurts.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0099\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"The target sentence means: My feet hurt.\",\"ar\":{\"question\":\"اقرأ «⁨Me duelen los pies.⁩». معناها: يؤلمني كتفي.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: تؤلمني قدماي.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l02-ex10",
+      "lesson_id": "spa-a2-u07-l02",
+      "question": "Earlier-unit review. Choose: Did you travel by train?",
+      "correct_answer": "¿Viajaste en tren?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"No, tomé el autobús.\",\"¿Adónde fuiste el sábado?\",\"Fui a la costa.\",\"¿Viajaste en tren?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0078\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"The expression means: Did you travel by train?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل سافرت بالقطار؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل سافرت بالقطار؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l02-ex11",
+      "lesson_id": "spa-a2-u07-l02",
+      "question": "Earlier-unit review. Choose: No, I took the bus.",
+      "correct_answer": "No, tomé el autobús.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Adónde fuiste el sábado?\",\"Fui a la costa.\",\"¿Viajaste en tren?\",\"No, tomé el autobús.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0079\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"The expression means: No, I took the bus.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: لا، استقللت الحافلة.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: لا، استقللت الحافلة.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l02-ex12",
+      "lesson_id": "spa-a2-u07-l02",
+      "question": "Say: Sí, quiero pedir una cita.",
+      "correct_answer": "Sí, quiero pedir una cita.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/24dd83e2b51d3bc5831ffa0f1dd34816770943bdb382567c167710be62f4159d.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Sí, quiero pedir una cita.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0094\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨S⁩í, ⁨quiero pedir una cita.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Sí, quiero pedir una cita.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ced7b9cdedb82536527f1bb382b28f767c478da6cabfbe491e650bb1ee606aa2.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, quiero pedir una cita.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u07-l03",
+      "unit_id": "spa-a2-u07",
+      "title": "A Friendly Conversation",
+      "title_ar": "محادثة ودّية",
+      "title_target": "Usar — Health and Body",
+      "description": "Use the expressions in a short polite conversation. Doler agrees with the painful body part: me duele la cabeza, me duelen los pies. The pronoun shows who feels the pain. Use deber + infinitive or recomendar + infinitive for simple advice. These are communication examples, not medical diagnoses or treatment instructions.",
+      "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. يوافق ⁨doler⁩ عضو الجسم: ⁨me duele la cabeza⁩ للمفرد و⁨me duelen los pies⁩ للجمع. يحدّد الضمير من يشعر بالألم. استخدم ⁨deber⁩ أو ⁨recomendar⁩ مع المصدر لنصيحة بسيطة. الأمثلة للتواصل وليست تشخيصًا أو تعليمات علاجيّة.",
+      "order_number": 3,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l03-ex01",
+      "lesson_id": "spa-a2-u07-l03",
+      "question": "Choose the expression for: I cannot move my arm well.",
+      "correct_answer": "No puedo mover bien el brazo.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Te recomiendo escribir tus preguntas.\",\"No puedo mover bien el brazo.\",\"Necesito hablar con una enfermera.\",\"¿Quieres llamar a la clínica?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0103\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"The expression matches the situation: I cannot move my arm well.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: لا أستطيع تحريك ذراعي جيّدًا.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨No puedo mover bien el brazo.⁩\"},\"option_audio\":[{\"text\":\"Te recomiendo escribir tus preguntas.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ce23defea06b67fa5c7ba32346cb8314fe84ee59b405f625f0a9ac5e001359ff.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/db7f05a181a8cc84c1ce1d4014982c1560241bad7bc29e91b994b856fd91b2fb.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"No puedo mover bien el brazo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/40d1072faae4789feacb6160c64649841a3a0c6454109dc3a324c3ba3358ca14.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/837a8731eb2b1add64846cf64271b27d8f6bf8478f62c304afa4fe1614f9e7c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Necesito hablar con una enfermera.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/211beb8320abec1d9e413a9cbb767426ad1809e4a1e5dfa87251a8360efc37d0.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b034eb8a7ddb734c75e5b430969df9e077f30ca9038b76917507de1970abf236.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Quieres llamar a la clínica?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/293f44732333540f5319fb60ade6f594075c53dc547842a8b7cad3bf09339132.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ef51a1303ea2fc5d2e6d51b7a8ee1f959e196f3efb70cffdcfad98be86f02ff7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l03-ex02",
+      "lesson_id": "spa-a2-u07-l03",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Necesito hablar con una enfermera.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/211beb8320abec1d9e413a9cbb767426ad1809e4a1e5dfa87251a8360efc37d0.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Me duele el hombro.\",\"Necesito hablar con una enfermera.\",\"Sí, me duele cuando lo muevo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0104\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"The recording says: Necesito hablar con una enfermera.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Necesito hablar con una enfermera.⁩\"},\"audio_text\":\"Necesito hablar con una enfermera.\",\"transcript\":\"Necesito hablar con una enfermera.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b034eb8a7ddb734c75e5b430969df9e077f30ca9038b76917507de1970abf236.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Necesito hablar con una enfermera.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Me duele el hombro.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b101fa78ca3f995b38d437200e85233772dcd119f5da512240df70e77346b587.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f639ab4edc4e9302e66f9e7d26cce7f2b93e08aca77c5c8689a892fba98299b6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Necesito hablar con una enfermera.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/211beb8320abec1d9e413a9cbb767426ad1809e4a1e5dfa87251a8360efc37d0.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b034eb8a7ddb734c75e5b430969df9e077f30ca9038b76917507de1970abf236.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, me duele cuando lo muevo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e184d89a535f443145ed4bb39f91f04787ff8c7f00aa32a829acec45c3cd79d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66df465019468800d7500063de3e961fa218d9bbfe0ce9e35e012b293c53410.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l03-ex03",
+      "lesson_id": "spa-a2-u07-l03",
+      "question": "Complete: A ella ___ duele la cabeza.",
+      "correct_answer": "le",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"le\",\"les\",\"lo\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0103\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"Correct sentence: A ella le duele la cabeza.\",\"ar\":{\"question\":\"أكمل: ⁨A ella⁩ ___ ⁨duele la cabeza.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨A ella le duele la cabeza.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l03-ex04",
+      "lesson_id": "spa-a2-u07-l03",
+      "question": "Choose the expression for: I recommend asking for help.",
+      "correct_answer": "Recomiendo pedir ayuda.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"¿Qué te pasa?\",\"Sí, quiero pedir una cita.\",\"Recomiendo pedir ayuda.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0105\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"This sentence expresses: I recommend asking for help.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: أنصح بطلب المساعدة.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: أنصح بطلب المساعدة.\"},\"option_audio\":[{\"text\":\"¿Qué te pasa?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a85057c551e872b3b71c8fbb8482e3d9790e1ec10b54fe2c5d2a6962a3b550a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3ed6e79d8c99c2815c773cfbb73e8bbb6cf9c57745cb74eb7e6b91a4a0f617cd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, quiero pedir una cita.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/24dd83e2b51d3bc5831ffa0f1dd34816770943bdb382567c167710be62f4159d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ced7b9cdedb82536527f1bb382b28f767c478da6cabfbe491e650bb1ee606aa2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Recomiendo pedir ayuda.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b844adf68143d77e07bbe177cd83fca599484b272cbd9e9181c6f5e0907d76ef.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/76785d2ec7798c62e658a748e42c678243dd0056057873d621f8e705104e5bd9.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l03-ex05",
+      "lesson_id": "spa-a2-u07-l03",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"No puedo mover bien el brazo.\",\"لا أستطيع تحريك ذراعي جيّدًا.\",\"Necesito hablar con una enfermera.\",\"أحتاج إلى التحدّث إلى ممرّضة.\",\"Recomiendo pedir ayuda.\",\"أنصح بطلب المساعدة.\",\"¿Qué te pasa?\",\"ما بك؟\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0103\",\"spa-a2-v0104\",\"spa-a2-v0105\",\"spa-a2-v0091\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"No puedo mover bien el brazo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/40d1072faae4789feacb6160c64649841a3a0c6454109dc3a324c3ba3358ca14.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/837a8731eb2b1add64846cf64271b27d8f6bf8478f62c304afa4fe1614f9e7c7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Necesito hablar con una enfermera.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/211beb8320abec1d9e413a9cbb767426ad1809e4a1e5dfa87251a8360efc37d0.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b034eb8a7ddb734c75e5b430969df9e077f30ca9038b76917507de1970abf236.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Recomiendo pedir ayuda.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b844adf68143d77e07bbe177cd83fca599484b272cbd9e9181c6f5e0907d76ef.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/76785d2ec7798c62e658a748e42c678243dd0056057873d621f8e705104e5bd9.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Qué te pasa?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a85057c551e872b3b71c8fbb8482e3d9790e1ec10b54fe2c5d2a6962a3b550a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3ed6e79d8c99c2815c773cfbb73e8bbb6cf9c57745cb74eb7e6b91a4a0f617cd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l03-ex06",
+      "lesson_id": "spa-a2-u07-l03",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "¿Qué te pasa?",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a85057c551e872b3b71c8fbb8482e3d9790e1ec10b54fe2c5d2a6962a3b550a.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Sí, me duele cuando lo muevo.\",\"A ella le duele la cabeza.\",\"¿Qué te pasa?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0091\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"The speaker uses: ¿Qué te pasa?\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ¿⁨Qu⁩é ⁨te pasa?⁩\"},\"audio_text\":\"¿Qué te pasa?\",\"transcript\":\"¿Qué te pasa?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3ed6e79d8c99c2815c773cfbb73e8bbb6cf9c57745cb74eb7e6b91a4a0f617cd.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"¿Qué te pasa?\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Sí, me duele cuando lo muevo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e184d89a535f443145ed4bb39f91f04787ff8c7f00aa32a829acec45c3cd79d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66df465019468800d7500063de3e961fa218d9bbfe0ce9e35e012b293c53410.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"A ella le duele la cabeza.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d9866a3bd92063dd1458614e55a4339d5b0d5c98e3b2a0ff1ab939102b215fc3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bba91f4ce6fb27ab7fb013b5cf8eac16be301d79f9cdb5c6d12f861508ad4a1f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Qué te pasa?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a85057c551e872b3b71c8fbb8482e3d9790e1ec10b54fe2c5d2a6962a3b550a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3ed6e79d8c99c2815c773cfbb73e8bbb6cf9c57745cb74eb7e6b91a4a0f617cd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l03-ex07",
+      "lesson_id": "spa-a2-u07-l03",
+      "question": "Choose the missing form: Te recomiendo ___ tus preguntas.",
+      "correct_answer": "escribir",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"escribo\",\"escribes\",\"escribir\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0104\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"Correct sentence: Te recomiendo escribir tus preguntas.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Te recomiendo⁩ ___ ⁨tus preguntas.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Te recomiendo escribir tus preguntas.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l03-ex08",
+      "lesson_id": "spa-a2-u07-l03",
+      "question": "Build the sentence. Start with: Necesito",
+      "correct_answer": "Necesito hablar con una enfermera",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"hablar\",\"con\",\"una\",\"enfermera\",\"Necesito\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0104\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"The completed sentence is: Necesito hablar con una enfermera.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Necesito⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Necesito hablar con una enfermera.⁩\"},\"word_order_tokens\":[\"Necesito\",\"hablar\",\"con\",\"una\",\"enfermera\"],\"accepted\":[\"Necesito hablar con una enfermera.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l03-ex09",
+      "lesson_id": "spa-a2-u07-l03",
+      "question": "Read “No puedo mover bien el brazo.”. It means: I cannot move my arm well.",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0103\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"The target sentence means: I cannot move my arm well.\",\"ar\":{\"question\":\"اقرأ «⁨No puedo mover bien el brazo.⁩». معناها: لا أستطيع تحريك ذراعي جيّدًا.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: لا أستطيع تحريك ذراعي جيّدًا.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l03-ex10",
+      "lesson_id": "spa-a2-u07-l03",
+      "question": "Earlier-unit review. Choose: Where did you go on Saturday?",
+      "correct_answer": "¿Adónde fuiste el sábado?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Fui a la costa.\",\"¿Viajaste en tren?\",\"No, tomé el autobús.\",\"¿Adónde fuiste el sábado?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0076\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"The expression means: Where did you go on Saturday?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: إلى أين ذهبت يوم السبت؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: إلى أين ذهبت يوم السبت؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l03-ex11",
+      "lesson_id": "spa-a2-u07-l03",
+      "question": "Earlier-unit review. Choose: I went to the coast.",
+      "correct_answer": "Fui a la costa.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Viajaste en tren?\",\"No, tomé el autobús.\",\"¿Adónde fuiste el sábado?\",\"Fui a la costa.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0077\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"The expression means: I went to the coast.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: ذهبت إلى الساحل.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: ذهبت إلى الساحل.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l03-ex12",
+      "lesson_id": "spa-a2-u07-l03",
+      "question": "Say: Buena idea. Voy a hacerlo ahora.",
+      "correct_answer": "Buena idea. Voy a hacerlo ahora.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a8327f4314b7e2c97c7fa66e34a9f530817aa4446eeae0a0351cf67b4fc3526.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Buena idea. Voy a hacerlo ahora.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0098\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Buena idea. Voy a hacerlo ahora.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Buena idea. Voy a hacerlo ahora.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fc134ebf013a95ca93ea88023558f171ce9687f9f3ddb91914491327a1b56e07.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Buena idea. Voy a hacerlo ahora.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u07-l04",
+      "unit_id": "spa-a2-u07",
+      "title": "Unit 7 Practical Checkpoint",
+      "title_ar": "الاختبار العملي للوحدة 2",
+      "title_target": "Repaso — Health and Body",
+      "description": "Use the unit language in a mixed practical check. Doler agrees with the painful body part: me duele la cabeza, me duelen los pies. The pronoun shows who feels the pain. Use deber + infinitive or recomendar + infinitive for simple advice. These are communication examples, not medical diagnoses or treatment instructions.",
+      "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. يوافق ⁨doler⁩ عضو الجسم: ⁨me duele la cabeza⁩ للمفرد و⁨me duelen los pies⁩ للجمع. يحدّد الضمير من يشعر بالألم. استخدم ⁨deber⁩ أو ⁨recomendar⁩ مع المصدر لنصيحة بسيطة. الأمثلة للتواصل وليست تشخيصًا أو تعليمات علاجيّة.",
+      "order_number": 4,
+      "type": "checkpoint",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 60
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l04-ex01",
+      "lesson_id": "spa-a2-u07-l04",
+      "question": "Choose the expression for: What is wrong?",
+      "correct_answer": "¿Qué te pasa?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"¿Qué te pasa?\",\"Me duele el hombro.\",\"Sí, me duele cuando lo muevo.\",\"A ella le duele la cabeza.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0091\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"The expression matches the situation: What is wrong?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: ما بك؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ¿⁨Qu⁩é ⁨te pasa?⁩\"},\"option_audio\":[{\"text\":\"¿Qué te pasa?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a85057c551e872b3b71c8fbb8482e3d9790e1ec10b54fe2c5d2a6962a3b550a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3ed6e79d8c99c2815c773cfbb73e8bbb6cf9c57745cb74eb7e6b91a4a0f617cd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Me duele el hombro.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b101fa78ca3f995b38d437200e85233772dcd119f5da512240df70e77346b587.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f639ab4edc4e9302e66f9e7d26cce7f2b93e08aca77c5c8689a892fba98299b6.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, me duele cuando lo muevo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e184d89a535f443145ed4bb39f91f04787ff8c7f00aa32a829acec45c3cd79d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66df465019468800d7500063de3e961fa218d9bbfe0ce9e35e012b293c53410.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"A ella le duele la cabeza.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d9866a3bd92063dd1458614e55a4339d5b0d5c98e3b2a0ff1ab939102b215fc3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bba91f4ce6fb27ab7fb013b5cf8eac16be301d79f9cdb5c6d12f861508ad4a1f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l04-ex02",
+      "lesson_id": "spa-a2-u07-l04",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Sí, quiero pedir una cita.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/24dd83e2b51d3bc5831ffa0f1dd34816770943bdb382567c167710be62f4159d.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Te recomiendo escribir tus preguntas.\",\"Sí, quiero pedir una cita.\",\"Debes decirle al médico lo que sientes.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0094\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"The recording says: Sí, quiero pedir una cita.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨S⁩í, ⁨quiero pedir una cita.⁩\"},\"audio_text\":\"Sí, quiero pedir una cita.\",\"transcript\":\"Sí, quiero pedir una cita.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ced7b9cdedb82536527f1bb382b28f767c478da6cabfbe491e650bb1ee606aa2.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, quiero pedir una cita.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Te recomiendo escribir tus preguntas.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ce23defea06b67fa5c7ba32346cb8314fe84ee59b405f625f0a9ac5e001359ff.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/db7f05a181a8cc84c1ce1d4014982c1560241bad7bc29e91b994b856fd91b2fb.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, quiero pedir una cita.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/24dd83e2b51d3bc5831ffa0f1dd34816770943bdb382567c167710be62f4159d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ced7b9cdedb82536527f1bb382b28f767c478da6cabfbe491e650bb1ee606aa2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Debes decirle al médico lo que sientes.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/84b3a764d8a39c92e3d21e0dff44bbaccc8acfd95fcc8bdedf1a0ae3f6846006.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/894f1ed1cac18893ca6f09075a2e37f33b6077a0048ecc67446c53766ce03bef.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l04-ex03",
+      "lesson_id": "spa-a2-u07-l04",
+      "question": "Complete: Te recomiendo ___ tus preguntas.",
+      "correct_answer": "escribir",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"escribir\",\"escribes\",\"escribo\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0091\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"Correct sentence: Te recomiendo escribir tus preguntas.\",\"ar\":{\"question\":\"أكمل: ⁨Te recomiendo⁩ ___ ⁨tus preguntas.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Te recomiendo escribir tus preguntas.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l04-ex04",
+      "lesson_id": "spa-a2-u07-l04",
+      "question": "Choose the expression for: Yes, it hurts when I move it.",
+      "correct_answer": "Sí, me duele cuando lo muevo.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Te recomiendo escribir tus preguntas.\",\"A ella le duele la cabeza.\",\"Sí, me duele cuando lo muevo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0096\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"This sentence expresses: Yes, it hurts when I move it.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: نعم، يؤلمني عندما أحرّكه.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: نعم، يؤلمني عندما أحرّكه.\"},\"option_audio\":[{\"text\":\"Te recomiendo escribir tus preguntas.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ce23defea06b67fa5c7ba32346cb8314fe84ee59b405f625f0a9ac5e001359ff.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/db7f05a181a8cc84c1ce1d4014982c1560241bad7bc29e91b994b856fd91b2fb.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"A ella le duele la cabeza.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d9866a3bd92063dd1458614e55a4339d5b0d5c98e3b2a0ff1ab939102b215fc3.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bba91f4ce6fb27ab7fb013b5cf8eac16be301d79f9cdb5c6d12f861508ad4a1f.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, me duele cuando lo muevo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e184d89a535f443145ed4bb39f91f04787ff8c7f00aa32a829acec45c3cd79d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66df465019468800d7500063de3e961fa218d9bbfe0ce9e35e012b293c53410.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l04-ex05",
+      "lesson_id": "spa-a2-u07-l04",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"¿Qué te pasa?\",\"ما بك؟\",\"Sí, quiero pedir una cita.\",\"نعم، أريد حجز موعد.\",\"Sí, me duele cuando lo muevo.\",\"نعم، يؤلمني عندما أحرّكه.\",\"Me duelen los pies.\",\"تؤلمني قدماي.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0091\",\"spa-a2-v0094\",\"spa-a2-v0096\",\"spa-a2-v0099\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"¿Qué te pasa?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a85057c551e872b3b71c8fbb8482e3d9790e1ec10b54fe2c5d2a6962a3b550a.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3ed6e79d8c99c2815c773cfbb73e8bbb6cf9c57745cb74eb7e6b91a4a0f617cd.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, quiero pedir una cita.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/24dd83e2b51d3bc5831ffa0f1dd34816770943bdb382567c167710be62f4159d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ced7b9cdedb82536527f1bb382b28f767c478da6cabfbe491e650bb1ee606aa2.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Sí, me duele cuando lo muevo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e184d89a535f443145ed4bb39f91f04787ff8c7f00aa32a829acec45c3cd79d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66df465019468800d7500063de3e961fa218d9bbfe0ce9e35e012b293c53410.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Me duelen los pies.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d786fd2601faffad9babd3801a95c2282834cd7742bf87218032c88a89d5ef74.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/873e7fac157cd083178fbf49b6c4f6c9ec1c7ea3dd274c94d2b23346a3e94284.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l04-ex06",
+      "lesson_id": "spa-a2-u07-l04",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Me duelen los pies.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d786fd2601faffad9babd3801a95c2282834cd7742bf87218032c88a89d5ef74.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Necesito hablar con una enfermera.\",\"¿Quieres llamar a la clínica?\",\"Me duelen los pies.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0099\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"The speaker uses: Me duelen los pies.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Me duelen los pies.⁩\"},\"audio_text\":\"Me duelen los pies.\",\"transcript\":\"Me duelen los pies.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/873e7fac157cd083178fbf49b6c4f6c9ec1c7ea3dd274c94d2b23346a3e94284.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Me duelen los pies.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Necesito hablar con una enfermera.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/211beb8320abec1d9e413a9cbb767426ad1809e4a1e5dfa87251a8360efc37d0.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b034eb8a7ddb734c75e5b430969df9e077f30ca9038b76917507de1970abf236.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Quieres llamar a la clínica?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/293f44732333540f5319fb60ade6f594075c53dc547842a8b7cad3bf09339132.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ef51a1303ea2fc5d2e6d51b7a8ee1f959e196f3efb70cffdcfad98be86f02ff7.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Me duelen los pies.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d786fd2601faffad9babd3801a95c2282834cd7742bf87218032c88a89d5ef74.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/873e7fac157cd083178fbf49b6c4f6c9ec1c7ea3dd274c94d2b23346a3e94284.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l04-ex07",
+      "lesson_id": "spa-a2-u07-l04",
+      "question": "Choose the missing form: Me ___ el hombro.",
+      "correct_answer": "duele",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"duelo\",\"duelen\",\"duele\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0094\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"Correct sentence: Me duele el hombro.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Me⁩ ___ ⁨el hombro.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Me duele el hombro.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l04-ex08",
+      "lesson_id": "spa-a2-u07-l04",
+      "question": "Build the sentence. Start with: Recomiendo",
+      "correct_answer": "Recomiendo pedir ayuda",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"pedir\",\"ayuda\",\"Recomiendo\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0105\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"The completed sentence is: Recomiendo pedir ayuda.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Recomiendo⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Recomiendo pedir ayuda.⁩\"},\"word_order_tokens\":[\"Recomiendo\",\"pedir\",\"ayuda\"],\"accepted\":[\"Recomiendo pedir ayuda.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l04-ex09",
+      "lesson_id": "spa-a2-u07-l04",
+      "question": "Read “¿Qué te pasa?”. It means: My feet hurt.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0091\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"The target sentence means: What is wrong?\",\"ar\":{\"question\":\"اقرأ «¿⁨Qu⁩é ⁨te pasa?⁩». معناها: تؤلمني قدماي.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: ما بك؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l04-ex10",
+      "lesson_id": "spa-a2-u07-l04",
+      "question": "Earlier-unit review. Choose: Did you travel by train?",
+      "correct_answer": "¿Viajaste en tren?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"No, tomé el autobús.\",\"¿Adónde fuiste el sábado?\",\"Fui a la costa.\",\"¿Viajaste en tren?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0078\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd2\",\"feedback\":\"The expression means: Did you travel by train?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل سافرت بالقطار؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل سافرت بالقطار؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l04-ex11",
+      "lesson_id": "spa-a2-u07-l04",
+      "question": "Earlier-unit review. Choose: No, I took the bus.",
+      "correct_answer": "No, tomé el autobús.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Adónde fuiste el sábado?\",\"Fui a la costa.\",\"¿Viajaste en tren?\",\"No, tomé el autobús.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0079\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u07-cd3\",\"feedback\":\"The expression means: No, I took the bus.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: لا، استقللت الحافلة.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: لا، استقللت الحافلة.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u07-l04-ex12",
+      "lesson_id": "spa-a2-u07-l04",
+      "question": "Say: Recomiendo pedir ayuda.",
+      "correct_answer": "Recomiendo pedir ayuda.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b844adf68143d77e07bbe177cd83fca599484b272cbd9e9181c6f5e0907d76ef.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Recomiendo pedir ayuda.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0105\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u07-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Recomiendo pedir ayuda.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Recomiendo pedir ayuda.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/76785d2ec7798c62e658a748e42c678243dd0056057873d621f8e705104e5bd9.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Recomiendo pedir ayuda.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "guidebooks",
+    "row": {
+      "id": "spa-a2-u07-gb",
+      "unit_id": "spa-a2-u07",
+      "title": "Health and Body — A2",
+      "title_ar": "الصحة والجسم — A2",
+      "grammar_notes": "Doler agrees with the painful body part: me duele la cabeza, me duelen los pies. The pronoun shows who feels the pain. Use deber + infinitive or recomendar + infinitive for simple advice. These are communication examples, not medical diagnoses or treatment instructions.\n\nExamples\nMe duele el hombro. — My shoulder hurts. — يؤلمني كتفي.\nSí, quiero pedir una cita. — Yes, I want to request an appointment. — نعم، أريد حجز موعد.\nMe duelen los pies. — My feet hurt. — تؤلمني قدماي.\nA ella le duele la cabeza. — Her head hurts. — يؤلمها رأسها.\nNo puedo mover bien el brazo. — I cannot move my arm well. — لا أستطيع تحريك ذراعي جيّدًا.\nRecomiendo pedir ayuda. — I recommend asking for help. — أنصح بطلب المساعدة.\n\nPractice tip\nUse the situation and the speaker’s intention to choose the form. Read the complete sentence before answering.",
+      "grammar_notes_ar": "يوافق ⁨doler⁩ عضو الجسم: ⁨me duele la cabeza⁩ للمفرد و⁨me duelen los pies⁩ للجمع. يحدّد الضمير من يشعر بالألم. استخدم ⁨deber⁩ أو ⁨recomendar⁩ مع المصدر لنصيحة بسيطة. الأمثلة للتواصل وليست تشخيصًا أو تعليمات علاجيّة.\n\nأمثلة\n⁨Me duele el hombro.⁩ — يؤلمني كتفي.\n⁨S⁩í, ⁨quiero pedir una cita.⁩ — نعم، أريد حجز موعد.\n⁨Me duelen los pies.⁩ — تؤلمني قدماي.\n⁨A ella le duele la cabeza.⁩ — يؤلمها رأسها.\n⁨No puedo mover bien el brazo.⁩ — لا أستطيع تحريك ذراعي جيّدًا.\n⁨Recomiendo pedir ayuda.⁩ — أنصح بطلب المساعدة.\n\nللتدرّب\nاستعن بالموقف وقصد المتحدّث لاختيار الصيغة. اقرأ الجملة كاملة قبل الإجابة.",
+      "key_phrases": "[{\"phrase\":\"¿Qué te pasa?\",\"translation\":\"What is wrong?\",\"translation_ar\":\"ما بك؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a85057c551e872b3b71c8fbb8482e3d9790e1ec10b54fe2c5d2a6962a3b550a.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3ed6e79d8c99c2815c773cfbb73e8bbb6cf9c57745cb74eb7e6b91a4a0f617cd.mp3\"},{\"phrase\":\"Me duele el hombro.\",\"translation\":\"My shoulder hurts.\",\"translation_ar\":\"يؤلمني كتفي.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b101fa78ca3f995b38d437200e85233772dcd119f5da512240df70e77346b587.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f639ab4edc4e9302e66f9e7d26cce7f2b93e08aca77c5c8689a892fba98299b6.mp3\"},{\"phrase\":\"¿Quieres llamar a la clínica?\",\"translation\":\"Do you want to call the clinic?\",\"translation_ar\":\"هل تريد الاتّصال بالعيادة؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/293f44732333540f5319fb60ade6f594075c53dc547842a8b7cad3bf09339132.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ef51a1303ea2fc5d2e6d51b7a8ee1f959e196f3efb70cffdcfad98be86f02ff7.mp3\"},{\"phrase\":\"Sí, quiero pedir una cita.\",\"translation\":\"Yes, I want to request an appointment.\",\"translation_ar\":\"نعم، أريد حجز موعد.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/24dd83e2b51d3bc5831ffa0f1dd34816770943bdb382567c167710be62f4159d.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ced7b9cdedb82536527f1bb382b28f767c478da6cabfbe491e650bb1ee606aa2.mp3\"},{\"phrase\":\"¿Puedes explicar cómo te sientes?\",\"translation\":\"Can you explain how you feel?\",\"translation_ar\":\"هل يمكنك شرح ما تشعر به؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/54d319e54457d86bb109bf760b6e7244eeccfb717e71799aaa501f9049811bff.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a42350c8d16d1d829198f164859f4a3e6201208949a2339ed49ad3907a9ad9ce.mp3\"},{\"phrase\":\"Sí, me duele cuando lo muevo.\",\"translation\":\"Yes, it hurts when I move it.\",\"translation_ar\":\"نعم، يؤلمني عندما أحرّكه.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e184d89a535f443145ed4bb39f91f04787ff8c7f00aa32a829acec45c3cd79d.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66df465019468800d7500063de3e961fa218d9bbfe0ce9e35e012b293c53410.mp3\"},{\"phrase\":\"Te recomiendo escribir tus preguntas.\",\"translation\":\"I recommend writing down your questions.\",\"translation_ar\":\"أنصحك بكتابة أسئلتك.\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ce23defea06b67fa5c7ba32346cb8314fe84ee59b405f625f0a9ac5e001359ff.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/db7f05a181a8cc84c1ce1d4014982c1560241bad7bc29e91b994b856fd91b2fb.mp3\"},{\"phrase\":\"Buena idea. Voy a hacerlo ahora.\",\"translation\":\"Good idea. I am going to do it now.\",\"translation_ar\":\"فكرة جيّدة. سأفعل ذلك الآن.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a8327f4314b7e2c97c7fa66e34a9f530817aa4446eeae0a0351cf67b4fc3526.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fc134ebf013a95ca93ea88023558f171ce9687f9f3ddb91914491327a1b56e07.mp3\"}]",
+      "key_phrases_ar": "[{\"phrase\":\"¿Qué te pasa?\",\"translation\":\"ما بك؟\",\"translation_ar\":\"ما بك؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a85057c551e872b3b71c8fbb8482e3d9790e1ec10b54fe2c5d2a6962a3b550a.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3ed6e79d8c99c2815c773cfbb73e8bbb6cf9c57745cb74eb7e6b91a4a0f617cd.mp3\"},{\"phrase\":\"Me duele el hombro.\",\"translation\":\"يؤلمني كتفي.\",\"translation_ar\":\"يؤلمني كتفي.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b101fa78ca3f995b38d437200e85233772dcd119f5da512240df70e77346b587.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f639ab4edc4e9302e66f9e7d26cce7f2b93e08aca77c5c8689a892fba98299b6.mp3\"},{\"phrase\":\"¿Quieres llamar a la clínica?\",\"translation\":\"هل تريد الاتّصال بالعيادة؟\",\"translation_ar\":\"هل تريد الاتّصال بالعيادة؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/293f44732333540f5319fb60ade6f594075c53dc547842a8b7cad3bf09339132.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ef51a1303ea2fc5d2e6d51b7a8ee1f959e196f3efb70cffdcfad98be86f02ff7.mp3\"},{\"phrase\":\"Sí, quiero pedir una cita.\",\"translation\":\"نعم، أريد حجز موعد.\",\"translation_ar\":\"نعم، أريد حجز موعد.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/24dd83e2b51d3bc5831ffa0f1dd34816770943bdb382567c167710be62f4159d.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ced7b9cdedb82536527f1bb382b28f767c478da6cabfbe491e650bb1ee606aa2.mp3\"},{\"phrase\":\"¿Puedes explicar cómo te sientes?\",\"translation\":\"هل يمكنك شرح ما تشعر به؟\",\"translation_ar\":\"هل يمكنك شرح ما تشعر به؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/54d319e54457d86bb109bf760b6e7244eeccfb717e71799aaa501f9049811bff.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a42350c8d16d1d829198f164859f4a3e6201208949a2339ed49ad3907a9ad9ce.mp3\"},{\"phrase\":\"Sí, me duele cuando lo muevo.\",\"translation\":\"نعم، يؤلمني عندما أحرّكه.\",\"translation_ar\":\"نعم، يؤلمني عندما أحرّكه.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e184d89a535f443145ed4bb39f91f04787ff8c7f00aa32a829acec45c3cd79d.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d66df465019468800d7500063de3e961fa218d9bbfe0ce9e35e012b293c53410.mp3\"},{\"phrase\":\"Te recomiendo escribir tus preguntas.\",\"translation\":\"أنصحك بكتابة أسئلتك.\",\"translation_ar\":\"أنصحك بكتابة أسئلتك.\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ce23defea06b67fa5c7ba32346cb8314fe84ee59b405f625f0a9ac5e001359ff.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/db7f05a181a8cc84c1ce1d4014982c1560241bad7bc29e91b994b856fd91b2fb.mp3\"},{\"phrase\":\"Buena idea. Voy a hacerlo ahora.\",\"translation\":\"فكرة جيّدة. سأفعل ذلك الآن.\",\"translation_ar\":\"فكرة جيّدة. سأفعل ذلك الآن.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a8327f4314b7e2c97c7fa66e34a9f530817aa4446eeae0a0351cf67b4fc3526.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/fc134ebf013a95ca93ea88023558f171ce9687f9f3ddb91914491327a1b56e07.mp3\"}]",
+      "tips": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png\",\"title\":\"Health and Body\",\"text\":\"Connect the new pattern with familiar everyday language.\"},{\"title\":\"Listen in context\",\"text\":\"Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase.\"},{\"title\":\"Polite conversation\",\"text\":\"Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance.\"}]",
+      "tips_ar": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png\",\"title\":\"الصحة والجسم\",\"text\":\"اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.\"},{\"title\":\"استمع في السياق\",\"text\":\"ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً.\"},{\"title\":\"محادثة مهذّبة\",\"text\":\"اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه.\"}]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "stories",
+    "row": {
+      "id": "read-spa-a2-u07-01",
+      "course_id": "spanish-a2",
+      "unit_id": "spa-a2-u07",
+      "title": "Health and Body: A Practical Conversation",
+      "title_ar": "الصحة والجسم: حوار عمليّ",
+      "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+      "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+      "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u07.png",
+      "difficulty": 2,
+      "xp_reward": 0,
+      "order_number": 7,
+      "is_published": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u07-01-ln01",
+      "story_id": "read-spa-a2-u07-01",
+      "speaker": "Lucía",
+      "line_text": "¿Qué te pasa?",
+      "line_translation": "ما بك؟",
+      "translation": "ما بك؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8a85057c551e872b3b71c8fbb8482e3d9790e1ec10b54fe2c5d2a6962a3b550a.mp3",
+      "order_number": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u07-01-ln01",
+      "lang": "ar",
+      "text": "ما بك؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u07-01-ln02",
+      "story_id": "read-spa-a2-u07-01",
+      "speaker": "Diego",
+      "line_text": "Me duele el hombro.",
+      "line_translation": "يؤلمني كتفي.",
+      "translation": "يؤلمني كتفي.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/b101fa78ca3f995b38d437200e85233772dcd119f5da512240df70e77346b587.mp3",
+      "order_number": 2
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u07-01-ln02",
+      "lang": "ar",
+      "text": "يؤلمني كتفي."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u07-01-ln03",
+      "story_id": "read-spa-a2-u07-01",
+      "speaker": "Lucía",
+      "line_text": "¿Quieres llamar a la clínica?",
+      "line_translation": "هل تريد الاتّصال بالعيادة؟",
+      "translation": "هل تريد الاتّصال بالعيادة؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/293f44732333540f5319fb60ade6f594075c53dc547842a8b7cad3bf09339132.mp3",
+      "order_number": 3
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u07-01-ln03",
+      "lang": "ar",
+      "text": "هل تريد الاتّصال بالعيادة؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u07-01-ln04",
+      "story_id": "read-spa-a2-u07-01",
+      "speaker": "Diego",
+      "line_text": "Sí, quiero pedir una cita.",
+      "line_translation": "نعم، أريد حجز موعد.",
+      "translation": "نعم، أريد حجز موعد.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/24dd83e2b51d3bc5831ffa0f1dd34816770943bdb382567c167710be62f4159d.mp3",
+      "order_number": 4
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u07-01-ln04",
+      "lang": "ar",
+      "text": "نعم، أريد حجز موعد."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u07-01-ln05",
+      "story_id": "read-spa-a2-u07-01",
+      "speaker": "Lucía",
+      "line_text": "¿Puedes explicar cómo te sientes?",
+      "line_translation": "هل يمكنك شرح ما تشعر به؟",
+      "translation": "هل يمكنك شرح ما تشعر به؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/54d319e54457d86bb109bf760b6e7244eeccfb717e71799aaa501f9049811bff.mp3",
+      "order_number": 5
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u07-01-ln05",
+      "lang": "ar",
+      "text": "هل يمكنك شرح ما تشعر به؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u07-01-ln06",
+      "story_id": "read-spa-a2-u07-01",
+      "speaker": "Diego",
+      "line_text": "Sí, me duele cuando lo muevo.",
+      "line_translation": "نعم، يؤلمني عندما أحرّكه.",
+      "translation": "نعم، يؤلمني عندما أحرّكه.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/8e184d89a535f443145ed4bb39f91f04787ff8c7f00aa32a829acec45c3cd79d.mp3",
+      "order_number": 6
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u07-01-ln06",
+      "lang": "ar",
+      "text": "نعم، يؤلمني عندما أحرّكه."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u07-01-ln07",
+      "story_id": "read-spa-a2-u07-01",
+      "speaker": "Lucía",
+      "line_text": "Te recomiendo escribir tus preguntas.",
+      "line_translation": "أنصحك بكتابة أسئلتك.",
+      "translation": "أنصحك بكتابة أسئلتك.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ce23defea06b67fa5c7ba32346cb8314fe84ee59b405f625f0a9ac5e001359ff.mp3",
+      "order_number": 7
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u07-01-ln07",
+      "lang": "ar",
+      "text": "أنصحك بكتابة أسئلتك."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u07-01-ln08",
+      "story_id": "read-spa-a2-u07-01",
+      "speaker": "Diego",
+      "line_text": "Buena idea. Voy a hacerlo ahora.",
+      "line_translation": "فكرة جيّدة. سأفعل ذلك الآن.",
+      "translation": "فكرة جيّدة. سأفعل ذلك الآن.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/8a8327f4314b7e2c97c7fa66e34a9f530817aa4446eeae0a0351cf67b4fc3526.mp3",
+      "order_number": 8
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u07-01-ln08",
+      "lang": "ar",
+      "text": "فكرة جيّدة. سأفعل ذلك الآن."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_learning_meta",
+    "row": {
+      "story_id": "read-spa-a2-u07-01",
+      "level_label": "A2 · Unit 7",
+      "scene": "home",
+      "image_index": 0,
+      "questions": "[{\"en\":\"What does Diego say in line 2?\",\"ar\":\"ماذا يقول Diego في السطر 2؟\",\"options_en\":[\"My shoulder hurts.\",\"Yes, I want to request an appointment.\",\"Yes, it hurts when I move it.\"],\"options_ar\":[\"يؤلمني كتفي.\",\"نعم، أريد حجز موعد.\",\"نعم، يؤلمني عندما أحرّكه.\"],\"correct\":0},{\"en\":\"What does Diego say in line 4?\",\"ar\":\"ماذا يقول Diego في السطر 4؟\",\"options_en\":[\"Yes, it hurts when I move it.\",\"Good idea. I am going to do it now.\",\"Yes, I want to request an appointment.\"],\"options_ar\":[\"نعم، يؤلمني عندما أحرّكه.\",\"فكرة جيّدة. سأفعل ذلك الآن.\",\"نعم، أريد حجز موعد.\"],\"correct\":2},{\"en\":\"What does Diego say in line 8?\",\"ar\":\"ماذا يقول Diego في السطر 8؟\",\"options_en\":[\"Yes, I want to request an appointment.\",\"Good idea. I am going to do it now.\",\"My shoulder hurts.\"],\"options_ar\":[\"نعم، أريد حجز موعد.\",\"فكرة جيّدة. سأفعل ذلك الآن.\",\"يؤلمني كتفي.\"],\"correct\":1}]"
+    }
+  }
+]

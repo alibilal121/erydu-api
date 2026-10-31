@@ -1,0 +1,252 @@
+{
+ "version": 1,
+ "updated": "2026-10-02",
+ "status": "proposal - owner approval pending",
+ "note": "Machine-readable copy of STANDARDS-REGISTER.md. If they disagree, the markdown file wins. verified: confirmed|corrected|not_verified",
+ "common": {
+  "spine": "CEFR A1-C2",
+  "display_rule": "Aligned to <framework> <level> (CEFR <level>, approximate). Never 'certified'.",
+  "no_registration_links": true
+ },
+ "languages": {
+  "ES": {
+   "name": "Spanish",
+   "code3": "spa",
+   "course_prefix": "spa",
+   "exam": "DELE (Instituto Cervantes)",
+   "skeleton": "PCIC",
+   "cefr": "direct",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ],
+   "speech_locale": "es-ES|es-MX (decision D3)",
+   "daybook_state": "A1 exists with defects (spanish-explorer)",
+   "vocab_official": false
+  },
+  "ZH": {
+   "name": "Chinese",
+   "code3": "zho",
+   "course_prefix": "zho",
+   "exam": "HSK (CLEC / CTI)",
+   "skeleton": "official HSK lists (version pending D2)",
+   "cefr": "approximate",
+   "levels": [
+    "HSK1",
+    "HSK2",
+    "HSK3",
+    "HSK4",
+    "HSK5",
+    "HSK6",
+    "HSK7-9"
+   ],
+   "speech_locale": "zh-CN",
+   "daybook_state": "HSK1 pilot live (HSK 2.0 L1, 150 words, chinese-basics)",
+   "vocab_official": "conflicting sources; not verified",
+   "hsk_versions": {
+    "hsk2_0_cumulative": [
+     150,
+     300,
+     600,
+     1200,
+     2500,
+     5000
+    ],
+    "gf0025_2021_reported_secondary": [
+     500,
+     1272,
+     2245,
+     3245,
+     4316,
+     5456
+    ],
+    "gf0025_2021_total_1_9": 11092,
+    "pasted_table": [
+     300,
+     500,
+     1000,
+     2000,
+     4000,
+     5400,
+     11000
+    ],
+    "verified": false
+   }
+  },
+  "TR": {
+   "name": "Turkish",
+   "code3": "tur",
+   "course_prefix": "tur",
+   "exam": "university TOMER centres / Yunus Emre Institute exams (names to verify)",
+   "skeleton": "Yedi Iklim (Yunus Emre Institute)",
+   "cefr": "direct",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ],
+   "speech_locale": "tr-TR",
+   "daybook_state": "course exists, empty (turkish-journey)",
+   "vocab_official": false
+  },
+  "EN": {
+   "name": "English",
+   "code3": "eng",
+   "course_prefix": "eng",
+   "exam": "CEFR + English Vocabulary Profile; IELTS only as exam-prep track",
+   "skeleton": "EVP, CEFR descriptors",
+   "cefr": "direct",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ],
+   "ielts_to_cefr": {
+    "B1": [
+     4.0,
+     4.5,
+     5.0
+    ],
+    "B2": [
+     5.5,
+     6.0,
+     6.5
+    ],
+    "C1": [
+     7.0,
+     7.5,
+     8.0
+    ],
+    "C2": [
+     8.5,
+     9.0
+    ],
+    "A1": null,
+    "A2": null
+   },
+   "speech_locale": "en-GB|en-US (decision)",
+   "daybook_state": "10 units / 90 lessons live (english-essentials)",
+   "vocab_official": false
+  },
+  "AR": {
+   "name": "Arabic",
+   "code3": "ara",
+   "course_prefix": "ara",
+   "exam": "ALPT (Arab Academy, Cairo; ACTFL-based) optional",
+   "skeleton": "CEFR-based Arabic RLD / chosen coursebook (decision D5)",
+   "cefr": "approximate",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ],
+   "speech_locale": "ar (MSA)",
+   "daybook_state": "course exists, empty (arabic-foundations)",
+   "vocab_official": false
+  },
+  "FR": {
+   "name": "French",
+   "code3": "fra",
+   "course_prefix": "fra",
+   "exam": "DELF A1-B2 / DALF C1-C2 (France Education international)",
+   "skeleton": "French reference-level descriptions (to verify)",
+   "cefr": "direct",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ],
+   "speech_locale": "fr-FR",
+   "daybook_state": "not created (needs D11, ENG-13)",
+   "vocab_official": false
+  },
+  "DE": {
+   "name": "German",
+   "code3": "deu",
+   "course_prefix": "deu",
+   "exam": "Goethe-Zertifikat (Goethe-Institut)",
+   "skeleton": "Profile deutsch / Goethe specs (to verify)",
+   "cefr": "direct",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ],
+   "speech_locale": "de-DE",
+   "daybook_state": "not created (needs D11, ENG-13)",
+   "vocab_official": false
+  },
+  "JA": {
+   "name": "Japanese",
+   "code3": "jpn",
+   "course_prefix": "jpn",
+   "exam": "JLPT N5-N1 (Japan Foundation, JEES); no speaking or writing test",
+   "skeleton": "JF Standard (to verify), coursebook TOCs",
+   "cefr": "approximate",
+   "levels": [
+    "N5",
+    "N4",
+    "N3",
+    "N2",
+    "N1"
+   ],
+   "estimates_not_official": {
+    "words": [
+     800,
+     1500,
+     3750,
+     6000,
+     10000
+    ],
+    "kanji": [
+     100,
+     300,
+     650,
+     1000,
+     2000
+    ]
+   },
+   "official_lists_published": false,
+   "speech_locale": "ja-JP",
+   "daybook_state": "not created (needs D11, ENG-13)"
+  },
+  "KO": {
+   "name": "Korean",
+   "code3": "kor",
+   "course_prefix": "kor",
+   "exam": "TOPIK I (1-2), TOPIK II (3-6) (NIIED)",
+   "skeleton": "NIKL standard curriculum (to verify), coursebook TOCs",
+   "cefr": "commonly cited 1=A1 ... 6=C2, unofficial",
+   "levels": [
+    "TOPIK1",
+    "TOPIK2",
+    "TOPIK3",
+    "TOPIK4",
+    "TOPIK5",
+    "TOPIK6"
+   ],
+   "speech_locale": "ko-KR",
+   "daybook_state": "not created (needs D11, ENG-13)",
+   "vocab_official": false
+  }
+ }
+}

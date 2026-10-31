@@ -1,0 +1,1555 @@
+[
+  {
+    "type": "update",
+    "table": "courses",
+    "id": "spanish-a2",
+    "row": {
+      "description": "Continue learning with everyday situations. Units 1–9 are available; later units are in preparation.",
+      "description_ar": "الوحدات من 1 إلى 9 متاحة، وبقيّة الوحدات قيد الإعداد."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "units",
+    "row": {
+      "id": "spa-a2-u09",
+      "course_id": "spanish-a2",
+      "title": "Yesterday and Before",
+      "title_ar": "الأمس وما قبله",
+      "title_target": "Yesterday and Before",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 9,
+      "vocab_count": 15
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0121",
+      "course_id": "spanish-a2",
+      "word": "¿Dónde vivías antes?",
+      "translation": "Where did you use to live?",
+      "translation_ar": "أين كنت تسكن سابقًا؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Dónde vivías antes?",
+      "example_translation": "Where did you use to live?",
+      "example_translation_ar": "أين كنت تسكن سابقًا؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4ae6ef07819470b2dec94b3497381f74247faa019527ac4ec2556439950e6426.mp3",
+      "order_number": 121,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0122",
+      "course_id": "spanish-a2",
+      "word": "Vivía cerca de la universidad.",
+      "translation": "I used to live near the university.",
+      "translation_ar": "كنت أسكن قرب الجامعة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Vivía cerca de la universidad.",
+      "example_translation": "I used to live near the university.",
+      "example_translation_ar": "كنت أسكن قرب الجامعة.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a54ad82b161a7fc27b32da3e21537a772c91bcbe061867461b331157f0a3956b.mp3",
+      "order_number": 122,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0123",
+      "course_id": "spanish-a2",
+      "word": "¿Cómo ibas a clase?",
+      "translation": "How did you use to get to class?",
+      "translation_ar": "كيف كنت تذهب إلى الدرس؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Cómo ibas a clase?",
+      "example_translation": "How did you use to get to class?",
+      "example_translation_ar": "كيف كنت تذهب إلى الدرس؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5d3321d09ef92768dc91c7dc7dad1c145959fb9b9af9e7c7a69fea21217d4238.mp3",
+      "order_number": 123,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0124",
+      "course_id": "spanish-a2",
+      "word": "Normalmente iba a pie.",
+      "translation": "I usually used to walk.",
+      "translation_ar": "كنت أذهب مشيًا عادةً.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Normalmente iba a pie.",
+      "example_translation": "I usually used to walk.",
+      "example_translation_ar": "كنت أذهب مشيًا عادةً.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fec1d06e38f7ae00bd85d77f3fa9d6e42f174b301f86d10eb3ab3e3e64756c1.mp3",
+      "order_number": 124,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0125",
+      "course_id": "spanish-a2",
+      "word": "¿Qué pasó el día de la tormenta?",
+      "translation": "What happened on the day of the storm?",
+      "translation_ar": "ماذا حدث يوم العاصفة؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Qué pasó el día de la tormenta?",
+      "example_translation": "What happened on the day of the storm?",
+      "example_translation_ar": "ماذا حدث يوم العاصفة؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0ca0bd017b4a054e2d838f08c8403bac4d628fec65b5dd5bea55f2649191d27d.mp3",
+      "order_number": 125,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0126",
+      "course_id": "spanish-a2",
+      "word": "Empezó a llover cuando salí de casa.",
+      "translation": "It started raining when I left home.",
+      "translation_ar": "بدأ المطر عندما خرجت من البيت.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Empezó a llover cuando salí de casa.",
+      "example_translation": "It started raining when I left home.",
+      "example_translation_ar": "بدأ المطر عندما خرجت من البيت.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e9de6d5adfaad65562944425b99ba8c892c1086408e57ea206a4dcc1d78feb9.mp3",
+      "order_number": 126,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0127",
+      "course_id": "spanish-a2",
+      "word": "¿Llegaste tarde a clase?",
+      "translation": "Did you arrive late for class?",
+      "translation_ar": "هل وصلت متأخّرًا إلى الدرس؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "¿Llegaste tarde a clase?",
+      "example_translation": "Did you arrive late for class?",
+      "example_translation_ar": "هل وصلت متأخّرًا إلى الدرس؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f2c5a8a1281d7b29261f283619ecec2ccdc5878055f8c266e7fe83d6bac5d105.mp3",
+      "order_number": 127,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0128",
+      "course_id": "spanish-a2",
+      "word": "Sí, pero el profesor fue comprensivo.",
+      "translation": "Yes, but the teacher was understanding.",
+      "translation_ar": "نعم، لكنّ المعلّم كان متفهّمًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Sí, pero el profesor fue comprensivo.",
+      "example_translation": "Yes, but the teacher was understanding.",
+      "example_translation_ar": "نعم، لكنّ المعلّم كان متفهّمًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d0e42a9da5eb9a9f112ae697adcac1bdf39b5082a64becd9369b6079ddb092cc.mp3",
+      "order_number": 128,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0129",
+      "course_id": "spanish-a2",
+      "word": "Cuando era niña, leía mucho.",
+      "translation": "When I was a girl, I used to read a lot.",
+      "translation_ar": "عندما كنت طفلة، كنت أقرأ كثيرًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Cuando era niña, leía mucho.",
+      "example_translation": "When I was a girl, I used to read a lot.",
+      "example_translation_ar": "عندما كنت طفلة، كنت أقرأ كثيرًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/845866097ca1aae701d395ac79591f11652c5798ce65910c8a672fff6d1de248.mp3",
+      "order_number": 129,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0130",
+      "course_id": "spanish-a2",
+      "word": "Antes teníamos un coche pequeño.",
+      "translation": "We used to have a small car.",
+      "translation_ar": "كان لدينا سابقًا سيّارة صغيرة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Antes teníamos un coche pequeño.",
+      "example_translation": "We used to have a small car.",
+      "example_translation_ar": "كان لدينا سابقًا سيّارة صغيرة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0441e4dce3252032c7ce9300fe13fc508c7e73478b0ea140798b420c35b4e548.mp3",
+      "order_number": 130,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0131",
+      "course_id": "spanish-a2",
+      "word": "Ayer compramos un coche nuevo.",
+      "translation": "Yesterday we bought a new car.",
+      "translation_ar": "اشترينا أمس سيّارة جديدة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Ayer compramos un coche nuevo.",
+      "example_translation": "Yesterday we bought a new car.",
+      "example_translation_ar": "اشترينا أمس سيّارة جديدة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bb0c97f4c41a6553117538bbf48f3096a446aebee3e542ec0318a8d52d063be4.mp3",
+      "order_number": 131,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0132",
+      "course_id": "spanish-a2",
+      "word": "La calle estaba tranquila.",
+      "translation": "The street was quiet.",
+      "translation_ar": "كان الشارع هادئًا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "La calle estaba tranquila.",
+      "example_translation": "The street was quiet.",
+      "example_translation_ar": "كان الشارع هادئًا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/dae6ec2fc4883a952eb501572d111c3985bb8fb5ee3d6c81fd7bc3f1c7fdc5a1.mp3",
+      "order_number": 132,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0133",
+      "course_id": "spanish-a2",
+      "word": "Mientras cocinaba, sonó el teléfono.",
+      "translation": "While I was cooking, the phone rang.",
+      "translation_ar": "بينما كنت أطبخ، رنّ الهاتف.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Mientras cocinaba, sonó el teléfono.",
+      "example_translation": "While I was cooking, the phone rang.",
+      "example_translation_ar": "بينما كنت أطبخ، رنّ الهاتف.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e0670788884726447c4ec2a80ff868ee9419c633846b78ddf04f7bdd1c971e9.mp3",
+      "order_number": 133,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0134",
+      "course_id": "spanish-a2",
+      "word": "Todos los veranos visitábamos a mis abuelos.",
+      "translation": "Every summer we used to visit my grandparents.",
+      "translation_ar": "كنّا نزور جدّيّ كلّ صيف.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Todos los veranos visitábamos a mis abuelos.",
+      "example_translation": "Every summer we used to visit my grandparents.",
+      "example_translation_ar": "كنّا نزور جدّيّ كلّ صيف.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b0ed7eb4cf281fa97b960b8278a32540c101039444220a0f9ae8622d9c356eec.mp3",
+      "order_number": 134,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "vocabulary",
+    "row": {
+      "id": "spa-a2-v0135",
+      "course_id": "spanish-a2",
+      "word": "El verano pasado viajé solo.",
+      "translation": "Last summer I travelled alone.",
+      "translation_ar": "سافرت وحدي في الصيف الماضي.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "El verano pasado viajé solo.",
+      "example_translation": "Last summer I travelled alone.",
+      "example_translation_ar": "سافرت وحدي في الصيف الماضي.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/70277cf79ea73dbeb59344d5fe4aaa837e5b4c35907b55ae8bc8e8ee1cfa0b1f.mp3",
+      "order_number": 135,
+      "tags": "[\"a2\",\"unit09\",\"source:daybook\",\"original-functional-chunk\"]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u09-l01",
+      "unit_id": "spa-a2-u09",
+      "title": "Discover the Pattern",
+      "title_ar": "اكتشف التركيب",
+      "title_target": "Descubrir — Yesterday and Before",
+      "description": "Recognize the new pattern and listen to it in short exchanges. Use the imperfecto for past habits and background descriptions: trabajaba, vivía, era, tenía. Use the indefinido for completed events in the story: llegué, empezó. Cuando and mientras help connect events, but choose the tense from the meaning rather than the conjunction alone.",
+      "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. نستخدم الماضي الناقص ⁨imperfecto⁩ للعادات ووصف الخلفيّة في الماضي: ⁨trabajaba⁩ و⁨viv⁩í⁨a⁩ و⁨era⁩ و⁨ten⁩í⁨a.⁩ ونستخدم ⁨indefinido⁩ للأحداث المكتملة مثل ⁨llegu⁩é و⁨empez⁩ó. تساعد ⁨cuando⁩ و⁨mientras⁩ على الربط، لكنّ معنى الحدث هو الذي يحدّد الزمن.",
+      "order_number": 1,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l01-ex01",
+      "lesson_id": "spa-a2-u09-l01",
+      "question": "Choose the expression for: Where did you use to live?",
+      "correct_answer": "¿Dónde vivías antes?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Vivía cerca de la universidad.\",\"Empezó a llover cuando salí de casa.\",\"Antes teníamos un coche pequeño.\",\"¿Dónde vivías antes?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0121\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"The expression matches the situation: Where did you use to live?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: أين كنت تسكن سابقًا؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ¿⁨D⁩ó⁨nde viv⁩í⁨as antes?⁩\"},\"option_audio\":[{\"text\":\"Vivía cerca de la universidad.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a54ad82b161a7fc27b32da3e21537a772c91bcbe061867461b331157f0a3956b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b56b560e02adf4952b199b8c895251fd5dcb6a6d0119abb155dfbf6cbcba0caa.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Empezó a llover cuando salí de casa.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e9de6d5adfaad65562944425b99ba8c892c1086408e57ea206a4dcc1d78feb9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b62470d8d8314187ff262540f2465cc31aa42cb12e4d1576e14d87e6d56eea76.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Antes teníamos un coche pequeño.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0441e4dce3252032c7ce9300fe13fc508c7e73478b0ea140798b420c35b4e548.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ed052736d03a75688a81d643a802849c3c40763e34462791969fe8f92a1cb5b1.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Dónde vivías antes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4ae6ef07819470b2dec94b3497381f74247faa019527ac4ec2556439950e6426.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a75dd60075893c656e7548ef02210d3bb4c5d9feb092f75a4f757a6a5b998f2d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l01-ex02",
+      "lesson_id": "spa-a2-u09-l01",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Vivía cerca de la universidad.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a54ad82b161a7fc27b32da3e21537a772c91bcbe061867461b331157f0a3956b.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"¿Qué pasó el día de la tormenta?\",\"Vivía cerca de la universidad.\",\"Cuando era niña, leía mucho.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0122\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"The recording says: Vivía cerca de la universidad.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Viv⁩í⁨a cerca de la universidad.⁩\"},\"audio_text\":\"Vivía cerca de la universidad.\",\"transcript\":\"Vivía cerca de la universidad.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b56b560e02adf4952b199b8c895251fd5dcb6a6d0119abb155dfbf6cbcba0caa.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Vivía cerca de la universidad.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"¿Qué pasó el día de la tormenta?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0ca0bd017b4a054e2d838f08c8403bac4d628fec65b5dd5bea55f2649191d27d.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c51936b19f02d09674f7c606afdb8bc663fed5af3264df42477fc3a256c00810.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Vivía cerca de la universidad.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a54ad82b161a7fc27b32da3e21537a772c91bcbe061867461b331157f0a3956b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b56b560e02adf4952b199b8c895251fd5dcb6a6d0119abb155dfbf6cbcba0caa.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Cuando era niña, leía mucho.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/845866097ca1aae701d395ac79591f11652c5798ce65910c8a672fff6d1de248.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1ffbf49521ef724e3b4c6750f72b967c611744d8566b23bc944d2e09c7e22192.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l01-ex03",
+      "lesson_id": "spa-a2-u09-l01",
+      "question": "Complete: Cuando era niña, yo ___ mucho.",
+      "correct_answer": "leía",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"leía\",\"leíamos\",\"leías\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0121\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"Correct sentence: Cuando era niña, yo leía mucho.\",\"ar\":{\"question\":\"أكمل: ⁨Cuando era ni⁩ñ⁨a, yo⁩ ___ ⁨mucho.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Cuando era niña, yo leía mucho.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l01-ex04",
+      "lesson_id": "spa-a2-u09-l01",
+      "question": "Choose the expression for: How did you use to get to class?",
+      "correct_answer": "¿Cómo ibas a clase?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"Normalmente iba a pie.\",\"¿Llegaste tarde a clase?\",\"¿Cómo ibas a clase?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0123\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"This sentence expresses: How did you use to get to class?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: كيف كنت تذهب إلى الدرس؟\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: كيف كنت تذهب إلى الدرس؟\"},\"option_audio\":[{\"text\":\"Normalmente iba a pie.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fec1d06e38f7ae00bd85d77f3fa9d6e42f174b301f86d10eb3ab3e3e64756c1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d578b835c74117859a2b8ab134a0e0c4da534b73845878c10b11b5cc98f1199c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Llegaste tarde a clase?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f2c5a8a1281d7b29261f283619ecec2ccdc5878055f8c266e7fe83d6bac5d105.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/27bd7e768dd0f8e0954aaf1f852eec92a427cb4029558273759181ea0daef5d4.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Cómo ibas a clase?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5d3321d09ef92768dc91c7dc7dad1c145959fb9b9af9e7c7a69fea21217d4238.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/330c30f2b50bdc738c8bbbea0f59a9c270eff4ba9b90af17d9092612463ad8ff.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l01-ex05",
+      "lesson_id": "spa-a2-u09-l01",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"¿Dónde vivías antes?\",\"أين كنت تسكن سابقًا؟\",\"Vivía cerca de la universidad.\",\"كنت أسكن قرب الجامعة.\",\"¿Cómo ibas a clase?\",\"كيف كنت تذهب إلى الدرس؟\",\"Normalmente iba a pie.\",\"كنت أذهب مشيًا عادةً.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0121\",\"spa-a2-v0122\",\"spa-a2-v0123\",\"spa-a2-v0124\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"¿Dónde vivías antes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4ae6ef07819470b2dec94b3497381f74247faa019527ac4ec2556439950e6426.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a75dd60075893c656e7548ef02210d3bb4c5d9feb092f75a4f757a6a5b998f2d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Vivía cerca de la universidad.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a54ad82b161a7fc27b32da3e21537a772c91bcbe061867461b331157f0a3956b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b56b560e02adf4952b199b8c895251fd5dcb6a6d0119abb155dfbf6cbcba0caa.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Cómo ibas a clase?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5d3321d09ef92768dc91c7dc7dad1c145959fb9b9af9e7c7a69fea21217d4238.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/330c30f2b50bdc738c8bbbea0f59a9c270eff4ba9b90af17d9092612463ad8ff.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Normalmente iba a pie.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fec1d06e38f7ae00bd85d77f3fa9d6e42f174b301f86d10eb3ab3e3e64756c1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d578b835c74117859a2b8ab134a0e0c4da534b73845878c10b11b5cc98f1199c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l01-ex06",
+      "lesson_id": "spa-a2-u09-l01",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Normalmente iba a pie.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fec1d06e38f7ae00bd85d77f3fa9d6e42f174b301f86d10eb3ab3e3e64756c1.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Cuando era niña, leía mucho.\",\"Mientras cocinaba, sonó el teléfono.\",\"Normalmente iba a pie.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0124\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"The speaker uses: Normalmente iba a pie.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Normalmente iba a pie.⁩\"},\"audio_text\":\"Normalmente iba a pie.\",\"transcript\":\"Normalmente iba a pie.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d578b835c74117859a2b8ab134a0e0c4da534b73845878c10b11b5cc98f1199c.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Normalmente iba a pie.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Cuando era niña, leía mucho.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/845866097ca1aae701d395ac79591f11652c5798ce65910c8a672fff6d1de248.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1ffbf49521ef724e3b4c6750f72b967c611744d8566b23bc944d2e09c7e22192.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Mientras cocinaba, sonó el teléfono.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e0670788884726447c4ec2a80ff868ee9419c633846b78ddf04f7bdd1c971e9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e3b72c9b1baa339ae65a44418f3ee9ef6be0dde2b4c3fc747ba0b3c190d66c8.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Normalmente iba a pie.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fec1d06e38f7ae00bd85d77f3fa9d6e42f174b301f86d10eb3ab3e3e64756c1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d578b835c74117859a2b8ab134a0e0c4da534b73845878c10b11b5cc98f1199c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l01-ex07",
+      "lesson_id": "spa-a2-u09-l01",
+      "question": "Choose the missing form: Antes nosotros ___ un coche pequeño.",
+      "correct_answer": "teníamos",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"tenían\",\"tenías\",\"teníamos\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0122\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"Correct sentence: Antes nosotros teníamos un coche pequeño.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Antes nosotros⁩ ___ ⁨un coche peque⁩ñ⁨o.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Antes nosotros teníamos un coche pequeño.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l01-ex08",
+      "lesson_id": "spa-a2-u09-l01",
+      "question": "Build the sentence. Start with: Vivía",
+      "correct_answer": "Vivía cerca de la universidad",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"cerca\",\"de\",\"la\",\"universidad\",\"Vivía\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0122\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"The completed sentence is: Vivía cerca de la universidad.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Viv⁩í⁨a⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Viv⁩í⁨a cerca de la universidad.⁩\"},\"word_order_tokens\":[\"Vivía\",\"cerca\",\"de\",\"la\",\"universidad\"],\"accepted\":[\"Vivía cerca de la universidad.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l01-ex09",
+      "lesson_id": "spa-a2-u09-l01",
+      "question": "Read “¿Dónde vivías antes?”. It means: Where did you use to live?",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0121\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"The target sentence means: Where did you use to live?\",\"ar\":{\"question\":\"اقرأ «¿⁨D⁩ó⁨nde viv⁩í⁨as antes?⁩». معناها: أين كنت تسكن سابقًا؟\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: أين كنت تسكن سابقًا؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l01-ex10",
+      "lesson_id": "spa-a2-u09-l01",
+      "question": "Earlier-unit review. Choose: Are you interested in museums?",
+      "correct_answer": "¿Te interesan los museos?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Sí, me encanta visitar museos.\",\"A mí también. ¿Vamos el sábado?\",\"Sí, me interesa la nueva exposición.\",\"¿Te interesan los museos?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0106\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"The expression means: Are you interested in museums?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل تهتمّ بالمتاحف؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل تهتمّ بالمتاحف؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l01-ex11",
+      "lesson_id": "spa-a2-u09-l01",
+      "question": "Earlier-unit review. Choose: Yes, I love visiting museums.",
+      "correct_answer": "Sí, me encanta visitar museos.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"A mí también. ¿Vamos el sábado?\",\"Sí, me interesa la nueva exposición.\",\"¿Te interesan los museos?\",\"Sí, me encanta visitar museos.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0107\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"The expression means: Yes, I love visiting museums.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: نعم، أحبّ زيارة المتاحف كثيرًا.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: نعم، أحبّ زيارة المتاحف كثيرًا.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l01-ex12",
+      "lesson_id": "spa-a2-u09-l01",
+      "question": "Say: Sí, pero el profesor fue comprensivo.",
+      "correct_answer": "Sí, pero el profesor fue comprensivo.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d0e42a9da5eb9a9f112ae697adcac1bdf39b5082a64becd9369b6079ddb092cc.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Sí, pero el profesor fue comprensivo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0128\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨S⁩í, ⁨pero el profesor fue comprensivo.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Sí, pero el profesor fue comprensivo.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3e7aafdecefd3f18c6cc30c6ba63f93f5e441454711ecba47828a9854785cafd.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, pero el profesor fue comprensivo.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u09-l02",
+      "unit_id": "spa-a2-u09",
+      "title": "Build and Compare",
+      "title_ar": "كوّن الجمل وقارن",
+      "title_target": "Practicar — Yesterday and Before",
+      "description": "Build statements and questions and compare the forms. Use the imperfecto for past habits and background descriptions: trabajaba, vivía, era, tenía. Use the indefinido for completed events in the story: llegué, empezó. Cuando and mientras help connect events, but choose the tense from the meaning rather than the conjunction alone.",
+      "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. نستخدم الماضي الناقص ⁨imperfecto⁩ للعادات ووصف الخلفيّة في الماضي: ⁨trabajaba⁩ و⁨viv⁩í⁨a⁩ و⁨era⁩ و⁨ten⁩í⁨a.⁩ ونستخدم ⁨indefinido⁩ للأحداث المكتملة مثل ⁨llegu⁩é و⁨empez⁩ó. تساعد ⁨cuando⁩ و⁨mientras⁩ على الربط، لكنّ معنى الحدث هو الذي يحدّد الزمن.",
+      "order_number": 2,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l02-ex01",
+      "lesson_id": "spa-a2-u09-l02",
+      "question": "Choose the expression for: When I was a girl, I used to read a lot.",
+      "correct_answer": "Cuando era niña, leía mucho.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"Todos los veranos visitábamos a mis abuelos.\",\"¿Cómo ibas a clase?\",\"Cuando era niña, leía mucho.\",\"Antes teníamos un coche pequeño.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0129\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"The expression matches the situation: When I was a girl, I used to read a lot.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: عندما كنت طفلة، كنت أقرأ كثيرًا.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Cuando era ni⁩ñ⁨a, le⁩í⁨a mucho.⁩\"},\"option_audio\":[{\"text\":\"Todos los veranos visitábamos a mis abuelos.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b0ed7eb4cf281fa97b960b8278a32540c101039444220a0f9ae8622d9c356eec.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5984fe031a8d35f451906f8b484ed1a9896858b66e2c0c83c52c2ac2de6a657d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Cómo ibas a clase?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5d3321d09ef92768dc91c7dc7dad1c145959fb9b9af9e7c7a69fea21217d4238.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/330c30f2b50bdc738c8bbbea0f59a9c270eff4ba9b90af17d9092612463ad8ff.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Cuando era niña, leía mucho.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/845866097ca1aae701d395ac79591f11652c5798ce65910c8a672fff6d1de248.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1ffbf49521ef724e3b4c6750f72b967c611744d8566b23bc944d2e09c7e22192.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Antes teníamos un coche pequeño.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0441e4dce3252032c7ce9300fe13fc508c7e73478b0ea140798b420c35b4e548.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ed052736d03a75688a81d643a802849c3c40763e34462791969fe8f92a1cb5b1.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l02-ex02",
+      "lesson_id": "spa-a2-u09-l02",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Antes teníamos un coche pequeño.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0441e4dce3252032c7ce9300fe13fc508c7e73478b0ea140798b420c35b4e548.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Mientras cocinaba, sonó el teléfono.\",\"Antes teníamos un coche pequeño.\",\"Vivía cerca de la universidad.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0130\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"The recording says: Antes teníamos un coche pequeño.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Antes ten⁩í⁨amos un coche peque⁩ñ⁨o.⁩\"},\"audio_text\":\"Antes teníamos un coche pequeño.\",\"transcript\":\"Antes teníamos un coche pequeño.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ed052736d03a75688a81d643a802849c3c40763e34462791969fe8f92a1cb5b1.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Antes teníamos un coche pequeño.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Mientras cocinaba, sonó el teléfono.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e0670788884726447c4ec2a80ff868ee9419c633846b78ddf04f7bdd1c971e9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e3b72c9b1baa339ae65a44418f3ee9ef6be0dde2b4c3fc747ba0b3c190d66c8.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Antes teníamos un coche pequeño.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0441e4dce3252032c7ce9300fe13fc508c7e73478b0ea140798b420c35b4e548.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ed052736d03a75688a81d643a802849c3c40763e34462791969fe8f92a1cb5b1.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Vivía cerca de la universidad.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a54ad82b161a7fc27b32da3e21537a772c91bcbe061867461b331157f0a3956b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b56b560e02adf4952b199b8c895251fd5dcb6a6d0119abb155dfbf6cbcba0caa.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l02-ex03",
+      "lesson_id": "spa-a2-u09-l02",
+      "question": "Complete: Antes nosotros ___ un coche pequeño.",
+      "correct_answer": "teníamos",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"teníamos\",\"tenías\",\"tenían\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0129\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"Correct sentence: Antes nosotros teníamos un coche pequeño.\",\"ar\":{\"question\":\"أكمل: ⁨Antes nosotros⁩ ___ ⁨un coche peque⁩ñ⁨o.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Antes nosotros teníamos un coche pequeño.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l02-ex04",
+      "lesson_id": "spa-a2-u09-l02",
+      "question": "Choose the expression for: Yesterday we bought a new car.",
+      "correct_answer": "Ayer compramos un coche nuevo.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"La calle estaba tranquila.\",\"El verano pasado viajé solo.\",\"Ayer compramos un coche nuevo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0131\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"This sentence expresses: Yesterday we bought a new car.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: اشترينا أمس سيّارة جديدة.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: اشترينا أمس سيّارة جديدة.\"},\"option_audio\":[{\"text\":\"La calle estaba tranquila.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/dae6ec2fc4883a952eb501572d111c3985bb8fb5ee3d6c81fd7bc3f1c7fdc5a1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/840a64826c57f32f480768d40af6eaa29ae2a983089d0b3039474930a92fe2ec.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"El verano pasado viajé solo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/70277cf79ea73dbeb59344d5fe4aaa837e5b4c35907b55ae8bc8e8ee1cfa0b1f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/001c24cf8ae202b284a4939d1775cadb586bd9e131d7f83dfe98461ae08accb9.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Ayer compramos un coche nuevo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bb0c97f4c41a6553117538bbf48f3096a446aebee3e542ec0318a8d52d063be4.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6745c0f51c9e64e83a9f0ea10f04b0061565331f2860a0686267a83c0149e37b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l02-ex05",
+      "lesson_id": "spa-a2-u09-l02",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Cuando era niña, leía mucho.\",\"عندما كنت طفلة، كنت أقرأ كثيرًا.\",\"Antes teníamos un coche pequeño.\",\"كان لدينا سابقًا سيّارة صغيرة.\",\"Ayer compramos un coche nuevo.\",\"اشترينا أمس سيّارة جديدة.\",\"La calle estaba tranquila.\",\"كان الشارع هادئًا.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0129\",\"spa-a2-v0130\",\"spa-a2-v0131\",\"spa-a2-v0132\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Cuando era niña, leía mucho.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/845866097ca1aae701d395ac79591f11652c5798ce65910c8a672fff6d1de248.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1ffbf49521ef724e3b4c6750f72b967c611744d8566b23bc944d2e09c7e22192.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Antes teníamos un coche pequeño.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0441e4dce3252032c7ce9300fe13fc508c7e73478b0ea140798b420c35b4e548.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ed052736d03a75688a81d643a802849c3c40763e34462791969fe8f92a1cb5b1.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Ayer compramos un coche nuevo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bb0c97f4c41a6553117538bbf48f3096a446aebee3e542ec0318a8d52d063be4.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6745c0f51c9e64e83a9f0ea10f04b0061565331f2860a0686267a83c0149e37b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"La calle estaba tranquila.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/dae6ec2fc4883a952eb501572d111c3985bb8fb5ee3d6c81fd7bc3f1c7fdc5a1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/840a64826c57f32f480768d40af6eaa29ae2a983089d0b3039474930a92fe2ec.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l02-ex06",
+      "lesson_id": "spa-a2-u09-l02",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "La calle estaba tranquila.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/dae6ec2fc4883a952eb501572d111c3985bb8fb5ee3d6c81fd7bc3f1c7fdc5a1.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Vivía cerca de la universidad.\",\"Empezó a llover cuando salí de casa.\",\"La calle estaba tranquila.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0132\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"The speaker uses: La calle estaba tranquila.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨La calle estaba tranquila.⁩\"},\"audio_text\":\"La calle estaba tranquila.\",\"transcript\":\"La calle estaba tranquila.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/840a64826c57f32f480768d40af6eaa29ae2a983089d0b3039474930a92fe2ec.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"La calle estaba tranquila.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Vivía cerca de la universidad.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a54ad82b161a7fc27b32da3e21537a772c91bcbe061867461b331157f0a3956b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b56b560e02adf4952b199b8c895251fd5dcb6a6d0119abb155dfbf6cbcba0caa.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Empezó a llover cuando salí de casa.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e9de6d5adfaad65562944425b99ba8c892c1086408e57ea206a4dcc1d78feb9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b62470d8d8314187ff262540f2465cc31aa42cb12e4d1576e14d87e6d56eea76.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"La calle estaba tranquila.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/dae6ec2fc4883a952eb501572d111c3985bb8fb5ee3d6c81fd7bc3f1c7fdc5a1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/840a64826c57f32f480768d40af6eaa29ae2a983089d0b3039474930a92fe2ec.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l02-ex07",
+      "lesson_id": "spa-a2-u09-l02",
+      "question": "Choose the missing form: Ayer nosotros ___ un coche nuevo.",
+      "correct_answer": "compramos",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"compraré\",\"compra\",\"compramos\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0130\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"Correct sentence: Ayer nosotros compramos un coche nuevo.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Ayer nosotros⁩ ___ ⁨un coche nuevo.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Ayer nosotros compramos un coche nuevo.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l02-ex08",
+      "lesson_id": "spa-a2-u09-l02",
+      "question": "Build the sentence. Start with: Antes",
+      "correct_answer": "Antes teníamos un coche pequeño",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"teníamos\",\"un\",\"coche\",\"pequeño\",\"Antes\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0130\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"The completed sentence is: Antes teníamos un coche pequeño.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Antes⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Antes ten⁩í⁨amos un coche peque⁩ñ⁨o.⁩\"},\"word_order_tokens\":[\"Antes\",\"teníamos\",\"un\",\"coche\",\"pequeño\"],\"accepted\":[\"Antes teníamos un coche pequeño.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l02-ex09",
+      "lesson_id": "spa-a2-u09-l02",
+      "question": "Read “Cuando era niña, leía mucho.”. It means: I used to live near the university.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0129\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"The target sentence means: When I was a girl, I used to read a lot.\",\"ar\":{\"question\":\"اقرأ «⁨Cuando era ni⁩ñ⁨a, le⁩í⁨a mucho.⁩». معناها: كنت أسكن قرب الجامعة.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: عندما كنت طفلة، كنت أقرأ كثيرًا.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l02-ex10",
+      "lesson_id": "spa-a2-u09-l02",
+      "question": "Earlier-unit review. Choose: Me too. Shall we go on Saturday?",
+      "correct_answer": "A mí también. ¿Vamos el sábado?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Sí, me interesa la nueva exposición.\",\"¿Te interesan los museos?\",\"Sí, me encanta visitar museos.\",\"A mí también. ¿Vamos el sábado?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0108\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"The expression means: Me too. Shall we go on Saturday?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: وأنا أيضًا. هل نذهب يوم السبت؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: وأنا أيضًا. هل نذهب يوم السبت؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l02-ex11",
+      "lesson_id": "spa-a2-u09-l02",
+      "question": "Earlier-unit review. Choose: Yes, I am interested in the new exhibition.",
+      "correct_answer": "Sí, me interesa la nueva exposición.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Te interesan los museos?\",\"Sí, me encanta visitar museos.\",\"A mí también. ¿Vamos el sábado?\",\"Sí, me interesa la nueva exposición.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0109\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"The expression means: Yes, I am interested in the new exhibition.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: نعم، يهمّني المعرض الجديد.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: نعم، يهمّني المعرض الجديد.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l02-ex12",
+      "lesson_id": "spa-a2-u09-l02",
+      "question": "Say: Normalmente iba a pie.",
+      "correct_answer": "Normalmente iba a pie.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fec1d06e38f7ae00bd85d77f3fa9d6e42f174b301f86d10eb3ab3e3e64756c1.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Normalmente iba a pie.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0124\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨Normalmente iba a pie.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Normalmente iba a pie.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d578b835c74117859a2b8ab134a0e0c4da534b73845878c10b11b5cc98f1199c.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Normalmente iba a pie.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u09-l03",
+      "unit_id": "spa-a2-u09",
+      "title": "A Friendly Conversation",
+      "title_ar": "محادثة ودّية",
+      "title_target": "Usar — Yesterday and Before",
+      "description": "Use the expressions in a short polite conversation. Use the imperfecto for past habits and background descriptions: trabajaba, vivía, era, tenía. Use the indefinido for completed events in the story: llegué, empezó. Cuando and mientras help connect events, but choose the tense from the meaning rather than the conjunction alone.",
+      "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. نستخدم الماضي الناقص ⁨imperfecto⁩ للعادات ووصف الخلفيّة في الماضي: ⁨trabajaba⁩ و⁨viv⁩í⁨a⁩ و⁨era⁩ و⁨ten⁩í⁨a.⁩ ونستخدم ⁨indefinido⁩ للأحداث المكتملة مثل ⁨llegu⁩é و⁨empez⁩ó. تساعد ⁨cuando⁩ و⁨mientras⁩ على الربط، لكنّ معنى الحدث هو الذي يحدّد الزمن.",
+      "order_number": 3,
+      "type": "regular",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 40
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l03-ex01",
+      "lesson_id": "spa-a2-u09-l03",
+      "question": "Choose the expression for: While I was cooking, the phone rang.",
+      "correct_answer": "Mientras cocinaba, sonó el teléfono.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"¿Llegaste tarde a clase?\",\"Mientras cocinaba, sonó el teléfono.\",\"Todos los veranos visitábamos a mis abuelos.\",\"¿Cómo ibas a clase?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0133\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"The expression matches the situation: While I was cooking, the phone rang.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: بينما كنت أطبخ، رنّ الهاتف.\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ⁨Mientras cocinaba, son⁩ó ⁨el tel⁩é⁨fono.⁩\"},\"option_audio\":[{\"text\":\"¿Llegaste tarde a clase?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f2c5a8a1281d7b29261f283619ecec2ccdc5878055f8c266e7fe83d6bac5d105.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/27bd7e768dd0f8e0954aaf1f852eec92a427cb4029558273759181ea0daef5d4.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Mientras cocinaba, sonó el teléfono.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e0670788884726447c4ec2a80ff868ee9419c633846b78ddf04f7bdd1c971e9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e3b72c9b1baa339ae65a44418f3ee9ef6be0dde2b4c3fc747ba0b3c190d66c8.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Todos los veranos visitábamos a mis abuelos.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b0ed7eb4cf281fa97b960b8278a32540c101039444220a0f9ae8622d9c356eec.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5984fe031a8d35f451906f8b484ed1a9896858b66e2c0c83c52c2ac2de6a657d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Cómo ibas a clase?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5d3321d09ef92768dc91c7dc7dad1c145959fb9b9af9e7c7a69fea21217d4238.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/330c30f2b50bdc738c8bbbea0f59a9c270eff4ba9b90af17d9092612463ad8ff.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l03-ex02",
+      "lesson_id": "spa-a2-u09-l03",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Todos los veranos visitábamos a mis abuelos.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b0ed7eb4cf281fa97b960b8278a32540c101039444220a0f9ae8622d9c356eec.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"Vivía cerca de la universidad.\",\"Todos los veranos visitábamos a mis abuelos.\",\"Empezó a llover cuando salí de casa.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0134\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"The recording says: Todos los veranos visitábamos a mis abuelos.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Todos los veranos visit⁩á⁨bamos a mis abuelos.⁩\"},\"audio_text\":\"Todos los veranos visitábamos a mis abuelos.\",\"transcript\":\"Todos los veranos visitábamos a mis abuelos.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5984fe031a8d35f451906f8b484ed1a9896858b66e2c0c83c52c2ac2de6a657d.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Todos los veranos visitábamos a mis abuelos.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Vivía cerca de la universidad.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a54ad82b161a7fc27b32da3e21537a772c91bcbe061867461b331157f0a3956b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b56b560e02adf4952b199b8c895251fd5dcb6a6d0119abb155dfbf6cbcba0caa.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Todos los veranos visitábamos a mis abuelos.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b0ed7eb4cf281fa97b960b8278a32540c101039444220a0f9ae8622d9c356eec.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5984fe031a8d35f451906f8b484ed1a9896858b66e2c0c83c52c2ac2de6a657d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Empezó a llover cuando salí de casa.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e9de6d5adfaad65562944425b99ba8c892c1086408e57ea206a4dcc1d78feb9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b62470d8d8314187ff262540f2465cc31aa42cb12e4d1576e14d87e6d56eea76.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l03-ex03",
+      "lesson_id": "spa-a2-u09-l03",
+      "question": "Complete: Ayer nosotros ___ un coche nuevo.",
+      "correct_answer": "compramos",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"compramos\",\"compra\",\"compraré\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0133\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"Correct sentence: Ayer nosotros compramos un coche nuevo.\",\"ar\":{\"question\":\"أكمل: ⁨Ayer nosotros⁩ ___ ⁨un coche nuevo.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Ayer nosotros compramos un coche nuevo.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l03-ex04",
+      "lesson_id": "spa-a2-u09-l03",
+      "question": "Choose the expression for: Last summer I travelled alone.",
+      "correct_answer": "El verano pasado viajé solo.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"¿Dónde vivías antes?\",\"Normalmente iba a pie.\",\"El verano pasado viajé solo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0135\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"This sentence expresses: Last summer I travelled alone.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: سافرت وحدي في الصيف الماضي.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: سافرت وحدي في الصيف الماضي.\"},\"option_audio\":[{\"text\":\"¿Dónde vivías antes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4ae6ef07819470b2dec94b3497381f74247faa019527ac4ec2556439950e6426.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a75dd60075893c656e7548ef02210d3bb4c5d9feb092f75a4f757a6a5b998f2d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Normalmente iba a pie.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fec1d06e38f7ae00bd85d77f3fa9d6e42f174b301f86d10eb3ab3e3e64756c1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d578b835c74117859a2b8ab134a0e0c4da534b73845878c10b11b5cc98f1199c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"El verano pasado viajé solo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/70277cf79ea73dbeb59344d5fe4aaa837e5b4c35907b55ae8bc8e8ee1cfa0b1f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/001c24cf8ae202b284a4939d1775cadb586bd9e131d7f83dfe98461ae08accb9.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l03-ex05",
+      "lesson_id": "spa-a2-u09-l03",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"Mientras cocinaba, sonó el teléfono.\",\"بينما كنت أطبخ، رنّ الهاتف.\",\"Todos los veranos visitábamos a mis abuelos.\",\"كنّا نزور جدّيّ كلّ صيف.\",\"El verano pasado viajé solo.\",\"سافرت وحدي في الصيف الماضي.\",\"¿Dónde vivías antes?\",\"أين كنت تسكن سابقًا؟\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0133\",\"spa-a2-v0134\",\"spa-a2-v0135\",\"spa-a2-v0121\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"Mientras cocinaba, sonó el teléfono.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/8e0670788884726447c4ec2a80ff868ee9419c633846b78ddf04f7bdd1c971e9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e3b72c9b1baa339ae65a44418f3ee9ef6be0dde2b4c3fc747ba0b3c190d66c8.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Todos los veranos visitábamos a mis abuelos.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b0ed7eb4cf281fa97b960b8278a32540c101039444220a0f9ae8622d9c356eec.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5984fe031a8d35f451906f8b484ed1a9896858b66e2c0c83c52c2ac2de6a657d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"El verano pasado viajé solo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/70277cf79ea73dbeb59344d5fe4aaa837e5b4c35907b55ae8bc8e8ee1cfa0b1f.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/001c24cf8ae202b284a4939d1775cadb586bd9e131d7f83dfe98461ae08accb9.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Dónde vivías antes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4ae6ef07819470b2dec94b3497381f74247faa019527ac4ec2556439950e6426.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a75dd60075893c656e7548ef02210d3bb4c5d9feb092f75a4f757a6a5b998f2d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l03-ex06",
+      "lesson_id": "spa-a2-u09-l03",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "¿Dónde vivías antes?",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4ae6ef07819470b2dec94b3497381f74247faa019527ac4ec2556439950e6426.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Empezó a llover cuando salí de casa.\",\"Antes teníamos un coche pequeño.\",\"¿Dónde vivías antes?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0121\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"The speaker uses: ¿Dónde vivías antes?\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ¿⁨D⁩ó⁨nde viv⁩í⁨as antes?⁩\"},\"audio_text\":\"¿Dónde vivías antes?\",\"transcript\":\"¿Dónde vivías antes?\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a75dd60075893c656e7548ef02210d3bb4c5d9feb092f75a4f757a6a5b998f2d.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"¿Dónde vivías antes?\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Empezó a llover cuando salí de casa.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e9de6d5adfaad65562944425b99ba8c892c1086408e57ea206a4dcc1d78feb9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b62470d8d8314187ff262540f2465cc31aa42cb12e4d1576e14d87e6d56eea76.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Antes teníamos un coche pequeño.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0441e4dce3252032c7ce9300fe13fc508c7e73478b0ea140798b420c35b4e548.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ed052736d03a75688a81d643a802849c3c40763e34462791969fe8f92a1cb5b1.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Dónde vivías antes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4ae6ef07819470b2dec94b3497381f74247faa019527ac4ec2556439950e6426.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a75dd60075893c656e7548ef02210d3bb4c5d9feb092f75a4f757a6a5b998f2d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l03-ex07",
+      "lesson_id": "spa-a2-u09-l03",
+      "question": "Choose the missing form: Mientras cocinaba, ___ el teléfono.",
+      "correct_answer": "sonó",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"suenan\",\"sonar\",\"sonó\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0134\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"Correct sentence: Mientras cocinaba, sonó el teléfono.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Mientras cocinaba,⁩ ___ ⁨el tel⁩é⁨fono.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Mientras cocinaba, sonó el teléfono.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l03-ex08",
+      "lesson_id": "spa-a2-u09-l03",
+      "question": "Build the sentence. Start with: Todos",
+      "correct_answer": "Todos los veranos visitábamos a mis abuelos",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"los\",\"veranos\",\"visitábamos\",\"a\",\"mis\",\"abuelos\",\"Todos\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0134\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"The completed sentence is: Todos los veranos visitábamos a mis abuelos.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨Todos⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨Todos los veranos visit⁩á⁨bamos a mis abuelos.⁩\"},\"word_order_tokens\":[\"Todos\",\"los\",\"veranos\",\"visitábamos\",\"a\",\"mis\",\"abuelos\"],\"accepted\":[\"Todos los veranos visitábamos a mis abuelos.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l03-ex09",
+      "lesson_id": "spa-a2-u09-l03",
+      "question": "Read “Mientras cocinaba, sonó el teléfono.”. It means: While I was cooking, the phone rang.",
+      "correct_answer": "true",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0133\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"The target sentence means: While I was cooking, the phone rang.\",\"ar\":{\"question\":\"اقرأ «⁨Mientras cocinaba, son⁩ó ⁨el tel⁩é⁨fono.⁩». معناها: بينما كنت أطبخ، رنّ الهاتف.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: بينما كنت أطبخ، رنّ الهاتف.\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l03-ex10",
+      "lesson_id": "spa-a2-u09-l03",
+      "question": "Earlier-unit review. Choose: Are you interested in museums?",
+      "correct_answer": "¿Te interesan los museos?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Sí, me encanta visitar museos.\",\"A mí también. ¿Vamos el sábado?\",\"Sí, me interesa la nueva exposición.\",\"¿Te interesan los museos?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0106\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"The expression means: Are you interested in museums?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: هل تهتمّ بالمتاحف؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: هل تهتمّ بالمتاحف؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l03-ex11",
+      "lesson_id": "spa-a2-u09-l03",
+      "question": "Earlier-unit review. Choose: Yes, I love visiting museums.",
+      "correct_answer": "Sí, me encanta visitar museos.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"A mí también. ¿Vamos el sábado?\",\"Sí, me interesa la nueva exposición.\",\"¿Te interesan los museos?\",\"Sí, me encanta visitar museos.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0107\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"The expression means: Yes, I love visiting museums.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: نعم، أحبّ زيارة المتاحف كثيرًا.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: نعم، أحبّ زيارة المتاحف كثيرًا.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l03-ex12",
+      "lesson_id": "spa-a2-u09-l03",
+      "question": "Say: Sí, pero el profesor fue comprensivo.",
+      "correct_answer": "Sí, pero el profesor fue comprensivo.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d0e42a9da5eb9a9f112ae697adcac1bdf39b5082a64becd9369b6079ddb092cc.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"Sí, pero el profesor fue comprensivo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0128\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨S⁩í, ⁨pero el profesor fue comprensivo.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"Sí, pero el profesor fue comprensivo.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3e7aafdecefd3f18c6cc30c6ba63f93f5e441454711ecba47828a9854785cafd.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Sí, pero el profesor fue comprensivo.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "lessons",
+    "row": {
+      "id": "spa-a2-u09-l04",
+      "unit_id": "spa-a2-u09",
+      "title": "Unit 9 Practical Checkpoint",
+      "title_ar": "الاختبار العملي للوحدة 2",
+      "title_target": "Repaso — Yesterday and Before",
+      "description": "Use the unit language in a mixed practical check. Use the imperfecto for past habits and background descriptions: trabajaba, vivía, era, tenía. Use the indefinido for completed events in the story: llegué, empezó. Cuando and mientras help connect events, but choose the tense from the meaning rather than the conjunction alone.",
+      "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. نستخدم الماضي الناقص ⁨imperfecto⁩ للعادات ووصف الخلفيّة في الماضي: ⁨trabajaba⁩ و⁨viv⁩í⁨a⁩ و⁨era⁩ و⁨ten⁩í⁨a.⁩ ونستخدم ⁨indefinido⁩ للأحداث المكتملة مثل ⁨llegu⁩é و⁨empez⁩ó. تساعد ⁨cuando⁩ و⁨mientras⁩ على الربط، لكنّ معنى الحدث هو الذي يحدّد الزمن.",
+      "order_number": 4,
+      "type": "checkpoint",
+      "xp_reward": 20,
+      "estimated_time": 8,
+      "legendary_xp": 60
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l04-ex01",
+      "lesson_id": "spa-a2-u09-l04",
+      "question": "Choose the expression for: Where did you use to live?",
+      "correct_answer": "¿Dónde vivías antes?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Check the action, the subject and whether the sentence asks or tells.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 1,
+      "type": "multiple-choice",
+      "options": "[\"¿Dónde vivías antes?\",\"Vivía cerca de la universidad.\",\"Empezó a llover cuando salí de casa.\",\"Antes teníamos un coche pequeño.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0121\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"The expression matches the situation: Where did you use to live?\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: أين كنت تسكن سابقًا؟\",\"hint\":\"انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.\",\"feedback\":\"العبارة المطابقة هي: ¿⁨D⁩ó⁨nde viv⁩í⁨as antes?⁩\"},\"option_audio\":[{\"text\":\"¿Dónde vivías antes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4ae6ef07819470b2dec94b3497381f74247faa019527ac4ec2556439950e6426.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a75dd60075893c656e7548ef02210d3bb4c5d9feb092f75a4f757a6a5b998f2d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Vivía cerca de la universidad.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a54ad82b161a7fc27b32da3e21537a772c91bcbe061867461b331157f0a3956b.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b56b560e02adf4952b199b8c895251fd5dcb6a6d0119abb155dfbf6cbcba0caa.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Empezó a llover cuando salí de casa.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e9de6d5adfaad65562944425b99ba8c892c1086408e57ea206a4dcc1d78feb9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b62470d8d8314187ff262540f2465cc31aa42cb12e4d1576e14d87e6d56eea76.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Antes teníamos un coche pequeño.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0441e4dce3252032c7ce9300fe13fc508c7e73478b0ea140798b420c35b4e548.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ed052736d03a75688a81d643a802849c3c40763e34462791969fe8f92a1cb5b1.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l04-ex02",
+      "lesson_id": "spa-a2-u09-l04",
+      "question": "Listen and choose the sentence you hear.",
+      "correct_answer": "Normalmente iba a pie.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fec1d06e38f7ae00bd85d77f3fa9d6e42f174b301f86d10eb3ab3e3e64756c1.mp3",
+      "image_url": null,
+      "hint": "Listen to the complete sentence, including its ending.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 2,
+      "type": "listening",
+      "options": "[\"¿Llegaste tarde a clase?\",\"Normalmente iba a pie.\",\"Ayer compramos un coche nuevo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0124\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"The recording says: Normalmente iba a pie.\",\"ar\":{\"question\":\"استمع واختر الجملة التي تسمعها.\",\"hint\":\"استمع إلى الجملة كاملةً، بما في ذلك نهايتها.\",\"feedback\":\"يقول التسجيل: ⁨Normalmente iba a pie.⁩\"},\"audio_text\":\"Normalmente iba a pie.\",\"transcript\":\"Normalmente iba a pie.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d578b835c74117859a2b8ab134a0e0c4da534b73845878c10b11b5cc98f1199c.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Normalmente iba a pie.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"¿Llegaste tarde a clase?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f2c5a8a1281d7b29261f283619ecec2ccdc5878055f8c266e7fe83d6bac5d105.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/27bd7e768dd0f8e0954aaf1f852eec92a427cb4029558273759181ea0daef5d4.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Normalmente iba a pie.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fec1d06e38f7ae00bd85d77f3fa9d6e42f174b301f86d10eb3ab3e3e64756c1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d578b835c74117859a2b8ab134a0e0c4da534b73845878c10b11b5cc98f1199c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Ayer compramos un coche nuevo.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/bb0c97f4c41a6553117538bbf48f3096a446aebee3e542ec0318a8d52d063be4.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/6745c0f51c9e64e83a9f0ea10f04b0061565331f2860a0686267a83c0149e37b.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l04-ex03",
+      "lesson_id": "spa-a2-u09-l04",
+      "question": "Complete: Mientras cocinaba, ___ el teléfono.",
+      "correct_answer": "sonó",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 3,
+      "type": "fill-blank",
+      "options": "[\"sonó\",\"sonar\",\"suenan\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0121\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"Correct sentence: Mientras cocinaba, sonó el teléfono.\",\"ar\":{\"question\":\"أكمل: ⁨Mientras cocinaba,⁩ ___ ⁨el tel⁩é⁨fono.⁩\",\"hint\":\"استعن بالفاعل والتركيب الموضّح في دليل الوحدة.\",\"feedback\":\"الجملة الصحيحة: ⁨Mientras cocinaba, sonó el teléfono.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l04-ex04",
+      "lesson_id": "spa-a2-u09-l04",
+      "question": "Choose the expression for: It started raining when I left home.",
+      "correct_answer": "Empezó a llover cuando salí de casa.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Distinguish the situation from the other two situations.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 4,
+      "type": "multiple-choice",
+      "options": "[\"¿Llegaste tarde a clase?\",\"Antes teníamos un coche pequeño.\",\"Empezó a llover cuando salí de casa.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0126\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"This sentence expresses: It started raining when I left home.\",\"ar\":{\"question\":\"اختر العبارة المناسبة لهذا المعنى: بدأ المطر عندما خرجت من البيت.\",\"hint\":\"ميّز الموقف المطلوب من الموقفين الآخرين.\",\"feedback\":\"تعبّر هذه الجملة عن: بدأ المطر عندما خرجت من البيت.\"},\"option_audio\":[{\"text\":\"¿Llegaste tarde a clase?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f2c5a8a1281d7b29261f283619ecec2ccdc5878055f8c266e7fe83d6bac5d105.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/27bd7e768dd0f8e0954aaf1f852eec92a427cb4029558273759181ea0daef5d4.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Antes teníamos un coche pequeño.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0441e4dce3252032c7ce9300fe13fc508c7e73478b0ea140798b420c35b4e548.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/ed052736d03a75688a81d643a802849c3c40763e34462791969fe8f92a1cb5b1.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Empezó a llover cuando salí de casa.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e9de6d5adfaad65562944425b99ba8c892c1086408e57ea206a4dcc1d78feb9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b62470d8d8314187ff262540f2465cc31aa42cb12e4d1576e14d87e6d56eea76.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l04-ex05",
+      "lesson_id": "spa-a2-u09-l04",
+      "question": "Match each target expression to its Arabic meaning.",
+      "correct_answer": "all-pairs",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 5,
+      "type": "match",
+      "options": "[\"¿Dónde vivías antes?\",\"أين كنت تسكن سابقًا؟\",\"Normalmente iba a pie.\",\"كنت أذهب مشيًا عادةً.\",\"Empezó a llover cuando salí de casa.\",\"بدأ المطر عندما خرجت من البيت.\",\"Cuando era niña, leía mucho.\",\"عندما كنت طفلة، كنت أقرأ كثيرًا.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0121\",\"spa-a2-v0124\",\"spa-a2-v0126\",\"spa-a2-v0129\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"Each pair has the same meaning.\",\"ar\":{\"question\":\"صِل كل عبارة بمعناها العربي.\",\"hint\":\"قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.\",\"feedback\":\"تحمل كل عبارتين موصولتين المعنى نفسه.\"},\"option_audio\":[{\"text\":\"¿Dónde vivías antes?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4ae6ef07819470b2dec94b3497381f74247faa019527ac4ec2556439950e6426.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a75dd60075893c656e7548ef02210d3bb4c5d9feb092f75a4f757a6a5b998f2d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Normalmente iba a pie.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fec1d06e38f7ae00bd85d77f3fa9d6e42f174b301f86d10eb3ab3e3e64756c1.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d578b835c74117859a2b8ab134a0e0c4da534b73845878c10b11b5cc98f1199c.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Empezó a llover cuando salí de casa.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e9de6d5adfaad65562944425b99ba8c892c1086408e57ea206a4dcc1d78feb9.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b62470d8d8314187ff262540f2465cc31aa42cb12e4d1576e14d87e6d56eea76.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Cuando era niña, leía mucho.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/845866097ca1aae701d395ac79591f11652c5798ce65910c8a672fff6d1de248.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1ffbf49521ef724e3b4c6750f72b967c611744d8566b23bc944d2e09c7e22192.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l04-ex06",
+      "lesson_id": "spa-a2-u09-l04",
+      "question": "Listen again and identify the exact expression.",
+      "correct_answer": "Cuando era niña, leía mucho.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/845866097ca1aae701d395ac79591f11652c5798ce65910c8a672fff6d1de248.mp3",
+      "image_url": null,
+      "hint": "Notice the helper, suffix or particle as well as the main action.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 6,
+      "type": "listening",
+      "options": "[\"Todos los veranos visitábamos a mis abuelos.\",\"¿Cómo ibas a clase?\",\"Cuando era niña, leía mucho.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0129\"],\"source\":\"new\",\"skill\":\"listening\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"The speaker uses: Cuando era niña, leía mucho.\",\"ar\":{\"question\":\"استمع وحدّد العبارة بدقّة.\",\"hint\":\"انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.\",\"feedback\":\"يستخدم المتحدّث: ⁨Cuando era ni⁩ñ⁨a, le⁩í⁨a mucho.⁩\"},\"audio_text\":\"Cuando era niña, leía mucho.\",\"transcript\":\"Cuando era niña, leía mucho.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1ffbf49521ef724e3b4c6750f72b967c611744d8566b23bc944d2e09c7e22192.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"Cuando era niña, leía mucho.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false},\"option_audio\":[{\"text\":\"Todos los veranos visitábamos a mis abuelos.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b0ed7eb4cf281fa97b960b8278a32540c101039444220a0f9ae8622d9c356eec.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5984fe031a8d35f451906f8b484ed1a9896858b66e2c0c83c52c2ac2de6a657d.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"¿Cómo ibas a clase?\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5d3321d09ef92768dc91c7dc7dad1c145959fb9b9af9e7c7a69fea21217d4238.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/330c30f2b50bdc738c8bbbea0f59a9c270eff4ba9b90af17d9092612463ad8ff.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false},{\"text\":\"Cuando era niña, leía mucho.\",\"lang\":\"es-ES\",\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/845866097ca1aae701d395ac79591f11652c5798ce65910c8a672fff6d1de248.mp3\",\"slow_audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/1ffbf49521ef724e3b4c6750f72b967c611744d8566b23bc944d2e09c7e22192.mp3\",\"provider\":\"ElevenLabs\",\"reviewed\":true,\"review_scope\":\"automated file decode and source mapping\",\"pronunciation_reviewed\":false}]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l04-ex07",
+      "lesson_id": "spa-a2-u09-l04",
+      "question": "Choose the missing form: Cuando era niña, yo ___ mucho.",
+      "correct_answer": "leía",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Use the exact grammatical form that completes the sentence.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 7,
+      "type": "fill-blank",
+      "options": "[\"leías\",\"leíamos\",\"leía\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0124\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"Correct sentence: Cuando era niña, yo leía mucho.\",\"ar\":{\"question\":\"اختر الصيغة الناقصة: ⁨Cuando era ni⁩ñ⁨a, yo⁩ ___ ⁨mucho.⁩\",\"hint\":\"اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.\",\"feedback\":\"الجملة الصحيحة: ⁨Cuando era niña, yo leía mucho.⁩\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l04-ex08",
+      "lesson_id": "spa-a2-u09-l04",
+      "question": "Build the sentence. Start with: El",
+      "correct_answer": "El verano pasado viajé solo",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 8,
+      "type": "word-order",
+      "options": "[\"verano\",\"pasado\",\"viajé\",\"solo\",\"El\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0135\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"The completed sentence is: El verano pasado viajé solo.\",\"ar\":{\"question\":\"رتّب الجملة، وابدأ بـ ⁨El⁩\",\"hint\":\"حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.\",\"feedback\":\"الجملة المكتملة هي: ⁨El verano pasado viaj⁩é ⁨solo.⁩\"},\"word_order_tokens\":[\"El\",\"verano\",\"pasado\",\"viajé\",\"solo\"],\"accepted\":[\"El verano pasado viajé solo.\"]}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l04-ex09",
+      "lesson_id": "spa-a2-u09-l04",
+      "question": "Read “¿Dónde vivías antes?”. It means: When I was a girl, I used to read a lot.",
+      "correct_answer": "false",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Compare the people, action and time in the two meanings.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 9,
+      "type": "true-false",
+      "options": "[\"true\",\"false\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0121\"],\"source\":\"new\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"The target sentence means: Where did you use to live?\",\"ar\":{\"question\":\"اقرأ «¿⁨D⁩ó⁨nde viv⁩í⁨as antes?⁩». معناها: عندما كنت طفلة، كنت أقرأ كثيرًا.\",\"hint\":\"قارن الأشخاص والفعل والزمن في المعنيين.\",\"feedback\":\"المعنى الصحيح هو: أين كنت تسكن سابقًا؟\"}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l04-ex10",
+      "lesson_id": "spa-a2-u09-l04",
+      "question": "Earlier-unit review. Choose: Me too. Shall we go on Saturday?",
+      "correct_answer": "A mí también. ¿Vamos el sábado?",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall this expression from an earlier unit.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 10,
+      "type": "multiple-choice",
+      "options": "[\"Sí, me interesa la nueva exposición.\",\"¿Te interesan los museos?\",\"Sí, me encanta visitar museos.\",\"A mí también. ¿Vamos el sábado?\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0108\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd2\",\"feedback\":\"The expression means: Me too. Shall we go on Saturday?\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: وأنا أيضًا. هل نذهب يوم السبت؟\",\"hint\":\"استرجع هذه العبارة من وحدة سابقة.\",\"feedback\":\"المعنى الصحيح: وأنا أيضًا. هل نذهب يوم السبت؟\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l04-ex11",
+      "lesson_id": "spa-a2-u09-l04",
+      "question": "Earlier-unit review. Choose: Yes, I am interested in the new exhibition.",
+      "correct_answer": "Sí, me interesa la nueva exposición.",
+      "audio_url": null,
+      "image_url": null,
+      "hint": "Recall the second familiar expression and its use.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 11,
+      "type": "multiple-choice",
+      "options": "[\"¿Te interesan los museos?\",\"Sí, me encanta visitar museos.\",\"A mí también. ¿Vamos el sábado?\",\"Sí, me interesa la nueva exposición.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0109\"],\"source\":\"review\",\"skill\":\"reading\",\"can_do\":\"spa-a2-u09-cd3\",\"feedback\":\"The expression means: Yes, I am interested in the new exhibition.\",\"ar\":{\"question\":\"مراجعة وحدة سابقة. اختر: نعم، يهمّني المعرض الجديد.\",\"hint\":\"استرجع العبارة المألوفة الثانية وطريقة استعمالها.\",\"feedback\":\"المعنى الصحيح: نعم، يهمّني المعرض الجديد.\"},\"prerequisite_course_id\":\"spanish-a2\"}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "exercises",
+    "row": {
+      "id": "spa-a2-u09-l04-ex12",
+      "lesson_id": "spa-a2-u09-l04",
+      "question": "Say: El verano pasado viajé solo.",
+      "correct_answer": "El verano pasado viajé solo.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/70277cf79ea73dbeb59344d5fe4aaa837e5b4c35907b55ae8bc8e8ee1cfa0b1f.mp3",
+      "image_url": null,
+      "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+      "difficulty": 2,
+      "xp_reward": 5,
+      "order_number": 12,
+      "type": "speaking",
+      "options": "[\"El verano pasado viajé solo.\"]",
+      "metadata": "{\"lang\":\"es-ES\",\"vocab_ids\":[\"spa-a2-v0135\"],\"source\":\"new\",\"skill\":\"speaking\",\"can_do\":\"spa-a2-u09-cd1\",\"feedback\":\"You have practiced the complete expression.\",\"ar\":{\"question\":\"قل: ⁨El verano pasado viaj⁩é ⁨solo.⁩\",\"hint\":\"استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.\",\"feedback\":\"تدرّبت على العبارة كاملةً.\"},\"audio_text\":\"El verano pasado viajé solo.\",\"reading\":null,\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/001c24cf8ae202b284a4939d1775cadb586bd9e131d7f83dfe98461ae08accb9.mp3\",\"audio_provenance\":{\"provider\":\"ElevenLabs\",\"text\":\"El verano pasado viajé solo.\",\"voice\":\"SDVJaMLoJa7wc3s2sn7d\",\"locale\":\"es-ES\",\"slow_derivation\":\"pitch-preserving ffmpeg atempo=0.75\",\"human_pronunciation_review\":false}}"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "guidebooks",
+    "row": {
+      "id": "spa-a2-u09-gb",
+      "unit_id": "spa-a2-u09",
+      "title": "Yesterday and Before — A2",
+      "title_ar": "الأمس وما قبله — A2",
+      "grammar_notes": "Use the imperfecto for past habits and background descriptions: trabajaba, vivía, era, tenía. Use the indefinido for completed events in the story: llegué, empezó. Cuando and mientras help connect events, but choose the tense from the meaning rather than the conjunction alone.\n\nExamples\nVivía cerca de la universidad. — I used to live near the university. — كنت أسكن قرب الجامعة.\nNormalmente iba a pie. — I usually used to walk. — كنت أذهب مشيًا عادةً.\nCuando era niña, leía mucho. — When I was a girl, I used to read a lot. — عندما كنت طفلة، كنت أقرأ كثيرًا.\nAntes teníamos un coche pequeño. — We used to have a small car. — كان لدينا سابقًا سيّارة صغيرة.\nMientras cocinaba, sonó el teléfono. — While I was cooking, the phone rang. — بينما كنت أطبخ، رنّ الهاتف.\nEl verano pasado viajé solo. — Last summer I travelled alone. — سافرت وحدي في الصيف الماضي.\n\nPractice tip\nUse the situation and the speaker’s intention to choose the form. Read the complete sentence before answering.",
+      "grammar_notes_ar": "نستخدم الماضي الناقص ⁨imperfecto⁩ للعادات ووصف الخلفيّة في الماضي: ⁨trabajaba⁩ و⁨viv⁩í⁨a⁩ و⁨era⁩ و⁨ten⁩í⁨a.⁩ ونستخدم ⁨indefinido⁩ للأحداث المكتملة مثل ⁨llegu⁩é و⁨empez⁩ó. تساعد ⁨cuando⁩ و⁨mientras⁩ على الربط، لكنّ معنى الحدث هو الذي يحدّد الزمن.\n\nأمثلة\n⁨Viv⁩í⁨a cerca de la universidad.⁩ — كنت أسكن قرب الجامعة.\n⁨Normalmente iba a pie.⁩ — كنت أذهب مشيًا عادةً.\n⁨Cuando era ni⁩ñ⁨a, le⁩í⁨a mucho.⁩ — عندما كنت طفلة، كنت أقرأ كثيرًا.\n⁨Antes ten⁩í⁨amos un coche peque⁩ñ⁨o.⁩ — كان لدينا سابقًا سيّارة صغيرة.\n⁨Mientras cocinaba, son⁩ó ⁨el tel⁩é⁨fono.⁩ — بينما كنت أطبخ، رنّ الهاتف.\n⁨El verano pasado viaj⁩é ⁨solo.⁩ — سافرت وحدي في الصيف الماضي.\n\nللتدرّب\nاستعن بالموقف وقصد المتحدّث لاختيار الصيغة. اقرأ الجملة كاملة قبل الإجابة.",
+      "key_phrases": "[{\"phrase\":\"¿Dónde vivías antes?\",\"translation\":\"Where did you use to live?\",\"translation_ar\":\"أين كنت تسكن سابقًا؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4ae6ef07819470b2dec94b3497381f74247faa019527ac4ec2556439950e6426.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a75dd60075893c656e7548ef02210d3bb4c5d9feb092f75a4f757a6a5b998f2d.mp3\"},{\"phrase\":\"Vivía cerca de la universidad.\",\"translation\":\"I used to live near the university.\",\"translation_ar\":\"كنت أسكن قرب الجامعة.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a54ad82b161a7fc27b32da3e21537a772c91bcbe061867461b331157f0a3956b.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b56b560e02adf4952b199b8c895251fd5dcb6a6d0119abb155dfbf6cbcba0caa.mp3\"},{\"phrase\":\"¿Cómo ibas a clase?\",\"translation\":\"How did you use to get to class?\",\"translation_ar\":\"كيف كنت تذهب إلى الدرس؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5d3321d09ef92768dc91c7dc7dad1c145959fb9b9af9e7c7a69fea21217d4238.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/330c30f2b50bdc738c8bbbea0f59a9c270eff4ba9b90af17d9092612463ad8ff.mp3\"},{\"phrase\":\"Normalmente iba a pie.\",\"translation\":\"I usually used to walk.\",\"translation_ar\":\"كنت أذهب مشيًا عادةً.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fec1d06e38f7ae00bd85d77f3fa9d6e42f174b301f86d10eb3ab3e3e64756c1.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d578b835c74117859a2b8ab134a0e0c4da534b73845878c10b11b5cc98f1199c.mp3\"},{\"phrase\":\"¿Qué pasó el día de la tormenta?\",\"translation\":\"What happened on the day of the storm?\",\"translation_ar\":\"ماذا حدث يوم العاصفة؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0ca0bd017b4a054e2d838f08c8403bac4d628fec65b5dd5bea55f2649191d27d.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c51936b19f02d09674f7c606afdb8bc663fed5af3264df42477fc3a256c00810.mp3\"},{\"phrase\":\"Empezó a llover cuando salí de casa.\",\"translation\":\"It started raining when I left home.\",\"translation_ar\":\"بدأ المطر عندما خرجت من البيت.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e9de6d5adfaad65562944425b99ba8c892c1086408e57ea206a4dcc1d78feb9.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b62470d8d8314187ff262540f2465cc31aa42cb12e4d1576e14d87e6d56eea76.mp3\"},{\"phrase\":\"¿Llegaste tarde a clase?\",\"translation\":\"Did you arrive late for class?\",\"translation_ar\":\"هل وصلت متأخّرًا إلى الدرس؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f2c5a8a1281d7b29261f283619ecec2ccdc5878055f8c266e7fe83d6bac5d105.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/27bd7e768dd0f8e0954aaf1f852eec92a427cb4029558273759181ea0daef5d4.mp3\"},{\"phrase\":\"Sí, pero el profesor fue comprensivo.\",\"translation\":\"Yes, but the teacher was understanding.\",\"translation_ar\":\"نعم، لكنّ المعلّم كان متفهّمًا.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png\",\"image_alt\":\"An illustration of the situation\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d0e42a9da5eb9a9f112ae697adcac1bdf39b5082a64becd9369b6079ddb092cc.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3e7aafdecefd3f18c6cc30c6ba63f93f5e441454711ecba47828a9854785cafd.mp3\"}]",
+      "key_phrases_ar": "[{\"phrase\":\"¿Dónde vivías antes?\",\"translation\":\"أين كنت تسكن سابقًا؟\",\"translation_ar\":\"أين كنت تسكن سابقًا؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4ae6ef07819470b2dec94b3497381f74247faa019527ac4ec2556439950e6426.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a75dd60075893c656e7548ef02210d3bb4c5d9feb092f75a4f757a6a5b998f2d.mp3\"},{\"phrase\":\"Vivía cerca de la universidad.\",\"translation\":\"كنت أسكن قرب الجامعة.\",\"translation_ar\":\"كنت أسكن قرب الجامعة.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/a54ad82b161a7fc27b32da3e21537a772c91bcbe061867461b331157f0a3956b.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b56b560e02adf4952b199b8c895251fd5dcb6a6d0119abb155dfbf6cbcba0caa.mp3\"},{\"phrase\":\"¿Cómo ibas a clase?\",\"translation\":\"كيف كنت تذهب إلى الدرس؟\",\"translation_ar\":\"كيف كنت تذهب إلى الدرس؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5d3321d09ef92768dc91c7dc7dad1c145959fb9b9af9e7c7a69fea21217d4238.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/330c30f2b50bdc738c8bbbea0f59a9c270eff4ba9b90af17d9092612463ad8ff.mp3\"},{\"phrase\":\"Normalmente iba a pie.\",\"translation\":\"كنت أذهب مشيًا عادةً.\",\"translation_ar\":\"كنت أذهب مشيًا عادةً.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/9fec1d06e38f7ae00bd85d77f3fa9d6e42f174b301f86d10eb3ab3e3e64756c1.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d578b835c74117859a2b8ab134a0e0c4da534b73845878c10b11b5cc98f1199c.mp3\"},{\"phrase\":\"¿Qué pasó el día de la tormenta?\",\"translation\":\"ماذا حدث يوم العاصفة؟\",\"translation_ar\":\"ماذا حدث يوم العاصفة؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0ca0bd017b4a054e2d838f08c8403bac4d628fec65b5dd5bea55f2649191d27d.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/c51936b19f02d09674f7c606afdb8bc663fed5af3264df42477fc3a256c00810.mp3\"},{\"phrase\":\"Empezó a llover cuando salí de casa.\",\"translation\":\"بدأ المطر عندما خرجت من البيت.\",\"translation_ar\":\"بدأ المطر عندما خرجت من البيت.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/7e9de6d5adfaad65562944425b99ba8c892c1086408e57ea206a4dcc1d78feb9.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/b62470d8d8314187ff262540f2465cc31aa42cb12e4d1576e14d87e6d56eea76.mp3\"},{\"phrase\":\"¿Llegaste tarde a clase?\",\"translation\":\"هل وصلت متأخّرًا إلى الدرس؟\",\"translation_ar\":\"هل وصلت متأخّرًا إلى الدرس؟\",\"lang\":\"es-ES\",\"image_url\":null,\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f2c5a8a1281d7b29261f283619ecec2ccdc5878055f8c266e7fe83d6bac5d105.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/27bd7e768dd0f8e0954aaf1f852eec92a427cb4029558273759181ea0daef5d4.mp3\"},{\"phrase\":\"Sí, pero el profesor fue comprensivo.\",\"translation\":\"نعم، لكنّ المعلّم كان متفهّمًا.\",\"translation_ar\":\"نعم، لكنّ المعلّم كان متفهّمًا.\",\"lang\":\"es-ES\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png\",\"image_alt\":\"رسم يوضّح الموقف\",\"reading\":null,\"audio_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/d0e42a9da5eb9a9f112ae697adcac1bdf39b5082a64becd9369b6079ddb092cc.mp3\",\"audio_slow_url\":\"https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/3e7aafdecefd3f18c6cc30c6ba63f93f5e441454711ecba47828a9854785cafd.mp3\"}]",
+      "tips": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png\",\"title\":\"Yesterday and Before\",\"text\":\"Connect the new pattern with familiar everyday language.\"},{\"title\":\"Listen in context\",\"text\":\"Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase.\"},{\"title\":\"Polite conversation\",\"text\":\"Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance.\"}]",
+      "tips_ar": "[{\"type\":\"unit-cover\",\"image_url\":\"https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png\",\"title\":\"الأمس وما قبله\",\"text\":\"اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها.\"},{\"title\":\"استمع في السياق\",\"text\":\"ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً.\"},{\"title\":\"محادثة مهذّبة\",\"text\":\"اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه.\"}]"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "stories",
+    "row": {
+      "id": "read-spa-a2-u09-01",
+      "course_id": "spanish-a2",
+      "unit_id": "spa-a2-u09",
+      "title": "Yesterday and Before: A Practical Conversation",
+      "title_ar": "الأمس وما قبله: حوار عمليّ",
+      "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+      "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+      "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u09.png",
+      "difficulty": 2,
+      "xp_reward": 0,
+      "order_number": 9,
+      "is_published": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u09-01-ln01",
+      "story_id": "read-spa-a2-u09-01",
+      "speaker": "Lucía",
+      "line_text": "¿Dónde vivías antes?",
+      "line_translation": "أين كنت تسكن سابقًا؟",
+      "translation": "أين كنت تسكن سابقًا؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/4ae6ef07819470b2dec94b3497381f74247faa019527ac4ec2556439950e6426.mp3",
+      "order_number": 1
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u09-01-ln01",
+      "lang": "ar",
+      "text": "أين كنت تسكن سابقًا؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u09-01-ln02",
+      "story_id": "read-spa-a2-u09-01",
+      "speaker": "Diego",
+      "line_text": "Vivía cerca de la universidad.",
+      "line_translation": "كنت أسكن قرب الجامعة.",
+      "translation": "كنت أسكن قرب الجامعة.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/a54ad82b161a7fc27b32da3e21537a772c91bcbe061867461b331157f0a3956b.mp3",
+      "order_number": 2
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u09-01-ln02",
+      "lang": "ar",
+      "text": "كنت أسكن قرب الجامعة."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u09-01-ln03",
+      "story_id": "read-spa-a2-u09-01",
+      "speaker": "Lucía",
+      "line_text": "¿Cómo ibas a clase?",
+      "line_translation": "كيف كنت تذهب إلى الدرس؟",
+      "translation": "كيف كنت تذهب إلى الدرس؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/5d3321d09ef92768dc91c7dc7dad1c145959fb9b9af9e7c7a69fea21217d4238.mp3",
+      "order_number": 3
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u09-01-ln03",
+      "lang": "ar",
+      "text": "كيف كنت تذهب إلى الدرس؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u09-01-ln04",
+      "story_id": "read-spa-a2-u09-01",
+      "speaker": "Diego",
+      "line_text": "Normalmente iba a pie.",
+      "line_translation": "كنت أذهب مشيًا عادةً.",
+      "translation": "كنت أذهب مشيًا عادةً.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/9fec1d06e38f7ae00bd85d77f3fa9d6e42f174b301f86d10eb3ab3e3e64756c1.mp3",
+      "order_number": 4
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u09-01-ln04",
+      "lang": "ar",
+      "text": "كنت أذهب مشيًا عادةً."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u09-01-ln05",
+      "story_id": "read-spa-a2-u09-01",
+      "speaker": "Lucía",
+      "line_text": "¿Qué pasó el día de la tormenta?",
+      "line_translation": "ماذا حدث يوم العاصفة؟",
+      "translation": "ماذا حدث يوم العاصفة؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/0ca0bd017b4a054e2d838f08c8403bac4d628fec65b5dd5bea55f2649191d27d.mp3",
+      "order_number": 5
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u09-01-ln05",
+      "lang": "ar",
+      "text": "ماذا حدث يوم العاصفة؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u09-01-ln06",
+      "story_id": "read-spa-a2-u09-01",
+      "speaker": "Diego",
+      "line_text": "Empezó a llover cuando salí de casa.",
+      "line_translation": "بدأ المطر عندما خرجت من البيت.",
+      "translation": "بدأ المطر عندما خرجت من البيت.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/7e9de6d5adfaad65562944425b99ba8c892c1086408e57ea206a4dcc1d78feb9.mp3",
+      "order_number": 6
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u09-01-ln06",
+      "lang": "ar",
+      "text": "بدأ المطر عندما خرجت من البيت."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u09-01-ln07",
+      "story_id": "read-spa-a2-u09-01",
+      "speaker": "Lucía",
+      "line_text": "¿Llegaste tarde a clase?",
+      "line_translation": "هل وصلت متأخّرًا إلى الدرس؟",
+      "translation": "هل وصلت متأخّرًا إلى الدرس؟",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/SDVJaMLoJa7wc3s2sn7d-multilingual-v2-natural-v1/f2c5a8a1281d7b29261f283619ecec2ccdc5878055f8c266e7fe83d6bac5d105.mp3",
+      "order_number": 7
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u09-01-ln07",
+      "lang": "ar",
+      "text": "هل وصلت متأخّرًا إلى الدرس؟"
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_lines",
+    "row": {
+      "id": "read-spa-a2-u09-01-ln08",
+      "story_id": "read-spa-a2-u09-01",
+      "speaker": "Diego",
+      "line_text": "Sí, pero el profesor fue comprensivo.",
+      "line_translation": "نعم، لكنّ المعلّم كان متفهّمًا.",
+      "translation": "نعم، لكنّ المعلّم كان متفهّمًا.",
+      "audio_url": "https://realtime.erydu.com/media/audio/voices/es-ES/Nh2zY9kknu6z4pZy6FhD-multilingual-v2-natural-v1/d0e42a9da5eb9a9f112ae697adcac1bdf39b5082a64becd9369b6079ddb092cc.mp3",
+      "order_number": 8
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_line_translations",
+    "row": {
+      "line_id": "read-spa-a2-u09-01-ln08",
+      "lang": "ar",
+      "text": "نعم، لكنّ المعلّم كان متفهّمًا."
+    }
+  },
+  {
+    "type": "insert",
+    "table": "story_learning_meta",
+    "row": {
+      "story_id": "read-spa-a2-u09-01",
+      "level_label": "A2 · Unit 9",
+      "scene": "home",
+      "image_index": 0,
+      "questions": "[{\"en\":\"What does Diego say in line 2?\",\"ar\":\"ماذا يقول Diego في السطر 2؟\",\"options_en\":[\"I used to live near the university.\",\"I usually used to walk.\",\"It started raining when I left home.\"],\"options_ar\":[\"كنت أسكن قرب الجامعة.\",\"كنت أذهب مشيًا عادةً.\",\"بدأ المطر عندما خرجت من البيت.\"],\"correct\":0},{\"en\":\"What does Diego say in line 4?\",\"ar\":\"ماذا يقول Diego في السطر 4؟\",\"options_en\":[\"It started raining when I left home.\",\"Yes, but the teacher was understanding.\",\"I usually used to walk.\"],\"options_ar\":[\"بدأ المطر عندما خرجت من البيت.\",\"نعم، لكنّ المعلّم كان متفهّمًا.\",\"كنت أذهب مشيًا عادةً.\"],\"correct\":2},{\"en\":\"What does Diego say in line 8?\",\"ar\":\"ماذا يقول Diego في السطر 8؟\",\"options_en\":[\"I usually used to walk.\",\"Yes, but the teacher was understanding.\",\"I used to live near the university.\"],\"options_ar\":[\"كنت أذهب مشيًا عادةً.\",\"نعم، لكنّ المعلّم كان متفهّمًا.\",\"كنت أسكن قرب الجامعة.\"],\"correct\":1}]"
+    }
+  }
+]

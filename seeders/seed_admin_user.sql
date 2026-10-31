@@ -1,0 +1,6 @@
+-- Removed: this file used to insert an admin with a default password written
+-- in plain text. Create the first admin with the script instead:
+--
+--   ADMIN_EMAIL=you@example.com ADMIN_USERNAME=admin node scripts/create-admin.js
+--
+-- It prompts for the password (never stored in git or shell history).

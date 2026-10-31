@@ -1,0 +1,2 @@
+-- This migration adds default settings for users if needed
+-- Already included in the initial schema; kept for future extension.

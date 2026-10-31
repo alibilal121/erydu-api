@@ -1,0 +1,25 @@
+const fs=require('fs'),assert=require('assert/strict'),{createRequire}=require('module'),req=createRequire('/home/eryducom/apps/erydu-api/package.json'),express=req('express'),jwt=req('jsonwebtoken'),{createDevelopmentLearning}=require('./developmentLearning');const cfg=JSON.parse(fs.readFileSync(__dirname+'/developmentLearning.json')),uid=cfg.units[0],key=Object.keys(cfg.audio.normal)[0],secret='test-only-key-not-a-production-secret';let revoked=false,checks=0;
+const tokenGuard={optionalUser:async r=>r.headers['x-test-viewer']==='admin'?{userId:1,role:'admin'}:r.headers['x-test-viewer']==='user'?{userId:2,role:'user'}:null,check:async decoded=>{if(revoked||decoded.pending2FA)throw Error('Rejected session');return {...decoded,role:decoded.userId===1?'admin':'user'};}};
+const audioSecret=require('crypto').createHmac('sha256',secret).update('erydu-development-learning-audio-v1').digest('hex');const dev=createDevelopmentLearning({config:cfg,tokenGuard,jwt,secret}),app=express();app.use(express.json());app.use(dev.middleware);app.get('/development-audio/:variant/:key.mp3',dev.audio);app.get('/courses',(q,s)=>s.json([{id:'french-a2',units_count:12},{id:'english-a2',units_count:12}]));app.get('/units',(q,s)=>s.json([{id:'existing-unit'},{id:uid}]));app.get('/units/:id',(q,s)=>s.json({id:q.params.id}));app.get('/recording',(q,s)=>s.json({audio_url:'https://realtime.erydu.com/api/learning/development-audio/normal/'+key+'.mp3'}));const server=app.listen(0,'127.0.0.1',async()=>{const base='http://127.0.0.1:'+server.address().port;async function get(p,viewer,options={}){checks++;return fetch(base+p,{headers:{...(viewer?{'x-test-viewer':viewer}:{}),...options.headers},...options});}try{
+ assert.equal((await(await get('/courses')).json())[0].units_count,2);
+ assert.equal((await(await get('/courses','admin')).json())[0].units_count,12);
+ assert.equal((await(await get('/courses','user')).json())[1].units_count,12);
+ assert.equal((await(await get('/units')).json()).length,1);
+ assert.equal((await(await get('/units','admin')).json()).length,2);
+ assert.equal((await get('/units/'+uid)).status,404);
+ assert.equal((await get('/units/'+uid,'user')).status,404);
+ assert.equal((await get('/units/'+uid,'admin')).status,200);
+ assert.equal((await(await get('/recording')).json()).audio_url,null);
+ const signed=(await(await get('/recording','admin')).json()).audio_url,token=new URL(signed).searchParams.get('token');
+ assert.throws(()=>jwt.verify(token,secret));const path='/development-audio/normal/'+key+'.mp3';
+ assert.equal((await get(path)).status,403);
+ assert.equal((await get(path+'?token='+token)).status,200);
+ assert.equal((await get(path+'?token='+token,null,{headers:{Range:'bytes=0-63'}})).status,206);
+ assert.equal((await get(path+'?token=invalid')).status,401);
+ const expired=jwt.sign({userId:1,scope:'learning-development-audio'},audioSecret,{audience:'learning-development-audio',expiresIn:-1});
+ assert.equal((await get(path+'?token='+expired)).status,401);
+ const user=jwt.sign({userId:2,scope:'learning-development-audio'},audioSecret,{audience:'learning-development-audio',expiresIn:60});
+ assert.equal((await get(path+'?token='+user)).status,403);
+ revoked=true;assert.equal((await get(path+'?token='+token)).status,401);
+ console.log(JSON.stringify({checks,failures:0,staff_only:true,signed_audio_ranges:true,revoked_and_expired_rejected:true}));
+ }catch(e){console.error(e.stack);process.exitCode=1;}finally{server.close();}});

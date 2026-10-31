@@ -1,0 +1,3494 @@
+{
+  "schema_version": 1,
+  "work_package": "WP-EN-A2-U02",
+  "code": "EN",
+  "course": {
+    "id": "english-a2",
+    "language": "English",
+    "name": "English A2 — Elementary",
+    "name_ar": "الإنجليزية ⁨A2⁩ — المستوى الثاني",
+    "name_target": "English A2 — Elementary",
+    "description": "Continue learning with everyday situations. Units 1–3 are available; later units are in preparation.",
+    "description_ar": "الوحدات من 1 إلى 3 متاحة، وبقيّة الوحدات قيد الإعداد.",
+    "icon": "🇬🇧",
+    "level": "A2",
+    "language_ar": "الإنجليزية",
+    "level_ar": "⁨A2⁩ · المستوى الثاني",
+    "is_published": 1,
+    "is_free": 1,
+    "price": 0,
+    "currency": "USD"
+  },
+  "course_id": "english-a2",
+  "locale": "en-US",
+  "units": [
+    {
+      "id": "eng-a2-u03",
+      "course_id": "english-a2",
+      "title": "Work and Study",
+      "title_ar": "العمل والدراسة",
+      "title_target": "Work and Study",
+      "description": "Use the new forms in statements, questions and a polite conversation.",
+      "description_ar": "استخدم الصيغ الجديدة في الجمل والأسئلة ومحادثة مهذّبة.",
+      "order_number": 3,
+      "vocab_count": 15,
+      "can_do": [
+        {
+          "id": "eng-a2-u03-cd1",
+          "en": "Understand the unit forms in a familiar situation.",
+          "ar": "فهم تراكيب الوحدة في موقف مألوف."
+        },
+        {
+          "id": "eng-a2-u03-cd2",
+          "en": "Build a short statement or question with the unit pattern.",
+          "ar": "تكوين جملة أو سؤال قصير بتركيب الوحدة."
+        },
+        {
+          "id": "eng-a2-u03-cd3",
+          "en": "Follow and take part in a short polite exchange.",
+          "ar": "فهم حوار قصير مهذّب والمشاركة فيه."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "eng-a2-u03-l01",
+          "unit_id": "eng-a2-u03",
+          "title": "Discover the Pattern",
+          "title_ar": "اكتشف التركيب",
+          "title_target": "Discover — Work and Study",
+          "description": "Recognize the new pattern and listen to it in short exchanges. Use have to or must for obligation, and don't have to for no obligation. Mustn't expresses prohibition. Use should or shouldn't for advice. After must and should, use the base verb; use does with have to in questions about he or she.",
+          "description_ar": "تعرّف إلى التركيب الجديد واستمع إليه في حوار قصير. استخدم ⁨have to⁩ أو ⁨must⁩ للواجب، و⁨don't have to⁩ لعدم الضرورة. تعبّر ⁨mustn't⁩ عن المنع. استخدم ⁨should⁩ أو ⁨shouldn't⁩ للنصيحة، وبعدهما الفعل المجرّد. مع ⁨he⁩ أو ⁨she⁩ نستخدم ⁨does⁩ في السؤال عن ⁨have to.⁩",
+          "order_number": 1,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "eng-a2-v0039",
+            "eng-a2-v0040",
+            "eng-a2-v0041",
+            "eng-a2-v0042",
+            "eng-a2-v0043",
+            "eng-a2-v0044",
+            "eng-a2-v0045",
+            "eng-a2-v0046"
+          ],
+          "exercises": [
+            {
+              "id": "eng-a2-u03-l01-ex01",
+              "lesson_id": "eng-a2-u03-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Ask whether today's deadline is compulsory.",
+              "options": [
+                "Yes, we have to finish by five.",
+                "Yes, you should check them carefully.",
+                "Does he have to wear a uniform?",
+                "Do we have to finish today?"
+              ],
+              "correct_answer": "Do we have to finish today?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0039"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "The expression matches the situation: Ask whether today's deadline is compulsory.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل علينا أن ننتهي اليوم؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨Do we have to finish today?⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "Yes, we have to finish by five.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8c43949e2cba3ed383de0080997e53bbea6b97d4bfa6e56759383f3ccc3cff7b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/487cfa56498ac404e72015c91e7bd465808e535f3c19fde924678faf5f9753df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, you should check them carefully.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65dbdec9ecd00ef3d5d33496b31484fb9cdff87cf24680cb75306b827382a5e9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2656d05cec55276dd2df60771b8c3405527d3a510fa3e26817029359ffe8a818.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Does he have to wear a uniform?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b13c7be3cb8ee836da99ddc92b7aef5598f997148032fb928917c4d0dbcade45.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5dd10611627f8a24cb02560cc329313abf18190618e9e483303166e23611dc83.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Do we have to finish today?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca04c7d8bc2656e921bb92cbada50e573854c75b95fa3215a8d8484609244fb2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c687f09d020ccce42e71ef4660690e53fa5d0835928bfc5152e7d1652a131a3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l01-ex02",
+              "lesson_id": "eng-a2-u03-l01",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Should I check the numbers again?",
+                "Yes, we have to finish by five.",
+                "She has to arrive at nine."
+              ],
+              "correct_answer": "Yes, we have to finish by five.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8c43949e2cba3ed383de0080997e53bbea6b97d4bfa6e56759383f3ccc3cff7b.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0040"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "The recording says: Yes, we have to finish by five.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨Yes, we have to finish by five.⁩"
+                },
+                "audio_text": "Yes, we have to finish by five.",
+                "transcript": "Yes, we have to finish by five.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/487cfa56498ac404e72015c91e7bd465808e535f3c19fde924678faf5f9753df.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Yes, we have to finish by five.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Should I check the numbers again?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b24de3ddc6b58518d8be0376c6df2d8340d365254db25661d497cad89a4d926.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4b0830c7a3f24bab5f09f73d32e61f3f064442768cdfcd9a645cbffcfc0d0f2e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, we have to finish by five.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8c43949e2cba3ed383de0080997e53bbea6b97d4bfa6e56759383f3ccc3cff7b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/487cfa56498ac404e72015c91e7bd465808e535f3c19fde924678faf5f9753df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "She has to arrive at nine.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4983e23ba69d8be143f744aaf59e32df877f280f9b51d8e1cb34b31c9d99f107.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40a250414fe18037f62b40a62e02a04c43b9add1194ff00e2a770eb3dc68e6e8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l01-ex03",
+              "lesson_id": "eng-a2-u03-l01",
+              "type": "fill-blank",
+              "question": "Complete: She ___ to arrive at nine.",
+              "options": [
+                "has",
+                "have",
+                "having"
+              ],
+              "correct_answer": "has",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0039"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "Correct sentence: She has to arrive at nine.",
+                "ar": {
+                  "question": "أكمل: ⁨She⁩ ___ ⁨to arrive at nine.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨She has to arrive at nine.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u03-l01-ex04",
+              "lesson_id": "eng-a2-u03-l01",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Ask whether working during lunch is required.",
+              "options": [
+                "No, you don't have to miss your break.",
+                "Can I share the password?",
+                "Must I work through lunch?"
+              ],
+              "correct_answer": "Must I work through lunch?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0041"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "This sentence expresses: Ask whether working during lunch is required.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل يجب أن أعمل خلال استراحة الغداء؟",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: هل يجب أن أعمل خلال استراحة الغداء؟"
+                },
+                "option_audio": [
+                  {
+                    "text": "No, you don't have to miss your break.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4daf5f884c54cbfe0e950a109b32be2e0245bfb61e7a0e5b0403b69610db0077.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bfc07fad670081750a8bd7e33a4eb6ea4efab1904d48f02fb52c0d69d7dd8a91.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Can I share the password?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4cbbf599b1eda854a306a4137da2531dfc4ab548ac14079a47c446052c49fc46.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8f4b44ea6134a7a0f2aee041f70466e6a7f72c12c7e11338b0f2d8796f0480d6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Must I work through lunch?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a315a182d49ac5fc097385330ab869e4181abe819cac33cfd17768685f72ae60.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7ba5dad8b5922d3b75a2affa59f77775d2f39e17cab3ced3f8c0e3173e237d30.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l01-ex05",
+              "lesson_id": "eng-a2-u03-l01",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Do we have to finish today?",
+                "هل علينا أن ننتهي اليوم؟",
+                "Yes, we have to finish by five.",
+                "نعم، علينا أن ننتهي بحلول الخامسة.",
+                "Must I work through lunch?",
+                "هل يجب أن أعمل خلال استراحة الغداء؟",
+                "No, you don't have to miss your break.",
+                "لا، لست مضطرًّا إلى تفويت استراحتك."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0039",
+                  "eng-a2-v0040",
+                  "eng-a2-v0041",
+                  "eng-a2-v0042"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Do we have to finish today?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca04c7d8bc2656e921bb92cbada50e573854c75b95fa3215a8d8484609244fb2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c687f09d020ccce42e71ef4660690e53fa5d0835928bfc5152e7d1652a131a3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, we have to finish by five.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8c43949e2cba3ed383de0080997e53bbea6b97d4bfa6e56759383f3ccc3cff7b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/487cfa56498ac404e72015c91e7bd465808e535f3c19fde924678faf5f9753df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Must I work through lunch?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a315a182d49ac5fc097385330ab869e4181abe819cac33cfd17768685f72ae60.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7ba5dad8b5922d3b75a2affa59f77775d2f39e17cab3ced3f8c0e3173e237d30.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, you don't have to miss your break.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4daf5f884c54cbfe0e950a109b32be2e0245bfb61e7a0e5b0403b69610db0077.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bfc07fad670081750a8bd7e33a4eb6ea4efab1904d48f02fb52c0d69d7dd8a91.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l01-ex06",
+              "lesson_id": "eng-a2-u03-l01",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "She has to arrive at nine.",
+                "I must send this email today.",
+                "No, you don't have to miss your break."
+              ],
+              "correct_answer": "No, you don't have to miss your break.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4daf5f884c54cbfe0e950a109b32be2e0245bfb61e7a0e5b0403b69610db0077.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0042"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "The speaker uses: No, you don't have to miss your break.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨No, you don't have to miss your break.⁩"
+                },
+                "audio_text": "No, you don't have to miss your break.",
+                "transcript": "No, you don't have to miss your break.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bfc07fad670081750a8bd7e33a4eb6ea4efab1904d48f02fb52c0d69d7dd8a91.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "No, you don't have to miss your break.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "She has to arrive at nine.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4983e23ba69d8be143f744aaf59e32df877f280f9b51d8e1cb34b31c9d99f107.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40a250414fe18037f62b40a62e02a04c43b9add1194ff00e2a770eb3dc68e6e8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I must send this email today.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/21b16b29e2ec02c7201e6f3f25d6dc07959a9e392461bef465756a7bd6311eed.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093367c91ca31b59766f49f0c44c5e882d1847ea10705a9d5699765353514fde.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, you don't have to miss your break.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4daf5f884c54cbfe0e950a109b32be2e0245bfb61e7a0e5b0403b69610db0077.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bfc07fad670081750a8bd7e33a4eb6ea4efab1904d48f02fb52c0d69d7dd8a91.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l01-ex07",
+              "lesson_id": "eng-a2-u03-l01",
+              "type": "fill-blank",
+              "question": "Choose the missing form: You mustn't ___ the password.",
+              "options": [
+                "sharing",
+                "shares",
+                "share"
+              ],
+              "correct_answer": "share",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0040"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "Correct sentence: You mustn't share the password.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨You mustn't⁩ ___ ⁨the password.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨You mustn't share the password.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u03-l01-ex08",
+              "lesson_id": "eng-a2-u03-l01",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Do",
+              "options": [
+                "we",
+                "have",
+                "to",
+                "finish",
+                "today",
+                "Do"
+              ],
+              "correct_answer": "Do we have to finish today?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0039"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "The completed sentence is: Do we have to finish today?",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Do⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨Do we have to finish today?⁩"
+                },
+                "word_order_tokens": [
+                  "Do",
+                  "we",
+                  "have",
+                  "to",
+                  "finish",
+                  "today"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l01-ex09",
+              "lesson_id": "eng-a2-u03-l01",
+              "type": "true-false",
+              "question": "Read “Do we have to finish today?”. It means: Ask whether today's deadline is compulsory.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0039"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "The target sentence means: Ask whether today's deadline is compulsory.",
+                "ar": {
+                  "question": "اقرأ «⁨Do we have to finish today?⁩». معناها: هل علينا أن ننتهي اليوم؟",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل علينا أن ننتهي اليوم؟"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u03-l01-ex10",
+              "lesson_id": "eng-a2-u03-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Ask which of two apartments has more space.",
+              "options": [
+                "This apartment is larger than that one.",
+                "Is it cheaper than the other one?",
+                "No, it is more expensive.",
+                "Which apartment is larger?"
+              ],
+              "correct_answer": "Which apartment is larger?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0024"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "The expression means: Ask which of two apartments has more space.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أيّ الشقّتين أكبر؟",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: أيّ الشقّتين أكبر؟"
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u03-l01-ex11",
+              "lesson_id": "eng-a2-u03-l01",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Compare this apartment as the bigger of two.",
+              "options": [
+                "Is it cheaper than the other one?",
+                "No, it is more expensive.",
+                "Which apartment is larger?",
+                "This apartment is larger than that one."
+              ],
+              "correct_answer": "This apartment is larger than that one.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0025"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "The expression means: Compare this apartment as the bigger of two.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هذه الشقّة أكبر من تلك.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: هذه الشقّة أكبر من تلك."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u03-l01-ex12",
+              "lesson_id": "eng-a2-u03-l01",
+              "type": "speak",
+              "question": "Say: No, you mustn't share it.",
+              "options": [
+                "No, you mustn't share it."
+              ],
+              "correct_answer": "No, you mustn't share it.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3e71653b58b68dfc3f31b90f13d0a2b7d029d72f0c6f4fabcf1b5fd2eb366a28.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0046"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨No, you mustn't share it.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "No, you mustn't share it.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff97bb48ec550ddbb71c70ac1bcd2ce3591f948ed17e9984fe2f0d8ca115af97.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "No, you mustn't share it.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "eng-a2-u03-l02",
+          "unit_id": "eng-a2-u03",
+          "title": "Build and Compare",
+          "title_ar": "كوّن الجمل وقارن",
+          "title_target": "Practice — Work and Study",
+          "description": "Build statements and questions and compare the forms. Use have to or must for obligation, and don't have to for no obligation. Mustn't expresses prohibition. Use should or shouldn't for advice. After must and should, use the base verb; use does with have to in questions about he or she.",
+          "description_ar": "كوّن الجمل والأسئلة وقارن الصيغ. استخدم ⁨have to⁩ أو ⁨must⁩ للواجب، و⁨don't have to⁩ لعدم الضرورة. تعبّر ⁨mustn't⁩ عن المنع. استخدم ⁨should⁩ أو ⁨shouldn't⁩ للنصيحة، وبعدهما الفعل المجرّد. مع ⁨he⁩ أو ⁨she⁩ نستخدم ⁨does⁩ في السؤال عن ⁨have to.⁩",
+          "order_number": 2,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "eng-a2-v0047",
+            "eng-a2-v0048",
+            "eng-a2-v0049",
+            "eng-a2-v0050"
+          ],
+          "exercises": [
+            {
+              "id": "eng-a2-u03-l02-ex01",
+              "lesson_id": "eng-a2-u03-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: State a woman's required arrival time.",
+              "options": [
+                "You should ask your teacher for help.",
+                "Must I work through lunch?",
+                "She has to arrive at nine.",
+                "Does he have to wear a uniform?"
+              ],
+              "correct_answer": "She has to arrive at nine.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0047"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "The expression matches the situation: State a woman's required arrival time.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: عليها أن تصل في التاسعة.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨She has to arrive at nine.⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "You should ask your teacher for help.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/219416ad78b778540a97cc83e599ecaa7e10b450112b13db1b0b416a960f7214.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/544d55315dfa6c95a0fa3d801d98c81b61971dddd1a3ed2da7e12105b2b6bdfe.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Must I work through lunch?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a315a182d49ac5fc097385330ab869e4181abe819cac33cfd17768685f72ae60.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7ba5dad8b5922d3b75a2affa59f77775d2f39e17cab3ced3f8c0e3173e237d30.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "She has to arrive at nine.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4983e23ba69d8be143f744aaf59e32df877f280f9b51d8e1cb34b31c9d99f107.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40a250414fe18037f62b40a62e02a04c43b9add1194ff00e2a770eb3dc68e6e8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Does he have to wear a uniform?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b13c7be3cb8ee836da99ddc92b7aef5598f997148032fb928917c4d0dbcade45.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5dd10611627f8a24cb02560cc329313abf18190618e9e483303166e23611dc83.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l02-ex02",
+              "lesson_id": "eng-a2-u03-l02",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "I must send this email today.",
+                "Does he have to wear a uniform?",
+                "Yes, we have to finish by five."
+              ],
+              "correct_answer": "Does he have to wear a uniform?",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b13c7be3cb8ee836da99ddc92b7aef5598f997148032fb928917c4d0dbcade45.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0048"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "The recording says: Does he have to wear a uniform?",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨Does he have to wear a uniform?⁩"
+                },
+                "audio_text": "Does he have to wear a uniform?",
+                "transcript": "Does he have to wear a uniform?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5dd10611627f8a24cb02560cc329313abf18190618e9e483303166e23611dc83.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Does he have to wear a uniform?",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "I must send this email today.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/21b16b29e2ec02c7201e6f3f25d6dc07959a9e392461bef465756a7bd6311eed.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093367c91ca31b59766f49f0c44c5e882d1847ea10705a9d5699765353514fde.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Does he have to wear a uniform?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b13c7be3cb8ee836da99ddc92b7aef5598f997148032fb928917c4d0dbcade45.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5dd10611627f8a24cb02560cc329313abf18190618e9e483303166e23611dc83.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, we have to finish by five.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8c43949e2cba3ed383de0080997e53bbea6b97d4bfa6e56759383f3ccc3cff7b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/487cfa56498ac404e72015c91e7bd465808e535f3c19fde924678faf5f9753df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l02-ex03",
+              "lesson_id": "eng-a2-u03-l02",
+              "type": "fill-blank",
+              "question": "Complete: You mustn't ___ the password.",
+              "options": [
+                "share",
+                "shares",
+                "sharing"
+              ],
+              "correct_answer": "share",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0047"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "Correct sentence: You mustn't share the password.",
+                "ar": {
+                  "question": "أكمل: ⁨You mustn't⁩ ___ ⁨the password.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨You mustn't share the password.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u03-l02-ex04",
+              "lesson_id": "eng-a2-u03-l02",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Say that Friday work is not required.",
+              "options": [
+                "You shouldn't leave your books here.",
+                "They have to study for the test.",
+                "We don't have to work on Friday."
+              ],
+              "correct_answer": "We don't have to work on Friday.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0049"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "This sentence expresses: Say that Friday work is not required.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: لسنا مضطرّين إلى العمل يوم الجمعة.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: لسنا مضطرّين إلى العمل يوم الجمعة."
+                },
+                "option_audio": [
+                  {
+                    "text": "You shouldn't leave your books here.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ea4d2cc78c5051d8df47ce882d2701e0de5dc3026f8c20a9493e9316e2eb5a6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65355a2949587c77fe5dff03377341a19e1b81a15e43af6b5134bbc1b83a2c07.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "They have to study for the test.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6524d7d6a587da01af38445cf4ac6ba3fe7205cacebb3b27a2994cb2e76625ae.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/184d17c569ab6dde60d819c801f40e51101a2bb0b385d616b5b7d7ba79b34500.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We don't have to work on Friday.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4f2391001af2822f0dff69c7a9f45dd444785e1a53f6de3e26b624051bd3ba1f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/82854aa07761e196fa7bd18c1038a3b4180f4b0f44922601a007311eaa17413e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l02-ex05",
+              "lesson_id": "eng-a2-u03-l02",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "She has to arrive at nine.",
+                "عليها أن تصل في التاسعة.",
+                "Does he have to wear a uniform?",
+                "هل يجب عليه أن يرتدي زيًّا موحّدًا؟",
+                "We don't have to work on Friday.",
+                "لسنا مضطرّين إلى العمل يوم الجمعة.",
+                "You shouldn't leave your books here.",
+                "لا ينبغي أن تترك كتبك هنا."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0047",
+                  "eng-a2-v0048",
+                  "eng-a2-v0049",
+                  "eng-a2-v0050"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "She has to arrive at nine.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4983e23ba69d8be143f744aaf59e32df877f280f9b51d8e1cb34b31c9d99f107.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40a250414fe18037f62b40a62e02a04c43b9add1194ff00e2a770eb3dc68e6e8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Does he have to wear a uniform?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b13c7be3cb8ee836da99ddc92b7aef5598f997148032fb928917c4d0dbcade45.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5dd10611627f8a24cb02560cc329313abf18190618e9e483303166e23611dc83.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We don't have to work on Friday.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4f2391001af2822f0dff69c7a9f45dd444785e1a53f6de3e26b624051bd3ba1f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/82854aa07761e196fa7bd18c1038a3b4180f4b0f44922601a007311eaa17413e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "You shouldn't leave your books here.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ea4d2cc78c5051d8df47ce882d2701e0de5dc3026f8c20a9493e9316e2eb5a6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65355a2949587c77fe5dff03377341a19e1b81a15e43af6b5134bbc1b83a2c07.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l02-ex06",
+              "lesson_id": "eng-a2-u03-l02",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Yes, we have to finish by five.",
+                "Yes, you should check them carefully.",
+                "You shouldn't leave your books here."
+              ],
+              "correct_answer": "You shouldn't leave your books here.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ea4d2cc78c5051d8df47ce882d2701e0de5dc3026f8c20a9493e9316e2eb5a6.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0050"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "The speaker uses: You shouldn't leave your books here.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨You shouldn't leave your books here.⁩"
+                },
+                "audio_text": "You shouldn't leave your books here.",
+                "transcript": "You shouldn't leave your books here.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65355a2949587c77fe5dff03377341a19e1b81a15e43af6b5134bbc1b83a2c07.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "You shouldn't leave your books here.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Yes, we have to finish by five.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8c43949e2cba3ed383de0080997e53bbea6b97d4bfa6e56759383f3ccc3cff7b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/487cfa56498ac404e72015c91e7bd465808e535f3c19fde924678faf5f9753df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, you should check them carefully.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65dbdec9ecd00ef3d5d33496b31484fb9cdff87cf24680cb75306b827382a5e9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2656d05cec55276dd2df60771b8c3405527d3a510fa3e26817029359ffe8a818.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "You shouldn't leave your books here.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ea4d2cc78c5051d8df47ce882d2701e0de5dc3026f8c20a9493e9316e2eb5a6.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65355a2949587c77fe5dff03377341a19e1b81a15e43af6b5134bbc1b83a2c07.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l02-ex07",
+              "lesson_id": "eng-a2-u03-l02",
+              "type": "fill-blank",
+              "question": "Choose the missing form: ___ he have to wear a uniform?",
+              "options": [
+                "Is",
+                "Do",
+                "Does"
+              ],
+              "correct_answer": "Does",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0048"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "Correct sentence: Does he have to wear a uniform?",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ___ ⁨he have to wear a uniform?⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨Does he have to wear a uniform?⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u03-l02-ex08",
+              "lesson_id": "eng-a2-u03-l02",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: Yes",
+              "options": [
+                "you",
+                "should",
+                "check",
+                "them",
+                "carefully",
+                "Yes"
+              ],
+              "correct_answer": "Yes, you should check them carefully.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0044"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "The completed sentence is: Yes, you should check them carefully.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨Yes⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨Yes, you should check them carefully.⁩"
+                },
+                "word_order_tokens": [
+                  "Yes",
+                  "you",
+                  "should",
+                  "check",
+                  "them",
+                  "carefully"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l02-ex09",
+              "lesson_id": "eng-a2-u03-l02",
+              "type": "true-false",
+              "question": "Read “She has to arrive at nine.”. It means: Confirm that the deadline is five o'clock.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0047"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "The target sentence means: State a woman's required arrival time.",
+                "ar": {
+                  "question": "اقرأ «⁨She has to arrive at nine.⁩». معناها: نعم، علينا أن ننتهي بحلول الخامسة.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: عليها أن تصل في التاسعة."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u03-l02-ex10",
+              "lesson_id": "eng-a2-u03-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Ask whether its price is lower than the other apartment's.",
+              "options": [
+                "No, it is more expensive.",
+                "Which apartment is larger?",
+                "This apartment is larger than that one.",
+                "Is it cheaper than the other one?"
+              ],
+              "correct_answer": "Is it cheaper than the other one?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0026"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "The expression means: Ask whether its price is lower than the other apartment's.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل هي أرخص من الأخرى؟",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: هل هي أرخص من الأخرى؟"
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u03-l02-ex11",
+              "lesson_id": "eng-a2-u03-l02",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Say that its price is higher, not lower.",
+              "options": [
+                "Which apartment is larger?",
+                "This apartment is larger than that one.",
+                "Is it cheaper than the other one?",
+                "No, it is more expensive."
+              ],
+              "correct_answer": "No, it is more expensive.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0027"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "The expression means: Say that its price is higher, not lower.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: لا، هي أغلى.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: لا، هي أغلى."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u03-l02-ex12",
+              "lesson_id": "eng-a2-u03-l02",
+              "type": "speak",
+              "question": "Say: No, you don't have to miss your break.",
+              "options": [
+                "No, you don't have to miss your break."
+              ],
+              "correct_answer": "No, you don't have to miss your break.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4daf5f884c54cbfe0e950a109b32be2e0245bfb61e7a0e5b0403b69610db0077.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0042"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨No, you don't have to miss your break.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "No, you don't have to miss your break.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bfc07fad670081750a8bd7e33a4eb6ea4efab1904d48f02fb52c0d69d7dd8a91.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "No, you don't have to miss your break.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "eng-a2-u03-l03",
+          "unit_id": "eng-a2-u03",
+          "title": "A Friendly Conversation",
+          "title_ar": "محادثة ودّية",
+          "title_target": "Use — Work and Study",
+          "description": "Use the expressions in a short polite conversation. Use have to or must for obligation, and don't have to for no obligation. Mustn't expresses prohibition. Use should or shouldn't for advice. After must and should, use the base verb; use does with have to in questions about he or she.",
+          "description_ar": "استخدم العبارات في محادثة قصيرة مهذّبة. استخدم ⁨have to⁩ أو ⁨must⁩ للواجب، و⁨don't have to⁩ لعدم الضرورة. تعبّر ⁨mustn't⁩ عن المنع. استخدم ⁨should⁩ أو ⁨shouldn't⁩ للنصيحة، وبعدهما الفعل المجرّد. مع ⁨he⁩ أو ⁨she⁩ نستخدم ⁨does⁩ في السؤال عن ⁨have to.⁩",
+          "order_number": 3,
+          "type": "regular",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [
+            "eng-a2-v0051",
+            "eng-a2-v0052",
+            "eng-a2-v0053"
+          ],
+          "exercises": [
+            {
+              "id": "eng-a2-u03-l03-ex01",
+              "lesson_id": "eng-a2-u03-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: State an urgent email obligation.",
+              "options": [
+                "Can I share the password?",
+                "I must send this email today.",
+                "You should ask your teacher for help.",
+                "Must I work through lunch?"
+              ],
+              "correct_answer": "I must send this email today.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0051"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "The expression matches the situation: State an urgent email obligation.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: يجب أن أرسل هذا البريد اليوم.",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨I must send this email today.⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "Can I share the password?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4cbbf599b1eda854a306a4137da2531dfc4ab548ac14079a47c446052c49fc46.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8f4b44ea6134a7a0f2aee041f70466e6a7f72c12c7e11338b0f2d8796f0480d6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "I must send this email today.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/21b16b29e2ec02c7201e6f3f25d6dc07959a9e392461bef465756a7bd6311eed.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093367c91ca31b59766f49f0c44c5e882d1847ea10705a9d5699765353514fde.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "You should ask your teacher for help.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/219416ad78b778540a97cc83e599ecaa7e10b450112b13db1b0b416a960f7214.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/544d55315dfa6c95a0fa3d801d98c81b61971dddd1a3ed2da7e12105b2b6bdfe.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Must I work through lunch?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a315a182d49ac5fc097385330ab869e4181abe819cac33cfd17768685f72ae60.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7ba5dad8b5922d3b75a2affa59f77775d2f39e17cab3ced3f8c0e3173e237d30.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l03-ex02",
+              "lesson_id": "eng-a2-u03-l03",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Yes, we have to finish by five.",
+                "You should ask your teacher for help.",
+                "Yes, you should check them carefully."
+              ],
+              "correct_answer": "You should ask your teacher for help.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/219416ad78b778540a97cc83e599ecaa7e10b450112b13db1b0b416a960f7214.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0052"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "The recording says: You should ask your teacher for help.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨You should ask your teacher for help.⁩"
+                },
+                "audio_text": "You should ask your teacher for help.",
+                "transcript": "You should ask your teacher for help.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/544d55315dfa6c95a0fa3d801d98c81b61971dddd1a3ed2da7e12105b2b6bdfe.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "You should ask your teacher for help.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Yes, we have to finish by five.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8c43949e2cba3ed383de0080997e53bbea6b97d4bfa6e56759383f3ccc3cff7b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/487cfa56498ac404e72015c91e7bd465808e535f3c19fde924678faf5f9753df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "You should ask your teacher for help.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/219416ad78b778540a97cc83e599ecaa7e10b450112b13db1b0b416a960f7214.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/544d55315dfa6c95a0fa3d801d98c81b61971dddd1a3ed2da7e12105b2b6bdfe.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, you should check them carefully.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65dbdec9ecd00ef3d5d33496b31484fb9cdff87cf24680cb75306b827382a5e9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2656d05cec55276dd2df60771b8c3405527d3a510fa3e26817029359ffe8a818.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l03-ex03",
+              "lesson_id": "eng-a2-u03-l03",
+              "type": "fill-blank",
+              "question": "Complete: ___ he have to wear a uniform?",
+              "options": [
+                "Does",
+                "Do",
+                "Is"
+              ],
+              "correct_answer": "Does",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0051"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "Correct sentence: Does he have to wear a uniform?",
+                "ar": {
+                  "question": "أكمل: ___ ⁨he have to wear a uniform?⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨Does he have to wear a uniform?⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u03-l03-ex04",
+              "lesson_id": "eng-a2-u03-l03",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: State the students' study obligation.",
+              "options": [
+                "Do we have to finish today?",
+                "No, you don't have to miss your break.",
+                "They have to study for the test."
+              ],
+              "correct_answer": "They have to study for the test.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0053"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "This sentence expresses: State the students' study obligation.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: عليهم أن يدرسوا للاختبار.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: عليهم أن يدرسوا للاختبار."
+                },
+                "option_audio": [
+                  {
+                    "text": "Do we have to finish today?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca04c7d8bc2656e921bb92cbada50e573854c75b95fa3215a8d8484609244fb2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c687f09d020ccce42e71ef4660690e53fa5d0835928bfc5152e7d1652a131a3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, you don't have to miss your break.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4daf5f884c54cbfe0e950a109b32be2e0245bfb61e7a0e5b0403b69610db0077.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bfc07fad670081750a8bd7e33a4eb6ea4efab1904d48f02fb52c0d69d7dd8a91.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "They have to study for the test.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6524d7d6a587da01af38445cf4ac6ba3fe7205cacebb3b27a2994cb2e76625ae.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/184d17c569ab6dde60d819c801f40e51101a2bb0b385d616b5b7d7ba79b34500.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l03-ex05",
+              "lesson_id": "eng-a2-u03-l03",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "I must send this email today.",
+                "يجب أن أرسل هذا البريد اليوم.",
+                "You should ask your teacher for help.",
+                "ينبغي أن تطلب المساعدة من معلّمك.",
+                "They have to study for the test.",
+                "عليهم أن يدرسوا للاختبار.",
+                "Do we have to finish today?",
+                "هل علينا أن ننتهي اليوم؟"
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0051",
+                  "eng-a2-v0052",
+                  "eng-a2-v0053",
+                  "eng-a2-v0039"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "I must send this email today.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/21b16b29e2ec02c7201e6f3f25d6dc07959a9e392461bef465756a7bd6311eed.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093367c91ca31b59766f49f0c44c5e882d1847ea10705a9d5699765353514fde.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "You should ask your teacher for help.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/219416ad78b778540a97cc83e599ecaa7e10b450112b13db1b0b416a960f7214.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/544d55315dfa6c95a0fa3d801d98c81b61971dddd1a3ed2da7e12105b2b6bdfe.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "They have to study for the test.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6524d7d6a587da01af38445cf4ac6ba3fe7205cacebb3b27a2994cb2e76625ae.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/184d17c569ab6dde60d819c801f40e51101a2bb0b385d616b5b7d7ba79b34500.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Do we have to finish today?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca04c7d8bc2656e921bb92cbada50e573854c75b95fa3215a8d8484609244fb2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c687f09d020ccce42e71ef4660690e53fa5d0835928bfc5152e7d1652a131a3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l03-ex06",
+              "lesson_id": "eng-a2-u03-l03",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "Yes, you should check them carefully.",
+                "Does he have to wear a uniform?",
+                "Do we have to finish today?"
+              ],
+              "correct_answer": "Do we have to finish today?",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca04c7d8bc2656e921bb92cbada50e573854c75b95fa3215a8d8484609244fb2.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0039"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "The speaker uses: Do we have to finish today?",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨Do we have to finish today?⁩"
+                },
+                "audio_text": "Do we have to finish today?",
+                "transcript": "Do we have to finish today?",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c687f09d020ccce42e71ef4660690e53fa5d0835928bfc5152e7d1652a131a3b.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "Do we have to finish today?",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Yes, you should check them carefully.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65dbdec9ecd00ef3d5d33496b31484fb9cdff87cf24680cb75306b827382a5e9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2656d05cec55276dd2df60771b8c3405527d3a510fa3e26817029359ffe8a818.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Does he have to wear a uniform?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b13c7be3cb8ee836da99ddc92b7aef5598f997148032fb928917c4d0dbcade45.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5dd10611627f8a24cb02560cc329313abf18190618e9e483303166e23611dc83.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Do we have to finish today?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca04c7d8bc2656e921bb92cbada50e573854c75b95fa3215a8d8484609244fb2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c687f09d020ccce42e71ef4660690e53fa5d0835928bfc5152e7d1652a131a3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l03-ex07",
+              "lesson_id": "eng-a2-u03-l03",
+              "type": "fill-blank",
+              "question": "Choose the missing form: You should ___ your teacher for help.",
+              "options": [
+                "asking",
+                "asks",
+                "ask"
+              ],
+              "correct_answer": "ask",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0052"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "Correct sentence: You should ask your teacher for help.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨You should⁩ ___ ⁨your teacher for help.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨You should ask your teacher for help.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u03-l03-ex08",
+              "lesson_id": "eng-a2-u03-l03",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: She",
+              "options": [
+                "has",
+                "to",
+                "arrive",
+                "at",
+                "nine",
+                "She"
+              ],
+              "correct_answer": "She has to arrive at nine.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0047"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "The completed sentence is: She has to arrive at nine.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨She⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨She has to arrive at nine.⁩"
+                },
+                "word_order_tokens": [
+                  "She",
+                  "has",
+                  "to",
+                  "arrive",
+                  "at",
+                  "nine"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l03-ex09",
+              "lesson_id": "eng-a2-u03-l03",
+              "type": "true-false",
+              "question": "Read “I must send this email today.”. It means: State an urgent email obligation.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "true",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0051"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "The target sentence means: State an urgent email obligation.",
+                "ar": {
+                  "question": "اقرأ «⁨I must send this email today.⁩». معناها: يجب أن أرسل هذا البريد اليوم.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: يجب أن أرسل هذا البريد اليوم."
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u03-l03-ex10",
+              "lesson_id": "eng-a2-u03-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Ask which of two apartments has more space.",
+              "options": [
+                "This apartment is larger than that one.",
+                "Is it cheaper than the other one?",
+                "No, it is more expensive.",
+                "Which apartment is larger?"
+              ],
+              "correct_answer": "Which apartment is larger?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0024"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "The expression means: Ask which of two apartments has more space.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: أيّ الشقّتين أكبر؟",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: أيّ الشقّتين أكبر؟"
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u03-l03-ex11",
+              "lesson_id": "eng-a2-u03-l03",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Compare this apartment as the bigger of two.",
+              "options": [
+                "Is it cheaper than the other one?",
+                "No, it is more expensive.",
+                "Which apartment is larger?",
+                "This apartment is larger than that one."
+              ],
+              "correct_answer": "This apartment is larger than that one.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0025"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "The expression means: Compare this apartment as the bigger of two.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هذه الشقّة أكبر من تلك.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: هذه الشقّة أكبر من تلك."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u03-l03-ex12",
+              "lesson_id": "eng-a2-u03-l03",
+              "type": "speak",
+              "question": "Say: No, you mustn't share it.",
+              "options": [
+                "No, you mustn't share it."
+              ],
+              "correct_answer": "No, you mustn't share it.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3e71653b58b68dfc3f31b90f13d0a2b7d029d72f0c6f4fabcf1b5fd2eb366a28.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0046"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨No, you mustn't share it.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "No, you mustn't share it.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff97bb48ec550ddbb71c70ac1bcd2ce3591f948ed17e9984fe2f0d8ca115af97.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "No, you mustn't share it.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "eng-a2-u03-l04",
+          "unit_id": "eng-a2-u03",
+          "title": "Unit 3 Practical Checkpoint",
+          "title_ar": "الاختبار العملي للوحدة 2",
+          "title_target": "Checkpoint — Work and Study",
+          "description": "Use the unit language in a mixed practical check. Use have to or must for obligation, and don't have to for no obligation. Mustn't expresses prohibition. Use should or shouldn't for advice. After must and should, use the base verb; use does with have to in questions about he or she.",
+          "description_ar": "استخدم تراكيب الوحدة في اختبار عملي متنوّع. استخدم ⁨have to⁩ أو ⁨must⁩ للواجب، و⁨don't have to⁩ لعدم الضرورة. تعبّر ⁨mustn't⁩ عن المنع. استخدم ⁨should⁩ أو ⁨shouldn't⁩ للنصيحة، وبعدهما الفعل المجرّد. مع ⁨he⁩ أو ⁨she⁩ نستخدم ⁨does⁩ في السؤال عن ⁨have to.⁩",
+          "order_number": 4,
+          "type": "checkpoint",
+          "xp_reward": 20,
+          "estimated_time": 8,
+          "new_vocabulary": [],
+          "exercises": [
+            {
+              "id": "eng-a2-u03-l04-ex01",
+              "lesson_id": "eng-a2-u03-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Ask whether today's deadline is compulsory.",
+              "options": [
+                "Do we have to finish today?",
+                "Yes, we have to finish by five.",
+                "Yes, you should check them carefully.",
+                "Does he have to wear a uniform?"
+              ],
+              "correct_answer": "Do we have to finish today?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Check the action, the subject and whether the sentence asks or tells.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 1,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0039"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "The expression matches the situation: Ask whether today's deadline is compulsory.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: هل علينا أن ننتهي اليوم؟",
+                  "hint": "انتبه إلى الفعل والفاعل، وهل العبارة سؤال أم خبر.",
+                  "feedback": "العبارة المطابقة هي: ⁨Do we have to finish today?⁩"
+                },
+                "option_audio": [
+                  {
+                    "text": "Do we have to finish today?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca04c7d8bc2656e921bb92cbada50e573854c75b95fa3215a8d8484609244fb2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c687f09d020ccce42e71ef4660690e53fa5d0835928bfc5152e7d1652a131a3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, we have to finish by five.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8c43949e2cba3ed383de0080997e53bbea6b97d4bfa6e56759383f3ccc3cff7b.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/487cfa56498ac404e72015c91e7bd465808e535f3c19fde924678faf5f9753df.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, you should check them carefully.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65dbdec9ecd00ef3d5d33496b31484fb9cdff87cf24680cb75306b827382a5e9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2656d05cec55276dd2df60771b8c3405527d3a510fa3e26817029359ffe8a818.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Does he have to wear a uniform?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b13c7be3cb8ee836da99ddc92b7aef5598f997148032fb928917c4d0dbcade45.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5dd10611627f8a24cb02560cc329313abf18190618e9e483303166e23611dc83.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l04-ex02",
+              "lesson_id": "eng-a2-u03-l04",
+              "type": "listening",
+              "question": "Listen and choose the sentence you hear.",
+              "options": [
+                "Can I share the password?",
+                "No, you don't have to miss your break.",
+                "We don't have to work on Friday."
+              ],
+              "correct_answer": "No, you don't have to miss your break.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4daf5f884c54cbfe0e950a109b32be2e0245bfb61e7a0e5b0403b69610db0077.mp3",
+              "image_url": null,
+              "hint": "Listen to the complete sentence, including its ending.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 2,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0042"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "The recording says: No, you don't have to miss your break.",
+                "ar": {
+                  "question": "استمع واختر الجملة التي تسمعها.",
+                  "hint": "استمع إلى الجملة كاملةً، بما في ذلك نهايتها.",
+                  "feedback": "يقول التسجيل: ⁨No, you don't have to miss your break.⁩"
+                },
+                "audio_text": "No, you don't have to miss your break.",
+                "transcript": "No, you don't have to miss your break.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bfc07fad670081750a8bd7e33a4eb6ea4efab1904d48f02fb52c0d69d7dd8a91.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "No, you don't have to miss your break.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "Can I share the password?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4cbbf599b1eda854a306a4137da2531dfc4ab548ac14079a47c446052c49fc46.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8f4b44ea6134a7a0f2aee041f70466e6a7f72c12c7e11338b0f2d8796f0480d6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, you don't have to miss your break.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4daf5f884c54cbfe0e950a109b32be2e0245bfb61e7a0e5b0403b69610db0077.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bfc07fad670081750a8bd7e33a4eb6ea4efab1904d48f02fb52c0d69d7dd8a91.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "We don't have to work on Friday.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4f2391001af2822f0dff69c7a9f45dd444785e1a53f6de3e26b624051bd3ba1f.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/82854aa07761e196fa7bd18c1038a3b4180f4b0f44922601a007311eaa17413e.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l04-ex03",
+              "lesson_id": "eng-a2-u03-l04",
+              "type": "fill-blank",
+              "question": "Complete: You should ___ your teacher for help.",
+              "options": [
+                "ask",
+                "asks",
+                "asking"
+              ],
+              "correct_answer": "ask",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 3,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0039"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "Correct sentence: You should ask your teacher for help.",
+                "ar": {
+                  "question": "أكمل: ⁨You should⁩ ___ ⁨your teacher for help.⁩",
+                  "hint": "استعن بالفاعل والتركيب الموضّح في دليل الوحدة.",
+                  "feedback": "الجملة الصحيحة: ⁨You should ask your teacher for help.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u03-l04-ex04",
+              "lesson_id": "eng-a2-u03-l04",
+              "type": "multiple-choice",
+              "question": "Choose the expression for: Advise a careful second check.",
+              "options": [
+                "Can I share the password?",
+                "Does he have to wear a uniform?",
+                "Yes, you should check them carefully."
+              ],
+              "correct_answer": "Yes, you should check them carefully.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Distinguish the situation from the other two situations.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 4,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0044"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "This sentence expresses: Advise a careful second check.",
+                "ar": {
+                  "question": "اختر العبارة المناسبة لهذا المعنى: نعم، ينبغي أن تراجعها بعناية.",
+                  "hint": "ميّز الموقف المطلوب من الموقفين الآخرين.",
+                  "feedback": "تعبّر هذه الجملة عن: نعم، ينبغي أن تراجعها بعناية."
+                },
+                "option_audio": [
+                  {
+                    "text": "Can I share the password?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4cbbf599b1eda854a306a4137da2531dfc4ab548ac14079a47c446052c49fc46.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8f4b44ea6134a7a0f2aee041f70466e6a7f72c12c7e11338b0f2d8796f0480d6.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Does he have to wear a uniform?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b13c7be3cb8ee836da99ddc92b7aef5598f997148032fb928917c4d0dbcade45.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5dd10611627f8a24cb02560cc329313abf18190618e9e483303166e23611dc83.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, you should check them carefully.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65dbdec9ecd00ef3d5d33496b31484fb9cdff87cf24680cb75306b827382a5e9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2656d05cec55276dd2df60771b8c3405527d3a510fa3e26817029359ffe8a818.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l04-ex05",
+              "lesson_id": "eng-a2-u03-l04",
+              "type": "matching",
+              "question": "Match each target expression to its Arabic meaning.",
+              "options": [
+                "Do we have to finish today?",
+                "هل علينا أن ننتهي اليوم؟",
+                "No, you don't have to miss your break.",
+                "لا، لست مضطرًّا إلى تفويت استراحتك.",
+                "Yes, you should check them carefully.",
+                "نعم، ينبغي أن تراجعها بعناية.",
+                "She has to arrive at nine.",
+                "عليها أن تصل في التاسعة."
+              ],
+              "correct_answer": "all-pairs",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the complete meanings; similar verbs can describe different people or actions.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 5,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0039",
+                  "eng-a2-v0042",
+                  "eng-a2-v0044",
+                  "eng-a2-v0047"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "Each pair has the same meaning.",
+                "ar": {
+                  "question": "صِل كل عبارة بمعناها العربي.",
+                  "hint": "قارن المعنى كاملًا؛ فقد تصف الأفعال المتشابهة أشخاصًا أو أحداثًا مختلفة.",
+                  "feedback": "تحمل كل عبارتين موصولتين المعنى نفسه."
+                },
+                "option_audio": [
+                  {
+                    "text": "Do we have to finish today?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca04c7d8bc2656e921bb92cbada50e573854c75b95fa3215a8d8484609244fb2.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c687f09d020ccce42e71ef4660690e53fa5d0835928bfc5152e7d1652a131a3b.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "No, you don't have to miss your break.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4daf5f884c54cbfe0e950a109b32be2e0245bfb61e7a0e5b0403b69610db0077.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bfc07fad670081750a8bd7e33a4eb6ea4efab1904d48f02fb52c0d69d7dd8a91.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Yes, you should check them carefully.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65dbdec9ecd00ef3d5d33496b31484fb9cdff87cf24680cb75306b827382a5e9.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2656d05cec55276dd2df60771b8c3405527d3a510fa3e26817029359ffe8a818.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "She has to arrive at nine.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4983e23ba69d8be143f744aaf59e32df877f280f9b51d8e1cb34b31c9d99f107.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40a250414fe18037f62b40a62e02a04c43b9add1194ff00e2a770eb3dc68e6e8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l04-ex06",
+              "lesson_id": "eng-a2-u03-l04",
+              "type": "listening",
+              "question": "Listen again and identify the exact expression.",
+              "options": [
+                "You should ask your teacher for help.",
+                "Must I work through lunch?",
+                "She has to arrive at nine."
+              ],
+              "correct_answer": "She has to arrive at nine.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4983e23ba69d8be143f744aaf59e32df877f280f9b51d8e1cb34b31c9d99f107.mp3",
+              "image_url": null,
+              "hint": "Notice the helper, suffix or particle as well as the main action.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 6,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0047"
+                ],
+                "source": "new",
+                "skill": "listening",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "The speaker uses: She has to arrive at nine.",
+                "ar": {
+                  "question": "استمع وحدّد العبارة بدقّة.",
+                  "hint": "انتبه إلى الفعل المساعد أو اللاحقة أو الأداة، إلى جانب الفعل الأساسي.",
+                  "feedback": "يستخدم المتحدّث: ⁨She has to arrive at nine.⁩"
+                },
+                "audio_text": "She has to arrive at nine.",
+                "transcript": "She has to arrive at nine.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40a250414fe18037f62b40a62e02a04c43b9add1194ff00e2a770eb3dc68e6e8.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "She has to arrive at nine.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                },
+                "option_audio": [
+                  {
+                    "text": "You should ask your teacher for help.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/219416ad78b778540a97cc83e599ecaa7e10b450112b13db1b0b416a960f7214.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/544d55315dfa6c95a0fa3d801d98c81b61971dddd1a3ed2da7e12105b2b6bdfe.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "Must I work through lunch?",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a315a182d49ac5fc097385330ab869e4181abe819cac33cfd17768685f72ae60.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7ba5dad8b5922d3b75a2affa59f77775d2f39e17cab3ced3f8c0e3173e237d30.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  },
+                  {
+                    "text": "She has to arrive at nine.",
+                    "lang": "en-US",
+                    "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4983e23ba69d8be143f744aaf59e32df877f280f9b51d8e1cb34b31c9d99f107.mp3",
+                    "slow_audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40a250414fe18037f62b40a62e02a04c43b9add1194ff00e2a770eb3dc68e6e8.mp3",
+                    "provider": "ElevenLabs",
+                    "reviewed": true,
+                    "review_scope": "automated file decode and source mapping",
+                    "pronunciation_reviewed": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l04-ex07",
+              "lesson_id": "eng-a2-u03-l04",
+              "type": "fill-blank",
+              "question": "Choose the missing form: She ___ to arrive at nine.",
+              "options": [
+                "having",
+                "have",
+                "has"
+              ],
+              "correct_answer": "has",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Use the exact grammatical form that completes the sentence.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 7,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0042"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "Correct sentence: She has to arrive at nine.",
+                "ar": {
+                  "question": "اختر الصيغة الناقصة: ⁨She⁩ ___ ⁨to arrive at nine.⁩",
+                  "hint": "اقرأ الكلمات قبل الفراغ وبعده قبل الاختيار.",
+                  "feedback": "الجملة الصحيحة: ⁨She has to arrive at nine.⁩"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u03-l04-ex08",
+              "lesson_id": "eng-a2-u03-l04",
+              "type": "word-order",
+              "question": "Build the sentence. Start with: They",
+              "options": [
+                "have",
+                "to",
+                "study",
+                "for",
+                "the",
+                "test",
+                "They"
+              ],
+              "correct_answer": "They have to study for the test.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Keep the subject, helper or ending in the order taught in the guidebook.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 8,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0053"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "The completed sentence is: They have to study for the test.",
+                "ar": {
+                  "question": "رتّب الجملة، وابدأ بـ ⁨They⁩",
+                  "hint": "حافظ على ترتيب الفاعل والفعل المساعد أو النهاية كما في الدليل.",
+                  "feedback": "الجملة المكتملة هي: ⁨They have to study for the test.⁩"
+                },
+                "word_order_tokens": [
+                  "They",
+                  "have",
+                  "to",
+                  "study",
+                  "for",
+                  "the",
+                  "test"
+                ]
+              }
+            },
+            {
+              "id": "eng-a2-u03-l04-ex09",
+              "lesson_id": "eng-a2-u03-l04",
+              "type": "true-false",
+              "question": "Read “Do we have to finish today?”. It means: State a woman's required arrival time.",
+              "options": [
+                "true",
+                "false"
+              ],
+              "correct_answer": "false",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Compare the people, action and time in the two meanings.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 9,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0039"
+                ],
+                "source": "new",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "The target sentence means: Ask whether today's deadline is compulsory.",
+                "ar": {
+                  "question": "اقرأ «⁨Do we have to finish today?⁩». معناها: عليها أن تصل في التاسعة.",
+                  "hint": "قارن الأشخاص والفعل والزمن في المعنيين.",
+                  "feedback": "المعنى الصحيح هو: هل علينا أن ننتهي اليوم؟"
+                }
+              }
+            },
+            {
+              "id": "eng-a2-u03-l04-ex10",
+              "lesson_id": "eng-a2-u03-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Ask whether its price is lower than the other apartment's.",
+              "options": [
+                "No, it is more expensive.",
+                "Which apartment is larger?",
+                "This apartment is larger than that one.",
+                "Is it cheaper than the other one?"
+              ],
+              "correct_answer": "Is it cheaper than the other one?",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall this expression from an earlier unit.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 10,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0026"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd2",
+                "feedback": "The expression means: Ask whether its price is lower than the other apartment's.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: هل هي أرخص من الأخرى؟",
+                  "hint": "استرجع هذه العبارة من وحدة سابقة.",
+                  "feedback": "المعنى الصحيح: هل هي أرخص من الأخرى؟"
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u03-l04-ex11",
+              "lesson_id": "eng-a2-u03-l04",
+              "type": "multiple-choice",
+              "question": "Earlier-unit review. Choose: Say that its price is higher, not lower.",
+              "options": [
+                "Which apartment is larger?",
+                "This apartment is larger than that one.",
+                "Is it cheaper than the other one?",
+                "No, it is more expensive."
+              ],
+              "correct_answer": "No, it is more expensive.",
+              "audio_url": null,
+              "image_url": null,
+              "hint": "Recall the second familiar expression and its use.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 11,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0027"
+                ],
+                "source": "review",
+                "skill": "reading",
+                "can_do": "eng-a2-u03-cd3",
+                "feedback": "The expression means: Say that its price is higher, not lower.",
+                "ar": {
+                  "question": "مراجعة وحدة سابقة. اختر: لا، هي أغلى.",
+                  "hint": "استرجع العبارة المألوفة الثانية وطريقة استعمالها.",
+                  "feedback": "المعنى الصحيح: لا، هي أغلى."
+                },
+                "prerequisite_course_id": "english-a2"
+              }
+            },
+            {
+              "id": "eng-a2-u03-l04-ex12",
+              "lesson_id": "eng-a2-u03-l04",
+              "type": "speak",
+              "question": "Say: They have to study for the test.",
+              "options": [
+                "They have to study for the test."
+              ],
+              "correct_answer": "They have to study for the test.",
+              "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6524d7d6a587da01af38445cf4ac6ba3fe7205cacebb3b27a2994cb2e76625ae.mp3",
+              "image_url": null,
+              "hint": "Listen once, then say the whole sentence at a comfortable pace.",
+              "difficulty": 2,
+              "xp_reward": 5,
+              "order_number": 12,
+              "metadata": {
+                "lang": "en-US",
+                "vocab_ids": [
+                  "eng-a2-v0053"
+                ],
+                "source": "new",
+                "skill": "speaking",
+                "can_do": "eng-a2-u03-cd1",
+                "feedback": "You have practiced the complete expression.",
+                "ar": {
+                  "question": "قل: ⁨They have to study for the test.⁩",
+                  "hint": "استمع مرّة، ثمّ انطق الجملة كاملةً بسرعة مريحة.",
+                  "feedback": "تدرّبت على العبارة كاملةً."
+                },
+                "audio_text": "They have to study for the test.",
+                "reading": null,
+                "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/184d17c569ab6dde60d819c801f40e51101a2bb0b385d616b5b7d7ba79b34500.mp3",
+                "audio_provenance": {
+                  "provider": "ElevenLabs",
+                  "text": "They have to study for the test.",
+                  "voice": "XrExE9yKIg1WjnnlVkGX",
+                  "locale": "en-US",
+                  "slow_derivation": "pitch-preserving ffmpeg atempo=0.75",
+                  "human_pronunciation_review": false
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "review_vocabulary_ids": [
+        "eng-a2-v0024",
+        "eng-a2-v0025",
+        "eng-a2-v0026",
+        "eng-a2-v0027"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "eng-a2-v0039",
+      "course_id": "english-a2",
+      "word": "Do we have to finish today?",
+      "translation": "Ask whether today's deadline is compulsory.",
+      "translation_ar": "هل علينا أن ننتهي اليوم؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Do we have to finish today?",
+      "example_translation": "Ask whether today's deadline is compulsory.",
+      "example_translation_ar": "هل علينا أن ننتهي اليوم؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca04c7d8bc2656e921bb92cbada50e573854c75b95fa3215a8d8484609244fb2.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 39,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c687f09d020ccce42e71ef4660690e53fa5d0835928bfc5152e7d1652a131a3b.mp3"
+    },
+    {
+      "id": "eng-a2-v0040",
+      "course_id": "english-a2",
+      "word": "Yes, we have to finish by five.",
+      "translation": "Confirm that the deadline is five o'clock.",
+      "translation_ar": "نعم، علينا أن ننتهي بحلول الخامسة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes, we have to finish by five.",
+      "example_translation": "Confirm that the deadline is five o'clock.",
+      "example_translation_ar": "نعم، علينا أن ننتهي بحلول الخامسة.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8c43949e2cba3ed383de0080997e53bbea6b97d4bfa6e56759383f3ccc3cff7b.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 40,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/487cfa56498ac404e72015c91e7bd465808e535f3c19fde924678faf5f9753df.mp3"
+    },
+    {
+      "id": "eng-a2-v0041",
+      "course_id": "english-a2",
+      "word": "Must I work through lunch?",
+      "translation": "Ask whether working during lunch is required.",
+      "translation_ar": "هل يجب أن أعمل خلال استراحة الغداء؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Must I work through lunch?",
+      "example_translation": "Ask whether working during lunch is required.",
+      "example_translation_ar": "هل يجب أن أعمل خلال استراحة الغداء؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a315a182d49ac5fc097385330ab869e4181abe819cac33cfd17768685f72ae60.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 41,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7ba5dad8b5922d3b75a2affa59f77775d2f39e17cab3ced3f8c0e3173e237d30.mp3"
+    },
+    {
+      "id": "eng-a2-v0042",
+      "course_id": "english-a2",
+      "word": "No, you don't have to miss your break.",
+      "translation": "Explain that skipping the break is unnecessary.",
+      "translation_ar": "لا، لست مضطرًّا إلى تفويت استراحتك.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "No, you don't have to miss your break.",
+      "example_translation": "Explain that skipping the break is unnecessary.",
+      "example_translation_ar": "لا، لست مضطرًّا إلى تفويت استراحتك.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4daf5f884c54cbfe0e950a109b32be2e0245bfb61e7a0e5b0403b69610db0077.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 42,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bfc07fad670081750a8bd7e33a4eb6ea4efab1904d48f02fb52c0d69d7dd8a91.mp3"
+    },
+    {
+      "id": "eng-a2-v0043",
+      "course_id": "english-a2",
+      "word": "Should I check the numbers again?",
+      "translation": "Ask for advice about checking the figures.",
+      "translation_ar": "هل ينبغي أن أراجع الأرقام مرّة أخرى؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Should I check the numbers again?",
+      "example_translation": "Ask for advice about checking the figures.",
+      "example_translation_ar": "هل ينبغي أن أراجع الأرقام مرّة أخرى؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b24de3ddc6b58518d8be0376c6df2d8340d365254db25661d497cad89a4d926.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 43,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4b0830c7a3f24bab5f09f73d32e61f3f064442768cdfcd9a645cbffcfc0d0f2e.mp3"
+    },
+    {
+      "id": "eng-a2-v0044",
+      "course_id": "english-a2",
+      "word": "Yes, you should check them carefully.",
+      "translation": "Advise a careful second check.",
+      "translation_ar": "نعم، ينبغي أن تراجعها بعناية.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Yes, you should check them carefully.",
+      "example_translation": "Advise a careful second check.",
+      "example_translation_ar": "نعم، ينبغي أن تراجعها بعناية.",
+      "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65dbdec9ecd00ef3d5d33496b31484fb9cdff87cf24680cb75306b827382a5e9.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 44,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2656d05cec55276dd2df60771b8c3405527d3a510fa3e26817029359ffe8a818.mp3"
+    },
+    {
+      "id": "eng-a2-v0045",
+      "course_id": "english-a2",
+      "word": "Can I share the password?",
+      "translation": "Ask permission to give someone the password.",
+      "translation_ar": "هل يمكنني مشاركة كلمة المرور؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Can I share the password?",
+      "example_translation": "Ask permission to give someone the password.",
+      "example_translation_ar": "هل يمكنني مشاركة كلمة المرور؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4cbbf599b1eda854a306a4137da2531dfc4ab548ac14079a47c446052c49fc46.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 45,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8f4b44ea6134a7a0f2aee041f70466e6a7f72c12c7e11338b0f2d8796f0480d6.mp3"
+    },
+    {
+      "id": "eng-a2-v0046",
+      "course_id": "english-a2",
+      "word": "No, you mustn't share it.",
+      "translation": "Forbid sharing the password.",
+      "translation_ar": "لا، يُمنع أن تشاركها.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "No, you mustn't share it.",
+      "example_translation": "Forbid sharing the password.",
+      "example_translation_ar": "لا، يُمنع أن تشاركها.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3e71653b58b68dfc3f31b90f13d0a2b7d029d72f0c6f4fabcf1b5fd2eb366a28.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 46,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff97bb48ec550ddbb71c70ac1bcd2ce3591f948ed17e9984fe2f0d8ca115af97.mp3"
+    },
+    {
+      "id": "eng-a2-v0047",
+      "course_id": "english-a2",
+      "word": "She has to arrive at nine.",
+      "translation": "State a woman's required arrival time.",
+      "translation_ar": "عليها أن تصل في التاسعة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "She has to arrive at nine.",
+      "example_translation": "State a woman's required arrival time.",
+      "example_translation_ar": "عليها أن تصل في التاسعة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4983e23ba69d8be143f744aaf59e32df877f280f9b51d8e1cb34b31c9d99f107.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 47,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/40a250414fe18037f62b40a62e02a04c43b9add1194ff00e2a770eb3dc68e6e8.mp3"
+    },
+    {
+      "id": "eng-a2-v0048",
+      "course_id": "english-a2",
+      "word": "Does he have to wear a uniform?",
+      "translation": "Ask about a man's clothing requirement.",
+      "translation_ar": "هل يجب عليه أن يرتدي زيًّا موحّدًا؟",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "Does he have to wear a uniform?",
+      "example_translation": "Ask about a man's clothing requirement.",
+      "example_translation_ar": "هل يجب عليه أن يرتدي زيًّا موحّدًا؟",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/b13c7be3cb8ee836da99ddc92b7aef5598f997148032fb928917c4d0dbcade45.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 48,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/5dd10611627f8a24cb02560cc329313abf18190618e9e483303166e23611dc83.mp3"
+    },
+    {
+      "id": "eng-a2-v0049",
+      "course_id": "english-a2",
+      "word": "We don't have to work on Friday.",
+      "translation": "Say that Friday work is not required.",
+      "translation_ar": "لسنا مضطرّين إلى العمل يوم الجمعة.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "We don't have to work on Friday.",
+      "example_translation": "Say that Friday work is not required.",
+      "example_translation_ar": "لسنا مضطرّين إلى العمل يوم الجمعة.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4f2391001af2822f0dff69c7a9f45dd444785e1a53f6de3e26b624051bd3ba1f.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 49,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/82854aa07761e196fa7bd18c1038a3b4180f4b0f44922601a007311eaa17413e.mp3"
+    },
+    {
+      "id": "eng-a2-v0050",
+      "course_id": "english-a2",
+      "word": "You shouldn't leave your books here.",
+      "translation": "Advise against leaving books in this place.",
+      "translation_ar": "لا ينبغي أن تترك كتبك هنا.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "You shouldn't leave your books here.",
+      "example_translation": "Advise against leaving books in this place.",
+      "example_translation_ar": "لا ينبغي أن تترك كتبك هنا.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/1ea4d2cc78c5051d8df47ce882d2701e0de5dc3026f8c20a9493e9316e2eb5a6.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 50,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65355a2949587c77fe5dff03377341a19e1b81a15e43af6b5134bbc1b83a2c07.mp3"
+    },
+    {
+      "id": "eng-a2-v0051",
+      "course_id": "english-a2",
+      "word": "I must send this email today.",
+      "translation": "State an urgent email obligation.",
+      "translation_ar": "يجب أن أرسل هذا البريد اليوم.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "I must send this email today.",
+      "example_translation": "State an urgent email obligation.",
+      "example_translation_ar": "يجب أن أرسل هذا البريد اليوم.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/21b16b29e2ec02c7201e6f3f25d6dc07959a9e392461bef465756a7bd6311eed.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 51,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/093367c91ca31b59766f49f0c44c5e882d1847ea10705a9d5699765353514fde.mp3"
+    },
+    {
+      "id": "eng-a2-v0052",
+      "course_id": "english-a2",
+      "word": "You should ask your teacher for help.",
+      "translation": "Recommend getting help from the teacher.",
+      "translation_ar": "ينبغي أن تطلب المساعدة من معلّمك.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "You should ask your teacher for help.",
+      "example_translation": "Recommend getting help from the teacher.",
+      "example_translation_ar": "ينبغي أن تطلب المساعدة من معلّمك.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/219416ad78b778540a97cc83e599ecaa7e10b450112b13db1b0b416a960f7214.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 52,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/544d55315dfa6c95a0fa3d801d98c81b61971dddd1a3ed2da7e12105b2b6bdfe.mp3"
+    },
+    {
+      "id": "eng-a2-v0053",
+      "course_id": "english-a2",
+      "word": "They have to study for the test.",
+      "translation": "State the students' study obligation.",
+      "translation_ar": "عليهم أن يدرسوا للاختبار.",
+      "pronunciation": null,
+      "part_of_speech": "phrase",
+      "gender": null,
+      "example_sentence": "They have to study for the test.",
+      "example_translation": "State the students' study obligation.",
+      "example_translation_ar": "عليهم أن يدرسوا للاختبار.",
+      "image_url": null,
+      "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6524d7d6a587da01af38445cf4ac6ba3fe7205cacebb3b27a2994cb2e76625ae.mp3",
+      "tags": [
+        "a2",
+        "unit03",
+        "source:daybook",
+        "original-functional-chunk"
+      ],
+      "order_number": 53,
+      "source": {
+        "list": "Daybook original pedagogical phrases",
+        "official_word_list_claim": false
+      },
+      "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/184d17c569ab6dde60d819c801f40e51101a2bb0b385d616b5b7d7ba79b34500.mp3"
+    }
+  ],
+  "guidebook": {
+    "id": "eng-a2-u03-gb",
+    "unit_id": "eng-a2-u03",
+    "title": "Work and Study — A2",
+    "title_ar": "العمل والدراسة — A2",
+    "grammar_notes": "Use have to or must for obligation, and don't have to for no obligation. Mustn't expresses prohibition. Use should or shouldn't for advice. After must and should, use the base verb; use does with have to in questions about he or she.\n\nExamples\nYes, we have to finish by five. — Confirm that the deadline is five o'clock. — نعم، علينا أن ننتهي بحلول الخامسة.\nNo, you don't have to miss your break. — Explain that skipping the break is unnecessary. — لا، لست مضطرًّا إلى تفويت استراحتك.\nShe has to arrive at nine. — State a woman's required arrival time. — عليها أن تصل في التاسعة.\nDoes he have to wear a uniform? — Ask about a man's clothing requirement. — هل يجب عليه أن يرتدي زيًّا موحّدًا؟\nI must send this email today. — State an urgent email obligation. — يجب أن أرسل هذا البريد اليوم.\nThey have to study for the test. — State the students' study obligation. — عليهم أن يدرسوا للاختبار.\n\nPractice tip\nUse the situation and the speaker’s intention to choose the form. Read the complete sentence before answering.",
+    "grammar_notes_ar": "استخدم ⁨have to⁩ أو ⁨must⁩ للواجب، و⁨don't have to⁩ لعدم الضرورة. تعبّر ⁨mustn't⁩ عن المنع. استخدم ⁨should⁩ أو ⁨shouldn't⁩ للنصيحة، وبعدهما الفعل المجرّد. مع ⁨he⁩ أو ⁨she⁩ نستخدم ⁨does⁩ في السؤال عن ⁨have to.⁩\n\nأمثلة\n⁨Yes, we have to finish by five.⁩ — نعم، علينا أن ننتهي بحلول الخامسة.\n⁨No, you don't have to miss your break.⁩ — لا، لست مضطرًّا إلى تفويت استراحتك.\n⁨She has to arrive at nine.⁩ — عليها أن تصل في التاسعة.\n⁨Does he have to wear a uniform?⁩ — هل يجب عليه أن يرتدي زيًّا موحّدًا؟\n⁨I must send this email today.⁩ — يجب أن أرسل هذا البريد اليوم.\n⁨They have to study for the test.⁩ — عليهم أن يدرسوا للاختبار.\n\nللتدرّب\nاستعن بالموقف وقصد المتحدّث لاختيار الصيغة. اقرأ الجملة كاملة قبل الإجابة.",
+    "key_phrases": [
+      {
+        "phrase": "Do we have to finish today?",
+        "translation": "Ask whether today's deadline is compulsory.",
+        "translation_ar": "هل علينا أن ننتهي اليوم؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca04c7d8bc2656e921bb92cbada50e573854c75b95fa3215a8d8484609244fb2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c687f09d020ccce42e71ef4660690e53fa5d0835928bfc5152e7d1652a131a3b.mp3"
+      },
+      {
+        "phrase": "Yes, we have to finish by five.",
+        "translation": "Confirm that the deadline is five o'clock.",
+        "translation_ar": "نعم، علينا أن ننتهي بحلول الخامسة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8c43949e2cba3ed383de0080997e53bbea6b97d4bfa6e56759383f3ccc3cff7b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/487cfa56498ac404e72015c91e7bd465808e535f3c19fde924678faf5f9753df.mp3"
+      },
+      {
+        "phrase": "Must I work through lunch?",
+        "translation": "Ask whether working during lunch is required.",
+        "translation_ar": "هل يجب أن أعمل خلال استراحة الغداء؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a315a182d49ac5fc097385330ab869e4181abe819cac33cfd17768685f72ae60.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7ba5dad8b5922d3b75a2affa59f77775d2f39e17cab3ced3f8c0e3173e237d30.mp3"
+      },
+      {
+        "phrase": "No, you don't have to miss your break.",
+        "translation": "Explain that skipping the break is unnecessary.",
+        "translation_ar": "لا، لست مضطرًّا إلى تفويت استراحتك.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4daf5f884c54cbfe0e950a109b32be2e0245bfb61e7a0e5b0403b69610db0077.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bfc07fad670081750a8bd7e33a4eb6ea4efab1904d48f02fb52c0d69d7dd8a91.mp3"
+      },
+      {
+        "phrase": "Should I check the numbers again?",
+        "translation": "Ask for advice about checking the figures.",
+        "translation_ar": "هل ينبغي أن أراجع الأرقام مرّة أخرى؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b24de3ddc6b58518d8be0376c6df2d8340d365254db25661d497cad89a4d926.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4b0830c7a3f24bab5f09f73d32e61f3f064442768cdfcd9a645cbffcfc0d0f2e.mp3"
+      },
+      {
+        "phrase": "Yes, you should check them carefully.",
+        "translation": "Advise a careful second check.",
+        "translation_ar": "نعم، ينبغي أن تراجعها بعناية.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65dbdec9ecd00ef3d5d33496b31484fb9cdff87cf24680cb75306b827382a5e9.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2656d05cec55276dd2df60771b8c3405527d3a510fa3e26817029359ffe8a818.mp3"
+      },
+      {
+        "phrase": "Can I share the password?",
+        "translation": "Ask permission to give someone the password.",
+        "translation_ar": "هل يمكنني مشاركة كلمة المرور؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4cbbf599b1eda854a306a4137da2531dfc4ab548ac14079a47c446052c49fc46.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8f4b44ea6134a7a0f2aee041f70466e6a7f72c12c7e11338b0f2d8796f0480d6.mp3"
+      },
+      {
+        "phrase": "No, you mustn't share it.",
+        "translation": "Forbid sharing the password.",
+        "translation_ar": "لا، يُمنع أن تشاركها.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+        "image_alt": "An illustration of the situation",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3e71653b58b68dfc3f31b90f13d0a2b7d029d72f0c6f4fabcf1b5fd2eb366a28.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff97bb48ec550ddbb71c70ac1bcd2ce3591f948ed17e9984fe2f0d8ca115af97.mp3"
+      }
+    ],
+    "key_phrases_ar": [
+      {
+        "phrase": "Do we have to finish today?",
+        "translation": "هل علينا أن ننتهي اليوم؟",
+        "translation_ar": "هل علينا أن ننتهي اليوم؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca04c7d8bc2656e921bb92cbada50e573854c75b95fa3215a8d8484609244fb2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c687f09d020ccce42e71ef4660690e53fa5d0835928bfc5152e7d1652a131a3b.mp3"
+      },
+      {
+        "phrase": "Yes, we have to finish by five.",
+        "translation": "نعم، علينا أن ننتهي بحلول الخامسة.",
+        "translation_ar": "نعم، علينا أن ننتهي بحلول الخامسة.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8c43949e2cba3ed383de0080997e53bbea6b97d4bfa6e56759383f3ccc3cff7b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/487cfa56498ac404e72015c91e7bd465808e535f3c19fde924678faf5f9753df.mp3"
+      },
+      {
+        "phrase": "Must I work through lunch?",
+        "translation": "هل يجب أن أعمل خلال استراحة الغداء؟",
+        "translation_ar": "هل يجب أن أعمل خلال استراحة الغداء؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a315a182d49ac5fc097385330ab869e4181abe819cac33cfd17768685f72ae60.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7ba5dad8b5922d3b75a2affa59f77775d2f39e17cab3ced3f8c0e3173e237d30.mp3"
+      },
+      {
+        "phrase": "No, you don't have to miss your break.",
+        "translation": "لا، لست مضطرًّا إلى تفويت استراحتك.",
+        "translation_ar": "لا، لست مضطرًّا إلى تفويت استراحتك.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4daf5f884c54cbfe0e950a109b32be2e0245bfb61e7a0e5b0403b69610db0077.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/bfc07fad670081750a8bd7e33a4eb6ea4efab1904d48f02fb52c0d69d7dd8a91.mp3"
+      },
+      {
+        "phrase": "Should I check the numbers again?",
+        "translation": "هل ينبغي أن أراجع الأرقام مرّة أخرى؟",
+        "translation_ar": "هل ينبغي أن أراجع الأرقام مرّة أخرى؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b24de3ddc6b58518d8be0376c6df2d8340d365254db25661d497cad89a4d926.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4b0830c7a3f24bab5f09f73d32e61f3f064442768cdfcd9a645cbffcfc0d0f2e.mp3"
+      },
+      {
+        "phrase": "Yes, you should check them carefully.",
+        "translation": "نعم، ينبغي أن تراجعها بعناية.",
+        "translation_ar": "نعم، ينبغي أن تراجعها بعناية.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/65dbdec9ecd00ef3d5d33496b31484fb9cdff87cf24680cb75306b827382a5e9.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/2656d05cec55276dd2df60771b8c3405527d3a510fa3e26817029359ffe8a818.mp3"
+      },
+      {
+        "phrase": "Can I share the password?",
+        "translation": "هل يمكنني مشاركة كلمة المرور؟",
+        "translation_ar": "هل يمكنني مشاركة كلمة المرور؟",
+        "lang": "en-US",
+        "image_url": null,
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4cbbf599b1eda854a306a4137da2531dfc4ab548ac14079a47c446052c49fc46.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8f4b44ea6134a7a0f2aee041f70466e6a7f72c12c7e11338b0f2d8796f0480d6.mp3"
+      },
+      {
+        "phrase": "No, you mustn't share it.",
+        "translation": "لا، يُمنع أن تشاركها.",
+        "translation_ar": "لا، يُمنع أن تشاركها.",
+        "lang": "en-US",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+        "image_alt": "رسم يوضّح الموقف",
+        "reading": null,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/3e71653b58b68dfc3f31b90f13d0a2b7d029d72f0c6f4fabcf1b5fd2eb366a28.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ff97bb48ec550ddbb71c70ac1bcd2ce3591f948ed17e9984fe2f0d8ca115af97.mp3"
+      }
+    ],
+    "tips": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+        "title": "Work and Study",
+        "text": "Connect the new pattern with familiar everyday language."
+      },
+      {
+        "title": "Listen in context",
+        "text": "Use the normal recording first, then slow playback. Copy the rhythm of the whole phrase."
+      },
+      {
+        "title": "Polite conversation",
+        "text": "Ask one question, listen, then answer or ask a related follow-up. Use the polite form with a teacher or a new acquaintance."
+      }
+    ],
+    "tips_ar": [
+      {
+        "type": "unit-cover",
+        "image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+        "title": "العمل والدراسة",
+        "text": "اربط التركيب الجديد بعبارات الحياة اليومية التي تعرفها."
+      },
+      {
+        "title": "استمع في السياق",
+        "text": "ابدأ بالتسجيل العادي، ثمّ استخدم التشغيل البطيء. قلّد إيقاع العبارة كاملةً."
+      },
+      {
+        "title": "محادثة مهذّبة",
+        "text": "اسأل سؤالًا واحدًا، واستمع، ثمّ أجب أو تابع بسؤال مرتبط. استخدم الأسلوب المهذّب مع المعلّم أو الشخص الذي تتعرّف إليه."
+      }
+    ],
+    "asset_attribution": {
+      "provider": "Microsoft Corporation — Fluent UI Emoji",
+      "licence": "MIT",
+      "source": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Briefcase/3D/briefcase_3d.png"
+    }
+  },
+  "story": {
+    "id": "read-eng-a2-u03-01",
+    "title": "Work and Study: A Practical Conversation",
+    "title_ar": "العمل والدراسة: حوار عمليّ",
+    "description": "Two adult speakers exchange questions and answers using the unit patterns.",
+    "description_ar": "يتبادل شخصان بالغان الأسئلة والإجابات باستخدام تراكيب الوحدة.",
+    "cover_image_url": "https://realtime.erydu.com/media/learning/level2-20261015/fluent/english-u03.png",
+    "cast": [
+      {
+        "name": "Sara",
+        "age": 45,
+        "voice_index": 0,
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "name": "Alex",
+        "age": 45,
+        "voice_index": 1,
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      }
+    ],
+    "lines": [
+      {
+        "id": "read-eng-a2-u03-01-ln01",
+        "speaker": "Sara",
+        "text": "Do we have to finish today?",
+        "translation": "هل علينا أن ننتهي اليوم؟",
+        "translation_en": "Ask whether today's deadline is compulsory.",
+        "order": 1,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/ca04c7d8bc2656e921bb92cbada50e573854c75b95fa3215a8d8484609244fb2.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/c687f09d020ccce42e71ef4660690e53fa5d0835928bfc5152e7d1652a131a3b.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u03-01-ln02",
+        "speaker": "Alex",
+        "text": "Yes, we have to finish by five.",
+        "translation": "نعم، علينا أن ننتهي بحلول الخامسة.",
+        "translation_en": "Confirm that the deadline is five o'clock.",
+        "order": 2,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/8c43949e2cba3ed383de0080997e53bbea6b97d4bfa6e56759383f3ccc3cff7b.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/487cfa56498ac404e72015c91e7bd465808e535f3c19fde924678faf5f9753df.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      },
+      {
+        "id": "read-eng-a2-u03-01-ln03",
+        "speaker": "Sara",
+        "text": "Must I work through lunch?",
+        "translation": "هل يجب أن أعمل خلال استراحة الغداء؟",
+        "translation_en": "Ask whether working during lunch is required.",
+        "order": 3,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/a315a182d49ac5fc097385330ab869e4181abe819cac33cfd17768685f72ae60.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/7ba5dad8b5922d3b75a2affa59f77775d2f39e17cab3ced3f8c0e3173e237d30.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u03-01-ln04",
+        "speaker": "Alex",
+        "text": "No, you don't have to miss your break.",
+        "translation": "لا، لست مضطرًّا إلى تفويت استراحتك.",
+        "translation_en": "Explain that skipping the break is unnecessary.",
+        "order": 4,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/4daf5f884c54cbfe0e950a109b32be2e0245bfb61e7a0e5b0403b69610db0077.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/bfc07fad670081750a8bd7e33a4eb6ea4efab1904d48f02fb52c0d69d7dd8a91.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      },
+      {
+        "id": "read-eng-a2-u03-01-ln05",
+        "speaker": "Sara",
+        "text": "Should I check the numbers again?",
+        "translation": "هل ينبغي أن أراجع الأرقام مرّة أخرى؟",
+        "translation_en": "Ask for advice about checking the figures.",
+        "order": 5,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/6b24de3ddc6b58518d8be0376c6df2d8340d365254db25661d497cad89a4d926.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4b0830c7a3f24bab5f09f73d32e61f3f064442768cdfcd9a645cbffcfc0d0f2e.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u03-01-ln06",
+        "speaker": "Alex",
+        "text": "Yes, you should check them carefully.",
+        "translation": "نعم، ينبغي أن تراجعها بعناية.",
+        "translation_en": "Advise a careful second check.",
+        "order": 6,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/65dbdec9ecd00ef3d5d33496b31484fb9cdff87cf24680cb75306b827382a5e9.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/2656d05cec55276dd2df60771b8c3405527d3a510fa3e26817029359ffe8a818.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      },
+      {
+        "id": "read-eng-a2-u03-01-ln07",
+        "speaker": "Sara",
+        "text": "Can I share the password?",
+        "translation": "هل يمكنني مشاركة كلمة المرور؟",
+        "translation_en": "Ask permission to give someone the password.",
+        "order": 7,
+        "audio_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/4cbbf599b1eda854a306a4137da2531dfc4ab548ac14079a47c446052c49fc46.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/english-elevenlabs-20261004T131130Z/8f4b44ea6134a7a0f2aee041f70466e6a7f72c12c7e11338b0f2d8796f0480d6.mp3",
+        "voice_id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "id": "read-eng-a2-u03-01-ln08",
+        "speaker": "Alex",
+        "text": "No, you mustn't share it.",
+        "translation": "لا، يُمنع أن تشاركها.",
+        "translation_en": "Forbid sharing the password.",
+        "order": 8,
+        "audio_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/3e71653b58b68dfc3f31b90f13d0a2b7d029d72f0c6f4fabcf1b5fd2eb366a28.mp3",
+        "audio_slow_url": "https://realtime.erydu.com/media/audio/voices/en-US/SAz9YHcvj6GT2YYXdXww-multilingual-v2-natural-v1/ff97bb48ec550ddbb71c70ac1bcd2ce3591f948ed17e9984fe2f0d8ca115af97.mp3",
+        "voice_id": "SAz9YHcvj6GT2YYXdXww"
+      }
+    ],
+    "questions": [
+      {
+        "en": "What does Alex say in line 2?",
+        "ar": "ماذا يقول Alex في السطر 2؟",
+        "options_en": [
+          "Confirm that the deadline is five o'clock.",
+          "Explain that skipping the break is unnecessary.",
+          "Advise a careful second check."
+        ],
+        "options_ar": [
+          "نعم، علينا أن ننتهي بحلول الخامسة.",
+          "لا، لست مضطرًّا إلى تفويت استراحتك.",
+          "نعم، ينبغي أن تراجعها بعناية."
+        ],
+        "correct": 0
+      },
+      {
+        "en": "What does Alex say in line 4?",
+        "ar": "ماذا يقول Alex في السطر 4؟",
+        "options_en": [
+          "Advise a careful second check.",
+          "Forbid sharing the password.",
+          "Explain that skipping the break is unnecessary."
+        ],
+        "options_ar": [
+          "نعم، ينبغي أن تراجعها بعناية.",
+          "لا، يُمنع أن تشاركها.",
+          "لا، لست مضطرًّا إلى تفويت استراحتك."
+        ],
+        "correct": 2
+      },
+      {
+        "en": "What does Alex say in line 8?",
+        "ar": "ماذا يقول Alex في السطر 8؟",
+        "options_en": [
+          "Explain that skipping the break is unnecessary.",
+          "Forbid sharing the password.",
+          "Confirm that the deadline is five o'clock."
+        ],
+        "options_ar": [
+          "لا، لست مضطرًّا إلى تفويت استراحتك.",
+          "لا، يُمنع أن تشاركها.",
+          "نعم، علينا أن ننتهي بحلول الخامسة."
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "scope": {
+    "requested": "Complete second level",
+    "authored": "Unit 3 full lesson sequence",
+    "planned_units": 12,
+    "published_units_after_release": 3,
+    "full_level_complete": false,
+    "completion_scope": "Planned Daybook curriculum; not an external proficiency certification",
+    "planned_unit_sequence_complete": false,
+    "review_gates_pending": [
+      "independent language and level review",
+      "native Arabic review",
+      "human pronunciation review",
+      "complete device walkthrough"
+    ]
+  },
+  "review": {
+    "automated": true,
+    "independent_language": false,
+    "arabic_human": false,
+    "human_pronunciation": false
+  },
+  "audio_policy": {
+    "primary_voice": "XrExE9yKIg1WjnnlVkGX",
+    "second_complete_voice_pack": false,
+    "character_voices_fixed": true,
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "slow_derivation": "ffmpeg atempo=0.75; pitch preserved"
+  }
+}
