@@ -14,7 +14,122 @@
         "props": {
           "sourcePdfPage": 87,
           "chemistryRole": "lessonContent",
-          "text": "# أهمية ثابت الاتزان\n## أهداف التعلم\nأن تفسر دلالة K في تركيب مزيج الاتزان، وتستنتج أثر تغيير المعادلة في K، وتحسب Kc من Kp والعكس.\n## سؤال تمهيدي\nهل يعني الاتزان تساوي كميات المتفاعلات والنواتج؟ لا؛ الاتزان ديناميكي، إذ تتساوى سرعتا التفاعلين الأمامي والعكسي وتثبت التراكيز مع الزمن.\n\n## 1. دلالة قيمة ثابت الاتزان\nللتفاعل الافتراضي A ⇌ B: Kc = [B]/[A]. إذا Kc = 100 فإن [B] = 100[A]؛ وإذا Kc = 0.01 فإن [B] = 0.01[A].\n- Kc أكبر كثيراً من 1: النواتج مفضلة في تركيب الاتزان.\n- Kc أصغر كثيراً من 1: المتفاعلات مفضلة.\n- Kc قريبة من 1: لا يكون أحد الطرفين مفضلاً بشدة.\n**تنبيه:** K تصف تركيب الاتزان عند درجة حرارة محددة، ولا تقيس سرعة التفاعل ولا تعني توقف التفاعل. كما أن K القريبة من 1 لا تعني تساوي تراكيز المواد؛ فالمعاملات الستوكيومترية تدخل في تعبير K."
+          "text": "# أهمية ثابت الاتزان\n## أهداف التعلم\nأن تفسر دلالة K في تركيب مزيج الاتزان، وتستنتج أثر تغيير المعادلة في K، وتحسب Kc من Kp والعكس.\n## سؤال تمهيدي\nهل يعني الاتزان تساوي كميات المتفاعلات والنواتج؟ لا؛ الاتزان ديناميكي، إذ تتساوى سرعتا التفاعلين الأمامي والعكسي وتثبت التراكيز مع الزمن.\n\n## 1. دلالة قيمة ثابت الاتزان\nللتفاعل الافتراضي A ⇌ B: Kc = [B]/[A]. إذا Kc = 100 فإن [B] = 100[A]؛ وإذا Kc = 0.01 فإن [B] = 0.01[A].\n- Kc أكبر كثيراً من 1: النواتج مفضلة في تركيب الاتزان.\n- Kc أصغر كثيراً من 1: المتفاعلات مفضلة.\n- Kc قريبة من 1: لا يكون أحد الطرفين مفضلاً بشدة.\n**تنبيه:** K تصف تركيب الاتزان عند درجة حرارة محددة، ولا تقيس سرعة التفاعل ولا تعني توقف التفاعل. كما أن K القريبة من 1 لا تعني تساوي تراكيز المواد؛ فالمعاملات الستوكيومترية تدخل في تعبير K.",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci340e8f050c37\">\n  <div class=\"cifafe641af9a9\">\n    <h2 class=\"ciebd61328b558\">@@CHEM_TEXT_0@@</h2>\n    <img src=\"https://erydu.com/books/chemistry-g12-part1-2027/assets/einstein.png\" class=\"ci2b85ed4676a3\">\n  </div>\n  <div class=\"ci4b4039d8c2e1\"></div><p class=\"ci01008aeb65ee\">@@CHEM_TEXT_1@@</p>\n  <ul class=\"ci59be29797d94\">\n    <li>@@CHEM_TEXT_2@@</li>\n    <li>@@CHEM_TEXT_3@@</li>\n  </ul>\n  <div class=\"ci69210d8a5cfa\">\n    <h3 class=\"ci09141cfbfa43\">@@CHEM_TEXT_4@@</h3>\n    <p>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@</p>\n    <div dir=\"ltr\" class=\"ciabf8e73b3132\">@@CHEM_TEXT_8@@<span class=\"chem-sub\">@@CHEM_TEXT_9@@</span>@@CHEM_TEXT_10@@</div>\n    <p>@@CHEM_TEXT_11@@</p>\n    <div dir=\"ltr\" class=\"ciabf8e73b3132\">@@CHEM_TEXT_12@@</div>\n    <p>@@CHEM_TEXT_13@@</p>\n  </div>\n  <div class=\"ci3cb8e4e12be3\">\n    <span class=\"cida3f8db2b13f\">@@CHEM_TEXT_14@@</span>\n  </div>\n  <div class=\"ci0b6e2b09f52a\">\n    <p>@@CHEM_TEXT_15@@<span class=\"chem-sub\">@@CHEM_TEXT_16@@</span>@@CHEM_TEXT_17@@<span class=\"chem-sub\">@@CHEM_TEXT_18@@</span>@@CHEM_TEXT_19@@</p>\n    <p>@@CHEM_TEXT_20@@<span class=\"chem-sub\">@@CHEM_TEXT_21@@</span>@@CHEM_TEXT_22@@</p>\n    <p>@@CHEM_TEXT_23@@<span class=\"chem-sub\">@@CHEM_TEXT_24@@</span>@@CHEM_TEXT_25@@</p>\n  </div>\n  <div class=\"cib4a670162a40\">\n    <span class=\"ci96030e2053ac\">@@CHEM_TEXT_26@@</span>@@CHEM_TEXT_27@@</div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "أهمية ثابت الاتزان (2-8)",
+              "kind": "heading"
+            },
+            {
+              "text": "لمعرفة قيمة ثابت الاتزان أهمية كبرى حيث يمكن من خلاله:",
+              "kind": "text"
+            },
+            {
+              "text": "1. تحديد اتجاه التفاعل",
+              "kind": "text"
+            },
+            {
+              "text": "2. بيان العلاقة بين ثابت الاتزان وطريقة كتابة المعادلة",
+              "kind": "text"
+            },
+            {
+              "text": "1. تحديد اتجاه التفاعل",
+              "kind": "heading"
+            },
+            {
+              "text": "اذا اخذنا التفاعل A ⇌ B فاذا كانت قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 100",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [B]/[A] = 100 ⇒ [B] = 100[A]",
+              "kind": "text"
+            },
+            {
+              "text": "وهذا يعني ان تركيز [B] أكبر بـ 100 مرة من قيمة تركيز [A]",
+              "kind": "text"
+            },
+            {
+              "text": "[A] = [B]/100",
+              "kind": "text"
+            },
+            {
+              "text": "وهذا يعني ان تركيز [A] أصغر بـ 100 مرة من قيمة تركيز [B]",
+              "kind": "text"
+            },
+            {
+              "text": "س/ ما العلاقة بين ثابت الاتزان واتجاه التفاعل؟",
+              "kind": "text"
+            },
+            {
+              "text": "1. اذا كانت قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " كبيرة جداً يدل على ان تركيز المواد الناتجة كبيرة جداً أي ان التفاعل يتجه بالاتجاه الامامي: K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [النواتج]/[المتفاعلات]",
+              "kind": "text"
+            },
+            {
+              "text": "2. اذا كانت قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " صغيرة جداً يدل على ان تركيز النواتج قليل أي ان التفاعل يتجه بالاتجاه الخلفي",
+              "kind": "text"
+            },
+            {
+              "text": "3. اذا كانت قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " تساوي او قريبة من الواحد الصحيح يدل على ان التفاعل متزن: (كمية التراكيز للمواد الناتجة والمتفاعلة متساوية تقريباً)",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظة Note:",
+              "kind": "text"
+            },
+            {
+              "text": " قيمة ثابت الاتزان تتناسب طردياً مع النواتج وعكسياً مع المتفاعلات\n  ",
+              "kind": "text"
+            }
+          ]
         }
       },
       {
@@ -23,7 +138,410 @@
         "props": {
           "sourcePdfPage": 88,
           "chemistryRole": "lessonContent",
-          "text": "## مثال (2-10): التنبؤ بالطرف المفضّل\n1) 2HF(g) ⇌ H₂(g) + F₂(g)، Kc = 1×10⁻⁹⁵.\n2) 2SO₂(g) + O₂(g) ⇌ 2SO₃(g)، Kc = 8×10²⁵.\n3) 3H₂(g) + N₂(g) ⇌ 2NH₃(g)، Kc = 1.1.\n**الحل:** الأولى منحازة بشدة إلى المتفاعلات لصغر K؛ الثانية منحازة بشدة إلى النواتج لكبر K؛ الثالثة لا ترجّح أحد الطرفين بشدة لأن K قريبة من 1.\n\n## 2. أثر تغيير المعادلة في ثابت الاتزان\nإذا كان ثابت المعادلة الأصلية K₁:\n1) **قلب المعادلة:** K₂ = 1/K₁. مثال: A+B ⇌ 2C، K₁=2.3؛ والمعكوس 2C ⇌ A+B، K₂=1/2.3.\n2) **ضرب جميع المعاملات في n:** K₂=(K₁)ⁿ. مثال: إذا ضُربت A+B ⇌ 2C ذات K₁=0.1 في 2، يصبح K₂=(0.1)²=0.01.\n3) **قسمة جميع المعاملات على n:** K₂=ⁿ√K₁. مثال: 2A+2B ⇌ 6C ذات K₁=2؛ وبعد القسمة على 2: A+B ⇌ 3C، K₂=√2.\n4) **جمع معادلات:** بعد إجراء القلب أو الضرب اللازمين وحذف المواد المشتركة، K الكلي هو حاصل ضرب الثوابت المعدلة: K=K₁K₂… .\nلا تغيّر معاملات المعادلة وتُبقِ K كما هي؛ يجب تطبيق قاعدة التحويل المقابلة."
+          "text": "## مثال (2-10): التنبؤ بالطرف المفضّل\n1) 2HF(g) ⇌ H₂(g) + F₂(g)، Kc = 1×10⁻⁹⁵.\n2) 2SO₂(g) + O₂(g) ⇌ 2SO₃(g)، Kc = 8×10²⁵.\n3) 3H₂(g) + N₂(g) ⇌ 2NH₃(g)، Kc = 1.1.\n**الحل:** الأولى منحازة بشدة إلى المتفاعلات لصغر K؛ الثانية منحازة بشدة إلى النواتج لكبر K؛ الثالثة لا ترجّح أحد الطرفين بشدة لأن K قريبة من 1.\n\n## 2. أثر تغيير المعادلة في ثابت الاتزان\nإذا كان ثابت المعادلة الأصلية K₁:\n1) **قلب المعادلة:** K₂ = 1/K₁. مثال: A+B ⇌ 2C، K₁=2.3؛ والمعكوس 2C ⇌ A+B، K₂=1/2.3.\n2) **ضرب جميع المعاملات في n:** K₂=(K₁)ⁿ. مثال: إذا ضُربت A+B ⇌ 2C ذات K₁=0.1 في 2، يصبح K₂=(0.1)²=0.01.\n3) **قسمة جميع المعاملات على n:** K₂=ⁿ√K₁. مثال: 2A+2B ⇌ 6C ذات K₁=2؛ وبعد القسمة على 2: A+B ⇌ 3C، K₂=√2.\n4) **جمع معادلات:** بعد إجراء القلب أو الضرب اللازمين وحذف المواد المشتركة، K الكلي هو حاصل ضرب الثوابت المعدلة: K=K₁K₂… .\nلا تغيّر معاملات المعادلة وتُبقِ K كما هي؛ يجب تطبيق قاعدة التحويل المقابلة.",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci340e8f050c37\">\n  <div class=\"cid261359e6022\">\n    <h3 class=\"ci38965f9b18ca\">@@CHEM_TEXT_0@@</h3>\n    <p>@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@</p>\n    <div dir=\"ltr\" class=\"ci0cca487f2734\">@@CHEM_TEXT_4@@<span class=\"chem-sub\">@@CHEM_TEXT_5@@</span>@@CHEM_TEXT_6@@<span class=\"chem-sub\">@@CHEM_TEXT_7@@</span>@@CHEM_TEXT_8@@<span class=\"chem-sub\">@@CHEM_TEXT_9@@</span>@@CHEM_TEXT_10@@<span class=\"chem-sub\">@@CHEM_TEXT_11@@</span>@@CHEM_TEXT_12@@<span dir=\"ltr\" class=\"chem-bdi\">@@CHEM_TEXT_13@@<span class=\"chem-sup\">@@CHEM_TEXT_14@@</span></span><br>@@CHEM_TEXT_15@@<span class=\"chem-sub\">@@CHEM_TEXT_16@@</span>@@CHEM_TEXT_17@@<span class=\"chem-sub\">@@CHEM_TEXT_18@@</span>@@CHEM_TEXT_19@@<span class=\"chem-sub\">@@CHEM_TEXT_20@@</span>@@CHEM_TEXT_21@@<span class=\"chem-sub\">@@CHEM_TEXT_22@@</span>@@CHEM_TEXT_23@@<span dir=\"ltr\" class=\"chem-bdi\">@@CHEM_TEXT_24@@<span class=\"chem-sup\">@@CHEM_TEXT_25@@</span></span><br>@@CHEM_TEXT_26@@<span class=\"chem-sub\">@@CHEM_TEXT_27@@</span>@@CHEM_TEXT_28@@<span class=\"chem-sub\">@@CHEM_TEXT_29@@</span>@@CHEM_TEXT_30@@<span class=\"chem-sub\">@@CHEM_TEXT_31@@</span>@@CHEM_TEXT_32@@<span class=\"chem-sub\">@@CHEM_TEXT_33@@</span>@@CHEM_TEXT_34@@</div>\n  </div>\n  <div class=\"ciff1d0bdc68f7\">\n    <h4 class=\"cid7c9ea598dfa\">@@CHEM_TEXT_35@@</h4>\n    <p>@@CHEM_TEXT_36@@<span class=\"chem-sub\">@@CHEM_TEXT_37@@</span>@@CHEM_TEXT_38@@</p>\n    <p>@@CHEM_TEXT_39@@<span class=\"chem-sub\">@@CHEM_TEXT_40@@</span>@@CHEM_TEXT_41@@</p>\n    <p>@@CHEM_TEXT_42@@<span class=\"chem-sub\">@@CHEM_TEXT_43@@</span>@@CHEM_TEXT_44@@</p>\n  </div>\n  <h3 class=\"ci27ab17e7c6f4\">@@CHEM_TEXT_45@@</h3>\n  <p>@@CHEM_TEXT_46@@</p>\n  <p>@@CHEM_TEXT_47@@</p>\n  <div dir=\"ltr\" class=\"ci123a42efeb31\">@@CHEM_TEXT_48@@<span class=\"chem-sub\">@@CHEM_TEXT_49@@</span>@@CHEM_TEXT_50@@<br>@@CHEM_TEXT_51@@<span class=\"chem-sub\">@@CHEM_TEXT_52@@</span>@@CHEM_TEXT_53@@</div>\n  <p>@@CHEM_TEXT_54@@</p>\n  <div dir=\"ltr\" class=\"ci123a42efeb31\">@@CHEM_TEXT_55@@<span class=\"chem-sub\">@@CHEM_TEXT_56@@</span>@@CHEM_TEXT_57@@<br>@@CHEM_TEXT_58@@<span class=\"chem-sub\">@@CHEM_TEXT_59@@</span>@@CHEM_TEXT_60@@<span class=\"chem-sup\">@@CHEM_TEXT_61@@</span></div>\n  <p>@@CHEM_TEXT_62@@</p>\n  <div dir=\"ltr\" class=\"ci123a42efeb31\">@@CHEM_TEXT_63@@<span class=\"chem-sub\">@@CHEM_TEXT_64@@</span>@@CHEM_TEXT_65@@<br>@@CHEM_TEXT_66@@<span class=\"chem-sub\">@@CHEM_TEXT_67@@</span>@@CHEM_TEXT_68@@</div>\n  <p>@@CHEM_TEXT_69@@</p>\n  <div dir=\"ltr\" class=\"ci123a42efeb31\">@@CHEM_TEXT_70@@<span class=\"chem-sub\">@@CHEM_TEXT_71@@</span>@@CHEM_TEXT_72@@<span class=\"chem-sub\">@@CHEM_TEXT_73@@</span>@@CHEM_TEXT_74@@<span class=\"chem-sub\">@@CHEM_TEXT_75@@</span>@@CHEM_TEXT_76@@<span class=\"chem-sub\">@@CHEM_TEXT_77@@</span>@@CHEM_TEXT_78@@<br>@@CHEM_TEXT_79@@<span class=\"chem-sub\">@@CHEM_TEXT_80@@</span>@@CHEM_TEXT_81@@<span class=\"chem-sub\">@@CHEM_TEXT_82@@</span>@@CHEM_TEXT_83@@<span class=\"chem-sub\">@@CHEM_TEXT_84@@</span>@@CHEM_TEXT_85@@<span class=\"chem-sub\">@@CHEM_TEXT_86@@</span>@@CHEM_TEXT_87@@</div>\n  <p>@@CHEM_TEXT_88@@</p>\n  <div dir=\"ltr\" class=\"ci0cca487f2734\">@@CHEM_TEXT_89@@<span class=\"chem-sub\">@@CHEM_TEXT_90@@</span>@@CHEM_TEXT_91@@<span class=\"chem-sub\">@@CHEM_TEXT_92@@</span>@@CHEM_TEXT_93@@<span class=\"chem-sub\">@@CHEM_TEXT_94@@</span>@@CHEM_TEXT_95@@<span class=\"chem-sub\">@@CHEM_TEXT_96@@</span>@@CHEM_TEXT_97@@<span class=\"chem-sub\">@@CHEM_TEXT_98@@</span>@@CHEM_TEXT_99@@</div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "مثال (10-2)",
+              "kind": "heading"
+            },
+            {
+              "text": "من قيم ثوابت الاتزان K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " لكل من التفاعلات الاتية تنبأ بحالة الاتزان لها:",
+              "kind": "text"
+            },
+            {
+              "text": "\n      1. 2HF",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + F",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": ", K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = ",
+              "kind": "text"
+            },
+            {
+              "text": "1 × 10",
+              "kind": "text"
+            },
+            {
+              "text": "-95",
+              "kind": "text"
+            },
+            {
+              "text": "\n      2. 2SO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2SO",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": ", K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = ",
+              "kind": "text"
+            },
+            {
+              "text": "8 × 10",
+              "kind": "text"
+            },
+            {
+              "text": "25",
+              "kind": "text"
+            },
+            {
+              "text": "\n      3. 3H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + N",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2NH",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": ", K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 1.1\n    ",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "heading"
+            },
+            {
+              "text": "1. التفاعل الاول قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " صغيرة جداً ← وهذا يدل على ان التفاعل خلفي",
+              "kind": "text"
+            },
+            {
+              "text": "2. التفاعل الثاني قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " كبيرة جداً ← وهذا يدل على ان التفاعل امامي",
+              "kind": "text"
+            },
+            {
+              "text": "3. التفاعل الثالث قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " قريبة للواحد الصحيح ← وهذا يدل على ان التفاعل متزن",
+              "kind": "text"
+            },
+            {
+              "text": "2. العلاقة بين ثابت الاتزان وطريقة كتابة المعادلة",
+              "kind": "heading"
+            },
+            {
+              "text": "لمعرفة العلاقة بين ثابت الاتزان وطريقة كتابة المعادلة يجب ان نفهم الملاحظات ادناه:",
+              "kind": "text"
+            },
+            {
+              "text": "1. اذا قلبت المعادلة فأن قيمة ثابت الاتزان تقلب:",
+              "kind": "text"
+            },
+            {
+              "text": "A + B ⇌ 2C, K",
+              "kind": "text"
+            },
+            {
+              "text": "c1",
+              "kind": "text"
+            },
+            {
+              "text": " = 2.3",
+              "kind": "text"
+            },
+            {
+              "text": "2C ⇌ A + B, K",
+              "kind": "text"
+            },
+            {
+              "text": "c2",
+              "kind": "text"
+            },
+            {
+              "text": " = 1/2.3",
+              "kind": "text"
+            },
+            {
+              "text": "2. اذا تم ضرب المعادلة في رقم معين فأن هذا الرقم يكون اس لقيمة ثابت الاتزان:",
+              "kind": "text"
+            },
+            {
+              "text": "A + B ⇌ 2C, K",
+              "kind": "text"
+            },
+            {
+              "text": "c1",
+              "kind": "text"
+            },
+            {
+              "text": " = 0.1",
+              "kind": "text"
+            },
+            {
+              "text": "2A + 2B ⇌ 4C, K",
+              "kind": "text"
+            },
+            {
+              "text": "c2",
+              "kind": "text"
+            },
+            {
+              "text": " = (0.1)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "3. اذا تم قسمة المعادلة على رقم معين فأن هذا الرقم يكون قيمة جذر لثابت الاتزان:",
+              "kind": "text"
+            },
+            {
+              "text": "2A + 2B ⇌ 6C, K",
+              "kind": "text"
+            },
+            {
+              "text": "c1",
+              "kind": "text"
+            },
+            {
+              "text": " = 2",
+              "kind": "text"
+            },
+            {
+              "text": "A + B ⇌ 3C, K",
+              "kind": "text"
+            },
+            {
+              "text": "c1",
+              "kind": "text"
+            },
+            {
+              "text": " = √2",
+              "kind": "text"
+            },
+            {
+              "text": "4. اذا كان التفاعل ناتج من مجموع عدد من التفاعلات: فأن ثابت الاتزان = حاصل ضرب ثوابت الاتزان للتفاعلات التي ينتج من مجموعها (تقريباً نفس قانون هيس).",
+              "kind": "text"
+            },
+            {
+              "text": "C",
+              "kind": "text"
+            },
+            {
+              "text": "(s)",
+              "kind": "text"
+            },
+            {
+              "text": " + 1/2O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ CO",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": ", K",
+              "kind": "text"
+            },
+            {
+              "text": "c1",
+              "kind": "text"
+            },
+            {
+              "text": " = 4",
+              "kind": "text"
+            },
+            {
+              "text": "CO",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + 1/2O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ CO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": ", K",
+              "kind": "text"
+            },
+            {
+              "text": "c2",
+              "kind": "text"
+            },
+            {
+              "text": " = 3",
+              "kind": "text"
+            },
+            {
+              "text": "بجمع حاصل التفاعلين نحصل على التفاعل الاتي:",
+              "kind": "text"
+            },
+            {
+              "text": "C + O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ CO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": ", K",
+              "kind": "text"
+            },
+            {
+              "text": "c3",
+              "kind": "text"
+            },
+            {
+              "text": " = K",
+              "kind": "text"
+            },
+            {
+              "text": "c1",
+              "kind": "text"
+            },
+            {
+              "text": " × K",
+              "kind": "text"
+            },
+            {
+              "text": "c2",
+              "kind": "text"
+            },
+            {
+              "text": " = 3 × 4 = 12",
+              "kind": "text"
+            }
+          ]
         }
       },
       {
@@ -32,7 +550,346 @@
         "props": {
           "sourcePdfPage": 89,
           "chemistryRole": "lessonContent",
-          "text": "## مثال (2-11): تطبيق القلب والقسمة\nعند 100°C، للتفاعل N₂O₄(g) ⇌ 2NO₂(g)، Kc=0.36. أوجد Kc للتفاعلين:\nأ) 2NO₂(g) ⇌ N₂O₄(g). المعادلة معكوسة، إذن Kc=1/0.36=2.78 تقريباً.\nب) ½N₂O₄(g) ⇌ NO₂(g). المعادلة الأصلية مقسومة على 2، إذن Kc=√0.36=0.60.\n\n### تدريب الأمونيا\nللتفاعل 3H₂(g)+N₂(g) ⇌ 2NH₃(g)، Kc=1.96 عند 377°C:\n1) 2NH₃ ⇌ 3H₂+N₂: Kc=1/1.96≈0.510.\n2) 3/2H₂+1/2N₂ ⇌ NH₃: Kc=√1.96=1.40.\n3) NH₃ ⇌ 3/2H₂+1/2N₂: Kc=√(1/1.96)≈0.714.\n\n### جمع التفاعلات\nC(s)+½O₂(g) ⇌ CO(g)، K₁=4\nCO(g)+½O₂(g) ⇌ CO₂(g)، K₂=3\nبجمعهما وحذف CO: C(s)+O₂(g) ⇌ CO₂(g)، K=4×3=12.\nالمواد الصلبة النقية والسوائل النقية لا تظهر في تعبير K، وإن بقيت في المعادلة الكيميائية."
+          "text": "## مثال (2-11): تطبيق القلب والقسمة\nعند 100°C، للتفاعل N₂O₄(g) ⇌ 2NO₂(g)، Kc=0.36. أوجد Kc للتفاعلين:\nأ) 2NO₂(g) ⇌ N₂O₄(g). المعادلة معكوسة، إذن Kc=1/0.36=2.78 تقريباً.\nب) ½N₂O₄(g) ⇌ NO₂(g). المعادلة الأصلية مقسومة على 2، إذن Kc=√0.36=0.60.\n\n### تدريب الأمونيا\nللتفاعل 3H₂(g)+N₂(g) ⇌ 2NH₃(g)، Kc=1.96 عند 377°C:\n1) 2NH₃ ⇌ 3H₂+N₂: Kc=1/1.96≈0.510.\n2) 3/2H₂+1/2N₂ ⇌ NH₃: Kc=√1.96=1.40.\n3) NH₃ ⇌ 3/2H₂+1/2N₂: Kc=√(1/1.96)≈0.714.\n\n### جمع التفاعلات\nC(s)+½O₂(g) ⇌ CO(g)، K₁=4\nCO(g)+½O₂(g) ⇌ CO₂(g)، K₂=3\nبجمعهما وحذف CO: C(s)+O₂(g) ⇌ CO₂(g)، K=4×3=12.\nالمواد الصلبة النقية والسوائل النقية لا تظهر في تعبير K، وإن بقيت في المعادلة الكيميائية.",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"cifc95fcc78e39\">\n  <div class=\"ci37fa2cc59c1b\">\n    <p class=\"cib16e6803116f\">@@CHEM_TEXT_0@@</p>\n  </div>\n  <div class=\"cif0f12f17943d\">\n    <div class=\"cie6a60074a6fc\">@@CHEM_TEXT_1@@</div>\n    <p>@@CHEM_TEXT_2@@<span class=\"chem-sub\">@@CHEM_TEXT_3@@</span>@@CHEM_TEXT_4@@<span class=\"chem-sub\">@@CHEM_TEXT_5@@</span>@@CHEM_TEXT_6@@<span class=\"chem-sub\">@@CHEM_TEXT_7@@</span>@@CHEM_TEXT_8@@</p>\n    <p dir=\"ltr\" class=\"cic7f3a9708358\">@@CHEM_TEXT_9@@<span class=\"chem-sub\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@<span class=\"chem-sub\">@@CHEM_TEXT_12@@</span>@@CHEM_TEXT_13@@<span class=\"chem-sub\">@@CHEM_TEXT_14@@</span></p>\n    <p dir=\"ltr\" class=\"cic7f3a9708358\">@@CHEM_TEXT_15@@<span class=\"chem-sub\">@@CHEM_TEXT_16@@</span>@@CHEM_TEXT_17@@<span class=\"chem-sub\">@@CHEM_TEXT_18@@</span>@@CHEM_TEXT_19@@<span class=\"chem-sub\">@@CHEM_TEXT_20@@</span></p>\n  </div>\n  <div class=\"cif0f12f17943d\">\n    <div class=\"cie6a60074a6fc\">@@CHEM_TEXT_21@@</div>\n    <p>@@CHEM_TEXT_22@@<span class=\"chem-sub\">@@CHEM_TEXT_23@@</span>@@CHEM_TEXT_24@@<span class=\"chem-sub\">@@CHEM_TEXT_25@@</span>@@CHEM_TEXT_26@@</p>\n    <div dir=\"ltr\" class=\"ci3272e258b334\">\n      <div dir=\"ltr\" class=\"cie58eae7d0850\">\n        <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_27@@<span class=\"chem-sub\">@@CHEM_TEXT_28@@</span>@@CHEM_TEXT_29@@<span class=\"chem-sub\">@@CHEM_TEXT_30@@</span>@@CHEM_TEXT_31@@<span class=\"chem-sub\">@@CHEM_TEXT_32@@</span></p>\n        <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_33@@<span class=\"chem-sub\">@@CHEM_TEXT_34@@</span>@@CHEM_TEXT_35@@<span class=\"chem-sub\">@@CHEM_TEXT_36@@</span>@@CHEM_TEXT_37@@<span class=\"chem-sub\">@@CHEM_TEXT_38@@</span></p>\n      </div>\n      <div dir=\"ltr\" class=\"cie58eae7d0850\">\n        <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_39@@<span class=\"chem-sub\">@@CHEM_TEXT_40@@</span>@@CHEM_TEXT_41@@</p>\n        <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_42@@<span class=\"chem-sub\">@@CHEM_TEXT_43@@</span>@@CHEM_TEXT_44@@</p>\n      </div>\n    </div>\n  </div>\n  <div class=\"cic233342b23c4\">\n    <div class=\"cie6a60074a6fc\">@@CHEM_TEXT_45@@</div>\n    <p>@@CHEM_TEXT_46@@<span class=\"chem-sub\">@@CHEM_TEXT_47@@</span>@@CHEM_TEXT_48@@<span class=\"chem-sub\">@@CHEM_TEXT_49@@</span>@@CHEM_TEXT_50@@<span class=\"chem-sub\">@@CHEM_TEXT_51@@</span>@@CHEM_TEXT_52@@<span class=\"chem-sub\">@@CHEM_TEXT_53@@</span>@@CHEM_TEXT_54@@<span class=\"chem-sub\">@@CHEM_TEXT_55@@</span>@@CHEM_TEXT_56@@</p>\n    <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_57@@<span class=\"chem-sub\">@@CHEM_TEXT_58@@</span>@@CHEM_TEXT_59@@<span class=\"chem-sub\">@@CHEM_TEXT_60@@</span>@@CHEM_TEXT_61@@<span class=\"chem-sub\">@@CHEM_TEXT_62@@</span>@@CHEM_TEXT_63@@<span class=\"chem-sub\">@@CHEM_TEXT_64@@</span>@@CHEM_TEXT_65@@</p>\n    <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_66@@<span class=\"chem-sub\">@@CHEM_TEXT_67@@</span>@@CHEM_TEXT_68@@<span class=\"chem-sub\">@@CHEM_TEXT_69@@</span>@@CHEM_TEXT_70@@<span class=\"chem-sub\">@@CHEM_TEXT_71@@</span>@@CHEM_TEXT_72@@<span class=\"chem-sub\">@@CHEM_TEXT_73@@</span>@@CHEM_TEXT_74@@</p>\n    <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_75@@<span class=\"chem-sub\">@@CHEM_TEXT_76@@</span>@@CHEM_TEXT_77@@<span class=\"chem-sub\">@@CHEM_TEXT_78@@</span>@@CHEM_TEXT_79@@<span class=\"chem-sub\">@@CHEM_TEXT_80@@</span>@@CHEM_TEXT_81@@<span class=\"chem-sub\">@@CHEM_TEXT_82@@</span>@@CHEM_TEXT_83@@</p>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "انتبه: الملاحظات الاولى والثانية والثالثة هي مقارنة بين معادلة معلومة ثابت الاتزان ومعادلة او اكثر مجهولة ثابت الاتزان (يعطي معادلة معلومة واحدة ومعادلة او اكثر مجهولة نقارن المعادلة المجهولة بالمعلومة ونجد لها ثابت الاتزان",
+              "kind": "text"
+            },
+            {
+              "text": "مثال (2-11)",
+              "kind": "text"
+            },
+            {
+              "text": "اذا كان ثابت الاتزان عند 100°C للتفاعل N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2NO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " يساوي 0.36 فما ثابت الاتزان للتفاعلات التالية عند درجة الحرارة نفسها:",
+              "kind": "text"
+            },
+            {
+              "text": "2NO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": "1/2 N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ NO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "نلاحظ ان المعادلة الاولى هي مقلوب المعادلة الرئيسية اذأ نقلب قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " والمعادلة الثانية هي نفس المعادلة الرئيسية لكنها مقسومة على 2 اذأ تجد قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " بالجذر التربيعي.",
+              "kind": "text"
+            },
+            {
+              "text": "1- 2NO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": "2- 1/2 N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ NO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 1/0.36 = 2.8",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = √0.36 = 0.6",
+              "kind": "text"
+            },
+            {
+              "text": "س (2-14) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "يتزن التفاعل الاتي 3H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + N",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2NH",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": " عند درجة 377°C وقيمة ثابت الاتزان K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 1.96 احسب K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " للتفاعلات الاتية:",
+              "kind": "text"
+            },
+            {
+              "text": "① 2NH",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 3H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + N",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "     K",
+              "kind": "text"
+            },
+            {
+              "text": "c1",
+              "kind": "text"
+            },
+            {
+              "text": " = ?",
+              "kind": "text"
+            },
+            {
+              "text": "② 3/2 H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + 1/2 N",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ NH",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": "     K",
+              "kind": "text"
+            },
+            {
+              "text": "c2",
+              "kind": "text"
+            },
+            {
+              "text": " = ?",
+              "kind": "text"
+            },
+            {
+              "text": "③ NH",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 3/2 H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + 1/2 N",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "     K",
+              "kind": "text"
+            },
+            {
+              "text": "c3",
+              "kind": "text"
+            },
+            {
+              "text": " = ?",
+              "kind": "text"
+            }
+          ]
         }
       },
       {
@@ -41,7 +898,374 @@
         "props": {
           "sourcePdfPage": 90,
           "chemistryRole": "lessonContent",
-          "text": "## 3. العلاقة بين Kp وKc\nللتفاعلات الغازية المثالية:\nKp=Kc(RT)^(Δn_g)، ومنه Kc=Kp(RT)^(−Δn_g).\nΔn_g = مجموع معاملات النواتج الغازية − مجموع معاملات المتفاعلات الغازية. لا تُحسب المواد الصلبة والسوائل النقية. T بالكلفن. إذا استُخدم الضغط بوحدة atm والحجم بوحدة L، يمكن استعمال R=0.08206 L·atm·mol⁻¹·K⁻¹.\n\n### مثال: 2NO₂(g) ⇌ N₂O₄(g)\nKp=0.39 عند 227°C. أوجد Kc للتفاعل وللتفاعل العكسي.\nالمعطيات: T=227+273=500 K، وΔn_g=1−2=−1.\nالقانون: Kc=Kp(RT)^(−Δn_g).\nالتعويض: Kc=0.39×(0.08206×500)¹≈16.0.\nللتفاعل العكسي N₂O₄(g) ⇌ 2NO₂(g): Kc=1/16.0=0.0625.\nالتحقق: الأس −Δn_g موجب، لذا Kc أكبر من Kp في هذا المثال؛ وعكس المعادلة يجعل الثابت مقلوبه."
+          "text": "## 3. العلاقة بين Kp وKc\nللتفاعلات الغازية المثالية:\nKp=Kc(RT)^(Δn_g)، ومنه Kc=Kp(RT)^(−Δn_g).\nΔn_g = مجموع معاملات النواتج الغازية − مجموع معاملات المتفاعلات الغازية. لا تُحسب المواد الصلبة والسوائل النقية. T بالكلفن. إذا استُخدم الضغط بوحدة atm والحجم بوحدة L، يمكن استعمال R=0.08206 L·atm·mol⁻¹·K⁻¹.\n\n### مثال: 2NO₂(g) ⇌ N₂O₄(g)\nKp=0.39 عند 227°C. أوجد Kc للتفاعل وللتفاعل العكسي.\nالمعطيات: T=227+273=500 K، وΔn_g=1−2=−1.\nالقانون: Kc=Kp(RT)^(−Δn_g).\nالتعويض: Kc=0.39×(0.08206×500)¹≈16.0.\nللتفاعل العكسي N₂O₄(g) ⇌ 2NO₂(g): Kc=1/16.0=0.0625.\nالتحقق: الأس −Δn_g موجب، لذا Kc أكبر من Kp في هذا المثال؛ وعكس المعادلة يجعل الثابت مقلوبه.",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"cifc95fcc78e39\">\n  <div class=\"cif0f12f17943d\">\n    <div class=\"cie6a60074a6fc\">@@CHEM_TEXT_0@@</div>\n    <p>@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@<span class=\"chem-sub\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@<span class=\"chem-sub\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@<span class=\"chem-sub\">@@CHEM_TEXT_12@@</span>@@CHEM_TEXT_13@@<span class=\"chem-sub\">@@CHEM_TEXT_14@@</span>@@CHEM_TEXT_15@@<span class=\"chem-sub\">@@CHEM_TEXT_16@@</span>@@CHEM_TEXT_17@@</p>\n  </div>\n  <div class=\"cif0f12f17943d\">\n    <div class=\"cie6a60074a6fc\">@@CHEM_TEXT_18@@</div>\n    <p>@@CHEM_TEXT_19@@<span class=\"chem-sub\">@@CHEM_TEXT_20@@</span>@@CHEM_TEXT_21@@<span class=\"chem-sub\">@@CHEM_TEXT_22@@</span>@@CHEM_TEXT_23@@<span class=\"chem-sub\">@@CHEM_TEXT_24@@</span>@@CHEM_TEXT_25@@<span class=\"chem-sub\">@@CHEM_TEXT_26@@</span>@@CHEM_TEXT_27@@</p>\n    <p dir=\"ltr\" class=\"ciee8a610d4a57\">@@CHEM_TEXT_28@@<span class=\"chem-sub\">@@CHEM_TEXT_29@@</span>@@CHEM_TEXT_30@@<span class=\"chem-sub\">@@CHEM_TEXT_31@@</span>@@CHEM_TEXT_32@@<span class=\"chem-sup\">@@CHEM_TEXT_33@@</span></p>\n    <p dir=\"ltr\" class=\"ciee8a610d4a57\">@@CHEM_TEXT_34@@<span class=\"chem-sub\">@@CHEM_TEXT_35@@</span>@@CHEM_TEXT_36@@<span class=\"chem-sub\">@@CHEM_TEXT_37@@</span>@@CHEM_TEXT_38@@</p>\n    <p dir=\"ltr\" class=\"ciee8a610d4a57\">@@CHEM_TEXT_39@@<span class=\"chem-sub\">@@CHEM_TEXT_40@@</span>@@CHEM_TEXT_41@@<span class=\"chem-sup\">@@CHEM_TEXT_42@@</span>@@CHEM_TEXT_43@@<span class=\"chem-sub\">@@CHEM_TEXT_44@@</span>@@CHEM_TEXT_45@@<span class=\"chem-sup\">@@CHEM_TEXT_46@@</span>@@CHEM_TEXT_47@@</p>\n    <p>@@CHEM_TEXT_48@@<span class=\"chem-sub\">@@CHEM_TEXT_49@@</span></p>\n    <p dir=\"ltr\" class=\"ciee8a610d4a57\">@@CHEM_TEXT_50@@<span class=\"chem-sub\">@@CHEM_TEXT_51@@</span>@@CHEM_TEXT_52@@<span class=\"chem-sub\">@@CHEM_TEXT_53@@</span>@@CHEM_TEXT_54@@<span class=\"chem-sub\">@@CHEM_TEXT_55@@</span>@@CHEM_TEXT_56@@<span class=\"chem-sub\">@@CHEM_TEXT_57@@</span>@@CHEM_TEXT_58@@</p>\n  </div>\n  <div class=\"cic233342b23c4\">\n    <div class=\"cie6a60074a6fc\">@@CHEM_TEXT_59@@</div>\n    <p>@@CHEM_TEXT_60@@<span class=\"chem-sub\">@@CHEM_TEXT_61@@</span>@@CHEM_TEXT_62@@<span class=\"chem-sub\">@@CHEM_TEXT_63@@</span>@@CHEM_TEXT_64@@<span class=\"chem-sub\">@@CHEM_TEXT_65@@</span>@@CHEM_TEXT_66@@</p>\n  </div>\n<section class=\"book-note\"><h3>@@CHEM_TEXT_67@@</h3><p>@@CHEM_TEXT_68@@</p><p>@@CHEM_TEXT_69@@</p><div class=\"book-math\" dir=\"ltr\">@@CHEM_TEXT_70@@</div>\n<table><thead><tr><th>@@CHEM_TEXT_71@@</th><th>@@CHEM_TEXT_72@@</th><th>@@CHEM_TEXT_73@@</th><th>@@CHEM_TEXT_74@@</th></tr></thead><tbody><tr><td>@@CHEM_TEXT_75@@</td><td>@@CHEM_TEXT_76@@</td><td>@@CHEM_TEXT_77@@</td><td>@@CHEM_TEXT_78@@</td></tr><tr><td>@@CHEM_TEXT_79@@</td><td>@@CHEM_TEXT_80@@</td><td>@@CHEM_TEXT_81@@</td><td>@@CHEM_TEXT_82@@</td></tr><tr><td>@@CHEM_TEXT_83@@</td><td>@@CHEM_TEXT_84@@</td><td>@@CHEM_TEXT_85@@</td><td>@@CHEM_TEXT_86@@</td></tr></tbody></table>\n<p>@@CHEM_TEXT_87@@</p><div class=\"book-math\" dir=\"ltr\">@@CHEM_TEXT_88@@<br>@@CHEM_TEXT_89@@<br>@@CHEM_TEXT_90@@</div></section></div></article>",
+          "chemistryTexts": [
+            {
+              "text": "تمرين (2-7)",
+              "kind": "text"
+            },
+            {
+              "text": "للتفاعل 2NO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ثابت الاتزان K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " له = 0.39 بدرجة حرارة 227°C فما قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " للتفاعل N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2NO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " عند درجة الحرارة نفسها؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "نلاحظ انه اعطى K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " ويطلب K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " لتفاعل اخر إذا يجب ان نجد K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " للتفاعل الاول بدلالة K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " ثم نجري عليه ما نراه مناسباً للمعادلة الثانية.",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": "(RT)",
+              "kind": "text"
+            },
+            {
+              "text": "-Δng",
+              "kind": "text"
+            },
+            {
+              "text": "Δn",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " = 1 - 2 = -1 , T",
+              "kind": "text"
+            },
+            {
+              "text": "(K)",
+              "kind": "text"
+            },
+            {
+              "text": " = 227°C + 273 = 500K",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 0.39 × (0.082 × 500)",
+              "kind": "text"
+            },
+            {
+              "text": "-(-1)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇒ K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 0.39 × (41)",
+              "kind": "text"
+            },
+            {
+              "text": "1",
+              "kind": "text"
+            },
+            {
+              "text": " = 16",
+              "kind": "text"
+            },
+            {
+              "text": "بما ان المعادلة الثانية هي عكس المعادلة الاولى اذأ تقلب قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": "N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2NO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "     K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 1/16 = 0.0625",
+              "kind": "text"
+            },
+            {
+              "text": "تمرين (2-8)",
+              "kind": "text"
+            },
+            {
+              "text": "وضع مول واحد من بروميد الهيدروجين HBr في وعاء مغلق حجمه لتر واحد وبدرجة حرارة معينة وصل التفاعل الى حالة الاتزان فوجد ان المتكون من غاز البروم 0.2mol حسب التفاعل الاتي 2HBr",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + Br",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " فما عدد مولات غاز HBr في خليط الاتزان لأناء اخر حجمه 1L ناتج من خلط غازي البروم والهيدروجين بكميات 2mol لكل منهما؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "heading"
+            },
+            {
+              "text": "نلاحظ انه اعطى تراكيز قبل وبعد الاتزان للتفاعل الاول ويطلب تركيز HBr لتفاعل آخر إذًا من التراكيز المعطاة للتفاعل الاول نستخرج Kc ثم نعمل مقارنة مع التفاعل الثاني لإيجاد Kc له ثم نجد تركيز HBr في التفاعل الثاني.",
+              "kind": "text"
+            },
+            {
+              "text": "لأن الحجم لتر: M = n",
+              "kind": "text"
+            },
+            {
+              "text": "2HBr(g) ⇌ H₂(g) + Br₂(g)",
+              "kind": "text"
+            },
+            {
+              "text": "التراكيز",
+              "kind": "cell"
+            },
+            {
+              "text": "HBr",
+              "kind": "cell"
+            },
+            {
+              "text": "H₂",
+              "kind": "cell"
+            },
+            {
+              "text": "Br₂",
+              "kind": "cell"
+            },
+            {
+              "text": "الابتدائية",
+              "kind": "cell"
+            },
+            {
+              "text": "1",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "التغير بالتراكيز",
+              "kind": "cell"
+            },
+            {
+              "text": "−2X",
+              "kind": "cell"
+            },
+            {
+              "text": "+X",
+              "kind": "cell"
+            },
+            {
+              "text": "+X",
+              "kind": "cell"
+            },
+            {
+              "text": "النهائية",
+              "kind": "cell"
+            },
+            {
+              "text": "1 − 2X",
+              "kind": "cell"
+            },
+            {
+              "text": "X",
+              "kind": "cell"
+            },
+            {
+              "text": "X",
+              "kind": "cell"
+            },
+            {
+              "text": "بما أن المتكون من غاز Br₂ = 0.2، إذًا x = 0.2 M.",
+              "kind": "text"
+            },
+            {
+              "text": "[H₂] = X = 0.2 M",
+              "kind": "text"
+            },
+            {
+              "text": "[HBr] = 1 − 2X ⇒ [HBr] = 1 − 2 × 0.2 = 1 − 0.4 = 0.6",
+              "kind": "text"
+            },
+            {
+              "text": "Kc = [H₂][Br₂] / [HBr]² ⇒ Kc = (0.2)(0.2) / (0.6)² = 1/9",
+              "kind": "text"
+            }
+          ]
         }
       },
       {
@@ -50,7 +1274,506 @@
         "props": {
           "sourcePdfPage": 91,
           "chemistryRole": "lessonContent",
-          "text": "## مثال: إيجاد التركيز عند الاتزان\nوُضع 1.00 mol من HBr في وعاء حجمه 1.00 L، وتكوّن عند الاتزان 0.20 mol من Br₂:\n2HBr(g) ⇌ H₂(g)+Br₂(g). أوجد Kc، ثم تركيز HBr في وعاء آخر حجمه 1.00 L بدأ بـ2.00 mol من H₂ و2.00 mol من Br₂ ولا يحتوي HBr.\n\n**الوعاء الأول:** التراكيز الابتدائية 1.00، 0، 0 M. التغير −2x، +x، +x؛ والاتزان 1−2x، x، x. بما أن Br₂ المتكون 0.20 mol/L، x=0.20. إذن [H₂]=0.20 M و[HBr]=1−0.40=0.60 M.\nKc=[H₂][Br₂]/[HBr]²=(0.20×0.20)/(0.60)²=1/9.\n\n**الوعاء الثاني:** التفاعل المعكوس H₂+Br₂ ⇌ 2HBr، وثابتُه Kc=9. ابتدائي: 2، 2، 0 M؛ التغير −x، −x، +2x؛ الاتزان 2−x، 2−x، 2x.\n9=(2x)²/(2−x)²؛ بأخذ الجذر الموجب: 3=2x/(2−x)، ومنه 6−3x=2x وx=1.20 M. إذن [HBr]=2x=2.40 M.\nالتحقق: تركيز كل من H₂ وBr₂ عند الاتزان 0.80 M، والتعويض يعطي Kc=9.\n\n## استقصاء حسابي آمن\nاستخدم K₁=0.36 لبيانات افتراضية واحسب ثابت المعادلة المعكوسة. لا توجد مواد كيميائية أو مشاهدة مختبرية في هذا النشاط؛ ناقش لماذا لا تتغير درجة الحرارة عند عكس طريقة كتابة المعادلة."
+          "text": "## مثال: إيجاد التركيز عند الاتزان\nوُضع 1.00 mol من HBr في وعاء حجمه 1.00 L، وتكوّن عند الاتزان 0.20 mol من Br₂:\n2HBr(g) ⇌ H₂(g)+Br₂(g). أوجد Kc، ثم تركيز HBr في وعاء آخر حجمه 1.00 L بدأ بـ2.00 mol من H₂ و2.00 mol من Br₂ ولا يحتوي HBr.\n\n**الوعاء الأول:** التراكيز الابتدائية 1.00، 0، 0 M. التغير −2x، +x، +x؛ والاتزان 1−2x، x، x. بما أن Br₂ المتكون 0.20 mol/L، x=0.20. إذن [H₂]=0.20 M و[HBr]=1−0.40=0.60 M.\nKc=[H₂][Br₂]/[HBr]²=(0.20×0.20)/(0.60)²=1/9.\n\n**الوعاء الثاني:** التفاعل المعكوس H₂+Br₂ ⇌ 2HBr، وثابتُه Kc=9. ابتدائي: 2، 2، 0 M؛ التغير −x، −x، +2x؛ الاتزان 2−x، 2−x، 2x.\n9=(2x)²/(2−x)²؛ بأخذ الجذر الموجب: 3=2x/(2−x)، ومنه 6−3x=2x وx=1.20 M. إذن [HBr]=2x=2.40 M.\nالتحقق: تركيز كل من H₂ وBr₂ عند الاتزان 0.80 M، والتعويض يعطي Kc=9.\n\n## استقصاء حسابي آمن\nاستخدم K₁=0.36 لبيانات افتراضية واحسب ثابت المعادلة المعكوسة. لا توجد مواد كيميائية أو مشاهدة مختبرية في هذا النشاط؛ ناقش لماذا لا تتغير درجة الحرارة عند عكس طريقة كتابة المعادلة.",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"cia1fef875b6a3\">\n  <div class=\"ci7c22b6e938d4\">@@CHEM_TEXT_0@@<span class=\"chem-sub\">@@CHEM_TEXT_1@@</span></div>\n  <div dir=\"ltr\" class=\"cia672b2a214cd\">@@CHEM_TEXT_2@@<span class=\"chem-sub\">@@CHEM_TEXT_3@@</span>@@CHEM_TEXT_4@@<span class=\"chem-sub\">@@CHEM_TEXT_5@@</span>@@CHEM_TEXT_6@@<span class=\"chem-sub\">@@CHEM_TEXT_7@@</span>@@CHEM_TEXT_8@@<span class=\"chem-sub\">@@CHEM_TEXT_9@@</span>@@CHEM_TEXT_10@@</div>\n  <table class=\"ciac81b3ecf4c8\">\n    <tr><td>@@CHEM_TEXT_11@@</td><td>@@CHEM_TEXT_12@@</td><td>@@CHEM_TEXT_13@@</td><td>@@CHEM_TEXT_14@@</td></tr>\n    <tr><td>@@CHEM_TEXT_15@@</td><td>@@CHEM_TEXT_16@@</td><td>@@CHEM_TEXT_17@@</td><td>@@CHEM_TEXT_18@@</td></tr>\n    <tr><td>@@CHEM_TEXT_19@@</td><td>@@CHEM_TEXT_20@@</td><td>@@CHEM_TEXT_21@@</td><td>@@CHEM_TEXT_22@@</td></tr>\n  </table>\n  <div class=\"cia157e40b0403\">@@CHEM_TEXT_23@@<span class=\"chem-sub\">@@CHEM_TEXT_24@@</span>@@CHEM_TEXT_25@@<span class=\"chem-sup\">@@CHEM_TEXT_26@@</span>@@CHEM_TEXT_27@@<span class=\"chem-sub\">@@CHEM_TEXT_28@@</span>@@CHEM_TEXT_29@@<span class=\"chem-sub\">@@CHEM_TEXT_30@@</span>@@CHEM_TEXT_31@@<span class=\"chem-sup\">@@CHEM_TEXT_32@@</span>@@CHEM_TEXT_33@@<span class=\"chem-sup\">@@CHEM_TEXT_34@@</span>    <span class=\"ci27ab17e7c6f4\">@@CHEM_TEXT_35@@</span></div>\n  <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_36@@</div>\n  <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_37@@</div>\n  <div dir=\"ltr\" class=\"cia9adc6f3641b\">@@CHEM_TEXT_38@@</div>\n  <div class=\"ciefc70fc94100\"><strong>@@CHEM_TEXT_39@@</strong>@@CHEM_TEXT_40@@</div>\n  <div class=\"cia6f721be8716\">@@CHEM_TEXT_41@@</div>\n  <div class=\"ci43f5ab885c7e\">\n    <div class=\"ci9d7762cdf46b\">@@CHEM_TEXT_42@@</div>\n    <div>@@CHEM_TEXT_43@@</div>\n    <div dir=\"ltr\" class=\"cia672b2a214cd\">@@CHEM_TEXT_44@@<span class=\"chem-sub\">@@CHEM_TEXT_45@@</span>@@CHEM_TEXT_46@@<span class=\"chem-sub\">@@CHEM_TEXT_47@@</span>@@CHEM_TEXT_48@@<span class=\"chem-sub\">@@CHEM_TEXT_49@@</span>@@CHEM_TEXT_50@@<span class=\"chem-sub\">@@CHEM_TEXT_51@@</span>@@CHEM_TEXT_52@@</div>\n    <div dir=\"ltr\" class=\"cia672b2a214cd\">@@CHEM_TEXT_53@@<span class=\"chem-sub\">@@CHEM_TEXT_54@@</span>@@CHEM_TEXT_55@@<span class=\"chem-sub\">@@CHEM_TEXT_56@@</span>@@CHEM_TEXT_57@@<span class=\"chem-sub\">@@CHEM_TEXT_58@@</span>@@CHEM_TEXT_59@@<span class=\"chem-sub\">@@CHEM_TEXT_60@@</span>@@CHEM_TEXT_61@@</div>\n    <div>@@CHEM_TEXT_62@@<span class=\"chem-sub\">@@CHEM_TEXT_63@@</span>@@CHEM_TEXT_64@@<span class=\"chem-sub\">@@CHEM_TEXT_65@@</span>@@CHEM_TEXT_66@@<span class=\"chem-sub\">@@CHEM_TEXT_67@@</span>@@CHEM_TEXT_68@@<span class=\"chem-sub\">@@CHEM_TEXT_69@@</span>@@CHEM_TEXT_70@@</div>\n  </div>\n  <div class=\"ci910f53fb7a81\">\n    <div class=\"ciab8ad512c8f9\">@@CHEM_TEXT_71@@</div>\n    <p>@@CHEM_TEXT_72@@<span class=\"chem-sub\">@@CHEM_TEXT_73@@</span>@@CHEM_TEXT_74@@<span class=\"chem-sub\">@@CHEM_TEXT_75@@</span>@@CHEM_TEXT_76@@<span class=\"chem-sub\">@@CHEM_TEXT_77@@</span></p>\n    <p>@@CHEM_TEXT_78@@</p>\n    <div dir=\"ltr\" class=\"ci0bcc847e4b7b\">@@CHEM_TEXT_79@@<span class=\"chem-sub\">@@CHEM_TEXT_80@@</span>@@CHEM_TEXT_81@@<span class=\"chem-sub\">@@CHEM_TEXT_82@@</span>@@CHEM_TEXT_83@@<span class=\"chem-sub\">@@CHEM_TEXT_84@@</span>@@CHEM_TEXT_85@@<span class=\"chem-sub\">@@CHEM_TEXT_86@@</span>@@CHEM_TEXT_87@@</div>\n    <div dir=\"ltr\" class=\"ci0bcc847e4b7b\">@@CHEM_TEXT_88@@<span class=\"chem-sub\">@@CHEM_TEXT_89@@</span>@@CHEM_TEXT_90@@<span class=\"chem-sub\">@@CHEM_TEXT_91@@</span>@@CHEM_TEXT_92@@<span class=\"chem-sub\">@@CHEM_TEXT_93@@</span>@@CHEM_TEXT_94@@<span class=\"chem-sub\">@@CHEM_TEXT_95@@</span>@@CHEM_TEXT_96@@</div>\n    <div dir=\"ltr\" class=\"ci0bcc847e4b7b\">@@CHEM_TEXT_97@@<span class=\"chem-sub\">@@CHEM_TEXT_98@@</span>@@CHEM_TEXT_99@@<span class=\"chem-sub\">@@CHEM_TEXT_100@@</span>@@CHEM_TEXT_101@@<span class=\"chem-sub\">@@CHEM_TEXT_102@@</span>@@CHEM_TEXT_103@@<span class=\"chem-sub\">@@CHEM_TEXT_104@@</span>@@CHEM_TEXT_105@@</div>\n    <div dir=\"ltr\" class=\"ci0bcc847e4b7b\">@@CHEM_TEXT_106@@<span class=\"chem-sub\">@@CHEM_TEXT_107@@</span>@@CHEM_TEXT_108@@<span class=\"chem-sub\">@@CHEM_TEXT_109@@</span>@@CHEM_TEXT_110@@<span class=\"chem-sup\">@@CHEM_TEXT_111@@</span></div>\n    <div dir=\"ltr\" class=\"ci0bcc847e4b7b\">@@CHEM_TEXT_112@@<span class=\"chem-sub\">@@CHEM_TEXT_113@@</span>@@CHEM_TEXT_114@@<span class=\"chem-sub\">@@CHEM_TEXT_115@@</span>@@CHEM_TEXT_116@@</div>\n    <div dir=\"ltr\" class=\"ci0bcc847e4b7b\">@@CHEM_TEXT_117@@<span class=\"chem-sub\">@@CHEM_TEXT_118@@</span>@@CHEM_TEXT_119@@<span class=\"chem-sup\">@@CHEM_TEXT_120@@</span>@@CHEM_TEXT_121@@<span class=\"chem-sub\">@@CHEM_TEXT_122@@</span>@@CHEM_TEXT_123@@</div>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "نلاحظ ان المعادلة الثانية هي عكس المعادلة الاولى اذأ نقلب قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + Br",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2HBr",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 1 / (1/9) = 9",
+              "kind": "text"
+            },
+            {
+              "text": "التراكيز الابتدائية",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "التغير بالتراكيز",
+              "kind": "cell"
+            },
+            {
+              "text": "-X",
+              "kind": "cell"
+            },
+            {
+              "text": "-X",
+              "kind": "cell"
+            },
+            {
+              "text": "+2X",
+              "kind": "cell"
+            },
+            {
+              "text": "التراكيز النهائية",
+              "kind": "cell"
+            },
+            {
+              "text": "2-X",
+              "kind": "cell"
+            },
+            {
+              "text": "2-X",
+              "kind": "cell"
+            },
+            {
+              "text": "2X",
+              "kind": "cell"
+            },
+            {
+              "text": "• K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [HBr]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " / ([H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "][Br",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "]) ⇒ 9 = [2X]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " / [2-X]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "بجذر الطرفين",
+              "kind": "text"
+            },
+            {
+              "text": "3 = 2X / (2 - X) ⇒ 6 - 3X = 2X",
+              "kind": "text"
+            },
+            {
+              "text": "3X + 2X = 6 ⇒ X = 6/5 = 1.2",
+              "kind": "text"
+            },
+            {
+              "text": "• [HBr] = 2 * 1.2 = 2.4 M",
+              "kind": "text"
+            },
+            {
+              "text": "انتبه/",
+              "kind": "text"
+            },
+            {
+              "text": " الملاحظة الرابعة (تشبه قانون هيس) يعطي اكثر من معادلة معلومة ثابت الاتزان ومعادلة مجهولة نحل مثل هيس تماماً باختلاف القسمة والضرب وقلب المعادلة",
+              "kind": "text"
+            },
+            {
+              "text": "(أسئلة الملاحظة 4)",
+              "kind": "text"
+            },
+            {
+              "text": "س (2-9) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "وجد ان ثابت الاتزان للضغوط الجزئية بدرجة حرارة 2000K لكل من التفاعلات الاتية :",
+              "kind": "text"
+            },
+            {
+              "text": "1/2 Br",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + 1/2 F",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ BrF",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = 150",
+              "kind": "text"
+            },
+            {
+              "text": "1/2 Br",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + 3/2 F",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ BrF",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = 2.5",
+              "kind": "text"
+            },
+            {
+              "text": "احسب ثابت الاتزان K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " للتفاعل BrF",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ BrF",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + F",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "يمكن ان نجد K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " للتفاعل المطلوب ثم نجد K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " بدلالة K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": "❖ المعادلة الاولى تبقى كما هي وتقلب المعادلة الثانية",
+              "kind": "text"
+            },
+            {
+              "text": "① 1/2 Br",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + 1/2 F",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ BrF",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = 150",
+              "kind": "text"
+            },
+            {
+              "text": "② BrF",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 1/2 Br",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + 3/2 F",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = 1/2.5 = 0.4",
+              "kind": "text"
+            },
+            {
+              "text": "BrF",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ BrF",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + F",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = 150 * 0.4 = 60",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": "(RT)",
+              "kind": "text"
+            },
+            {
+              "text": "-Δng",
+              "kind": "text"
+            },
+            {
+              "text": "Δn",
+              "kind": "text"
+            },
+            {
+              "text": "g",
+              "kind": "text"
+            },
+            {
+              "text": " = 2 - 1 = 1 , T",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": " = 2000K",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 60 * (0.082 * 2000)",
+              "kind": "text"
+            },
+            {
+              "text": "-1",
+              "kind": "text"
+            },
+            {
+              "text": " ⇒ K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 60/164 = 0.366",
+              "kind": "text"
+            }
+          ]
         }
       },
       {
@@ -59,7 +1782,922 @@
         "props": {
           "sourcePdfPage": 92,
           "chemistryRole": "lessonContent",
-          "text": "## مسائل تطبيقية على جمع التفاعلات والتحويل\n\n### 1) مركبات البروم والفلور\nعند 2000 K:\n½Br₂+½F₂ ⇌ BrF، Kp₁=150\n½Br₂+3/2F₂ ⇌ BrF₃، Kp₂=2.5\nللحصول على BrF₃ ⇌ BrF+F₂، أبقِ الأولى واقلب الثانية: Kp=150×(1/2.5)=60. للمعادلة المطلوبة Δn_g=2−1=1، لذا Kc=60/(0.08206×2000)≈0.366.\n\n### 2) تفاعل كربونات الكالسيوم\nCO₂+H₂O ⇌ H⁺+HCO₃⁻، K₁=4.2×10⁻⁷\nCaCO₃(s) ⇌ CO₃²⁻+Ca²⁺، K₂=4.7×10⁻⁹\nHCO₃⁻ ⇌ H⁺+CO₃²⁻، K₃=4.8×10⁻¹¹\nللحصول على CO₂+CaCO₃(s)+H₂O ⇌ Ca²⁺+2HCO₃⁻، اقلب الثالثة فقط: K=K₁K₂/K₃≈4.1×10⁻⁵.\n\n### 3) أكسدة أول أكسيد الكربون\nعند 1000 K:\nC(s)+½O₂ ⇌ CO، Kp₁=2.9×10¹⁰\nC(s)+O₂ ⇌ CO₂، Kp₂=5×10²⁰\nللحصول على 2CO+O₂ ⇌ 2CO₂، اقلب الأولى واضربها في 2، واضرب الثانية في 2:\nKp=(5×10²⁰)²/(2.9×10¹⁰)²≈2.97×10²⁰.\nΔn_g=2−3=−1؛ Kc=Kp(RT)¹≈(2.97×10²⁰)(0.08206×1000)≈2.44×10²².\n\n## مراجعة الدرس\n1) إذا Kc=4، فما ثابت المعادلة المعكوسة؟ **الإجابة:** 1/4.\n2) إذا ضُربت معاملات المعادلة في 3، فما الثابت الجديد؟ **الإجابة:** (K الأصلية)³.\n3) لماذا لا تدخل CaCO₃(s) في تعبير K؟ **الإجابة:** لأن نشاط الصلب النقي ثابت.\n4) ما أول خطوة في مسائل Kp وKc؟ **الإجابة:** موازنة المعادلة وحساب Δn_g للغازات فقط.\n5) هل K القريبة من 1 تعني تساوي التراكيز؟ **الإجابة:** لا؛ لأن معاملات المواد تدخل في تعبير K ولا يلزم تساوي كل تركيز.\n\n## الخلاصة\n- K الكبيرة ترجّح النواتج، والصغيرة ترجّح المتفاعلات، والقريبة من 1 لا ترجّح أحد الطرفين بشدة.\n- قلب المعادلة يقلب K؛ ضربها في n يرفع K للقوة n؛ قسمتها على n يأخذ الجذر النوني؛ جمع المعادلات يضرب ثوابتها بعد تعديلها.\n- Kp=Kc(RT)^(Δn_g)، مع T بالكلفن وحساب الغازات فقط.\n**ملاحظة مراجعة المصدر:** عُدّلت العبارة التي توحي بأن K القريبة من الواحد تعني تساوي تراكيز المتفاعلات والنواتج؛ فهذا تعميم غير صحيح. كما فُصل بين تركيب الاتزان وسرعة التفاعل."
+          "text": "## مسائل تطبيقية على جمع التفاعلات والتحويل\n\n### 1) مركبات البروم والفلور\nعند 2000 K:\n½Br₂+½F₂ ⇌ BrF، Kp₁=150\n½Br₂+3/2F₂ ⇌ BrF₃، Kp₂=2.5\nللحصول على BrF₃ ⇌ BrF+F₂، أبقِ الأولى واقلب الثانية: Kp=150×(1/2.5)=60. للمعادلة المطلوبة Δn_g=2−1=1، لذا Kc=60/(0.08206×2000)≈0.366.\n\n### 2) تفاعل كربونات الكالسيوم\nCO₂+H₂O ⇌ H⁺+HCO₃⁻، K₁=4.2×10⁻⁷\nCaCO₃(s) ⇌ CO₃²⁻+Ca²⁺، K₂=4.7×10⁻⁹\nHCO₃⁻ ⇌ H⁺+CO₃²⁻، K₃=4.8×10⁻¹¹\nللحصول على CO₂+CaCO₃(s)+H₂O ⇌ Ca²⁺+2HCO₃⁻، اقلب الثالثة فقط: K=K₁K₂/K₃≈4.1×10⁻⁵.\n\n### 3) أكسدة أول أكسيد الكربون\nعند 1000 K:\nC(s)+½O₂ ⇌ CO، Kp₁=2.9×10¹⁰\nC(s)+O₂ ⇌ CO₂، Kp₂=5×10²⁰\nللحصول على 2CO+O₂ ⇌ 2CO₂، اقلب الأولى واضربها في 2، واضرب الثانية في 2:\nKp=(5×10²⁰)²/(2.9×10¹⁰)²≈2.97×10²⁰.\nΔn_g=2−3=−1؛ Kc=Kp(RT)¹≈(2.97×10²⁰)(0.08206×1000)≈2.44×10²².\n\n## مراجعة الدرس\n1) إذا Kc=4، فما ثابت المعادلة المعكوسة؟ **الإجابة:** 1/4.\n2) إذا ضُربت معاملات المعادلة في 3، فما الثابت الجديد؟ **الإجابة:** (K الأصلية)³.\n3) لماذا لا تدخل CaCO₃(s) في تعبير K؟ **الإجابة:** لأن نشاط الصلب النقي ثابت.\n4) ما أول خطوة في مسائل Kp وKc؟ **الإجابة:** موازنة المعادلة وحساب Δn_g للغازات فقط.\n5) هل K القريبة من 1 تعني تساوي التراكيز؟ **الإجابة:** لا؛ لأن معاملات المواد تدخل في تعبير K ولا يلزم تساوي كل تركيز.\n\n## الخلاصة\n- K الكبيرة ترجّح النواتج، والصغيرة ترجّح المتفاعلات، والقريبة من 1 لا ترجّح أحد الطرفين بشدة.\n- قلب المعادلة يقلب K؛ ضربها في n يرفع K للقوة n؛ قسمتها على n يأخذ الجذر النوني؛ جمع المعادلات يضرب ثوابتها بعد تعديلها.\n- Kp=Kc(RT)^(Δn_g)، مع T بالكلفن وحساب الغازات فقط.\n**ملاحظة مراجعة المصدر:** عُدّلت العبارة التي توحي بأن K القريبة من الواحد تعني تساوي تراكيز المتفاعلات والنواتج؛ فهذا تعميم غير صحيح. كما فُصل بين تركيب الاتزان وسرعة التفاعل.",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"cia1fef875b6a3\">\n  <div class=\"ci43f5ab885c7e\">\n    <div class=\"ci9d7762cdf46b\">@@CHEM_TEXT_0@@</div>\n    <div>@@CHEM_TEXT_1@@</div>\n    <div dir=\"ltr\" class=\"ci514dc04ef427\">@@CHEM_TEXT_2@@<span class=\"chem-sub\">@@CHEM_TEXT_3@@</span>@@CHEM_TEXT_4@@<span class=\"chem-sub\">@@CHEM_TEXT_5@@</span>@@CHEM_TEXT_6@@<span class=\"chem-sup\">@@CHEM_TEXT_7@@</span>@@CHEM_TEXT_8@@<span class=\"chem-sub\">@@CHEM_TEXT_9@@</span><span class=\"chem-sup\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@<span class=\"chem-sub\">@@CHEM_TEXT_12@@</span>@@CHEM_TEXT_13@@<span class=\"chem-sup\">@@CHEM_TEXT_14@@</span></div>\n    <div dir=\"ltr\" class=\"ci514dc04ef427\">@@CHEM_TEXT_15@@<span class=\"chem-sub\">@@CHEM_TEXT_16@@</span>@@CHEM_TEXT_17@@<span class=\"chem-sub\">@@CHEM_TEXT_18@@</span><span class=\"chem-sup\">@@CHEM_TEXT_19@@</span>@@CHEM_TEXT_20@@<span class=\"chem-sup\">@@CHEM_TEXT_21@@</span>@@CHEM_TEXT_22@@<span class=\"chem-sub\">@@CHEM_TEXT_23@@</span>@@CHEM_TEXT_24@@<span class=\"chem-sup\">@@CHEM_TEXT_25@@</span></div>\n    <div dir=\"ltr\" class=\"ci514dc04ef427\">@@CHEM_TEXT_26@@<span class=\"chem-sub\">@@CHEM_TEXT_27@@</span><span class=\"chem-sup\">@@CHEM_TEXT_28@@</span>@@CHEM_TEXT_29@@<span class=\"chem-sup\">@@CHEM_TEXT_30@@</span>@@CHEM_TEXT_31@@<span class=\"chem-sub\">@@CHEM_TEXT_32@@</span><span class=\"chem-sup\">@@CHEM_TEXT_33@@</span>@@CHEM_TEXT_34@@<span class=\"chem-sub\">@@CHEM_TEXT_35@@</span>@@CHEM_TEXT_36@@<span class=\"chem-sup\">@@CHEM_TEXT_37@@</span></div>\n    <div>@@CHEM_TEXT_38@@<span class=\"chem-sub\">@@CHEM_TEXT_39@@</span>@@CHEM_TEXT_40@@<span class=\"chem-sub\">@@CHEM_TEXT_41@@</span>@@CHEM_TEXT_42@@<span class=\"chem-sub\">@@CHEM_TEXT_43@@</span>@@CHEM_TEXT_44@@<span class=\"chem-sup\">@@CHEM_TEXT_45@@</span>@@CHEM_TEXT_46@@<span class=\"chem-sub\">@@CHEM_TEXT_47@@</span><span class=\"chem-sup\">@@CHEM_TEXT_48@@</span></div>\n  </div>\n  <div class=\"ci910f53fb7a81\">\n    <div class=\"ciab8ad512c8f9\">@@CHEM_TEXT_49@@</div>\n    <p>@@CHEM_TEXT_50@@<span class=\"chem-sub\">@@CHEM_TEXT_51@@</span>@@CHEM_TEXT_52@@</p>\n    <p>@@CHEM_TEXT_53@@</p>\n    <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_54@@<span class=\"chem-sub\">@@CHEM_TEXT_55@@</span>@@CHEM_TEXT_56@@<span class=\"chem-sub\">@@CHEM_TEXT_57@@</span>@@CHEM_TEXT_58@@<span class=\"chem-sup\">@@CHEM_TEXT_59@@</span>@@CHEM_TEXT_60@@<span class=\"chem-sub\">@@CHEM_TEXT_61@@</span><span class=\"chem-sup\">@@CHEM_TEXT_62@@</span>@@CHEM_TEXT_63@@<span class=\"chem-sub\">@@CHEM_TEXT_64@@</span>@@CHEM_TEXT_65@@<span class=\"chem-sup\">@@CHEM_TEXT_66@@</span></div>\n    <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_67@@<span class=\"chem-sub\">@@CHEM_TEXT_68@@</span>@@CHEM_TEXT_69@@<span class=\"chem-sub\">@@CHEM_TEXT_70@@</span><span class=\"chem-sup\">@@CHEM_TEXT_71@@</span>@@CHEM_TEXT_72@@<span class=\"chem-sup\">@@CHEM_TEXT_73@@</span>@@CHEM_TEXT_74@@<span class=\"chem-sub\">@@CHEM_TEXT_75@@</span>@@CHEM_TEXT_76@@<span class=\"chem-sup\">@@CHEM_TEXT_77@@</span></div>\n    <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_78@@<span class=\"chem-sup\">@@CHEM_TEXT_79@@</span>@@CHEM_TEXT_80@@<span class=\"chem-sub\">@@CHEM_TEXT_81@@</span><span class=\"chem-sup\">@@CHEM_TEXT_82@@</span>@@CHEM_TEXT_83@@<span class=\"chem-sub\">@@CHEM_TEXT_84@@</span><span class=\"chem-sup\">@@CHEM_TEXT_85@@</span>@@CHEM_TEXT_86@@<span class=\"chem-sub\">@@CHEM_TEXT_87@@</span>@@CHEM_TEXT_88@@<span class=\"chem-sup\">@@CHEM_TEXT_89@@</span>@@CHEM_TEXT_90@@</div>\n    <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_91@@<span class=\"chem-sub\">@@CHEM_TEXT_92@@</span>@@CHEM_TEXT_93@@<span class=\"chem-sub\">@@CHEM_TEXT_94@@</span>@@CHEM_TEXT_95@@<span class=\"chem-sub\">@@CHEM_TEXT_96@@</span>@@CHEM_TEXT_97@@<span class=\"chem-sup\">@@CHEM_TEXT_98@@</span>@@CHEM_TEXT_99@@<span class=\"chem-sub\">@@CHEM_TEXT_100@@</span><span class=\"chem-sup\">@@CHEM_TEXT_101@@</span>@@CHEM_TEXT_102@@<span class=\"chem-sub\">@@CHEM_TEXT_103@@</span>@@CHEM_TEXT_104@@<span class=\"chem-sub\">@@CHEM_TEXT_105@@</span>@@CHEM_TEXT_106@@<span class=\"chem-sub\">@@CHEM_TEXT_107@@</span>@@CHEM_TEXT_108@@<span class=\"chem-sub\">@@CHEM_TEXT_109@@</span></div>\n    <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_110@@<span class=\"chem-sub\">@@CHEM_TEXT_111@@</span>@@CHEM_TEXT_112@@<span class=\"chem-sup\">@@CHEM_TEXT_113@@</span>@@CHEM_TEXT_114@@<span class=\"chem-sup\">@@CHEM_TEXT_115@@</span>@@CHEM_TEXT_116@@<span class=\"chem-sup\">@@CHEM_TEXT_117@@</span>@@CHEM_TEXT_118@@<span class=\"chem-sub\">@@CHEM_TEXT_119@@</span>@@CHEM_TEXT_120@@<span class=\"chem-sup\">@@CHEM_TEXT_121@@</span></div>\n  </div>\n  <div class=\"ci215e6ebef464\">\n    <div class=\"ci9d7762cdf46b\">@@CHEM_TEXT_122@@</div>\n    <div>@@CHEM_TEXT_123@@<span class=\"chem-sub\">@@CHEM_TEXT_124@@</span>@@CHEM_TEXT_125@@</div>\n    <div dir=\"ltr\" class=\"ci514dc04ef427\">@@CHEM_TEXT_126@@<span class=\"chem-sub\">@@CHEM_TEXT_127@@</span>@@CHEM_TEXT_128@@<span class=\"chem-sub\">@@CHEM_TEXT_129@@</span>@@CHEM_TEXT_130@@<span class=\"chem-sub\">@@CHEM_TEXT_131@@</span>@@CHEM_TEXT_132@@<span class=\"chem-sub\">@@CHEM_TEXT_133@@</span>@@CHEM_TEXT_134@@<span class=\"chem-sup\">@@CHEM_TEXT_135@@</span></div>\n    <div dir=\"ltr\" class=\"ci514dc04ef427\">@@CHEM_TEXT_136@@<span class=\"chem-sub\">@@CHEM_TEXT_137@@</span>@@CHEM_TEXT_138@@<span class=\"chem-sub\">@@CHEM_TEXT_139@@</span>@@CHEM_TEXT_140@@<span class=\"chem-sub\">@@CHEM_TEXT_141@@</span>@@CHEM_TEXT_142@@<span class=\"chem-sub\">@@CHEM_TEXT_143@@</span>@@CHEM_TEXT_144@@<span class=\"chem-sup\">@@CHEM_TEXT_145@@</span></div>\n    <div>@@CHEM_TEXT_146@@<span class=\"chem-sub\">@@CHEM_TEXT_147@@</span>@@CHEM_TEXT_148@@<span class=\"chem-sub\">@@CHEM_TEXT_149@@</span>@@CHEM_TEXT_150@@<span class=\"chem-sub\">@@CHEM_TEXT_151@@</span>@@CHEM_TEXT_152@@<span class=\"chem-sub\">@@CHEM_TEXT_153@@</span></div>\n  </div>\n  <div class=\"ci910f53fb7a81\">\n    <div class=\"ciab8ad512c8f9\">@@CHEM_TEXT_154@@</div>\n    <p>@@CHEM_TEXT_155@@<span class=\"chem-sub\">@@CHEM_TEXT_156@@</span>@@CHEM_TEXT_157@@</p>\n    <p>@@CHEM_TEXT_158@@</p>\n    <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_159@@<span class=\"chem-sub\">@@CHEM_TEXT_160@@</span>@@CHEM_TEXT_161@@<span class=\"chem-sub\">@@CHEM_TEXT_162@@</span>@@CHEM_TEXT_163@@<span class=\"chem-sub\">@@CHEM_TEXT_164@@</span>@@CHEM_TEXT_165@@<span class=\"chem-sub\">@@CHEM_TEXT_166@@</span>@@CHEM_TEXT_167@@<span class=\"chem-sup\">@@CHEM_TEXT_168@@</span>@@CHEM_TEXT_169@@<span class=\"chem-sup\">@@CHEM_TEXT_170@@</span>@@CHEM_TEXT_171@@<span class=\"chem-sup\">@@CHEM_TEXT_172@@</span></div>\n    <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_173@@<span class=\"chem-sub\">@@CHEM_TEXT_174@@</span>@@CHEM_TEXT_175@@<span class=\"chem-sub\">@@CHEM_TEXT_176@@</span>@@CHEM_TEXT_177@@<span class=\"chem-sub\">@@CHEM_TEXT_178@@</span>@@CHEM_TEXT_179@@<span class=\"chem-sub\">@@CHEM_TEXT_180@@</span>@@CHEM_TEXT_181@@<span class=\"chem-sup\">@@CHEM_TEXT_182@@</span>@@CHEM_TEXT_183@@<span class=\"chem-sup\">@@CHEM_TEXT_184@@</span>@@CHEM_TEXT_185@@<span class=\"chem-sup\">@@CHEM_TEXT_186@@</span></div>\n    <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_187@@<span class=\"chem-sub\">@@CHEM_TEXT_188@@</span>@@CHEM_TEXT_189@@<span class=\"chem-sub\">@@CHEM_TEXT_190@@</span>@@CHEM_TEXT_191@@<span class=\"chem-sub\">@@CHEM_TEXT_192@@</span>@@CHEM_TEXT_193@@<span class=\"chem-sub\">@@CHEM_TEXT_194@@</span>@@CHEM_TEXT_195@@<span class=\"chem-sup\">@@CHEM_TEXT_196@@</span>@@CHEM_TEXT_197@@<span class=\"chem-sup\">@@CHEM_TEXT_198@@</span>@@CHEM_TEXT_199@@<span class=\"chem-sup\">@@CHEM_TEXT_200@@</span></div>\n    <p>@@CHEM_TEXT_201@@<span class=\"chem-sub\">@@CHEM_TEXT_202@@</span>@@CHEM_TEXT_203@@<span class=\"chem-sub\">@@CHEM_TEXT_204@@</span></p>\n    <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_205@@<span class=\"chem-sub\">@@CHEM_TEXT_206@@</span>@@CHEM_TEXT_207@@<span class=\"chem-sub\">@@CHEM_TEXT_208@@</span>@@CHEM_TEXT_209@@<span class=\"chem-sup\">@@CHEM_TEXT_210@@</span></div>\n    <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_211@@<span class=\"chem-sub\">@@CHEM_TEXT_212@@</span>@@CHEM_TEXT_213@@<span class=\"chem-sub\">@@CHEM_TEXT_214@@</span>@@CHEM_TEXT_215@@</div>\n    <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_216@@<span class=\"chem-sub\">@@CHEM_TEXT_217@@</span>@@CHEM_TEXT_218@@<span class=\"chem-sup\">@@CHEM_TEXT_219@@</span>@@CHEM_TEXT_220@@<span class=\"chem-sup\">@@CHEM_TEXT_221@@</span></div>\n    <div dir=\"ltr\" class=\"ciafeadf4890ee\">@@CHEM_TEXT_222@@<span class=\"chem-sub\">@@CHEM_TEXT_223@@</span>@@CHEM_TEXT_224@@<span class=\"chem-sup\">@@CHEM_TEXT_225@@</span>@@CHEM_TEXT_226@@<span class=\"chem-sup\">@@CHEM_TEXT_227@@</span></div>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "س (2-15) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "اذا كان ثابت الاتزان لكل من التفاعلات الاتية :",
+              "kind": "text"
+            },
+            {
+              "text": "CO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " + H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O ⇌ H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + HCO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 4.2 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "-7",
+              "kind": "text"
+            },
+            {
+              "text": "CaCO",
+              "kind": "text"
+            },
+            {
+              "text": "3(s)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ CO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "-2",
+              "kind": "text"
+            },
+            {
+              "text": " + Ca",
+              "kind": "text"
+            },
+            {
+              "text": "+2",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 4.7 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "-9",
+              "kind": "text"
+            },
+            {
+              "text": "HCO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + CO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "-2",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 4.8 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "-11",
+              "kind": "text"
+            },
+            {
+              "text": "فما ثابت الاتزان للتفاعل : CO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " + CaCO",
+              "kind": "text"
+            },
+            {
+              "text": "3(s)",
+              "kind": "text"
+            },
+            {
+              "text": " + H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O ⇌ Ca",
+              "kind": "text"
+            },
+            {
+              "text": "+2",
+              "kind": "text"
+            },
+            {
+              "text": " + 2HCO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "للحصول على المعادلة المطلوبة وقيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " لها :",
+              "kind": "text"
+            },
+            {
+              "text": "❖ تبقى المعادلة الاولى كما هي والثانية تبقى كما هي والثالثة تقلب :",
+              "kind": "text"
+            },
+            {
+              "text": "① CO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " + H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O ⇌ H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + HCO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "c1",
+              "kind": "text"
+            },
+            {
+              "text": " = 4.2 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "-7",
+              "kind": "text"
+            },
+            {
+              "text": "② CaCO",
+              "kind": "text"
+            },
+            {
+              "text": "3(s)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ CO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "-2",
+              "kind": "text"
+            },
+            {
+              "text": " + Ca",
+              "kind": "text"
+            },
+            {
+              "text": "+2",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "c2",
+              "kind": "text"
+            },
+            {
+              "text": " = 4.7 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "-9",
+              "kind": "text"
+            },
+            {
+              "text": "③ H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + CO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "-2",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ HCO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "c3",
+              "kind": "text"
+            },
+            {
+              "text": " = 1 / (4.8 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "-11",
+              "kind": "text"
+            },
+            {
+              "text": ")",
+              "kind": "text"
+            },
+            {
+              "text": "• CO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " + CaCO",
+              "kind": "text"
+            },
+            {
+              "text": "3(s)",
+              "kind": "text"
+            },
+            {
+              "text": " + H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O ⇌ Ca",
+              "kind": "text"
+            },
+            {
+              "text": "+2",
+              "kind": "text"
+            },
+            {
+              "text": " + 2HCO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = K",
+              "kind": "text"
+            },
+            {
+              "text": "c1",
+              "kind": "text"
+            },
+            {
+              "text": " * K",
+              "kind": "text"
+            },
+            {
+              "text": "c2",
+              "kind": "text"
+            },
+            {
+              "text": " * K",
+              "kind": "text"
+            },
+            {
+              "text": "c3",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 4.2 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "-7",
+              "kind": "text"
+            },
+            {
+              "text": " * 4.7 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "-9",
+              "kind": "text"
+            },
+            {
+              "text": " * (1 / (4.8 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "-11",
+              "kind": "text"
+            },
+            {
+              "text": ")) ⇒ K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 4.1 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "-5",
+              "kind": "text"
+            },
+            {
+              "text": "تم (2-24) رين",
+              "kind": "text"
+            },
+            {
+              "text": "وجد ان ثابت الاتزان بدلالة الضغوط الجزئية K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " بدرجة حرارة 1000K للتفاعلات :",
+              "kind": "text"
+            },
+            {
+              "text": "C",
+              "kind": "text"
+            },
+            {
+              "text": "(s)",
+              "kind": "text"
+            },
+            {
+              "text": " + 1/2 O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ CO",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = 2.9 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "10",
+              "kind": "text"
+            },
+            {
+              "text": "C",
+              "kind": "text"
+            },
+            {
+              "text": "(s)",
+              "kind": "text"
+            },
+            {
+              "text": " + O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ CO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = 5 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "20",
+              "kind": "text"
+            },
+            {
+              "text": "احسب ثابت الاتزان بدلالة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " للتفاعل التالي : 2CO",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2CO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "للحصول على المعادلة المراد حساب K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " لها :",
+              "kind": "text"
+            },
+            {
+              "text": "❖ نقلب المعادلة الاولى ونضربها * 2 والمعادلة الثانية تضرب * 2",
+              "kind": "text"
+            },
+            {
+              "text": "1- 2CO",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2C",
+              "kind": "text"
+            },
+            {
+              "text": "(s)",
+              "kind": "text"
+            },
+            {
+              "text": " + O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = 1 / (2.9 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "10",
+              "kind": "text"
+            },
+            {
+              "text": ")",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " = 1 / 8.41 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "20",
+              "kind": "text"
+            },
+            {
+              "text": "2- 2C",
+              "kind": "text"
+            },
+            {
+              "text": "(s)",
+              "kind": "text"
+            },
+            {
+              "text": " + 2O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2CO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = (5 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "20",
+              "kind": "text"
+            },
+            {
+              "text": ")",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " = 25 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "40",
+              "kind": "text"
+            },
+            {
+              "text": "2CO",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2CO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "    K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = 25 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "40",
+              "kind": "text"
+            },
+            {
+              "text": " * (1 / 8.41 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "20",
+              "kind": "text"
+            },
+            {
+              "text": ") = 2.9 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "20",
+              "kind": "text"
+            },
+            {
+              "text": "❖ نجد K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " بدلالة K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": "(RT)",
+              "kind": "text"
+            },
+            {
+              "text": "-Δng",
+              "kind": "text"
+            },
+            {
+              "text": "Δn",
+              "kind": "text"
+            },
+            {
+              "text": "g",
+              "kind": "text"
+            },
+            {
+              "text": " = 2 - 3 = -1 , T",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": " = 1000K",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 2.9 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "20",
+              "kind": "text"
+            },
+            {
+              "text": " * (0.082 * 1000)",
+              "kind": "text"
+            },
+            {
+              "text": "+1",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 2.9 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "20",
+              "kind": "text"
+            },
+            {
+              "text": " * 82 = 2.4 * 10",
+              "kind": "text"
+            },
+            {
+              "text": "22",
+              "kind": "text"
+            }
+          ]
         }
       }
     ],
