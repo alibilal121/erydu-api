@@ -1,0 +1,1088 @@
+{
+  "id": "lesson-g12-chem-1-3-03",
+  "unit_id": "unit-g12-chem-1-3",
+  "code": "ch3-03",
+  "title_ar": "التأين الذاتي للماء",
+  "estimated_minutes": 15,
+  "rank_order": 3,
+  "content": {
+    "version": 1,
+    "blocks": [
+      {
+        "id": "chem-p129",
+        "type": "paragraph",
+        "props": {
+          "sourcePdfPage": 129,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><section class=\"semantic-page\"><h2>@@CHEM_TEXT_0@@<small>@@CHEM_TEXT_1@@</small></h2>\n<section class=\"book-question\"><p>@@CHEM_TEXT_2@@</p></section>\n<h3>@@CHEM_TEXT_3@@</h3><p>@@CHEM_TEXT_4@@</p>\n<div class=\"book-math\" dir=\"ltr\">@@CHEM_TEXT_5@@<br>@@CHEM_TEXT_6@@<br>@@CHEM_TEXT_7@@<span class=\"chem-sup\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@<span class=\"chem-sup\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@</div>\n<div class=\"book-math\" dir=\"ltr\">@@CHEM_TEXT_12@@<span class=\"chem-sup\">@@CHEM_TEXT_13@@</span>@@CHEM_TEXT_14@@<span class=\"chem-sup\">@@CHEM_TEXT_15@@</span></div>\n<table class=\"book-ice\"><tbody><tr><td>@@CHEM_TEXT_16@@</td><td>@@CHEM_TEXT_17@@</td><td>@@CHEM_TEXT_18@@</td></tr><tr><td>@@CHEM_TEXT_19@@</td><td>@@CHEM_TEXT_20@@</td><td>@@CHEM_TEXT_21@@</td></tr></tbody></table>\n<div class=\"book-math\" dir=\"ltr\">@@CHEM_TEXT_22@@<span class=\"chem-sub\">@@CHEM_TEXT_23@@</span>@@CHEM_TEXT_24@@<span class=\"chem-sup\">@@CHEM_TEXT_25@@</span>@@CHEM_TEXT_26@@<span class=\"chem-sup\">@@CHEM_TEXT_27@@</span>@@CHEM_TEXT_28@@<br>@@CHEM_TEXT_29@@<span class=\"chem-sub\">@@CHEM_TEXT_30@@</span>@@CHEM_TEXT_31@@<span class=\"chem-sup\">@@CHEM_TEXT_32@@</span>@@CHEM_TEXT_33@@<br>@@CHEM_TEXT_34@@<span class=\"chem-sub\">@@CHEM_TEXT_35@@</span>@@CHEM_TEXT_36@@<span class=\"chem-sup\">@@CHEM_TEXT_37@@</span></div>\n<h2>@@CHEM_TEXT_38@@<small>@@CHEM_TEXT_39@@</small></h2>\n<section class=\"book-note\"><p>@@CHEM_TEXT_40@@</p></section></section></article>",
+          "chemistryTexts": [
+            {
+              "text": "مثال (3-19) ",
+              "kind": "heading"
+            },
+            {
+              "text": "2014 تمهيدي",
+              "kind": "text"
+            },
+            {
+              "text": "اذا علمت ان النسبة المئوية للتفكك 0.1 M من حامض الهيدروسيانيك HCN تساوي 0.01% ما هو ثابت التفكك لهذا الحامض؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "heading"
+            },
+            {
+              "text": "النسبة المئوية للتأين = (المتأين X / الأصلي a) × 100%",
+              "kind": "text"
+            },
+            {
+              "text": "0.01% = (X / 0.1) × 100%",
+              "kind": "text"
+            },
+            {
+              "text": "X = (0.1 × 0.01) / 100",
+              "kind": "text"
+            },
+            {
+              "text": "X = 1 × 10",
+              "kind": "text"
+            },
+            {
+              "text": "−5",
+              "kind": "text"
+            },
+            {
+              "text": " M = [H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "HCN ⇌ H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + CN",
+              "kind": "text"
+            },
+            {
+              "text": "−",
+              "kind": "text"
+            },
+            {
+              "text": "0.1",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "0.1 − X",
+              "kind": "cell"
+            },
+            {
+              "text": "X",
+              "kind": "cell"
+            },
+            {
+              "text": "X",
+              "kind": "cell"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "a",
+              "kind": "text"
+            },
+            {
+              "text": " = [CN",
+              "kind": "text"
+            },
+            {
+              "text": "−",
+              "kind": "text"
+            },
+            {
+              "text": "][H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "] / [HCN]",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "a",
+              "kind": "text"
+            },
+            {
+              "text": " = (10",
+              "kind": "text"
+            },
+            {
+              "text": "−5",
+              "kind": "text"
+            },
+            {
+              "text": ")² / 0.1",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "a",
+              "kind": "text"
+            },
+            {
+              "text": " = 1 × 10",
+              "kind": "text"
+            },
+            {
+              "text": "−9",
+              "kind": "text"
+            },
+            {
+              "text": "(3-4) التأين الذاتي للماء ",
+              "kind": "heading"
+            },
+            {
+              "text": "2019 تمهيدي",
+              "kind": "text"
+            },
+            {
+              "text": "هو تفاعل كيميائي يتم فيه انتقال بروتون H⁺ من جزيء ماء الى جزيء ماء آخر لتكوين أيون الهيدرونيوم H₃O⁺ وأيون OH⁻ وتدعى هذه العملية برتنة ذاتية وهي المسؤولة عن الصفة الامفوتيرية للماء.",
+              "kind": "text"
+            }
+          ]
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "مثال (3-19)  2014 تمهيدي اذا علمت ان النسبة المئوية للتفكك 0.1 M من حامض الهيدروسيانيك HCN تساوي 0.01% ما هو ثابت التفكك لهذا الحامض؟ الجواب النسبة المئوية للتأين = (المتأين X / الأصلي a) × 100% 0.01% = (X / 0.1) × 100% X = (0.1 × 0.01) / 100 X = 1 × 10 −5  M = [H + ] HCN ⇌ H +  + CN − 0.1 0 0 0.1 − X X X K a  = [CN − ][H + ] / [HCN] K a  = (10 −5 )² / 0.1 K a  = 1 × 10 −9 (3-4) التأين الذاتي للماء  2019 تمهيدي هو تفاعل كيميائي يتم فيه انتقال بروتون H⁺ من جزيء ماء الى جزيء ماء آخر لتكوين أيون الهيدرونيوم H₃O⁺ وأيون OH⁻ وتدعى هذه العملية برتنة ذاتية وهي المسؤولة عن الصفة الامفوتيرية للماء."
+          }
+        ]
+      },
+      {
+        "id": "chem-p130",
+        "type": "paragraph",
+        "props": {
+          "sourcePdfPage": 130,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci639ea2ef0a79\"><div class=\"ci3c4a3d440074\"><div dir=\"ltr\" class=\"cic21a98ec6e4e\"><span class=\"cid437124283e3\">@@CHEM_TEXT_0@@</span><span dir=\"ltr\" class=\"ci3a80ed1ec77e\">@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@<span class=\"chem-sub\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@<span class=\"chem-sub\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@<span class=\"chem-sup\">@@CHEM_TEXT_12@@</span><span class=\"chem-sub\">@@CHEM_TEXT_13@@</span>@@CHEM_TEXT_14@@<span class=\"chem-sup\">@@CHEM_TEXT_15@@</span><span class=\"chem-sub\">@@CHEM_TEXT_16@@</span></span></div><div class=\"cib16730a7b467\"><span class=\"cid437124283e3\">@@CHEM_TEXT_17@@</span><span dir=\"ltr\" class=\"ci3a80ed1ec77e\">@@CHEM_TEXT_18@@<span class=\"chem-sub\">@@CHEM_TEXT_19@@</span>@@CHEM_TEXT_20@@<span class=\"chem-sub\">@@CHEM_TEXT_21@@</span>@@CHEM_TEXT_22@@<span class=\"chem-sup\">@@CHEM_TEXT_23@@</span><span class=\"chem-sub\">@@CHEM_TEXT_24@@</span>@@CHEM_TEXT_25@@<span class=\"chem-sup\">@@CHEM_TEXT_26@@</span><span class=\"chem-sub\">@@CHEM_TEXT_27@@</span></span><span class=\"ci0fde93eb6da1\">@@CHEM_TEXT_28@@</span></div><div class=\"cib16730a7b467\"><span class=\"cid437124283e3\">@@CHEM_TEXT_29@@</span><span class=\"ciddb7bd4b5ee0\">@@CHEM_TEXT_30@@<span class=\"chem-sub\">@@CHEM_TEXT_31@@</span>@@CHEM_TEXT_32@@<span class=\"chem-sub\">@@CHEM_TEXT_33@@</span>@@CHEM_TEXT_34@@</span></div><div dir=\"ltr\" class=\"ci4363d33dfae7\"><span dir=\"ltr\" class=\"ci3c69e03012db\">@@CHEM_TEXT_35@@<span class=\"chem-sub\">@@CHEM_TEXT_36@@</span>@@CHEM_TEXT_37@@<span class=\"cicee10f0bc61a\"><div class=\"ci2d554d93d58d\">@@CHEM_TEXT_38@@<span class=\"chem-sup\">@@CHEM_TEXT_39@@</span>@@CHEM_TEXT_40@@<span class=\"chem-sup\">@@CHEM_TEXT_41@@</span>@@CHEM_TEXT_42@@</div><div>@@CHEM_TEXT_43@@<span class=\"chem-sub\">@@CHEM_TEXT_44@@</span>@@CHEM_TEXT_45@@</div></span></span></div><div class=\"cib16730a7b467\"><span class=\"cid437124283e3\">@@CHEM_TEXT_46@@</span><span class=\"ciddb7bd4b5ee0\">@@CHEM_TEXT_47@@<span class=\"chem-sub\">@@CHEM_TEXT_48@@</span>@@CHEM_TEXT_49@@</span></div><div dir=\"ltr\" class=\"ci4363d33dfae7\"><span dir=\"ltr\" class=\"ci3c69e03012db\">@@CHEM_TEXT_50@@<span class=\"chem-sub\">@@CHEM_TEXT_51@@</span>@@CHEM_TEXT_52@@<span class=\"chem-sup\">@@CHEM_TEXT_53@@</span>@@CHEM_TEXT_54@@<span class=\"chem-sup\">@@CHEM_TEXT_55@@</span>@@CHEM_TEXT_56@@</span></div><div class=\"cib16730a7b467\"><span class=\"cid437124283e3\">@@CHEM_TEXT_57@@</span><span class=\"ciddb7bd4b5ee0\">@@CHEM_TEXT_58@@<span class=\"chem-sup\">@@CHEM_TEXT_59@@</span>@@CHEM_TEXT_60@@<span class=\"chem-sup\">@@CHEM_TEXT_61@@</span>@@CHEM_TEXT_62@@<span class=\"chem-sup\">@@CHEM_TEXT_63@@</span>@@CHEM_TEXT_64@@</span></div><div dir=\"ltr\" class=\"cic21a98ec6e4e\"><span class=\"cid437124283e3\">@@CHEM_TEXT_65@@</span><span dir=\"ltr\" class=\"ci3a80ed1ec77e\">@@CHEM_TEXT_66@@<span class=\"chem-sub\">@@CHEM_TEXT_67@@</span>@@CHEM_TEXT_68@@<span class=\"chem-sup\">@@CHEM_TEXT_69@@</span>@@CHEM_TEXT_70@@<span class=\"chem-sup\">@@CHEM_TEXT_71@@</span>@@CHEM_TEXT_72@@<span class=\"chem-sub\">@@CHEM_TEXT_73@@</span>@@CHEM_TEXT_74@@<span class=\"chem-sup\">@@CHEM_TEXT_75@@</span></span></div><div class=\"cib16730a7b467\"><span class=\"cid437124283e3\">@@CHEM_TEXT_76@@</span><span class=\"ciddb7bd4b5ee0\">@@CHEM_TEXT_77@@</span></div><div dir=\"ltr\" class=\"ci38f80bce7289\">@@CHEM_TEXT_78@@<span class=\"chem-sup\">@@CHEM_TEXT_79@@</span>@@CHEM_TEXT_80@@<span class=\"chem-sup\">@@CHEM_TEXT_81@@</span>@@CHEM_TEXT_82@@<span class=\"chem-sup\">@@CHEM_TEXT_83@@</span>@@CHEM_TEXT_84@@</div><div dir=\"ltr\" class=\"ci38f80bce7289\">@@CHEM_TEXT_85@@<span class=\"chem-sup\">@@CHEM_TEXT_86@@</span>@@CHEM_TEXT_87@@<span class=\"cicee10f0bc61a\"><div class=\"ci2d554d93d58d\">@@CHEM_TEXT_89@@<span class=\"chem-sup\">@@CHEM_TEXT_90@@</span></div><div>@@CHEM_TEXT_91@@<span class=\"chem-sup\">@@CHEM_TEXT_92@@</span>@@CHEM_TEXT_93@@</div></span>@@CHEM_TEXT_88@@<span class=\"chem-sup\">@@CHEM_TEXT_94@@</span>@@CHEM_TEXT_95@@<span class=\"cicee10f0bc61a\"><div class=\"ci2d554d93d58d\">@@CHEM_TEXT_96@@<span class=\"chem-sup\">@@CHEM_TEXT_97@@</span></div><div>@@CHEM_TEXT_98@@<span class=\"chem-sup\">@@CHEM_TEXT_99@@</span>@@CHEM_TEXT_100@@</div></span></div><div class=\"cieb04e246fa01\">@@CHEM_TEXT_101@@<span class=\"chem-sup\">@@CHEM_TEXT_102@@</span>@@CHEM_TEXT_103@@<span class=\"chem-sup\">@@CHEM_TEXT_104@@</span>@@CHEM_TEXT_105@@</div></div><div class=\"ci0b14e49bd292\"><div class=\"ci950e7b854a30\"><span class=\"ci91b13dfe835a\">@@CHEM_TEXT_106@@</span></div><div class=\"ci89d530615e39\">@@CHEM_TEXT_107@@</div><div class=\"ci7601aef51b18\"><span class=\"ci050e5e03f9b0\">@@CHEM_TEXT_108@@</span>@@CHEM_TEXT_109@@<span class=\"chem-sup\">@@CHEM_TEXT_110@@</span>@@CHEM_TEXT_111@@<span class=\"chem-sup\">@@CHEM_TEXT_112@@</span>@@CHEM_TEXT_113@@</div></div><div class=\"ci0b14e49bd292\"><div class=\"ci950e7b854a30\"><span class=\"ci91b13dfe835a\">@@CHEM_TEXT_114@@</span></div><div class=\"ci89d530615e39\">@@CHEM_TEXT_115@@<span class=\"chem-sup\">@@CHEM_TEXT_116@@</span>@@CHEM_TEXT_117@@<span class=\"chem-sup\">@@CHEM_TEXT_118@@</span>@@CHEM_TEXT_119@@</div><div class=\"ci7601aef51b18\"><span class=\"ci050e5e03f9b0\">@@CHEM_TEXT_120@@</span>@@CHEM_TEXT_121@@<span class=\"chem-sub\">@@CHEM_TEXT_122@@</span>@@CHEM_TEXT_123@@<span dir=\"ltr\" class=\"chem-bdi\">@@CHEM_TEXT_124@@<span class=\"chem-sup\">@@CHEM_TEXT_126@@</span></span>@@CHEM_TEXT_125@@</div></div><div class=\"cib523203bb375\">@@CHEM_TEXT_127@@<span class=\"chem-sup\">@@CHEM_TEXT_128@@</span>@@CHEM_TEXT_129@@<span class=\"chem-sup\">@@CHEM_TEXT_130@@</span>@@CHEM_TEXT_131@@<span class=\"chem-sup\">@@CHEM_TEXT_132@@</span>@@CHEM_TEXT_133@@<span class=\"chem-sup\">@@CHEM_TEXT_134@@</span>@@CHEM_TEXT_135@@<span class=\"chem-sup\">@@CHEM_TEXT_136@@</span>@@CHEM_TEXT_137@@</div><div class=\"cid838f2d05230\"><div class=\"ci4cec29d978bf\">@@CHEM_TEXT_138@@</div><div class=\"cib5eafd1aa05c\">@@CHEM_TEXT_139@@<span class=\"chem-sup\">@@CHEM_TEXT_140@@</span>@@CHEM_TEXT_141@@<span class=\"chem-sup\">@@CHEM_TEXT_142@@</span>@@CHEM_TEXT_143@@<span class=\"chem-sup\">@@CHEM_TEXT_144@@</span>@@CHEM_TEXT_145@@<span class=\"chem-sup\">@@CHEM_TEXT_146@@</span>@@CHEM_TEXT_147@@<span class=\"chem-sup\">@@CHEM_TEXT_148@@</span>@@CHEM_TEXT_149@@<span class=\"cid0b501b7cf8c\"><div class=\"ci2d554d93d58d\">@@CHEM_TEXT_151@@<span class=\"chem-sup\">@@CHEM_TEXT_152@@</span></div><div>@@CHEM_TEXT_153@@<span class=\"chem-sup\">@@CHEM_TEXT_154@@</span>@@CHEM_TEXT_155@@</div></span>@@CHEM_TEXT_150@@<span class=\"chem-sup\">@@CHEM_TEXT_156@@</span>@@CHEM_TEXT_157@@<span class=\"chem-sup\">@@CHEM_TEXT_158@@</span>@@CHEM_TEXT_159@@<span class=\"chem-sup\">@@CHEM_TEXT_160@@</span>@@CHEM_TEXT_161@@<span class=\"chem-sup\">@@CHEM_TEXT_162@@</span>@@CHEM_TEXT_163@@</div><img src=\"https://erydu.com/books/chemistry-g12-part1-2027/assets/einstein.png\" class=\"ci5ba52fe9c749\"></div></div></article>",
+          "chemistryTexts": [
+            {
+              "text": "●",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "(l)",
+              "kind": "text"
+            },
+            {
+              "text": " + H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "(l)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ H",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "(aq)",
+              "kind": "text"
+            },
+            {
+              "text": " + OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "(aq)",
+              "kind": "text"
+            },
+            {
+              "text": "●",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "(l)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "(aq)",
+              "kind": "text"
+            },
+            {
+              "text": " + OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "(aq)",
+              "kind": "text"
+            },
+            {
+              "text": "او بشكل ابسط",
+              "kind": "text"
+            },
+            {
+              "text": "●",
+              "kind": "text"
+            },
+            {
+              "text": "ثابت التفكك لهذا التفاعل هو K",
+              "kind": "text"
+            },
+            {
+              "text": "w",
+              "kind": "text"
+            },
+            {
+              "text": " (K",
+              "kind": "text"
+            },
+            {
+              "text": "water",
+              "kind": "text"
+            },
+            {
+              "text": ") :",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "w",
+              "kind": "text"
+            },
+            {
+              "text": " = ",
+              "kind": "text"
+            },
+            {
+              "text": "[H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "][OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "[H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O]",
+              "kind": "text"
+            },
+            {
+              "text": "●",
+              "kind": "text"
+            },
+            {
+              "text": "بما ان تركيز الماء H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O قيمة ثابتة لذلك يهمل :",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "w",
+              "kind": "text"
+            },
+            {
+              "text": " = [H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "][OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "●",
+              "kind": "text"
+            },
+            {
+              "text": "وجد علمياً ان تركيز [OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "], [H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "] في الماء النقي يساوي (10",
+              "kind": "text"
+            },
+            {
+              "text": "-7",
+              "kind": "text"
+            },
+            {
+              "text": ")",
+              "kind": "text"
+            },
+            {
+              "text": "●",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "w",
+              "kind": "text"
+            },
+            {
+              "text": " = 10",
+              "kind": "text"
+            },
+            {
+              "text": "-7",
+              "kind": "text"
+            },
+            {
+              "text": " × 10",
+              "kind": "text"
+            },
+            {
+              "text": "-7",
+              "kind": "text"
+            },
+            {
+              "text": " ⇒ K",
+              "kind": "text"
+            },
+            {
+              "text": "w",
+              "kind": "text"
+            },
+            {
+              "text": " = 10",
+              "kind": "text"
+            },
+            {
+              "text": "-14",
+              "kind": "text"
+            },
+            {
+              "text": "●",
+              "kind": "text"
+            },
+            {
+              "text": "يمكن تعويض القيمة في المعادلة اعلاه :",
+              "kind": "text"
+            },
+            {
+              "text": "10",
+              "kind": "text"
+            },
+            {
+              "text": "-14",
+              "kind": "text"
+            },
+            {
+              "text": " = [H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "][OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "[H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "] = ",
+              "kind": "text"
+            },
+            {
+              "text": " ⇔ [OH",
+              "kind": "text"
+            },
+            {
+              "text": "10",
+              "kind": "text"
+            },
+            {
+              "text": "-14",
+              "kind": "text"
+            },
+            {
+              "text": "[OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "] = ",
+              "kind": "text"
+            },
+            {
+              "text": "10",
+              "kind": "text"
+            },
+            {
+              "text": "-14",
+              "kind": "text"
+            },
+            {
+              "text": "[H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "تستخدم هذه العلاقة لايجاد [H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "] بدلالة [OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "] وبالعكس",
+              "kind": "text"
+            },
+            {
+              "text": "علل",
+              "kind": "text"
+            },
+            {
+              "text": "يكون تركيز ايون الهيدروجين في الماء المقطر (النقي) دائماً مساوي لتركيز ايون الهيدروكسيد؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب/",
+              "kind": "text"
+            },
+            {
+              "text": " لانه تكوين ايون الهيدروجين (H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": ") دائماً يصاحبه تكوين ايون الهيدروكسيد (OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": ")",
+              "kind": "text"
+            },
+            {
+              "text": "علل",
+              "kind": "text"
+            },
+            {
+              "text": "اي زيادة في تركيز H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " لا يجب ان تقود الى انخفاض في تركيز OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": " والعكس صحيح",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب/",
+              "kind": "text"
+            },
+            {
+              "text": " وذلك لأن المحافظة على عملية الاتزان تعني بقاء قيمة الحاصل الأيوني للماء k",
+              "kind": "text"
+            },
+            {
+              "text": "w",
+              "kind": "text"
+            },
+            {
+              "text": " كمية ثابتة دوماً (",
+              "kind": "text"
+            },
+            {
+              "text": "1×10",
+              "kind": "text"
+            },
+            {
+              "text": ")",
+              "kind": "text"
+            },
+            {
+              "text": "-14",
+              "kind": "text"
+            },
+            {
+              "text": "انتبه / وين ماعندك [H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "] وتريد [OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "] او بالعكس نستخدم هذه العلاقة 10",
+              "kind": "text"
+            },
+            {
+              "text": "-14",
+              "kind": "text"
+            },
+            {
+              "text": " = [H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "][OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظة Note",
+              "kind": "text"
+            },
+            {
+              "text": "اذا طلب [H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "], [OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "] لمحلول حامض فان الحامض يمكن ان نستخرج منه H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " اما تركيز ال [OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "] يمكن ايجاده من معادلة التأين الذاتي للماء [OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "] = ",
+              "kind": "text"
+            },
+            {
+              "text": " اما اذا طلب [H",
+              "kind": "text"
+            },
+            {
+              "text": "10",
+              "kind": "text"
+            },
+            {
+              "text": "-14",
+              "kind": "text"
+            },
+            {
+              "text": "[H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "], [OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "] لمحلول قاعدي فأن القاعدة يمكن ان تستخرج منها تركيز [OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "] اما تركيز ال [H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "] يمكن ايجاده من معادلة التأين الذاتي للماء",
+              "kind": "text"
+            }
+          ]
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "● H 2 O (l)  + H 2 O (l)  ⇌ H 3 O + (aq)  + OH - (aq) ● H 2 O (l)  ⇌ H + (aq)  + OH - (aq) او بشكل ابسط ● ثابت التفكك لهذا التفاعل هو K w  (K water ) : K w  =  [H + ][OH - ] [H 2 O] ● بما ان تركيز الماء H 2 O قيمة ثابتة لذلك يهمل : K w  = [H + ][OH - ] ● وجد علمياً ان تركيز [OH - ], [H + ] في الماء النقي يساوي (10 -7 ) ● K w  = 10 -7  × 10 -7  ⇒ K w  = 10 -14 ● يمكن تعويض القيمة في المعادلة اعلاه : 10 -14  = [H + ][OH - ] [H + ] =   ⇔ [OH 10 -14 [OH - ] - ] =  10 -14 [H + ] تستخدم هذه العلاقة لايجاد [H + ] بدلالة [OH - ] وبالعكس علل يكون تركيز ايون الهيدروجين في الماء المقطر (النقي) دائماً مساوي لتركيز ايون الهيدروكسيد؟ الجواب/  لانه تكوين ايون الهيدروجين (H + ) دائماً يصاحبه تكوين ايون الهيدروكسيد (OH - ) علل اي زيادة في تركيز H +  لا يجب ان تقود الى انخفاض في تركيز OH -  والعكس صحيح الجواب/  وذلك لأن المحافظة على عملية الاتزان تعني بقاء قيمة الحاصل الأيوني للماء k w  كمية ثابتة دوماً ( 1×10 ) -14 انتبه / وين ماعندك [H + ] وتريد [OH - ] او بالعكس نستخدم هذه العلاقة 10 -14  = [H + ][OH - ] ملاحظة Note اذا طلب [H + ], [OH - ] لمحلول حامض فان الحامض يمكن ان نستخرج منه H +  اما تركيز ال [OH - ] يمكن ايجاده من معادلة التأين الذاتي للماء [OH - ] =   اما اذا طلب [H 10 -14 [H + ] + ], [OH - ] لمحلول قاعدي فأن القاعدة يمكن ان تستخرج منها تركيز [OH - ] اما تركيز ال [H + ] يمكن ايجاده من معادلة التأين الذاتي للماء"
+          }
+        ]
+      },
+      {
+        "id": "chem-p131",
+        "type": "paragraph",
+        "props": {
+          "sourcePdfPage": 131,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci0b5d1b90c15c\"><div class=\"ci0dca13ac863a\"><div class=\"ci81d85512b5f6\">@@CHEM_TEXT_0@@</div><p class=\"cid44c6a94ec7b\">@@CHEM_TEXT_1@@</p></div><div class=\"ci3c4a3d440074\"><div class=\"ci701395d6ae5c\">@@CHEM_TEXT_2@@</div><p class=\"cid64c8cb3359e\">@@CHEM_TEXT_3@@</p><div dir=\"ltr\" class=\"ci6b8e36a09172\">@@CHEM_TEXT_4@@<br>@@CHEM_TEXT_5@@<br>@@CHEM_TEXT_6@@</div><p dir=\"ltr\" class=\"ci45d2084d3832\">@@CHEM_TEXT_7@@<br>@@CHEM_TEXT_8@@<br>@@CHEM_TEXT_9@@</p></div><div class=\"ciaa145bc9f96d\"><div class=\"ci81d85512b5f6\">@@CHEM_TEXT_10@@</div><p class=\"cid44c6a94ec7b\">@@CHEM_TEXT_11@@<br>@@CHEM_TEXT_12@@</p></div><div class=\"ci3c4a3d440074\"><div class=\"ci701395d6ae5c\">@@CHEM_TEXT_13@@</div><p class=\"cid64c8cb3359e\">@@CHEM_TEXT_14@@</p><p dir=\"ltr\" class=\"ci18e06d337109\">@@CHEM_TEXT_15@@<br>@@CHEM_TEXT_16@@</p></div><div class=\"ci0dca13ac863a\"><div class=\"ci81d85512b5f6\">@@CHEM_TEXT_17@@</div><p class=\"cid44c6a94ec7b\">@@CHEM_TEXT_18@@<br><span class=\"cif866cf9ad590\">@@CHEM_TEXT_19@@</span></p></div><div class=\"ci56343f62c147\">@@CHEM_TEXT_20@@</div></div></article>",
+          "chemistryTexts": [
+            {
+              "text": "مثال (3-6)",
+              "kind": "text"
+            },
+            {
+              "text": "احسب تراكيز أيونات [H⁺], [OH⁻] في 0.05 M من محلول حامض النتريك ؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "انتبه / اعطى حامض قوي لذلك نستخرج [H⁺] من معادلة تفكك الحامض القوي و [OH⁻] من قانون [OH⁻] = 10⁻¹⁴ / [H⁺]",
+              "kind": "text"
+            },
+            {
+              "text": "HNO₃(aq) → H⁺(aq) + NO₃⁻(aq)",
+              "kind": "text"
+            },
+            {
+              "text": "0.05  0  0",
+              "kind": "text"
+            },
+            {
+              "text": "0  0.05  0.05",
+              "kind": "text"
+            },
+            {
+              "text": "❖ [H⁺] = 0.05 ⇒ [H⁺] = 5 × 10⁻²",
+              "kind": "text"
+            },
+            {
+              "text": "❖ [OH⁻] = 10⁻¹⁴ / [H⁺] ⇒ [OH⁻] = (1 × 10⁻¹⁴) / (5 × 10⁻²)",
+              "kind": "text"
+            },
+            {
+              "text": "[OH⁻] = 2 × 10⁻¹³ M",
+              "kind": "text"
+            },
+            {
+              "text": "تمرين (3-5)",
+              "kind": "text"
+            },
+            {
+              "text": "احسب تركيز أيونات [H⁺] المائية في محلول يحتوي على أيونات الهيدروكسيد المائية بتراكيز:",
+              "kind": "text"
+            },
+            {
+              "text": "(أ) 0.01 M (ب) 2 × 10⁻⁹ M",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "انتبه هنا اعطى تراكيز [OH⁻] جاهزة ولاستخراج تركيز [H⁺] نستخدم القانون [H⁺] = 10⁻¹⁴ / [OH⁻] في كل مرة",
+              "kind": "text"
+            },
+            {
+              "text": "أ- 0.01 M ⇔ 1 × 10⁻² ⇒ [H⁺] = 10⁻¹⁴ / [OH⁻] ⇒ [H⁺] = (1 × 10⁻¹⁴) / (1 × 10⁻²) = 1 × 10⁻¹² M",
+              "kind": "text"
+            },
+            {
+              "text": "ب- 2 × 10⁻⁹ M ⇒ [H⁺] = 10⁻¹⁴ / [OH⁻] ⇒ [H⁺] = (1 × 10⁻¹⁴) / (2 × 10⁻⁹) = 5 × 10⁻⁶ M",
+              "kind": "text"
+            },
+            {
+              "text": "سؤال (اضافي)",
+              "kind": "text"
+            },
+            {
+              "text": "احسب تركيز [H⁺], [OH⁻] في محلول 0.02 M من حامض الخليك اذا علمت ان ثابت التفكك للحامض يساوي 1.8 × 10⁻⁵",
+              "kind": "text"
+            },
+            {
+              "text": "واجب",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب: [H⁺] = 6 × 10⁻⁴, [OH⁻] = 16 × 10⁻¹²",
+              "kind": "text"
+            }
+          ]
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "مثال (3-6) احسب تراكيز أيونات [H⁺], [OH⁻] في 0.05 M من محلول حامض النتريك ؟ الجواب انتبه / اعطى حامض قوي لذلك نستخرج [H⁺] من معادلة تفكك الحامض القوي و [OH⁻] من قانون [OH⁻] = 10⁻¹⁴ / [H⁺] HNO₃(aq) → H⁺(aq) + NO₃⁻(aq) 0.05  0  0 0  0.05  0.05 ❖ [H⁺] = 0.05 ⇒ [H⁺] = 5 × 10⁻² ❖ [OH⁻] = 10⁻¹⁴ / [H⁺] ⇒ [OH⁻] = (1 × 10⁻¹⁴) / (5 × 10⁻²) [OH⁻] = 2 × 10⁻¹³ M تمرين (3-5) احسب تركيز أيونات [H⁺] المائية في محلول يحتوي على أيونات الهيدروكسيد المائية بتراكيز: (أ) 0.01 M (ب) 2 × 10⁻⁹ M الجواب انتبه هنا اعطى تراكيز [OH⁻] جاهزة ولاستخراج تركيز [H⁺] نستخدم القانون [H⁺] = 10⁻¹⁴ / [OH⁻] في كل مرة أ- 0.01 M ⇔ 1 × 10⁻² ⇒ [H⁺] = 10⁻¹⁴ / [OH⁻] ⇒ [H⁺] = (1 × 10⁻¹⁴) / (1 × 10⁻²) = 1 × 10⁻¹² M ب- 2 × 10⁻⁹ M ⇒ [H⁺] = 10⁻¹⁴ / [OH⁻] ⇒ [H⁺] = (1 × 10⁻¹⁴) / (2 × 10⁻⁹) = 5 × 10⁻⁶ M سؤال (اضافي) احسب تركيز [H⁺], [OH⁻] في محلول 0.02 M من حامض الخليك اذا علمت ان ثابت التفكك للحامض يساوي 1.8 × 10⁻⁵ واجب الجواب: [H⁺] = 6 × 10⁻⁴, [OH⁻] = 16 × 10⁻¹²"
+          }
+        ]
+      },
+      {
+        "id": "coord-lesson-g12-chem-1-3-03-goals",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "learningObjectives",
+          "sourcePdfPage": 129
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "أهداف التعلم\nيوضح الطالب انتقال بروتون بين جزيئي ماء لتكوين H₃O⁺ وOH⁻؛ يكتب العلاقة Kw=[H⁺][OH⁻] في تقريب المحاليل المائية؛ يبين قيمة Kw عند 25°C حسب المصدر؛ ويحسب تركيز أحد الأيونين من تركيز الآخر بعد توحيد الوحدات."
+          }
+        ]
+      },
+      {
+        "id": "coord-lesson-g12-chem-1-3-03-method",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "explanation",
+          "sourcePdfPage": 129
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "شرح متسلسل\nالتأين الذاتي: H₂O(l)+H₂O(l)⇌H₃O⁺(aq)+OH⁻(aq). في الصورة المبسطة المدرسية: H₂O⇌H⁺+OH⁻؛ وبما أن نشاط الماء السائل ثابت تقريباً، تكتب العلاقة Kw=[H⁺][OH⁻]. عند 25°C يذكر المصدر [H⁺]=[OH⁻]=1×10⁻⁷ mol/L في الماء النقي ومن ثم Kw=1×10⁻¹⁴. لعزل المجهول: [OH⁻]=Kw/[H⁺]، أو [H⁺]=Kw/[OH⁻]."
+          }
+        ]
+      },
+      {
+        "id": "coord-lesson-g12-chem-1-3-03-worked",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "workedExample",
+          "sourcePdfPage": 129
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "مثال أو مقارنة من المصدر\nمثال (3-6)، ص131: محلول HNO₃ بتركيز 0.05 mol/L ويعامل المصدر حامض النتريك بوصفه حامضاً قوياً يتأين تاماً في هذا المثال؛ لذلك [H⁺]=0.05=5×10⁻² mol/L. عند 25°C: [OH⁻]=10⁻¹⁴/(5×10⁻²)=2×10⁻¹³ mol/L. التحقق: (5×10⁻²)(2×10⁻¹³)=10⁻¹⁴."
+          }
+        ]
+      },
+      {
+        "id": "coord-lesson-g12-chem-1-3-03-check",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "selfAssessment",
+          "sourcePdfPage": 129
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "أسئلة تحقق\n1) لماذا يسمى التفاعل تأيناً ذاتياً للماء؟ 2) ماذا يتكون عند انتقال بروتون بين جزيئي ماء؟ 3) اكتب Kw بدلالة تراكيز الأيونات. 4) ما علاقة [H⁺] و[OH⁻] في الماء النقي عند 25°C؟ 5) إذا أعطيت [OH⁻]، كيف تحسب [H⁺]؟"
+          }
+        ]
+      },
+      {
+        "id": "coord-lesson-g12-chem-1-3-03-activity",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "safeSimulation",
+          "sourcePdfPage": 129
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "نشاط مفاهيمي آمن\nمحاكاة حسابية آمنة: اعرض قيم [H⁺] واطلب من الطالب إيجاد [OH⁻] باستخدام Kw عند 25°C، ثم ضربهما للتحقق. استخدم قيم المصدر قبل اختيار قيم افتراضية جديدة، ولا تدّع إجراء قياس مخبري."
+          }
+        ]
+      },
+      {
+        "id": "coord-lesson-g12-chem-1-3-03-summary",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "summary",
+          "sourcePdfPage": 129
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "خلاصة وملاحظة مصدر\nالتأين الذاتي للماء وثابت Kw. الصفحة 129 تبدأ بمسألة HCN متصلة بدرس الحوامض الضعيفة قبل عنوان «التأين الذاتي للماء». أُبقيت كاملة لحفظ الكتاب، ويجب مراجعة موضعها تحريرياً قبل نشر الدرس."
+          }
+        ]
+      },
+      {
+        "id": "coord-lesson-g12-chem-1-3-03-answers",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "answerKeyReference",
+          "sourcePdfPage": 129
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "إجابات مرجعية للمعلّم\n1) لأن جزيئات الماء تتبادل البروتون دون إضافة مادة أخرى. 2) H₃O⁺ وOH⁻. 3) Kw=[H⁺][OH⁻]. 4) يتساويان ويساوي كل منهما 10⁻⁷ mol/L بحسب المصدر. 5) Kw/[OH⁻]. تحفظ الإجابات في قسم مخفي بالتطبيق."
+          }
+        ]
+      }
+    ],
+    "layout": {
+      "theme": "chemistry",
+      "html": "<div class=\"chem-book chem-chapter-3\" dir=\"rtl\"><header class=\"chem-book-header\"><small>الكيمياء · السادس العلمي · الفصل الثالث</small><h1>التأين الذاتي للماء</h1></header><section class=\"chem-page\" data-source-page=\"129\"><article class=\"paper continued-page\"><section class=\"semantic-page\"><h2>مثال (3-19) <small>2014 تمهيدي</small></h2>\n<section class=\"book-question\"><p>اذا علمت ان النسبة المئوية للتفكك 0.1 M من حامض الهيدروسيانيك HCN تساوي 0.01% ما هو ثابت التفكك لهذا الحامض؟</p></section>\n<h3>الجواب</h3><p>النسبة المئوية للتأين = (المتأين X / الأصلي a) × 100%</p>\n<div class=\"book-math\" dir=\"ltr\">0.01% = (X / 0.1) × 100%<br>X = (0.1 × 0.01) / 100<br>X = 1 × 10<span class=\"chem-sup\">−5</span> M = [H<span class=\"chem-sup\">+</span>]</div>\n<div class=\"book-math\" dir=\"ltr\">HCN ⇌ H<span class=\"chem-sup\">+</span> + CN<span class=\"chem-sup\">−</span></div>\n<table class=\"book-ice\"><tbody><tr><td>0.1</td><td>0</td><td>0</td></tr><tr><td>0.1 − X</td><td>X</td><td>X</td></tr></tbody></table>\n<div class=\"book-math\" dir=\"ltr\">K<span class=\"chem-sub\">a</span> = [CN<span class=\"chem-sup\">−</span>][H<span class=\"chem-sup\">+</span>] / [HCN]<br>K<span class=\"chem-sub\">a</span> = (10<span class=\"chem-sup\">−5</span>)² / 0.1<br>K<span class=\"chem-sub\">a</span> = 1 × 10<span class=\"chem-sup\">−9</span></div>\n<h2>(3-4) التأين الذاتي للماء <small>2019 تمهيدي</small></h2>\n<section class=\"book-note\"><p>هو تفاعل كيميائي يتم فيه انتقال بروتون H⁺ من جزيء ماء الى جزيء ماء آخر لتكوين أيون الهيدرونيوم H₃O⁺ وأيون OH⁻ وتدعى هذه العملية برتنة ذاتية وهي المسؤولة عن الصفة الامفوتيرية للماء.</p></section></section></article></section><div class=\"chem-page-label\"><span>ص 129</span></div>\n<section class=\"chem-page\" data-source-page=\"130\"><article class=\"paper continued-page\"><div class=\"ci639ea2ef0a79\"><div class=\"ci3c4a3d440074\"><div dir=\"ltr\" class=\"cic21a98ec6e4e\"><span class=\"cid437124283e3\">●</span><span dir=\"ltr\" class=\"ci3a80ed1ec77e\">H<span class=\"chem-sub\">2</span>O<span class=\"chem-sub\">(l)</span> + H<span class=\"chem-sub\">2</span>O<span class=\"chem-sub\">(l)</span> ⇌ H<span class=\"chem-sub\">3</span>O<span class=\"chem-sup\">+</span><span class=\"chem-sub\">(aq)</span> + OH<span class=\"chem-sup\">-</span><span class=\"chem-sub\">(aq)</span></span></div><div class=\"cib16730a7b467\"><span class=\"cid437124283e3\">●</span><span dir=\"ltr\" class=\"ci3a80ed1ec77e\">H<span class=\"chem-sub\">2</span>O<span class=\"chem-sub\">(l)</span> ⇌ H<span class=\"chem-sup\">+</span><span class=\"chem-sub\">(aq)</span> + OH<span class=\"chem-sup\">-</span><span class=\"chem-sub\">(aq)</span></span><span class=\"ci0fde93eb6da1\">او بشكل ابسط</span></div><div class=\"cib16730a7b467\"><span class=\"cid437124283e3\">●</span><span class=\"ciddb7bd4b5ee0\">ثابت التفكك لهذا التفاعل هو K<span class=\"chem-sub\">w</span> (K<span class=\"chem-sub\">water</span>) :</span></div><div dir=\"ltr\" class=\"ci4363d33dfae7\"><span dir=\"ltr\" class=\"ci3c69e03012db\">K<span class=\"chem-sub\">w</span> = <span class=\"cicee10f0bc61a\"><div class=\"ci2d554d93d58d\">[H<span class=\"chem-sup\">+</span>][OH<span class=\"chem-sup\">-</span>]</div><div>[H<span class=\"chem-sub\">2</span>O]</div></span></span></div><div class=\"cib16730a7b467\"><span class=\"cid437124283e3\">●</span><span class=\"ciddb7bd4b5ee0\">بما ان تركيز الماء H<span class=\"chem-sub\">2</span>O قيمة ثابتة لذلك يهمل :</span></div><div dir=\"ltr\" class=\"ci4363d33dfae7\"><span dir=\"ltr\" class=\"ci3c69e03012db\">K<span class=\"chem-sub\">w</span> = [H<span class=\"chem-sup\">+</span>][OH<span class=\"chem-sup\">-</span>]</span></div><div class=\"cib16730a7b467\"><span class=\"cid437124283e3\">●</span><span class=\"ciddb7bd4b5ee0\">وجد علمياً ان تركيز [OH<span class=\"chem-sup\">-</span>], [H<span class=\"chem-sup\">+</span>] في الماء النقي يساوي (10<span class=\"chem-sup\">-7</span>)</span></div><div dir=\"ltr\" class=\"cic21a98ec6e4e\"><span class=\"cid437124283e3\">●</span><span dir=\"ltr\" class=\"ci3a80ed1ec77e\">K<span class=\"chem-sub\">w</span> = 10<span class=\"chem-sup\">-7</span> × 10<span class=\"chem-sup\">-7</span> ⇒ K<span class=\"chem-sub\">w</span> = 10<span class=\"chem-sup\">-14</span></span></div><div class=\"cib16730a7b467\"><span class=\"cid437124283e3\">●</span><span class=\"ciddb7bd4b5ee0\">يمكن تعويض القيمة في المعادلة اعلاه :</span></div><div dir=\"ltr\" class=\"ci38f80bce7289\">10<span class=\"chem-sup\">-14</span> = [H<span class=\"chem-sup\">+</span>][OH<span class=\"chem-sup\">-</span>]</div><div dir=\"ltr\" class=\"ci38f80bce7289\">[H<span class=\"chem-sup\">+</span>] = <span class=\"cicee10f0bc61a\"><div class=\"ci2d554d93d58d\">10<span class=\"chem-sup\">-14</span></div><div>[OH<span class=\"chem-sup\">-</span>]</div></span> ⇔ [OH<span class=\"chem-sup\">-</span>] = <span class=\"cicee10f0bc61a\"><div class=\"ci2d554d93d58d\">10<span class=\"chem-sup\">-14</span></div><div>[H<span class=\"chem-sup\">+</span>]</div></span></div><div class=\"cieb04e246fa01\">تستخدم هذه العلاقة لايجاد [H<span class=\"chem-sup\">+</span>] بدلالة [OH<span class=\"chem-sup\">-</span>] وبالعكس</div></div><div class=\"ci0b14e49bd292\"><div class=\"ci950e7b854a30\"><span class=\"ci91b13dfe835a\">علل</span></div><div class=\"ci89d530615e39\">يكون تركيز ايون الهيدروجين في الماء المقطر (النقي) دائماً مساوي لتركيز ايون الهيدروكسيد؟</div><div class=\"ci7601aef51b18\"><span class=\"ci050e5e03f9b0\">الجواب/</span> لانه تكوين ايون الهيدروجين (H<span class=\"chem-sup\">+</span>) دائماً يصاحبه تكوين ايون الهيدروكسيد (OH<span class=\"chem-sup\">-</span>)</div></div><div class=\"ci0b14e49bd292\"><div class=\"ci950e7b854a30\"><span class=\"ci91b13dfe835a\">علل</span></div><div class=\"ci89d530615e39\">اي زيادة في تركيز H<span class=\"chem-sup\">+</span> لا يجب ان تقود الى انخفاض في تركيز OH<span class=\"chem-sup\">-</span> والعكس صحيح</div><div class=\"ci7601aef51b18\"><span class=\"ci050e5e03f9b0\">الجواب/</span> وذلك لأن المحافظة على عملية الاتزان تعني بقاء قيمة الحاصل الأيوني للماء k<span class=\"chem-sub\">w</span> كمية ثابتة دوماً (<span dir=\"ltr\" class=\"chem-bdi\">1×10<span class=\"chem-sup\">-14</span></span>)</div></div><div class=\"cib523203bb375\">انتبه / وين ماعندك [H<span class=\"chem-sup\">+</span>] وتريد [OH<span class=\"chem-sup\">-</span>] او بالعكس نستخدم هذه العلاقة 10<span class=\"chem-sup\">-14</span> = [H<span class=\"chem-sup\">+</span>][OH<span class=\"chem-sup\">-</span>]</div><div class=\"cid838f2d05230\"><div class=\"ci4cec29d978bf\">ملاحظة Note</div><div class=\"cib5eafd1aa05c\">اذا طلب [H<span class=\"chem-sup\">+</span>], [OH<span class=\"chem-sup\">-</span>] لمحلول حامض فان الحامض يمكن ان نستخرج منه H<span class=\"chem-sup\">+</span> اما تركيز ال [OH<span class=\"chem-sup\">-</span>] يمكن ايجاده من معادلة التأين الذاتي للماء [OH<span class=\"chem-sup\">-</span>] = <span class=\"cid0b501b7cf8c\"><div class=\"ci2d554d93d58d\">10<span class=\"chem-sup\">-14</span></div><div>[H<span class=\"chem-sup\">+</span>]</div></span> اما اذا طلب [H<span class=\"chem-sup\">+</span>], [OH<span class=\"chem-sup\">-</span>] لمحلول قاعدي فأن القاعدة يمكن ان تستخرج منها تركيز [OH<span class=\"chem-sup\">-</span>] اما تركيز ال [H<span class=\"chem-sup\">+</span>] يمكن ايجاده من معادلة التأين الذاتي للماء</div><img src=\"https://erydu.com/books/chemistry-g12-part1-2027/assets/einstein.png\" class=\"ci5ba52fe9c749\"></div></div></article></section><div class=\"chem-page-label\"><span>ص 130</span></div>\n<section class=\"chem-page\" data-source-page=\"131\"><article class=\"paper continued-page\"><div class=\"ci0b5d1b90c15c\"><div class=\"ci0dca13ac863a\"><div class=\"ci81d85512b5f6\">مثال (3-6)</div><p class=\"cid44c6a94ec7b\">احسب تراكيز أيونات [H⁺], [OH⁻] في 0.05 M من محلول حامض النتريك ؟</p></div><div class=\"ci3c4a3d440074\"><div class=\"ci701395d6ae5c\">الجواب</div><p class=\"cid64c8cb3359e\">انتبه / اعطى حامض قوي لذلك نستخرج [H⁺] من معادلة تفكك الحامض القوي و [OH⁻] من قانون [OH⁻] = 10⁻¹⁴ / [H⁺]</p><div dir=\"ltr\" class=\"ci6b8e36a09172\">HNO₃(aq) → H⁺(aq) + NO₃⁻(aq)<br>0.05  0  0<br>0  0.05  0.05</div><p dir=\"ltr\" class=\"ci45d2084d3832\">❖ [H⁺] = 0.05 ⇒ [H⁺] = 5 × 10⁻²<br>❖ [OH⁻] = 10⁻¹⁴ / [H⁺] ⇒ [OH⁻] = (1 × 10⁻¹⁴) / (5 × 10⁻²)<br>[OH⁻] = 2 × 10⁻¹³ M</p></div><div class=\"ciaa145bc9f96d\"><div class=\"ci81d85512b5f6\">تمرين (3-5)</div><p class=\"cid44c6a94ec7b\">احسب تركيز أيونات [H⁺] المائية في محلول يحتوي على أيونات الهيدروكسيد المائية بتراكيز:<br>(أ) 0.01 M (ب) 2 × 10⁻⁹ M</p></div><div class=\"ci3c4a3d440074\"><div class=\"ci701395d6ae5c\">الجواب</div><p class=\"cid64c8cb3359e\">انتبه هنا اعطى تراكيز [OH⁻] جاهزة ولاستخراج تركيز [H⁺] نستخدم القانون [H⁺] = 10⁻¹⁴ / [OH⁻] في كل مرة</p><p dir=\"ltr\" class=\"ci18e06d337109\">أ- 0.01 M ⇔ 1 × 10⁻² ⇒ [H⁺] = 10⁻¹⁴ / [OH⁻] ⇒ [H⁺] = (1 × 10⁻¹⁴) / (1 × 10⁻²) = 1 × 10⁻¹² M<br>ب- 2 × 10⁻⁹ M ⇒ [H⁺] = 10⁻¹⁴ / [OH⁻] ⇒ [H⁺] = (1 × 10⁻¹⁴) / (2 × 10⁻⁹) = 5 × 10⁻⁶ M</p></div><div class=\"ci0dca13ac863a\"><div class=\"ci81d85512b5f6\">سؤال (اضافي)</div><p class=\"cid44c6a94ec7b\">احسب تركيز [H⁺], [OH⁻] في محلول 0.02 M من حامض الخليك اذا علمت ان ثابت التفكك للحامض يساوي 1.8 × 10⁻⁵<br><span class=\"cif866cf9ad590\">واجب</span></p></div><div class=\"ci56343f62c147\">الجواب: [H⁺] = 6 × 10⁻⁴, [OH⁻] = 16 × 10⁻¹²</div></div></article></section><div class=\"chem-page-label\"><span>ص 131</span></div></div>",
+      "css": "@font-face {\n  font-family: 'Amiri';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://erydu.com/books/chemistry-g12-part1-2027/assets/font-0.ttf) format('truetype');\n}\n@font-face {\n  font-family: 'Amiri';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://erydu.com/books/chemistry-g12-part1-2027/assets/font-1.ttf) format('truetype');\n}\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(https://erydu.com/books/chemistry-g12-part1-2027/assets/font-2.ttf) format('truetype');\n}\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(https://erydu.com/books/chemistry-g12-part1-2027/assets/font-3.ttf) format('truetype');\n}\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(https://erydu.com/books/chemistry-g12-part1-2027/assets/font-4.ttf) format('truetype');\n}\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 800;\n  font-display: swap;\n  src: url(https://erydu.com/books/chemistry-g12-part1-2027/assets/font-5.ttf) format('truetype');\n}\n.chem-book *{box-sizing:border-box}\n.chem-book{margin:0;background:var(--chem-source-fill-e9e9ed,#e9e9ed);color:var(--chem-source-ink-111111,#111);font-family:Cairo,Arial,sans-serif}\n.chem-book nav{position:sticky;top:0;z-index:4;background:var(--chem-source-fill-ffffff,#fff);padding:12px;display:flex;gap:10px;justify-content:center;align-items:center;box-shadow:0 2px 10px #0002;flex-wrap:wrap}\n.chem-book button,.chem-book a{font:inherit}\n.chem-book button{border:1px solid var(--chem-source-line-8b308c,#8b308c);background:white;border-radius:6px;padding:5px 16px;cursor:pointer}\n.chem-book button.active{background:var(--chem-source-fill-822381,#822381);color:white}\n.chem-book nav small{color:var(--chem-source-ink-555555,#555)}\n.chem-book main{max-width:920px;margin:20px auto;padding:0 10px}\n.chem-book .frame{position:relative;width:100%;aspect-ratio:893/1263;background:white;box-shadow:0 5px 24px #0002}\n.chem-book .paper{width:893px;height:1263px;position:absolute;top:0;right:0;transform-origin:top right;transform:scale(var(--scale,1));background:white;overflow:hidden;direction:rtl;font-size:20px;line-height:1.6;--purple:var(--chem-accent)}\n.chem-book .paper:before{content:\"\";position:absolute;top:0;left:0;width:535px;height:53px;background:linear-gradient(110deg,var(--chem-source-fill-4b0c67,#4b0c67),var(--chem-source-fill-731580,#731580));clip-path:polygon(0 0,100% 0,93% 80%,82% 80%,80% 58%,54% 58%,51% 80%,37% 80%,35% 100%,7% 100%,4% 78%,0 78%)}\n.chem-book .binding{position:absolute;left:0;top:8px;height:1250px;width:23px;background:url(https://erydu.com/books/chemistry-g12-part1-2027/assets/spiral.png) repeat-y;background-size:23px 40px}\n.chem-book .masthead{position:absolute;top:24px;right:12px;display:flex;align-items:center;gap:20px;font-weight:800;font-size:36px}\n.chem-book .masthead span{font-size:23px;color:var(--chem-source-ink-6d226f,#6d226f)}\n.chem-book .masthead img{width:44px;height:57px;object-fit:contain}\n.chem-book .definition{position:absolute;top:91px;left:155px;width:643px;height:170px;border:3px solid var(--purple);border-radius:34px 0 36px 0;background:linear-gradient(120deg,var(--chem-source-fill-fafafa,#fafafa),var(--chem-source-fill-f2f2f2,#f2f2f2));padding:11px 42px 10px 119px}\n.chem-book .definition h1{font-size:20px;margin:0 0 12px;color:var(--purple);border-bottom:1px solid var(--chem-source-line-b481b7,#b481b7)}\n.chem-book .definition h1:before{content:\"\";width:25px;height:25px;position:absolute;right:10px;top:13px;background:var(--purple)}\n.chem-book .definition p{margin:0;font-size:20px;line-height:1.65}\n.chem-book .portrait{position:absolute;left:87px;top:139px;width:183px;height:186px;background:white;border:8px solid var(--chem-source-line-43135f,#43135f);border-radius:65px 0 60px 0;box-shadow:-5px -4px 5px #aaa;overflow:hidden}\n.chem-book .portrait img{width:100%;height:100%;object-fit:cover}\n.chem-book .connector{position:absolute;left:268px;top:272px;width:530px;height:58px;border-top:3px solid var(--chem-source-line-bd8dbd,#bd8dbd);border-right:3px solid var(--chem-source-line-bd8dbd,#bd8dbd);border-radius:0 35px 0 0}\n.chem-book .question{position:absolute;left:75px;width:727px}\n.chem-book .question .rail{height:47px;position:relative;border-top:3px solid var(--chem-source-line-111111,#111);margin:0 70px 0 35px}\n.chem-book .question .rail:after{content:\"●···◉ ─\";position:absolute;left:490px;top:-22px;font-size:27px;background:white;letter-spacing:2px}\n.chem-book .question .rail:before{content:\"\";height:32px;border-left:3px solid var(--chem-source-line-111111,#111);position:absolute;left:0;top:0}\n.chem-book .badge{position:absolute;right:4px;top:-27px;width:57px;height:57px;border:2px solid var(--purple);border-radius:50%;background:white;display:grid;place-items:center}\n.chem-book .badge b{border-radius:50%;background:var(--chem-source-fill-111111,#111);color:white;width:43px;height:43px;text-align:center;font-size:23px;line-height:43px}\n.chem-book .question h2{position:absolute;top:34px;right:0;margin:0;width:100%;font-size:18px;font-weight:600;line-height:28px;background:var(--chem-tint);padding:0 14px}\n.chem-book .answer{position:absolute;top:69px;width:100%;margin:0;border-bottom:1px solid var(--chem-source-line-a965ac,#a965ac);border-left:1px solid var(--chem-source-line-a965ac,#a965ac);padding:0 4px 4px;font-size:21px}\n.chem-book .answer em{font-style:normal;color:var(--chem-source-ink-8d278d,#8d278d)}\n.chem-book .pen{width:29px;height:38px;object-fit:contain;position:absolute;left:10px;top:64px}\n.chem-book .explain{position:absolute;top:495px;left:75px;width:724px;height:182px;border:1.5px solid var(--chem-source-line-9b459e,#9b459e);padding:29px 264px 10px 22px;font-size:20px;line-height:1.55;text-align:justify}\n.chem-book .explain p{margin:0}\n.chem-book .explain u{color:var(--chem-source-ink-245a99,#245a99);text-decoration-thickness:1px;text-underline-offset:3px}\n.chem-book .explain img{position:absolute;right:4px;bottom:0;width:242px;height:168px;object-fit:contain}\n.chem-book .phenomena{position:absolute;top:782px;left:76px;width:726px;margin:0;padding:0 33px 3px 0;border-bottom:1.5px solid var(--chem-source-line-9b459e,#9b459e);list-style:none;font-size:20px;line-height:31px;counter-reset:item}\n.chem-book .phenomena li{position:relative;counter-increment:item}\n.chem-book .phenomena li:before{content:counter(item);position:absolute;right:-30px;top:8px;background:var(--chem-source-fill-8b278d,#8b278d);color:white;border-radius:50%;width:17px;height:17px;font-size:15px;line-height:17px;text-align:center}\n.chem-book .energy-title{position:absolute;top:945px;left:329px;width:218px;text-align:center;border:1px solid var(--chem-source-line-973492,#973492);color:var(--chem-source-ink-c83247,#c83247);clip-path:polygon(0 0,100% 0,95% 50%,100% 100%,0 100%,5% 50%);font-weight:700;background:white}\n.chem-book .energy{position:absolute;top:921px;width:225px;height:225px;border-radius:50%;background:linear-gradient(105deg,var(--chem-source-fill-f2f3f6,#f2f3f6),white 55%,var(--chem-source-fill-e4e6ed,#e4e6ed));border-top:2px solid var(--chem-source-line-8d8d98,#8d8d98);box-shadow:2px -2px 3px #777;direction:rtl}\n.chem-book .energy:before{content:\"\";position:absolute;left:56px;top:0;height:225px;border-left:5px solid var(--chem-source-line-c7cad2,#c7cad2)}\n.chem-book .energy .num{position:absolute;top:15px;left:74px;font:54px Arial;color:var(--accent)}\n.chem-book .energy .label{position:absolute;left:17px;top:76px;writing-mode:vertical-rl;transform:rotate(180deg);font-size:20px;color:var(--accent);text-decoration:underline}\n.chem-book .energy p{position:absolute;top:71px;left:68px;width:133px;margin:0;text-align:center;font-family:Amiri,serif;font-weight:700;font-size:24px;line-height:1.3}\n.chem-book .energy:after{content:\"\";position:absolute;right:18px;bottom:23px;width:25px;height:25px;border-bottom:7px solid var(--accent);border-right:7px solid var(--accent)}\n.chem-book .qr{position:absolute;left:400px;top:1072px;width:80px;height:80px}\n.chem-book footer{position:absolute;top:1190px;left:0;width:100%;height:56px;border-bottom:2px solid var(--chem-source-line-b183b3,#b183b3);color:var(--chem-source-ink-74307c,#74307c);font-weight:800;padding:0 155px;font-size:23px}\n.chem-book footer img{position:absolute;left:113px;bottom:0;width:112px;height:44px;object-fit:contain}\n.chem-book footer b{position:absolute;right:69px;top:0;border:1px solid var(--chem-source-line-74307c,#74307c);padding:0 22px;color:black;background:white;font-size:26px}\n.chem-book #original{display:none;width:100%}\n.chem-book .compare main{max-width:1840px;display:grid;grid-template-columns:1fr 1fr;gap:16px}\n.chem-book .compare #original{display:block;align-self:start}\n.chem-book .source .frame{display:none}\n.chem-book .source #original{display:block}\n.chem-book #structure{max-width:900px;margin:30px auto;background:white;padding:20px;direction:rtl}\n.chem-book #structure a{color:var(--chem-source-ink-77267f,#77267f)}\n.chem-book .review-note{font-size:14px;color:var(--chem-source-ink-555555,#555);text-align:center}\n.chem-book /* Approved exclusions: print binding,.chem-book page ribbon,.chem-book QR and publisher/footer branding. */\n.paper:before,.chem-book .binding,.chem-book .qr,.chem-book .paper footer,.chem-book .publisher-branding,.chem-book .source-contact,.chem-book .teacher-byline{display:none!important}\n.chem-book /* Reusable educational components from source pages 5-10. */\nselect{font:inherit;max-width:310px;border:1px solid var(--chem-source-line-ab78ac,#ab78ac);border-radius:6px;background:white;padding:6px}\n.chem-book button:disabled{opacity:.4;cursor:default}\n.chem-book .native-block{position:absolute;font-size:20px;line-height:1.65}\n.chem-book .native-block p{margin:0 0 12px}\n.chem-book .red{color:var(--chem-source-ink-c24445,#c24445)}\n.chem-book .purple{color:var(--chem-source-ink-892887,#892887)}\n.chem-book .green-ink{color:var(--chem-source-ink-569566,#569566)}\n.chem-book .circle-num{display:inline-grid;place-items:center;border-radius:50%;background:var(--chem-source-fill-8a278c,#8a278c);color:var(--chem-source-ink-ffffff,#fff);width:19px;height:19px;line-height:19px;font-size:17px}\n.chem-book .topic-title{position:absolute;left:220px;width:585px;height:65px;border:3px solid var(--chem-source-line-943d96,#943d96);border-radius:42px;display:flex;align-items:center;padding:7px;gap:5px;background:white;color:var(--chem-source-ink-8b288b,#8b288b)}\n.chem-book .topic-title:after{content:\"\";position:absolute;left:60px;right:50px;bottom:-9px;border-bottom:3px solid var(--chem-source-line-8b288b,#8b288b)}\n.chem-book .topic-title img{position:absolute;left:-133px;bottom:0;width:105px;height:130px;object-fit:contain}\n.chem-book .topic-title h1,.chem-book .topic-title>span{border:7px solid var(--chem-source-line-29272b,#29272b);background:white;border-radius:30px;font-size:20px;margin:0;line-height:35px;text-align:center}\n.chem-book .topic-title h1{flex:1}\n.chem-book .topic-title>span{width:170px;font-weight:800}\n.chem-book .definition h2{font-size:22px;color:var(--chem-source-ink-8b288b,#8b288b);margin:0 0 14px;border-bottom:1px solid var(--chem-source-line-b687ba,#b687ba)}\n.chem-book .definition h2:before{content:\"\";width:25px;height:25px;position:absolute;right:10px;top:13px;background:var(--chem-source-fill-8b288b,#8b288b)}\n.chem-book .equation-pill{border-top:4px solid var(--chem-source-line-8b288b,#8b288b);border-bottom:4px solid var(--chem-source-line-8b288b,#8b288b);border-radius:35px;min-height:55px;width:390px;text-align:center;padding:3px 20px;color:var(--chem-source-ink-76237a,#76237a);font:bold 23px Georgia,serif;margin:25px auto}\n.chem-book .unit-note{position:absolute;left:30px;top:72px;transform:rotate(-12deg);border:1px solid var(--chem-source-line-dfcddd,#dfcddd);font-weight:800;color:var(--chem-source-ink-3f348f,#3f348f);padding:12px;font-size:17px;line-height:1.5;background:var(--chem-source-fill-ffffff,#fff)}\n.chem-book .unit-note i{color:var(--chem-source-ink-c86629,#c86629);font-style:normal}\n.chem-book .fraction{display:inline-flex;vertical-align:middle;flex-direction:column;text-align:center;line-height:1.05;padding:0 3px}\n.chem-book .fraction>span:first-child{border-bottom:1px solid;padding-bottom:2px}\n.chem-book .fraction>span:last-child{padding-top:2px}\n.chem-book .question-band{font-size:19px;line-height:1.6;font-weight:600;background:var(--chem-source-fill-d6abd0,#d6abd0);margin:0;padding:3px 14px;position:relative}\n.chem-book .ribbon-label{position:absolute;right:10px;top:-17px;background:white;border:3px solid var(--chem-source-line-9c3b9b,#9c3b9b);border-radius:30px;padding:0 28px;font-size:19px}\n.chem-book .solution{font:bold 23px/1.6 Georgia,serif;text-align:center;padding:18px;border-bottom:1px solid var(--chem-source-line-9d4a9e,#9d4a9e);color:var(--chem-source-ink-312370,#312370)}\n.chem-book .qa-top{height:39px;border-top:3px solid var(--chem-source-line-111111,#111);margin:0 65px 0 35px;position:relative}\n.chem-book .qa-top:after{content:\"●···◉ ─\";background:var(--chem-source-fill-ffffff,#fff);position:absolute;right:-2px;top:-24px;font-size:28px;letter-spacing:2px}\n.chem-book .qa-top>b{position:absolute;right:-63px;top:-30px;border:5px double var(--chem-source-line-8b288b,#8b288b);background:var(--chem-source-fill-111111,#111);color:white;border-radius:50%;width:57px;height:57px;display:grid;place-items:center;z-index:1;font-size:23px}\n.chem-book .qa-top:before{content:\"\";position:absolute;left:0;top:0;height:35px;border-left:3px solid var(--chem-source-line-111111,#111)}\n.chem-book .qa-top small{background:var(--chem-source-fill-8b288b,#8b288b);color:var(--chem-source-ink-ffffff,#fff);position:absolute;left:40px;top:-13px;padding:0 12px;font-size:12px;z-index:1}\n.chem-book .qa-top small:empty{display:none}\n.chem-book .qa-answer{padding:7px 3px;border-bottom:1px solid var(--chem-source-line-9e6ba1,#9e6ba1)}\n.chem-book .qa-answer>em{font-style:normal;color:var(--chem-source-ink-932c91,#932c91)}\n.chem-book .numbered{margin:0;padding-right:28px}\n.chem-book .numbered li::marker{color:var(--chem-source-ink-8b288b,#8b288b)}\n.chem-book .system-map{position:relative;padding-right:0;padding-left:170px}\n.chem-book .map-origin{position:absolute;left:0;top:185px;width:170px;color:var(--chem-source-ink-8b288b,#8b288b);text-align:center}\n.chem-book .system-row{position:relative;margin-bottom:23px;min-height:130px;border-radius:12px;background:linear-gradient(145deg,var(--chem-source-fill-fafafa,#fafafa),var(--chem-source-fill-ededf1,#ededf1));box-shadow:3px 1px 4px #777;padding:22px 16px 8px;font-size:21px}\n.chem-book .system-row h3{position:absolute;left:-155px;width:150px;top:35px;background:var(--accent);clip-path:polygon(0 30%,72% 30%,72% 0,100% 50%,72% 100%,72% 70%,0 70%);padding:25px 12px;margin:0;color:var(--chem-source-ink-29232e,#29232e);font-size:20px}\n.chem-book .system-row small{position:absolute;top:-17px;left:14px;right:16px;background:var(--accent);border-radius:25px 4px;padding:2px 10px;font-size:11px;text-align:center;line-height:1.5;color:var(--chem-source-ink-242028,#242028)}\n.chem-book .system-row p{margin:0}\n.chem-book .pink{--accent:#bf6bb0}\n.chem-book .orange{--accent:#f5ab60}\n.chem-book .green{--accent:#66b59b}\n.chem-book .heat-relations{display:grid;grid-template-columns:1.8fr 1fr;gap:30px}\n.chem-book .heat-relations p{margin:0 0 22px}\n.chem-book .equations{font:20px/1.7 Georgia,serif;color:var(--chem-source-ink-255467,#255467)}\n.chem-book .equations small{display:block;font:700 15px/1.5 Cairo;color:var(--chem-source-ink-263787,#263787);direction:rtl;text-align:center}\n.chem-book .equations b{color:var(--chem-source-ink-ca3447,#ca3447)}\n.chem-book .notes h2{position:absolute;right:8px;top:-14px;background:white;border:6px solid var(--chem-source-line-8b288b,#8b288b);margin:0;padding:0 12px;line-height:1.4;font-size:25px}\n.chem-book .notes header{background:var(--chem-source-fill-8b288b,#8b288b);color:white;padding:3px 138px 3px 10px;font-size:20px;line-height:1.3}\n.chem-book .notes>div{padding:3px 50px 0 0;color:var(--chem-source-ink-27758b,#27758b);font-size:20px}\n.chem-book .notes bdi{font-weight:800;color:var(--chem-source-ink-c53d48,#c53d48);padding-left:10px}\n.chem-book .two-columns{display:grid;grid-template-columns:1fr 1fr;gap:25px}\n.chem-book .two-columns>section+section{border-right:2px solid var(--chem-source-line-98328e,#98328e);padding-right:18px}\n.chem-book .two-columns .question-band{background:var(--chem-source-fill-8c298b,#8c298b);color:white;border-radius:26px;padding:0 15px}\n.chem-book .two-columns .pink-box{background:var(--chem-source-fill-ead0e6,#ead0e6);padding:15px;margin-top:12px;font-weight:700;font-size:21px;min-height:145px;line-height:1.6}\n.chem-book .two-columns .purple{font-weight:700;line-height:1.5;margin:5px 0}\n.chem-book .answer-label{margin:15px 0 5px;text-align:right;font-size:20px;color:var(--chem-source-ink-8b288b,#8b288b);text-decoration:underline}\n.chem-book .math{font:600 21px/1.65 Georgia,'Amiri',serif;color:var(--chem-source-ink-16121a,#16121a);text-align:left;white-space:normal}\n.chem-book .two-columns .math{font-size:20px}\n.chem-book .question-band small{font-size:12px;background:var(--chem-source-fill-111111,#111);margin-right:12px;padding:0 10px}\n.chem-book .center{text-align:center;margin:0 0 12px}\n.chem-book .properties{display:grid;grid-template-columns:1fr 1fr;gap:140px;padding:0 5px}\n.chem-book .properties section{border:5px solid var(--ink);border-radius:50%;height:275px;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:18px 12px;color:var(--chem-source-ink-22506d,#22506d);font-size:20px;line-height:1.65}\n.chem-book .properties h3{color:var(--chem-source-ink-c13d4b,#c13d4b);text-decoration:underline;margin:0;font-size:22px}\n.chem-book .properties p{margin:0}\n.chem-book .properties small{font-size:14px;color:var(--chem-source-ink-bc3046,#bc3046);font-weight:800}\n.chem-book .extensive{--ink:#67ae7b}\n.chem-book .intensive{--ink:#2c8bac}\n.chem-book .topic-title>span{order:-1}\n.chem-book .continued-page .definition p{font-size:19px;line-height:1.55}\n.chem-book .continued-page .definition h2{margin-bottom:9px}\n.chem-book .continued-page .native-block{line-height:1.55}\n.chem-book .system-map .map-origin{top:-18px;left:0;width:150px;font-size:19px}\n.chem-book .system-row h3{left:-165px;width:155px;top:35px;font-size:18px;line-height:1.5;padding:18px 10px;clip-path:polygon(0 0,78% 0,100% 50%,78% 100%,0 100%)}\n.chem-book .system-row{padding-top:22px;font-size:20px}\n.chem-book .native-block:has(.unit-note){font-size:19px}\n.chem-book .native-block:has(.unit-note) .equation-pill{margin-top:20px}\n.chem-book .exam-ref{position:absolute;left:45px;top:-13px;background:var(--chem-source-fill-8b288b,#8b288b);color:white;font-size:12px;padding:0 18px;border-radius:4px}\n.chem-book .two-columns .pink-box{font-size:19px;line-height:1.55;padding:12px;min-height:145px}\n.chem-book .two-columns .purple{font-size:19px;line-height:1.4}\n.chem-book .two-columns .math{font-size:20px;line-height:1.5}\n.chem-book .continued-page .definition .exam-ref{font-weight:600}\n.chem-book .heat-relations{grid-template-columns:1.7fr 1fr;gap:15px}\n.chem-book .equations{font-size:18px}\n.chem-book .heat-relations p{margin-bottom:20px}\n.chem-book .properties{position:relative}\n.chem-book .property-index{position:absolute;left:calc(50% - 20px);font:bold 25px Arial;color:var(--chem-source-ink-918394,#918394)}\n.chem-book .property-index.first{top:0}\n.chem-book .property-index.second{bottom:0}\n.chem-book .property-index:after{content:\"\";position:absolute;width:70px;height:60px;border-left:4px solid var(--chem-source-line-2b8cab,#2b8cab);border-bottom:4px solid var(--chem-source-line-2b8cab,#2b8cab);left:-55px;top:45px}\n.chem-book .property-index.second:after{border-color:var(--chem-source-line-69ad79,#69ad79);transform:rotate(180deg);top:-80px;left:0}\n.chem-book .notes .circle-num{margin-left:10px;width:17px;height:17px;font-size:14px}\n.chem-book .notes>div{position:relative;padding-right:12px}\n.chem-book .paper table{border-collapse:collapse;max-width:100%;direction:rtl}\n.chem-book .paper td,.chem-book .paper th{border:1px solid var(--chem-source-line-af9cae,#af9cae);padding:5px 8px;vertical-align:top}\n.chem-book .paper th{font-weight:700}\n.chem-book .paper svg{overflow:visible}\n.chem-book .paper .chem-sup,.chem-book .paper .chem-sub{line-height:0}\n.chem-book #structure details{margin:8px 0;padding:8px;border:1px solid var(--chem-source-line-e0d2e2,#e0d2e2);border-radius:8px}\n.chem-book #structure summary{cursor:pointer;font-weight:700}\n.chem-book #structure li{padding:3px 0}\n.chem-book .semantic-page{position:absolute;left:65px;top:85px;width:760px;font:19px/1.7 Cairo,Arial,sans-serif;direction:rtl;--book-accent:var(--chem-accent);--book-tint:#f0d9ed}\n.chem-book .semantic-page h2{font-size:23px;color:var(--book-accent);border:2px solid var(--book-accent);border-radius:25px;padding:5px 18px;margin:0 0 18px}\n.chem-book .semantic-page h3{font-size:20px;margin:0 0 8px;padding:6px 10px;background:var(--book-tint);color:var(--book-accent)}\n.chem-book .semantic-page p{margin:6px 0}\n.chem-book .book-question,.chem-book .book-note{border:1.5px solid var(--book-accent);border-radius:12px;padding:12px;margin:15px 0;break-inside:avoid}\n.chem-book .book-note{background:color-mix(in srgb,var(--book-tint) 35%,white)}\n.chem-book .book-math{font:20px/1.65 Georgia,serif;text-align:left;margin:8px 0}\n.chem-book .book-two-column{display:grid;grid-template-columns:1fr 1fr;gap:20px}\n.chem-book .book-two-column>section+section{border-right:1.5px solid var(--book-accent);padding-right:14px}\n.chem-book .semantic-page th{background:var(--book-tint);color:var(--book-accent)}\n.chem-book .source-energy-graph{position:relative;width:340px;max-width:100%;height:250px;border:8px solid var(--chem-source-line-2d8190,#2d8190);border-top:0;border-radius:0 0 20px 20px;background:white;font:19px/1.4 Cairo;direction:rtl}\n.chem-book .source-energy-graph>b{position:absolute;top:-25px;right:0;width:100%;font-size:16px;color:var(--chem-source-ink-b43d42,#b43d42);text-align:center}\n.chem-book .graph-axis{position:absolute;left:15px;top:35px;height:170px;border-left:8px solid var(--chem-source-line-29768a,#29768a);writing-mode:vertical-rl;transform:rotate(180deg);padding-left:6px;color:var(--chem-source-ink-b43d42,#b43d42);font-weight:700}\n.chem-book .graph-top,.chem-book .graph-bottom{position:absolute;left:65px;background:var(--chem-source-fill-d8edf0,#d8edf0);padding:2px 8px;font-size:19px}\n.chem-book .graph-top{top:20px}\n.chem-book .graph-bottom{bottom:20px}\n.chem-book .graph-change{position:absolute;right:35px;top:65px;font:22px Georgia}\n.chem-book .graph-arrow{position:absolute;left:90px;top:52px;font:110px/1 Georgia;color:var(--chem-source-ink-c62f43,#c62f43)}\n.chem-book .graph-side{position:absolute;right:35px;bottom:20px;font:70px/1 Georgia;color:var(--chem-source-ink-c62f43,#c62f43)}\n.chem-book .paper .book-ice td{border:0;text-align:center;padding:2px 6px;font:19px/1.4 Georgia,serif}\n.chem-book .paper .book-ice{margin:6px 0;direction:ltr}\n\n.chem-book{font-family:Cairo,Arial,sans-serif;color:var(--chem-source-ink-111111,#111);background:white}.chem-book .chem-page{position:relative;width:100%;margin:0 auto 24px;overflow:hidden;background:white}.chem-book .paper{position:absolute;top:0;right:0;transform-origin:top right;height:auto;min-height:1263px;overflow:visible}.chem-book .chem-sup{vertical-align:super;font-size:.75em;line-height:0}.chem-book .chem-sub{vertical-align:sub;font-size:.75em;line-height:0}.chem-book .chem-page-label{font:14px Cairo;color:var(--chem-source-ink-666666,#666);text-align:center;padding:8px;border-top:1px solid var(--chem-source-line-dddddd,#ddd)}\n\n/* Reusable chemistry components: edit these shared tokens and rules. */\n.chem-book{--chem-accent:var(--chem-accent-1);--chem-tint:#f1dced;--chem-ink:#151215}\n.chem-book.chem-chapter-2{--chem-accent:var(--chem-accent-2);--chem-tint:#d8edf0}\n.chem-book.chem-chapter-3{--chem-accent:var(--chem-accent-3);--chem-tint:#eaf0dd}\n.chem-book.chem-chapter-4{--chem-accent:var(--chem-accent-4);--chem-tint:#f4dfe2}\n.chem-book .chem-card{margin:18px 0;padding:20px;border:1.5px solid var(--chem-accent);border-radius:16px;background:color-mix(in srgb,var(--chem-tint) 20%,white);color:var(--chem-ink);font:18px/1.9 Cairo,Arial,sans-serif;overflow-wrap:anywhere}\n.chem-book .chem-card h3,.chem-book .chem-section-title{color:var(--chem-accent);font-weight:700;margin:0 0 12px}\n.chem-book .chem-card p{margin:6px 0;white-space:pre-wrap}\n.chem-book .chem-note{border-inline-start-width:6px;background:color-mix(in srgb,var(--chem-tint) 45%,white)}\n.chem-book .chem-answer{border-top:1px solid var(--chem-accent);margin-top:14px;padding-top:12px}\n.chem-book .chem-equation{font:22px/1.8 Georgia,serif;text-align:center;white-space:pre-wrap;overflow-x:auto}\n.chem-book .chem-table-scroll{overflow-x:auto}\n.chem-book .chem-table table{width:100%;border-collapse:collapse;table-layout:fixed}\n.chem-book .chem-table th,.chem-book .chem-table td{padding:12px;border:1px solid var(--chem-accent);vertical-align:top;white-space:pre-wrap;overflow-wrap:anywhere}\n.chem-book .chem-table th{background:var(--chem-tint);color:var(--chem-accent)}\n.chem-book .chem-section-title{font:700 24px/1.8 Cairo;padding:12px;border-bottom:2px solid var(--chem-accent)}\n\n/* Global source-page colors: these also control imported table styles. */\n.chem-book{--chem-accent-1:#88298d;--chem-accent-2:#287688;--chem-accent-3:#698b32;--chem-accent-4:#8c2935;--chem-tint-1:#dab1d5;--chem-tint-2:#d8ecef;--chem-tint-3:#e5edce;--chem-tint-4:#f0d9dc;}\n\n/* Complete component library: uses the selected book chapter palette. */\n.chem-book{--chem-accent:var(--chem-accent-1);--chem-tint:var(--chem-tint-1)}\n.chem-book.chem-chapter-2{--chem-accent:var(--chem-accent-2);--chem-tint:var(--chem-tint-2)}\n.chem-book.chem-chapter-3{--chem-accent:var(--chem-accent-3);--chem-tint:var(--chem-tint-3)}\n.chem-book.chem-chapter-4{--chem-accent:var(--chem-accent-4);--chem-tint:var(--chem-tint-4)}\n.chem-book .chem-hero{margin:20px 0;padding:35px 24px;border:2px solid var(--chem-accent);border-radius:28px 0 28px 0;background:var(--chem-tint);color:var(--chem-accent);text-align:center;font-family:Cairo,Arial,sans-serif}\n.chem-book .chem-hero h1{font-size:32px;font-weight:800;line-height:1.7;margin:8px 0}\n.chem-book .chem-hero small{font-size:16px}\n.chem-book .chem-intro,.chem-book .chem-summary{border-top:5px solid var(--chem-accent)}\n.chem-book .chem-definition{border-inline-start:6px solid var(--chem-accent)}\n.chem-book .chem-warning{border-style:dashed;background:color-mix(in srgb,var(--chem-tint) 65%,white)}\n.chem-book .chem-exam{display:inline-block;margin-inline-start:12px;border:1px solid var(--chem-accent);padding:2px 8px;border-radius:6px;font-size:12px;vertical-align:middle}\n.chem-book details.chem-question summary{cursor:pointer}\n.chem-book .chem-steps{list-style:decimal;margin:0;padding-inline-start:30px}\n.chem-book .chem-steps li{padding:7px 5px;border-bottom:1px solid color-mix(in srgb,var(--chem-accent) 20%,transparent)}\n.chem-book .chem-relations{display:grid;gap:12px}\n.chem-book .chem-relation{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;text-align:center}\n.chem-book .chem-relation strong{padding:10px 18px;border:1px solid var(--chem-accent);border-radius:10px;background:var(--chem-tint)}\n.chem-book .chem-relation span{color:var(--chem-accent)}\n.chem-book .chem-figure img{display:block;max-width:100%;height:auto;max-height:600px;object-fit:contain;margin:0 auto 12px}\n.chem-book .chem-figure figcaption{text-align:center}\n\n/* Shared reading shell. Source geometry remains intact inside the centered canvas. */\n.lesson-custom-scope .chem-book,.lesson-custom-scope .chem-book *{font-family:var(--chem-reading-font)!important}\n.lesson-custom-scope .chem-book .math,.lesson-custom-scope .chem-book .math *,.lesson-custom-scope .chem-book .book-math,.lesson-custom-scope .chem-book .book-math *,.lesson-custom-scope .chem-book .chem-equation,.lesson-custom-scope .chem-book .chem-equation *,.lesson-custom-scope .chem-book .equations,.lesson-custom-scope .chem-book .equations *{font-family:Georgia,'Amiri',serif!important}\n.chem-book{--chem-reading-font:'Cairo',Tahoma,Arial,sans-serif;--chem-surface:#fffdfa;--chem-panel:#ffffffb8;--chem-ink:#282532;--chem-line:color-mix(in srgb,var(--chem-accent) 27%,transparent);padding:24px 12px;background-color:var(--chem-source-fill-faf7fc,#faf7fc);background-image:radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--chem-accent) 10%,transparent) 1px,transparent 1.5px);background-size:28px 28px;color:var(--chem-ink);border-radius:22px;font-family:var(--chem-reading-font)}\n.dark .chem-book,[data-theme=\"dark\"] .chem-book{--chem-surface:#19212d;--chem-panel:#202b38b8;--chem-ink:#edf0f5;--chem-line:#627084;--chem-accent-1:#dfa9e3;--chem-accent-2:#8dd1df;--chem-accent-3:#b8d98c;--chem-accent-4:#edabb5;--chem-tint-1:#403047;--chem-tint-2:#233d46;--chem-tint-3:#35412b;--chem-tint-4:#453039;background-color:var(--chem-source-fill-111923,#111923);color:var(--chem-ink);color-scheme:dark}\n.chem-book .chem-page{max-width:893px;margin-inline:auto;background:var(--chem-surface);border:1px solid var(--chem-line);border-radius:16px;box-shadow:0 5px 22px #0000000c}\n.chem-book .paper{background:var(--chem-surface);color:var(--chem-ink);font-family:var(--chem-reading-font)}\n.chem-book .chem-page-label{display:flex;align-items:center;justify-content:center;gap:12px;max-width:893px;margin:0 auto 28px;padding:6px 0 12px;border:0;color:var(--chem-accent);font:600 15px/1.8 var(--chem-reading-font)}\n.chem-book .chem-page-label:before,.chem-book .chem-page-label:after{content:\"\";height:1px;flex:1;background:var(--chem-line)}\n.chem-book .chem-page-label span{display:grid;place-items:center;min-width:48px;min-height:48px;padding:6px 14px;background:var(--chem-accent);color:var(--chem-surface);border:4px double var(--chem-surface);outline:1px solid var(--chem-accent);border-radius:50%}\n.chem-book .chem-book-header{max-width:893px;margin:0 auto 26px;padding:28px 24px;text-align:center;color:var(--chem-accent);background:var(--chem-panel);border:1px solid var(--chem-line);border-top:5px solid var(--chem-accent);border-radius:24px 24px 12px 12px;font-family:var(--chem-reading-font)}\n.chem-book .chem-book-header small{display:block;font-size:14px;letter-spacing:.02em}\n.chem-book .chem-book-header h1{margin:6px 0;font-size:28px;line-height:1.7;font-weight:800}\n.chem-book .chem-card,.chem-book .chem-hero{max-width:893px;margin-inline:auto;background:var(--chem-panel);color:var(--chem-ink);backdrop-filter:blur(12px)}\n.chem-book .chem-card,.chem-book .native-block,.chem-book .semantic-page{font-family:var(--chem-reading-font)}\n.chem-book .semantic-page{--book-tint:var(--chem-tint)}\n.chem-book .book-note,.chem-book .definition,.chem-book .two-columns .pink-box{background:var(--chem-panel)}\n.chem-book .chem-page table,.chem-book .chem-table table{background:var(--chem-panel);color:var(--chem-ink);border-collapse:collapse}\n.chem-book .paper td,.chem-book .paper th,.chem-book .chem-table td,.chem-book .chem-table th{border-color:var(--chem-line)}\n.chem-book .paper th,.chem-book .chem-table th{background:var(--chem-tint);color:var(--chem-accent)}\n.chem-book .paper table:not(.book-ice) tr:first-child>td{background:var(--chem-tint);color:var(--chem-accent);font-weight:700}\n.chem-book .paper tbody tr:nth-child(even){background:color-mix(in srgb,var(--chem-tint) 20%,transparent)}\n.chem-book .paper .book-math,.chem-book .paper .math,.chem-book .paper .solution,.chem-book .paper .equations{color:var(--chem-ink)}\n@media(max-width:600px){.chem-book{padding:12px 4px;border-radius:12px}.chem-book .chem-book-header{padding:18px 12px}.chem-book .chem-book-header h1{font-size:22px}.chem-book .chem-page-label span{min-width:40px;min-height:40px}}\n\n.chem-book .ci050e5e03f9b0{color:red;}\n.chem-book .ci097577e527aa{font-size:20px; color:blue;}\n.chem-book .ci0b14e49bd292{border:2px solid var(--chem-accent);background:var(--chem-tint);padding:15px;border-radius:15px;margin-bottom:15px;}\n.chem-book .ci0b5d1b90c15c{position:absolute;left:65px;top:85px;width:760px;direction:rtl;font-family:Cairo,Arial,sans-serif;}\n.chem-book .ci0dca13ac863a{border:2px solid var(--chem-accent);border-radius:10px;padding:10px;margin-bottom:20px;}\n.chem-book .ci0fde93eb6da1{margin-right:15px;color:red;}\n.chem-book .ci18e06d337109{direction:ltr;text-align:right;font-size:18px;;unicode-bidi:isolate}\n.chem-book .ci2a7179382256{direction:rtl; font-family:Cairo;}\n.chem-book .ci2d554d93d58d{border-bottom:1px solid black;}\n.chem-book .ci38f80bce7289{text-align:center;font-size:20px;margin-bottom:10px;direction:ltr;;unicode-bidi:isolate}\n.chem-book .ci3a80ed1ec77e{margin-right:10px;font-size:20px;direction:ltr;;unicode-bidi:isolate}\n.chem-book .ci3c4a3d440074{margin-bottom:20px;}\n.chem-book .ci3c4c05f8ac92{position:absolute; left:65px; top:85px; width:825px; height:1180px; direction:rtl; font-family:Cairo,Arial,sans-serif;}\n.chem-book .ci3c69e03012db{font-size:22px;;unicode-bidi:isolate}\n.chem-book .ci43175e430e0e{font-size:20px; margin-bottom:5px;}\n.chem-book .ci4363d33dfae7{border:1px solid var(--chem-accent);padding:10px;margin-bottom:10px;text-align:center;direction:ltr;;unicode-bidi:isolate}\n.chem-book .ci45d2084d3832{font-size:18px;;unicode-bidi:isolate}\n.chem-book .ci4952804135f0{position:absolute; left:0px; top:0px; width:100%; padding:10px; border:2px solid var(--chem-accent); border-radius:10px; background-color:var(--chem-source-fill-fdfdfd,#fdfdfd);}\n.chem-book .ci4cec29d978bf{font-weight:bold;font-size:20px;margin-bottom:10px;color:var(--chem-accent);}\n.chem-book .ci56343f62c147{background:var(--chem-tint);padding:5px 10px;display:inline-block;border-radius:5px;font-weight:bold;}\n.chem-book .ci579d741caa5b{position:absolute; left:0px; top:750px; width:100%; padding:10px; border:2px solid var(--chem-accent); border-radius:15px; background-color:var(--chem-source-fill-fdfdfd,#fdfdfd);}\n.chem-book .ci5ba52fe9c749{position:absolute;left:10px;bottom:10px;width:60px;}\n.chem-book .ci60e5bd415bc0{font-weight:bold; font-size:20px; margin-bottom:5px;}\n.chem-book .ci639ea2ef0a79{position:absolute;left:65px;top:85px;width:760px;font-family:Cairo,Arial,sans-serif;direction:rtl;}\n.chem-book .ci6b8e36a09172{direction:ltr;text-align:center;font-size:18px;margin:10px 0;;unicode-bidi:isolate}\n.chem-book .ci6e316065bbdf{direction:ltr; text-align:left; font-size:20px; margin-bottom:10px;;unicode-bidi:isolate}\n.chem-book .ci701395d6ae5c{background:var(--chem-tint);padding:5px 10px;display:inline-block;border-radius:5px;font-weight:bold;margin-bottom:10px;}\n.chem-book .ci7601aef51b18{font-size:19px;}\n.chem-book .ci7f7994816c7d{font-size:20px; margin-bottom:10px;}\n.chem-book .ci81d85512b5f6{background:var(--chem-accent);color:var(--chem-surface);padding:5px 10px;display:inline-block;border-radius:5px;font-weight:bold;}\n.chem-book .ci89d530615e39{font-size:19px;margin-bottom:10px;}\n.chem-book .ci8af8df794e1f{position:absolute; left:0px; top:450px; width:100%; padding:10px; border:2px solid var(--chem-accent); border-radius:10px; background-color:var(--chem-tint);}\n.chem-book .ci8d5216260b59{position:absolute; left:0px; top:680px; width:100%; padding:10px; border:2px solid var(--chem-accent); border-radius:10px; background-color:var(--chem-source-fill-fdfdfd,#fdfdfd);}\n.chem-book .ci91b13dfe835a{background:white;padding:2px 10px;border-radius:5px;}\n.chem-book .ci93f2aa033b5d{position:absolute; left:0px; top:560px; width:100%; padding:10px; border:2px solid var(--chem-accent); border-radius:10px; background-color:var(--chem-tint);}\n.chem-book .ci9478cb6d6ee9{color:var(--chem-accent); font-weight:bold; font-size:22px; margin-bottom:10px;}\n.chem-book .ci950e7b854a30{font-weight:bold;font-size:20px;margin-bottom:5px;}\n.chem-book .ci951d9adfb00a{direction:ltr; text-align:left; font-size:20px; margin-bottom:10px;}\n.chem-book .ciaa145bc9f96d{border:2px solid var(--chem-accent);border-radius:10px;padding:10px;margin-bottom:20px;position:relative;}\n.chem-book .cib16730a7b467{display:flex;align-items:center;margin-bottom:10px;}\n.chem-book .cib40605b29914{font-size:20px; margin-bottom:10px; color:var(--chem-accent);}\n.chem-book .cib523203bb375{font-size:19px;margin-bottom:15px;direction:ltr;text-align:center;}\n.chem-book .cib5eafd1aa05c{font-size:19px;line-height:1.6;}\n.chem-book .cibf9d57d795a3{font-size:20px;}\n.chem-book .cic21a98ec6e4e{display:flex;align-items:center;margin-bottom:10px;;unicode-bidi:isolate}\n.chem-book .cicee10f0bc61a{display:inline-block;vertical-align:middle;text-align:center;}\n.chem-book .cid0b501b7cf8c{display:inline-block;vertical-align:middle;text-align:center;direction:ltr;}\n.chem-book .cid23a37df336a{direction:ltr; text-align:center; font-size:20px; margin-bottom:10px;;unicode-bidi:isolate}\n.chem-book .cid437124283e3{color:var(--chem-accent);font-size:24px;font-weight:bold;}\n.chem-book .cid44c6a94ec7b{font-size:19px;margin:10px 0;}\n.chem-book .cid64c8cb3359e{font-size:18px;}\n.chem-book .cid838f2d05230{border:2px solid var(--chem-accent);padding:15px;border-radius:15px;position:relative;}\n.chem-book .ciddb7bd4b5ee0{margin-right:10px;font-size:20px;}\n.chem-book .cie72f0a4344b6{direction:ltr; text-align:center; font-size:20px; margin-bottom:10px; border:1px solid var(--chem-source-line-000000,#000); padding:5px; display:inline-block;;unicode-bidi:isolate}\n.chem-book .cieb04e246fa01{font-size:20px;color:var(--chem-accent);text-align:center;margin-bottom:20px;}\n.chem-book .cief1e7e7626f6{font-size:20px; color:red;}\n.chem-book .cif536a6c888ed{font-weight:bold; font-size:20px; margin-bottom:5px; color:var(--chem-accent);}\n.chem-book .cif866cf9ad590{color:red;font-weight:bold;}\n.dark .chem-book,[data-theme=\"dark\"] .chem-book{--chem-source-fill-e9e9ed:color-mix(in srgb,#e9e9ed 12%,#19212d);--chem-source-ink-111111:color-mix(in srgb,#111111 35%,#f3f5fa);--chem-source-fill-ffffff:color-mix(in srgb,#ffffff 12%,#19212d);--chem-source-line-8b308c:color-mix(in srgb,#8b308c 35%,#93a1b5);--chem-source-fill-822381:color-mix(in srgb,#822381 50%,#19212d);--chem-source-ink-555555:color-mix(in srgb,#555555 35%,#f3f5fa);--chem-source-fill-4b0c67:color-mix(in srgb,#4b0c67 50%,#19212d);--chem-source-fill-731580:color-mix(in srgb,#731580 50%,#19212d);--chem-source-ink-6d226f:color-mix(in srgb,#6d226f 35%,#f3f5fa);--chem-source-fill-fafafa:color-mix(in srgb,#fafafa 12%,#19212d);--chem-source-fill-f2f2f2:color-mix(in srgb,#f2f2f2 12%,#19212d);--chem-source-line-b481b7:color-mix(in srgb,#b481b7 35%,#93a1b5);--chem-source-line-43135f:color-mix(in srgb,#43135f 35%,#93a1b5);--chem-source-line-bd8dbd:color-mix(in srgb,#bd8dbd 35%,#93a1b5);--chem-source-line-111111:color-mix(in srgb,#111111 35%,#93a1b5);--chem-source-fill-111111:color-mix(in srgb,#111111 50%,#19212d);--chem-source-line-a965ac:color-mix(in srgb,#a965ac 35%,#93a1b5);--chem-source-ink-8d278d:color-mix(in srgb,#8d278d 35%,#f3f5fa);--chem-source-line-9b459e:color-mix(in srgb,#9b459e 35%,#93a1b5);--chem-source-ink-245a99:color-mix(in srgb,#245a99 35%,#f3f5fa);--chem-source-fill-8b278d:color-mix(in srgb,#8b278d 50%,#19212d);--chem-source-line-973492:color-mix(in srgb,#973492 35%,#93a1b5);--chem-source-ink-c83247:color-mix(in srgb,#c83247 35%,#f3f5fa);--chem-source-fill-f2f3f6:color-mix(in srgb,#f2f3f6 12%,#19212d);--chem-source-fill-e4e6ed:color-mix(in srgb,#e4e6ed 12%,#19212d);--chem-source-line-8d8d98:color-mix(in srgb,#8d8d98 35%,#93a1b5);--chem-source-line-c7cad2:color-mix(in srgb,#c7cad2 35%,#93a1b5);--chem-source-line-b183b3:color-mix(in srgb,#b183b3 35%,#93a1b5);--chem-source-ink-74307c:color-mix(in srgb,#74307c 35%,#f3f5fa);--chem-source-line-74307c:color-mix(in srgb,#74307c 35%,#93a1b5);--chem-source-ink-77267f:color-mix(in srgb,#77267f 35%,#f3f5fa);--chem-source-line-ab78ac:color-mix(in srgb,#ab78ac 35%,#93a1b5);--chem-source-ink-c24445:color-mix(in srgb,#c24445 35%,#f3f5fa);--chem-source-ink-892887:color-mix(in srgb,#892887 35%,#f3f5fa);--chem-source-ink-569566:color-mix(in srgb,#569566 35%,#f3f5fa);--chem-source-fill-8a278c:color-mix(in srgb,#8a278c 50%,#19212d);--chem-source-ink-ffffff:#ffffff;--chem-source-line-943d96:color-mix(in srgb,#943d96 35%,#93a1b5);--chem-source-ink-8b288b:color-mix(in srgb,#8b288b 35%,#f3f5fa);--chem-source-line-8b288b:color-mix(in srgb,#8b288b 35%,#93a1b5);--chem-source-line-29272b:color-mix(in srgb,#29272b 35%,#93a1b5);--chem-source-line-b687ba:color-mix(in srgb,#b687ba 35%,#93a1b5);--chem-source-fill-8b288b:color-mix(in srgb,#8b288b 50%,#19212d);--chem-source-ink-76237a:color-mix(in srgb,#76237a 35%,#f3f5fa);--chem-source-line-dfcddd:color-mix(in srgb,#dfcddd 35%,#93a1b5);--chem-source-ink-3f348f:color-mix(in srgb,#3f348f 35%,#f3f5fa);--chem-source-ink-c86629:color-mix(in srgb,#c86629 35%,#f3f5fa);--chem-source-fill-d6abd0:color-mix(in srgb,#d6abd0 12%,#19212d);--chem-source-line-9c3b9b:color-mix(in srgb,#9c3b9b 35%,#93a1b5);--chem-source-line-9d4a9e:color-mix(in srgb,#9d4a9e 35%,#93a1b5);--chem-source-ink-312370:color-mix(in srgb,#312370 35%,#f3f5fa);--chem-source-line-9e6ba1:color-mix(in srgb,#9e6ba1 35%,#93a1b5);--chem-source-ink-932c91:color-mix(in srgb,#932c91 35%,#f3f5fa);--chem-source-fill-ededf1:color-mix(in srgb,#ededf1 12%,#19212d);--chem-source-ink-29232e:color-mix(in srgb,#29232e 35%,#f3f5fa);--chem-source-ink-242028:color-mix(in srgb,#242028 35%,#f3f5fa);--chem-source-ink-255467:color-mix(in srgb,#255467 35%,#f3f5fa);--chem-source-ink-263787:color-mix(in srgb,#263787 35%,#f3f5fa);--chem-source-ink-ca3447:color-mix(in srgb,#ca3447 35%,#f3f5fa);--chem-source-ink-27758b:color-mix(in srgb,#27758b 35%,#f3f5fa);--chem-source-ink-c53d48:color-mix(in srgb,#c53d48 35%,#f3f5fa);--chem-source-line-98328e:color-mix(in srgb,#98328e 35%,#93a1b5);--chem-source-fill-8c298b:color-mix(in srgb,#8c298b 50%,#19212d);--chem-source-fill-ead0e6:color-mix(in srgb,#ead0e6 12%,#19212d);--chem-source-ink-16121a:color-mix(in srgb,#16121a 35%,#f3f5fa);--chem-source-ink-22506d:color-mix(in srgb,#22506d 35%,#f3f5fa);--chem-source-ink-c13d4b:color-mix(in srgb,#c13d4b 35%,#f3f5fa);--chem-source-ink-bc3046:color-mix(in srgb,#bc3046 35%,#f3f5fa);--chem-source-ink-918394:color-mix(in srgb,#918394 35%,#f3f5fa);--chem-source-line-2b8cab:color-mix(in srgb,#2b8cab 35%,#93a1b5);--chem-source-line-69ad79:color-mix(in srgb,#69ad79 35%,#93a1b5);--chem-source-line-af9cae:color-mix(in srgb,#af9cae 35%,#93a1b5);--chem-source-line-e0d2e2:color-mix(in srgb,#e0d2e2 35%,#93a1b5);--chem-source-line-2d8190:color-mix(in srgb,#2d8190 35%,#93a1b5);--chem-source-ink-b43d42:color-mix(in srgb,#b43d42 35%,#f3f5fa);--chem-source-line-29768a:color-mix(in srgb,#29768a 35%,#93a1b5);--chem-source-fill-d8edf0:color-mix(in srgb,#d8edf0 12%,#19212d);--chem-source-ink-c62f43:color-mix(in srgb,#c62f43 35%,#f3f5fa);--chem-source-ink-666666:color-mix(in srgb,#666666 35%,#f3f5fa);--chem-source-line-dddddd:color-mix(in srgb,#dddddd 35%,#93a1b5);--chem-source-fill-faf7fc:color-mix(in srgb,#faf7fc 12%,#19212d);--chem-source-fill-111923:color-mix(in srgb,#111923 50%,#19212d);--chem-source-fill-fdfdfd:color-mix(in srgb,#fdfdfd 12%,#19212d);--chem-source-line-000000:color-mix(in srgb,#000000 35%,#93a1b5)}",
+      "themeVersion": 2,
+      "pageCss": ".chem-book .ci050e5e03f9b0{color:red;}\n.chem-book .ci097577e527aa{font-size:20px; color:blue;}\n.chem-book .ci0b14e49bd292{border:2px solid #698b32;background:#e5edce;padding:15px;border-radius:15px;margin-bottom:15px;}\n.chem-book .ci0b5d1b90c15c{position:absolute;left:65px;top:85px;width:760px;direction:rtl;font-family:Cairo,Arial,sans-serif;}\n.chem-book .ci0dca13ac863a{border:2px solid #698b32;border-radius:10px;padding:10px;margin-bottom:20px;}\n.chem-book .ci0fde93eb6da1{margin-right:15px;color:red;}\n.chem-book .ci18e06d337109{direction:ltr;text-align:right;font-size:18px;;unicode-bidi:isolate}\n.chem-book .ci2a7179382256{direction:rtl; font-family:Cairo;}\n.chem-book .ci2d554d93d58d{border-bottom:1px solid black;}\n.chem-book .ci38f80bce7289{text-align:center;font-size:20px;margin-bottom:10px;direction:ltr;;unicode-bidi:isolate}\n.chem-book .ci3a80ed1ec77e{margin-right:10px;font-size:20px;direction:ltr;;unicode-bidi:isolate}\n.chem-book .ci3c4a3d440074{margin-bottom:20px;}\n.chem-book .ci3c4c05f8ac92{position:absolute; left:65px; top:85px; width:825px; height:1180px; direction:rtl; font-family:Cairo,Arial,sans-serif;}\n.chem-book .ci3c69e03012db{font-size:22px;;unicode-bidi:isolate}\n.chem-book .ci43175e430e0e{font-size:20px; margin-bottom:5px;}\n.chem-book .ci4363d33dfae7{border:1px solid #698b32;padding:10px;margin-bottom:10px;text-align:center;direction:ltr;;unicode-bidi:isolate}\n.chem-book .ci45d2084d3832{font-size:18px;;unicode-bidi:isolate}\n.chem-book .ci4952804135f0{position:absolute; left:0px; top:0px; width:100%; padding:10px; border:2px solid #698b32; border-radius:10px; background-color:#fdfdfd;}\n.chem-book .ci4cec29d978bf{font-weight:bold;font-size:20px;margin-bottom:10px;color:#698b32;}\n.chem-book .ci56343f62c147{background:#e5edce;padding:5px 10px;display:inline-block;border-radius:5px;font-weight:bold;}\n.chem-book .ci579d741caa5b{position:absolute; left:0px; top:750px; width:100%; padding:10px; border:2px solid #698b32; border-radius:15px; background-color:#fdfdfd;}\n.chem-book .ci5ba52fe9c749{position:absolute;left:10px;bottom:10px;width:60px;}\n.chem-book .ci60e5bd415bc0{font-weight:bold; font-size:20px; margin-bottom:5px;}\n.chem-book .ci639ea2ef0a79{position:absolute;left:65px;top:85px;width:760px;font-family:Cairo,Arial,sans-serif;direction:rtl;}\n.chem-book .ci6b8e36a09172{direction:ltr;text-align:center;font-size:18px;margin:10px 0;;unicode-bidi:isolate}\n.chem-book .ci6e316065bbdf{direction:ltr; text-align:left; font-size:20px; margin-bottom:10px;;unicode-bidi:isolate}\n.chem-book .ci701395d6ae5c{background:#e5edce;padding:5px 10px;display:inline-block;border-radius:5px;font-weight:bold;margin-bottom:10px;}\n.chem-book .ci7601aef51b18{font-size:19px;}\n.chem-book .ci7f7994816c7d{font-size:20px; margin-bottom:10px;}\n.chem-book .ci81d85512b5f6{background:#698b32;color:white;padding:5px 10px;display:inline-block;border-radius:5px;font-weight:bold;}\n.chem-book .ci89d530615e39{font-size:19px;margin-bottom:10px;}\n.chem-book .ci8af8df794e1f{position:absolute; left:0px; top:450px; width:100%; padding:10px; border:2px solid #698b32; border-radius:10px; background-color:#e5edce;}\n.chem-book .ci8d5216260b59{position:absolute; left:0px; top:680px; width:100%; padding:10px; border:2px solid #698b32; border-radius:10px; background-color:#fdfdfd;}\n.chem-book .ci91b13dfe835a{background:white;padding:2px 10px;border-radius:5px;}\n.chem-book .ci93f2aa033b5d{position:absolute; left:0px; top:560px; width:100%; padding:10px; border:2px solid #698b32; border-radius:10px; background-color:#e5edce;}\n.chem-book .ci9478cb6d6ee9{color:#698b32; font-weight:bold; font-size:22px; margin-bottom:10px;}\n.chem-book .ci950e7b854a30{font-weight:bold;font-size:20px;margin-bottom:5px;}\n.chem-book .ci951d9adfb00a{direction:ltr; text-align:left; font-size:20px; margin-bottom:10px;}\n.chem-book .ciaa145bc9f96d{border:2px solid #698b32;border-radius:10px;padding:10px;margin-bottom:20px;position:relative;}\n.chem-book .cib16730a7b467{display:flex;align-items:center;margin-bottom:10px;}\n.chem-book .cib40605b29914{font-size:20px; margin-bottom:10px; color:#287688;}\n.chem-book .cib523203bb375{font-size:19px;margin-bottom:15px;direction:ltr;text-align:center;}\n.chem-book .cib5eafd1aa05c{font-size:19px;line-height:1.6;}\n.chem-book .cibf9d57d795a3{font-size:20px;}\n.chem-book .cic21a98ec6e4e{display:flex;align-items:center;margin-bottom:10px;;unicode-bidi:isolate}\n.chem-book .cicee10f0bc61a{display:inline-block;vertical-align:middle;text-align:center;}\n.chem-book .cid0b501b7cf8c{display:inline-block;vertical-align:middle;text-align:center;direction:ltr;}\n.chem-book .cid23a37df336a{direction:ltr; text-align:center; font-size:20px; margin-bottom:10px;;unicode-bidi:isolate}\n.chem-book .cid437124283e3{color:#698b32;font-size:24px;font-weight:bold;}\n.chem-book .cid44c6a94ec7b{font-size:19px;margin:10px 0;}\n.chem-book .cid64c8cb3359e{font-size:18px;}\n.chem-book .cid838f2d05230{border:2px solid #698b32;padding:15px;border-radius:15px;position:relative;}\n.chem-book .ciddb7bd4b5ee0{margin-right:10px;font-size:20px;}\n.chem-book .cie72f0a4344b6{direction:ltr; text-align:center; font-size:20px; margin-bottom:10px; border:1px solid #000; padding:5px; display:inline-block;;unicode-bidi:isolate}\n.chem-book .cieb04e246fa01{font-size:20px;color:#287688;text-align:center;margin-bottom:20px;}\n.chem-book .cief1e7e7626f6{font-size:20px; color:red;}\n.chem-book .cif536a6c888ed{font-weight:bold; font-size:20px; margin-bottom:5px; color:#698b32;}\n.chem-book .cif866cf9ad590{color:red;font-weight:bold;}",
+      "chemistryChapter": 3,
+      "chemistryTitle": "التأين الذاتي للماء"
+    },
+    "sourceBook": {
+      "subject": "chemistry",
+      "grade": "grade-12",
+      "part": 1,
+      "edition": 2027,
+      "pdfSha256": "148b61f9afea61baf8620ee3a54d741b4d56371827d2adc53c29028adcb3172d",
+      "pdfPages": [
+        129,
+        130,
+        131
+      ],
+      "review": "structural_coverage_checked_not_independently_proofread"
+    }
+  }
+}
