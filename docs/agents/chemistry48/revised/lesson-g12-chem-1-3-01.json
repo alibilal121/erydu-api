@@ -1,0 +1,1920 @@
+{
+  "id": "lesson-g12-chem-1-3-01",
+  "unit_id": "unit-g12-chem-1-3",
+  "code": "ch3-01",
+  "title_ar": "الاتزان الأيوني والمواد الإلكتروليتية",
+  "estimated_minutes": 45,
+  "rank_order": 1,
+  "content": {
+    "version": 1,
+    "blocks": [
+      {
+        "id": "chem-p113",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "lessonText",
+          "sourcePdfPage": 113,
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci177c06d7b60a\">\n  <div class=\"cied3552c6f724\">\n    <h1 class=\"ci18ae233d6265\">@@CHEM_TEXT_0@@</h1>\n    <h2 class=\"cic102dd41a4e3\">@@CHEM_TEXT_1@@</h2>\n    <div class=\"cif21807c1adfd\">@@CHEM_TEXT_2@@</div>\n  </div>\n  <div class=\"ci556cf0f7fa5e\">\n    <img src=\"https://erydu.com/books/chemistry-g12-part1-2027/assets/p113-figure-1.jpg\" class=\"cifeec3be3b58f\">\n  </div>\n  <div class=\"cie3f966d2675d\">@@CHEM_TEXT_3@@</div>\n  <div class=\"cic7f52a1e9469\">@@CHEM_TEXT_4@@</div>\n  <div class=\"cie81a0d560a1e\">\n    <div class=\"ci97f298c449c2\">@@CHEM_TEXT_5@@</div>\n    <div class=\"ci97f298c449c2\">@@CHEM_TEXT_6@@</div>\n    <div class=\"ci97f298c449c2\">@@CHEM_TEXT_7@@</div>\n  </div>\n  <div class=\"cibb7c2525d7f0\">@@CHEM_TEXT_8@@</div>\n  <div class=\"cie964ad60a6ac\">@@CHEM_TEXT_9@@</div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "الفصل الثالث",
+              "kind": "heading"
+            },
+            {
+              "text": "الإتزان الأيوني",
+              "kind": "heading"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "\n    بعض النصائح المهمة حول الفصل الثالث (الإتزان الأيوني)\n  ",
+              "kind": "text"
+            },
+            {
+              "text": "\n    المواضيع التي دائماً تتكرر في الوزاري في هذا الفصل هي:\n  ",
+              "kind": "text"
+            },
+            {
+              "text": "1 مسائل بفر",
+              "kind": "text"
+            },
+            {
+              "text": "2 مسائل الذوبانية",
+              "kind": "text"
+            },
+            {
+              "text": "3 تعاليل التمذوب",
+              "kind": "text"
+            },
+            {
+              "text": "\n    التحلل المائي للاملاح\n  ",
+              "kind": "text"
+            },
+            {
+              "text": "\n    اهم شي تحفظ جدول الالكتروليتات القوية والضعيفة واذا ماحفظته تصير مثل الاطرش بالزفة لأن كلشي ما تعرف تحل بهذا الفصل\n  ",
+              "kind": "text"
+            }
+          ]
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "الفصل الثالث: الاتزان الأيوني والمواد الإلكتروليتية\n\nأهداف التعلم\nبنهاية الدرس تستطيع أن تميّز المواد الإلكتروليتية من غير الإلكتروليتية، وتفسّر الفرق بين الإلكتروليت القوي والضعيف، وتكتب معادلات التفكك أو التأين بصورة صحيحة، وتحسب تراكيز الأيونات في محاليل الإلكتروليتات القوية، وتكتب تعبير ثابت الاتزان للإلكتروليت الضعيف.\n\nسؤال تمهيدي: لماذا يوصل محلول كلوريد الصوديوم الكهرباء بينما لا يوصل محلول السكر الكهرباء بالدرجة نفسها؟ فكّر في الجسيمات الموجودة في كل محلول قبل قراءة الإجابة."
+          }
+        ]
+      },
+      {
+        "id": "chem-p114",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "lessonText",
+          "sourcePdfPage": 114,
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci177c06d7b60a\">\n  <div class=\"ci67f1c9faf6ee\">\n    <img src=\"https://erydu.com/books/chemistry-g12-part1-2027/assets/einstein-heading.png\" class=\"ci4e44048606ad\">\n    <div class=\"cic2462cd3e9db\">\n      <h2 class=\"cif952850eddbf\">@@CHEM_TEXT_0@@</h2>\n      <p class=\"ci6dc319db30bf\">@@CHEM_TEXT_1@@</p>\n    </div>\n  </div>\n  <div class=\"ci0236e2196494\">\n    <div class=\"cifbdea8734b15\">@@CHEM_TEXT_2@@</div>\n    <div class=\"ci898c790c2290\">\n      <h3 class=\"cif952850eddbf\">@@CHEM_TEXT_3@@</h3>\n      <p>@@CHEM_TEXT_4@@</p>\n      <p>@@CHEM_TEXT_5@@</p>\n      <p>@@CHEM_TEXT_6@@</p>\n      <p>@@CHEM_TEXT_7@@</p>\n    </div>\n  </div>\n  <div class=\"ci0236e2196494\">\n    <div class=\"cifbdea8734b15\">@@CHEM_TEXT_8@@</div>\n    <div class=\"ci898c790c2290\">\n      <h3 class=\"cif952850eddbf\">@@CHEM_TEXT_9@@</h3>\n      <p>@@CHEM_TEXT_10@@</p>\n      <p>@@CHEM_TEXT_11@@</p>\n      <p>@@CHEM_TEXT_12@@</p>\n    </div>\n  </div>\n  <div class=\"ci9090423d9c44\">\n    <div class=\"cifbdea8734b15\">@@CHEM_TEXT_13@@</div>\n    <div class=\"ci898c790c2290\">\n      <h3 class=\"cif952850eddbf\">@@CHEM_TEXT_14@@</h3>\n      <p>@@CHEM_TEXT_15@@<span class=\"chem-sup\">@@CHEM_TEXT_16@@</span>@@CHEM_TEXT_17@@<span class=\"chem-sup\">@@CHEM_TEXT_18@@</span>@@CHEM_TEXT_19@@</p>\n    </div>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "ملخص الفصل الثالث",
+              "kind": "heading"
+            },
+            {
+              "text": "تصنف المسائل حسب عدد المواد الموجودة في السؤال :",
+              "kind": "text"
+            },
+            {
+              "text": "1",
+              "kind": "text"
+            },
+            {
+              "text": "مادة واحدة :",
+              "kind": "heading"
+            },
+            {
+              "text": "وتكون اما الكتروليت قوي او الكتروليت ضعيف او ملح",
+              "kind": "text"
+            },
+            {
+              "text": "أ- اذا كانت الكتروليت قوي / يكون تفكك المادة باتجاه واحد ويمكن حساب تراكيز الأيونات من المعادلة مباشرة والالكتروليتات القوية ليس لها ثابت تأين ولا درجة تأين",
+              "kind": "text"
+            },
+            {
+              "text": "ب- اذا كانت الكتروليت ضعيف / يكون الحل (معادلة ، فرضية ، قانون) مع إهمال قيمة X المطروحة",
+              "kind": "text"
+            },
+            {
+              "text": "ج- اذا كانت ملح / اهم شي نعرفة ملح حامضي او ملح قاعدي وكل نوع اله قوانينه تحفظهن وتطبيق مباشر للقانون (نعرفه ملح من اسمه يكون مركب من اسمين مثل كبريتات الامونيوم او خلات الصوديوم)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "مادتين :",
+              "kind": "heading"
+            },
+            {
+              "text": "وتكون اما أيون مشترك او بفر بدون اضافة",
+              "kind": "text"
+            },
+            {
+              "text": "أ- أيون مشترك: اذا طلب بالسؤال ما التأثير نحل حسب ما موجود بالملزمة",
+              "kind": "text"
+            },
+            {
+              "text": "ب- بفر بدون إضافة: نميز نوع البفر (حامض ضعيف وملحه القاعدي او قاعدة ضعيفة وملحها الحامضي) ونكتب القانون الخاص بنوع البفر ونجد المجهول",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "ثلاث مواد :",
+              "kind": "heading"
+            },
+            {
+              "text": "ويكون بفر بوجود اضافة حيث نجد تركيز المادة المضافة بعد الاضافة ثم نعمل لها معادلة تفكك ونجد الـ H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " اذا كان المضاف حامض ونجد OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": " اذا كان المضاف قاعدة ثم نكتب القانون الخاص ببفر مع وجود إضافة",
+              "kind": "text"
+            }
+          ]
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "1. المحاليل والاتزان الأيوني\nالمحلول مزيج متجانس يتكون من مذاب ومذيب. وعندما تذوب مادة أيونية في الماء قد تنفصل إلى أيونات موجبة وسالبة. الاتزان الأيوني هو الاتزان الديناميكي الذي ينشأ في المحلول بين الجسيمات غير المتأينة وأيوناتها، عندما تكون عملية التأين العكسي متزامنتين بالمعدل نفسه.\n\n2. المواد الإلكتروليتية وغير الإلكتروليتية\nالمادة الإلكتروليتية مادة تكوّن أيونات متحركة في محلولها المائي أو في مصهورها، فيمكنها توصيل التيار الكهربائي. من أمثلتها كلوريد الصوديوم المذاب في الماء. أما المادة غير الإلكتروليتية فتذوب جزيئاتها من دون تكوين أيونات بكميات مؤثرة، مثل السكروز (السكر) في الماء، لذلك يكون محلولها ضعيف التوصيل جداً.\n\nتنبيه مفاهيمي: النحاس الصلب موصل إلكتروني، لكنه ليس مثالاً على مادة إلكتروليتية؛ فالتوصيل في الإلكتروليتات ينتج من حركة الأيونات، لا من حركة الإلكترونات في فلز."
+          }
+        ]
+      },
+      {
+        "id": "chem-p115",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "lessonText",
+          "sourcePdfPage": 115,
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci72b204d36a51\">\n  <div class=\"ci4dfcfd969c32\">\n    <div class=\"cic1a50a484b3e\">@@CHEM_TEXT_0@@</div>\n    <p class=\"cibf9d57d795a3\">@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@</p>\n    <div class=\"cic1a50a484b3e\">@@CHEM_TEXT_4@@</div>\n    <p class=\"cibf9d57d795a3\">@@CHEM_TEXT_5@@</p>\n  </div>\n\n  <div class=\"ci0370521dcf5c\">\n    <h2 class=\"ci4d59e368d991\">@@CHEM_TEXT_6@@</h2>\n    <p class=\"cibf9d57d795a3\"><span class=\"cib4b3ebb54012\">@@CHEM_TEXT_7@@</span>@@CHEM_TEXT_8@@</p>\n  </div>\n\n  <div class=\"ci818491aa20f1\">\n    <div class=\"ci6b2d99464681\">@@CHEM_TEXT_9@@</div>\n  </div>\n\n  <div class=\"ci86a5827cbd80\">\n    <h2 class=\"ci4d59e368d991\">@@CHEM_TEXT_10@@</h2>\n    <p class=\"cibf9d57d795a3\">@@CHEM_TEXT_11@@</p>\n  </div>\n\n  <div class=\"ci3dd2a1988580\">@@CHEM_TEXT_12@@</div>\n\n  <div class=\"ci2ed88b8eab77\">\n    <div class=\"ci9a1f867e3bbb\">\n      <div class=\"ci2ae32ff62ec2\">@@CHEM_TEXT_13@@</div>\n      <div class=\"ci0fe7391aa6ea\">@@CHEM_TEXT_14@@</div>\n      <p>@@CHEM_TEXT_15@@</p>\n    </div>\n    <div class=\"ci9a1f867e3bbb\">\n      <div class=\"ci2ae32ff62ec2\">@@CHEM_TEXT_16@@</div>\n      <div class=\"ci0fe7391aa6ea\">@@CHEM_TEXT_17@@</div>\n      <p>@@CHEM_TEXT_18@@</p>\n    </div>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "4. مسائل الذوبانية:",
+              "kind": "text"
+            },
+            {
+              "text": "ونميزها من كلمة ذوبانية او من K",
+              "kind": "text"
+            },
+            {
+              "text": "sp",
+              "kind": "text"
+            },
+            {
+              "text": " والذوبانية هي للاملاح الشحيحة (الكتروليتات ضعيفة) ومقسمة الى 6 اقسام في الملزمة وموضحة بالتفصيل.",
+              "kind": "text"
+            },
+            {
+              "text": "5. مسائل المزج والاضافات:",
+              "kind": "text"
+            },
+            {
+              "text": "تخفيف حامض قوي و قاعدة قوية بالماء.",
+              "kind": "text"
+            },
+            {
+              "text": "الالتزان الأيوني",
+              "kind": "heading"
+            },
+            {
+              "text": "مقدمة:",
+              "kind": "text"
+            },
+            {
+              "text": " تحدث التفاعلات الكيميائية في الغالب في المحاليل ولذلك تعتبر المحاليل مهمة جداً في الكيمياء.",
+              "kind": "text"
+            },
+            {
+              "text": "( 2 - 3 ) المواد الالكتروليتية والمواد غير الالكتروليتية",
+              "kind": "text"
+            },
+            {
+              "text": "المحلول الملحي",
+              "kind": "heading"
+            },
+            {
+              "text": "هو مزيج متجانس ناتج من ذوبان مادة مذابة في المذيب.",
+              "kind": "text"
+            },
+            {
+              "text": "💡 تقسم المواد الى نوعين حسب التوصيل الكهربائي:",
+              "kind": "text"
+            },
+            {
+              "text": "1",
+              "kind": "text"
+            },
+            {
+              "text": "المواد الالكتروليتية:-",
+              "kind": "text"
+            },
+            {
+              "text": "هي المواد التي تكون محاليلها المائية القابلية على التوصيل الكهربائي مثل النحاس",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "المواد غير الالكتروليتية:-",
+              "kind": "text"
+            },
+            {
+              "text": "هي المواد التي ليس لمحاليها المائية القابلية على التوصيل الكهربائي. مثل السكر",
+              "kind": "text"
+            }
+          ]
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "3. خصائص المواد الإلكتروليتية\n• توصل الكهرباء عندما تكون منصهرة أو مذابة في الماء، إذا توفرت أيونات متحركة.\n• يكون المحلول متعادلاً كهربائياً في مجموعه؛ أي إن مجموع الشحنات الموجبة يساوي مجموع الشحنات السالبة، وليس معنى ذلك أن كل أيون متعادل.\n• تنتج عند الذوبان أيونات موجبة وسالبة.\n• تتأثر الموصلية بطبيعة الأيونات وحركيتها، وتركيزها، ودرجة الحرارة.\n\nتقسم الإلكتروليتات بحسب مقدار تكوّن الأيونات إلى:\nأ. إلكتروليت قوي: يتأين أو يتفكك بدرجة كبيرة جداً في الماء، ويُمثّل عادة بسهم أحادي (→). لذلك تُحسب تراكيز الأيونات من المعادلة الموزونة مباشرة.\nب. إلكتروليت ضعيف: يتأين جزئياً فقط، ويبقى جزء من المادة على هيئة جزيئات أو وحدات غير متأينة؛ لذا يُمثّل بسهم اتزان (⇌)، ويُستخدم ثابت التأين ودرجة التأين عند دراسة اتزانه.\n\nلا تخلط بين قوة الإلكتروليت والذوبانية: قوة الإلكتروليت تصف مقدار التأين للجزء المذاب، أما الذوبانية فتصف مقدار ما يذوب. الملح الشحيح الذوبان يعطي أيونات قليلة في الماء بسبب قلة ذوبانه؛ ولا يعني ذلك أن الجزء الذي ذاب لا يتفكك إلى أيونات."
+          }
+        ]
+      },
+      {
+        "id": "chem-p116",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "lessonText",
+          "sourcePdfPage": 116,
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci72b204d36a51\">\n  <div class=\"ci383ece54aeb0\">\n    <div class=\"ci57551f41205e\">@@CHEM_TEXT_0@@</div>\n    <ul class=\"ci0c48b8bfb7bd\">\n      <li class=\"cifffdd52c0865\">@@CHEM_TEXT_1@@</li>\n      <li class=\"cifffdd52c0865\">@@CHEM_TEXT_2@@</li>\n      <li class=\"cifffdd52c0865\">@@CHEM_TEXT_3@@</li>\n      <li class=\"cifffdd52c0865\">@@CHEM_TEXT_4@@<span class=\"ciec74676eedf8\">@@CHEM_TEXT_5@@</span>@@CHEM_TEXT_6@@<span class=\"cie536ba98157a\">@@CHEM_TEXT_7@@</span>@@CHEM_TEXT_8@@<span class=\"ci050e5e03f9b0\">@@CHEM_TEXT_9@@</span>@@CHEM_TEXT_10@@</li>\n    </ul>\n  </div>\n\n  <div class=\"ci0d7c277420c9\">@@CHEM_TEXT_11@@</div>\n\n  <div class=\"ci3dd2a1988580\">@@CHEM_TEXT_12@@</div>\n\n  <div class=\"ci276082c26955\">\n    <div class=\"ci61dbb033261a\">\n      <div class=\"cia79a4b90f5f6\">@@CHEM_TEXT_13@@</div>\n      <p>@@CHEM_TEXT_14@@<span class=\"ci050e5e03f9b0\">@@CHEM_TEXT_15@@</span>@@CHEM_TEXT_16@@<span class=\"ciec74676eedf8\">@@CHEM_TEXT_17@@</span></p>\n    </div>\n    <div class=\"ci61dbb033261a\">\n      <div class=\"cia79a4b90f5f6\">@@CHEM_TEXT_18@@</div>\n      <p>@@CHEM_TEXT_19@@<span class=\"ci050e5e03f9b0\">@@CHEM_TEXT_20@@</span>@@CHEM_TEXT_21@@<span class=\"ciec74676eedf8\">@@CHEM_TEXT_22@@</span></p>\n    </div>\n  </div>\n\n  <table class=\"ci910f73e676da\">\n    <tr>\n      <th class=\"ci9e9ec30b87e2\">@@CHEM_TEXT_23@@</th>\n      <th class=\"ci9e9ec30b87e2\">@@CHEM_TEXT_24@@</th>\n      <th class=\"ci9e9ec30b87e2\">@@CHEM_TEXT_25@@</th>\n    </tr>\n    <tr>\n      <td class=\"ciec88766d28ff\">@@CHEM_TEXT_26@@<br>@@CHEM_TEXT_27@@<span class=\"chem-sub\">@@CHEM_TEXT_28@@</span><br>@@CHEM_TEXT_29@@<br>@@CHEM_TEXT_30@@<br>@@CHEM_TEXT_31@@<span class=\"chem-sub\">@@CHEM_TEXT_32@@</span><br>@@CHEM_TEXT_33@@<span class=\"chem-sub\">@@CHEM_TEXT_34@@</span>@@CHEM_TEXT_35@@<span class=\"chem-sub\">@@CHEM_TEXT_36@@</span></td>\n      <td class=\"ciec88766d28ff\">@@CHEM_TEXT_37@@<br>@@CHEM_TEXT_38@@<br>@@CHEM_TEXT_39@@<span class=\"chem-sub\">@@CHEM_TEXT_40@@</span><br>@@CHEM_TEXT_41@@<span class=\"chem-sub\">@@CHEM_TEXT_42@@</span><br>@@CHEM_TEXT_43@@</td>\n      <td class=\"ciec88766d28ff\">@@CHEM_TEXT_44@@<span class=\"chem-sub\">@@CHEM_TEXT_45@@</span>@@CHEM_TEXT_46@@<br>@@CHEM_TEXT_47@@<br>@@CHEM_TEXT_48@@<span class=\"chem-sub\">@@CHEM_TEXT_49@@</span><br>@@CHEM_TEXT_50@@<span class=\"chem-sub\">@@CHEM_TEXT_51@@</span>@@CHEM_TEXT_52@@<br>@@CHEM_TEXT_53@@<span class=\"chem-sub\">@@CHEM_TEXT_54@@</span>@@CHEM_TEXT_55@@<span class=\"chem-sub\">@@CHEM_TEXT_56@@</span></td>\n    </tr>\n  </table>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "س/ ماهي اهم السمات المميزة للالكتروليتات ؟",
+              "kind": "text"
+            },
+            {
+              "text": "1. قابليتها على التوصيل الكهربائي في حالتها المنصهرة او على شكل محلول.",
+              "kind": "text"
+            },
+            {
+              "text": "2. تكون محاليلها متعادلة كهربائياً حيث تكون محصلة الشحنة لمحاليها = صفر.",
+              "kind": "text"
+            },
+            {
+              "text": "3. عند ذوبانها في الماء تعطي أيونات موجبة وسالبة.",
+              "kind": "text"
+            },
+            {
+              "text": "4. تعتمد قابلية التوصيل الكهربائي للمحلول الالكتروليتي على ",
+              "kind": "text"
+            },
+            {
+              "text": "طبيعة الأيونات",
+              "kind": "text"
+            },
+            {
+              "text": " و",
+              "kind": "text"
+            },
+            {
+              "text": "تركيز الأيونات",
+              "kind": "text"
+            },
+            {
+              "text": " و ",
+              "kind": "text"
+            },
+            {
+              "text": "درجة الحرارة",
+              "kind": "text"
+            },
+            {
+              "text": ".",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظة: يحدث الاتزان الأيوني بين جزيئات المحلول وأيوناته في داخل المحلول.",
+              "kind": "text"
+            },
+            {
+              "text": "تقسم المواد الالكتروليتية الى قسمين:",
+              "kind": "text"
+            },
+            {
+              "text": "الالكتروليتات القوية",
+              "kind": "text"
+            },
+            {
+              "text": "وهي المواد التي تكون محاليلها المائية عالية التوصيل الكهربائي ",
+              "kind": "text"
+            },
+            {
+              "text": "(علل)",
+              "kind": "text"
+            },
+            {
+              "text": " بسبب تفككها التام في محاليلها المائية ",
+              "kind": "text"
+            },
+            {
+              "text": "(→)",
+              "kind": "text"
+            },
+            {
+              "text": "الالكتروليتات الضعيفة",
+              "kind": "text"
+            },
+            {
+              "text": "هي المواد التي تكون محاليلها المائية ضعيفة التوصيل الكهربائي ",
+              "kind": "text"
+            },
+            {
+              "text": "(علل)",
+              "kind": "text"
+            },
+            {
+              "text": " بسبب تفككها الجزئي في محاليلها المائية ",
+              "kind": "text"
+            },
+            {
+              "text": "(⇌)",
+              "kind": "text"
+            },
+            {
+              "text": "حامض قوي",
+              "kind": "cell"
+            },
+            {
+              "text": "قاعدة قوية",
+              "kind": "cell"
+            },
+            {
+              "text": "املاح ذائبة (بعدين نحفظهم)",
+              "kind": "cell"
+            },
+            {
+              "text": "حامض الهيدروكلوريك HCl",
+              "kind": "cell"
+            },
+            {
+              "text": "حامض النتريك HNO",
+              "kind": "cell"
+            },
+            {
+              "text": "3",
+              "kind": "cell"
+            },
+            {
+              "text": "حامض البروميك HBr",
+              "kind": "cell"
+            },
+            {
+              "text": "حامض اليوديك HI",
+              "kind": "cell"
+            },
+            {
+              "text": "حامض البيروكلوريك HClO",
+              "kind": "cell"
+            },
+            {
+              "text": "4",
+              "kind": "cell"
+            },
+            {
+              "text": "حامض الكبريتيك H",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "SO",
+              "kind": "cell"
+            },
+            {
+              "text": "4",
+              "kind": "cell"
+            },
+            {
+              "text": "هيدروكسيد الصوديوم NaOH",
+              "kind": "cell"
+            },
+            {
+              "text": "هيدروكسيد البوتاسيوم KOH",
+              "kind": "cell"
+            },
+            {
+              "text": "هيدروكسيد الكالسيوم Ca(OH)",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "هيدروكسيد الباريوم Ba(OH)",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "هيدروكسيد الروبيديوم RbOH",
+              "kind": "cell"
+            },
+            {
+              "text": "خلات الصوديوم CH",
+              "kind": "cell"
+            },
+            {
+              "text": "3",
+              "kind": "cell"
+            },
+            {
+              "text": "COOH",
+              "kind": "cell"
+            },
+            {
+              "text": "سيانيدالبوتاسيوم KCN",
+              "kind": "cell"
+            },
+            {
+              "text": "نترات الصوديوم NaNO",
+              "kind": "cell"
+            },
+            {
+              "text": "3",
+              "kind": "cell"
+            },
+            {
+              "text": "كلوريد الامونيوم NH",
+              "kind": "cell"
+            },
+            {
+              "text": "4",
+              "kind": "cell"
+            },
+            {
+              "text": "Cl",
+              "kind": "cell"
+            },
+            {
+              "text": "نترات الامونيوم NH",
+              "kind": "cell"
+            },
+            {
+              "text": "4",
+              "kind": "cell"
+            },
+            {
+              "text": "NO",
+              "kind": "cell"
+            },
+            {
+              "text": "3",
+              "kind": "cell"
+            }
+          ]
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "4. أمثلة وتصنيف\nمن الأحماض القوية الشائعة في التصنيف المدرسي: HCl وHBr وHI وHNO₃ وHClO₄. ويُعد التأين الأول لحمض الكبريتيك H₂SO₄ قوياً، أما التأين الثاني لأيون الهيدروجين كبريتات HSO₄⁻ فيُعامل بوصفه اتزاناً.\n\nمن القواعد القوية: NaOH وKOH وRbOH وBa(OH)₂، وكذلك Ca(OH)₂ بالنسبة إلى الجزء الذائب منه. ومن الأملاح الذائبة التي تُعد إلكتروليتات قوية: NaCl وNaNO₃ وKNO₃ وCH₃COONa وNH₄Cl وNH₄NO₃، وكذلك KCN من حيث التصنيف النظري فقط؛ وهو سيانيد شديد السمية ولا يجوز استعماله في نشاط عملي.\n\nمن الأحماض الضعيفة: CH₃COOH (حمض الخليك/الأسيتيك)، HCN، HNO₂، HCOOH (حمض الفورميك)، والفينول C₆H₅OH. ومن القواعد الضعيفة: NH₃ (الأمونيا)، C₆H₅NH₂ (الأنيلين)، C₅H₅N (البيريدين)، وCH₃NH₂ (ميثيل أمين).\n\nأمثلة لأملاح شحيحة الذوبان المذكورة في المنهج: BaSO₄ وPbSO₄ وAgCl وBa(IO₃)₂. تعامل معها في مسائل الذوبانية وثابت حاصل الإذابة Ksp.\n\nسلامة: HCN وأملاح السيانيد مثل KCN مواد شديدة السمية، كما أن بعض الأملاح والمعادن ضارة. ترد صيغها هنا للتصنيف النظري فقط؛ لا تُحضّرها ولا تفتح عبواتها ولا تجرّبها عملياً."
+          }
+        ]
+      },
+      {
+        "id": "chem-p117",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "lessonText",
+          "sourcePdfPage": 117,
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci340e8f050c37\">\n  <div class=\"ci6df98086c063\">@@CHEM_TEXT_0@@</div>\n  <div class=\"ci9f7b95cadd83\">\n    <div class=\"ci9a5aad062924\"><h3 class=\"ci1229c092e8f8\">@@CHEM_TEXT_1@@</h3><div class=\"ci2bf270f05409\">@@CHEM_TEXT_2@@<span class=\"chem-sub\">@@CHEM_TEXT_3@@</span>@@CHEM_TEXT_4@@<br>@@CHEM_TEXT_5@@<br>@@CHEM_TEXT_6@@<span class=\"chem-sub\">@@CHEM_TEXT_7@@</span>@@CHEM_TEXT_8@@<br>@@CHEM_TEXT_9@@<br>@@CHEM_TEXT_10@@<span class=\"chem-sub\">@@CHEM_TEXT_11@@</span>@@CHEM_TEXT_12@@<span class=\"chem-sub\">@@CHEM_TEXT_13@@</span>@@CHEM_TEXT_14@@</div></div>\n    <div class=\"ci9a5aad062924\"><h3 class=\"ci1229c092e8f8\">@@CHEM_TEXT_15@@</h3><div class=\"ci2bf270f05409\">@@CHEM_TEXT_16@@<span class=\"chem-sub\">@@CHEM_TEXT_17@@</span>@@CHEM_TEXT_18@@<br>@@CHEM_TEXT_19@@<span class=\"chem-sub\">@@CHEM_TEXT_20@@</span>@@CHEM_TEXT_21@@<span class=\"chem-sub\">@@CHEM_TEXT_22@@</span>@@CHEM_TEXT_23@@<br>@@CHEM_TEXT_24@@<span class=\"chem-sub\">@@CHEM_TEXT_25@@</span>@@CHEM_TEXT_26@@<span class=\"chem-sub\">@@CHEM_TEXT_27@@</span>@@CHEM_TEXT_28@@<br>@@CHEM_TEXT_29@@<span class=\"chem-sub\">@@CHEM_TEXT_30@@</span>@@CHEM_TEXT_31@@<span class=\"chem-sub\">@@CHEM_TEXT_32@@</span>@@CHEM_TEXT_33@@</div></div>\n    <div class=\"ci9a5aad062924\"><h3 class=\"ci1229c092e8f8\">@@CHEM_TEXT_34@@</h3><div class=\"ci2bf270f05409\">@@CHEM_TEXT_35@@<span class=\"chem-sub\">@@CHEM_TEXT_36@@</span><br>@@CHEM_TEXT_37@@<span class=\"chem-sub\">@@CHEM_TEXT_38@@</span><br>@@CHEM_TEXT_39@@<br>@@CHEM_TEXT_40@@<span class=\"chem-sub\">@@CHEM_TEXT_41@@</span>@@CHEM_TEXT_42@@<span class=\"chem-sub\">@@CHEM_TEXT_43@@</span></div></div>\n  </div>\n  <div class=\"ci75ca553ace45\">\n    <span class=\"ci69afa9c09029\">@@CHEM_TEXT_44@@</span>@@CHEM_TEXT_45@@<span class=\"chem-sup\">@@CHEM_TEXT_46@@</span>@@CHEM_TEXT_47@@<span class=\"chem-sup\">@@CHEM_TEXT_48@@</span>@@CHEM_TEXT_49@@</div>\n  <div class=\"ci0ebeda3eca2b\">\n    <div class=\"ciadcf69fd7da1\"><h3 class=\"ci482e00418b28\">@@CHEM_TEXT_50@@</h3><div dir=\"ltr\" class=\"ci1f21f5f922a2\">@@CHEM_TEXT_51@@<span class=\"chem-sup\">@@CHEM_TEXT_52@@</span>@@CHEM_TEXT_53@@<span class=\"chem-sup\">@@CHEM_TEXT_54@@</span><br>@@CHEM_TEXT_55@@<span class=\"chem-sup\">@@CHEM_TEXT_56@@</span>@@CHEM_TEXT_57@@<span class=\"chem-sup\">@@CHEM_TEXT_58@@</span><br>@@CHEM_TEXT_59@@<span class=\"chem-sub\">@@CHEM_TEXT_60@@</span>@@CHEM_TEXT_61@@<span class=\"chem-sup\">@@CHEM_TEXT_62@@</span>@@CHEM_TEXT_63@@<span class=\"chem-sup\">@@CHEM_TEXT_64@@</span><br>@@CHEM_TEXT_65@@<span class=\"chem-sub\">@@CHEM_TEXT_66@@</span>@@CHEM_TEXT_67@@<span class=\"chem-sup\">@@CHEM_TEXT_68@@</span>@@CHEM_TEXT_69@@<span class=\"chem-sup\">@@CHEM_TEXT_70@@</span><br>@@CHEM_TEXT_71@@<span class=\"chem-sup\">@@CHEM_TEXT_72@@</span>@@CHEM_TEXT_73@@<span class=\"chem-sup\">@@CHEM_TEXT_74@@</span></div></div>\n    <div class=\"ciadcf69fd7da1\"><h3 class=\"ci482e00418b28\">@@CHEM_TEXT_75@@</h3><div dir=\"ltr\" class=\"ci1f21f5f922a2\">@@CHEM_TEXT_76@@<span class=\"chem-sup\">@@CHEM_TEXT_77@@</span>@@CHEM_TEXT_78@@<span class=\"chem-sup\">@@CHEM_TEXT_79@@</span><br>@@CHEM_TEXT_80@@<span class=\"chem-sup\">@@CHEM_TEXT_81@@</span>@@CHEM_TEXT_82@@<span class=\"chem-sup\">@@CHEM_TEXT_83@@</span><br>@@CHEM_TEXT_84@@<span class=\"chem-sup\">@@CHEM_TEXT_85@@</span>@@CHEM_TEXT_86@@<span class=\"chem-sup\">@@CHEM_TEXT_87@@</span><br>@@CHEM_TEXT_88@@<span class=\"chem-sub\">@@CHEM_TEXT_89@@</span>@@CHEM_TEXT_90@@<span class=\"chem-sup\">@@CHEM_TEXT_91@@</span>@@CHEM_TEXT_92@@<span class=\"chem-sub\">@@CHEM_TEXT_93@@</span><span class=\"chem-sup\">@@CHEM_TEXT_94@@</span><br>@@CHEM_TEXT_95@@<span class=\"chem-sub\">@@CHEM_TEXT_96@@</span>@@CHEM_TEXT_97@@<span class=\"chem-sup\">@@CHEM_TEXT_98@@</span>@@CHEM_TEXT_99@@<span class=\"chem-sub\">@@CHEM_TEXT_100@@</span><span class=\"chem-sup\">@@CHEM_TEXT_101@@</span><br>@@CHEM_TEXT_102@@<span class=\"chem-sub\">@@CHEM_TEXT_103@@</span>@@CHEM_TEXT_104@@<span class=\"chem-sub\">@@CHEM_TEXT_105@@</span>@@CHEM_TEXT_106@@<span class=\"chem-sup\">@@CHEM_TEXT_107@@</span>@@CHEM_TEXT_108@@<span class=\"chem-sub\">@@CHEM_TEXT_109@@</span><span class=\"chem-sup\">@@CHEM_TEXT_110@@</span></div></div>\n  </div>\n  <div class=\"ci281d9baee06b\">\n    <div class=\"ciadcf69fd7da1\"><h3 class=\"ci482e00418b28\">@@CHEM_TEXT_111@@</h3><div dir=\"ltr\" class=\"ci1f21f5f922a2\">@@CHEM_TEXT_112@@<span class=\"chem-sub\">@@CHEM_TEXT_113@@</span>@@CHEM_TEXT_114@@<span class=\"chem-sup\">@@CHEM_TEXT_115@@</span>@@CHEM_TEXT_116@@<span class=\"chem-sup\">@@CHEM_TEXT_117@@</span>@@CHEM_TEXT_118@@<span class=\"chem-sub\">@@CHEM_TEXT_119@@</span><span class=\"chem-sup\">@@CHEM_TEXT_120@@</span>@@CHEM_TEXT_121@@<span class=\"chem-sup\">@@CHEM_TEXT_122@@</span><br>@@CHEM_TEXT_123@@<span class=\"chem-sub\">@@CHEM_TEXT_124@@</span>@@CHEM_TEXT_125@@<span class=\"chem-sub\">@@CHEM_TEXT_126@@</span>@@CHEM_TEXT_127@@<span class=\"chem-sup\">@@CHEM_TEXT_128@@</span>@@CHEM_TEXT_129@@<span class=\"chem-sup\">@@CHEM_TEXT_130@@</span>@@CHEM_TEXT_131@@<span class=\"chem-sub\">@@CHEM_TEXT_132@@</span>@@CHEM_TEXT_133@@<span class=\"chem-sub\">@@CHEM_TEXT_134@@</span>@@CHEM_TEXT_135@@<span class=\"chem-sup\">@@CHEM_TEXT_136@@</span>@@CHEM_TEXT_137@@<span class=\"chem-sup\">@@CHEM_TEXT_138@@</span><br>@@CHEM_TEXT_139@@<span class=\"chem-sub\">@@CHEM_TEXT_140@@</span>@@CHEM_TEXT_141@@<span class=\"chem-sub\">@@CHEM_TEXT_142@@</span>@@CHEM_TEXT_143@@<span class=\"chem-sup\">@@CHEM_TEXT_144@@</span>@@CHEM_TEXT_145@@<span class=\"chem-sup\">@@CHEM_TEXT_146@@</span>@@CHEM_TEXT_147@@<span class=\"chem-sub\">@@CHEM_TEXT_148@@</span>@@CHEM_TEXT_149@@<span class=\"chem-sub\">@@CHEM_TEXT_150@@</span>@@CHEM_TEXT_151@@<span class=\"chem-sup\">@@CHEM_TEXT_152@@</span>@@CHEM_TEXT_153@@<span class=\"chem-sup\">@@CHEM_TEXT_154@@</span><br>@@CHEM_TEXT_155@@<span class=\"chem-sub\">@@CHEM_TEXT_156@@</span>@@CHEM_TEXT_157@@<span class=\"chem-sub\">@@CHEM_TEXT_158@@</span>@@CHEM_TEXT_159@@<span class=\"chem-sup\">@@CHEM_TEXT_160@@</span>@@CHEM_TEXT_161@@<span class=\"chem-sup\">@@CHEM_TEXT_162@@</span>@@CHEM_TEXT_163@@<span class=\"chem-sub\">@@CHEM_TEXT_164@@</span>@@CHEM_TEXT_165@@<span class=\"chem-sub\">@@CHEM_TEXT_166@@</span><span class=\"chem-sup\">@@CHEM_TEXT_167@@</span>@@CHEM_TEXT_168@@<span class=\"chem-sup\">@@CHEM_TEXT_169@@</span></div></div>\n    <div class=\"ciadcf69fd7da1\"><h3 class=\"ci482e00418b28\">@@CHEM_TEXT_170@@</h3><div dir=\"ltr\" class=\"ci1f21f5f922a2\">@@CHEM_TEXT_171@@<span class=\"chem-sup\">@@CHEM_TEXT_172@@</span>@@CHEM_TEXT_173@@<span class=\"chem-sup\">@@CHEM_TEXT_174@@</span><br>@@CHEM_TEXT_175@@<span class=\"chem-sub\">@@CHEM_TEXT_176@@</span>@@CHEM_TEXT_177@@<span class=\"chem-sup\">@@CHEM_TEXT_178@@</span>@@CHEM_TEXT_179@@<span class=\"chem-sub\">@@CHEM_TEXT_180@@</span><span class=\"chem-sup\">@@CHEM_TEXT_181@@</span><br>@@CHEM_TEXT_182@@<span class=\"chem-sub\">@@CHEM_TEXT_183@@</span>@@CHEM_TEXT_184@@<span class=\"chem-sup\">@@CHEM_TEXT_185@@</span>@@CHEM_TEXT_186@@<span class=\"chem-sub\">@@CHEM_TEXT_187@@</span>@@CHEM_TEXT_188@@<span class=\"chem-sup\">@@CHEM_TEXT_189@@</span><br>@@CHEM_TEXT_190@@<span class=\"chem-sub\">@@CHEM_TEXT_191@@</span>@@CHEM_TEXT_192@@<span class=\"chem-sub\">@@CHEM_TEXT_193@@</span>@@CHEM_TEXT_194@@<span class=\"chem-sup\">@@CHEM_TEXT_195@@</span>@@CHEM_TEXT_196@@<span class=\"chem-sub\">@@CHEM_TEXT_197@@</span>@@CHEM_TEXT_198@@<span class=\"chem-sub\">@@CHEM_TEXT_199@@</span>@@CHEM_TEXT_200@@<span class=\"chem-sup\">@@CHEM_TEXT_201@@</span></div></div>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "الالكتروليتات الضعيفة (حفظ) (⇌)",
+              "kind": "text"
+            },
+            {
+              "text": "حوامض ضعيفة",
+              "kind": "heading"
+            },
+            {
+              "text": "CH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "COOH حامض الخليك",
+              "kind": "text"
+            },
+            {
+              "text": "HCN حامض الهيدروسيانيك",
+              "kind": "text"
+            },
+            {
+              "text": "HNO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " حامض النتروز",
+              "kind": "text"
+            },
+            {
+              "text": "HCOOH حامض الفورميك",
+              "kind": "text"
+            },
+            {
+              "text": "C",
+              "kind": "text"
+            },
+            {
+              "text": "6",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "5",
+              "kind": "text"
+            },
+            {
+              "text": "OH الفينول",
+              "kind": "text"
+            },
+            {
+              "text": "قواعد ضعيفة",
+              "kind": "heading"
+            },
+            {
+              "text": "NH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " الامونيا",
+              "kind": "text"
+            },
+            {
+              "text": "C",
+              "kind": "text"
+            },
+            {
+              "text": "6",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "7",
+              "kind": "text"
+            },
+            {
+              "text": "N الانلين",
+              "kind": "text"
+            },
+            {
+              "text": "C",
+              "kind": "text"
+            },
+            {
+              "text": "5",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "5",
+              "kind": "text"
+            },
+            {
+              "text": "N البيريدين",
+              "kind": "text"
+            },
+            {
+              "text": "CH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "NH",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " مثيل امين",
+              "kind": "text"
+            },
+            {
+              "text": "املاح شحيحة (محتاج نحفظهم)",
+              "kind": "heading"
+            },
+            {
+              "text": "BaSO",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "PbSO",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "AgCl",
+              "kind": "text"
+            },
+            {
+              "text": "Ba(IO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": ")",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظة Note:",
+              "kind": "text"
+            },
+            {
+              "text": " الحامض سواء كان قوي او ضعيف عند التفكك يعطي (H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": ") والباقي من الحامض سالب .... والقاعدة سواء كانت قوية او ضعيفة عند التفكك تعطي (OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": ") والباقي من القاعده موجب\n  ",
+              "kind": "text"
+            },
+            {
+              "text": "القواعد القوية",
+              "kind": "heading"
+            },
+            {
+              "text": "NaOH → Na",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "KOH → K",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "Ba(OH)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " → Ba",
+              "kind": "text"
+            },
+            {
+              "text": "+2",
+              "kind": "text"
+            },
+            {
+              "text": " + 2OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "Ca(OH)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " → Ca",
+              "kind": "text"
+            },
+            {
+              "text": "+2",
+              "kind": "text"
+            },
+            {
+              "text": " + 2OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "RbOH → Rb",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "الحوامض القوية",
+              "kind": "heading"
+            },
+            {
+              "text": "HCl → H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + Cl",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "HI → H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + I",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "HBr → H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + Br",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "HNO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " → H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + NO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "HClO",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": " → H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + ClO",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "SO",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": " → 2H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + SO",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "-2",
+              "kind": "text"
+            },
+            {
+              "text": "القواعد الضعيفة",
+              "kind": "heading"
+            },
+            {
+              "text": "NH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " + H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " - OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ NH",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "C",
+              "kind": "text"
+            },
+            {
+              "text": "6",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "7",
+              "kind": "text"
+            },
+            {
+              "text": "N + H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " - OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ C",
+              "kind": "text"
+            },
+            {
+              "text": "6",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "7",
+              "kind": "text"
+            },
+            {
+              "text": "NH",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "C",
+              "kind": "text"
+            },
+            {
+              "text": "5",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "5",
+              "kind": "text"
+            },
+            {
+              "text": "N + H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " - OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ C",
+              "kind": "text"
+            },
+            {
+              "text": "5",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "5",
+              "kind": "text"
+            },
+            {
+              "text": "NH",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "CH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "NH",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " + H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " - OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ CH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "NH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "الحوامض الضعيفة",
+              "kind": "heading"
+            },
+            {
+              "text": "HCN ⇌ H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + CN",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "HNO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + NO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "CH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "COOH ⇌ H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + CH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "COO",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "C",
+              "kind": "text"
+            },
+            {
+              "text": "6",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "5",
+              "kind": "text"
+            },
+            {
+              "text": "OH ⇌ H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + C",
+              "kind": "text"
+            },
+            {
+              "text": "6",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "5",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            }
+          ]
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "5. كتابة معادلات التفكك والتأين\nتُكتب معادلة الإلكتروليت القوي باتجاه تكوّن الأيونات، مع موازنة الذرات والشحنة:\nNaOH(aq) → Na⁺(aq) + OH⁻(aq)\nBa(OH)₂(aq) → Ba²⁺(aq) + 2OH⁻(aq)\nHCl(aq) → H⁺(aq) + Cl⁻(aq)\nHNO₃(aq) → H⁺(aq) + NO₃⁻(aq)\n\nلاحظ أن وحدة واحدة من Ba(OH)₂ تعطي أيون Ba²⁺ واحداً وأيوني OH⁻؛ لذلك يجب أن يظهر المعامل 2 أمام OH⁻. ويُكتب H⁺ اختصاراً في المعادلات المدرسية، بينما يكون في الماء مرتبطاً بجزيئات الماء على هيئة H₃O⁺.\n\nلحمض الكبريتيك:\nH₂SO₄(aq) → H⁺(aq) + HSO₄⁻(aq)\nHSO₄⁻(aq) ⇌ H⁺(aq) + SO₄²⁻(aq)\n\nأما الإلكتروليت الضعيف فيُكتب بسهم اتزان. مثال حمض الخليك:\nCH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq)\n\nومثال قاعدة الأمونيا، وهي تستقبل بروتوناً من الماء:\nNH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq)\n\nتصحيح شائع: لا تكتب NH₃ + H⁺ − OH⁻؛ فالماء متفاعل في معادلة الأمونيا، ولا توجد إشارة طرح بين الأنواع الكيميائية."
+          }
+        ]
+      },
+      {
+        "id": "chem-p118",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "lessonText",
+          "sourcePdfPage": 118,
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci340e8f050c37\">\n  <div class=\"ci75ca553ace45\">\n    <div class=\"ci4f6177c627b9\">@@CHEM_TEXT_0@@</div>\n    <ol class=\"ci523510a07312\">\n      <li>@@CHEM_TEXT_1@@</li>\n      <li>@@CHEM_TEXT_2@@</li>\n      <li>@@CHEM_TEXT_3@@<span class=\"chem-sup\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sup\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@</li>\n    </ol>\n  </div>\n  <div class=\"cic280e10b387a\">\n    <h3 class=\"ci93dfe2e7b20c\">@@CHEM_TEXT_8@@</h3>\n    <ol class=\"ci523510a07312\">\n      <li>@@CHEM_TEXT_9@@<span class=\"cid13920e7643b\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@<span class=\"cid13920e7643b\">@@CHEM_TEXT_12@@</span>@@CHEM_TEXT_13@@<span class=\"cid13920e7643b\">@@CHEM_TEXT_14@@</span></li>\n      <li>@@CHEM_TEXT_15@@<span class=\"cid13920e7643b\">@@CHEM_TEXT_16@@</span>@@CHEM_TEXT_17@@<span class=\"cid13920e7643b\">@@CHEM_TEXT_18@@</span>@@CHEM_TEXT_19@@<span class=\"cid13920e7643b\">@@CHEM_TEXT_20@@</span></li>\n    </ol>\n  </div>\n  <div class=\"cie2507c2daa9f\">\n    <h3 class=\"ci93dfe2e7b20c\">@@CHEM_TEXT_21@@</h3>\n    <p>@@CHEM_TEXT_22@@</p>\n  </div>\n  <div class=\"cie2507c2daa9f\">\n    <h3 class=\"cib54c23c1d5ca\">@@CHEM_TEXT_23@@</h3>\n    <p>@@CHEM_TEXT_24@@<span class=\"chem-sup\">@@CHEM_TEXT_25@@</span>@@CHEM_TEXT_26@@<span class=\"chem-sup\">@@CHEM_TEXT_27@@</span>@@CHEM_TEXT_28@@</p>\n  </div>\n  <div class=\"ci373ae1c3e970\">\n    <span class=\"ci09a604ade9db\">@@CHEM_TEXT_29@@</span>@@CHEM_TEXT_30@@<span class=\"chem-sub\">@@CHEM_TEXT_31@@</span>\n    <div dir=\"ltr\" class=\"ci22b9b18935f5\">@@CHEM_TEXT_32@@<span class=\"chem-sub\">@@CHEM_TEXT_33@@</span>@@CHEM_TEXT_34@@<span class=\"chem-sup\">@@CHEM_TEXT_35@@</span>@@CHEM_TEXT_36@@<span class=\"chem-sup\">@@CHEM_TEXT_37@@</span><br>@@CHEM_TEXT_38@@<br>@@CHEM_TEXT_39@@<br>@@CHEM_TEXT_40@@<span class=\"chem-sup\">@@CHEM_TEXT_41@@</span>@@CHEM_TEXT_42@@<span class=\"chem-sup\">@@CHEM_TEXT_43@@</span>@@CHEM_TEXT_44@@</div>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "ملاحظات Notes:",
+              "kind": "text"
+            },
+            {
+              "text": "الالكتروليتات القوية ليس لها ثابت تفكك ولا درجة تأين حيث انها تتفكك تفكك تام باتجاه واحد (→)",
+              "kind": "text"
+            },
+            {
+              "text": "الالكتروليتات الضعيفة لها ثابت تفكك ودرجة تأين حيث ان جزء من المواد يستهلك والتفاعل يكون باتجاهين (⇌)",
+              "kind": "text"
+            },
+            {
+              "text": "المركبات العضوية (المركب العضوي يحوي C,H) التي تحتوي نهايتها على مجموعة (OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": ") هي حوامض ضعيفة عند تفككها تعطي (H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": ") الأخيرة",
+              "kind": "text"
+            },
+            {
+              "text": "فراغات؟",
+              "kind": "heading"
+            },
+            {
+              "text": "هناك ثلاث فئات من المواد الالكتروليتية القوية ",
+              "kind": "text"
+            },
+            {
+              "text": "الحوامض القوية",
+              "kind": "text"
+            },
+            {
+              "text": " و ",
+              "kind": "text"
+            },
+            {
+              "text": "القواعد القوية",
+              "kind": "text"
+            },
+            {
+              "text": " و ",
+              "kind": "text"
+            },
+            {
+              "text": "الاملاح تامة الذوبان في الماء",
+              "kind": "text"
+            },
+            {
+              "text": "هناك ثلاث فئات من المواد الالكتروليتية الضعيفة ",
+              "kind": "text"
+            },
+            {
+              "text": "الحوامض الضعيفة",
+              "kind": "text"
+            },
+            {
+              "text": " و ",
+              "kind": "text"
+            },
+            {
+              "text": "القواعد الضعيفة",
+              "kind": "text"
+            },
+            {
+              "text": " و ",
+              "kind": "text"
+            },
+            {
+              "text": "الاملاح شحيحة الذوبان في الماء",
+              "kind": "text"
+            },
+            {
+              "text": "أ - الالكتروليتات القوية : (توضيح)",
+              "kind": "heading"
+            },
+            {
+              "text": "تتفكك الالكتروليتات القوية باتجاه واحد فقط (→) ويمكن حساب تركيز الآيونات مباشرة من المعادلة حيث ان تركيز الآيون يساوي تركيز الالكتروليت القوي مضروب بعدد مولات الآيون",
+              "kind": "text"
+            },
+            {
+              "text": "مثال (3-1)",
+              "kind": "heading"
+            },
+            {
+              "text": "احسب التراكيز المولارية لآيون Ba",
+              "kind": "text"
+            },
+            {
+              "text": "+2",
+              "kind": "text"
+            },
+            {
+              "text": " وآيون OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": " في محلول 0.03M من هيدروكسيد الباريوم",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": " تكتب معادلة التفكك للقاعدة القوية Ba(OH)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "\n      Ba(OH)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " → Ba",
+              "kind": "text"
+            },
+            {
+              "text": "+2",
+              "kind": "text"
+            },
+            {
+              "text": " + 2OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "\n      0.03  0  0",
+              "kind": "text"
+            },
+            {
+              "text": "\n      0  0.03  0.06",
+              "kind": "text"
+            },
+            {
+              "text": "\n      [Ba",
+              "kind": "text"
+            },
+            {
+              "text": "+2",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.03 M , [OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.06\n    ",
+              "kind": "text"
+            }
+          ]
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "6. حساب تراكيز الأيونات في الإلكتروليت القوي\nإذا كان التفكك تاماً، تُستخرج تراكيز الأيونات من التركيز الابتدائي مضروباً في معاملات الأيونات في المعادلة الموزونة، مع افتراض عدم وجود مصادر أخرى للأيونات.\n\nمثال محلول Ba(OH)₂ تركيزه 0.030 mol/L:\nالمعادلة: Ba(OH)₂ → Ba²⁺ + 2OH⁻\nمن كل 1 مول من Ba(OH)₂ ينتج 1 مول من Ba²⁺ و2 مول من OH⁻.\n[Ba²⁺] = 1 × 0.030 = 0.030 mol/L\n[OH⁻] = 2 × 0.030 = 0.060 mol/L\nالتحقق: تركيز OH⁻ ضعف تركيز Ba²⁺، بما يوافق النسبة 2:1 في المعادلة. كما أن مجموع الشحنة الموجبة 2×0.030 يساوي مقدار الشحنة السالبة 0.060 mol من الشحنة لكل لتر.\n\nتمرين محلول HBr تركيزه 0.25 mol/L:\nHBr → H⁺ + Br⁻\n[H⁺] = 0.25 mol/L، و[Br⁻] = 0.25 mol/L.\n\nتمرين محلول KOH تركيزه 0.055 mol/L:\nKOH → K⁺ + OH⁻\n[K⁺] = 0.055 mol/L، و[OH⁻] = 0.055 mol/L.\n\nطريقة الحل دائماً: اكتب المعادلة الموزونة، ثم استخرج النسبة المولية، ثم اضرب التركيز المعطى في معامل كل أيون، واكتب الوحدة."
+          }
+        ]
+      },
+      {
+        "id": "chem-p119",
+        "type": "paragraph",
+        "props": {
+          "chemistryRole": "lessonText",
+          "sourcePdfPage": 119,
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"cifc95fcc78e39\">\n  <div class=\"cib36e893274b2\">@@CHEM_TEXT_0@@</div>\n  <p class=\"cia157e40b0403\">@@CHEM_TEXT_1@@</p>\n  <div class=\"cife7e7ac8b870\">\n    <span>@@CHEM_TEXT_2@@</span>\n    <span>@@CHEM_TEXT_3@@</span>\n  </div>\n  <div class=\"cie420b2e72cb7\">\n    <div class=\"ci80deff593abc\">@@CHEM_TEXT_4@@</div>\n    <div dir=\"ltr\" class=\"ci94f7147f06fb\">\n      <div dir=\"ltr\" class=\"cie58eae7d0850\">\n        <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_5@@<span class=\"chem-sup\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@<span class=\"chem-sup\">@@CHEM_TEXT_8@@</span></p>\n        <p>@@CHEM_TEXT_9@@</p>\n        <p>@@CHEM_TEXT_10@@</p>\n        <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_11@@<span class=\"chem-sup\">@@CHEM_TEXT_12@@</span>@@CHEM_TEXT_13@@<span class=\"chem-sup\">@@CHEM_TEXT_14@@</span>@@CHEM_TEXT_15@@</p>\n      </div>\n      <div dir=\"ltr\" class=\"cie58eae7d0850\">\n        <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_16@@<span class=\"chem-sup\">@@CHEM_TEXT_17@@</span>@@CHEM_TEXT_18@@<span class=\"chem-sup\">@@CHEM_TEXT_19@@</span></p>\n        <p>@@CHEM_TEXT_20@@</p>\n        <p>@@CHEM_TEXT_21@@</p>\n        <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_22@@<span class=\"chem-sup\">@@CHEM_TEXT_23@@</span>@@CHEM_TEXT_24@@<span class=\"chem-sup\">@@CHEM_TEXT_25@@</span>@@CHEM_TEXT_26@@</p>\n      </div>\n    </div>\n  </div>\n  <div class=\"ci9785259f5471\">\n    <p class=\"ci9e10a14eeb37\">@@CHEM_TEXT_27@@</p>\n    <p>@@CHEM_TEXT_28@@</p>\n    <p>@@CHEM_TEXT_29@@<span class=\"chem-sup\">@@CHEM_TEXT_30@@</span>@@CHEM_TEXT_31@@<span class=\"chem-sub\">@@CHEM_TEXT_32@@</span>@@CHEM_TEXT_33@@<span class=\"chem-sup\">@@CHEM_TEXT_34@@</span>@@CHEM_TEXT_35@@<span class=\"chem-sub\">@@CHEM_TEXT_36@@</span>@@CHEM_TEXT_37@@<span class=\"chem-sub\">@@CHEM_TEXT_38@@</span>@@CHEM_TEXT_39@@<span class=\"chem-sub\">@@CHEM_TEXT_40@@</span>@@CHEM_TEXT_41@@<span class=\"chem-sup\">@@CHEM_TEXT_42@@</span>@@CHEM_TEXT_43@@<span class=\"chem-sup\">@@CHEM_TEXT_44@@</span>@@CHEM_TEXT_45@@<span class=\"chem-sub\">@@CHEM_TEXT_46@@</span>@@CHEM_TEXT_47@@</p>\n  </div>\n  <div class=\"ci8039da63ff05\">@@CHEM_TEXT_48@@</div>\n  <p>@@CHEM_TEXT_49@@<span class=\"chem-sub\">@@CHEM_TEXT_50@@</span>@@CHEM_TEXT_51@@<span class=\"chem-sub\">@@CHEM_TEXT_52@@</span>@@CHEM_TEXT_53@@<span class=\"chem-sub\">@@CHEM_TEXT_54@@</span>@@CHEM_TEXT_55@@<span class=\"chem-sub\">@@CHEM_TEXT_56@@</span>@@CHEM_TEXT_57@@<span class=\"chem-sub\">@@CHEM_TEXT_58@@</span><span class=\"chem-sup\">@@CHEM_TEXT_59@@</span>@@CHEM_TEXT_60@@<span class=\"chem-sup\">@@CHEM_TEXT_61@@</span><span class=\"chem-sub\">@@CHEM_TEXT_62@@</span></p>\n  <div dir=\"ltr\" class=\"cib446e47a6616\">\n    <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_63@@</p>\n    <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_64@@<span class=\"chem-sub\">@@CHEM_TEXT_65@@</span>@@CHEM_TEXT_66@@<span class=\"chem-sub\">@@CHEM_TEXT_67@@</span><span class=\"chem-sup\">@@CHEM_TEXT_68@@</span>@@CHEM_TEXT_69@@<span class=\"chem-sup\">@@CHEM_TEXT_70@@</span>@@CHEM_TEXT_71@@<span class=\"chem-sub\">@@CHEM_TEXT_72@@</span>@@CHEM_TEXT_73@@<span class=\"chem-sub\">@@CHEM_TEXT_74@@</span>@@CHEM_TEXT_75@@</p>\n    <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_76@@<span class=\"chem-sub\">@@CHEM_TEXT_77@@</span>@@CHEM_TEXT_78@@<span class=\"chem-sub\">@@CHEM_TEXT_79@@</span>@@CHEM_TEXT_80@@<span class=\"chem-sub\">@@CHEM_TEXT_81@@</span>@@CHEM_TEXT_82@@<span class=\"chem-sub\">@@CHEM_TEXT_83@@</span>@@CHEM_TEXT_84@@<span class=\"chem-sub\">@@CHEM_TEXT_85@@</span>@@CHEM_TEXT_86@@<span class=\"chem-sub\">@@CHEM_TEXT_87@@</span><span class=\"chem-sup\">@@CHEM_TEXT_88@@</span>@@CHEM_TEXT_89@@<span class=\"chem-sup\">@@CHEM_TEXT_90@@</span>@@CHEM_TEXT_91@@<span class=\"chem-sub\">@@CHEM_TEXT_92@@</span>@@CHEM_TEXT_93@@</p>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "تمرين (3-1)",
+              "kind": "text"
+            },
+            {
+              "text": "احسب تراكيز الأصناف الأيونية في محاليل المركبات (الالكتروليتات القوية) التالية حسب التراكيز المشار اليها ؟",
+              "kind": "text"
+            },
+            {
+              "text": "(أ) HBr 0.25 M",
+              "kind": "text"
+            },
+            {
+              "text": "(ب) KOH 0.055 M",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "أ. HBr → H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + Br",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "0.25    0    0",
+              "kind": "text"
+            },
+            {
+              "text": "0    0.25    0.25",
+              "kind": "text"
+            },
+            {
+              "text": "[H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.25M , [Br",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.25 M",
+              "kind": "text"
+            },
+            {
+              "text": "ب. KOH → K",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "0.055    0    0",
+              "kind": "text"
+            },
+            {
+              "text": "0    0.055    0.055",
+              "kind": "text"
+            },
+            {
+              "text": "[K",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.055M , [OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.055M",
+              "kind": "text"
+            },
+            {
+              "text": "ب- الالكتروليتات الضعيفة (توضيح)",
+              "kind": "text"
+            },
+            {
+              "text": "تتفكك الالكتروليتات الضعيفة باتجاهين ⇌ وسيكون حساب تراكيز الأيونات من خلال الفرضية كما تعلمنا في الفصل الثاني حيث لهذا النوع من الالكتروليتات ثابت اتزان حيث نلاحظ بقاء جميع تراكيز مكونات مزيج التفاعل عند حالة اتزان ثابتة لا تتغير عند ثبوت درجة الحرارة.",
+              "kind": "text"
+            },
+            {
+              "text": "يتفكك حامض الخليك الى أيونات H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " و CH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "COO",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": " كما ان هذه الأيونات تتحد مرة اخرى لتكوين حامض الخليك CH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "COOH وأن ثابت الاتزان: K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [CH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "COO",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "][H",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "] / [CH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "COOH]",
+              "kind": "text"
+            },
+            {
+              "text": "مثال (3-2)",
+              "kind": "text"
+            },
+            {
+              "text": "اكتب التعبير الرياضي لحساب قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " لمحلول الامونيا المخفف : NH",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "(l)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ NH",
+              "kind": "text"
+            },
+            {
+              "text": "4(aq)",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": " + OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "(aq)",
+              "kind": "text"
+            },
+            {
+              "text": "M = 1000(g) / (18(g/mol) × 1(L)) = 55.55 mol/L",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "eq",
+              "kind": "text"
+            },
+            {
+              "text": " = [NH",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "][OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "] / [NH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "][H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O]",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = K",
+              "kind": "text"
+            },
+            {
+              "text": "eq",
+              "kind": "text"
+            },
+            {
+              "text": " × [H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O] = K",
+              "kind": "text"
+            },
+            {
+              "text": "eq",
+              "kind": "text"
+            },
+            {
+              "text": " × 55.55 ⇒ K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [NH",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "text"
+            },
+            {
+              "text": "][OH",
+              "kind": "text"
+            },
+            {
+              "text": "-",
+              "kind": "text"
+            },
+            {
+              "text": "] / [NH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            }
+          ]
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "7. اتزان الإلكتروليت الضعيف وثابت التأين\nفي الإلكتروليت الضعيف لا يتحول كل المذاب إلى أيونات. عند ثبوت درجة الحرارة تستقر تراكيز الأنواع عند الاتزان الديناميكي. لحمض الخليك:\nCH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq)\nKa = [H⁺][CH₃COO⁻] / [CH₃COOH]\n\nوللأمونيا:\nNH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq)\nKb = [NH₄⁺][OH⁻] / [NH₃]\n\nلا يُدرج الماء السائل النقي في تعبير ثابت الاتزان؛ لأن فعاليته تُعد ثابتة. لذلك لا نكتب [H₂O] في مقام Kb. ويعتمد مقدار Ka أو Kb على درجة الحرارة، ولا يتغير بتغيير التركيز وحده عند ثبوت درجة الحرارة.\n\n8. صلة الدرس بموضوعات الفصل\nتميّز كلمة «منظّم» أو وجود حمض ضعيف وملحه أو قاعدة ضعيفة وملحها مسائل المحاليل المنظمة (Buffer). وعند إضافة حمض أو قاعدة إلى المنظّم تُحسب أولاً كميات المادة بعد التفاعل، ثم يُستخدم تعبير المنظّم المناسب. ويدل الرمز Ksp أو ذكر الذوبانية على مسائل الأملاح الشحيحة الذوبان. أما التحلل المائي للأملاح فيتعلق بتفاعل بعض الأيونات مع الماء وتأثيرها في طبيعة المحلول. وعند المزج أو التخفيف يجب مراعاة الحجم النهائي وعدد المولات قبل حساب التركيز الجديد.\n\nنشاط آمن للتوقع أو المحاكاة: قارن نموذجياً بين كأس ماء نقي، ومحلول ملح طعام مخفف، ومحلول سكر. توقّع أيها يسمح بمرور تيار أكبر، وفسّر ذلك بعدد الأيونات المتحركة. لا تستخدم كهرباء المنزل أو أقطاباً مكشوفة؛ وإذا نفّذ المعلم عرضاً عملياً فيستخدم جهاز توصيل منخفض الجهد ومغلقاً، وكميات مخففة من مواد مأمونة فقط، مع منع التذوق أو ملامسة الأقطاب. يمكن إنجاز النشاط كمحاكاة دون تحضير محاليل.\n\nتحقق من فهمك\n1) لماذا يكون محلول NaCl موصلاً بينما محلول السكر غير موصل تقريباً؟\n2) ما تراكيز K⁺ وOH⁻ في محلول KOH تركيزه 0.020 mol/L؟\n3) لماذا يُكتب سهم الاتزان في معادلة CH₃COOH ولا يُكتب عادة في معادلة HCl؟\n4) صحح العبارة: «كل مركب يحتوي مجموعة OH هو حمض ضعيف».\n\nمفتاح الإجابة ومعايير التصحيح\n1) لأن NaCl يتفكك إلى أيونات متحركة، بينما يبقى السكر غالباً جزيئات متعادلة.\n2) [K⁺] = [OH⁻] = 0.020 mol/L، من النسبة 1:1.\n3) لأن حمض الخليك ضعيف ويتأين جزئياً، أما HCl فيتأين عملياً بدرجة كبيرة جداً في الماء.\n4) العبارة خاطئة؛ وجود مجموعة OH وحده لا يجعل المركب حمضاً. الكحولات لا تُصنّف تلقائياً أحماضاً، والفينول مثال لمركب ضعيف الحموضة.\n\nملخص\nالإلكتروليتات توصل الكهرباء بوساطة الأيونات المتحركة. القوي يتأين بدرجة كبيرة ويُمثّل غالباً بسهم أحادي، والضعيف يتأين جزئياً ويُمثّل بسهم اتزان. تُحسب تراكيز أيونات القوي من معاملات المعادلة الموزونة، أما الضعيف فيُدرس بثابت التأين. يجب التمييز بين قوة الإلكتروليت والذوبانية، وموازنة الذرات والشحنات، واستعمال الوحدات الصحيحة."
+          }
+        ]
+      }
+    ]
+  }
+}
