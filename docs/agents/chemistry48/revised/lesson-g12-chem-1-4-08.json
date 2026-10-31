@@ -61,7 +61,7 @@
         "props": {
           "sourcePdfPage": 240,
           "chemistryRole": "instructional",
-          "chemistryTemplate": "<article class=\"paper\"><div class=\"chem-page-content\"><h2>@@CHEM_TEXT_0@@</h2>\n<p>@@CHEM_TEXT_1@@</p>\n<p>@@CHEM_TEXT_2@@</p>\n<p>@@CHEM_TEXT_3@@</p>\n<h2>@@CHEM_TEXT_4@@</h2>\n<table>@@CHEM_TEXT_5@@</table>\n<p>@@CHEM_TEXT_6@@</p>\n<p>@@CHEM_TEXT_7@@</p>\n<p>@@CHEM_TEXT_8@@</p>\n<p>@@CHEM_TEXT_9@@</p>\n<p>@@CHEM_TEXT_10@@</p>\n<p>@@CHEM_TEXT_11@@</p>\n<h2>@@CHEM_TEXT_12@@</h2>\n<ul>@@CHEM_TEXT_13@@</ul>\n<ul>@@CHEM_TEXT_14@@</ul>\n<ul>@@CHEM_TEXT_15@@</ul>\n<p>@@CHEM_TEXT_16@@</p></div></article>",
+          "chemistryTemplate": "<article class=\"paper\"><div class=\"chem-page-content\"><h2>@@CHEM_TEXT_0@@</h2>\n<p>@@CHEM_TEXT_1@@</p>\n<p>@@CHEM_TEXT_2@@</p>\n<p>@@CHEM_TEXT_3@@</p>\n<h2>@@CHEM_TEXT_4@@</h2>\n<h3>@@CHEM_TEXT_5@@</h3>\n<p>@@CHEM_TEXT_6@@</p>\n<p>@@CHEM_TEXT_7@@</p>\n<p>@@CHEM_TEXT_8@@</p>\n<p>@@CHEM_TEXT_9@@</p>\n<p>@@CHEM_TEXT_10@@</p>\n<p>@@CHEM_TEXT_11@@</p>\n<h2>@@CHEM_TEXT_12@@</h2>\n<ul>@@CHEM_TEXT_13@@</ul>\n<ul>@@CHEM_TEXT_14@@</ul>\n<ul>@@CHEM_TEXT_15@@</ul>\n<p>@@CHEM_TEXT_16@@</p></div></article>",
           "chemistryTexts": [
             {
               "text": "مفهوم الخلية الإلكتروليتية",
@@ -84,7 +84,7 @@
               "kind": "text"
             },
             {
-              "text": "وجه المقارنة | الخلية الكلفانية | الخلية الإلكتروليتية",
+              "text": "أوجه المقارنة بين الخليتين:",
               "kind": "text"
             },
             {
@@ -240,7 +240,7 @@
         "type": "paragraph",
         "props": {
           "chemistryRole": "instructional",
-          "chemistryTemplate": "<article class=\"paper\"><div class=\"chem-page-content\"><h2>@@CHEM_TEXT_0@@</h2>\n<details class=\"chem-question\">@@CHEM_TEXT_1@@</details>\n<p>@@CHEM_TEXT_2@@</p>\n<details class=\"chem-question\">@@CHEM_TEXT_3@@</details>\n<p>@@CHEM_TEXT_4@@</p>\n<details class=\"chem-question\">@@CHEM_TEXT_5@@</details>\n<p>@@CHEM_TEXT_6@@</p>\n<details class=\"chem-question\">@@CHEM_TEXT_7@@</details>\n<p>@@CHEM_TEXT_8@@</p></div></article>",
+          "chemistryTemplate": "<article class=\"paper\"><div class=\"chem-page-content\">\n<h2>@@CHEM_TEXT_0@@</h2>\n<details class=\"chem-question\"><summary>@@CHEM_TEXT_1@@</summary><p>@@CHEM_TEXT_2@@</p></details>\n<details class=\"chem-question\"><summary>@@CHEM_TEXT_3@@</summary><p>@@CHEM_TEXT_4@@</p></details>\n<details class=\"chem-question\"><summary>@@CHEM_TEXT_5@@</summary><p>@@CHEM_TEXT_6@@</p></details>\n<details class=\"chem-question\"><summary>@@CHEM_TEXT_7@@</summary><p>@@CHEM_TEXT_8@@</p></details>\n</div></article>",
           "chemistryTexts": [
             {
               "text": "تحقق من الفهم",
