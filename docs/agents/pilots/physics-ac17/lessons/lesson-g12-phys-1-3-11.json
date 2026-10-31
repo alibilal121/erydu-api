@@ -1,0 +1,462 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "id": "lesson-g12-phys-1-3-11-intro",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "intro",
+        "title": "القوانين والمعادلات الآنية",
+        "text": "شرح الكتاب وأسئلته ورسومه، مع أدوات للاستذكار وتجارب توضح علاقات الدرس.",
+        "symbol": "AC",
+        "unit": "التيار المتناوب"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "القوانين والمعادلات الآنية"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-p196-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "ثانيًا: محث صرف — ثالثًا: متسعة صرف",
+        "headers": [
+          "البند",
+          "محث صرف",
+          "متسعة صرف"
+        ],
+        "rows": [
+          [
+            "فرق الطور",
+            "V يتقدم I بزاوية 90°",
+            "I يتقدم V بزاوية 90°"
+          ],
+          [
+            "عامل القدرة",
+            "PF = cos 90° = 0",
+            "PF = cos 90° = 0"
+          ],
+          [
+            "المعادلات باختيار التيار مرجعًا للمحث والجهد مرجعًا للمتسعة",
+            "IL = Im sin(ωt)؛ VL = Vm sin(ωt + 90°)",
+            "VC = Vm sin(ωt)؛ IC = Im sin(ωt + 90°)"
+          ],
+          [
+            "تمثيل مكافئ للمحث باختيار الجهد مرجعًا",
+            "VL = Vm sin(ωt)؛ IL = Im sin(ωt − 90°)",
+            "—"
+          ],
+          [
+            "الممانعة والمقاومة",
+            "Z = XL؛ R = 0",
+            "Z = XC؛ R = 0؛ لا محث"
+          ],
+          [
+            "الرادة",
+            "XL = VL/IL = ωL = 2πfL",
+            "XC = 1/(ωC) = 1/(2πfC)"
+          ]
+        ],
+        "text": "تصحيح تحريري: الزوج الثاني المكرر في المصدر يضع الطرح في الجهد بدل التيار؛ صُحح وفق المرجع المختار. عنوان «أولًا» للمحث يخص ثاني عناصر المقارنة بعد المقاومة.",
+        "page": 196,
+        "sourcePdfPage": 196
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ثانيًا: محث صرف — ثالثًا: متسعة صرف"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-p196-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "ملاحظة: المقاومة والرادة",
+        "text": "تستعمل مقادير الفولطية والتيار المؤثرة أو العظمى المتناظرة في قانون أوم المتناوب؛ ولا تخلط القيم اللحظية ذات فرق الطور. XL وXC تقاسان بالأوم، مع أن المقاومة الأومية مهملة في العنصرين المثاليين.",
+        "page": 196,
+        "sourcePdfPage": 196
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ملاحظة: المقاومة والرادة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-p196-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "الرموز والوحدات",
+        "headers": [
+          "الرمز",
+          "المعنى",
+          "الوحدة"
+        ],
+        "rows": [
+          [
+            "φ",
+            "زاوية فرق الطور",
+            "راديان أو درجة؛ لا أبعاد فيزيائية"
+          ],
+          [
+            "PF = cos φ",
+            "عامل القدرة",
+            "بلا وحدة"
+          ],
+          [
+            "IR",
+            "تيار المقاومة",
+            "A"
+          ],
+          [
+            "Im",
+            "التيار الأعظم",
+            "A"
+          ],
+          [
+            "ω",
+            "التردد الزاوي",
+            "rad/s"
+          ],
+          [
+            "Ieff",
+            "التيار المؤثر",
+            "A"
+          ],
+          [
+            "Veff",
+            "الفولطية المؤثرة",
+            "V"
+          ],
+          [
+            "Pmax",
+            "القدرة العظمى",
+            "W"
+          ],
+          [
+            "Pav",
+            "القدرة المتوسطة",
+            "W"
+          ],
+          [
+            "XL",
+            "رادة الحث",
+            "Ω"
+          ],
+          [
+            "XC",
+            "رادة السعة",
+            "Ω"
+          ],
+          [
+            "Z",
+            "الممانعة",
+            "Ω"
+          ]
+        ],
+        "text": "تنبيه تحريري: فُصلت الفولطية المؤثرة عن التيار المؤثر ووحدتها V بدل A في السطر المدمج بالمصدر.",
+        "page": 196,
+        "sourcePdfPage": 196
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "الرموز والوحدات"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-p197-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "عند طلب معادلة التيار أو الفولطية",
+        "text": "تستعمل السعة العظمى Vm للفولطية وIm للتيار، والتردد الزاوي ω داخل الدالة الجيبية. يحول التردد f إلى ω بالعلاقة ω = 2πf؛ ولا يُخلط بين الرمزين.",
+        "page": 197,
+        "sourcePdfPage": 197
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "عند طلب معادلة التيار أو الفولطية"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-p197-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "التحويلات",
+        "headers": [
+          "البند",
+          "العلاقة أو البيان"
+        ],
+        "rows": [
+          [
+            "mH إلى H",
+            "×10⁻³"
+          ],
+          [
+            "MHz إلى Hz",
+            "×10⁶"
+          ],
+          [
+            "kHz إلى Hz",
+            "×10³"
+          ],
+          [
+            "μF إلى F",
+            "×10⁻⁶"
+          ]
+        ],
+        "text": "صُحح أس التحويل المبتور في سطر الكيلو إلى 10³.",
+        "page": 197,
+        "sourcePdfPage": 197
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "التحويلات"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-p197-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "الممانعة لعنصر واحد",
+        "headers": [
+          "البند",
+          "العلاقة أو البيان"
+        ],
+        "rows": [
+          [
+            "متسعة صرف",
+            "Z = XC"
+          ],
+          [
+            "محث صرف",
+            "Z = XL"
+          ],
+          [
+            "مقاومة صرف",
+            "Z = R"
+          ]
+        ],
+        "text": "",
+        "page": 197,
+        "sourcePdfPage": 197
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "الممانعة لعنصر واحد"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-p197-s3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "notes",
+        "title": "قوانين المجموعة الثالثة: دائرة R–L",
+        "items": [
+          "عنوان المصدر يطبع R–C، لكن الرسم والمعادلات تحتوي XL وL؛ لذا العنوان الصحيح لهذا الصندوق R–L.",
+          "في مثلث الممانعة: الوتر Z، والمجاور R، والمقابل XL.",
+          "Z² = R² + XL²؛ tan φ = XL/R؛ cos φ = R/Z.",
+          "التيار واحد في عناصر التوالي الموجودة؛ وعند إضافة متسعة على التوالي يبقى التيار نفسه في جميعها."
+        ],
+        "page": 197,
+        "sourcePdfPage": 197
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "قوانين المجموعة الثالثة: دائرة R–L"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-p197-s3-native-audit-figure",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "sourceItem",
+        "sourcePdfPage": 197,
+        "sourceItemId": "p197-s3-native-audit-figure",
+        "title": "مثلث ممانعة R–L"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مثلث ممانعة R–L"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-p197-s4",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "قوانين مستخرجة من المثلث",
+        "headers": [
+          "البند",
+          "العلاقة أو البيان"
+        ],
+        "rows": [
+          [
+            "هندسة الممانعة",
+            "Z² = R² + XL²؛ tan φ = XL/R؛ PF = cos φ = R/Z"
+          ],
+          [
+            "رادة الحث",
+            "XL = ωL = 2πfL"
+          ],
+          [
+            "قانون أوم",
+            "Z = VT/I؛ XL = VL/I"
+          ],
+          [
+            "القدرة الظاهرية",
+            "Papp = IeffVT,eff، بوحدة VA"
+          ],
+          [
+            "القدرة الحقيقية",
+            "Preal = Ieff²R = VR,eff Ieff، بوحدة W"
+          ]
+        ],
+        "text": "صُححت Z = VL/I في صندوق المصدر إلى Z = VT/I، وصُحح تبديل تسميتي القدرة الحقيقية والظاهرية في الصفين الأخيرين.",
+        "page": 197,
+        "sourcePdfPage": 197
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "قوانين مستخرجة من المثلث"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-lab0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "labV2",
+        "title": "راسم الإشارة وفرق الطور",
+        "experiment": "ac",
+        "text": "نموذج تعليمي نسبي مرتبط بشرح الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "راسم الإشارة وفرق الطور"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-formula0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "V = Vmax sin(ωt)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-formula1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xₗ = 2πfL",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-formula2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xc = 1/(2πfC)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-11-formula3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Z² = R² + (Xₗ − Xc)²",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "theme": "physlab",
+    "html": "<div data-physlab=\"1\"></div>",
+    "css": "",
+    "physicsChapter": 3,
+    "physicsLessonId": "lesson-g12-phys-1-3-11",
+    "themeVersion": 2
+  },
+  "physicsBook": {
+    "title": "الفيزياء · السادس العلمي · الجزء الأول",
+    "sourceFile": "مؤيد سليم الجزء الأول 2027.pdf",
+    "sourceSha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57",
+    "pdfPages": [
+      196,
+      197
+    ],
+    "printedPages": [
+      193,
+      194
+    ],
+    "lessonKey": "lesson-g12-phys-1-3-11",
+    "edition": "2027"
+  },
+  "sourceBook": {
+    "subject": "physics",
+    "grade": 12,
+    "part": 1,
+    "pdfPages": [
+      196,
+      197
+    ],
+    "sha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57"
+  }
+}

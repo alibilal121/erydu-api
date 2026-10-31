@@ -1,0 +1,479 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "id": "lesson-g12-phys-1-3-07-intro",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "intro",
+        "title": "الرنين في دائرة التوالي",
+        "text": "شرح الكتاب وأسئلته ورسومه، مع أدوات للاستذكار وتجارب توضح علاقات الدرس.",
+        "symbol": "AC",
+        "unit": "التيار المتناوب"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "الرنين في دائرة التوالي"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p181-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "الرنين",
+        "text": "الرنين في دائرة التيار المتناوب المتوالية R–L–C.",
+        "page": 181,
+        "sourcePdfPage": 181
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "الرنين"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p181-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ما المقصود بالرنين الكهربائي؟ وما فائدته العملية؟",
+        "answer": [
+          "حالة في دائرة R–L–C متوالية يصبح فيها التيار أعظم ما يمكن عند ثبات فولطية المصدر، وتتساوى XL وXC وتكون الممانعة بأصغر مقدار Z = R.",
+          "تستعمل في توليف دوائر الاستقبال الإذاعي."
+        ],
+        "page": 181,
+        "sourcePdfPage": 181
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ما المقصود بالرنين الكهربائي؟ وما فائدته العملية؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p181-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ماذا تنتج الإشارة الراديوية عند تردد معين؟ ومتى يكون تيار الاستقبال أعظم؟ وماذا تسمى هذه الحالة؟",
+        "answer": [
+          "تنتج تيارًا في دائرة الاستقبال يتغير بالتردد نفسه.",
+          "يكون أعظم ما يمكن عندما يساوي تردد الدائرة تردد الإشارة المراد استقبالها؛ فتتساوى XL وXC وتصبح Z = R.",
+          "تسمى هذه الحالة الرنين الكهربائي."
+        ],
+        "page": 181,
+        "sourcePdfPage": 181
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ماذا تنتج الإشارة الراديوية عند تردد معين؟ ومتى يكون تيار الاستقبال أعظم؟ وماذا تسمى هذه الحالة؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p181-s3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ما تأثير مقدار المقاومة في منحنى التيار عند الرنين عندما تكون: 1. صغيرة؟ 2. كبيرة؟",
+        "answer": [
+          "1. المقاومة الصغيرة تعطي قمة تيار عالية وضيقة «حادة».",
+          "2. المقاومة الكبيرة تعطي قمة أقل ارتفاعًا وأوسع عرضًا."
+        ],
+        "page": 181,
+        "sourcePdfPage": 181
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ما تأثير مقدار المقاومة في منحنى التيار عند الرنين عندما تكون: 1. صغيرة؟ 2. كبيرة؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p181-s3-native-audit-figure",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "sourceItem",
+        "sourcePdfPage": 181,
+        "sourceItemId": "p181-s3-native-audit-figure",
+        "title": "منحنيات الرنين لمقاومات مختلفة"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "منحنيات الرنين لمقاومات مختلفة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p181-s4",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "notes",
+        "title": "ما مميزات الرنين؟",
+        "items": [
+          "1. XL = XC، فالرادة المحصلة X = 0 والممانعة أصغر ما يمكن Z = R.",
+          "2. VL = VC؛ فولطيتاهما متعاكستان في الطور فتكون محصلتهما صفرًا، ويكون VT = VR.",
+          "3. فرق الطور بين فولطية المصدر والتيار صفر؛ ومتجها الطور متطابقان.",
+          "4. عامل القدرة Pf = cos 0° = 1.",
+          "5. القدرة الحقيقية تساوي الظاهرية: Preal = Papp.",
+          "6. تتصرف الدائرة بخواص أومية صرف.",
+          "7. التيار أعظم ما يمكن عند ثبات فولطية المصدر: Ir = VT/R.",
+          "8. القدرة المتوسطة المنقولة إلى الدائرة أعظم ما يمكن.",
+          "9. يعتمد التردد الرنيني والتردد الزاوي الطبيعي على L وC."
+        ],
+        "page": 181,
+        "sourcePdfPage": 181
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ما مميزات الرنين؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p182-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "في دائرة R–L–C متوالية، متى تعمل بخواص: 1. حثية؟ 2. سعوية؟ 3. مقاومة صرف؟",
+        "answer": [
+          "1. إذا كان f > fr: XL > XC، وVL > VC؛ تكون الخواص حثية.",
+          "2. إذا كان f < fr: XL < XC، وVL < VC؛ تكون الخواص سعوية.",
+          "3. إذا كان f = fr: XL = XC، وVL = VC؛ تكون خواصها مقاومة صرف."
+        ],
+        "page": 182,
+        "sourcePdfPage": 182
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "في دائرة R–L–C متوالية، متى تعمل بخواص: 1. حثية؟ 2. سعوية؟ 3. مقاومة صرف؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p182-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "الرنين في دوائر التيار المتناوب",
+        "headers": [
+          "العلاقة",
+          "حثية",
+          "سعوية",
+          "رنينية"
+        ],
+        "rows": [
+          [
+            "التردد",
+            "f > fr",
+            "f < fr",
+            "f = fr"
+          ],
+          [
+            "الرادتان",
+            "XL > XC",
+            "XL < XC",
+            "XL = XC"
+          ],
+          [
+            "فولطيتا المحث والمتسعة",
+            "VL > VC",
+            "VL < VC",
+            "VL = VC"
+          ]
+        ],
+        "text": "تصحيح تحريري: الرمز المطبوع f = fr في العمود الحثي صُحح إلى f > fr ليتفق مع شرح الصفحة.",
+        "page": 182,
+        "sourcePdfPage": 182
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "الرنين في دوائر التيار المتناوب"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p182-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ما الأهمية العملية لدائرة R–L–C المتوالية؟",
+        "answer": [
+          "تسمح باستجابة انتقائية لمصادر ذات ترددات مختلفة، وتكون القدرة المتوسطة المستلمة أعظم ما يمكن عند الرنين.",
+          "تكون رنينية عندما يساوي تردد الإشارة التردد الزاوي الطبيعي للدائرة، بعد توحيد استعمال f أو ω في طرفي المقارنة."
+        ],
+        "year": "وزاري",
+        "page": 182,
+        "sourcePdfPage": 182
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ما الأهمية العملية لدائرة R–L–C المتوالية؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p182-s2-native-audit-figure",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "sourceItem",
+        "sourcePdfPage": 182,
+        "sourceItemId": "p182-s2-native-audit-figure",
+        "title": "مناطق الاستجابة: سعوية ورنينية وحثية"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مناطق الاستجابة: سعوية ورنينية وحثية"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p182-s3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "وضح العلاقة بين مقاومة دائرة R–L–C وقمة منحنى التيار عند الرنين، مع رسم شكل المنحنى.",
+        "answer": [
+          "العلاقة بين R والتيار الرنيني عكسية عند ثبات الفولطية: Ir = VT/R.",
+          "R صغيرة: قمة عالية وضيقة. R كبيرة: قمة منخفضة وواسعة."
+        ],
+        "year": "وزاري",
+        "page": 182,
+        "sourcePdfPage": 182
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "وضح العلاقة بين مقاومة دائرة R–L–C وقمة منحنى التيار عند الرنين، مع رسم شكل المنحنى."
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p182-s3-native-audit-figure",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "sourceItem",
+        "sourcePdfPage": 182,
+        "sourceItemId": "p182-s3-native-audit-figure",
+        "title": "تأثير المقاومة في قمة التيار الرنيني"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "تأثير المقاومة في قمة التيار الرنيني"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p183-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "كيف يمكن تغيير التردد الرنيني لدائرة R–L–C المتوالية؟",
+        "answer": [
+          "بتغيير سعة المتسعة C أو معامل الحث الذاتي L، وفق fr = 1/(2π√(LC))."
+        ],
+        "page": 183,
+        "sourcePdfPage": 183
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "كيف يمكن تغيير التردد الرنيني لدائرة R–L–C المتوالية؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p183-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "علامَ تعتمد الممانعة الكلية للدائرة عند الرنين؟",
+        "answer": [
+          "على المقاومة R فقط؛ إذ Z = R، وتزداد بزيادتها."
+        ],
+        "page": 183,
+        "sourcePdfPage": 183
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "علامَ تعتمد الممانعة الكلية للدائرة عند الرنين؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p183-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ما شرط الرنين الكهربائي؟ واشتق منه التردد الزاوي الرنيني.",
+        "answer": [
+          "الشرط: XL = XC.",
+          "بالتعويض: ωrL = 1/(ωrC).",
+          "نضرب في ωrC: ωr²LC = 1.",
+          "إذن ωr² = 1/(LC).",
+          "بأخذ الجذر الموجب: ωr = 1/√(LC)، ومنه fr = 1/(2π√(LC))."
+        ],
+        "page": 183,
+        "sourcePdfPage": 183
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ما شرط الرنين الكهربائي؟ واشتق منه التردد الزاوي الرنيني."
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-p183-s3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "متى تتساوى القدرة الحقيقية والظاهرية؟ وكيف يتحقق ذلك؟",
+        "answer": [
+          "عندما يكون عامل القدرة Pf = 1.",
+          "يتحقق في المقاومة الصرف، أو في دائرة R–L–C عند الرنين حيث φ = 0 وcos φ = 1.",
+          "Pf = Preal/Papp = 1؛ لذا Preal = Papp."
+        ],
+        "page": 183,
+        "sourcePdfPage": 183
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "متى تتساوى القدرة الحقيقية والظاهرية؟ وكيف يتحقق ذلك؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-lab0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "labV2",
+        "title": "مختبر الرنين في دائرة التوالي",
+        "experiment": "resonance",
+        "text": "نموذج تعليمي نسبي مرتبط بشرح الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مختبر الرنين في دائرة التوالي"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-formula0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "V = Vmax sin(ωt)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-formula1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xₗ = 2πfL",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-formula2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xc = 1/(2πfC)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-07-formula3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Z² = R² + (Xₗ − Xc)²",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "theme": "physlab",
+    "html": "<div data-physlab=\"1\"></div>",
+    "css": "",
+    "physicsChapter": 3,
+    "physicsLessonId": "lesson-g12-phys-1-3-07",
+    "themeVersion": 2
+  },
+  "physicsBook": {
+    "title": "الفيزياء · السادس العلمي · الجزء الأول",
+    "sourceFile": "مؤيد سليم الجزء الأول 2027.pdf",
+    "sourceSha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57",
+    "pdfPages": [
+      181,
+      182,
+      183
+    ],
+    "printedPages": [
+      178,
+      179,
+      180
+    ],
+    "lessonKey": "lesson-g12-phys-1-3-07",
+    "edition": "2027"
+  },
+  "sourceBook": {
+    "subject": "physics",
+    "grade": 12,
+    "part": 1,
+    "pdfPages": [
+      181,
+      182,
+      183
+    ],
+    "sha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57"
+  }
+}
