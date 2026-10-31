@@ -1,0 +1,373 @@
+{
+  "id": "lesson-g12-chem-1-1-15",
+  "unit_id": "unit-g12-chem-1-1",
+  "code": "ch1-15",
+  "title_ar": "الانتروبي",
+  "estimated_minutes": 30,
+  "rank_order": 15,
+  "content": {
+    "version": 1,
+    "blocks": [
+      {
+        "id": "chem-p41",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "تحدث العملية التلقائية من تلقاء نفسها عند ظروف محددة من دون استمرار تدخل خارجي؛ ولا يعني ذلك بالضرورة أنها سريعة. من أمثلتها سقوط الماء من الشلال وانتشار العطر بعد فتح القنينة، كما يذوب ملح الطعام في الماء في الظروف المعتادة. أما صعود الماء إلى أعلى الشلال وتسلق قمة جبل وفصل غازي الهيليوم والنيون من مزيج فيحتاج إلى شغل أو تدخل خارجي. وقد يتغير الحكم بتغير الظروف؛ فالتلقائية وصف لاتجاه العملية في ظروفها، لا لسرعتها."
+          }
+        ]
+      },
+      {
+        "id": "chem-p42",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "الإنتروبي (S) دالة حالة ثرموديناميكية وخاصية شاملة؛ فهي تعتمد على حالة النظام وكمية المادة فيه، لا على المسار الذي أوصل إليه. وتُستخدم في هذا المستوى الدراسي بوصفها مقياسًا لمدى تشتت الطاقة وعدد الترتيبات المجهرية الممكنة، ويُقرّب معناها أحيانًا بعبارة «مقياس العشوائية». لا تختزل الإنتروبي في الفوضى المرئية وحدها. التغير فيها يساوي: ΔS = S₂ − S₁، حيث S₁ إنتروبي الحالة الابتدائية وS₂ إنتروبي الحالة النهائية؛ لذلك يكون ΔS موجبًا عند الزيادة وسالبًا عند النقصان."
+          }
+        ]
+      },
+      {
+        "id": "chem-p43",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "تكون إنتروبي المادة، في المقارنة العامة للمادة نفسها وتحت ظروف متقاربة، أكبر في الحالة الغازية منها في السائلة، وأكبر في السائلة منها في الصلبة: S(g) > S(l) > S(s). فالغاز يشغل حيزًا أوسع وتتحرك جسيماته بحرية أكبر، بينما تهتز جسيمات الصلب حول مواضع شبه ثابتة. لذلك يزيد الانتقال من صلب إلى سائل أو من سائل إلى غاز الإنتروبي عادةً، ويقل عند الانجماد أو التكاثف. التسامي (صلب → غاز) يزيدها بوضوح. كذلك يؤدي التسخين عادةً إلى زيادة الإنتروبي، والتبريد إلى نقصانها."
+          }
+        ]
+      },
+      {
+        "id": "chem-p44",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "تساعدنا العوامل الآتية على توقع إشارة ΔS، مع مراعاة أن الحكم النهائي يعتمد على النظام والظروف: زيادة الحجم المتاح للجسيمات أو خفض الضغط في الغاز يزيدان عدد الترتيبات الممكنة غالبًا؛ وزيادة عدد مولات الغاز في التفاعل تميل إلى زيادة الإنتروبي. كما أن التفكك إلى جسيمات أكثر، والانصهار والتبخر والتسامي، وامتزاج مواد متوافقة، تميل إلى زيادتها. أما رفع الضغط على الغاز أو خفض حرية حركة الجسيمات، والانجماد والتكاثف والاتحاد الذي يقلل عدد الجسيمات الغازية، فتميل إلى خفضها. لا تُعامل المساحة السطحية أو عدد المولات كقاعدة مستقلة مطلقة؛ افحص طبيعة العملية والحالات قبل تقرير الإشارة."
+          }
+        ]
+      },
+      {
+        "id": "chem-p45",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "عند إذابة مادة صلبة أيونية مثل NaCl في الماء، تسهم عمليتان في تغير الإنتروبي: امتزاج المذاب بالمذيب، وتفكك الشبكة الأيونية إلى أيونات تنتشر في المحلول. في المثال الدراسي المعتاد قد تكون المحصلة زيادة في إنتروبي النظام، لكن لا يصح تعميم أن كل عملية تحدث في محلول تزيد الإنتروبي دائمًا؛ فذوبان الغاز مثلًا قد يصاحبه انخفاض في إنتروبي الغاز بسبب انتقاله من الحالة الغازية إلى الوسط السائل. لحساب التغير القياسي للتفاعل نستخدم قيم الإنتروبي المولية القياسية للمواد:"
+          }
+        ]
+      },
+      {
+        "id": "chem-p46",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "للتفاعل الموزون aA + bB → gG + hH تكون العلاقة: ΔS°ᵣ = ΣnS°(النواتج) − ΣnS°(المتفاعلات) = [gS°G + hS°H] − [aS°A + bS°B]. نضرب قيمة S° لكل مادة في معاملها الموزون، ثم نجمع قيم النواتج ونطرح مجموع المتفاعلات. لا تساوي S° للعناصر في حالاتها القياسية صفرًا؛ فهذه ليست قاعدة الإنثالبي القياسي للتكوين. تُعطى القيم في هذا الدرس بوحدة J·K⁻¹·mol⁻¹، وتُفهم ΔS°ᵣ على أنها لكل مول من التفاعل كما كُتب."
+          }
+        ]
+      },
+      {
+        "id": "intro",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "سؤال تمهيدي: لماذا ينتشر العطر في الغرفة من دون أن يعود تلقائيًا إلى القنينة؟ تتوزع جزيئاته على عدد أكبر بكثير من المواضع الممكنة. تساعدنا الإنتروبي على وصف هذا الاتجاه، ثم نستخدم إشارة ΔS لتوقع ما إذا كان التغير يزيد إنتروبي النظام أم ينقصها."
+          }
+        ]
+      },
+      {
+        "id": "goals",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "أهداف التعلم: أن تشرح معنى الإنتروبي بوصفها دالة حالة وخاصية شاملة؛ وأن تتوقع إشارة ΔS في التغيرات الفيزيائية الشائعة؛ وأن تفسر أثر الحالة الفيزيائية والتسخين والضغط وعدد الجسيمات؛ وأن تحسب ΔS°ᵣ من قيم S° ومعاملات المعادلة الموزونة وتتحقق من وحدتها."
+          }
+        ]
+      },
+      {
+        "id": "definition-note",
+        "type": "custom.callout",
+        "props": {
+          "kind": "info",
+          "text": "تمييز مهم: ΔS = S₂ − S₁ يصف تغير إنتروبي النظام بين حالتين. أما التلقائية فلا يحسمها ΔS للنظام وحده؛ بل تعتمد على التغير الكلي لإنتروبي الكون، أو على ΔG عند ثبوت درجة الحرارة والضغط. سيُدرس معيار طاقة كبس الحرة في الدرس التالي."
+        }
+      },
+      {
+        "id": "state-cards",
+        "type": "custom.flashcards",
+        "props": {
+          "title": "بطاقات المفاهيم والرموز",
+          "cards": [
+            {
+              "front": "الإنتروبي S",
+              "back": "دالة حالة ثرموديناميكية وخاصية شاملة؛ تصف تشتت الطاقة وعدد الترتيبات المجهرية الممكنة."
+            },
+            {
+              "front": "ΔS",
+              "back": "التغير في إنتروبي النظام: ΔS = S₂ − S₁."
+            },
+            {
+              "front": "ΔS > 0",
+              "back": "إنتروبي النظام تزداد؛ مثال شائع: التبخر أو التسامي."
+            },
+            {
+              "front": "ΔS < 0",
+              "back": "إنتروبي النظام تنقص؛ مثال شائع: التكاثف أو الانجماد."
+            },
+            {
+              "front": "S°",
+              "back": "الإنتروبي المولية القياسية للمادة، وتؤخذ من الجداول؛ قيم العناصر في حالاتها القياسية ليست صفرًا."
+            },
+            {
+              "front": "Σ nS°",
+              "back": "مجموع قيم الإنتروبي المولية القياسية مضروبة في معاملات المواد في المعادلة الموزونة."
+            }
+          ]
+        }
+      },
+      {
+        "id": "state-quiz",
+        "type": "custom.quiz",
+        "props": {
+          "question": "أي ترتيب يمثل المقارنة العامة لإنتروبي المادة نفسها في الحالات الثلاث؟",
+          "options": [
+            "S(s) > S(l) > S(g)",
+            "S(g) > S(l) > S(s)",
+            "S(l) > S(s) > S(g)",
+            "تتساوى الحالات دائمًا"
+          ],
+          "answerIndex": 1
+        }
+      },
+      {
+        "id": "state-match",
+        "type": "custom.matching",
+        "props": {
+          "title": "طابق التغير بإشارته المتوقعة",
+          "pairs": [
+            {
+              "left": "انجماد سائل",
+              "right": "ΔS < 0"
+            },
+            {
+              "left": "تبخر سائل",
+              "right": "ΔS > 0"
+            },
+            {
+              "left": "تكاثف غاز",
+              "right": "ΔS < 0"
+            },
+            {
+              "left": "تسامي صلب",
+              "right": "ΔS > 0"
+            },
+            {
+              "left": "تسخين غاز",
+              "right": "ΔS > 0 غالبًا"
+            }
+          ]
+        }
+      },
+      {
+        "id": "phase-sort",
+        "type": "custom.sortOrder",
+        "props": {
+          "title": "رتّب الحالات بحسب الإنتروبي المتزايدة",
+          "instruction": "رتّب حالات المادة للمادة نفسها في ظروف متقاربة من الأقل إلى الأعلى إنتروبيًا.",
+          "items": [
+            "صلب",
+            "سائل",
+            "غاز"
+          ]
+        }
+      },
+      {
+        "id": "sign-quiz",
+        "type": "custom.quiz",
+        "props": {
+          "question": "بُرّد غاز النتروجين من 80°C إلى 20°C مع بقائه غازًا. ما إشارة ΔS للنظام؟",
+          "options": [
+            "موجبة لأن درجة الحرارة انخفضت",
+            "سالبة لأن التبريد يقلل الإنتروبي عادةً",
+            "صفر دائمًا",
+            "لا يمكن توقع الإشارة"
+          ],
+          "answerIndex": 1
+        }
+      },
+      {
+        "id": "phase-true",
+        "type": "custom.trueFalse",
+        "props": {
+          "question": "عند تسامي مادة صلبة إلى غاز تزداد إنتروبي النظام عادةً.",
+          "answer": true
+        }
+      },
+      {
+        "id": "solution-true",
+        "type": "custom.trueFalse",
+        "props": {
+          "question": "كل عملية تحدث في محلول تؤدي حتمًا إلى زيادة إنتروبي النظام.",
+          "answer": false
+        }
+      },
+      {
+        "id": "factors-categorize",
+        "type": "custom.categorize",
+        "props": {
+          "title": "صنّف الاتجاه المتوقع",
+          "groups": [
+            {
+              "name": "يميل إلى زيادة الإنتروبي",
+              "items": [
+                "التبخر",
+                "التسامي",
+                "التسخين",
+                "خفض ضغط الغاز وزيادة حجمه",
+                "زيادة عدد مولات الغاز"
+              ]
+            },
+            {
+              "name": "يميل إلى نقصان الإنتروبي",
+              "items": [
+                "التكاثف",
+                "الانجماد",
+                "التبريد",
+                "رفع ضغط الغاز وتقليل حجمه"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "example-fe",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "مثال محلول (1): احسب ΔS°ᵣ للتفاعل 4Fe(s) + 3O₂(g) → 2Fe₂O₃(s)، إذا كانت S°(O₂) = 205 وS°(Fe₂O₃) = 87 وS°(Fe) = 27 J·K⁻¹·mol⁻¹. المعطيات: معاملات المعادلة 4 و3 و2؛ المطلوب: ΔS°ᵣ. النواتج = 2 × 87 = 174 J·K⁻¹·mol⁻¹. المتفاعلات = (4 × 27) + (3 × 205) = 108 + 615 = 723 J·K⁻¹·mol⁻¹. إذن ΔS°ᵣ = 174 − 723 = −549 J·K⁻¹·mol⁻¹. الإشارة السالبة تعني أن إنتروبي النظام تنقص في التفاعل كما كُتب. تحقق: المعادلة موزونة، وقد ضُربت كل قيمة في معاملها."
+          }
+        ]
+      },
+      {
+        "id": "fe-check",
+        "type": "custom.typeAnswer",
+        "props": {
+          "question": "في المثال السابق، ما مجموع إنتروبي المتفاعلات بعد ضرب القيم في المعاملات؟ أدخل العدد فقط بوحدة J·K⁻¹·mol⁻¹.",
+          "answers": [
+            "723",
+            "723 J/K.mol",
+            "723 J·K⁻¹·mol⁻¹"
+          ],
+          "hint": "احسب (4 × 27) + (3 × 205).",
+          "caseSensitive": false
+        }
+      },
+      {
+        "id": "example-co",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "مثال محلول (2): 2CO(g) + O₂(g) → 2CO₂(g). المعطيات: S°(CO) = 198 وS°(CO₂) = 214 وS°(O₂) = 205 J·K⁻¹·mol⁻¹. النواتج = 2 × 214 = 428. المتفاعلات = (2 × 198) + (1 × 205) = 396 + 205 = 601. لذلك ΔS°ᵣ = 428 − 601 = −173 J·K⁻¹·mol⁻¹. تحقق: عدد ذرات C وO متساوٍ في طرفي المعادلة، كما أن وحدة الناتج هي وحدة الإنتروبي المولية نفسها."
+          }
+        ]
+      },
+      {
+        "id": "co-quiz",
+        "type": "custom.quiz",
+        "props": {
+          "question": "في التفاعل 2CO(g) + O₂(g) → 2CO₂(g)، ما قيمة مجموع إنتروبي النواتج؟ S°(CO₂) = 214 J·K⁻¹·mol⁻¹.",
+          "options": [
+            "214",
+            "428",
+            "601",
+            "173"
+          ],
+          "answerIndex": 1
+        }
+      },
+      {
+        "id": "home-si",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "تمرين (1-28): احسب ΔS°ᵣ للتفاعل SiH₄(g) + 2O₂(g) → SiO₂(s) + 2H₂O(l)، عند 25°C و1 atm، إذا كانت S°(SiH₄) = 206 وS°(SiO₂) = 42 وS°(H₂O) = 70 وS°(O₂) = 205 J·K⁻¹·mol⁻¹. النواتج = 42 + (2 × 70) = 182؛ المتفاعلات = 206 + (2 × 205) = 616؛ إذن ΔS°ᵣ = 182 − 616 = −434 J·K⁻¹·mol⁻¹. هذه النتيجة تطابق جواب التمرين المطبوع. لاحظ أن المعادلة موزونة: Si = 1 وH = 4 وO = 4 في كل طرف."
+          }
+        ]
+      },
+      {
+        "id": "calculation-sort",
+        "type": "custom.sortOrder",
+        "props": {
+          "title": "رتّب خطوات حساب ΔS°ᵣ",
+          "instruction": "ضع الخطوات بالترتيب الصحيح قبل إجراء الطرح.",
+          "items": [
+            "اكتب المعادلة الكيميائية موزونة وتحقق من حالاتها الفيزيائية.",
+            "اضرب S° لكل مادة في معاملها n.",
+            "اجمع قيم النواتج كلًّا على حدة.",
+            "اجمع قيم المتفاعلات كلًّا على حدة.",
+            "اطرح مجموع المتفاعلات من مجموع النواتج، ثم اكتب الوحدة والإشارة."
+          ]
+        }
+      },
+      {
+        "id": "calculation-fill",
+        "type": "custom.fillBlanks",
+        "props": {
+          "title": "أكمل قانون التغير القياسي للإنتروبي",
+          "text": "ΔS°ᵣ = Σ nS°(النواتج) − Σ nS°(المتفاعلات)",
+          "caseSensitive": false
+        }
+      },
+      {
+        "id": "simulation-note",
+        "type": "custom.callout",
+        "props": {
+          "kind": "tip",
+          "text": "محاكاة آمنة بلا مواد كيميائية: اكتب الأعداد من 1 إلى 8 على ثماني قصاصات ورقية، ثم وزّعها عشوائيًا بين صندوقين متساويين عشر مرات. ستلاحظ أن التوزيعات المتقاربة في عدد القصاصات تظهر بطرائق أكثر من اجتماعها كلها في صندوق واحد. هذا نموذج نوعي لتعدد الترتيبات الممكنة، وليس قياسًا فعليًا للإنتروبي ولا محاكاة كمية لجزيئات الغاز."
+        }
+      },
+      {
+        "id": "final-quiz",
+        "type": "custom.quiz",
+        "props": {
+          "question": "لماذا لا تكون قيمة S° للعناصر الحرة في حالاتها القياسية مساوية للصفر في الجداول المستخدمة هنا؟",
+          "options": [
+            "لأن معاملات المعادلة لا تساوي واحدًا",
+            "لأن S° إنتروبي مولية قياسية مطلقة مرجعية وليست إنثالبي التكوين القياسي",
+            "لأن العناصر لا تمتلك جسيمات",
+            "لأن وحدة الإنتروبي هي الجول فقط"
+          ],
+          "answerIndex": 1
+        }
+      },
+      {
+        "id": "closing-writing",
+        "type": "custom.writing",
+        "props": {
+          "prompt": "فسّر في فقرة قصيرة لماذا يكون ΔS سالبًا في التفاعل 4Fe(s) + 3O₂(g) → 2Fe₂O₃(s)، مستندًا إلى حالات المواد والنتيجة الحسابية −549 J·K⁻¹·mol⁻¹.",
+          "hint": "قارن وجود غاز الأكسجين في المتفاعلات بكون الناتج صلبًا، ثم اربط ذلك بإشارة ΔS.",
+          "sample": "تستهلك المعادلة ثلاثة مولات من غاز الأكسجين، وتنتج أكسيد الحديد الصلب. تقل حرية حركة الجسيمات ويقل التشتت في النظام؛ لذلك كان مجموع إنتروبي النواتج 174 أقل من مجموع إنتروبي المتفاعلات 723، فكان ΔS°ᵣ = −549 J·K⁻¹·mol⁻¹.",
+          "minLength": 40,
+          "maxLength": 500,
+          "rows": 4
+        }
+      }
+    ],
+    "layout": {
+      "html": "<main class=\"lesson-custom-scope entropy-lesson\" dir=\"rtl\" lang=\"ar\">\n<header class=\"hero\" id=\"start\"><div class=\"eyebrow\">الكيمياء · السادس العلمي · الفصل الأول · الدرس ١٥</div><h1>الإنتروبي</h1><p class=\"subtitle\">كيف نصف تشتت الطاقة واتجاه التغيرات الفيزيائية والكيميائية؟</p><p class=\"hero-intro\">ينتشر العطر في الغرفة ولا يعود إلى القنينة تلقائيًا. يساعدنا مفهوم الإنتروبي على فهم هذا الاتجاه، وعلى توقع التغير في النظام.</p><div class=\"meta\"><span>الكتاب · ص ٤١–٤٦</span><span>نحو ٣٠ دقيقة</span><span>مسائل وتفاعلات تعليمية</span></div><div class=\"hero-art\" aria-hidden=\"true\"><span class=\"particle p1\"></span><span class=\"particle p2\"></span><span class=\"particle p3\"></span><span class=\"particle p4\"></span><span class=\"particle p5\"></span><span class=\"particle p6\"></span><span class=\"particle p7\"></span><span class=\"particle p8\"></span><b>انتشار الجسيمات</b></div></header>\n<nav class=\"chapter-nav\" aria-label=\"أقسام الدرس\"><a href=\"#sec01\">التلقائية</a><a href=\"#sec02\">التعريف</a><a href=\"#sec03\">العوامل</a><a href=\"#sec04\">الحسابات</a><a href=\"#sec05\">الاستقصاء</a></nav>\n<section class=\"opening\"><h2>الفكرة المحورية</h2><p>الإنتروبي دالة حالة شاملة، وتغيرها يصف ما إذا كان تشتت الطاقة والترتيبات المجهرية الممكنة في النظام يزداد أم ينقص.</p><div class=\"goal-card\"><b>ستتمكن من</b><p>تعريف S وΔS، وتوقع الإشارة في التحولات، وحساب ΔS°ᵣ من قيم S°.</p></div></section><section class=\"lesson-section\" id=\"sec01\"><div class=\"section-head\"><span>01</span><h2>من التلقائية إلى الإنتروبي</h2></div><div class=\"entropy-slot\"><div data-block=\"chem-p41\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"intro\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"definition-note\"></div></div></section><section class=\"lesson-section\" id=\"sec02\"><div class=\"section-head\"><span>02</span><h2>معنى الإنتروبي وإشارتها</h2></div><div class=\"entropy-slot\"><div data-block=\"chem-p42\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"state-cards\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"state-quiz\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"state-match\"></div></div></section><section class=\"lesson-section\" id=\"sec03\"><div class=\"section-head\"><span>03</span><h2>كيف نتوقع تغير الإنتروبي؟</h2></div><div class=\"entropy-slot\"><div data-block=\"chem-p43\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"chem-p44\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"phase-sort\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"sign-quiz\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"phase-true\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"solution-true\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"factors-categorize\"></div></div></section><section class=\"lesson-section\" id=\"sec04\"><div class=\"section-head\"><span>04</span><h2>حساب التغير القياسي للإنتروبي</h2></div><div class=\"entropy-slot\"><div data-block=\"chem-p45\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"chem-p46\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"example-fe\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"fe-check\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"example-co\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"co-quiz\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"home-si\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"calculation-sort\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"calculation-fill\"></div></div></section><section class=\"lesson-section\" id=\"sec05\"><div class=\"section-head\"><span>05</span><h2>استقصاء ومراجعة</h2></div><div class=\"entropy-slot\"><div data-block=\"simulation-note\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"final-quiz\"></div></div>\n<div class=\"entropy-slot\"><div data-block=\"closing-writing\"></div></div></section><section class=\"summary\" id=\"summary\"><h2>خريطة الدرس</h2><div class=\"summary-grid\"><article><b>دالة حالة</b><p>تعتمد على الحالة الابتدائية والنهائية، لا على المسار.</p></article><article><b>إشارة التغير</b><p>ΔS > 0 زيادة، وΔS < 0 نقصان في إنتروبي النظام.</p></article><article><b>حساب التفاعل</b><p>مجموع قيم النواتج مطروحًا منه مجموع قيم المتفاعلات بعد ضربها في المعاملات.</p></article></div><p class=\"source-note\">المصدر التعليمي: صفحات الكتاب ٤١–٤٦ من كتاب الكيمياء للصف السادس العلمي، طبعة ٢٠٢٧. أُعيدت صياغة الشرح لتوضيح المفاهيم مع الإبقاء على جميع الأمثلة والقيم والتمارين المحددة. الرسم التوضيحي ومحاكاة القصاصات نماذج تعليمية وليسا بيانات تجريبية مقاسة.</p></section>\n<footer class=\"footer\"><b>أحسنت! راجع إشارات ΔS وخطوات الحساب.</b><p>الدرس التالي: طاقة كبس الحرة</p><a href=\"#start\">العودة إلى بداية الدرس ↑</a></footer></main>",
+      "css": ".lesson-custom-scope.entropy-lesson{--ink:#19323a;--muted:#526b72;--accent:#287688;--accent2:#8b3986;--paper:#fffefa;--wash:#eaf4f4;--line:#d6e3e5;max-width:1080px;margin:0 auto;padding:18px;background:var(--paper);color:var(--ink);font-family:\"IBM Plex Arabic\",Tahoma,Arial,sans-serif;line-height:1.9;overflow-wrap:anywhere}\n.lesson-custom-scope.entropy-lesson *{box-sizing:border-box}\n.lesson-custom-scope .hero{position:relative;overflow:hidden;padding:34px 30px;border-radius:26px;background:linear-gradient(125deg,#153f50,#287688);color:#fff}\n.lesson-custom-scope .eyebrow{font-size:14px;opacity:.9}\n.lesson-custom-scope .hero h1{font-size:38px;margin:8px 0;font-weight:800}\n.lesson-custom-scope .subtitle{font-size:21px;margin:0 0 8px}\n.lesson-custom-scope .hero-intro{max-width:650px;margin:8px 0}\n.lesson-custom-scope .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}\n.lesson-custom-scope .meta span{border:1px solid #ffffff70;border-radius:30px;padding:4px 12px;font-size:13px}\n.lesson-custom-scope .hero-art{position:absolute;left:24px;top:28px;width:210px;height:150px;border:1px solid #ffffff55;border-radius:20px;background:#ffffff12}\n.lesson-custom-scope .hero-art b{position:absolute;bottom:7px;right:0;left:0;text-align:center;font-size:12px}\n.lesson-custom-scope .particle{position:absolute;width:12px;height:12px;border-radius:50%;background:#f5d58a;box-shadow:0 0 0 5px #f5d58a22}\n.lesson-custom-scope .p1{top:24px;right:25px}.lesson-custom-scope .p2{top:55px;right:65px}.lesson-custom-scope .p3{top:28px;left:32px}.lesson-custom-scope .p4{top:85px;left:75px}.lesson-custom-scope .p5{top:65px;right:130px}.lesson-custom-scope .p6{top:105px;right:35px}.lesson-custom-scope .p7{top:15px;left:105px}.lesson-custom-scope .p8{top:95px;left:145px}\n.lesson-custom-scope .chapter-nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}\n.lesson-custom-scope .chapter-nav a,.lesson-custom-scope .footer a{color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:20px;padding:5px 12px}\n.lesson-custom-scope .opening,.lesson-custom-scope .lesson-section,.lesson-custom-scope .summary{margin:18px 0;padding:20px;border:1px solid var(--line);border-radius:20px;background:#fff}\n.lesson-custom-scope .opening h2,.lesson-custom-scope .summary h2{margin:0 0 8px;color:var(--accent2)}\n.lesson-custom-scope .goal-card{background:var(--wash);border-right:4px solid var(--accent);padding:10px 14px;border-radius:10px}\n.lesson-custom-scope .goal-card p{margin:3px 0}\n.lesson-custom-scope .section-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}\n.lesson-custom-scope .section-head span{display:grid;place-items:center;min-width:42px;height:42px;border-radius:50%;background:var(--accent);color:white;font-weight:800}\n.lesson-custom-scope .section-head h2{font-size:23px;margin:0}\n.lesson-custom-scope .entropy-slot{margin:14px 0}\n.lesson-custom-scope .entropy-slot:has(>div>p){padding:12px 15px;background:#f7faf9;border:1px solid var(--line);border-radius:12px}\n.lesson-custom-scope .summary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}\n.lesson-custom-scope .summary-grid article{padding:14px;background:var(--wash);border-radius:14px}\n.lesson-custom-scope .summary-grid b{color:var(--accent)}\n.lesson-custom-scope .source-note{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}\n.lesson-custom-scope .footer{margin-top:20px;padding:20px;text-align:center;border-radius:18px;background:#eef4f4}\n.lesson-custom-scope .footer a{display:inline-block}\n.lesson-custom-scope a:focus-visible,.lesson-custom-scope summary:focus-visible{outline:3px solid #e4a23a;outline-offset:3px}\n@media(max-width:800px){.lesson-custom-scope .hero-art{position:relative;left:auto;top:auto;margin:18px 0 0;width:100%;max-width:300px}.lesson-custom-scope .hero{padding:24px 20px}.lesson-custom-scope .summary-grid{grid-template-columns:1fr}}\n@media(max-width:600px){.lesson-custom-scope.entropy-lesson{padding:8px}.lesson-custom-scope .hero h1{font-size:30px}.lesson-custom-scope .subtitle{font-size:18px}.lesson-custom-scope .lesson-section,.lesson-custom-scope .opening,.lesson-custom-scope .summary{padding:14px}.lesson-custom-scope .section-head h2{font-size:20px}}\n@media(prefers-reduced-motion:reduce){.lesson-custom-scope *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}"
+    },
+    "sourceBook": {
+      "subject": "chemistry",
+      "grade": "grade-12",
+      "part": 1,
+      "edition": 2027,
+      "pdfSha256": "148b61f9afea61baf8620ee3a54d741b4d56371827d2adc53c29028adcb3172d",
+      "pdfPages": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "review": "revised_arabic_draft_manual_scientific_checks_recorded_in_companion_report"
+    }
+  }
+}
