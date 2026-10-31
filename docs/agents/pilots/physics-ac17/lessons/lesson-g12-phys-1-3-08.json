@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "id": "lesson-g12-phys-1-3-08-intro",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "intro",
+        "title": "عامل النوعية ونطاق التردد",
+        "text": "شرح الكتاب وأسئلته ورسومه، مع أدوات للاستذكار وتجارب توضح علاقات الدرس.",
+        "symbol": "AC",
+        "unit": "التيار المتناوب"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "عامل النوعية ونطاق التردد"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p184-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ما المقصود بنطاق التردد الزاوي؟ وعلامَ يعتمد؟",
+        "answer": [
+          "الفرق بين ترددي الزاوية على جانبي الرنين عند هبوط القدرة المتوسطة إلى نصف قيمتها العظمى: Δω = ω2 − ω1.",
+          "يتناسب طرديًا مع مقاومة الدائرة R، وعكسيًا مع معامل الحث L.",
+          "توضيح الصياغة: المقصود نقطتا نصف القدرة العظمى، لا نصف قيمة التردد."
+        ],
+        "page": 184,
+        "sourcePdfPage": 184
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ما المقصود بنطاق التردد الزاوي؟ وعلامَ يعتمد؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p184-s0-native-audit-figure",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "sourceItem",
+        "sourcePdfPage": 184,
+        "sourceItemId": "p184-s0-native-audit-figure",
+        "title": "نطاق التردد الزاوي عند نصف القدرة العظمى"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "نطاق التردد الزاوي عند نصف القدرة العظمى"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p184-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ماذا يحصل عندما تهبط القدرة المتوسطة إلى نصف أعظم مقدار في دائرة رنينية متوالية؟",
+        "answer": [
+          "نحصل على قيمتين للتردد الزاوي، ω1 وω2، على جانبي ωr؛ والفرق بينهما يمثل نطاق التردد الزاوي."
+        ],
+        "page": 184,
+        "sourcePdfPage": 184
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ماذا يحصل عندما تهبط القدرة المتوسطة إلى نصف أعظم مقدار في دائرة رنينية متوالية؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p184-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "متى تتحقق حالة الرنين في دائرة R–L–C المتوالية؟",
+        "answer": [
+          "عندما يساوي تردد المصدر التردد الرنيني، أي ω = ωr؛ فتكون القدرة المتوسطة أعظم ما يمكن عند ثبات فولطية المصدر.",
+          "تصحيح تحريري: صُححت العبارة المكررة «التردد الرنيني يساوي التردد الرنيني» إلى المقارنة بين تردد المصدر وتردد الرنين."
+        ],
+        "page": 184,
+        "sourcePdfPage": 184
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "متى تتحقق حالة الرنين في دائرة R–L–C المتوالية؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p184-s3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "متى تتساوى القدرة الحقيقية والظاهرية، وكيف يتحقق ذلك؟",
+        "answer": [
+          "عندما يكون عامل القدرة واحدًا؛ في مقاومة صرف، أو في R–L–C متوالية عند الرنين."
+        ],
+        "page": 184,
+        "sourcePdfPage": 184
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "متى تتساوى القدرة الحقيقية والظاهرية، وكيف يتحقق ذلك؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p184-s4",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "متى تعمل دائرة R–L–C المتوالية بخواص حثية أو سعوية أو مقاومة صرف؟",
+        "answer": [
+          "حثية: f > fr وXL > XC وVL > VC.",
+          "سعوية: f < fr وXL < XC وVL < VC.",
+          "مقاومة صرف عند الرنين: f = fr وXL = XC وVL = VC."
+        ],
+        "page": 184,
+        "sourcePdfPage": 184
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "متى تعمل دائرة R–L–C المتوالية بخواص حثية أو سعوية أو مقاومة صرف؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p184-s5",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "quiz",
+        "title": "صح أم خطأ مع التصحيح: دائرة R–L–C متوالية فيها محث ومتسعة ومقاومة صرف ومذبذب؛ عندما يكون تردد المذبذب أصغر من التردد الرنيني تكون خواصها حثية لأن XC > XL.",
+        "options": [
+          "صح",
+          "خطأ"
+        ],
+        "answerIndex": 1,
+        "explanation": "خطأ؛ الخواص سعوية عندما f < fr، وتكون XC > XL. تنبيه تحريري: تصحيح المصدر يذكر الخواص السعوية بصورة صحيحة، لكنه يقلب المتباينة بين XL وXC في آخر سطر؛ صُححت هنا.",
+        "page": 184,
+        "sourcePdfPage": 184
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "صح أم خطأ مع التصحيح: دائرة R–L–C متوالية فيها محث ومتسعة ومقاومة صرف ومذبذب؛ عندما يكون تردد المذبذب أصغر من التردد الرنيني تكون خواصها حثية لأن XC > XL."
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p185-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ماذا يحصل عندما تكون مقاومة دائرة الرنين المتوالية: 1. صغيرة؟ 2. كبيرة؟",
+        "answer": [
+          "1. تكون قمة القدرة المتوسطة عالية وحادة، وعرض النطاق Δω صغيرًا، وعامل النوعية Qf عاليًا.",
+          "2. تكون القمة أقل ارتفاعًا وأوسع، وعرض النطاق كبيرًا، وعامل النوعية منخفضًا."
+        ],
+        "page": 185,
+        "sourcePdfPage": 185
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ماذا يحصل عندما تكون مقاومة دائرة الرنين المتوالية: 1. صغيرة؟ 2. كبيرة؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p185-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ما عامل النوعية؟ وعلامَ يعتمد؟",
+        "answer": [
+          "هو نسبة التردد الزاوي الرنيني إلى نطاق التردد الزاوي: Qf = ωr/Δω.",
+          "لدائرة R–L–C المتوالية: Qf = (1/R)√(L/C)؛ لذا يعتمد على L وC وR."
+        ],
+        "page": 185,
+        "sourcePdfPage": 185
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ما عامل النوعية؟ وعلامَ يعتمد؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p185-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ما تأثير زيادة المقاومة في نطاق التردد الزاوي وعامل النوعية لدائرة رنينية متوالية؟",
+        "answer": [
+          "يزداد نطاق التردد الزاوي طرديًا مع R: Δω = R/L.",
+          "يقل عامل النوعية عكسيًا مع R: Qf = ωr/Δω = (1/R)√(L/C)، عند ثبات L وC.",
+          "تنبيه تحريري: صُححت العلاقة المقلوبة Δω = L/R في سطر من المصدر إلى R/L، المتفقة مع الجدول والشرح."
+        ],
+        "year": "وزاري",
+        "page": 185,
+        "sourcePdfPage": 185
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ما تأثير زيادة المقاومة في نطاق التردد الزاوي وعامل النوعية لدائرة رنينية متوالية؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p185-s3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "لماذا يزداد عامل النوعية كلما كانت مقاومة الدائرة الرنينية المتوالية صغيرة؟",
+        "answer": [
+          "لأنه يتناسب عكسيًا مع المقاومة عند ثبات L وC: Qf = (1/R)√(L/C)."
+        ],
+        "page": 185,
+        "sourcePdfPage": 185
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "لماذا يزداد عامل النوعية كلما كانت مقاومة الدائرة الرنينية المتوالية صغيرة؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p185-s4",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "علل: يزداد عامل النوعية في دائرة رنينية متوالية كلما صغرت مقاومتها.",
+        "answer": [
+          "المقاومة الصغيرة تعطي منحنى قدرة حادًا وعاليًا وعرض نطاق Δω صغيرًا؛ لذا تكون النسبة Qf = ωr/Δω كبيرة."
+        ],
+        "page": 185,
+        "sourcePdfPage": 185
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "علل: يزداد عامل النوعية في دائرة رنينية متوالية كلما صغرت مقاومتها."
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p186-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ما تأثير زيادة المقاومة في نطاق التردد الزاوي وعامل النوعية؟",
+        "answer": [
+          "عند ثبات L وC: Δω = R/L تزداد، وQf = (1/R)√(L/C) يقل."
+        ],
+        "page": 186,
+        "sourcePdfPage": 186
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ما تأثير زيادة المقاومة في نطاق التردد الزاوي وعامل النوعية؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p186-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "اشتق علاقة رياضية لحساب عامل النوعية.",
+        "answer": [
+          "التعريف: Qf = ωr/Δω.",
+          "نعوض ωr = 1/√(LC)، وΔω = R/L.",
+          "نقلب المقسوم عليه: Qf = [1/√(LC)] × (L/R).",
+          "بالتبسيط: Qf = (1/R)√(L/C)."
+        ],
+        "page": 186,
+        "sourcePdfPage": 186
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "اشتق علاقة رياضية لحساب عامل النوعية."
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p186-power-derivation",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "اشتق قانون عامل القدرة",
+        "answer": [
+          "Preal = VRIR.",
+          "من مثلث الفولطية: cos φ = VR/VT؛ لذا VR = VT cos φ.",
+          "في التوالي IR = IT.",
+          "بالتعويض: Preal = VTIT cos φ.",
+          "القدرة الظاهرية Papp = VTIT، ومنه PF = Preal/Papp = cos φ.",
+          "ملاحظة مصدر: الجزء التالي من الصفحة معنْون «القدرة الظاهرية» لكنه يكرر اشتقاق القدرة الحقيقية؛ حُفظت خطواته وأُبرز الفرق الصحيح."
+        ],
+        "sourcePdfPage": 186,
+        "page": 186
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "اشتق قانون عامل القدرة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-p186-s1-native-audit-figure",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "sourceItem",
+        "sourcePdfPage": 186,
+        "sourceItemId": "p186-s1-native-audit-figure",
+        "title": "مثلث الفولطية وعامل القدرة"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مثلث الفولطية وعامل القدرة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-lab0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "labV2",
+        "title": "مختبر الرنين في دائرة التوالي",
+        "experiment": "resonance",
+        "text": "نموذج تعليمي نسبي مرتبط بشرح الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مختبر الرنين في دائرة التوالي"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-formula0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "V = Vmax sin(ωt)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-formula1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xₗ = 2πfL",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-formula2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xc = 1/(2πfC)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-08-formula3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Z² = R² + (Xₗ − Xc)²",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "theme": "physlab",
+    "html": "<div data-physlab=\"1\"></div>",
+    "css": "",
+    "physicsChapter": 3,
+    "physicsLessonId": "lesson-g12-phys-1-3-08",
+    "themeVersion": 2
+  },
+  "physicsBook": {
+    "title": "الفيزياء · السادس العلمي · الجزء الأول",
+    "sourceFile": "مؤيد سليم الجزء الأول 2027.pdf",
+    "sourceSha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57",
+    "pdfPages": [
+      184,
+      185,
+      186
+    ],
+    "printedPages": [
+      181,
+      182,
+      183
+    ],
+    "lessonKey": "lesson-g12-phys-1-3-08",
+    "edition": "2027"
+  },
+  "sourceBook": {
+    "subject": "physics",
+    "grade": 12,
+    "part": 1,
+    "pdfPages": [
+      184,
+      185,
+      186
+    ],
+    "sha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57"
+  }
+}

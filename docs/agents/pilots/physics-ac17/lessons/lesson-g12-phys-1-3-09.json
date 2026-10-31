@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "id": "lesson-g12-phys-1-3-09-intro",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "intro",
+        "title": "القدرة وعامل القدرة",
+        "text": "شرح الكتاب وأسئلته ورسومه، مع أدوات للاستذكار وتجارب توضح علاقات الدرس.",
+        "symbol": "AC",
+        "unit": "التيار المتناوب"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "القدرة وعامل القدرة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-p187-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "القدرة الحقيقية والقدرة الظاهرية",
+        "text": "مراجعة عامل القدرة وحدوده وعلاقته بفرق الطور.",
+        "page": 187,
+        "sourcePdfPage": 187
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "القدرة الحقيقية والقدرة الظاهرية"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-p187-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ما المقصود بعامل القدرة؟",
+        "answer": [
+          "نسبة القدرة الحقيقية Preal إلى القدرة الظاهرية Papp: PF = Preal/Papp."
+        ],
+        "page": 187,
+        "sourcePdfPage": 187
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ما المقصود بعامل القدرة؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-p187-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ما العلاقة بين القدرة الحقيقية والظاهرية في دائرة متناوبة تحتوي مقاومة ومحثًا ومتسعة؟",
+        "answer": [
+          "Preal = Papp cos φ."
+        ],
+        "page": 187,
+        "sourcePdfPage": 187
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ما العلاقة بين القدرة الحقيقية والظاهرية في دائرة متناوبة تحتوي مقاومة ومحثًا ومتسعة؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-p187-s3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "هل يمكن أن يزيد عامل القدرة على الواحد الصحيح؟ ولماذا؟",
+        "answer": [
+          "كلا في الحمل المستهلك المدروس؛ لأن Preal لا تزيد على Papp، وPF = Preal/Papp ≤ 1."
+        ],
+        "page": 187,
+        "sourcePdfPage": 187
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "هل يمكن أن يزيد عامل القدرة على الواحد الصحيح؟ ولماذا؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-p187-s4",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "هل تستهلك المتسعة الصرف قدرة حقيقية؟ ولماذا؟",
+        "answer": [
+          "كلا؛ تخزن الطاقة في مجالها الكهربائي خلال ربع دورة، ثم تعيدها إلى المصدر في الربع الذي يليه."
+        ],
+        "page": 187,
+        "sourcePdfPage": 187
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "هل تستهلك المتسعة الصرف قدرة حقيقية؟ ولماذا؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-p187-s5",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ما أقل قيمة لعامل القدرة؟ وكيف نحصل عليها؟",
+        "answer": [
+          "أقل قيمة في النموذج المستهلك المدروس هي صفر عند مقدار فرق طور 90°.",
+          "تتحقق مع محث صرف أو متسعة صرف؛ فيكون الجهد والتيار متعامدين في مخطط الطور."
+        ],
+        "page": 187,
+        "sourcePdfPage": 187
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ما أقل قيمة لعامل القدرة؟ وكيف نحصل عليها؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-p187-s6",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "ما أكبر قيمة لعامل القدرة؟ وكيف نحصل عليها؟",
+        "answer": [
+          "أكبر قيمة 1 عندما φ = 0 وPF = cos 0° = 1.",
+          "تتحقق في المقاومة الصرف أو في R–L–C عند الرنين، حيث الجهد والتيار في الطور نفسه.",
+          "تنبيه تحريري: عنوان المصدر يكرر «أقل قيمة» بينما الجواب يشرح أكبر قيمة؛ صُحح العنوان ليتفق مع الجواب."
+        ],
+        "page": 187,
+        "sourcePdfPage": 187
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ما أكبر قيمة لعامل القدرة؟ وكيف نحصل عليها؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-p188-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "أصغر وأكبر قيمة لعامل القدرة",
+        "headers": [
+          "الحالة",
+          "فرق الطور",
+          "عامل القدرة",
+          "مخطط الطور"
+        ],
+        "rows": [
+          [
+            "محث صرف",
+            "الفولطية متقدمة على التيار 90°",
+            "PF = cos 90° = 0",
+            "V شاقولي وI أفقي"
+          ],
+          [
+            "متسعة صرف",
+            "التيار متقدم على الفولطية 90°",
+            "PF = cos 90° = 0",
+            "I شاقولي وV أفقي"
+          ],
+          [
+            "مقاومة صرف أو رنين",
+            "0°",
+            "PF = cos 0° = 1",
+            "V وI في الاتجاه نفسه"
+          ]
+        ],
+        "text": "تنبيه تحريري: صُححت θ = 90° المطبوعة تحت أكبر قيمة إلى θ = 0°.",
+        "page": 188,
+        "sourcePdfPage": 188
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "أصغر وأكبر قيمة لعامل القدرة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-p188-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "علل: لماذا لا يمكن أن تكون فولطية المقاومة أكبر من الفولطية الكلية؟",
+        "text": "هذا سؤال واجب ترك المصدر سطور إجابته فارغة. حُفظ السؤال دون اختراع جواب مطبوع. يُقصد سياقه دائرة R–L–C المتوالية.",
+        "page": 188,
+        "sourcePdfPage": 188
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "علل: لماذا لا يمكن أن تكون فولطية المقاومة أكبر من الفولطية الكلية؟"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-p188-factor-comparison",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "ميّز بين عامل القدرة وعامل النوعية",
+        "headers": [
+          "البند",
+          "عامل القدرة PF",
+          "عامل النوعية Qf"
+        ],
+        "rows": [
+          [
+            "التعريف",
+            "Preal/Papp",
+            "ωr/Δω"
+          ],
+          [
+            "العلاقة",
+            "PF = cos φ = R/Z في التوالي",
+            "Qf = (1/R)√(L/C) في الرنين المتوالي"
+          ],
+          [
+            "الاعتماد",
+            "فرق الطور، أو المقاومة R والممانعة Z",
+            "R وL وC، أو ωr وΔω"
+          ]
+        ],
+        "text": "كلا العاملين بلا وحدة، لكنهما يمثلان مفهومين مختلفين.",
+        "sourcePdfPage": 188,
+        "page": 188
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ميّز بين عامل القدرة وعامل النوعية"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-lab0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "labV2",
+        "title": "راسم الإشارة وفرق الطور",
+        "experiment": "ac",
+        "text": "نموذج تعليمي نسبي مرتبط بشرح الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "راسم الإشارة وفرق الطور"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-formula0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "V = Vmax sin(ωt)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-formula1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xₗ = 2πfL",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-formula2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xc = 1/(2πfC)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-09-formula3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Z² = R² + (Xₗ − Xc)²",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "theme": "physlab",
+    "html": "<div data-physlab=\"1\"></div>",
+    "css": "",
+    "physicsChapter": 3,
+    "physicsLessonId": "lesson-g12-phys-1-3-09",
+    "themeVersion": 2
+  },
+  "physicsBook": {
+    "title": "الفيزياء · السادس العلمي · الجزء الأول",
+    "sourceFile": "مؤيد سليم الجزء الأول 2027.pdf",
+    "sourceSha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57",
+    "pdfPages": [
+      187,
+      188
+    ],
+    "printedPages": [
+      184,
+      185
+    ],
+    "lessonKey": "lesson-g12-phys-1-3-09",
+    "edition": "2027"
+  },
+  "sourceBook": {
+    "subject": "physics",
+    "grade": 12,
+    "part": 1,
+    "pdfPages": [
+      187,
+      188
+    ],
+    "sha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57"
+  }
+}

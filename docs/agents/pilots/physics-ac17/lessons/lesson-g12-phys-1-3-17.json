@@ -1,0 +1,537 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "id": "lesson-g12-phys-1-3-17-intro",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "intro",
+        "title": "أسئلة خارجية محلولة ومراجعة",
+        "text": "شرح الكتاب وأسئلته ورسومه، مع أدوات للاستذكار وتجارب توضح علاقات الدرس.",
+        "symbol": "AC",
+        "unit": "التيار المتناوب"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "أسئلة خارجية محلولة ومراجعة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p216-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "أسئلة خارجية محلولة حول الفصل",
+        "text": "أسئلة مطبوعة داخل الكتاب نفسه؛ ليست أسئلة أُضيفت من خارج الملف.",
+        "page": 216,
+        "sourcePdfPage": 216
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "أسئلة خارجية محلولة حول الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p216-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "ملاحظة عن الملف",
+        "text": "يمثل الملف العملي مقاومة أومية ومحثًا على التوالي في النموذج المستعمل، مع قراءة بقية مكونات المسألة.",
+        "page": 216,
+        "sourcePdfPage": 216
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ملاحظة عن الملف"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p216-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "question",
+        "title": "السؤال (1): ملف مقاومته 600 Ω في نص السؤال موصول بمصدر متناوب تردده 50 Hz، وعامل القدرة 0.6 والقدرة الحقيقية 240 W. احسب Z وL وفولطية المصدر.",
+        "answer": [
+          "بحسب R = 600 Ω: Z = R/PF = 600/0.6 = 1000 Ω.",
+          "XL = √(Z² − R²) = √(1000000 − 360000) = 800 Ω.",
+          "L = XL/(2πf) = 800/(100π) = 8/π H.",
+          "I = √(Preal/R) = √(240/600) ≈ 0.632456 A؛ VT = IZ ≈ 632.456 V.",
+          "تعارض في المصدر: الحل يستعمل R = 60 Ω بدل 600 Ω؛ فيعطي Z = 100 Ω وXL = 80 Ω وL = 4/(5π) H، وI = 2 A وVT = 200 V.",
+          "كما أن تردد السؤال مطبوع 50H بدل 50 Hz، وسطر المربعات في الحل يحتوي صفرًا زائدًا؛ بُينت الوحدات والعمليات بوضوح."
+        ],
+        "page": 216,
+        "sourcePdfPage": 216
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال (1): ملف مقاومته 600 Ω في نص السؤال موصول بمصدر متناوب تردده 50 Hz، وعامل القدرة 0.6 والقدرة الحقيقية 240 W. احسب Z وL وفولطية المصدر."
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p216-s3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "الامتحان الشامل للفصل الثالث",
+        "text": "الأسئلة الآتية بلا حلول مطبوعة في صفحة الاختبار؛ حُفظت نصوصها دون إضافة حلول جديدة.",
+        "page": 216,
+        "sourcePdfPage": 216
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "الامتحان الشامل للفصل الثالث"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p216-s4",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "السؤال A(1) — 1",
+        "text": "ما المقصود بعامل القدرة؟ وما وحداته؟ وما العوامل التي يعتمد عليها؟",
+        "page": 216,
+        "sourcePdfPage": 216
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال A(1) — 1"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p216-A1-2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "sourcePdfPage": 216,
+        "page": 216,
+        "title": "السؤال A(1) — 2",
+        "text": "ما المقصود بعامل النوعية؟ وما وحداته؟ وما العوامل التي يعتمد عليها؟"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال A(1) — 2"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p216-A1-3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "sourcePdfPage": 216,
+        "page": 216,
+        "title": "السؤال A(1) — 3",
+        "text": "ما المقصود بالمقدار المؤثر للتيار المتناوب؟"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال A(1) — 3"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p216-A1-4",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "sourcePdfPage": 216,
+        "page": 216,
+        "title": "السؤال A(1) — 4",
+        "text": "ما المقصود برادة السعة؟ وعلامَ تعتمد؟ وما وحدتها؟"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال A(1) — 4"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p216-A1-5",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "sourcePdfPage": 216,
+        "page": 216,
+        "title": "السؤال A(1) — 5",
+        "text": "ما المقصود بالرنين الكهربائي؟ وما فائدته العملية؟"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال A(1) — 5"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p216-s5",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "السؤال B(1)",
+        "text": "دائرة R–L–C متوالية موصولة بمصدر متناوب. ما العلاقة بين متجه طور الفولطية الكلية ومتجه طور التيار عندما: 1. XL = XC. 2. XL > XC. 3. XL < XC؟",
+        "page": 216,
+        "sourcePdfPage": 216
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال B(1)"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p217-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "السؤال A(2) — 1",
+        "text": "علل: يُفضل استعمال التيار المتناوب في الدوائر الكهربائية.",
+        "page": 217,
+        "sourcePdfPage": 217
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال A(2) — 1"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p217-A2-2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "sourcePdfPage": 217,
+        "page": 217,
+        "title": "السؤال A(2) — 2",
+        "text": "لماذا تُرسل القدرة الكهربائية لمسافات بعيدة بفولطية عالية وتيار منخفض؟"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال A(2) — 2"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p217-A2-3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "sourcePdfPage": 217,
+        "page": 217,
+        "title": "السؤال A(2) — 3",
+        "text": "علل: منحنى القدرة في دائرة تيار متناوب حملها مقاومة صرف موجب دائمًا."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال A(2) — 3"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p217-A2-4",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "sourcePdfPage": 217,
+        "page": 217,
+        "title": "السؤال A(2) — 4",
+        "text": "علامَ يعتمد في دائرة R–L–C متوالية: أ. الممانعة الكلية. ب. عامل القدرة. ج. عامل النوعية؟"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال A(2) — 4"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p217-A2-5",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "sourcePdfPage": 217,
+        "page": 217,
+        "title": "السؤال A(2) — 5",
+        "text": "ماذا تمثل الأجزاء الموجبة والسالبة من منحنى القدرة الآنية في: أ. محث صرف. ب. متسعة صرف؟"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال A(2) — 5"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p217-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "السؤال B(2) — 1",
+        "text": "ما مقدار عامل القدرة، مع ذكر السبب، إذا كان الحمل: أ. مقاومة صرف. ب. محث صرف. ج. متسعة صرف. د. ملف ومتسعة على التوالي والدائرة ليست في حالة رنين؟",
+        "page": 217,
+        "sourcePdfPage": 217
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال B(2) — 1"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p217-B2-2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "sourcePdfPage": 217,
+        "page": 217,
+        "title": "السؤال B(2) — 2",
+        "text": "مصباح على التوالي مع محث صرف ومصدر متناوب؛ عند أي الترددات الزاوية، العالية أم المنخفضة، يكون أكثر توهجًا وعند أيها أقل؟"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال B(2) — 2"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p217-B2-3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "sourcePdfPage": 217,
+        "page": 217,
+        "title": "السؤال B(2) — 3",
+        "text": "ارسم مخططًا بيانيًا يوضح تغير رادة السعة مع سعة المتسعة."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال B(2) — 3"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p217-B2-4",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "sourcePdfPage": 217,
+        "page": 217,
+        "title": "السؤال B(2) — 4",
+        "text": "أثبت أن رادة السعة تقاس بالأوم."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال B(2) — 4"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p217-B2-5",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "sourcePdfPage": 217,
+        "page": 217,
+        "title": "السؤال B(2) — 5",
+        "text": "اشرح نشاطًا يبين تأثير التردد في رادة الحث."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال B(2) — 5"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p217-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "السؤال A(3)",
+        "text": "ملف موصول ببطارية فرق جهدها 20 V يمر فيه تيار 5 A. فُصل ثم وصل بمصدر متناوب جهده 20 V وتردده (700/22) Hz، فكان التيار 4 A. احسب: 1. معامل حثه الذاتي. 2. فرق الطور مع رسم مخطط الممانعة. 3. عامل القدرة. 4. القدرتين الحقيقية والظاهرية. ملاحظة: كسر التردد مطبوع بترتيب ملتبس في صفحة الاختبار؛ أُظهر بالترتيب المتفق مع المسألة نفسها في صفحة PDF 210.",
+        "page": 217,
+        "sourcePdfPage": 217
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال A(3)"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p217-s3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "السؤال B(3)",
+        "text": "دائرة R–L–C متوازية، جهدها 240 V، ومقاومتها 80 Ω، ورادة حثها 20 Ω ورادة سعتها 30 Ω. احسب: 1. تيار كل فرع. 2. التيار الكلي مع الرسم. 3. الممانعة الكلية. 4. فرق الطور وخواص الدائرة. 5. عامل القدرة. 6. القدرتين الظاهرية والحقيقية.",
+        "page": 217,
+        "sourcePdfPage": 217
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال B(3)"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p218-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "السؤال A(4)",
+        "text": "دائرة R–L–C متوالية فيها ملف مقاومته 10 Ω ومعامل حثه (1/π) H، ومقاومة صرف 50 Ω، ومتسعة صرف. تردد المصدر 50 Hz وجهده 200 V، وعامل القدرة 0.6 والخواص حثية. احسب: 1. تيار الدائرة. 2. سعة المتسعة. 3. مخطط الممانعة وفرق الطور بين الجهد الكلي والتيار.",
+        "page": 218,
+        "sourcePdfPage": 218
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال A(4)"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-p218-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "السؤال B(4)",
+        "text": "مقاومة صرف 150 Ω على التوالي مع محث مهمل المقاومة L = 0.2 H ومتسعة صرف، موصولة بمصدر تردده (500/π) Hz وجهده 300 V. احسب: 1. C التي تجعل الممانعة الكلية 150 Ω. 2. عامل القدرة وفرق الطور. 3. مخطط الممانعة. 4. التيار. 5. القدرتين الحقيقية والظاهرية. لا توجد حلول مطبوعة لهذين السؤالين في الصفحة؛ حُفظا دون إضافة حلول غير واردة.",
+        "page": 218,
+        "sourcePdfPage": 218
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "السؤال B(4)"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-formula0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "V = Vmax sin(ωt)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-formula1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xₗ = 2πfL",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-formula2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xc = 1/(2πfC)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-17-formula3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Z² = R² + (Xₗ − Xc)²",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "theme": "physlab",
+    "html": "<div data-physlab=\"1\"></div>",
+    "css": "",
+    "physicsChapter": 3,
+    "physicsLessonId": "lesson-g12-phys-1-3-17",
+    "themeVersion": 2
+  },
+  "physicsBook": {
+    "title": "الفيزياء · السادس العلمي · الجزء الأول",
+    "sourceFile": "مؤيد سليم الجزء الأول 2027.pdf",
+    "sourceSha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57",
+    "pdfPages": [
+      216,
+      217,
+      218
+    ],
+    "printedPages": [
+      213,
+      214,
+      215
+    ],
+    "lessonKey": "lesson-g12-phys-1-3-17",
+    "edition": "2027"
+  },
+  "sourceBook": {
+    "subject": "physics",
+    "grade": 12,
+    "part": 1,
+    "pdfPages": [
+      216,
+      217,
+      218
+    ],
+    "sha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57"
+  }
+}

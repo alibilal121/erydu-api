@@ -1,0 +1,535 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "id": "lesson-g12-phys-1-3-12-intro",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "intro",
+        "title": "طرائق حل مسائل التوالي",
+        "text": "شرح الكتاب وأسئلته ورسومه، مع أدوات للاستذكار وتجارب توضح علاقات الدرس.",
+        "symbol": "AC",
+        "unit": "التيار المتناوب"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "طرائق حل مسائل التوالي"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p198-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "notes",
+        "title": "ملاحظات حل مسائل الملف",
+        "items": [
+          "إذا أعطيت VT وI: Z = VT/I. إذا أعطيت VR وI: R = VR/I.",
+          "إذا أعطيت زاوية: tan φ = XL/R وPF = cos φ = R/Z.",
+          "إذا طلب L أو f أو ω تستعمل XL = ωL = 2πfL.",
+          "القدرة الحقيقية أو الظاهرية أو عامل القدرة قد تكون مفتاح الحل.",
+          "إذا عُرف اثنان من Z وR وXL، يستخرج الثالث من فيثاغورس."
+        ],
+        "page": 198,
+        "sourcePdfPage": 198
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ملاحظات حل مسائل الملف"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p198-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "notes",
+        "title": "ربط توالٍ R–L–C: مخطط الممانعة",
+        "items": [
+          "التيار نفسه في جميع العناصر الموجودة: IR = IL = IC = IT.",
+          "المحور الأفقي R، والشاقولي الرادة المحصلة X = XL − XC.",
+          "الوتر Z، والمجاور R، والمقابل X.",
+          "Z² = R² + (XL − XC)².",
+          "tan φ = (XL − XC)/R؛ cos φ = R/Z.",
+          "إذا كانت X موجبة فالمثلث أعلى المحور، وإذا كانت سالبة فأسفله."
+        ],
+        "page": 198,
+        "sourcePdfPage": 198
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ربط توالٍ R–L–C: مخطط الممانعة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p198-s1-native-audit-figure",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "sourceItem",
+        "sourcePdfPage": 198,
+        "sourceItemId": "p198-s1-native-audit-figure",
+        "title": "الممانعة والرادة المحصلة في التوالي"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "الممانعة والرادة المحصلة في التوالي"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p199-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "notes",
+        "title": "المجموعة الأولى: العلاقات من الرسم",
+        "items": [
+          "Z² = R² + (XL − XC)².",
+          "tan φ = (XL − XC)/R.",
+          "PF = cos φ = R/Z.",
+          "تنبيه تحريري: صُحح سطر Z² الذي يكتفي بـ XL² إلى مربع الرادة المحصلة لدائرة تحتوي العنصرين."
+        ],
+        "page": 199,
+        "sourcePdfPage": 199
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "المجموعة الأولى: العلاقات من الرسم"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p199-table1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "الرادات وقانون أوم والقدرة",
+        "headers": [
+          "البند",
+          "العلاقة أو البيان"
+        ],
+        "rows": [
+          [
+            "رادة الحث",
+            "XL = 2πfL = ωL"
+          ],
+          [
+            "رادة السعة",
+            "XC = 1/(2πfC) = 1/(ωC)"
+          ],
+          [
+            "قانون أوم للعناصر",
+            "Z = VT/I؛ XL = VL/I؛ R = VR/I؛ XC = VC/I"
+          ],
+          [
+            "عامل القدرة",
+            "PF = Preal/Papp"
+          ],
+          [
+            "القدرة الحقيقية",
+            "Preal = Ieff²R = VR,eff Ieff، بوحدة W"
+          ],
+          [
+            "القدرة الظاهرية",
+            "Papp = IeffVT,eff، بوحدة VA"
+          ]
+        ],
+        "text": "Preal ≤ Papp للحمل المستهلك؛ تشمل المساواة عند عامل قدرة يساوي 1.",
+        "page": 199,
+        "sourcePdfPage": 199
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "الرادات وقانون أوم والقدرة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p199-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "الزاوية وعامل القدرة",
+        "text": "عند |φ| ≈ 53° يكون cos φ ≈ 0.6؛ وعند |φ| ≈ 37° يكون cos φ ≈ 0.8. تحدد إشارة الزاوية من الخواص الحثية أو السعوية، ولا يحدد جيب التمام وحده الإشارة.",
+        "page": 199,
+        "sourcePdfPage": 199
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "الزاوية وعامل القدرة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p199-s3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "notes",
+        "title": "ملاحظة اتجاه مخطط الممانعة",
+        "items": [
+          "إذا XC < XL يكون X موجبًا والمخطط في الأعلى.",
+          "إذا XC > XL يكون X سالبًا والمخطط في الأسفل."
+        ],
+        "page": 199,
+        "sourcePdfPage": 199
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ملاحظة اتجاه مخطط الممانعة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p199-s4",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "العناصر والرموز والوحدات",
+        "headers": [
+          "البند",
+          "العلاقة أو البيان"
+        ],
+        "rows": [
+          [
+            "العلاقة التذكيرية",
+            "V = I×Z؛ أو فولطية العنصر = التيار × مقاومته أو رادته"
+          ],
+          [
+            "Z وR وXL وXC",
+            "Ω"
+          ],
+          [
+            "ω",
+            "rad/s"
+          ],
+          [
+            "f",
+            "Hz"
+          ],
+          [
+            "Preal",
+            "W"
+          ],
+          [
+            "Papp",
+            "VA"
+          ],
+          [
+            "PF = cos φ",
+            "بلا وحدة"
+          ],
+          [
+            "tan φ",
+            "نسبة بلا وحدة؛ الزاوية نفسها φ"
+          ],
+          [
+            "الفولطية",
+            "V"
+          ],
+          [
+            "التيار",
+            "A"
+          ]
+        ],
+        "text": "تصحيح تحريري: صُححت rad/w إلى rad/s، وميّزت tan φ عن زاوية الطور.",
+        "page": 199,
+        "sourcePdfPage": 199
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "العناصر والرموز والوحدات"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p199-s4-native-audit-figure",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "sourceItem",
+        "sourcePdfPage": 199,
+        "sourceItemId": "p199-s4-native-audit-figure",
+        "title": "مثلث قانون أوم التذكيري"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مثلث قانون أوم التذكيري"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p200-s0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "notes",
+        "title": "خطوات الحل بالطريقة المباشرة",
+        "items": [
+          "عند إعطاء ثلاثة مقادير رئيسية من R وXL وXC:",
+          "1. يستعمل فيثاغورس لإيجاد Z.",
+          "2. يستخرج التيار من VT/Z.",
+          "3. تستخرج الزاوية من tan φ.",
+          "4. تحدد الخواص ويرسم مخطط الطور.",
+          "5. يحسب عامل القدرة.",
+          "6. تحسب القدرة الظاهرية Papp.",
+          "7. تحسب القدرة الحقيقية Preal."
+        ],
+        "page": 200,
+        "sourcePdfPage": 200
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "خطوات الحل بالطريقة المباشرة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p200-s1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "notes",
+        "title": "النوع الثاني: المعطيات الفرعية",
+        "items": [
+          "إذا أعطيت مقادير فرعية، تستخرج منها المقادير الرئيسة R وXL وXC وZ ثم تطبق فيثاغورس.",
+          "إذا عرفت ω وL: XL = ωL. وإذا عرفت f وL: XL = 2πfL.",
+          "إذا عرفت ω وC: XC = 1/(ωC). وإذا عرفت f وC: XC = 1/(2πfC).",
+          "تنبيه تحريري: صُحح L المطبوع بجوار قانون السعة في آخر قائمة المعطيات إلى C."
+        ],
+        "page": 200,
+        "sourcePdfPage": 200
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "النوع الثاني: المعطيات الفرعية"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p200-s2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "table",
+        "title": "قوانين النوع الثاني من مسائل التوالي",
+        "headers": [
+          "البند",
+          "العلاقة أو البيان"
+        ],
+        "rows": [
+          [
+            "عامل القدرة والقدرة الحقيقية",
+            "PF = R/Z؛ Preal = VR,eff Ieff = Ieff²R"
+          ],
+          [
+            "VT مع I",
+            "Z = VT/I"
+          ],
+          [
+            "VR مع I",
+            "R = VR/I"
+          ],
+          [
+            "VL مع I",
+            "XL = VL/I"
+          ],
+          [
+            "VC مع I",
+            "XC = VC/I"
+          ],
+          [
+            "مقاومات متعددة على التوالي",
+            "RT = R1 + R2"
+          ]
+        ],
+        "text": "",
+        "page": 200,
+        "sourcePdfPage": 200
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "قوانين النوع الثاني من مسائل التوالي"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p200-s3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "text",
+        "title": "ملاحظة اختيار الإشارة",
+        "text": "عند حل علاقة تربيعية قد يظهر فرعان للرادة المحصلة. يختار الفرع الموجب للخواص الحثية والفرع السالب للخواص السعوية بحسب شروط السؤال، مع بقاء Z مقدارًا موجبًا.",
+        "page": 200,
+        "sourcePdfPage": 200
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ملاحظة اختيار الإشارة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p200-s3-native-audit-figure",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "sourceItem",
+        "sourcePdfPage": 200,
+        "sourceItemId": "p200-s3-native-audit-figure",
+        "title": "علاقة الجهد والتيار بالممانعة"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "علاقة الجهد والتيار بالممانعة"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-p200-s4",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "notes",
+        "title": "مفتاح الحل",
+        "items": [
+          "إذا أعطيت القدرة الحقيقية وعامل القدرة فهما مفتاحا الحل باستعمال Preal = Ieff²R وPF = R/Z.",
+          "إذا أعطيت جهدًا وتيارًا، تميّز فولطية المصدر من فولطية العنصر قبل اختيار Z أو R أو XL أو XC.",
+          "المقادير المستعملة في قوانين القدرة المتوسطة مؤثرة؛ لا تخلطها بالعظمى."
+        ],
+        "page": 200,
+        "sourcePdfPage": 200
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مفتاح الحل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-lab0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "labV2",
+        "title": "مختبر الرنين في دائرة التوالي",
+        "experiment": "resonance",
+        "text": "نموذج تعليمي نسبي مرتبط بشرح الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مختبر الرنين في دائرة التوالي"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-formula0",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "V = Vmax sin(ωt)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-formula1",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xₗ = 2πfL",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-formula2",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Xc = 1/(2πfC)",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    },
+    {
+      "id": "lesson-g12-phys-1-3-12-formula3",
+      "type": "paragraph",
+      "props": {
+        "physicsRole": "formula",
+        "title": "مرجع من قوانين الفصل",
+        "formula": "Z² = R² + (Xₗ − Xc)²",
+        "text": "من قوانين الفصل في الكتاب."
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "مرجع من قوانين الفصل"
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "theme": "physlab",
+    "html": "<div data-physlab=\"1\"></div>",
+    "css": "",
+    "physicsChapter": 3,
+    "physicsLessonId": "lesson-g12-phys-1-3-12",
+    "themeVersion": 2
+  },
+  "physicsBook": {
+    "title": "الفيزياء · السادس العلمي · الجزء الأول",
+    "sourceFile": "مؤيد سليم الجزء الأول 2027.pdf",
+    "sourceSha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57",
+    "pdfPages": [
+      198,
+      199,
+      200
+    ],
+    "printedPages": [
+      195,
+      196,
+      197
+    ],
+    "lessonKey": "lesson-g12-phys-1-3-12",
+    "edition": "2027"
+  },
+  "sourceBook": {
+    "subject": "physics",
+    "grade": 12,
+    "part": 1,
+    "pdfPages": [
+      198,
+      199,
+      200
+    ],
+    "sha256": "3f965f262b3b79ac8316f4e276a7be7994fd30c60c52a99a67ebbefeff234a57"
+  }
+}
