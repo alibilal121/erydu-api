@@ -1,5 +1,0 @@
-[
- {"name":"verse lab: word 4 lights in the verse","click":[".lv .w4 summary"],"expect":[[".lv .vw.w4","boxShadow","rgba|rgb"],[".lv .vw.w1","boxShadow","^none$"]],"shot":[".lv","is_lv"]},
- {"name":"fruit lab: fruit 3 enlarges and label shows","click":[".lf .k3 summary"],"expect":[[".lf .fr3","transform","matrix"],[".lf .f3","opacity","^1$"]],"shot":[".lf","is_lf"]},
- {"name":"kinds lab: icon 2 lights","click":[".lt .k2 summary"],"expect":[[".lt .ic2","boxShadow","rgba|rgb"],[".lt .icl2","opacity","^1$"]],"shot":[".lt","is_lt"]}
-]

@@ -1,1 +1,0 @@
--- Already included in the initial schema; kept for future extension.

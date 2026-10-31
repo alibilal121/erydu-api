@@ -1,7 +1,0 @@
-UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u02-01/read-eng-a1-u02-01-l03.mp3' WHERE id='read-eng-a1-u02-01-l03' AND line_text='Yes. His name is Omar.';
-UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u02-01/read-eng-a1-u02-01-l05.mp3' WHERE id='read-eng-a1-u02-01-l05' AND line_text='This is Mimi.';
-UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u02-01/read-eng-a1-u02-01-l06.mp3' WHERE id='read-eng-a1-u02-01-l06' AND line_text='Your sister?';
-UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u02-01/read-eng-a1-u02-01-l07.mp3' WHERE id='read-eng-a1-u02-01-l07' AND line_text='No! Mimi is my cat.';
-UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u02-01/read-eng-a1-u02-01-l08.mp3' WHERE id='read-eng-a1-u02-01-l08' AND line_text='Your cat is in the family, too!';
-UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u02-01/read-eng-a1-u02-01-l09.mp3' WHERE id='read-eng-a1-u02-01-l09' AND line_text='Mimi has a little bed at home.';
-UPDATE story_lines SET audio_url='https://erydu.com/story-audio/read-eng-a1-u02-01/read-eng-a1-u02-01-l10.mp3' WHERE id='read-eng-a1-u02-01-l10' AND line_text='Then your family has a very small bedroom!';

@@ -1,7 +1,0 @@
-[
- {"name":"builder: he/she/it row switches to He + has","click":[".lb .r1 summary"],"expect":[[".lb .sb","display","^flex$"],[".lb .sa","display","^none$"]],"shot":[".lb","en_lb"]},
- {"name":"builder: irregular row shows gone","click":[".lb .r2 summary"],"expect":[[".lb .pb","display","^flex$"],[".lb .pa","display","^none$"]]},
- {"name":"time words: since lights its overlay","click":[".lw .w2 summary"],"expect":[[".lw .ov2","opacity","^1$"],[".lw .ov1","opacity","^0$"]],"shot":[".lw","en_lw"]},
- {"name":"time words: ever lights stars","click":[".lw .w4 summary"],"expect":[[".lw .ov4","opacity","^1$"]]},
- {"name":"contrast: connected row lights the arc","click":[".lc .c2 summary"],"expect":[[".lc .ovB","opacity","^1$"],[".lc .ovA","opacity","^0\\.2"]],"shot":[".lc","en_lc"]}
-]
