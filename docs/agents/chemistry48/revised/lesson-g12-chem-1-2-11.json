@@ -13,7 +13,94 @@
         "type": "paragraph",
         "props": {
           "sourcePdfPage": 102,
-          "chemistryRole": "lessonContent"
+          "chemistryRole": "lessonContent",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"cifc95fcc78e39\">\n  <div class=\"ci53457b12a881\">@@CHEM_TEXT_0@@</div>\n  \n  <div class=\"ci8b354b54ebe6\">\n    <div class=\"ci8d7d9a603b50\">@@CHEM_TEXT_1@@</div>\n    <p class=\"cid7d160210ac8\">@@CHEM_TEXT_2@@</p>\n    <p class=\"ci7601aef51b18\"><span class=\"cib4b3ebb54012\">@@CHEM_TEXT_3@@</span>@@CHEM_TEXT_4@@</p>\n  </div>\n\n  <div class=\"ci8b354b54ebe6\">\n    <div class=\"ci8680bafedf35\">@@CHEM_TEXT_5@@</div>\n    <p class=\"ciae27048745fe\">@@CHEM_TEXT_6@@</p>\n  </div>\n\n  <div class=\"ci8cf1f7a758c3\">\n    <img src=\"https://erydu.com/books/chemistry-g12-part1-2027/assets/einstein.png\" class=\"ci02a792abc5c9\">\n    <div class=\"ci772696a580bc\">@@CHEM_TEXT_7@@</div>\n  </div>\n\n  <p class=\"ci00a3cfdd31d7\">@@CHEM_TEXT_8@@<span class=\"ci050e5e03f9b0\">@@CHEM_TEXT_9@@</span>@@CHEM_TEXT_10@@</p>\n  \n  <div class=\"cib0f3e54c1567\">\n    <div class=\"cif91abcd75c94\">@@CHEM_TEXT_11@@<span class=\"ci7967edb47656\"><div class=\"ci779efa65cb29\">@@CHEM_TEXT_12@@</div><div class=\"cica650ac7bfe9\">@@CHEM_TEXT_13@@</div></span>\n    </div>\n  </div>\n\n  <p class=\"cibf9d57d795a3\">@@CHEM_TEXT_14@@</p>\n\n  <div class=\"ci8b354b54ebe6\">\n    <div class=\"ci8680bafedf35\">@@CHEM_TEXT_15@@</div>\n    <p class=\"cic67d5339013b\">@@CHEM_TEXT_16@@</p>\n  </div>\n\n  <div class=\"ci8b354b54ebe6\">\n    <div class=\"ci8d7d9a603b50\">@@CHEM_TEXT_17@@</div>\n    <p class=\"cid7d160210ac8\">@@CHEM_TEXT_18@@</p>\n    <p class=\"ci7601aef51b18\"><span class=\"cib4b3ebb54012\">@@CHEM_TEXT_19@@</span>@@CHEM_TEXT_20@@</p>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "4 تأثير اضافة العامل المساعد",
+              "kind": "text"
+            },
+            {
+              "text": "علل/",
+              "kind": "text"
+            },
+            {
+              "text": "العامل المساعد لا يؤثر على موضع الاتزان",
+              "kind": "text"
+            },
+            {
+              "text": "ج/",
+              "kind": "text"
+            },
+            {
+              "text": " لأن العامل المساعد يزيد من سرعة التفاعل الامامي والتفاعل الخلفي بنفس الدرجة حيث يتم الوصول الى حالة الاتزان بسرعة عالية بدون حدوث تغيرات في المواد الداخلة في التفاعل",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظة Note",
+              "kind": "text"
+            },
+            {
+              "text": "عند اضافة العامل المساعد على تفاعل متزن فأنه لا يؤثر على موضع الاتزان.",
+              "kind": "text"
+            },
+            {
+              "text": "( 2 - 11 ) العوامل المؤثرة على قيمة ثابت الاتزان",
+              "kind": "text"
+            },
+            {
+              "text": "ان كل من الضغط والحجم والتركيز والعامل المساعد لا يؤثر على قيمة ثابت الاتزان . ",
+              "kind": "text"
+            },
+            {
+              "text": "درجة الحرارة",
+              "kind": "text"
+            },
+            {
+              "text": " فقط تؤثر على ثابت الاتزان حيث ان ثابت الاتزان يزداد بزيادة التراكيز المواد الناتجة :",
+              "kind": "text"
+            },
+            {
+              "text": "\n      ثابت الاتزان = ",
+              "kind": "text"
+            },
+            {
+              "text": "[نواتج]",
+              "kind": "text"
+            },
+            {
+              "text": "[متفاعلات]",
+              "kind": "text"
+            },
+            {
+              "text": "اي ان ثابت الاتزان يتناسب طردياً مع تركيز المواد الناتجة",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظة Note",
+              "kind": "text"
+            },
+            {
+              "text": "مهمة: الحرارة تجعل التفاعل امامي وثابت الاتزان يزداد واذا خلفي يقل",
+              "kind": "text"
+            },
+            {
+              "text": "علل/",
+              "kind": "text"
+            },
+            {
+              "text": "تغير التركيز او الحجم او الضغط لا يؤثر على قيمة ثابت الاتزان",
+              "kind": "text"
+            },
+            {
+              "text": "ج/",
+              "kind": "text"
+            },
+            {
+              "text": " لأن التغير في التركيز او الحجم او الضغط يؤثر على موضع الاتزان فقط بينما النسبة بين تراكيز المواد الناتجة والمتفاعلة تبقى ثابتة.",
+              "kind": "text"
+            }
+          ]
         },
         "content": [
           {
@@ -27,7 +114,198 @@
         "type": "paragraph",
         "props": {
           "sourcePdfPage": 103,
-          "chemistryRole": "lessonContent"
+          "chemistryRole": "lessonContent",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"cifc95fcc78e39\">\n  <div class=\"cid2eda5e37d38\">\n    <div class=\"cic5411fad6872\">@@CHEM_TEXT_0@@</div>\n    <ul class=\"ci3318d957f462\">\n      <li>@@CHEM_TEXT_1@@</li>\n      <li><span class=\"ci9e10a14eeb37\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@</li>\n      <li><span class=\"ci9e10a14eeb37\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@</li>\n      <li><span class=\"ci9e10a14eeb37\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@</li>\n      <li><span class=\"ci9e10a14eeb37\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@</li>\n      <li><span class=\"ci9e10a14eeb37\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@</li>\n    </ul>\n  </div>\n\n  <div class=\"cie9eb809c6bea\">@@CHEM_TEXT_12@@</div>\n\n  <div class=\"ci2bb891c42c86\">\n    <div class=\"ci8504ec751892\">@@CHEM_TEXT_13@@</div>\n    <p class=\"ci7601aef51b18\">@@CHEM_TEXT_14@@</p>\n    <p dir=\"ltr\" class=\"cidbfe7030ebbe\">@@CHEM_TEXT_15@@<span class=\"chem-sub\">@@CHEM_TEXT_16@@</span>@@CHEM_TEXT_17@@<span class=\"chem-sub\">@@CHEM_TEXT_18@@</span>@@CHEM_TEXT_19@@<span class=\"chem-sub\">@@CHEM_TEXT_20@@</span>@@CHEM_TEXT_21@@</p>\n    <ol class=\"ciaef9912da921\">\n      <li>@@CHEM_TEXT_22@@</li>\n      <li>@@CHEM_TEXT_23@@<span class=\"chem-sub\">@@CHEM_TEXT_24@@</span>@@CHEM_TEXT_25@@<span class=\"chem-sub\">@@CHEM_TEXT_26@@</span>@@CHEM_TEXT_27@@</li>\n      <li>@@CHEM_TEXT_28@@</li>\n      <li>@@CHEM_TEXT_29@@</li>\n    </ol>\n  </div>\n\n  <div class=\"ci2bb891c42c86\">\n    <div class=\"cic5411fad6872\">@@CHEM_TEXT_30@@</div>\n    <p class=\"ci7601aef51b18\">@@CHEM_TEXT_31@@</p>\n    <table class=\"ci691dc952d833\">\n      <tr class=\"ci45807802caaf\">\n        <th class=\"cif561b44905ad\">@@CHEM_TEXT_32@@</th>\n        <th class=\"cif561b44905ad\">@@CHEM_TEXT_33@@</th>\n        <th class=\"cif561b44905ad\">@@CHEM_TEXT_34@@</th>\n      </tr>\n      <tr><td class=\"cif561b44905ad\">@@CHEM_TEXT_35@@</td><td class=\"ci933b578d0c27\">@@CHEM_TEXT_36@@</td><td class=\"cif561b44905ad\">@@CHEM_TEXT_37@@</td></tr>\n      <tr><td class=\"cif561b44905ad\">@@CHEM_TEXT_38@@</td><td class=\"ci933b578d0c27\">@@CHEM_TEXT_39@@</td><td class=\"cif561b44905ad\">@@CHEM_TEXT_40@@</td></tr>\n      <tr><td class=\"cif561b44905ad\">@@CHEM_TEXT_41@@</td><td class=\"ci933b578d0c27\">@@CHEM_TEXT_42@@</td><td class=\"cif561b44905ad\">@@CHEM_TEXT_43@@</td></tr>\n      <tr><td class=\"cif561b44905ad\">@@CHEM_TEXT_44@@</td><td class=\"ci933b578d0c27\">@@CHEM_TEXT_45@@</td><td class=\"cif561b44905ad\">@@CHEM_TEXT_46@@</td></tr>\n    </table>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "ملاحظات Note",
+              "kind": "text"
+            },
+            {
+              "text": "هناك خمسة انماط من اسئلة قاعدة لو شاتلية",
+              "kind": "text"
+            },
+            {
+              "text": "النمط الاول :",
+              "kind": "text"
+            },
+            {
+              "text": " ما تأثير كل من العوامل الاتية على حالة الاتزان وثابت الاتزان",
+              "kind": "text"
+            },
+            {
+              "text": "النمط الثاني",
+              "kind": "text"
+            },
+            {
+              "text": " صف اجراءات ترفع المنتوج (نعطي الاجراءات التي تجعل التفاعل امامي)",
+              "kind": "text"
+            },
+            {
+              "text": "النمط الثالث",
+              "kind": "text"
+            },
+            {
+              "text": " يطلب قيمة ثابت الاتزان أكبر ام أصغر بتغير درجة الحرارة",
+              "kind": "text"
+            },
+            {
+              "text": "النمط الرابع",
+              "kind": "text"
+            },
+            {
+              "text": " يعطي قيمتين ثابت اتزان بدرجات حرارة مختلفة ويطلب هل التفاعل ماص ام باعث",
+              "kind": "text"
+            },
+            {
+              "text": "النمط الخامس",
+              "kind": "text"
+            },
+            {
+              "text": " تعاليل قاعدة لو شاتلية",
+              "kind": "text"
+            },
+            {
+              "text": "النمط الاول",
+              "kind": "text"
+            },
+            {
+              "text": "س (2-15) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "ما تأثير كل من العوامل التالية على حالة الاتزان وثابت الاتزان: للتفاعل المتزن الاتي:",
+              "kind": "text"
+            },
+            {
+              "text": "N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "F",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2NF",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "    ΔH = 38.5 KJ/mol",
+              "kind": "text"
+            },
+            {
+              "text": "تسخين خليط الاتزان في اناء مغلق.",
+              "kind": "text"
+            },
+            {
+              "text": "سحب N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "F",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": " من خليط الاتزان عند ثبوت الحرارة والحجم.",
+              "kind": "text"
+            },
+            {
+              "text": "خفض الضغط على الخليط المتزن بدرجة حرارة ثابتة.",
+              "kind": "text"
+            },
+            {
+              "text": "اضافة العامل المساعد على خليط الاتزان.",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظة بما ان (+ = ΔH) إذاً التفاعل ماص (الحرارة بالمتفاعلات)",
+              "kind": "text"
+            },
+            {
+              "text": "ت",
+              "kind": "cell"
+            },
+            {
+              "text": "حالة الاتزان",
+              "kind": "cell"
+            },
+            {
+              "text": "ثابت الاتزان",
+              "kind": "cell"
+            },
+            {
+              "text": "1",
+              "kind": "cell"
+            },
+            {
+              "text": "امامي",
+              "kind": "cell"
+            },
+            {
+              "text": "يزداد",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "خلفي",
+              "kind": "cell"
+            },
+            {
+              "text": "لا يتأثر",
+              "kind": "cell"
+            },
+            {
+              "text": "3",
+              "kind": "cell"
+            },
+            {
+              "text": "امامي",
+              "kind": "cell"
+            },
+            {
+              "text": "لا يتأثر",
+              "kind": "cell"
+            },
+            {
+              "text": "4",
+              "kind": "cell"
+            },
+            {
+              "text": "لا يؤثر",
+              "kind": "cell"
+            },
+            {
+              "text": "لا يتأثر",
+              "kind": "cell"
+            }
+          ]
         },
         "content": [
           {
@@ -41,7 +319,246 @@
         "type": "paragraph",
         "props": {
           "sourcePdfPage": 104,
-          "chemistryRole": "lessonContent"
+          "chemistryRole": "lessonContent",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"cifc95fcc78e39\">\n  <div class=\"ci5f669e1832c7\">\n    <div class=\"ci8504ec751892\">@@CHEM_TEXT_0@@</div>\n    <p class=\"ci7601aef51b18\">@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@</p>\n    <div class=\"ci8c88640947fe\">\n      <ul class=\"cie3b559453781\">\n        <li>@@CHEM_TEXT_8@@</li>\n        <li>@@CHEM_TEXT_9@@<span class=\"chem-sub\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@</li>\n        <li>@@CHEM_TEXT_12@@</li>\n      </ul>\n      <ul class=\"cie3b559453781\">\n        <li>@@CHEM_TEXT_13@@<span class=\"chem-sub\">@@CHEM_TEXT_14@@</span>@@CHEM_TEXT_15@@</li>\n        <li>@@CHEM_TEXT_16@@</li>\n      </ul>\n    </div>\n  </div>\n\n  <div class=\"ci2bb891c42c86\">\n    <div class=\"cic5411fad6872\">@@CHEM_TEXT_17@@</div>\n    <p class=\"ci7601aef51b18\">@@CHEM_TEXT_18@@</p>\n    <table class=\"ci691dc952d833\">\n      <tr class=\"ci45807802caaf\">\n        <th class=\"cif561b44905ad\">@@CHEM_TEXT_19@@</th>\n        <th class=\"cif561b44905ad\">@@CHEM_TEXT_20@@</th>\n        <th class=\"cif561b44905ad\">@@CHEM_TEXT_21@@</th>\n      </tr>\n      <tr><td class=\"cif561b44905ad\">@@CHEM_TEXT_22@@</td><td class=\"ci933b578d0c27\">@@CHEM_TEXT_23@@</td><td class=\"cif561b44905ad\">@@CHEM_TEXT_24@@</td></tr>\n      <tr><td class=\"cif561b44905ad\">@@CHEM_TEXT_25@@</td><td class=\"ci933b578d0c27\">@@CHEM_TEXT_26@@</td><td class=\"cif561b44905ad\">@@CHEM_TEXT_27@@</td></tr>\n      <tr><td class=\"cif561b44905ad\">@@CHEM_TEXT_28@@</td><td class=\"ci933b578d0c27\">@@CHEM_TEXT_29@@</td><td class=\"cif561b44905ad\">@@CHEM_TEXT_30@@</td></tr>\n      <tr><td class=\"cif561b44905ad\">@@CHEM_TEXT_31@@</td><td class=\"ci933b578d0c27\">@@CHEM_TEXT_32@@</td><td class=\"cif561b44905ad\">@@CHEM_TEXT_33@@</td></tr>\n      <tr><td class=\"cif561b44905ad\">@@CHEM_TEXT_34@@</td><td class=\"ci933b578d0c27\">@@CHEM_TEXT_35@@</td><td class=\"cif561b44905ad\">@@CHEM_TEXT_36@@</td></tr>\n    </table>\n  </div>\n\n  <div class=\"cic2feb9bfbe1b\">\n    <div class=\"ci8504ec751892\">@@CHEM_TEXT_37@@</div>\n    <p dir=\"ltr\" class=\"ci6f8924fb69f7\">@@CHEM_TEXT_38@@<span class=\"chem-sub\">@@CHEM_TEXT_39@@</span>@@CHEM_TEXT_40@@<span class=\"chem-sub\">@@CHEM_TEXT_41@@</span>@@CHEM_TEXT_42@@<span class=\"chem-sub\">@@CHEM_TEXT_43@@</span>@@CHEM_TEXT_44@@<span class=\"chem-sub\">@@CHEM_TEXT_45@@</span></p>\n    <p class=\"ci7601aef51b18\">@@CHEM_TEXT_46@@</p>\n    <p class=\"ci7601aef51b18\">@@CHEM_TEXT_47@@</p>\n  </div>\n\n  <div class=\"ci2bb891c42c86\">\n    <div class=\"cic5411fad6872\">@@CHEM_TEXT_48@@</div>\n    <p class=\"ci7601aef51b18\">@@CHEM_TEXT_49@@</p>\n    <table class=\"ci691dc952d833\">\n      <tr class=\"ci45807802caaf\">\n        <th class=\"cif561b44905ad\">@@CHEM_TEXT_50@@</th>\n        <th class=\"cif561b44905ad\">@@CHEM_TEXT_51@@</th>\n        <th class=\"cif561b44905ad\">@@CHEM_TEXT_52@@</th>\n      </tr>\n      <tr><td class=\"cif561b44905ad\">@@CHEM_TEXT_53@@</td><td class=\"ci933b578d0c27\">@@CHEM_TEXT_54@@</td><td class=\"cif561b44905ad\">@@CHEM_TEXT_55@@</td></tr>\n      <tr><td class=\"cif561b44905ad\">@@CHEM_TEXT_56@@</td><td class=\"ci933b578d0c27\">@@CHEM_TEXT_57@@</td><td class=\"cif561b44905ad\">@@CHEM_TEXT_58@@</td></tr>\n    </table>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "س (2-6) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "التفاعل الغازي المتزن الاتي PCl",
+              "kind": "text"
+            },
+            {
+              "text": "5(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ PCl",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + Cl",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " انثالبي التفاعل تساوي ΔH = 92.5 KJ/mol. ما تأثير كل من العوامل الاتية على حالة الاتزان وثابت الاتزان .",
+              "kind": "text"
+            },
+            {
+              "text": "1- خفض درجة الحرارة",
+              "kind": "text"
+            },
+            {
+              "text": "3- سحب PCl",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " من خليط الاتزان",
+              "kind": "text"
+            },
+            {
+              "text": "5- اضافة العامل المساعد",
+              "kind": "text"
+            },
+            {
+              "text": "2- اضافة زيادة من Cl",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " الى خليط الاتزان",
+              "kind": "text"
+            },
+            {
+              "text": "4- زيادة الضغط على خليط الاتزان",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظة (+ = ΔH) التفاعل ماص (الحرارة بالمتفاعلات)",
+              "kind": "text"
+            },
+            {
+              "text": "ت",
+              "kind": "cell"
+            },
+            {
+              "text": "حالة الاتزان",
+              "kind": "cell"
+            },
+            {
+              "text": "ثابت الاتزان",
+              "kind": "cell"
+            },
+            {
+              "text": "1",
+              "kind": "cell"
+            },
+            {
+              "text": "خلفي",
+              "kind": "cell"
+            },
+            {
+              "text": "يقل",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "خلفي",
+              "kind": "cell"
+            },
+            {
+              "text": "لا يتأثر",
+              "kind": "cell"
+            },
+            {
+              "text": "3",
+              "kind": "cell"
+            },
+            {
+              "text": "امامي",
+              "kind": "cell"
+            },
+            {
+              "text": "لا يتأثر",
+              "kind": "cell"
+            },
+            {
+              "text": "4",
+              "kind": "cell"
+            },
+            {
+              "text": "خلفي",
+              "kind": "cell"
+            },
+            {
+              "text": "لا يتأثر",
+              "kind": "cell"
+            },
+            {
+              "text": "5",
+              "kind": "cell"
+            },
+            {
+              "text": "لا يؤثر",
+              "kind": "cell"
+            },
+            {
+              "text": "لا يتأثر",
+              "kind": "cell"
+            },
+            {
+              "text": "س (2-9) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "2PbS",
+              "kind": "text"
+            },
+            {
+              "text": "(s)",
+              "kind": "text"
+            },
+            {
+              "text": " + 3O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2PbO",
+              "kind": "text"
+            },
+            {
+              "text": "(s)",
+              "kind": "text"
+            },
+            {
+              "text": " + 2SO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "التفاعل المتزن الاتي الباعث للحرارة: وضح تأثير كل من العوامل الاتية على حالة الاتزان وقيمة ثابت الاتزان :",
+              "kind": "text"
+            },
+            {
+              "text": "1- خفض الضغط المسلط على التفاعل     2- تبريد اناء التفاعل",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظة/ المواد الصلبة (s) لا تدخل ولا تتأثر بالعوامل المؤثرة.",
+              "kind": "text"
+            },
+            {
+              "text": "ت",
+              "kind": "cell"
+            },
+            {
+              "text": "حالة الاتزان",
+              "kind": "cell"
+            },
+            {
+              "text": "ثابت الاتزان",
+              "kind": "cell"
+            },
+            {
+              "text": "1",
+              "kind": "cell"
+            },
+            {
+              "text": "خلفي",
+              "kind": "cell"
+            },
+            {
+              "text": "لا يتأثر",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "امامي",
+              "kind": "cell"
+            },
+            {
+              "text": "يزداد",
+              "kind": "cell"
+            }
+          ]
         },
         "content": [
           {
@@ -55,7 +572,226 @@
         "type": "paragraph",
         "props": {
           "sourcePdfPage": 105,
-          "chemistryRole": "lessonContent"
+          "chemistryRole": "lessonContent",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci905dfadf3661\"><div class=\"cicc3e6765cf71\"><div class=\"ci8a70a5f72a32\">@@CHEM_TEXT_0@@</div><p class=\"ci10114f38fd75\">@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span></p><p class=\"ci10114f38fd75\">@@CHEM_TEXT_7@@</p><div class=\"ciae4233d4dc44\"><p>@@CHEM_TEXT_8@@<span class=\"ci9e10a14eeb37\">@@CHEM_TEXT_9@@</span></p><p>@@CHEM_TEXT_10@@<span class=\"ci9e10a14eeb37\">@@CHEM_TEXT_11@@</span></p><p>@@CHEM_TEXT_12@@<span class=\"chem-sub\">@@CHEM_TEXT_13@@</span>@@CHEM_TEXT_14@@<span class=\"ci9e10a14eeb37\">@@CHEM_TEXT_15@@</span></p><p>@@CHEM_TEXT_16@@<span class=\"chem-sub\">@@CHEM_TEXT_17@@</span>@@CHEM_TEXT_18@@<span class=\"ci9e10a14eeb37\">@@CHEM_TEXT_19@@</span></p><p>@@CHEM_TEXT_20@@<span class=\"ci9e10a14eeb37\">@@CHEM_TEXT_21@@</span></p></div></div><div class=\"ci9297c0e70837\"><div class=\"ci8a70a5f72a32\">@@CHEM_TEXT_22@@</div><p class=\"ci10114f38fd75\">@@CHEM_TEXT_23@@<span class=\"chem-sub\">@@CHEM_TEXT_24@@</span>@@CHEM_TEXT_25@@<span class=\"chem-sub\">@@CHEM_TEXT_26@@</span>@@CHEM_TEXT_27@@<span class=\"chem-sub\">@@CHEM_TEXT_28@@</span>@@CHEM_TEXT_29@@</p><p class=\"cie5b639dcac02\">@@CHEM_TEXT_30@@</p><p class=\"cie5b639dcac02\">@@CHEM_TEXT_31@@</p><p class=\"cie5b639dcac02\">@@CHEM_TEXT_32@@<span class=\"chem-sub\">@@CHEM_TEXT_33@@</span>@@CHEM_TEXT_34@@<span class=\"chem-sub\">@@CHEM_TEXT_35@@</span>@@CHEM_TEXT_36@@</p></div><div class=\"ci949dc8f3ed31\"><div class=\"ci0bc3dd3634b2\">@@CHEM_TEXT_37@@</div><p class=\"ci960c6857d0e8\">@@CHEM_TEXT_38@@<br>@@CHEM_TEXT_39@@<br>@@CHEM_TEXT_40@@<span class=\"chem-sub\">@@CHEM_TEXT_41@@</span>@@CHEM_TEXT_42@@<span class=\"chem-sub\">@@CHEM_TEXT_43@@</span>@@CHEM_TEXT_44@@<span class=\"chem-sub\">@@CHEM_TEXT_45@@</span>@@CHEM_TEXT_46@@<span class=\"chem-sub\">@@CHEM_TEXT_47@@</span></p></div><div class=\"ci825c22975ae9\"><div class=\"cib95a066bda2c\">@@CHEM_TEXT_48@@</div><p class=\"cid73464ead995\">@@CHEM_TEXT_49@@</p><div class=\"ci6fba39993225\"><div>@@CHEM_TEXT_50@@<br>@@CHEM_TEXT_51@@</div><div>@@CHEM_TEXT_52@@<br>@@CHEM_TEXT_53@@</div></div></div></div></article>",
+          "chemistryTexts": [
+            {
+              "text": "س (2-10) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "التفاعل الاتي الماص للحرارة يجري في اناء مغلق: CaCO",
+              "kind": "text"
+            },
+            {
+              "text": "3(s)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ CaO",
+              "kind": "text"
+            },
+            {
+              "text": "(s)",
+              "kind": "text"
+            },
+            {
+              "text": " + CO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "ماذا يحدث للتفاعل عند:",
+              "kind": "text"
+            },
+            {
+              "text": "1. تقليل حجم الاناء ",
+              "kind": "text"
+            },
+            {
+              "text": "ج/ يترجح التفاعل نحو المتفاعلات (تفاعل خلفي)",
+              "kind": "text"
+            },
+            {
+              "text": "2. اضافة مزيد من CaO الى خليط الاتزان ",
+              "kind": "text"
+            },
+            {
+              "text": "ج/ لا يؤثر لأنه مادة صلبة",
+              "kind": "text"
+            },
+            {
+              "text": "3. سحب جزء من CaCO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " الى خليط الاتزان ",
+              "kind": "text"
+            },
+            {
+              "text": "ج/ لا يؤثر لأنه مادة صلبة",
+              "kind": "text"
+            },
+            {
+              "text": "4. اضافة مزيد من CO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " الى خليط الاتزان ",
+              "kind": "text"
+            },
+            {
+              "text": "ج/ ترجح التفاعل الخلفي",
+              "kind": "text"
+            },
+            {
+              "text": "5. زيادة درجة الحرارة ",
+              "kind": "text"
+            },
+            {
+              "text": "ج/ ترجح التفاعل الامامي",
+              "kind": "text"
+            },
+            {
+              "text": "س (2-5) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "للتفاعل المتزن الغازي الباعث للحرارة 2NO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": " كيف تتغير حالة الاتزان ولماذا؟",
+              "kind": "text"
+            },
+            {
+              "text": "1- عند زيادة الضغط المسلط على التفاعل المتزن",
+              "kind": "text"
+            },
+            {
+              "text": "2- رفع درجة حرارة اناء التفاعل",
+              "kind": "text"
+            },
+            {
+              "text": "3- سحب غاز N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": " المتكون عند الاتزان",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "1- زيادة الضغط ترجح التفاعل باتجاه المولات الاقل اي باتجاه النواتج",
+              "kind": "text"
+            },
+            {
+              "text": "2- رفع درجة حرارة الباعث ترجح التفاعل الخلفي للتخلص من الحرارة الفائضة",
+              "kind": "text"
+            },
+            {
+              "text": "3- سحب N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": " يرجح التفاعل الامامي لسد النقص الحاصل في كمية N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظة",
+              "kind": "text"
+            },
+            {
+              "text": "المادة التي يخرج منها سهم التفاعل تقل والمادة التي يذهب اليها سهم التفاعل تزداد .",
+              "kind": "text"
+            },
+            {
+              "text": "A ← B",
+              "kind": "text"
+            },
+            {
+              "text": "تقل     تزداد",
+              "kind": "text"
+            },
+            {
+              "text": "A → B",
+              "kind": "text"
+            },
+            {
+              "text": "تزداد     تقل",
+              "kind": "text"
+            }
+          ]
         },
         "content": [
           {
@@ -69,7 +805,386 @@
         "type": "paragraph",
         "props": {
           "sourcePdfPage": 106,
-          "chemistryRole": "lessonContent"
+          "chemistryRole": "lessonContent",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"cifc95fcc78e39\">\n  <div class=\"cieb321c6318cc\">\n    <div class=\"ci9ea6fe3cf70a\">@@CHEM_TEXT_0@@</div>\n    <p class=\"ci3e1e6a0e1ac8\">@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@<span class=\"chem-sub\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@<span class=\"chem-sub\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@<span class=\"chem-sub\">@@CHEM_TEXT_12@@</span>@@CHEM_TEXT_13@@</p>\n    <div class=\"cif55b738cf559\">\n      <span>@@CHEM_TEXT_14@@</span>\n      <span>@@CHEM_TEXT_15@@</span>\n    </div>\n    <div class=\"cif55b738cf559\">\n      <span>@@CHEM_TEXT_16@@<span class=\"chem-sub\">@@CHEM_TEXT_17@@</span>@@CHEM_TEXT_18@@</span>\n      <span>@@CHEM_TEXT_19@@</span>\n    </div>\n  </div>\n\n  <div class=\"ci910f53fb7a81\">\n    <div class=\"ci9856f1e4dceb\">@@CHEM_TEXT_20@@</div>\n    <p class=\"cicb507cecf639\">@@CHEM_TEXT_21@@</p>\n    <table class=\"ci759460619a2e\">\n      <thead>\n        <tr class=\"ci12b5b6d9badb\">\n          <th class=\"cic148de28fdf4\">@@CHEM_TEXT_22@@</th>\n          <th colspan=\"3\" class=\"cic148de28fdf4\">@@CHEM_TEXT_23@@</th>\n        </tr>\n        <tr class=\"ci60cb8a064039\">\n          <th class=\"cic148de28fdf4\"></th>\n          <th class=\"cic148de28fdf4\">@@CHEM_TEXT_24@@<span class=\"chem-sub\">@@CHEM_TEXT_25@@</span>@@CHEM_TEXT_26@@</th>\n          <th class=\"cic148de28fdf4\">@@CHEM_TEXT_27@@<span class=\"chem-sub\">@@CHEM_TEXT_28@@</span>@@CHEM_TEXT_29@@</th>\n          <th class=\"cic148de28fdf4\">@@CHEM_TEXT_30@@<span class=\"chem-sub\">@@CHEM_TEXT_31@@</span>@@CHEM_TEXT_32@@</th>\n        </tr>\n      </thead>\n      <tbody>\n        <tr>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_33@@</td>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_34@@</td>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_35@@</td>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_36@@</td>\n        </tr>\n        <tr>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_37@@</td>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_38@@</td>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_39@@</td>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_40@@</td>\n        </tr>\n        <tr>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_41@@<span class=\"chem-sub\">@@CHEM_TEXT_42@@</span>@@CHEM_TEXT_43@@</td>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_44@@</td>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_45@@</td>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_46@@</td>\n        </tr>\n        <tr>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_47@@</td>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_48@@</td>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_49@@</td>\n          <td class=\"cic148de28fdf4\">@@CHEM_TEXT_50@@</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"cibc57cc000952\">\n    <span class=\"ci9e10a14eeb37\">@@CHEM_TEXT_51@@</span>@@CHEM_TEXT_52@@</div>\n\n  <div class=\"ci1a16c4ec6afe\">\n    <div class=\"cid406f80a8b9a\">@@CHEM_TEXT_53@@</div>\n  </div>\n\n  <div class=\"cia6d7cf7761f2\">\n    <div class=\"ci9ea6fe3cf70a\">@@CHEM_TEXT_54@@</div>\n    <p class=\"cid64c8cb3359e\">@@CHEM_TEXT_55@@<span class=\"chem-sub\">@@CHEM_TEXT_56@@</span>@@CHEM_TEXT_57@@<span class=\"chem-sub\">@@CHEM_TEXT_58@@</span>@@CHEM_TEXT_59@@<span class=\"chem-sub\">@@CHEM_TEXT_60@@</span>@@CHEM_TEXT_61@@<span class=\"chem-sub\">@@CHEM_TEXT_62@@</span>@@CHEM_TEXT_63@@<span class=\"chem-sub\">@@CHEM_TEXT_64@@</span>@@CHEM_TEXT_65@@<span class=\"chem-sub\">@@CHEM_TEXT_66@@</span>@@CHEM_TEXT_67@@<span class=\"chem-sub\">@@CHEM_TEXT_68@@</span>@@CHEM_TEXT_69@@<span class=\"chem-sub\">@@CHEM_TEXT_70@@</span>@@CHEM_TEXT_71@@<span class=\"chem-sub\">@@CHEM_TEXT_72@@</span>@@CHEM_TEXT_73@@<span class=\"chem-sub\">@@CHEM_TEXT_74@@</span>@@CHEM_TEXT_75@@<span class=\"chem-sub\">@@CHEM_TEXT_76@@</span>@@CHEM_TEXT_77@@<span class=\"chem-sub\">@@CHEM_TEXT_78@@</span>@@CHEM_TEXT_79@@</p>\n  </div>\n\n  <div class=\"cicf7295d9acfa\">\n    <div class=\"ci9856f1e4dceb\">@@CHEM_TEXT_80@@</div>\n    <p class=\"ci81bb91265210\">@@CHEM_TEXT_81@@</p>\n    <ul class=\"ci9a8c1d0e211c\">\n      <li>@@CHEM_TEXT_82@@<span class=\"chem-sub\">@@CHEM_TEXT_83@@</span>@@CHEM_TEXT_84@@<span class=\"chem-sub\">@@CHEM_TEXT_85@@</span>@@CHEM_TEXT_86@@<span class=\"chem-sub\">@@CHEM_TEXT_87@@</span></li>\n      <li>@@CHEM_TEXT_88@@<span class=\"chem-sub\">@@CHEM_TEXT_89@@</span>@@CHEM_TEXT_90@@<span class=\"chem-sub\">@@CHEM_TEXT_91@@</span></li>\n      <li>@@CHEM_TEXT_92@@</li>\n      <li>@@CHEM_TEXT_93@@</li>\n    </ul>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "س (2-7) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "التفاعل المتزن الاتي: 2SO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2SO",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": " انثالبي التفاعل ΔH = -198.2 ماذا يحدث لتراكيز SO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": ", O",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": ", SO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " عند الاتزان بعد:",
+              "kind": "text"
+            },
+            {
+              "text": "1- زيادة درجة حرارة التفاعل",
+              "kind": "text"
+            },
+            {
+              "text": "2- تقليل الضغط المسلط على التفاعل",
+              "kind": "text"
+            },
+            {
+              "text": "3- زيادة تركيز SO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " في خليط الاتزان",
+              "kind": "text"
+            },
+            {
+              "text": "4- اضافة عامل مساعد",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "نلاحظ ان التفاعل باعث للحرارة ( الحرارة بالنواتج )",
+              "kind": "text"
+            },
+            {
+              "text": "العوامل المؤثرة",
+              "kind": "cell"
+            },
+            {
+              "text": "التأثير على تراكيز المواد",
+              "kind": "cell"
+            },
+            {
+              "text": "[SO",
+              "kind": "cell"
+            },
+            {
+              "text": "3",
+              "kind": "cell"
+            },
+            {
+              "text": "]",
+              "kind": "cell"
+            },
+            {
+              "text": "[O",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "]",
+              "kind": "cell"
+            },
+            {
+              "text": "[SO",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "]",
+              "kind": "cell"
+            },
+            {
+              "text": "1 زيادة درجة حرارة التفاعل",
+              "kind": "cell"
+            },
+            {
+              "text": "يقل تركيزه",
+              "kind": "cell"
+            },
+            {
+              "text": "يزداد تركيزه",
+              "kind": "cell"
+            },
+            {
+              "text": "يزداد تركيزه",
+              "kind": "cell"
+            },
+            {
+              "text": "2 تقليل الضغط المسلط على التفاعل",
+              "kind": "cell"
+            },
+            {
+              "text": "يقل تركيزه",
+              "kind": "cell"
+            },
+            {
+              "text": "يزداد تركيزه",
+              "kind": "cell"
+            },
+            {
+              "text": "يزداد تركيزه",
+              "kind": "cell"
+            },
+            {
+              "text": "3 زيادة تركيز SO",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": " في خليط الاتزان",
+              "kind": "cell"
+            },
+            {
+              "text": "يزداد تركيزه",
+              "kind": "cell"
+            },
+            {
+              "text": "يقل تركيزه",
+              "kind": "cell"
+            },
+            {
+              "text": "يقل تركيزه",
+              "kind": "cell"
+            },
+            {
+              "text": "4 اضافة عامل مساعد",
+              "kind": "cell"
+            },
+            {
+              "text": "لا يؤثر",
+              "kind": "cell"
+            },
+            {
+              "text": "لا يؤثر",
+              "kind": "cell"
+            },
+            {
+              "text": "لا يؤثر",
+              "kind": "cell"
+            },
+            {
+              "text": "انتبه/",
+              "kind": "text"
+            },
+            {
+              "text": "في الأسئلة التي تطلب إجراءات زيادة الناتج، مثل السؤال 2-23 والتمرين 2-19، نذكر الإجراءات التي ترجّح اتجاه التفاعل الأمامي.",
+              "kind": "text"
+            },
+            {
+              "text": "النمط الثاني",
+              "kind": "text"
+            },
+            {
+              "text": "تم (2-12) رين",
+              "kind": "text"
+            },
+            {
+              "text": "يصل مزيج الغازات C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": ", H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": ", C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "6",
+              "kind": "text"
+            },
+            {
+              "text": " الموضوعة في وعاء مغلق عند 25°C الى حالة الاتزان كما في التفاعل الاتي: C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "6(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + 137 KJ/mol صف عدد من الاجراءات التي تؤدي الى رفع كمية C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "6",
+              "kind": "text"
+            },
+            {
+              "text": " الناتجة من هذا التفاعل:",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظة ΔH في النواتج يعني ان التفاعل باعث",
+              "kind": "text"
+            },
+            {
+              "text": "1- اضافة تراكيز المواد المتفاعلة H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": ", C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": "2- سحب من النواتج C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "6(g)",
+              "kind": "text"
+            },
+            {
+              "text": "3- خفض كمية حرارة التفاعل",
+              "kind": "text"
+            },
+            {
+              "text": "4- زيادة الضغط يرجح التفاعل باتجاه المولات الاقل اي النواتج .",
+              "kind": "text"
+            }
+          ]
         },
         "content": [
           {
@@ -83,7 +1198,158 @@
         "type": "paragraph",
         "props": {
           "sourcePdfPage": 107,
-          "chemistryRole": "lessonContent"
+          "chemistryRole": "lessonContent",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci0b5d1b90c15c\">\n  <div class=\"ci8c6f97630a39\">\n    <div class=\"ci701043d87efd\">@@CHEM_TEXT_0@@</div>\n    <div class=\"ci71c53d0d61e5\">\n      <p class=\"ci8c88be6c29ef\">@@CHEM_TEXT_1@@</p>\n      <p dir=\"ltr\" class=\"cib04be8048416\">@@CHEM_TEXT_2@@<span class=\"chem-sub\">@@CHEM_TEXT_3@@</span>@@CHEM_TEXT_4@@<span class=\"chem-sub\">@@CHEM_TEXT_5@@</span>@@CHEM_TEXT_6@@<span class=\"chem-sub\">@@CHEM_TEXT_7@@</span></p>\n    </div>\n    <div class=\"ci726e8b317f32\">\n      <div class=\"cib291ab0bf816\">@@CHEM_TEXT_8@@</div>\n      <ul class=\"ci0bb013d3cfa1\">\n        <li>@@CHEM_TEXT_9@@<span class=\"chem-sub\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@</li>\n        <li>@@CHEM_TEXT_12@@<span class=\"chem-sub\">@@CHEM_TEXT_13@@</span>@@CHEM_TEXT_14@@<span class=\"chem-sub\">@@CHEM_TEXT_15@@</span>@@CHEM_TEXT_16@@</li>\n        <li>@@CHEM_TEXT_17@@</li>\n        <li>@@CHEM_TEXT_18@@</li>\n      </ul>\n    </div>\n  </div>\n\n  <div class=\"ci8c6f97630a39\">\n    <div class=\"ci701043d87efd\">@@CHEM_TEXT_19@@</div>\n    <div class=\"ci71c53d0d61e5\">\n      <p class=\"ci8c88be6c29ef\">@@CHEM_TEXT_20@@</p>\n    </div>\n    <div class=\"ci726e8b317f32\">\n      <div class=\"cib291ab0bf816\">@@CHEM_TEXT_21@@</div>\n      <p class=\"ci028ce419e060\">@@CHEM_TEXT_22@@</p>\n    </div>\n  </div>\n\n  <div class=\"ci228459b9bd34\">\n    <div class=\"ci701043d87efd\">@@CHEM_TEXT_23@@</div>\n    <div class=\"ci71c53d0d61e5\">\n      <p class=\"ci8c88be6c29ef\">@@CHEM_TEXT_24@@<span class=\"chem-sub\">@@CHEM_TEXT_25@@</span>@@CHEM_TEXT_26@@<span class=\"chem-sub\">@@CHEM_TEXT_27@@</span>@@CHEM_TEXT_28@@<span class=\"chem-sub\">@@CHEM_TEXT_29@@</span>@@CHEM_TEXT_30@@<span dir=\"ltr\" class=\"chem-bdi\">@@CHEM_TEXT_31@@<span class=\"chem-sup\">@@CHEM_TEXT_33@@</span></span>@@CHEM_TEXT_32@@</p>\n    </div>\n    <div class=\"ci726e8b317f32\">\n      <div class=\"cib291ab0bf816\">@@CHEM_TEXT_34@@</div>\n      <p class=\"ci028ce419e060\">@@CHEM_TEXT_35@@<br>@@CHEM_TEXT_36@@</p>\n    </div>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "س (2-19) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "صف اربع اجراءات تؤدي الى رفع المنتوج للتفاعل الغازي المتزن الباعث للحرارة",
+              "kind": "text"
+            },
+            {
+              "text": "3H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + N",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2NH",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "1. سحب غاز NH",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " باستمرار",
+              "kind": "text"
+            },
+            {
+              "text": "2. زيادة تراكيز المواد المتفاعلة (N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " و 3H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": ")",
+              "kind": "text"
+            },
+            {
+              "text": "3. زيادة الضغط على التفاعل (او انقاص الحجم)",
+              "kind": "text"
+            },
+            {
+              "text": "4. خفض حرارة التفاعل (تبريد)",
+              "kind": "text"
+            },
+            {
+              "text": "س (2-8) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "هل يؤدي دائماً رفع درجة حرارة اي تفاعل في حالة اتزان الى زيادة في تراكيز النواتج؟ اذا كانت اجابتك بالنفي ما التفاعلات التي تؤدي او لا تؤدي الى زيادة النواتج؟ بيّن ذلك مع ذكر امثلة؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "كلا ليس كل التفاعلات تؤدي الى زيادة تركيز النواتج عند رفع درجة الحرارة. التفاعلات الماصة هي فقط التي ترجح التفاعل الامامي عند رفع الحرارة حيث تؤدي الى زيادة النواتج بينما التفاعلات الباعثة عند رفع درجة الحرارة ترجح التفاعل الخلفي اي تؤدي الى نقصان تركيز المواد الناتجة.",
+              "kind": "text"
+            },
+            {
+              "text": "مث (2-14) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "التفاعل المتزن الاتي 2HgO",
+              "kind": "text"
+            },
+            {
+              "text": "(s)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2Hg",
+              "kind": "text"
+            },
+            {
+              "text": "(l)",
+              "kind": "text"
+            },
+            {
+              "text": " + O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " للتفاعل تساوي 181- KJ عند درجة حرارة 298K و Kp للتفاعل تساوي ",
+              "kind": "text"
+            },
+            {
+              "text": "3.2 × 10",
+              "kind": "text"
+            },
+            {
+              "text": " بيّن هل قيمة Kp عند 500K اكبر ام اقل من قيمتها عند 298 K للتفاعل نفسه؟",
+              "kind": "text"
+            },
+            {
+              "text": "20",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "( ملاحظه بما ان (ΔH = -) اذاً التفاعل باعث )",
+              "kind": "text"
+            },
+            {
+              "text": "بما ان التفاعل باعث للحرارة اذاً تسخينه يرجح التفاعل الخلفي لذلك تقل Kp وتصبح اقل من قيمتها عند 298K",
+              "kind": "text"
+            }
+          ]
         },
         "content": [
           {
@@ -97,7 +1363,194 @@
         "type": "paragraph",
         "props": {
           "sourcePdfPage": 108,
-          "chemistryRole": "lessonContent"
+          "chemistryRole": "lessonContent",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci0b5d1b90c15c\">\n  <div class=\"ci8c6f97630a39\">\n    <div class=\"ci701043d87efd\">@@CHEM_TEXT_0@@</div>\n    <div class=\"ci71c53d0d61e5\">\n      <p class=\"ci8c88be6c29ef\">@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@<span dir=\"ltr\" class=\"chem-bdi\">@@CHEM_TEXT_8@@<span class=\"chem-sup\">@@CHEM_TEXT_10@@</span></span>@@CHEM_TEXT_9@@</p>\n    </div>\n    <div class=\"ci726e8b317f32\">\n      <div class=\"cib291ab0bf816\">@@CHEM_TEXT_11@@</div>\n      <p class=\"ci028ce419e060\">@@CHEM_TEXT_12@@</p>\n    </div>\n  </div>\n\n  <div class=\"ci8c6f97630a39\">\n    <div class=\"ci701043d87efd\">@@CHEM_TEXT_13@@</div>\n    <div class=\"ci71c53d0d61e5\">\n      <p class=\"ci8c88be6c29ef\">@@CHEM_TEXT_14@@</p>\n    </div>\n  </div>\n\n  <div class=\"ci228459b9bd34\">\n    <div class=\"ci701043d87efd\">@@CHEM_TEXT_15@@</div>\n    <div class=\"ci71c53d0d61e5\">\n      <p class=\"ci8c88be6c29ef\">@@CHEM_TEXT_16@@<span class=\"chem-sub\">@@CHEM_TEXT_17@@</span>@@CHEM_TEXT_18@@<span class=\"chem-sub\">@@CHEM_TEXT_19@@</span>@@CHEM_TEXT_20@@<span class=\"chem-sub\">@@CHEM_TEXT_21@@</span>@@CHEM_TEXT_22@@<span dir=\"ltr\" class=\"chem-bdi\">@@CHEM_TEXT_23@@<span class=\"chem-sup\">@@CHEM_TEXT_25@@</span></span>@@CHEM_TEXT_24@@<span dir=\"ltr\" class=\"chem-bdi\">@@CHEM_TEXT_26@@<span class=\"chem-sup\">@@CHEM_TEXT_28@@</span></span>@@CHEM_TEXT_27@@<span class=\"chem-sub\">@@CHEM_TEXT_29@@</span>@@CHEM_TEXT_30@@<span class=\"chem-sub\">@@CHEM_TEXT_31@@</span>@@CHEM_TEXT_32@@</p>\n    </div>\n    <div class=\"ci726e8b317f32\">\n      <div class=\"cib291ab0bf816\">@@CHEM_TEXT_33@@</div>\n      <p class=\"ci03aaa85c45d4\">@@CHEM_TEXT_34@@<span dir=\"ltr\" class=\"chem-bdi\">@@CHEM_TEXT_35@@<span class=\"chem-sup\">@@CHEM_TEXT_36@@</span></span><br>@@CHEM_TEXT_37@@<span class=\"chem-sub\">@@CHEM_TEXT_38@@</span>@@CHEM_TEXT_39@@<br>@@CHEM_TEXT_40@@<span dir=\"ltr\" class=\"chem-bdi\">@@CHEM_TEXT_41@@<span class=\"chem-sup\">@@CHEM_TEXT_42@@</span></span></p>\n      <p class=\"ci028ce419e060\">@@CHEM_TEXT_43@@<br>@@CHEM_TEXT_44@@</p>\n      <p class=\"cie55b45d93a37\">@@CHEM_TEXT_45@@</p>\n    </div>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "س (2-11) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "للتفاعل المتزن الاتي 2BrF",
+              "kind": "text"
+            },
+            {
+              "text": "5(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ Br",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + 5F",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " (ΔH = 858 KJ للتفاعل) عند درجة حرارة 1000K و Kp = ",
+              "kind": "text"
+            },
+            {
+              "text": "7.4 × 10",
+              "kind": "text"
+            },
+            {
+              "text": " بيّن هل ان قيمة Kp عند 1500 K للتفاعل اكبر ام اقل من قيمتها عند 1000 K للتفاعل نفسه.",
+              "kind": "text"
+            },
+            {
+              "text": "-16",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظة (ΔH = +) إذاً التفاعل ماص للحرارة (يعني الحرارة بالمتفاعلات) اي ان التفاعل ماص للحرارة فأن تسخينه يرجح التفاعل الامامي و تزداد قيمة Kp لهذا التفاعل وتصبح اكبر من قيمتها عند 1000 K",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظات Note",
+              "kind": "text"
+            },
+            {
+              "text": "في الاسئلة التي تكون ( هل ان التفاعل باعث للحرارة ام ماص ) يجب ان تكون لديك قيمتين لثابت الاتزان كل قيمة عند درجة حرارة معينة. ونقارن هل ان قيمة ثابت الاتزان زادت (امامي) او قلت (خلفي) بارتفاع او انخفاض درجة الحرارة.",
+              "kind": "text"
+            },
+            {
+              "text": "س (اضافي) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "للتفاعل التالي N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2NO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ثابت الاتزان Kc لهذا التفاعل = ",
+              "kind": "text"
+            },
+            {
+              "text": "6 × 10",
+              "kind": "text"
+            },
+            {
+              "text": " عند درجة حرارة 298 K ولكنه يساوي Kc = ",
+              "kind": "text"
+            },
+            {
+              "text": "-3",
+              "kind": "text"
+            },
+            {
+              "text": "1.5 × 10",
+              "kind": "text"
+            },
+            {
+              "text": " عند درجة حرارة 35°C هل ان تفكك غاز N",
+              "kind": "text"
+            },
+            {
+              "text": "-2",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": " باعث ام ماص؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "عند حرارة 298 K : Kc = ",
+              "kind": "text"
+            },
+            {
+              "text": "6 × 10",
+              "kind": "text"
+            },
+            {
+              "text": "-3",
+              "kind": "text"
+            },
+            {
+              "text": "T",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": " = 35 + 273 = 308 K",
+              "kind": "text"
+            },
+            {
+              "text": "عند حرارة 308 K : Kc = ",
+              "kind": "text"
+            },
+            {
+              "text": "1.5 × 10",
+              "kind": "text"
+            },
+            {
+              "text": "-2",
+              "kind": "text"
+            },
+            {
+              "text": "زادت Kc امامي",
+              "kind": "text"
+            },
+            {
+              "text": "نلاحظ ان التفاعل بالتسخين اصبح امامي اذاً التفاعل ماص للحرارة",
+              "kind": "text"
+            },
+            {
+              "text": "التخلص من الحرارة ← B ⇌ A + حرارة ↗ زيادة حرارة",
+              "kind": "text"
+            }
+          ]
         },
         "content": [
           {
@@ -111,7 +1564,234 @@
         "type": "paragraph",
         "props": {
           "sourcePdfPage": 109,
-          "chemistryRole": "lessonContent"
+          "chemistryRole": "lessonContent",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci9e9907f70e38\">\n  <div class=\"ci37fa2cc59c1b\">\n    <div class=\"ci0fe7391aa6ea\">@@CHEM_TEXT_0@@</div>\n    <p>@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@<span class=\"chem-sub\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@<span class=\"chem-sub\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@<span class=\"chem-sub\">@@CHEM_TEXT_12@@</span>@@CHEM_TEXT_13@@<span class=\"chem-sub\">@@CHEM_TEXT_14@@</span>@@CHEM_TEXT_15@@</p>\n  </div>\n  <div class=\"ci4026eed098d0\">\n    <div class=\"ci0fe7391aa6ea\">@@CHEM_TEXT_16@@</div>\n    <p>@@CHEM_TEXT_17@@<br>@@CHEM_TEXT_18@@<span class=\"chem-sub\">@@CHEM_TEXT_19@@</span>@@CHEM_TEXT_20@@<span class=\"chem-sub\">@@CHEM_TEXT_21@@</span>@@CHEM_TEXT_22@@<span class=\"chem-sup\">@@CHEM_TEXT_23@@</span>@@CHEM_TEXT_24@@<span class=\"chem-sub\">@@CHEM_TEXT_25@@</span>@@CHEM_TEXT_26@@<span class=\"chem-sub\">@@CHEM_TEXT_27@@</span>@@CHEM_TEXT_28@@<span class=\"chem-sup\">@@CHEM_TEXT_29@@</span>@@CHEM_TEXT_30@@<span class=\"chem-sup\">@@CHEM_TEXT_31@@</span>@@CHEM_TEXT_32@@<span class=\"chem-sup\">@@CHEM_TEXT_33@@</span>@@CHEM_TEXT_34@@</p>\n    <p>@@CHEM_TEXT_35@@<span class=\"chem-sub\">@@CHEM_TEXT_36@@</span>@@CHEM_TEXT_37@@</p>\n    <p>@@CHEM_TEXT_38@@<span class=\"chem-sub\">@@CHEM_TEXT_39@@</span>@@CHEM_TEXT_40@@</p>\n  </div>\n  <div class=\"ci37fa2cc59c1b\">\n    <div class=\"ci0fe7391aa6ea\">@@CHEM_TEXT_41@@</div>\n    <p>@@CHEM_TEXT_42@@</p>\n  </div>\n  <div class=\"ci7c22b6e938d4\">\n    <p>@@CHEM_TEXT_43@@<span class=\"chem-sub\">@@CHEM_TEXT_44@@</span>@@CHEM_TEXT_45@@<span class=\"chem-sub\">@@CHEM_TEXT_46@@</span>@@CHEM_TEXT_47@@</p>\n    <p><span class=\"ci050e5e03f9b0\">@@CHEM_TEXT_48@@</span>@@CHEM_TEXT_49@@</p>\n  </div>\n  <div class=\"ci7c22b6e938d4\">\n    <p>@@CHEM_TEXT_50@@</p>\n    <p><span class=\"ci050e5e03f9b0\">@@CHEM_TEXT_51@@</span>@@CHEM_TEXT_52@@</p>\n  </div>\n  <div class=\"ci7c22b6e938d4\">\n    <p>@@CHEM_TEXT_53@@</p>\n    <p><span class=\"ci050e5e03f9b0\">@@CHEM_TEXT_54@@</span>@@CHEM_TEXT_55@@</p>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "س (2-27) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "للتفاعل التالي 2SO",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2SO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " وجد ان خليت الاتزان بحرارة 25°C يحتوي على [O",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.01M , [SO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.002M , [SO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.08M وعند تبريد التفاعل الى 10°C وجد ان K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 4 هل ان التفاعل باعث ام ماص",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "عند حرارة 25°C : ",
+              "kind": "text"
+            },
+            {
+              "text": " K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [SO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "[O",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] / [SO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " = (0.08)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "(0.01) / (0.002)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " = 16",
+              "kind": "text"
+            },
+            {
+              "text": "عند حرارة 10°C : K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 4",
+              "kind": "text"
+            },
+            {
+              "text": "وعلية نلاحظ قلت قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " بانخفاض درجة الحرارة اي ان التفاعل انزاح باتجاه المتفاعلات إذاً التفاعل ماص لأن التفاعل الماص عند خفض الحرارة يرجح التفاعل الخلفي لسد النقص الحاصل.",
+              "kind": "text"
+            },
+            {
+              "text": "س (2-3) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "علل ما يأتي (مهم)",
+              "kind": "text"
+            },
+            {
+              "text": "1. زيادة حجم اناء التفاعل لتفاعل غازي Δn",
+              "kind": "text"
+            },
+            {
+              "text": "g",
+              "kind": "text"
+            },
+            {
+              "text": "(R) > Δn",
+              "kind": "text"
+            },
+            {
+              "text": "g",
+              "kind": "text"
+            },
+            {
+              "text": "(P) يؤدي الى خفض المنتوج ؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب/",
+              "kind": "text"
+            },
+            {
+              "text": " زيادة حجم الاناء يعني تقليل الضغط حيث ان التفاعل يتجه باتجاه المولات الاكبر والتي في هذا التفاعل مولات المواد المتفاعلة مما يؤدي الى تقليل المنتوج.",
+              "kind": "text"
+            },
+            {
+              "text": "2. في التفاعل الافتراضي المتزن A ⇌ B + طاقة لا تتغير حرارة التفاعل عند زيادة الضغط الكلي ؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب/",
+              "kind": "text"
+            },
+            {
+              "text": " لأن عدد مولات المادة الناتجة يساوي عدد مولات المادة المتفاعلة حيث لا يؤثر الضغط على موضع الاتزان.",
+              "kind": "text"
+            },
+            {
+              "text": "3. قيمة ثابت الاتزان للتفاعلات غير الانعكاسية تكون كبيرة جداً ؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب/",
+              "kind": "text"
+            },
+            {
+              "text": " وذلك لان جميع المواد المتفاعلة تستهلك لتكوين مواد ناتجة حيث ان تركيز المادة المتفاعلة في نقصان وتكون كمية الناتج كبيرة وبالتالي قيمة ثابت الاتزان كبيرة.",
+              "kind": "text"
+            }
+          ]
         },
         "content": [
           {
