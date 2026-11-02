@@ -31,6 +31,10 @@ const FIELDS = {
   // A learner may reopen their selected lesson; Pro and staff are unlimited.
   // 0 is an intentional admin override to disable the cap.
   free_daily_lessons: { def: 1, min: 0, max: 50 },
+  // Extra lessons earned from verified suggestions. OFF until end-to-end QA is approved.
+  feedback_unlock_enabled: { def: 0, min: 0, max: 1 },
+  feedback_bonus_lessons_per_day: { def: 9, min: 0, max: 9 },
+  feedback_min_score: { def: 7, min: 5, max: 10 },
   // Days a Pro member keeps access after a failed renewal while the card is retried.
   pro_grace_days: { def: 3, min: 0, max: 30 },
   // The learner's "day" starts at midnight at this UTC offset (hours). 3 = Baghdad.
