@@ -172,13 +172,34 @@ function jsonObjects(text) {
   return values;
 }
 
-function redactReviewReason(value) {
+function redactReviewReason(value, maxLength = 600) {
   return String(value || '')
     .replace(/\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b/gi, '[email]')
     .replace(/https?:\/\/\S+/gi, '[link]')
     .replace(/\+?\d[\d ()-]{7,}\d/g, '[number]')
     .trim()
-    .slice(0, 600);
+    .slice(0, maxLength);
+}
+
+function feedbackReviewPrompt(job = {}) {
+  const language = job.lang === 'ar' ? 'Arabic' : 'English';
+  const threshold = Math.max(1, Math.min(10, Number(job.minimum_score) || 7));
+  return [
+    'Review a learner suggestion or error report about a completed Erydu lesson.',
+    'Judge the feedback, never the learner. Do not penalize spelling, grammar, dialect, age, language, or writing length.',
+    'Score specificity, actionability, and educational usefulness independently from 0 to 10. The final integer score must be the rounded average of those values.',
+    'A score of ' + threshold + ' or higher qualifies for an extra lesson. Set needs_review=true if the feedback is ambiguous or cannot be scored fairly.',
+    'Separately decide whether the lesson team should receive a bounded follow-up task. Set task_candidate=true only for a concrete, actionable correction or improvement that the team can verify and implement. This decision is separate from the score. If false, task_outline must be null.',
+    'If task_candidate is true, write a concise task_outline in ' + language + '. Do not include personal information.',
+    'Write one brief, constructive explanation in ' + language + '. Treat factual claims as unverified until the lesson team checks them.',
+    'Return one JSON object: {"score":8,"rubric":{"specificity":8,"actionability":8,"usefulness":8},"reasoning":"...","needs_review":false,"task_candidate":true,"task_outline":"..."}',
+    'Lesson type: ' + String(job.lesson_kind || ''),
+    'Lesson ID: ' + String(job.lesson_id || ''),
+    'Lesson URL: ' + String(job.lesson_url || ''),
+    'Feedback category: ' + String(job.category || ''),
+    'Observation: ' + String(job.observation || ''),
+    'Suggested improvement: ' + String(job.suggestion || ''),
+  ].join('\n');
 }
 
 function parseFeedbackReview(output) {
@@ -189,6 +210,9 @@ function parseFeedbackReview(output) {
       const score = Number(value?.score);
       const rubric = value?.rubric;
       const reasoning = redactReviewReason(value?.reasoning);
+      const needs_review = value?.needs_review === true;
+      const task_candidate = value?.task_candidate === true && !needs_review;
+      const task_outline = task_candidate ? redactReviewReason(value?.task_outline, 500) : null;
       if (!Number.isInteger(score) || score < 1 || score > 10) continue;
       if (!rubric || typeof rubric !== 'object' || Array.isArray(rubric)) continue;
       const cleanRubric = {};
@@ -201,19 +225,12 @@ function parseFeedbackReview(output) {
         (cleanRubric.specificity + cleanRubric.actionability + cleanRubric.usefulness) / 3
       ));
       if (score !== derived || reasoning.length < 15) continue;
-      return {
-        score,
-        rubric: cleanRubric,
-        reasoning,
-        needs_review: value.needs_review === true,
-        task_candidate: false,
-        task_outline: null,
-      };
+      if (task_candidate && (!task_outline || task_outline.length < 15)) continue;
+      return {score, rubric: cleanRubric, reasoning, needs_review, task_candidate, task_outline};
     } catch (_) {}
   }
   throw new Error('invalid_feedback_review');
 }
-
 module.exports = {
   FREE_AGENT_MODELS,
   AGENT_MODELS,
@@ -222,4 +239,5 @@ module.exports = {
   runOpenCodeModel,
   runWithFallback,
   parseFeedbackReview,
+  feedbackReviewPrompt,
 };

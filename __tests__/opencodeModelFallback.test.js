@@ -5,6 +5,7 @@ const {
   LOCAL_MODEL,
   runWithFallback,
   parseFeedbackReview,
+  feedbackReviewPrompt,
 }=require('../scripts/opencode-model-fallback');
 
 test('agent chain tries configured free models in order and stops at the first usable reply',async()=>{
@@ -78,4 +79,32 @@ test('feedback review parser enforces a valid rubric and masks identifying detai
   rubric:{specificity:8,actionability:8,usefulness:6},
   reasoning:'This review has enough explanatory detail.',
  }))).toThrow();
+});
+
+
+test('feedback parser accepts bounded task work and removes links from the outline',()=>{
+ const parsed=parseFeedbackReview(JSON.stringify({
+  score:8,
+  rubric:{specificity:8,actionability:8,usefulness:8},
+  reasoning:'This is a clear and actionable educational improvement.',
+  needs_review:false,
+  task_candidate:true,
+  task_outline:'Correct the example in https://erydu.com/school/lessons/lesson-one.',
+ }));
+ expect(parsed.task_candidate).toBe(true);
+ expect(parsed.task_outline).toContain('[link]');
+ expect(parsed.task_outline).not.toContain('https://');
+});
+
+test('feedback review prompt includes the exact completed lesson link and configured threshold',()=>{
+ const prompt=feedbackReviewPrompt({
+  lesson_kind:'school',
+  lesson_id:'lesson-one',
+  lesson_url:'https://erydu.com/school/lessons/lesson-one',
+  minimum_score:8,
+  lang:'en',
+ });
+ expect(prompt).toContain('https://erydu.com/school/lessons/lesson-one');
+ expect(prompt).toContain('score of 8 or higher');
+ expect(prompt).toContain('task_candidate');
 });
