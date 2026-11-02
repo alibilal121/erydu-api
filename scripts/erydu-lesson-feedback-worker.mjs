@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import fallback from './opencode-model-fallback.js';
 
-const { FEEDBACK_MODELS, parseFeedbackReview, runOpenCodeModel, runWithFallback } = fallback;
+const { FEEDBACK_MODELS, feedbackReviewPrompt, parseFeedbackReview, runOpenCodeModel, runWithFallback } = fallback;
 const api=process.env.ERYDU_WORKER_API||'https://realtime.erydu.com/api/internal/agent-office/worker';
 const token=process.env.ERYDU_WORKER_TOKEN;
 const workerId=process.env.ERYDU_FEEDBACK_WORKER_ID||'erydu-mac-feedback';
@@ -30,24 +30,7 @@ async function call(endpoint,body){
  return value;
 }
 async function ping(){return call('/ping',{worker_id:workerId});}
-function reviewPrompt(job){
- const language=job.lang==='ar'?'Arabic':'English';
- return [
-  'You evaluate feedback about Erydu school or language lessons.',
-  'Judge only the educational value of the suggestion, never the learner.',
-  'Do not penalize spelling, grammar, dialect, age, language, or writing length.',
-  'Be fair: a precise, actionable correction or useful learning improvement can pass; vague praise, unrelated text, abuse, or unusable suggestions should not.',
-  'Score three criteria from 0 to 10: specificity, actionability, and usefulness to learning.',
-  'The integer score must equal the rounded average of those three values, with a minimum final score of 1.',
-  'A score of 7 or higher is accepted. Set needs_review=true if the feedback is ambiguous or you cannot score it fairly.',
-  'Write one brief, constructive explanation in '+language+'. Do not quote or repeat identifying details.',
-  'Return only one JSON object with this shape: {"score":7,"rubric":{"specificity":7,"actionability":7,"usefulness":7},"reasoning":"...","needs_review":false}',
-  'Lesson type: '+String(job.lesson_kind||''),
-  'Feedback category: '+String(job.category||''),
-  'Observation: '+String(job.observation||''),
-  'Suggested improvement: '+String(job.suggestion||''),
- ].join('\n');
-}
+
 async function workOnce(){
  const claimed=await call('/lesson-feedback/claim',{});
  if(!claimed.job)return false;
@@ -56,7 +39,7 @@ async function workOnce(){
  let result;
  try{
   result=await runWithFallback({
-   prompt:reviewPrompt(job),
+   prompt:feedbackReviewPrompt(job),
    models:FEEDBACK_MODELS,
    cwd:home,
    env:modelEnv,
