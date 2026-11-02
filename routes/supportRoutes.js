@@ -10,6 +10,7 @@ const adminOnly = require('../middleware/adminOnly');
 const Support = require('../services/supportService');
 
 router.use('/contributions', require('./contributionRoutes'));
+// Lesson feedback now extends /contributions/lesson; keep one student support inbox.
 
 router.get('/info', async (req, res) => {
   try { res.json(await Support.publicInfo()); }

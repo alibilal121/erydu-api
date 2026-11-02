@@ -135,7 +135,8 @@ async function dailyStatus(user) {
   } catch (e) {
     if (e.code !== 'ER_NO_SUCH_TABLE') throw e;
   }
-  return { limit, used, remaining: Math.max(0, limit - used), unlimited: false, resets_at };
+  const bonus = Number(s.feedback_unlock_enabled)===1 ? Math.min(Math.max(0,10-limit),Number(s.feedback_bonus_lessons_per_day)||0, await require('./contributionLessonReviewService').bonusCount(user.userId,learnerDay(s.daily_reset_utc_offset))) : 0;
+  return { limit, used, bonus_earned:bonus, remaining: Math.max(0, limit + bonus - used), unlimited: false, resets_at, feedback_available:Number(s.feedback_unlock_enabled)===1,feedback_min_score:s.feedback_min_score };
 }
 
 /**
@@ -217,9 +218,12 @@ async function authorizeDailyLesson(user, lessonId, { kind = 'language' } = {}) 
       [user.userId, day]
     );
     const used = Number(counter?.n || 0);
-    if (used >= limit) {
+    const bonus = Number(settings.feedback_unlock_enabled)===1 ? Math.min(Math.max(0,10-limit),Number(settings.feedback_bonus_lessons_per_day)||0,await require('./contributionLessonReviewService').bonusCount(user.userId,day)) : 0;
+    if (used >= limit + bonus) {
       return {
-        allowed: false, code: 'DAILY_LESSON_LIMIT', limit, used,
+        allowed: false, code: 'DAILY_LESSON_LIMIT', limit, used, bonus_earned:bonus,
+        feedback_available:Number(settings.feedback_unlock_enabled)===1,
+        feedback_min_score:settings.feedback_min_score,
         resets_at: nextResetIso(settings.daily_reset_utc_offset), upgrade: true,
       };
     }

@@ -47,7 +47,7 @@ async function list({status='all',search=''}={}){
  const params=[];let where='1=1';
  if(status!=='all'){where+=' AND r.status=?';params.push(status)}
  if(search){where+=' AND (r.title LIKE ? OR u.username LIKE ? OR r.id=?)';params.push('%'+text(search,180)+'%','%'+search+'%',Number(search)||0)}
- const [rows]=await db.query(`SELECT r.*,u.username FROM support_contributions r JOIN users u ON u.id=r.user_id WHERE ${where} ORDER BY r.id DESC LIMIT 200`,params);return rows;
+ const [rows]=await db.query(`SELECT r.*,u.username,m.score AS lesson_score,m.status AS lesson_review_status,m.credit_day AS lesson_credit_day,m.lesson_kind FROM support_contributions r JOIN users u ON u.id=r.user_id LEFT JOIN support_contribution_lesson_reviews m ON m.contribution_id=r.id WHERE ${where} ORDER BY r.id DESC LIMIT 200`,params);return rows;
 }
 async function messages(id,userId=null){
  const [reports]=await db.query('SELECT id FROM support_contributions WHERE id=?'+(userId?' AND user_id=?':''),userId?[id,userId]:[id]);

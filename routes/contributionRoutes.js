@@ -1,11 +1,18 @@
 'use strict';
 const express=require('express'),auth=require('../middleware/auth'),adminOnly=require('../middleware/adminOnly'),S=require('../services/contributionService');
 const router=express.Router();
+const lessonReview=require('../services/contributionLessonReviewService');
 const wrap=fn=>(req,res)=>Promise.resolve(fn(req,res)).catch(e=>{console.error('[contributions]',e.message);res.status(e.status||500).json({error:e.status?e.message:'Could not save. Please try again.'})});
 const rateLimit=require('express-rate-limit');
 const limiter=rateLimit({windowMs:86400000,max:10,keyGenerator:req=>'contributions:'+req.user.userId,message:{error:'You can send up to 10 contributions per day. Please try again tomorrow.'}});
 const replies=rateLimit({windowMs:3600000,max:30,keyGenerator:req=>'contribution-replies:'+req.user.userId,message:{error:'Please wait before sending more replies.'}});
 router.use(auth);
+router.get('/lesson/config',wrap(async(req,res)=>{const s=await require('../utils/gameSettings').getGameSettings();res.json({enabled:!!s.feedback_unlock_enabled,bonus_cap:Math.max(0,Math.min(10-s.free_daily_lessons,s.feedback_bonus_lessons_per_day)),minimum_score:s.feedback_min_score})}));
+router.get('/lesson/eligible',wrap(async(req,res)=>res.json(await require('../services/lessonFeedbackService').eligibleLessons(req.user.userId))));
+router.get('/lesson/mine',wrap(async(req,res)=>res.json(await lessonReview.mine(req.user.userId))));
+router.get('/lesson/status/:id',wrap(async(req,res)=>res.json(await lessonReview.status(req.user.userId,req.params.id))));
+router.post('/lesson/:id/fallback',wrap(async(req,res)=>res.json(await lessonReview.fallback(req.user.userId,req.params.id))));
+router.post('/lesson',limiter,wrap(async(req,res)=>res.status(201).json(await lessonReview.submit(req.user.userId,req.body||{}))));
 router.get('/context',wrap(async(req,res)=>res.json(await S.context(req.user.userId))));
 router.get('/mine',wrap(async(req,res)=>res.json(await S.mine(req.user.userId))));
 router.post('/',limiter,wrap(async(req,res)=>res.status(201).json(await S.create(req.user.userId,req.body||{}))));
@@ -15,5 +22,6 @@ router.get('/admin/list',adminOnly,wrap(async(req,res)=>res.json(await S.list(re
 router.get('/admin/:id/messages',adminOnly,wrap(async(req,res)=>res.json(await S.messages(req.params.id))));
 router.get('/admin/:id/events',adminOnly,wrap(async(req,res)=>{const [rows]=await require('../config/database').query('SELECT admin_id,action,note,created_at FROM support_contribution_events WHERE contribution_id=? ORDER BY id',[req.params.id]);res.json(rows)}));
 router.post('/admin/:id/review',adminOnly,wrap(async(req,res)=>res.json(await S.decision(req.params.id,req.user.userId,req.body||{}))));
+router.post('/admin/:id/lesson-score',adminOnly,wrap(async(req,res)=>res.json(await lessonReview.humanReview(req.user.userId,req.params.id,req.body||{}))));
 router.post('/admin/:id/reward',adminOnly,wrap(async(req,res)=>res.json(await S.reward(req.params.id,req.user.userId))));
 module.exports=router;
