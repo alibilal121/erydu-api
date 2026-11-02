@@ -83,24 +83,50 @@ async function submit(userId,input){
   throw e;
  }
 }
+function lessonUrl(kind,id){
+ const route=kind==='school'?'/school/lessons/':'/lesson/';
+ return 'https://erydu.com'+route+encodeURIComponent(String(id||''));
+}
 async function eligibleLessons(userId){
- const [school]=await db.query("SELECT c.lesson_id,COALESCE(l.title_ar,l.title_en,c.lesson_id) AS title FROM school_lesson_completions c LEFT JOIN school_lessons l ON l.id=c.lesson_id WHERE c.user_id=? AND c.passed=1 ORDER BY c.completed_at DESC LIMIT 20",[userId]);
- const [progress]=await db.query("SELECT completed_lessons FROM learning_progress WHERE user_id=? ORDER BY last_activity DESC LIMIT 20",[userId]);
- const ids=new Set();
+ const [school]=await db.query("SELECT c.lesson_id,COALESCE(l.title_ar,l.title_en,c.lesson_id) AS title,c.completed_at FROM school_lesson_completions c LEFT JOIN school_lessons l ON l.id=c.lesson_id WHERE c.user_id=? AND c.passed=1 ORDER BY c.completed_at DESC LIMIT 50",[userId]);
+ const [progress]=await db.query("SELECT completed_lessons,last_activity FROM learning_progress WHERE user_id=? ORDER BY last_activity DESC LIMIT 20",[userId]);
+ const ids=new Set(),activityById=new Map();
  for(const row of progress){
   let list=row.completed_lessons;
   if(typeof list==='string'){try{list=JSON.parse(list)}catch{list=[]}}
-  if(Array.isArray(list))for(const id of list.slice(-25))if(typeof id==='string'||typeof id==='number')ids.add(String(id));
+  if(Array.isArray(list)){
+   const recent=list.slice(-25);
+   for(let index=0;index<recent.length;index++){
+    const id=recent[index];
+    if(typeof id!=='string'&&typeof id!=='number')continue;
+    const value=String(id);
+    if(!/^[a-zA-Z0-9_:.+-]{1,120}$/.test(value))continue;
+    ids.add(value);
+    if(!activityById.has(value))activityById.set(value,{at:row.last_activity||null,order:index});
+   }
+  }
  }
  let language=[];
  if(ids.size){
-  const safe=Array.from(ids).filter(id=>/^[a-zA-Z0-9_:.+-]{1,120}$/.test(id)).slice(0,60);
-  if(safe.length){
-   const [items]=await db.query("SELECT id,title FROM lessons WHERE id IN (?) LIMIT 60",[safe]);
-   language=items.map(x=>({lesson_kind:'language',lesson_id:String(x.id),title:x.title||String(x.id)}));
-  }
+  const safe=Array.from(ids).slice(0,60);
+  const [items]=await db.query("SELECT id,title FROM lessons WHERE id IN (?) LIMIT 60",[safe]);
+  language=items.map(x=>({
+   lesson_kind:'language',lesson_id:String(x.id),title:x.title||String(x.id),
+   completed_at:activityById.get(String(x.id))?.at||null,
+   completed_order:activityById.get(String(x.id))?.order||0,
+   lesson_url:lessonUrl('language',x.id)
+  }));
  }
- return {lessons:[...school.map(x=>({lesson_kind:'school',lesson_id:String(x.lesson_id),title:x.title||x.lesson_id})),...language].slice(0,50)};
+ const schoolLessons=school.map(x=>({
+  lesson_kind:'school',lesson_id:String(x.lesson_id),title:x.title||String(x.lesson_id),
+  completed_at:x.completed_at||null,lesson_url:lessonUrl('school',x.lesson_id)
+ }));
+ const timestamp=value=>{const time=value?new Date(value).getTime():0;return Number.isFinite(time)?time:0};
+ const lessons=[...schoolLessons,...language].sort((a,b)=>{
+  const recent=timestamp(b.completed_at)-timestamp(a.completed_at);
+  return recent||Number(b.completed_order||0)-Number(a.completed_order||0);
+ });
+ return {lessons:lessons.slice(0,50)};
 }
 async function mine(userId){
  const [rows]=await db.query('SELECT id,lesson_kind,lesson_id,category,observation,suggestion,location_hint,status,score,reasoning,credit_day,public_opt_in,created_at FROM lesson_feedback WHERE user_id=? ORDER BY id DESC LIMIT 60',[userId]);
