@@ -119,7 +119,7 @@ async function complete(id,body){
    await conn.query("UPDATE support_contribution_lesson_reviews SET status='manual',score=NULL,rubric_json=NULL,review_reason=?,credit_day=NULL,reviewed_at=NOW(),task_candidate=0,task_outline=NULL WHERE contribution_id=?",[manualReason,id]);
    await conn.query("UPDATE support_contributions SET status='reviewing' WHERE id=? AND status='new'",[id]);
    await conn.commit();
-   return {ok:true,status:'manual',score:null,credit_awarded:false,task_candidate:false,task_created:false};
+   return {ok:true,status:'manual',score:null,credit_awarded:false};
   }
   const [[used]]=await conn.query("SELECT COUNT(*) n FROM support_contribution_lesson_reviews WHERE user_id=? AND credit_day=? AND status IN ('approved','manual')",[row.user_id,today]);
   const credit=result==='approved'&&Number(used.n)<Math.min(10,settings.feedback_bonus_lessons_per_day)?today:null;
