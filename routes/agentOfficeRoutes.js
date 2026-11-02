@@ -9,6 +9,9 @@ const rateLimit = require('express-rate-limit');
 const auth = require('../middleware/auth');
 const adminOnly = require('../middleware/adminOnly');
 const svc = require('../services/agentOfficeService');
+const worker = require('../services/agentOfficeWorkerService');
+const featureSessions = require('../services/agentOfficeFeatureService');
+const lessonFeedback = require('../services/contributionLessonReviewService');
 
 const safeEqual = (a, b) => {
   const x = Buffer.from(String(a || '')); const y = Buffer.from(String(b || ''));
@@ -142,5 +145,37 @@ admin.put('/settings/freeze', async (req, res) => {
   try { await svc.setFreeze(!!(req.body && req.body.value)); res.json({ ok: true }); }
   catch (e) { console.error('[agent-office] freeze:', e.message); res.status(500).json({ error: 'could not save' }); }
 });
+
+// A separate credential for local workers; never reuse the write-only ingest token.
+// Worker endpoints do not accept shell commands or production mutations.
+const workerLimiter = rateLimit({windowMs:60*1000,max:120,standardHeaders:true,legacyHeaders:false});
+function workerAuth(req,res,next){
+  let expected=process.env.OFFICE_WORKER_TOKEN;
+  if(!expected){
+    try{expected=require('fs').readFileSync(require('path').join(process.env.HOME||'/home/eryducom','secure','erydu-worker-bridge-token'),'utf8').trim();}
+    catch(_){expected=null;}
+  }
+  if(!expected || expected.length<32)return res.status(503).json({error:'Worker bridge is not paired'});
+  if(!safeEqual(req.headers['x-erydu-worker-token'],expected))return res.status(401).json({error:'Invalid worker credential'});
+  next();
+}
+internal.use('/worker',workerLimiter,workerAuth);
+function workerResult(promise,res,code=200){
+  Promise.resolve(promise).then(value=>res.status(value.status||code).json(value))
+    .catch(error=>{console.error('[agent-worker]',error.message);res.status(500).json({error:'Worker queue unavailable'});});
+}
+internal.post('/worker/ping',(req,res)=>workerResult(worker.ping(req.body?.worker_id),res));
+internal.post('/worker/claim',(req,res)=>workerResult(worker.claim(req.body?.worker_id),res));
+internal.post('/worker/heartbeat',(req,res)=>workerResult(worker.updateRun(req.body),res));
+internal.post('/worker/complete',(req,res)=>workerResult(worker.updateRun(req.body,true),res));
+internal.post('/worker/lesson-feedback/claim',(req,res)=>workerResult(lessonFeedback.claim(),res));
+internal.post('/worker/lesson-feedback/complete',(req,res)=>workerResult(lessonFeedback.complete(req.body?.id,req.body),res));
+internal.post('/worker/feature-sync',(req,res)=>{
+  try {const result=featureSessions.save(req.body);res.status(result.status||200).json(result);}
+  catch(e){console.error('[agent-features]',e.message);res.status(500).json({error:'Could not save manager index'});}
+});
+admin.get('/worker/status',(req,res)=>workerResult(worker.status(),res));
+admin.get('/features/sessions',(req,res)=>res.json(featureSessions.read()));
+admin.post('/worker/queue/:taskId',(req,res)=>workerResult(worker.queueTask(req.params.taskId),res,201));
 
 module.exports = { internal, admin };
