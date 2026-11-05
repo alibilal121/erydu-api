@@ -169,6 +169,6 @@ None in the base JSON catalogs.
 ### Scope, checks, and limitations
 
 - Client scopes were read fresh: Web F12 may edit only `src/pages/legal/**`; Admin F12 only `src/pages/i18n/**`; App F12 only `lib/screens/legal/**`. No client locale files were edited. Root `STATUS.md` is absent in all four repositories.
-- Checks run: parsed all five JSON catalogs; computed exact per-language key/value differences; verified Admin catalog UTF-8 byte count against Git tree size; read fallback/RTL source and static migration files; freeze-label searches returned zero in all four repos.
-- **not run:** npm, Flutter, builds, tests, CI, runtime/browser/device checks, live API calls, database reads, migrations, deploys, merges, approvals, or main pushes.
+- Checks run: parsed all five JSON catalogs; computed exact per-language key/value differences; verified Admin catalog UTF-8 byte count against Git tree size; read fallback/RTL source and static migration files; freeze-label searches returned zero in all four repos. GitHub Actions `agent-scope` for commit `c9ad6c0272568506eb867b1cf23ac567e3a04d54` completed with `success`; no build/test workflow result was returned.
+- **not run:** npm, Flutter, builds, tests, runtime/browser/device checks, live API calls, database reads, migrations, deploys, merges, approvals, or main pushes.
 - Next: owner agents should triage the three linked handoff issues, decide which platform-only keys are intentionally local, and run their normal repo checks for any catalog/code changes. The owner should review PR #275; no production action is requested.
