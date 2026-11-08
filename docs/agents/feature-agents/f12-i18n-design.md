@@ -154,7 +154,7 @@ None in the base JSON catalogs.
 
 - Web `fallback.js` + `fallback.extra.js`: 198 paired en/ar keys (105 + 93); 103 are absent from the base catalog and are supplied by runtime fallback. `fallback.extra.js` has 93 keys, matching the 93 en/ar key pairs in API migration `2026-10-07-i18n-missing-keys.sql`.
 - Web `ar-ui.js`: 113 `arabicUi` keys, of which 20 have no counterpart in the Web English catalog or English fallback: `stories.checkAgain`, `stories.saveError`, `stories.courseAccess`, `stories.back`, `stories.lines`, `stories.translation`, `stories.audioError`, `stories.noContent`, `stories.check`, `stories.finishReading`, `stories.saving`, `stories.complete`, `stories.completed`, `stories.saved`, `stories.backUnit`, `calm.dailySpace`, `calm.bodyDescription`, `calm.ledgerDescription`, `calm.workDescription`, `calm.widgetsDescription`. English Web currently has no corresponding value for these keys; the Arabic-only override can render in Arabic while English falls through to the raw key.
-- Web `ar-ui.js` also has 448 phrase-based `arabicText` mappings; these are not namespaced keys.
+- Web `ar-ui.js` also has 458 unique literal-source `arabicText` mappings (459 entries; the key `Erydu` occurs twice); these are not namespaced keys.
 - App `lib/core/i18n/app_strings.dart` supplies 59 additional keys not present in `assets/i18n/en.json` / `ar.json`; these are runtime Dart fallbacks, not missing runtime translations.
 - Admin `src/i18n/admin-ar.json` is a 5,996-entry literal-phrase dictionary consumed by `translateAdminText`, not a namespaced key catalog, so it was not added to the base key-set counts.
 - API migration `2026-10-08-setup-i18n.sql` contains 48 en/ar setup-key pairs. The live `translations` table and current API response were not inspected.
@@ -172,3 +172,16 @@ None in the base JSON catalogs.
 - Checks run: parsed all five JSON catalogs; computed exact per-language key/value differences; verified Admin catalog UTF-8 byte count against Git tree size; read fallback/RTL source and static migration files; freeze-label searches returned zero in all four repos. GitHub Actions `agent-scope` for commit `c9ad6c0272568506eb867b1cf23ac567e3a04d54` completed with `success`; no build/test workflow result was returned.
 - **not run:** npm, Flutter, builds, tests, runtime/browser/device checks, live API calls, database reads, migrations, deploys, merges, approvals, or main pushes.
 - Next: owner agents should triage the three linked handoff issues, decide which platform-only keys are intentionally local, and run their normal repo checks for any catalog/code changes. The owner should review PR #275; no production action is requested.
+
+
+### Revalidation — 2026-11-08
+
+- Re-fetched all five base catalog files. Their blob SHAs exactly match the 2026-11-05 source list above; therefore the base counts, eight Admin Arabic gaps, one Arabic-only extra in Web/App, and 96 Web-only / 355 Admin-only / zero App-only cross-platform differences remain unchanged.
+- Re-read the runtime fallback sources and recalculated their key counts:
+  - Web `fallback.js`: 105 en/ar pairs; `fallback.extra.js`: 93 pairs; total 198, of which 103 are absent from the Web base catalog.
+  - Web `ar-ui.js`: 113 `arabicUi` keys; 20 have no English counterpart in the Web base catalog or fallback. Its `arabicText` map has 459 entries / 458 unique source keys (`Erydu` is duplicated). This corrects the earlier 448 figure.
+  - Admin `admin-ar.json`: 5,996 literal-phrase entries.
+  - App `app_strings.dart`: 59 unique fallback keys are absent from the English/Arabic JSON bundles.
+- The Web and App static catalog directories contain only `en.json` and `ar.json`; Admin's namespaced catalog has `en` and `ar` maps. No top-level API `i18n/` directory exists on `main`. The two API seed migrations contain 93 and 48 matching `en`/`ar` key pairs respectively; neither seed has an en/ar key mismatch. These are static seeds only, not a read of the live `translations` table.
+- Runtime-source blob SHAs: Web `fallback.js` `717643c0c48b35db291e8402605996152c4c5549`, `fallback.extra.js` `0b8c1634b045b47a285b8e311f7655c93bfd62db`, `ar-ui.js` `1524cb739e314201e2508be542107700e0ce5bdb`; Admin `admin-ar.json` `971e0d2eb15a35d9d4ea3f28b8a788b35d4e6308`; App `app_strings.dart` `5cd09da5e2bb76112247b80c9a18dff6a81f69a9`; API seed migrations `2026-10-07-i18n-missing-keys.sql` `84b3b34e5790b119ebdb717c6838f849f31629b0` and `2026-10-08-setup-i18n.sql` `a79ae9a4b5b3faf69e67eb8016e7ff2b3d4cee4a`.
+- Only static `en` and `ar` catalogs/seeds were available for comparison. Live API dictionaries, live database rows, and any server-provided additional language catalogs remain unverified.
