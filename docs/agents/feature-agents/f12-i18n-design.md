@@ -214,3 +214,12 @@ None in the base JSON catalogs.
 - Current source SHAs: Web `src/contexts/LocaleContext.jsx` `80899eb4212304301ec94ae469f51677dbabaea5`; Admin `src/contexts/LocaleContext.jsx` `65b0780194fdbed2ebae11c2a280d97a48a8b1f2`; App `lib/providers/locale_provider.dart` `6682ae2bbbe52cc408645954fa1a7acdb267faed`; API `services/translateService.js` `5d8a73a941daf5a973fb8fe5f977ea7cf160cacd`. RTL and translation-provider behavior remains as described above; source was read, not executed.
 - Root `STATUS.md` was not found in any of the four repositories. Each repo's root `CLAUDE.md` points to `AGENTS.md`. `docs/agents/AGENT-PROMPTS.md` contains the F12 Class B roster entry but no separate detailed F12 role block; the detailed instructions are in this feature brief.
 - This is a static source audit only. Live API dictionaries, live database rows, extra server-provided languages, browser/device rendering, npm, Flutter, builds and tests remain unverified/not run.
+
+
+#### Runtime fallback value audit — 2026-11-09
+
+- Web `fallback.js` + `fallback.extra.js`: **198 unique en/ar pairs** (105 + 93); every pair has both values and no pair has identical English/Arabic text.
+- Web `ar-ui.js`: **113** `arabicUi` keys; **20** have no English counterpart in the Web base catalog or either English fallback map. The exact 20 keys are listed in the 2026-11-08 runtime section above. `arabicText` count remains the previously verified **459 entries / 458 unique source keys**; its source blob SHA is unchanged.
+- Admin `admin-ar.json`: **5,996** literal phrase mappings. Five values contain no Arabic characters — `Apple`, `GitHub`, `Google`, `Pro`, and `pro` — all brand/product names. Another **253** entries have an Arabic source key mapped to the same Arabic value; these are already-Arabic source phrases, not untranslated English UI strings.
+- App `app_strings.dart`: **59 unique** fallback keys are absent from both bundled JSON catalogs. Each of those 59 has both an English and an Arabic fallback value in the Dart source; no missing language side was found for this fallback-only set.
+- These are static-source observations. They do not establish that every runtime caller reaches the intended fallback or that the live API dictionary contains the same values.
