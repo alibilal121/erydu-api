@@ -185,3 +185,32 @@ None in the base JSON catalogs.
 - The Web and App static catalog directories contain only `en.json` and `ar.json`; Admin's namespaced catalog has `en` and `ar` maps. No top-level API `i18n/` directory exists on `main`. The two API seed migrations contain 93 and 48 matching `en`/`ar` key pairs respectively; neither seed has an en/ar key mismatch. These are static seeds only, not a read of the live `translations` table.
 - Runtime-source blob SHAs: Web `fallback.js` `717643c0c48b35db291e8402605996152c4c5549`, `fallback.extra.js` `0b8c1634b045b47a285b8e311f7655c93bfd62db`, `ar-ui.js` `1524cb739e314201e2508be542107700e0ce5bdb`; Admin `admin-ar.json` `971e0d2eb15a35d9d4ea3f28b8a788b35d4e6308`; App `app_strings.dart` `5cd09da5e2bb76112247b80c9a18dff6a81f69a9`; API seed migrations `2026-10-07-i18n-missing-keys.sql` `84b3b34e5790b119ebdb717c6838f849f31629b0` and `2026-10-08-setup-i18n.sql` `a79ae9a4b5b3faf69e67eb8016e7ff2b3d4cee4a`.
 - Only static `en` and `ar` catalogs/seeds were available for comparison. Live API dictionaries, live database rows, and any server-provided additional language catalogs remain unverified.
+
+
+### Revalidation — 2026-11-09 (per-language cross-platform parity)
+
+- Freeze check: **not frozen**. Open-issue and open-PR searches for the exact `freeze` label returned zero results in all four repositories.
+- Re-fetched the five base static catalogs from each repository's `main`. Their blob SHAs remain identical to the 2026-11-05 audit: Web en `dba114318b50f2cb9d7d70c25d33243bf5106425`, Web ar `a2c6d447b092f1644c6b1a7c142bf5592d12f93b`, Admin `3573cc2c8d5357f25bea71982311c6c5e8edf6e1`, App en `1d970b9a32ac86c98dd6594c0e8037cbda8c9857`, App ar `f9c47cb909c9f2ef52bbb9240b310370375533f9`. The per-platform English/Arabic counts, missing values, Arabic-only extras and equal-value counts in the preceding table therefore remain unchanged.
+
+#### Exact cross-platform key parity by catalog language
+
+| Language key set | Union | Web-only | Admin-only | App-only |
+|---|---:|---:|---:|---:|
+| English (`en`) | 5,172 | 96 | 355 | 0 |
+| Arabic (`ar`) | 5,172 | 96 | 354 | 0 |
+
+- The one-key difference between the English and Arabic Admin-only totals is `admin.nav.v2.recaptcha`: it exists in Admin English with value `reCAPTCHA`, but is absent from Admin Arabic and from both Web and App Arabic catalogs. It is therefore the only one of the eight Admin Arabic omissions that is also absent from every other Arabic base catalog.
+- The other seven Admin Arabic omissions are present in both Web and App Arabic catalogs: `common.heartsRatio`, `school.lesson.dqdc.summary`, `school.lesson.dqdc.title`, `school.unit.cacd.title`, `footer.eryduDotCom`, `lang.switch`, and `admin.auto.openai_gpt`.
+- Web and App each have the same one Arabic-only extra key, absent from their English maps: `auto.n_failed_to_send_try_again （发送失败，请重试）\\n(Failed to send — try again.)`. The Arabic value is `فشل الإرسال — حاول مجدداً.`.
+
+#### Equal English/Arabic values reclassified
+
+- Web and App each still have six equal-value pairs: `auto.xp` (`XP`), `common.heartsRatio` (`{n} / 5`), `footer.eryduDotCom` (`Erydu.com`), `admin.auto.openai_gpt` (`OpenAI (GPT)`), `admin.studio.xp` (`XP`), and `game.matchMadness` (`Match Madness`). These are a format token, brand/domain/product labels, or XP terminology, not ordinary untranslated sentences.
+- Admin still has 249 equal-value pairs. All 249 are `school.lesson.*` or `school.unit.*` content entries whose values contain Arabic; two include Latin scientific notation (Kp/Kc and pH). No ordinary English UI phrase was identified among those equal-value pairs.
+- `lang.switch` remains an Admin Arabic omission even though its English-map value is already the Arabic endonym `العربية`; confirm intentionality before changing it. The `dqdc`/ `cacd` values (`dcsa`, `cdas`, `ca`) look placeholder-like and need their content owner to confirm intended source text before translation.
+
+#### Current source behavior and limits
+
+- Current source SHAs: Web `src/contexts/LocaleContext.jsx` `80899eb4212304301ec94ae469f51677dbabaea5`; Admin `src/contexts/LocaleContext.jsx` `65b0780194fdbed2ebae11c2a280d97a48a8b1f2`; App `lib/providers/locale_provider.dart` `6682ae2bbbe52cc408645954fa1a7acdb267faed`; API `services/translateService.js` `5d8a73a941daf5a973fb8fe5f977ea7cf160cacd`. RTL and translation-provider behavior remains as described above; source was read, not executed.
+- Root `STATUS.md` was not found in any of the four repositories. Each repo's root `CLAUDE.md` points to `AGENTS.md`. `docs/agents/AGENT-PROMPTS.md` contains the F12 Class B roster entry but no separate detailed F12 role block; the detailed instructions are in this feature brief.
+- This is a static source audit only. Live API dictionaries, live database rows, extra server-provided languages, browser/device rendering, npm, Flutter, builds and tests remain unverified/not run.
