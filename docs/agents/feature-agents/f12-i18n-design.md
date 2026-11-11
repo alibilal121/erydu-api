@@ -220,17 +220,44 @@ None in the base JSON catalogs.
 
 - Web `fallback.js` + `fallback.extra.js`: **198 unique en/ar pairs** (105 + 93); every pair has both values and no pair has identical English/Arabic text.
 - Web `ar-ui.js`: **113** `arabicUi` keys; **20** have no English counterpart in the Web base catalog or either English fallback map. The exact 20 keys are listed in the 2026-11-08 runtime section above. `arabicText` count remains the previously verified **459 entries / 458 unique source keys**; its source blob SHA is unchanged.
-- Admin `admin-ar.json`: **5,996** literal phrase mappings. Five values contain no Arabic characters — `Apple`, `GitHub`, `Google`, `Pro`, and `pro` — all brand/product names. Another **253** entries have an Arabic source key mapped to the same Arabic value; these are already-Arabic source phrases, not untranslated English UI strings.
+- Admin `admin-ar.json`: **5,996** literal phrase mappings. Five values contain no Arabic characters — `Apple`, `GitHub`, `Google`, `Pro`, and `pro` — all brand/product names. Another **249** entries have an Arabic source key mapped to the same Arabic value. Four additional exact key/value matches are the brand labels Apple, GitHub, Google, and Pro; the fifth non-Arabic value is the case variant `pro` mapped to `Pro`.
 - App `app_strings.dart`: **59 unique** fallback keys are absent from both bundled JSON catalogs. Each of those 59 has both an English and an Arabic fallback value in the Dart source; no missing language side was found for this fallback-only set.
 - These are static-source observations. They do not establish that every runtime caller reaches the intended fallback or that the live API dictionary contains the same values.
 
 ### Revalidation — 2026-11-10
 
 - Re-fetched and successfully parsed all five static English/Arabic JSON catalogs from Web, Admin and App. Their blob SHAs still match the 2026-11-05 source list: Web en `dba114318b50f2cb9d7d70c25d33243bf5106425`, Web ar `a2c6d447b092f1644c6b1a7c142bf5592d12f93b`, Admin `3573cc2c8d5357f25bea71982311c6c5e8edf6e1`, App en `1d970b9a32ac86c98dd6594c0e8037cbda8c9857`, App ar `f9c47cb909c9f2ef52bbb9240b310370375533f9`.
-- Per-platform key/value results: Web 4817 en / 4818 ar, 8 English keys without Arabic values, 1 Arabic-only extra, 6 identical-value pairs; Admin 5076 en / 5068 ar, 8 missing Arabic values, 0 Arabic-only extras, 249 identical-value pairs; App 4721 en / 4722 ar, 0 missing Arabic values, 1 Arabic-only extra, 6 identical-value pairs.
+- Per-platform key/value results: Web 4817 en / 4818 ar, 0 English keys without Arabic values, 1 Arabic-only extra, 6 identical-value pairs; Admin 5076 en / 5068 ar, 8 missing Arabic values, 0 Arabic-only extras, 249 identical-value pairs; App 4721 en / 4722 ar, 0 missing Arabic values, 1 Arabic-only extra, 6 identical-value pairs.
 - Exact cross-platform union: English 5172 keys (Web-only 96, Admin-only 355, App-only 0); Arabic 5172 keys (Web-only 96, Admin-only 354, App-only 0).
 - Admin Arabic omissions remain: `common.heartsRatio`, `school.lesson.dqdc.summary`, `school.lesson.dqdc.title`, `school.unit.cacd.title`, `footer.eryduDotCom`, `lang.switch`, `admin.auto.openai_gpt`, `admin.nav.v2.recaptcha`.
 - Web and App retain the same Arabic-only extra key: `auto.n_failed_to_send_try_again （发送失败，请重试）\n(Failed to send — try again.)`; its value remains `فشل الإرسال — حاول مجدداً.`.
 - The 6 Web/App equal-value pairs remain brand/domain/product/format labels: `auto.xp`, `common.heartsRatio`, `footer.eryduDotCom`, `admin.auto.openai_gpt`, `admin.studio.xp`, `game.matchMadness`. Admin's 249 equal-value pairs remain Arabic school lesson/unit content (including scientific notation), not ordinary English UI phrases.
 - Full Web-only and Admin-only key lists and the earlier runtime-fallback/RTL analysis remain in the audit sections above. This revalidation covers the five static `en`/`ar` catalogs only; live API dictionaries, database rows, and any server-provided language catalogs were not inspected. No client source or locale files were changed.
 - Checks actually run: JSON parsing; exact per-platform key/value comparisons; per-language cross-platform union/difference counts; source blob SHA comparison. npm, Flutter, builds, tests, runtime/browser/device checks, live API/database checks, migrations and deployment were not run.
+
+
+### Revalidation — 2026-11-11
+
+- Freeze safety: **not frozen**. Open issue and pull-request searches for the exact `freeze` label returned zero matches across `erydu-api`, `daybook-admin`, `daybook-web`, and `daybook-app`.
+- Re-read the four repository `AGENTS.md` files; all four `CLAUDE.md` files; API `docs/agents/SCHEDULE.md`, `scopes.json`, `OWNERSHIP.md`, `FEATURES.md` (F12), `PLAN.md` sections 1, 2, 3, 8 and 9, this feature brief, the F12 roster entry in `AGENT-PROMPTS.md`, and worklog #43. All four root `STATUS.md` files are absent (404).
+- Class B budget is 5 tasks / 8 points per day. No F12-authored issue or PR activity updated on 2026-11-11 was found; issue #101 still has no size label, so its point allocation remains unassigned.
+- Re-fetched the complete locale directories. Web and App contain only `en.json` and `ar.json` base catalogs. Admin has the `en`/`ar` maps in `admin-keys.json` plus a separate 5,996-entry literal-phrase dictionary `admin-ar.json`; the latter is not a namespaced key catalog.
+- All five base catalog blob SHAs remain unchanged:
+  - Web en `dba114318b50f2cb9d7d70c25d33243bf5106425`; Web ar `a2c6d447b092f1644c6b1a7c142bf5592d12f93b`.
+  - Admin `admin-keys.json` `3573cc2c8d5357f25bea71982311c6c5e8edf6e1`.
+  - App en `1d970b9a32ac86c98dd6594c0e8037cbda8c9857`; App ar `f9c47cb909c9f2ef52bbb9240b310370375533f9`.
+  - Admin literal dictionary `admin-ar.json` `971e0d2eb15a35d9d4ea3f28b8a788b35d4e6308`.
+- Fresh JSON parse and exact key/value comparisons:
+  - Web: 4,817 en / 4,818 ar; **0** English keys missing Arabic values; 1 Arabic-only extra; 6 equal-value pairs.
+  - Admin: 5,076 en / 5,068 ar; **8** English keys missing Arabic values; 0 Arabic-only extras; 249 equal-value pairs.
+  - App: 4,721 en / 4,722 ar; **0** English keys missing Arabic values; 1 Arabic-only extra; 6 equal-value pairs.
+- The eight Admin Arabic omissions remain `common.heartsRatio`, `school.lesson.dqdc.summary`, `school.lesson.dqdc.title`, `school.unit.cacd.title`, `footer.eryduDotCom`, `lang.switch`, `admin.auto.openai_gpt`, and `admin.nav.v2.recaptcha`. Their source values and notes are listed in the per-platform coverage section above.
+- Web and App still share the same Arabic-only extra key: `auto.n_failed_to_send_try_again （发送失败，请重试）\\n(Failed to send — try again.)`, with Arabic value `فشل الإرسال — حاول مجدداً.`.
+- Cross-platform parity is unchanged: English union 5,172 (Web-only 96, Admin-only 355, App-only 0); Arabic union 5,172 (Web-only 96, Admin-only 354, App-only 0). The complete 96-key and 355-key lists remain in the sections above.
+- Web/App's six equal values remain `auto.xp`, `common.heartsRatio`, `footer.eryduDotCom`, `admin.auto.openai_gpt`, `admin.studio.xp`, and `game.matchMadness` (format, domain, brand, or product labels). Admin's 249 equal values remain Arabic school lesson/unit content, with two entries containing Latin technical notation.
+- Admin `admin-ar.json` has 5,996 literal mappings. Five values contain no Arabic characters: `Apple`, `GitHub`, `Google`, `Pro`, and `pro` (the last maps to `Pro`). There are 249 exact Arabic-key/Arabic-value matches and 253 exact key/value matches in total; the four additional exact matches are the English brand labels Apple, GitHub, Google, and Pro. This corrects the earlier description of all 253 matches as Arabic phrases.
+- The full missing/untranslated lists remain in the earlier audit sections. Static base catalogs contain only `en` and `ar`; live API dictionaries, database rows, and additional server-provided languages were not inspected.
+- PR state: #275 remains open, non-draft and mergeable, with no discussion comments, submitted reviews or inline review threads. The separate CHEM48 draft PR #308 remains open and was not modified. No second PR was opened.
+- Checks actually run: JSON parsing; exact per-platform key/value set comparisons; per-language cross-platform unions and exclusive-key counts; directory listings and blob-SHA comparisons; freeze-label searches; PR review/comment/thread reads.
+- Not run: npm, Flutter, builds, tests, new CI, browser/device rendering, runtime RTL/fallback checks, live API/database access, migrations, deployments, merges, approvals, or main-branch pushes.
+- Owner action remains: classify the platform-only keys and review the eight Admin Arabic gaps via issues #351–#353; review PR #275. Repeat the audit if any of the five base catalog SHAs changes.
