@@ -261,3 +261,33 @@ None in the base JSON catalogs.
 - Checks actually run: JSON parsing; exact per-platform key/value set comparisons; per-language cross-platform unions and exclusive-key counts; directory listings and blob-SHA comparisons; freeze-label searches; PR review/comment/thread reads.
 - Not run: npm, Flutter, builds, tests, new CI, browser/device rendering, runtime RTL/fallback checks, live API/database access, migrations, deployments, merges, approvals, or main-branch pushes.
 - Owner action remains: classify the platform-only keys and review the eight Admin Arabic gaps via issues #351–#353; review PR #275. Repeat the audit if any of the five base catalog SHAs changes.
+
+
+### Revalidation — 2026-11-12
+
+- Safety: **not frozen**. Exact freeze-label searches for open issues and PRs returned zero matches in all four repositories.
+- Re-read all four AGENTS.md and CLAUDE.md files; all four root STATUS.md files are absent (404). Re-read API docs/agents/SCHEDULE.md, all four docs/agents/scopes.json files, OWNERSHIP.md, FEATURES.md section F12, this feature brief, the F12 Class B roster entry in AGENT-PROMPTS.md, and PLAN.md sections 1, 2, 3, 8 and 9. AGENT-PROMPTS.md has the F12 roster/budget entry but no separate detailed F12 role block; this feature brief contains the detailed role instructions.
+- Class B budget is 5 tasks / 8 points daily. No F12-authored issue or PR activity was updated on 2026-11-12 before this run. Issue #101 remains open and has no size label, so its point allocation is unassigned. The only issue titled WORKLOG: f12-i18n-design is #43.
+- PR #275 remains open, non-draft and mergeable; its branch is 9 commits ahead and 4 behind main (diverged). It has zero discussion comments, submitted reviews and inline review threads. Separate F12-authored CHEM48 draft PR #308 is also open and has zero comments/reviews/threads. This pre-existing two-open-PR state exceeds the one-open-PR limit; because #275 is waiting for review and has no requested changes, this run selected step 2d and opened no PR.
+- Re-fetched and parsed all five base catalogs plus the Admin literal dictionary. The Web and App locale directories contain only en.json and ar.json; Admin has admin-keys.json (en/ar maps) and a separate admin-ar.json literal-phrase dictionary. All six source blob SHAs remain unchanged:
+  - Web en dba114318b50f2cb9d7d70c25d33243bf5106425; Web ar a2c6d447b092f1644c6b1a7c142bf5592d12f93b.
+  - Admin admin-keys.json 3573cc2c8d5357f25bea71982311c6c5e8edf6e1; Admin admin-ar.json 971e0d2eb15a35d9d4ea3f28b8a788b35d4e6308.
+  - App en 1d970b9a32ac86c98dd6594c0e8037cbda8c9857; App ar f9c47cb909c9f2ef52bbb9240b310370375533f9.
+- Fresh per-platform base-catalog comparison:
+
+| Platform | English keys | Arabic keys | English keys missing Arabic | Arabic-only extras | Identical values |
+|---|---:|---:|---:|---:|---:|
+| Web | 4,817 | 4,818 | 0 | 1 | 6 |
+| Admin | 5,076 | 5,068 | 8 | 0 | 249 |
+| App | 4,721 | 4,722 | 0 | 1 | 6 |
+
+- Exact cross-platform key unions remain English 5,172 (Web-only 96, Admin-only 355, App-only 0) and Arabic 5,172 (Web-only 96, Admin-only 354, App-only 0). The complete 96 Web-only and 355 Admin-only key lists remain in the audit section above.
+- The eight Admin Arabic omissions remain common.heartsRatio, school.lesson.dqdc.summary, school.lesson.dqdc.title, school.unit.cacd.title, footer.eryduDotCom, lang.switch, admin.auto.openai_gpt, and admin.nav.v2.recaptcha. Web and App have no base keys missing Arabic values. Web and App share one Arabic-only extra key: auto.n_failed_to_send_try_again （发送失败，请重试）\n(Failed to send — try again.); its Arabic value is فشل الإرسال — حاول مجدداً.
+- Value-level classification: Web and App each have six identical en/ar values (auto.xp, common.heartsRatio, footer.eryduDotCom, admin.auto.openai_gpt, admin.studio.xp, game.matchMadness), all format/brand/product labels rather than ordinary English sentences. Admin's 249 identical base-map values all contain Arabic and are school lesson/unit content (two include Latin scientific notation Kp/Kc and pH); none is an untranslated English sentence.
+- lang.switch is a target-language endonym in Web and App, not an untranslated string: English map value العربية, Arabic map value English. Admin's Arabic map is missing this key; its English-map value is العربية, already tracked in owner-admin issue #352 for confirmation.
+- Web and App each have 10 Arabic values without Arabic-script characters: the six format/brand/product labels above, lang.switch (the intentional target-language endonym), and three placeholder-like values: school.lesson.dqdc.summary = casd, school.lesson.dqdc.title = acdas, and school.unit.cacd.title = cdc. Their English-map values are dcsa, cdas, and ca respectively. These are not natural-language source strings; do not machine-translate them. They need curriculum/content-owner confirmation. Admin's corresponding English values are dcsa, cdas, and ca, while its Arabic map omits those keys; this placeholder concern is already noted in #352.
+- Admin admin-ar.json contains 5,996 literal mappings. Its five values without Arabic characters are the product/brand names Apple, GitHub, Google, Pro and pro→Pro; it is not a namespaced key catalog and was not included in base-key parity totals.
+- No empty Arabic values or values equal to their raw key were found in the three base Arabic maps. No unambiguous untranslated English UI sentence was found among present base Arabic values; the missing Admin entries and placeholder-like source strings are listed separately above.
+- Checks actually run: parsed all six JSON files; computed per-platform missing/extra/equal-value sets, per-language cross-platform unions/exclusive keys, no-Arabic-script values, raw-key/empty values, and verified directory contents and all six blob SHAs. No client locale or application source was modified.
+- Not run: npm, Flutter, builds, tests, new CI, browser/device rendering, runtime RTL/fallback checks, live API/database access, migrations, deployments, merges, approvals, or main-branch pushes.
+- Owner action remains: review PR #275; triage owner handoffs #351–#353, including the three placeholder-like values and eight Admin Arabic omissions. Repeat the static comparison only if one of the six catalog/dictionary SHAs changes.
