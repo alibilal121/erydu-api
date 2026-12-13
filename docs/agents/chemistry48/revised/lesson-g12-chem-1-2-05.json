@@ -1,0 +1,3408 @@
+{
+  "id": "lesson-g12-chem-1-2-05",
+  "unit_id": "unit-g12-chem-1-2",
+  "code": "ch2-05",
+  "title_ar": "كيفية عمل الفرضية",
+  "estimated_minutes": 40,
+  "rank_order": 5,
+  "content": {
+    "version": 1,
+    "blocks": [
+      {
+        "id": "chem-p73",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "كيفية عمل الفرضية في مسائل الاتزان الكيميائي\nأهداف التعلم: أن تكتب معادلة الاتزان الموزونة، وتبني جدول التراكيز الابتدائية والتغير والاتزان، وتربط قيمة التغير X بالمعاملات المولية، ثم تحسب Kc أو Kp وتتحقق من الوحدات والنتيجة.\nسؤال تمهيدي: إذا بدأ تفاعل عكوس بمواد متفاعلة فقط، فهل تبقى تراكيز المتفاعلات كما هي عند الاتزان؟ وضّح توقعك.\nالفكرة الأساسية: الفرضية جدول من ثلاثة صفوف: الابتدائي، والتغير، والنهائي عند الاتزان. نرمز إلى مقدار التغير التناسبي بـ X. تُحدد إشارات التغير من اتجاه التفاعل، وتُضرب X في المعامل الموزون لكل مادة.\nمثال سريع على الصياغة: aA + bB ⇌ cC؛ إذا بدأنا بـ A وB فقط، يكون صف التغير −aX و−bX و+cX، وصف الاتزان [A]0−aX و[B]0−bX وcX. الصفر للنواتج هنا افتراض مرتبط ببدء المسألة دون وجود نواتج، وليس قاعدة عامة."
+          }
+        ],
+        "props": {
+          "sourcePdfPage": 73,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci9e9907f70e38\">\n  <div class=\"ci26bbeddc610f\">\n    <div class=\"ci459564a23141\">@@CHEM_TEXT_0@@</div>\n    <p class=\"ci7601aef51b18\">@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@<span class=\"chem-sub\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@<span class=\"chem-sub\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@<br>@@CHEM_TEXT_12@@<span class=\"chem-sub\">@@CHEM_TEXT_13@@</span>@@CHEM_TEXT_14@@<span class=\"chem-sub\">@@CHEM_TEXT_15@@</span>@@CHEM_TEXT_16@@<span class=\"chem-sub\">@@CHEM_TEXT_17@@</span>@@CHEM_TEXT_18@@<span class=\"chem-sub\">@@CHEM_TEXT_19@@</span>@@CHEM_TEXT_20@@</p>\n  </div>\n  <div class=\"ci3c4a3d440074\">\n    <div class=\"ci3a4f292c5086\">@@CHEM_TEXT_21@@</div>\n    <p>@@CHEM_TEXT_22@@<span class=\"chem-sub\">@@CHEM_TEXT_23@@</span>@@CHEM_TEXT_24@@<span class=\"chem-sub\">@@CHEM_TEXT_25@@</span>@@CHEM_TEXT_26@@</p>\n    <div dir=\"ltr\" class=\"ci5481978ef19e\">@@CHEM_TEXT_27@@<span class=\"chem-sub\">@@CHEM_TEXT_28@@</span>@@CHEM_TEXT_29@@<span class=\"chem-sub\">@@CHEM_TEXT_30@@</span>@@CHEM_TEXT_31@@<span class=\"chem-sub\">@@CHEM_TEXT_32@@</span>@@CHEM_TEXT_33@@<span class=\"chem-sub\">@@CHEM_TEXT_34@@</span><br>@@CHEM_TEXT_35@@<br>@@CHEM_TEXT_36@@<span class=\"chem-sub\">@@CHEM_TEXT_37@@</span>@@CHEM_TEXT_38@@<span class=\"chem-sub\">@@CHEM_TEXT_39@@</span>@@CHEM_TEXT_40@@<span class=\"chem-sub\">@@CHEM_TEXT_41@@</span>@@CHEM_TEXT_42@@<span class=\"chem-sub\">@@CHEM_TEXT_43@@</span>@@CHEM_TEXT_44@@<span class=\"chem-sup\">@@CHEM_TEXT_45@@</span>@@CHEM_TEXT_46@@<span class=\"chem-sub\">@@CHEM_TEXT_47@@</span>@@CHEM_TEXT_48@@<span class=\"chem-sup\">@@CHEM_TEXT_49@@</span>@@CHEM_TEXT_50@@<span class=\"chem-sup\">@@CHEM_TEXT_51@@</span>@@CHEM_TEXT_52@@<span class=\"chem-sup\">@@CHEM_TEXT_53@@</span>@@CHEM_TEXT_54@@</div>\n  </div>\n  <div class=\"ci26bbeddc610f\">\n    <div class=\"ci459564a23141\">@@CHEM_TEXT_55@@</div>\n    <p class=\"ci7601aef51b18\">@@CHEM_TEXT_56@@<span class=\"chem-sub\">@@CHEM_TEXT_57@@</span>@@CHEM_TEXT_58@@<span class=\"chem-sub\">@@CHEM_TEXT_59@@</span>@@CHEM_TEXT_60@@<span class=\"chem-sub\">@@CHEM_TEXT_61@@</span>@@CHEM_TEXT_62@@<span class=\"chem-sub\">@@CHEM_TEXT_63@@</span>@@CHEM_TEXT_64@@<br>@@CHEM_TEXT_65@@<span class=\"chem-sub\">@@CHEM_TEXT_66@@</span>@@CHEM_TEXT_67@@<span class=\"chem-sub\">@@CHEM_TEXT_68@@</span>@@CHEM_TEXT_69@@<span class=\"chem-sub\">@@CHEM_TEXT_70@@</span></p>\n  </div>\n  <div class=\"ci3c4a3d440074\">\n    <div class=\"ci3a4f292c5086\">@@CHEM_TEXT_71@@</div>\n    <p>@@CHEM_TEXT_72@@</p>\n    <div dir=\"ltr\" class=\"ci5481978ef19e\">@@CHEM_TEXT_73@@<span class=\"chem-sub\">@@CHEM_TEXT_74@@</span>@@CHEM_TEXT_75@@<span class=\"chem-sub\">@@CHEM_TEXT_76@@</span>@@CHEM_TEXT_77@@<span class=\"chem-sub\">@@CHEM_TEXT_78@@</span><br>@@CHEM_TEXT_79@@<br>@@CHEM_TEXT_80@@<span class=\"chem-sub\">@@CHEM_TEXT_81@@</span>@@CHEM_TEXT_82@@<span class=\"chem-sub\">@@CHEM_TEXT_83@@</span>@@CHEM_TEXT_84@@<span class=\"chem-sub\">@@CHEM_TEXT_85@@</span>@@CHEM_TEXT_86@@<span class=\"chem-sub\">@@CHEM_TEXT_87@@</span>@@CHEM_TEXT_88@@<span class=\"chem-sup\">@@CHEM_TEXT_89@@</span>@@CHEM_TEXT_90@@<span class=\"chem-sup\">@@CHEM_TEXT_91@@</span>@@CHEM_TEXT_92@@</div>\n  </div>\n  <div class=\"ci0370521dcf5c\">\n    <div class=\"ci452331e74a45\">@@CHEM_TEXT_93@@</div>\n    <p>@@CHEM_TEXT_94@@<br>@@CHEM_TEXT_95@@<br>@@CHEM_TEXT_96@@</p>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "مثال (2-4)",
+              "kind": "text"
+            },
+            {
+              "text": "جد قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "eq",
+              "kind": "text"
+            },
+            {
+              "text": " للتفاعل الآتي: 2CH",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + 3H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " إذا علمت أن التراكيز في درجة حرارة معينة عند حصول الاتزان هي:",
+              "kind": "text"
+            },
+            {
+              "text": "[CH",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.02M , [C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.05M , [H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.143M",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "اعطى تركيز جاهز عند الاتزان (K",
+              "kind": "text"
+            },
+            {
+              "text": "eq",
+              "kind": "text"
+            },
+            {
+              "text": " هو نفسه K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": ")",
+              "kind": "text"
+            },
+            {
+              "text": "\n      2CH",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + 3H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "\n      0.02  0.05  0.143",
+              "kind": "text"
+            },
+            {
+              "text": "\n      K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "][H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " / [CH",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " = (0.05)(0.143)",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " / (0.02)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " = 0.37\n    ",
+              "kind": "text"
+            },
+            {
+              "text": "تمرين (2-2)",
+              "kind": "text"
+            },
+            {
+              "text": "جد قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "eq",
+              "kind": "text"
+            },
+            {
+              "text": " للتفاعل الآتي عند درجة 100 °C إذا علمت ان التراكيز عند حالة الاتزان هي: [NO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.017 M , [N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "] = 0.002 M",
+              "kind": "text"
+            },
+            {
+              "text": "2NO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "اعطى تراكيز عند الاتزان :",
+              "kind": "text"
+            },
+            {
+              "text": "\n      2NO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": "\n      0.017  0.002",
+              "kind": "text"
+            },
+            {
+              "text": "\n      K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "] / [NO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " = 0.002 / (0.017)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " = 6.92\n    ",
+              "kind": "text"
+            },
+            {
+              "text": "كيفية عمل الفرضية (2-6)",
+              "kind": "text"
+            },
+            {
+              "text": "أ- نكتب الصف الأول من الفرضية تحت المعادلة، ونضع التركيز أو الضغط الابتدائي المعطى للمواد المتفاعلة، ويكون التركيز الابتدائي للنواتج صفرًا في هذا النوع من المسائل.",
+              "kind": "text"
+            },
+            {
+              "text": "ب- نكتب الحقل الثاني من الفرضية والتي تمثل قيمة المتحلل (X) ويكون في حالة نقصان بالمتفاعلات وزيادة في النواتج مضروباً في عدد المولات في المعادلة",
+              "kind": "text"
+            },
+            {
+              "text": "ج- نكتب الحقل الثالث من الفرضية والتي تمثل المتبقي او التراكيز النهائية عند الاتزان حيث (المتحلل X - الابتدائي = المتبقي)",
+              "kind": "text"
+            }
+          ]
+        }
+      },
+      {
+        "id": "chem-p74",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "كيف نقرأ ألفاظ السؤال؟\n- ألفاظ مثل: وُضع، خُلِط، أُدخل، قبل التفاعل، قبل التفكك: تدل غالباً على الكمية الابتدائية.\n- ألفاظ مثل: استُهلك، تحلّل، تفكّك، تفاعل: تدل على مقدار التغير المستهلك، ويُربط بالرمز X ومعامل المادة.\n- ألفاظ مثل: المتبقي، المتكوّن، عند الاتزان، مزيج الاتزان: تدل على كمية الاتزان النهائية.\nخطوات الحل المنهجية: 1) اكتب المعادلة الموزونة وحالات المواد. 2) أنشئ جدول (ابتدائي، تغير، اتزان). 3) استخرج X أو المجهول من المعطى. 4) اكتب قانون ثابت الاتزان وعوّض بتراكيز أو ضغوط الاتزان. 5) احسب المطلوب وتحقق من عدم سلبية الكميات.\nقانون التركيز: Kc = حاصل ضرب تراكيز النواتج مرفوعة إلى معاملاتِها / حاصل ضرب تراكيز المتفاعلات مرفوعة إلى معاملاتِها. تُهمل المواد الصلبة والسوائل النقية في التعبير. وفي مسائل Kp نستخدم الضغوط الجزئية للغازات، وبوحدة الضغط المعتمدة في السؤال (غالباً atm).\nتنبيه: إذا كان مجهول واحد فقط، عوّض مباشرة في قانون الاتزان. وإذا تعددت المجاهيل، استعمل المعطيات الإضافية مثل الضغط الكلي أو عدد المولات الكلي أو النسبة بين كميتين لتقليل عدد المجاهيل."
+          }
+        ],
+        "props": {
+          "sourcePdfPage": 74,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci9e9907f70e38\">\n  <div class=\"ci26bbeddc610f\">\n    <div class=\"ci459564a23141\">@@CHEM_TEXT_0@@</div>\n    <p>@@CHEM_TEXT_1@@<br>@@CHEM_TEXT_2@@<br>@@CHEM_TEXT_3@@</p>\n  </div>\n  <div class=\"ci26bbeddc610f\">\n    <div class=\"ci459564a23141\">@@CHEM_TEXT_4@@</div>\n    <p>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@<span class=\"chem-sub\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@<br>@@CHEM_TEXT_10@@<br>@@CHEM_TEXT_11@@<br>@@CHEM_TEXT_12@@<span class=\"chem-sub\">@@CHEM_TEXT_13@@</span>@@CHEM_TEXT_14@@<span class=\"chem-sub\">@@CHEM_TEXT_15@@</span>@@CHEM_TEXT_16@@<br>@@CHEM_TEXT_17@@</p>\n  </div>\n  <div class=\"ci26bbeddc610f\">\n    <div class=\"ci459564a23141\">@@CHEM_TEXT_18@@</div>\n    <p>@@CHEM_TEXT_19@@<span class=\"chem-sub\">@@CHEM_TEXT_20@@</span>@@CHEM_TEXT_21@@<span class=\"chem-sub\">@@CHEM_TEXT_22@@</span>@@CHEM_TEXT_23@@<span class=\"chem-sub\">@@CHEM_TEXT_24@@</span>@@CHEM_TEXT_25@@<span class=\"chem-sub\">@@CHEM_TEXT_26@@</span>@@CHEM_TEXT_27@@<span class=\"chem-sub\">@@CHEM_TEXT_28@@</span>@@CHEM_TEXT_29@@<span class=\"chem-sub\">@@CHEM_TEXT_30@@</span>@@CHEM_TEXT_31@@</p>\n  </div>\n  <div class=\"ci3c4a3d440074\">\n    <div class=\"ci3a4f292c5086\">@@CHEM_TEXT_32@@</div>\n    <p>@@CHEM_TEXT_33@@<br>@@CHEM_TEXT_34@@</p>\n    <div class=\"ci9b991c51b92c\">@@CHEM_TEXT_35@@<span class=\"chem-sub\">@@CHEM_TEXT_36@@</span>@@CHEM_TEXT_37@@<span class=\"chem-sub\">@@CHEM_TEXT_38@@</span>@@CHEM_TEXT_39@@<span class=\"chem-sub\">@@CHEM_TEXT_40@@</span><br>@@CHEM_TEXT_41@@<br>@@CHEM_TEXT_42@@<br>@@CHEM_TEXT_43@@<br>@@CHEM_TEXT_44@@<span class=\"chem-sub\">@@CHEM_TEXT_45@@</span>@@CHEM_TEXT_46@@<span class=\"chem-sup\">@@CHEM_TEXT_47@@</span>@@CHEM_TEXT_48@@<span class=\"chem-sub\">@@CHEM_TEXT_49@@</span>@@CHEM_TEXT_50@@<span class=\"chem-sub\">@@CHEM_TEXT_51@@</span>@@CHEM_TEXT_52@@<span class=\"chem-sup\">@@CHEM_TEXT_53@@</span>@@CHEM_TEXT_54@@<br>@@CHEM_TEXT_55@@</div>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "ملاحظات Note",
+              "kind": "text"
+            },
+            {
+              "text": "1) اذا ذكر ( وضع , خلط , سخن , ادخل , مزج , قبل التفاعل , قبل التفكك ) يعني الابتدائي",
+              "kind": "text"
+            },
+            {
+              "text": "2) (مستهلك - المتحلل - المتفكك - متفاعل ) كل هذه الكلمات تعني المستهلك",
+              "kind": "text"
+            },
+            {
+              "text": "3) (متبقي - متكون - عند الاتزان , مزيج الاتزان , خليط الاتزان ) يعني نهائي",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظات Note",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظات عن مسائل الـ K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " و K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " تحل بأربع ملاحظات",
+              "kind": "text"
+            },
+            {
+              "text": "1) طريقة الحل هي (معادلة , فرضية , قانون)",
+              "kind": "text"
+            },
+            {
+              "text": "2) بعد كتابة القانون إذا مجهول واحد بين ثابت الاتزان والنهائيات نطبق القانون واذا اكثر من مجهول نعمل مربعات تحت النهائيات",
+              "kind": "text"
+            },
+            {
+              "text": "3) هذه الملاحظة نستخدمها في حال عمل المربعات حيث تقول اذا ثابت الاتزان مجهول يجب ان نجعل جميع المربعات معلومة واذا ثابت الاتزان معلوم يجب ان نبقي بالمربعات مجهول واحد (مستهلك و نهائي و P",
+              "kind": "text"
+            },
+            {
+              "text": "T",
+              "kind": "text"
+            },
+            {
+              "text": " و n",
+              "kind": "text"
+            },
+            {
+              "text": "T",
+              "kind": "text"
+            },
+            {
+              "text": " والنسبة المئوية تفيد في ايجاد المجاهيل فوق المربعات)",
+              "kind": "text"
+            },
+            {
+              "text": "4) بعد تطبيق القانون وايجاد المجهول الواحد ننتبه الى مطلب السؤال للإيجاده.",
+              "kind": "text"
+            },
+            {
+              "text": "مثال (5-2)",
+              "kind": "text"
+            },
+            {
+              "text": "التفاعل الآتي: H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + I",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2HI",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " خلط 0.5 mol من I",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": ", H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " في لتر واحد وبحرارة 430°C وصل التفاعل الى حالة الاتزان فوجد ان ثابت الاتزان K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " لهذا التفاعل يساوي 5.29 احسب تراكيز المواد التي تمثل مزيج الاتزان ؟ علماً ان 2.3 = 5.29√",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "بما ان الحجم 1 لتر اذا M = n",
+              "kind": "text"
+            },
+            {
+              "text": "هنا المطلوب حساب التراكيز النهائية عند الاتزان:",
+              "kind": "text"
+            },
+            {
+              "text": "\n      H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + I",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2HI",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": "\n      التراكيز الابتدائية: 0.5     0.5     0",
+              "kind": "text"
+            },
+            {
+              "text": "\n      التغير بالتراكيز: -X     -X     +2X",
+              "kind": "text"
+            },
+            {
+              "text": "\n      التراكيز عند الاتزان: (0.5 - X)     (0.5 - X)     2X",
+              "kind": "text"
+            },
+            {
+              "text": "\n      K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [HI]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " / [H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "][I",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] ⇒ 5.29 = (2X)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " / (0.5 - X)(0.5 - X)",
+              "kind": "text"
+            },
+            {
+              "text": "\n      بالجذر التربيعي للطرفين\n    ",
+              "kind": "text"
+            }
+          ]
+        }
+      },
+      {
+        "id": "chem-p75",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "مثال محلول: H2(g) + I2(g) ⇌ 2HI(g)\nخُلِط 0.5 mol من كل من H2 وI2 في وعاء حجمه 1 L، وكان Kc = 5.29. احسب تراكيز الاتزان. بما أن الحجم 1 L، فإن التركيز الابتدائي لكل متفاعل 0.5 mol/L، وتركيز HI الابتدائي صفر.\nالجدول: الابتدائي (0.5، 0.5، 0)؛ التغير (−X، −X، +2X)؛ الاتزان (0.5−X، 0.5−X، 2X).\nKc = [HI]^2/([H2][I2]) = (2X)^2/(0.5−X)^2 = 5.29.\nالجذر الموجب: 2X/(0.5−X) = 2.3؛ ومنه 2X = 1.15−2.3X، أي 4.3X=1.15، وبالتالي X=1.15/4.3=0.2674 mol/L تقريباً.\nإذن [H2]=[I2]=0.5−0.2674=0.2326 mol/L، و[HI]=2X=0.5349 mol/L. التحقق: 0.5349²/(0.2326×0.2326) ≈ 5.29. لا نقرّب X مبكراً؛ فالتقريب المبكر يغيّر القيم النهائية."
+          }
+        ],
+        "props": {
+          "sourcePdfPage": 75,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"cifc95fcc78e39\">\n  <div dir=\"ltr\" class=\"ci885fb52bc5f7\">@@CHEM_TEXT_0@@<br>@@CHEM_TEXT_1@@<br>@@CHEM_TEXT_2@@<br>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@<br>@@CHEM_TEXT_8@@</div>\n  <div class=\"ci9c0ab686d629\">\n    <strong>@@CHEM_TEXT_9@@</strong>@@CHEM_TEXT_10@@</div>\n  <div class=\"cif62ced9f601b\">\n    <p>@@CHEM_TEXT_11@@</p>\n    <p>@@CHEM_TEXT_12@@</p>\n    <p>@@CHEM_TEXT_13@@<span class=\"chem-sub\">@@CHEM_TEXT_14@@</span>@@CHEM_TEXT_15@@<span class=\"chem-sub\">@@CHEM_TEXT_16@@</span>@@CHEM_TEXT_17@@</p>\n    <p><strong>@@CHEM_TEXT_18@@</strong>@@CHEM_TEXT_19@@</p>\n    <ul class=\"cid0407041d1bd\">\n      <li>@@CHEM_TEXT_20@@</li>\n      <li>@@CHEM_TEXT_21@@</li>\n      <li>@@CHEM_TEXT_22@@</li>\n    </ul>\n  </div>\n  <div class=\"cic133f7f20686\">\n    <div class=\"ci322631e0b2c8\">@@CHEM_TEXT_23@@</div>\n    <p>@@CHEM_TEXT_24@@<span class=\"chem-sub\">@@CHEM_TEXT_25@@</span>@@CHEM_TEXT_26@@<span class=\"chem-sub\">@@CHEM_TEXT_27@@</span>@@CHEM_TEXT_28@@<span class=\"chem-sub\">@@CHEM_TEXT_29@@</span>@@CHEM_TEXT_30@@<span class=\"chem-sub\">@@CHEM_TEXT_31@@</span>@@CHEM_TEXT_32@@<span class=\"chem-sub\">@@CHEM_TEXT_33@@</span>@@CHEM_TEXT_34@@<span class=\"chem-sub\">@@CHEM_TEXT_35@@</span>@@CHEM_TEXT_36@@<span class=\"chem-sub\">@@CHEM_TEXT_37@@</span>@@CHEM_TEXT_38@@<span class=\"chem-sub\">@@CHEM_TEXT_39@@</span>@@CHEM_TEXT_40@@</p>\n  </div>\n  <div class=\"ci5562c30d0c85\">\n    <div dir=\"ltr\" class=\"ciee8a610d4a57\">@@CHEM_TEXT_41@@<span class=\"chem-sub\">@@CHEM_TEXT_42@@</span>@@CHEM_TEXT_43@@<span class=\"chem-sub\">@@CHEM_TEXT_44@@</span>@@CHEM_TEXT_45@@</div>\n    <div class=\"ci803789c2c3c7\">@@CHEM_TEXT_46@@</div>\n  </div>\n  <table class=\"cibacde81f572f\">\n    <tr><td></td><td>@@CHEM_TEXT_47@@<span class=\"chem-sub\">@@CHEM_TEXT_48@@</span>@@CHEM_TEXT_49@@<span class=\"chem-sub\">@@CHEM_TEXT_50@@</span></td><td>@@CHEM_TEXT_51@@</td><td>@@CHEM_TEXT_52@@<span class=\"chem-sub\">@@CHEM_TEXT_53@@</span></td></tr>\n    <tr><td>@@CHEM_TEXT_54@@</td><td>@@CHEM_TEXT_55@@</td><td></td><td>@@CHEM_TEXT_56@@</td></tr>\n    <tr><td>@@CHEM_TEXT_57@@</td><td>@@CHEM_TEXT_58@@</td><td></td><td>@@CHEM_TEXT_59@@</td></tr>\n    <tr><td>@@CHEM_TEXT_60@@</td><td>@@CHEM_TEXT_61@@</td><td></td><td>@@CHEM_TEXT_62@@</td></tr>\n    <tr><td>@@CHEM_TEXT_63@@</td><td><div class=\"cice9f941e6eee\">@@CHEM_TEXT_64@@</div></td><td></td><td><div class=\"cice9f941e6eee\">@@CHEM_TEXT_65@@</div></td></tr>\n  </table>\n  <div dir=\"ltr\" class=\"cibeeded29a43a\">@@CHEM_TEXT_66@@<span class=\"chem-sub\">@@CHEM_TEXT_67@@</span>@@CHEM_TEXT_68@@<span class=\"chem-sub\">@@CHEM_TEXT_69@@</span>@@CHEM_TEXT_70@@<span class=\"chem-sup\">@@CHEM_TEXT_71@@</span>@@CHEM_TEXT_72@@<span class=\"chem-sub\">@@CHEM_TEXT_73@@</span>@@CHEM_TEXT_74@@<span class=\"chem-sub\">@@CHEM_TEXT_75@@</span>@@CHEM_TEXT_76@@<span class=\"chem-sub\">@@CHEM_TEXT_77@@</span>@@CHEM_TEXT_78@@<span class=\"chem-sup\">@@CHEM_TEXT_79@@</span>@@CHEM_TEXT_80@@</div>\n<aside class=\"book-note\"><div class=\"book-math\" dir=\"ltr\">@@CHEM_TEXT_81@@<br>@@CHEM_TEXT_82@@<br>@@CHEM_TEXT_83@@</div></aside></div></article>",
+          "chemistryTexts": [
+            {
+              "text": "\n    2.3 = (2X) / (0.5 - X) ⇒ 2X = 1.15 - 2.3X",
+              "kind": "text"
+            },
+            {
+              "text": "\n    2X + 2.3X = 1.15 ⇒ 4.3X = 1.15",
+              "kind": "text"
+            },
+            {
+              "text": "\n    X = 1.15 / 4.3 = 0.26 M",
+              "kind": "text"
+            },
+            {
+              "text": "\n    [H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] = [I",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] = (0.5 - X) = 0.5 - 0.26 = 0.24M",
+              "kind": "text"
+            },
+            {
+              "text": "\n    [HI] = 2X = 2(0.26) = 0.52M\n  ",
+              "kind": "text"
+            },
+            {
+              "text": "انتبه /",
+              "kind": "text"
+            },
+            {
+              "text": " مسائل حساب ثابت الاتزان مسائل فكرية تعتمد على ذكاء الطالب فكرتها هي كيفية توظيف كل معطى في مكانه الصحيح (اهم شي الرقم المعطى بالسؤال نساويه مع قيمته بالفرضية\n  ",
+              "kind": "text"
+            },
+            {
+              "text": "⇦ الضغط الكلي = مجموع الضغوط النهائية للمواد (فائدته ايجاد المجاهيل فوق المربعات)",
+              "kind": "text"
+            },
+            {
+              "text": "⇦ المولات الكلية = مجموع التراكيز النهائية للمواد (فائدته ايجاد المجاهيل فوق المربعات)",
+              "kind": "text"
+            },
+            {
+              "text": "⇦ في مسائل الـ K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " التراكيز يجب ان تكون مولاري وفي مسائل K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " الضغوط بوحدة atm",
+              "kind": "text"
+            },
+            {
+              "text": "انتبه/",
+              "kind": "text"
+            },
+            {
+              "text": " نعمل الفرضية بمجرد الحصول على الابتدائي سواء معلوم او مجهول",
+              "kind": "text"
+            },
+            {
+              "text": "▪ عندما يعطي ابتدائي نعوضه في الحقل الاول للفرضية",
+              "kind": "text"
+            },
+            {
+              "text": "▪ عندما يعطي مستهلك نساويه مع رمزه في الحقل الثاني من الفرضية",
+              "kind": "text"
+            },
+            {
+              "text": "▪ عندما يعطي نهائي نساويه مع رمزه في الحقل الثالث من الفرضية",
+              "kind": "text"
+            },
+            {
+              "text": "مثال (6-2)",
+              "kind": "text"
+            },
+            {
+              "text": "في أحد التجارب العملية ادخل 0.625 mol من غاز N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": " في وعاء سعته 5 L فتفكك الغاز حسب التفاعل التالي N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2NO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " وبدرجة حراره معينة. وعند وصول التفاعل الى حالة الاتزان وجد ان تركيز N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": " المتبقي يساوي 0.025 mol/L احسب قيمة K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " لهذا التفاعل؟",
+              "kind": "text"
+            },
+            {
+              "text": "M [N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "] = n/V ⇒ M = 0.625 / 5 = 0.125 mol/L",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "N",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "⇌",
+              "kind": "cell"
+            },
+            {
+              "text": "2NO",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "التراكيز الابتدائية",
+              "kind": "cell"
+            },
+            {
+              "text": "0.125",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "التغير بالتراكيز",
+              "kind": "cell"
+            },
+            {
+              "text": "-X",
+              "kind": "cell"
+            },
+            {
+              "text": "+2X",
+              "kind": "cell"
+            },
+            {
+              "text": "التراكيز النهائية",
+              "kind": "cell"
+            },
+            {
+              "text": "(0.125 - X)",
+              "kind": "cell"
+            },
+            {
+              "text": "2X",
+              "kind": "cell"
+            },
+            {
+              "text": "التراكيز عند الاتزان معطى في السؤال",
+              "kind": "cell"
+            },
+            {
+              "text": "0.025",
+              "kind": "text"
+            },
+            {
+              "text": "0.2",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [NO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " / [N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "] ⇒ K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = (0.2)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " / (0.025) = 1.6",
+              "kind": "text"
+            },
+            {
+              "text": "(0.125 − X) = 0.025",
+              "kind": "text"
+            },
+            {
+              "text": "X = 0.125 − 0.025",
+              "kind": "text"
+            },
+            {
+              "text": "X = 0.1",
+              "kind": "text"
+            }
+          ]
+        }
+      },
+      {
+        "id": "chem-p76",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "مثال محلول: N2O4(g) ⇌ 2NO2(g)\nأُدخل 0.625 mol من N2O4 في وعاء حجمه 5 L، وكان تركيز N2O4 المتبقي عند الاتزان 0.025 mol/L. احسب Kc.\nالابتدائي: [N2O4]0=0.625/5=0.125 mol/L، و[NO2]0=0. التغير: −X و+2X. الاتزان: 0.125−X و2X.\nمن المعطى: 0.125−X=0.025، إذن X=0.100 mol/L، و[NO2]=2X=0.200 mol/L.\nKc=[NO2]^2/[N2O4]=(0.200)^2/0.025=1.60.\nتمرين محلول: 2CO2(g) ⇌ 2CO(g)+O2(g). بدأنا بـ 0.8 mol من CO2 في 1 L، وتفكك نصف المقدار الابتدائي. المستهلك من CO2 هو 0.4 mol، أي 2X=0.4 ومنه X=0.2. عند الاتزان: [CO2]=0.4 M، [CO]=0.4 M، [O2]=0.2 M. لذلك Kc=([CO]^2[O2])/([CO2]^2)=0.2. تحقق من أن مجموع التغيرات يطابق معاملات المعادلة."
+          }
+        ],
+        "props": {
+          "sourcePdfPage": 76,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"cifc95fcc78e39\">\n  <div class=\"ci26bbeddc610f\">\n    <div class=\"ci322631e0b2c8\">@@CHEM_TEXT_0@@</div>\n    <p>@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@<span class=\"chem-sub\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@<span class=\"chem-sub\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@</p>\n  </div>\n  <div class=\"cidef767347c32\">\n    <div class=\"ci28e8259a7e55\">\n      <div dir=\"ltr\" class=\"ciee8a610d4a57\">@@CHEM_TEXT_12@@</div>\n      <table class=\"ciaadefe1f27f7\">\n        <tr><td></td><td>@@CHEM_TEXT_13@@<span class=\"chem-sub\">@@CHEM_TEXT_14@@</span></td><td>@@CHEM_TEXT_15@@</td><td>@@CHEM_TEXT_16@@<span class=\"chem-sub\">@@CHEM_TEXT_17@@</span></td><td>@@CHEM_TEXT_18@@</td><td>@@CHEM_TEXT_19@@<span class=\"chem-sub\">@@CHEM_TEXT_20@@</span></td></tr>\n        <tr><td>@@CHEM_TEXT_21@@</td><td>@@CHEM_TEXT_22@@</td><td></td><td>@@CHEM_TEXT_23@@</td><td></td><td>@@CHEM_TEXT_24@@</td></tr>\n        <tr><td>@@CHEM_TEXT_25@@</td><td>@@CHEM_TEXT_26@@</td><td></td><td>@@CHEM_TEXT_27@@</td><td></td><td>@@CHEM_TEXT_28@@</td></tr>\n        <tr><td>@@CHEM_TEXT_29@@</td><td>@@CHEM_TEXT_30@@</td><td></td><td>@@CHEM_TEXT_31@@</td><td></td><td>@@CHEM_TEXT_32@@</td></tr>\n        <tr><td>@@CHEM_TEXT_33@@</td><td>@@CHEM_TEXT_34@@</td><td></td><td>@@CHEM_TEXT_35@@</td><td></td><td>@@CHEM_TEXT_36@@</td></tr>\n      </table>\n    </div>\n    <div class=\"ci2c0f5adac851\">\n      <div class=\"cib06854b01d97\">@@CHEM_TEXT_37@@</div>\n      <p class=\"ci905228b6d52d\">@@CHEM_TEXT_38@@<br>@@CHEM_TEXT_39@@<br>@@CHEM_TEXT_40@@</p>\n    </div>\n  </div>\n  <div dir=\"ltr\" class=\"cibeeded29a43a\">@@CHEM_TEXT_41@@<span class=\"chem-sub\">@@CHEM_TEXT_42@@</span>@@CHEM_TEXT_43@@<span class=\"chem-sup\">@@CHEM_TEXT_44@@</span>@@CHEM_TEXT_45@@<span class=\"chem-sub\">@@CHEM_TEXT_46@@</span>@@CHEM_TEXT_47@@<span class=\"chem-sub\">@@CHEM_TEXT_48@@</span>@@CHEM_TEXT_49@@<span class=\"chem-sup\">@@CHEM_TEXT_50@@</span>@@CHEM_TEXT_51@@<span class=\"chem-sub\">@@CHEM_TEXT_52@@</span>@@CHEM_TEXT_53@@<span class=\"chem-sup\">@@CHEM_TEXT_54@@</span>@@CHEM_TEXT_55@@<span class=\"chem-sup\">@@CHEM_TEXT_56@@</span>@@CHEM_TEXT_57@@</div>\n  <div class=\"ci38d369ca4408\">\n    <div class=\"ci322631e0b2c8\">@@CHEM_TEXT_58@@</div>\n    <p>@@CHEM_TEXT_59@@<span class=\"chem-sub\">@@CHEM_TEXT_60@@</span>@@CHEM_TEXT_61@@<span class=\"chem-sub\">@@CHEM_TEXT_62@@</span>@@CHEM_TEXT_63@@<span class=\"chem-sub\">@@CHEM_TEXT_64@@</span>@@CHEM_TEXT_65@@<span class=\"chem-sub\">@@CHEM_TEXT_66@@</span>@@CHEM_TEXT_67@@<span class=\"chem-sub\">@@CHEM_TEXT_68@@</span>@@CHEM_TEXT_69@@<span class=\"chem-sub\">@@CHEM_TEXT_70@@</span>@@CHEM_TEXT_71@@<span class=\"chem-sub\">@@CHEM_TEXT_72@@</span>@@CHEM_TEXT_73@@<span class=\"chem-sub\">@@CHEM_TEXT_74@@</span>@@CHEM_TEXT_75@@<span class=\"chem-sub\">@@CHEM_TEXT_76@@</span>@@CHEM_TEXT_77@@<span class=\"chem-sub\">@@CHEM_TEXT_78@@</span>@@CHEM_TEXT_79@@</p>\n  </div>\n  <div dir=\"ltr\" class=\"cid276ab4b22b5\">@@CHEM_TEXT_80@@</div>\n  <table class=\"ci4de58f5393ba\">\n    <tr><td></td><td>@@CHEM_TEXT_81@@<span class=\"chem-sub\">@@CHEM_TEXT_82@@</span></td><td>@@CHEM_TEXT_83@@</td><td>@@CHEM_TEXT_84@@<span class=\"chem-sub\">@@CHEM_TEXT_85@@</span></td><td>@@CHEM_TEXT_86@@</td><td>@@CHEM_TEXT_87@@<span class=\"chem-sub\">@@CHEM_TEXT_88@@</span></td></tr>\n    <tr><td>@@CHEM_TEXT_89@@</td><td>@@CHEM_TEXT_90@@</td><td></td><td>@@CHEM_TEXT_91@@</td><td></td><td>@@CHEM_TEXT_92@@</td></tr>\n    <tr><td>@@CHEM_TEXT_93@@</td><td>@@CHEM_TEXT_94@@</td><td></td><td>@@CHEM_TEXT_95@@</td><td></td><td>@@CHEM_TEXT_96@@</td></tr>\n    <tr><td>@@CHEM_TEXT_97@@</td><td>@@CHEM_TEXT_98@@</td><td></td><td>@@CHEM_TEXT_99@@</td><td></td><td>@@CHEM_TEXT_100@@</td></tr>\n    <tr><td>@@CHEM_TEXT_101@@</td><td>@@CHEM_TEXT_102@@</td><td></td><td>@@CHEM_TEXT_103@@</td><td></td><td>@@CHEM_TEXT_104@@</td></tr>\n  </table>\n<section class=\"book-note\"><h3>@@CHEM_TEXT_105@@</h3><div class=\"book-math\" dir=\"ltr\">@@CHEM_TEXT_106@@<br>@@CHEM_TEXT_107@@<br>@@CHEM_TEXT_108@@<br>@@CHEM_TEXT_109@@<br>@@CHEM_TEXT_110@@<br>@@CHEM_TEXT_111@@<br>@@CHEM_TEXT_112@@<br>@@CHEM_TEXT_113@@<br>@@CHEM_TEXT_114@@<br>@@CHEM_TEXT_115@@<br>@@CHEM_TEXT_116@@<br>@@CHEM_TEXT_117@@<br>@@CHEM_TEXT_118@@<br>@@CHEM_TEXT_119@@</div></section></div></article>",
+          "chemistryTexts": [
+            {
+              "text": "تمرين (3-2)",
+              "kind": "text"
+            },
+            {
+              "text": "للتفاعل الاتي : 2CO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2CO",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " وضع في إناء حجمه لتر واحد 0.8 mol من غاز CO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " وبدرجة حرارة معينة وعند وصول التفاعل الى حالة الاتزان وجد أن نصف كمية الغاز قد تفككت أحسب K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " ؟",
+              "kind": "text"
+            },
+            {
+              "text": "❖ [M] = n/V ⇒ M = 0.8 / 1 = 0.8 mol/L",
+              "kind": "text"
+            },
+            {
+              "text": "2CO",
+              "kind": "cell"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "⇌",
+              "kind": "cell"
+            },
+            {
+              "text": "2CO",
+              "kind": "cell"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "cell"
+            },
+            {
+              "text": "O",
+              "kind": "cell"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": "التراكيز الابتدائية",
+              "kind": "cell"
+            },
+            {
+              "text": "0.8",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "التغير بالتراكيز",
+              "kind": "cell"
+            },
+            {
+              "text": "-2X",
+              "kind": "cell"
+            },
+            {
+              "text": "+2X",
+              "kind": "cell"
+            },
+            {
+              "text": "+X",
+              "kind": "cell"
+            },
+            {
+              "text": "التراكيز النهائية",
+              "kind": "cell"
+            },
+            {
+              "text": "(0.8 - 2X)",
+              "kind": "cell"
+            },
+            {
+              "text": "(2X)",
+              "kind": "cell"
+            },
+            {
+              "text": "(X)",
+              "kind": "cell"
+            },
+            {
+              "text": "التراكيز عند الاتزان",
+              "kind": "cell"
+            },
+            {
+              "text": "0.4",
+              "kind": "cell"
+            },
+            {
+              "text": "0.4",
+              "kind": "cell"
+            },
+            {
+              "text": "0.2",
+              "kind": "cell"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "بما انه نصف كمية الغاز قد استهلكت",
+              "kind": "text"
+            },
+            {
+              "text": "2X = 0.4",
+              "kind": "text"
+            },
+            {
+              "text": "X = 0.4 / 2 = 0.2",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [CO]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "[O",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] / [CO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " ⇒ K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [0.4]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " × 0.2 / [0.4]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " = 0.2",
+              "kind": "text"
+            },
+            {
+              "text": "تمرين (4-2)",
+              "kind": "text"
+            },
+            {
+              "text": "في التفاعل الغازي التالي : 3H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + N",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2NH",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": " وضعت كميات مختلفة (مولات مختلفة) من H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": ", N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " في اناء حجمه لتر وعند وصول التفاعل لحالة الاتزان وجد أن ما أستهلك من H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " يساوي 0.3 mol وما تبقى من N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " يساوي 0.2 mol ما عدد مولات كل من H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": ", N",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " قبل التفاعل .علماً ان ثابت الاتزان K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " للتفاعل يساوي 200 ؟",
+              "kind": "text"
+            },
+            {
+              "text": "\n    [M] = n/V ⇒ [M] = n/1L ⇒ [M] = n\n  ",
+              "kind": "text"
+            },
+            {
+              "text": "3H",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "+",
+              "kind": "cell"
+            },
+            {
+              "text": "N",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "⇌",
+              "kind": "cell"
+            },
+            {
+              "text": "2NH",
+              "kind": "cell"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "التراكيز الابتدائية",
+              "kind": "cell"
+            },
+            {
+              "text": "a",
+              "kind": "cell"
+            },
+            {
+              "text": "b",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "التغير بالتراكيز (مستهلك)",
+              "kind": "cell"
+            },
+            {
+              "text": "-3x",
+              "kind": "cell"
+            },
+            {
+              "text": "-x",
+              "kind": "cell"
+            },
+            {
+              "text": "+2x",
+              "kind": "cell"
+            },
+            {
+              "text": "التراكيز النهائية",
+              "kind": "cell"
+            },
+            {
+              "text": "(a - 3x)",
+              "kind": "cell"
+            },
+            {
+              "text": "(b-x)",
+              "kind": "cell"
+            },
+            {
+              "text": "(2x)",
+              "kind": "cell"
+            },
+            {
+              "text": "التراكيز عند الاتزان",
+              "kind": "cell"
+            },
+            {
+              "text": "a - 0.3",
+              "kind": "cell"
+            },
+            {
+              "text": "0.2",
+              "kind": "cell"
+            },
+            {
+              "text": "0.2",
+              "kind": "cell"
+            },
+            {
+              "text": "الجواب — إكمال الحل",
+              "kind": "heading"
+            },
+            {
+              "text": "3x = 0.3 ⇒ x = 0.3 / 3 = 0.1",
+              "kind": "text"
+            },
+            {
+              "text": "[H₂] = a − 3x = a − 3 × 0.1",
+              "kind": "text"
+            },
+            {
+              "text": "[H₂] = a − 0.3",
+              "kind": "text"
+            },
+            {
+              "text": "[N₂] = b − x = 0.2",
+              "kind": "text"
+            },
+            {
+              "text": "b − 0.1 = 0.2",
+              "kind": "text"
+            },
+            {
+              "text": "b = 0.1 + 0.2 = 0.3 = [N₂]",
+              "kind": "text"
+            },
+            {
+              "text": "[NH₃] = 2x",
+              "kind": "text"
+            },
+            {
+              "text": "[NH₃] = 2 × 0.1 = 0.2 M",
+              "kind": "text"
+            },
+            {
+              "text": "Kc = [NH₃]² / ([H₂]³[N₂])",
+              "kind": "text"
+            },
+            {
+              "text": "200 = (0.2)² / ((a − 0.3)³ × 0.2)",
+              "kind": "text"
+            },
+            {
+              "text": "200 = 0.2 / (a − 0.3)³",
+              "kind": "text"
+            },
+            {
+              "text": "(a − 0.3)³ = 0.2 / 200 = 1 / 1000",
+              "kind": "text"
+            },
+            {
+              "text": "(a − 0.3) = 1 / 10 ⇒ a − 0.3 = 0.1",
+              "kind": "text"
+            },
+            {
+              "text": "a = 0.3 + 0.1 ⇒ a = 0.4 M = [H₂]",
+              "kind": "text"
+            }
+          ]
+        }
+      },
+      {
+        "id": "chem-p77",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "مسألة بمجهولين: 3H2(g)+N2(g) ⇌ 2NH3(g)\nفي وعاء حجمه 1 L، استُهلك 0.3 mol من H2، وبقي 0.2 mol من N2، وكان Kc=200. أوجد الكميات الابتدائية.\nليكن الابتدائي H2=a وN2=b. صف التغير: −3X، −X، +2X. من 3X=0.3 نحصل على X=0.1. وبما أن N2 المتبقي 0.2، فإن b−0.1=0.2، أي b=0.3 M. ويتكون NH3 بتركيز 2X=0.2 M.\nنعوّض في Kc: 200=(0.2)^2/(([H2]eq)^3×0.2)، ومنه [H2]eq^3=0.001، وبالتالي [H2]eq=0.1 M. إذن a−0.3=0.1، فيكون a=0.4 M.\nالتمييز المهم: الكمية المستهلكة من H2 هي 0.3، لكنها تساوي 3X لا X؛ لأن معامل H2 يساوي 3.\nالضغط الكلي: PT مجموع الضغوط الجزئية عند الاتزان. وعدد المولات الكلي nT مجموع مولات جميع الأنواع عند الاتزان. لا تساوِ بين nT ومجموع التراكيز إلا إذا حُوّلت الوحدات والحجم على نحو صحيح؛ وفي وعاء حجمه 1 L تتساوى القيمة العددية للمول والتركيز المولاري فقط."
+          }
+        ],
+        "props": {
+          "sourcePdfPage": 77,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci6593669fdbfd\"><div class=\"cib77baf63b9da\"><div class=\"ci85ee2b440ecd\">@@CHEM_TEXT_0@@</div><ul class=\"cic4d06a147352\"><li class=\"ci7c22b6e938d4\">@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@</li><li class=\"ci7c22b6e938d4\">@@CHEM_TEXT_6@@<br><span dir=\"ltr\" class=\"ci0b4e4c42c463\">@@CHEM_TEXT_7@@<span class=\"chem-sub\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@<span class=\"chem-sub\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@<span class=\"chem-sub\">@@CHEM_TEXT_12@@</span>@@CHEM_TEXT_13@@<span class=\"chem-sub\">@@CHEM_TEXT_14@@</span>@@CHEM_TEXT_15@@</span></li><li class=\"ci7c22b6e938d4\">@@CHEM_TEXT_16@@<br><span dir=\"ltr\" class=\"ci0b4e4c42c463\">@@CHEM_TEXT_17@@<span class=\"chem-sub\">@@CHEM_TEXT_18@@</span>@@CHEM_TEXT_19@@<span class=\"chem-sub\">@@CHEM_TEXT_20@@</span>@@CHEM_TEXT_21@@<span class=\"chem-sub\">@@CHEM_TEXT_22@@</span>@@CHEM_TEXT_23@@<span class=\"chem-sub\">@@CHEM_TEXT_24@@</span>@@CHEM_TEXT_25@@</span></li></ul></div><div class=\"cia945bb678e4f\"><div class=\"ci651cac54eb56\">@@CHEM_TEXT_26@@</div><p class=\"ci6010e4969d20\">@@CHEM_TEXT_27@@<span class=\"chem-sub\">@@CHEM_TEXT_28@@</span>@@CHEM_TEXT_29@@<span class=\"chem-sub\">@@CHEM_TEXT_30@@</span>@@CHEM_TEXT_31@@<span class=\"chem-sub\">@@CHEM_TEXT_32@@</span>@@CHEM_TEXT_33@@<span class=\"chem-sub\">@@CHEM_TEXT_34@@</span>@@CHEM_TEXT_35@@<span class=\"chem-sub\">@@CHEM_TEXT_36@@</span>@@CHEM_TEXT_37@@</p></div><div class=\"ci8ace23180c14\"><div class=\"ci17b511589b09\">@@CHEM_TEXT_38@@</div><div class=\"ci992a8eaedb13\"><table dir=\"ltr\" class=\"ci910f73e676da\"><tr><td></td><td>@@CHEM_TEXT_39@@<span class=\"chem-sub\">@@CHEM_TEXT_40@@</span></td><td>@@CHEM_TEXT_41@@</td><td>@@CHEM_TEXT_42@@<span class=\"chem-sub\">@@CHEM_TEXT_43@@</span></td><td>@@CHEM_TEXT_44@@</td><td>@@CHEM_TEXT_45@@<span class=\"chem-sub\">@@CHEM_TEXT_46@@</span></td></tr><tr><td dir=\"rtl\" class=\"ci9b75d3888176\">@@CHEM_TEXT_47@@</td><td>@@CHEM_TEXT_48@@</td><td></td><td>@@CHEM_TEXT_49@@</td><td></td><td>@@CHEM_TEXT_50@@</td></tr><tr><td dir=\"rtl\" class=\"ci9b75d3888176\">@@CHEM_TEXT_51@@</td><td>@@CHEM_TEXT_52@@</td><td></td><td>@@CHEM_TEXT_53@@</td><td></td><td>@@CHEM_TEXT_54@@</td></tr><tr><td dir=\"rtl\" class=\"ci9b75d3888176\">@@CHEM_TEXT_55@@</td><td>@@CHEM_TEXT_56@@</td><td></td><td>@@CHEM_TEXT_57@@</td><td></td><td>@@CHEM_TEXT_58@@</td></tr><tr><td></td><td><div class=\"ci92cad729eda4\">@@CHEM_TEXT_59@@</div></td><td></td><td><div class=\"ci92cad729eda4\">@@CHEM_TEXT_60@@</div></td><td></td><td><div class=\"ci92cad729eda4\">@@CHEM_TEXT_61@@</div></td></tr></table><div dir=\"ltr\" class=\"ci20a92e9b2c21\">@@CHEM_TEXT_62@@<span class=\"chem-sub\">@@CHEM_TEXT_63@@</span>@@CHEM_TEXT_64@@<span class=\"chem-sub\">@@CHEM_TEXT_65@@</span>@@CHEM_TEXT_66@@<span class=\"chem-sub\">@@CHEM_TEXT_67@@</span>@@CHEM_TEXT_68@@<span class=\"chem-sub\">@@CHEM_TEXT_69@@</span><br>@@CHEM_TEXT_70@@<br>@@CHEM_TEXT_71@@</div><div dir=\"ltr\" class=\"ci20a92e9b2c21\">@@CHEM_TEXT_72@@<span class=\"chem-sub\">@@CHEM_TEXT_73@@</span>@@CHEM_TEXT_74@@<span class=\"chem-sub\">@@CHEM_TEXT_75@@</span>@@CHEM_TEXT_76@@<span class=\"chem-sup\">@@CHEM_TEXT_77@@</span>@@CHEM_TEXT_78@@<span class=\"chem-sub\">@@CHEM_TEXT_79@@</span>@@CHEM_TEXT_80@@<span class=\"chem-sub\">@@CHEM_TEXT_81@@</span>@@CHEM_TEXT_82@@<span class=\"chem-sup\">@@CHEM_TEXT_83@@</span><br>@@CHEM_TEXT_84@@<span class=\"chem-sub\">@@CHEM_TEXT_85@@</span>@@CHEM_TEXT_86@@<span class=\"chem-sup\">@@CHEM_TEXT_87@@</span>@@CHEM_TEXT_88@@<span class=\"chem-sup\">@@CHEM_TEXT_89@@</span>@@CHEM_TEXT_90@@</div></div></div></div></article>",
+          "chemistryTexts": [
+            {
+              "text": "ملاحظات Note",
+              "kind": "text"
+            },
+            {
+              "text": "الفائدة من اعطائك P",
+              "kind": "text"
+            },
+            {
+              "text": "T",
+              "kind": "text"
+            },
+            {
+              "text": " هي لإيجاد قيمة X او a والفائدة من اعطائك n",
+              "kind": "text"
+            },
+            {
+              "text": "T",
+              "kind": "text"
+            },
+            {
+              "text": " هي أيضاً لإيجاد قيمة X او a",
+              "kind": "text"
+            },
+            {
+              "text": "الضغط الكلي يساوي مجموع الضغوط الجزئية عند الاتزان للمواد الناتجة والمتفاعلة ولا يعتمد على عدد المولات في المعادلة",
+              "kind": "text"
+            },
+            {
+              "text": "P",
+              "kind": "text"
+            },
+            {
+              "text": "T",
+              "kind": "text"
+            },
+            {
+              "text": " = P",
+              "kind": "text"
+            },
+            {
+              "text": "1",
+              "kind": "text"
+            },
+            {
+              "text": " + P",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " + P",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " + ...",
+              "kind": "text"
+            },
+            {
+              "text": "عدد المولات الكلية يساوي مجموع المولات عند الاتزان للمواد المتفاعلة والناتجة:",
+              "kind": "text"
+            },
+            {
+              "text": "n",
+              "kind": "text"
+            },
+            {
+              "text": "T",
+              "kind": "text"
+            },
+            {
+              "text": " = n",
+              "kind": "text"
+            },
+            {
+              "text": "1",
+              "kind": "text"
+            },
+            {
+              "text": " + n",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " + n",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " + ...",
+              "kind": "text"
+            },
+            {
+              "text": "مثال (2-7)",
+              "kind": "text"
+            },
+            {
+              "text": "للتفاعل الغازي الاتي 2SO",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2SO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + O",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " وفي وعاء مغلق حجمه لتر واحد وجد ان ضغط غاز SO",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " قبل تفككه يساوي 3 atm عند درجة معينة بلغ التفاعل حالة الاتزان فوجد أن الضغط الكلي لخليط الغازات يساوي 4 atm احسب K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " للتفاعل عند الاتزان؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "2SO",
+              "kind": "cell"
+            },
+            {
+              "text": "3(g)",
+              "kind": "cell"
+            },
+            {
+              "text": "⇌",
+              "kind": "cell"
+            },
+            {
+              "text": "2SO",
+              "kind": "cell"
+            },
+            {
+              "text": "2(g)",
+              "kind": "cell"
+            },
+            {
+              "text": "+",
+              "kind": "cell"
+            },
+            {
+              "text": "O",
+              "kind": "cell"
+            },
+            {
+              "text": "2(g)",
+              "kind": "cell"
+            },
+            {
+              "text": "الضغوط الابتدائية",
+              "kind": "cell"
+            },
+            {
+              "text": "3",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "التغير في الضغوط",
+              "kind": "cell"
+            },
+            {
+              "text": "-2X",
+              "kind": "cell"
+            },
+            {
+              "text": "+2X",
+              "kind": "cell"
+            },
+            {
+              "text": "+X",
+              "kind": "cell"
+            },
+            {
+              "text": "الضغوط عند الاتزان",
+              "kind": "cell"
+            },
+            {
+              "text": "(3 - 2X)",
+              "kind": "cell"
+            },
+            {
+              "text": "(2X)",
+              "kind": "cell"
+            },
+            {
+              "text": "(X)",
+              "kind": "cell"
+            },
+            {
+              "text": "1",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "1",
+              "kind": "cell"
+            },
+            {
+              "text": "P",
+              "kind": "text"
+            },
+            {
+              "text": "T",
+              "kind": "text"
+            },
+            {
+              "text": " = P",
+              "kind": "text"
+            },
+            {
+              "text": "SO3",
+              "kind": "text"
+            },
+            {
+              "text": " + P",
+              "kind": "text"
+            },
+            {
+              "text": "SO2",
+              "kind": "text"
+            },
+            {
+              "text": " + P",
+              "kind": "text"
+            },
+            {
+              "text": "O2",
+              "kind": "text"
+            },
+            {
+              "text": "4 = 3 - 2X + 2X + X",
+              "kind": "text"
+            },
+            {
+              "text": "X = 4 - 3 = 1",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = (P",
+              "kind": "text"
+            },
+            {
+              "text": "SO2",
+              "kind": "text"
+            },
+            {
+              "text": ")",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " * P",
+              "kind": "text"
+            },
+            {
+              "text": "O2",
+              "kind": "text"
+            },
+            {
+              "text": " / (P",
+              "kind": "text"
+            },
+            {
+              "text": "SO3",
+              "kind": "text"
+            },
+            {
+              "text": ")",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = (2)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " * 1 / (1)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " = 4",
+              "kind": "text"
+            }
+          ]
+        }
+      },
+      {
+        "id": "chem-p78",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "مثال ضغط: 2SO3(g) ⇌ 2SO2(g)+O2(g)\nكان الضغط الابتدائي لـ SO3 يساوي 3 atm، والضغط الكلي عند الاتزان 4 atm. جدول الضغوط: ابتدائي (3،0،0)، تغير (−2X،+2X،+X)، اتزان (3−2X،2X،X).\nPT=(3−2X)+2X+X=3+X=4، إذن X=1 atm. الضغوط الجزئية عند الاتزان: SO3=1 atm، SO2=2 atm، O2=1 atm.\nKp=(PSO2)^2(PO2)/(PSO3)^2=(2)^2(1)/(1)^2=4.\nتذكر: لا تعتمد قيمة الضغط الكلي على معاملات المعادلة مباشرة؛ بل تجمع الضغوط الجزئية الفعلية عند الاتزان. أما معاملات المعادلة فتحدد مقادير التغير في جدول الفرضية."
+          }
+        ],
+        "props": {
+          "sourcePdfPage": 78,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"ci9e9907f70e38\">\n  <div class=\"cif0f12f17943d\">\n    <div class=\"ciece865746e5c\">@@CHEM_TEXT_0@@</div>\n    <p class=\"ci726e8b317f32\">@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@<span class=\"chem-sub\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@<span class=\"chem-sub\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@<span class=\"chem-sub\">@@CHEM_TEXT_12@@</span>@@CHEM_TEXT_13@@<span class=\"chem-sub\">@@CHEM_TEXT_14@@</span>@@CHEM_TEXT_15@@<span class=\"chem-sub\">@@CHEM_TEXT_16@@</span>@@CHEM_TEXT_17@@</p>\n  </div>\n\n  <div class=\"ci64fc4fbbcc54\">\n    <div class=\"ci024fb5d751a0\">@@CHEM_TEXT_18@@</div>\n    <p>@@CHEM_TEXT_19@@</p>\n    <table class=\"ciac81b3ecf4c8\">\n      <tr><td></td><td>@@CHEM_TEXT_20@@<span class=\"chem-sub\">@@CHEM_TEXT_21@@</span></td><td>@@CHEM_TEXT_22@@<span class=\"chem-sub\">@@CHEM_TEXT_23@@</span></td><td dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_24@@<span class=\"chem-sub\">@@CHEM_TEXT_25@@</span></td><td>@@CHEM_TEXT_26@@<span class=\"chem-sub\">@@CHEM_TEXT_27@@</span>@@CHEM_TEXT_28@@<span class=\"chem-sub\">@@CHEM_TEXT_29@@</span></td></tr>\n      <tr><td>@@CHEM_TEXT_30@@</td><td>@@CHEM_TEXT_31@@</td><td>@@CHEM_TEXT_32@@</td><td>@@CHEM_TEXT_33@@</td><td>@@CHEM_TEXT_34@@</td></tr>\n      <tr><td>@@CHEM_TEXT_35@@</td><td>@@CHEM_TEXT_36@@</td><td>@@CHEM_TEXT_37@@</td><td>@@CHEM_TEXT_38@@</td><td>@@CHEM_TEXT_39@@</td></tr>\n      <tr><td>@@CHEM_TEXT_40@@</td><td>@@CHEM_TEXT_41@@</td><td>@@CHEM_TEXT_42@@</td><td>@@CHEM_TEXT_43@@</td><td>@@CHEM_TEXT_44@@</td></tr>\n    </table>\n    <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_45@@<span class=\"chem-sub\">@@CHEM_TEXT_46@@</span>@@CHEM_TEXT_47@@<span class=\"chem-sub\">@@CHEM_TEXT_48@@</span>@@CHEM_TEXT_49@@<span class=\"chem-sub\">@@CHEM_TEXT_50@@</span>@@CHEM_TEXT_51@@<span class=\"chem-sub\">@@CHEM_TEXT_52@@</span>@@CHEM_TEXT_53@@<span class=\"chem-sub\">@@CHEM_TEXT_54@@</span><br>@@CHEM_TEXT_55@@<br>@@CHEM_TEXT_56@@</p>\n    <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_57@@<span class=\"chem-sub\">@@CHEM_TEXT_58@@</span>@@CHEM_TEXT_59@@<span class=\"chem-sub\">@@CHEM_TEXT_60@@</span>@@CHEM_TEXT_61@@<span class=\"chem-sub\">@@CHEM_TEXT_62@@</span>@@CHEM_TEXT_63@@<span class=\"chem-sub\">@@CHEM_TEXT_64@@</span>@@CHEM_TEXT_65@@<span class=\"chem-sup\">@@CHEM_TEXT_66@@</span>@@CHEM_TEXT_67@@<span class=\"chem-sup\">@@CHEM_TEXT_68@@</span>@@CHEM_TEXT_69@@</p>\n    <ul><li>@@CHEM_TEXT_70@@<span class=\"chem-sub\">@@CHEM_TEXT_71@@</span>@@CHEM_TEXT_72@@<span class=\"chem-sub\">@@CHEM_TEXT_73@@</span>@@CHEM_TEXT_74@@</li><li>@@CHEM_TEXT_75@@<span class=\"chem-sub\">@@CHEM_TEXT_76@@</span>@@CHEM_TEXT_77@@</li></ul>\n  </div>\n\n  <div class=\"cif0f12f17943d\">\n    <div class=\"ciece865746e5c\">@@CHEM_TEXT_78@@</div>\n    <p class=\"ci726e8b317f32\">@@CHEM_TEXT_79@@<span class=\"chem-sub\">@@CHEM_TEXT_80@@</span>@@CHEM_TEXT_81@@<span class=\"chem-sub\">@@CHEM_TEXT_82@@</span>@@CHEM_TEXT_83@@<span class=\"chem-sub\">@@CHEM_TEXT_84@@</span>@@CHEM_TEXT_85@@<span class=\"chem-sub\">@@CHEM_TEXT_86@@</span>@@CHEM_TEXT_87@@<span class=\"chem-sub\">@@CHEM_TEXT_88@@</span>@@CHEM_TEXT_89@@<span class=\"chem-sub\">@@CHEM_TEXT_90@@</span>@@CHEM_TEXT_91@@<span class=\"chem-sub\">@@CHEM_TEXT_92@@</span>@@CHEM_TEXT_93@@<span class=\"chem-sub\">@@CHEM_TEXT_94@@</span>@@CHEM_TEXT_95@@<span class=\"chem-sub\">@@CHEM_TEXT_96@@</span>@@CHEM_TEXT_97@@</p>\n  </div>\n\n  <div class=\"ciab3bfbc62f2b\">\n    <div class=\"ci024fb5d751a0\">@@CHEM_TEXT_98@@</div>\n    <p>@@CHEM_TEXT_99@@<span class=\"chem-sub\">@@CHEM_TEXT_100@@</span>@@CHEM_TEXT_101@@</p>\n    <table class=\"ciac81b3ecf4c8\">\n      <tr><td></td><td>@@CHEM_TEXT_102@@<span class=\"chem-sub\">@@CHEM_TEXT_103@@</span></td><td>@@CHEM_TEXT_104@@<span class=\"chem-sub\">@@CHEM_TEXT_105@@</span></td><td dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_106@@<span class=\"chem-sub\">@@CHEM_TEXT_107@@</span></td></tr>\n      <tr><td>@@CHEM_TEXT_108@@</td><td>@@CHEM_TEXT_109@@</td><td>@@CHEM_TEXT_110@@</td><td>@@CHEM_TEXT_111@@</td></tr>\n      <tr><td>@@CHEM_TEXT_112@@</td><td>@@CHEM_TEXT_113@@</td><td>@@CHEM_TEXT_114@@</td><td>@@CHEM_TEXT_115@@</td></tr>\n      <tr><td>@@CHEM_TEXT_116@@</td><td>@@CHEM_TEXT_117@@</td><td>@@CHEM_TEXT_118@@</td><td>@@CHEM_TEXT_119@@</td></tr>\n    </table>\n    <p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_120@@<br>@@CHEM_TEXT_121@@<span class=\"chem-sub\">@@CHEM_TEXT_122@@</span>@@CHEM_TEXT_123@@<span class=\"chem-sub\">@@CHEM_TEXT_124@@</span>@@CHEM_TEXT_125@@<span class=\"chem-sub\">@@CHEM_TEXT_126@@</span>@@CHEM_TEXT_127@@<span class=\"chem-sub\">@@CHEM_TEXT_128@@</span>@@CHEM_TEXT_129@@<br>@@CHEM_TEXT_130@@<span class=\"chem-sub\">@@CHEM_TEXT_131@@</span>@@CHEM_TEXT_132@@<br>@@CHEM_TEXT_133@@<span class=\"chem-sub\">@@CHEM_TEXT_134@@</span>@@CHEM_TEXT_135@@<span class=\"chem-sub\">@@CHEM_TEXT_136@@</span>@@CHEM_TEXT_137@@<span class=\"chem-sub\">@@CHEM_TEXT_138@@</span>@@CHEM_TEXT_139@@<br>@@CHEM_TEXT_140@@<span class=\"chem-sub\">@@CHEM_TEXT_141@@</span>@@CHEM_TEXT_142@@<br>@@CHEM_TEXT_143@@<span class=\"chem-sub\">@@CHEM_TEXT_144@@</span>@@CHEM_TEXT_145@@<br>@@CHEM_TEXT_146@@<span class=\"chem-sub\">@@CHEM_TEXT_147@@</span>@@CHEM_TEXT_148@@</p>\n  </div>\n</div></article>",
+          "chemistryTexts": [
+            {
+              "text": "س (2-20) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "في التفاعل المتزن CO",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ CO",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " وفي إناء حجمه لتر واحد تم خلط مولات متساوية من CO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": ", H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " وبدرجة حرارة 2000 K وصل التفاعل الى حالة الاتزان فوجد ان عدد المولات الكلية لخليط الغازات تساوي 3 mol ما تراكيز خليط الاتزان علماً بأن ثابت الاتزان K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 4؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "بما ان الحجم 1 لتر ∴ M = n",
+              "kind": "text"
+            },
+            {
+              "text": "CO",
+              "kind": "cell"
+            },
+            {
+              "text": "2(g)",
+              "kind": "cell"
+            },
+            {
+              "text": "+ H",
+              "kind": "cell"
+            },
+            {
+              "text": "2(g)",
+              "kind": "cell"
+            },
+            {
+              "text": "⇌ CO",
+              "kind": "cell"
+            },
+            {
+              "text": "(g)",
+              "kind": "cell"
+            },
+            {
+              "text": "+ H",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "O",
+              "kind": "cell"
+            },
+            {
+              "text": "(g)",
+              "kind": "cell"
+            },
+            {
+              "text": "التراكيز الابتدائية",
+              "kind": "cell"
+            },
+            {
+              "text": "a",
+              "kind": "cell"
+            },
+            {
+              "text": "a",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "التغير في التراكيز",
+              "kind": "cell"
+            },
+            {
+              "text": "-X",
+              "kind": "cell"
+            },
+            {
+              "text": "-X",
+              "kind": "cell"
+            },
+            {
+              "text": "+X",
+              "kind": "cell"
+            },
+            {
+              "text": "+X",
+              "kind": "cell"
+            },
+            {
+              "text": "التراكيز عند الاتزان",
+              "kind": "cell"
+            },
+            {
+              "text": "(a - X)",
+              "kind": "cell"
+            },
+            {
+              "text": "(a - X)",
+              "kind": "cell"
+            },
+            {
+              "text": "X",
+              "kind": "cell"
+            },
+            {
+              "text": "X",
+              "kind": "cell"
+            },
+            {
+              "text": "n",
+              "kind": "text"
+            },
+            {
+              "text": "T",
+              "kind": "text"
+            },
+            {
+              "text": " = n",
+              "kind": "text"
+            },
+            {
+              "text": "CO2",
+              "kind": "text"
+            },
+            {
+              "text": " + n",
+              "kind": "text"
+            },
+            {
+              "text": "H2",
+              "kind": "text"
+            },
+            {
+              "text": " + n",
+              "kind": "text"
+            },
+            {
+              "text": "CO",
+              "kind": "text"
+            },
+            {
+              "text": " + n",
+              "kind": "text"
+            },
+            {
+              "text": "H2O",
+              "kind": "text"
+            },
+            {
+              "text": "\n    3 = a - x + a - x + x + x",
+              "kind": "text"
+            },
+            {
+              "text": "\n    3 = 2a ⇒ a = 3/2 = 1.5",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [CO][H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O] / [CO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "][H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] ⇒ 4 = X",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " / (1.5-X)",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " ⇒ 2 = X / (1.5-X) ⇒ X = 3 - 2X ⇒ 3X = 3 ⇒ X = 1",
+              "kind": "text"
+            },
+            {
+              "text": "[CO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] = [H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] = 1.5 - 1 = 0.5 M",
+              "kind": "text"
+            },
+            {
+              "text": "[CO] = [H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "O] = 1",
+              "kind": "text"
+            },
+            {
+              "text": "س (2-18) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "في التفاعل المتزن PCl",
+              "kind": "text"
+            },
+            {
+              "text": "3(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + Cl",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ PCl",
+              "kind": "text"
+            },
+            {
+              "text": "5(g)",
+              "kind": "text"
+            },
+            {
+              "text": " وجد ان ضغط PCl",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " الجزئي في الاناء المغلق ضعف ضغط Cl",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " وعند وصول التفاعل الى وضع الاتزان بدرجة حرارة معينة وجد ان ضغط Cl",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " يساوي 1atm فإذا علمت ان K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = 1/6 فما ضغط غازي PCl",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": ", Cl",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " في بداية التفاعل؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "بما انه ضغط Cl",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " = 1atm",
+              "kind": "text"
+            },
+            {
+              "text": "PCl",
+              "kind": "cell"
+            },
+            {
+              "text": "3",
+              "kind": "cell"
+            },
+            {
+              "text": "+ Cl",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "⇌ PCl",
+              "kind": "cell"
+            },
+            {
+              "text": "5",
+              "kind": "cell"
+            },
+            {
+              "text": "الضغوط الابتدائية",
+              "kind": "cell"
+            },
+            {
+              "text": "2a",
+              "kind": "cell"
+            },
+            {
+              "text": "a",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "التغير بالضغوط",
+              "kind": "cell"
+            },
+            {
+              "text": "-X",
+              "kind": "cell"
+            },
+            {
+              "text": "-X",
+              "kind": "cell"
+            },
+            {
+              "text": "+X",
+              "kind": "cell"
+            },
+            {
+              "text": "الضغوط عند الاتزان",
+              "kind": "cell"
+            },
+            {
+              "text": "(2a - X)",
+              "kind": "cell"
+            },
+            {
+              "text": "(a - X)",
+              "kind": "cell"
+            },
+            {
+              "text": "(X)",
+              "kind": "cell"
+            },
+            {
+              "text": "a - X = 1 ⇒ X = a - 1",
+              "kind": "text"
+            },
+            {
+              "text": "\n    K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = P",
+              "kind": "text"
+            },
+            {
+              "text": "PCl5",
+              "kind": "text"
+            },
+            {
+              "text": " / (P",
+              "kind": "text"
+            },
+            {
+              "text": "PCl3",
+              "kind": "text"
+            },
+            {
+              "text": " * P",
+              "kind": "text"
+            },
+            {
+              "text": "Cl2",
+              "kind": "text"
+            },
+            {
+              "text": ")",
+              "kind": "text"
+            },
+            {
+              "text": "\n    P",
+              "kind": "text"
+            },
+            {
+              "text": "Cl2",
+              "kind": "text"
+            },
+            {
+              "text": " = a - x = 1 ⇒ x = a - 1",
+              "kind": "text"
+            },
+            {
+              "text": "\n    P",
+              "kind": "text"
+            },
+            {
+              "text": "PCl3",
+              "kind": "text"
+            },
+            {
+              "text": " = 2a - x ⇒ P",
+              "kind": "text"
+            },
+            {
+              "text": "PCl3",
+              "kind": "text"
+            },
+            {
+              "text": " = 2a - (a - 1) ⇒ P",
+              "kind": "text"
+            },
+            {
+              "text": "PCl3",
+              "kind": "text"
+            },
+            {
+              "text": " = a + 1",
+              "kind": "text"
+            },
+            {
+              "text": "\n    K",
+              "kind": "text"
+            },
+            {
+              "text": "p",
+              "kind": "text"
+            },
+            {
+              "text": " = (a-1) / ((a+1)*1) = 1/6 ⇒ 6a - 6 = a + 1 ⇒ 5a = 7 ⇒ a = 7/5 = 1.4atm",
+              "kind": "text"
+            },
+            {
+              "text": "\n    P",
+              "kind": "text"
+            },
+            {
+              "text": "Cl2",
+              "kind": "text"
+            },
+            {
+              "text": " = 1.4 atm",
+              "kind": "text"
+            },
+            {
+              "text": "\n    P",
+              "kind": "text"
+            },
+            {
+              "text": "PCl3",
+              "kind": "text"
+            },
+            {
+              "text": " = 2 * 1.4 = 2.8 atm",
+              "kind": "text"
+            }
+          ]
+        }
+      },
+      {
+        "id": "chem-p79",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "مسألة استدلال: CO2(g)+H2(g) ⇌ CO(g)+H2O(g)\nفي وعاء حجمه 1 L خُلِطت كميات متساوية من CO2 وH2، وكان مجموع المولات عند الاتزان 3 mol وKc=4. ليكن التركيز الابتدائي لكل متفاعل a، والتغير −X،−X،+X،+X. لأن مجموع معاملات المتفاعلات يساوي مجموع معاملات النواتج، يبقى المجموع 2a؛ لذا 2a=3 ومنها a=1.5 M.\n4=X²/(1.5−X)²، وبأخذ الجذر الموجب 2=X/(1.5−X)، فنحصل على X=1 M. تراكيز الاتزان: CO2=H2=0.5 M، وCO=H2O=1 M.\nمسألة ضغط: PCl3(g)+Cl2(g) ⇌ PCl5(g). إذا كان الضغط الابتدائي لـ PCl3 ضعف الضغط الابتدائي لـ Cl2، وكان ضغط Cl2 عند الاتزان 1 atm وKp=1/6، فليكن الابتدائي (2a،a،0)، والتغير (−X،−X،+X). من a−X=1 ينتج X=a−1، ويكون ضغط PCl3 عند الاتزان a+1 وضغط PCl5 يساوي a−1. بالتعويض: (a−1)/((a+1)×1)=1/6، ومنه a=1.4 atm. إذن الضغطان الابتدائيان: PCl3=2.8 atm وCl2=1.4 atm."
+          }
+        ],
+        "props": {
+          "sourcePdfPage": 79,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"cifc95fcc78e39\"><div class=\"ci1acaf04b2235\"><p class=\"ci8b6c8f0c723c\">@@CHEM_TEXT_0@@</p><p class=\"ci38965f9b18ca\">@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@<span class=\"chem-sub\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@<span class=\"chem-sub\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@<span class=\"chem-sub\">@@CHEM_TEXT_12@@</span>@@CHEM_TEXT_13@@<span class=\"chem-sub\">@@CHEM_TEXT_14@@</span>@@CHEM_TEXT_15@@</p></div><div class=\"ci910f53fb7a81\"><div class=\"cidf6244725a6b\">@@CHEM_TEXT_16@@</div><table class=\"ci54c8209302a1\"><tr><td></td><td>@@CHEM_TEXT_17@@</td><td>@@CHEM_TEXT_18@@</td><td>@@CHEM_TEXT_19@@<span class=\"chem-sub\">@@CHEM_TEXT_20@@</span></td><td>@@CHEM_TEXT_21@@</td><td>@@CHEM_TEXT_22@@<span class=\"chem-sub\">@@CHEM_TEXT_23@@</span></td></tr><tr><td class=\"ci9b75d3888176\">@@CHEM_TEXT_24@@</td><td>@@CHEM_TEXT_25@@</td><td></td><td>@@CHEM_TEXT_26@@</td><td></td><td>@@CHEM_TEXT_27@@</td></tr><tr><td class=\"ci9b75d3888176\">@@CHEM_TEXT_28@@</td><td>@@CHEM_TEXT_29@@</td><td></td><td>@@CHEM_TEXT_30@@</td><td></td><td>@@CHEM_TEXT_31@@</td></tr><tr><td class=\"ci9b75d3888176\">@@CHEM_TEXT_32@@</td><td>@@CHEM_TEXT_33@@</td><td></td><td>@@CHEM_TEXT_34@@</td><td></td><td>@@CHEM_TEXT_35@@</td></tr><tr><td></td><td><div class=\"ci92cad729eda4\">@@CHEM_TEXT_36@@</div></td><td></td><td><div class=\"ci92cad729eda4\">@@CHEM_TEXT_37@@</div></td><td></td><td><div class=\"ci92cad729eda4\">@@CHEM_TEXT_38@@</div></td></tr></table><p class=\"ci910f53fb7a81\">@@CHEM_TEXT_39@@<span class=\"chem-sub\">@@CHEM_TEXT_40@@</span>@@CHEM_TEXT_41@@</p><p>@@CHEM_TEXT_42@@<span class=\"chem-sub\">@@CHEM_TEXT_43@@</span>@@CHEM_TEXT_44@@<span class=\"chem-sub\">@@CHEM_TEXT_45@@</span>@@CHEM_TEXT_46@@</p><p dir=\"ltr\" class=\"ci41be5676f4e1\">@@CHEM_TEXT_47@@<span class=\"chem-sub\">@@CHEM_TEXT_48@@</span>@@CHEM_TEXT_49@@<span class=\"chem-sub\">@@CHEM_TEXT_50@@</span>@@CHEM_TEXT_51@@<span class=\"chem-sup\">@@CHEM_TEXT_52@@</span>@@CHEM_TEXT_53@@<span class=\"chem-sup\">@@CHEM_TEXT_54@@</span>@@CHEM_TEXT_55@@<span class=\"chem-sub\">@@CHEM_TEXT_56@@</span>@@CHEM_TEXT_57@@<span class=\"chem-sup\">@@CHEM_TEXT_58@@</span>@@CHEM_TEXT_59@@<span class=\"chem-sup\">@@CHEM_TEXT_60@@</span>@@CHEM_TEXT_61@@<span class=\"chem-sup\">@@CHEM_TEXT_62@@</span></p><p dir=\"ltr\" class=\"ci41be5676f4e1\">@@CHEM_TEXT_63@@<span class=\"chem-sup\">@@CHEM_TEXT_64@@</span>@@CHEM_TEXT_65@@</p><p>@@CHEM_TEXT_66@@<span class=\"chem-sup\">@@CHEM_TEXT_67@@</span>@@CHEM_TEXT_68@@</p><p dir=\"ltr\" class=\"cie58eae7d0850\">@@CHEM_TEXT_69@@</p><p>@@CHEM_TEXT_70@@<span class=\"chem-sub\">@@CHEM_TEXT_71@@</span>@@CHEM_TEXT_72@@</p><p dir=\"ltr\" class=\"ci41be5676f4e1\">@@CHEM_TEXT_73@@</p><p dir=\"ltr\" class=\"ci41be5676f4e1\">@@CHEM_TEXT_74@@<span class=\"chem-sub\">@@CHEM_TEXT_75@@</span>@@CHEM_TEXT_76@@</p><p dir=\"ltr\" class=\"ci41be5676f4e1\">@@CHEM_TEXT_77@@</p><p dir=\"ltr\" class=\"ci41be5676f4e1\">@@CHEM_TEXT_78@@</p><p dir=\"ltr\" class=\"ci41be5676f4e1\">@@CHEM_TEXT_79@@</p><p dir=\"ltr\" class=\"ci41be5676f4e1\">@@CHEM_TEXT_80@@</p></div></div></article>",
+          "chemistryTexts": [
+            {
+              "text": "س (13-2) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "في التفاعل الغازي الآتي عند درجة حرارة معينة 2NO + O",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ 2NO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " وضعت مولات مختلفة من NO و O",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " في اناء التفاعل حجمه لتر وعند وصول التفاعل الى حالة الاتزان وجد ان المتكون من NO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " يساوي 0.8 mol وتركيز كل من NO و O",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " متساويان و K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = 10 جد عدد مولات NO و O",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " قبل بدء التفاعل",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "2NO",
+              "kind": "cell"
+            },
+            {
+              "text": "+",
+              "kind": "cell"
+            },
+            {
+              "text": "O",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "⇌",
+              "kind": "cell"
+            },
+            {
+              "text": "2NO",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "التراكيز الابتدائية",
+              "kind": "cell"
+            },
+            {
+              "text": "a",
+              "kind": "cell"
+            },
+            {
+              "text": "b",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "التغير بالتراكيز",
+              "kind": "cell"
+            },
+            {
+              "text": "-2x",
+              "kind": "cell"
+            },
+            {
+              "text": "-x",
+              "kind": "cell"
+            },
+            {
+              "text": "+2x",
+              "kind": "cell"
+            },
+            {
+              "text": "التراكيز النهائية",
+              "kind": "cell"
+            },
+            {
+              "text": "a-2x",
+              "kind": "cell"
+            },
+            {
+              "text": "b-x",
+              "kind": "cell"
+            },
+            {
+              "text": "2x",
+              "kind": "cell"
+            },
+            {
+              "text": "A",
+              "kind": "cell"
+            },
+            {
+              "text": "A",
+              "kind": "cell"
+            },
+            {
+              "text": "0.8",
+              "kind": "cell"
+            },
+            {
+              "text": "بما ان تراكيز O",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " و NO متساويان عند الاتزان نفرضهم A",
+              "kind": "text"
+            },
+            {
+              "text": "وبما ان المتكون من NO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " = 0.8 [NO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] = 2X = 0.8 → X = 0.4",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = [NO",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " / ([NO]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "[O",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "]) → 10 = [0.8]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " / [A]",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "[A] → 10 = 0.64 / A",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "10A",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " / 10 = 0.64 / 10",
+              "kind": "text"
+            },
+            {
+              "text": "A",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": " = 0.064 بالجذر التكعيبي",
+              "kind": "text"
+            },
+            {
+              "text": "A = 0.4 mol / L",
+              "kind": "text"
+            },
+            {
+              "text": "اذا تركيز كل من O",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": " و NO عند الاتزان يساوي 0.4",
+              "kind": "text"
+            },
+            {
+              "text": "b - X = 0.4 → b - 0.4 = 0.4",
+              "kind": "text"
+            },
+            {
+              "text": "b = 0.8 mol / L = [O",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "a - 2X = 0.4 → a - 2 * 0.4 = 0.4",
+              "kind": "text"
+            },
+            {
+              "text": "a - 0.8 = 0.4",
+              "kind": "text"
+            },
+            {
+              "text": "a = 0.4 + 0.8",
+              "kind": "text"
+            },
+            {
+              "text": "a = 1.2 mol / L = [NO]",
+              "kind": "text"
+            }
+          ]
+        }
+      },
+      {
+        "id": "chem-p80",
+        "type": "paragraph",
+        "content": [
+          {
+            "text": "مسألة استدلال أخيرة: 2NO(g)+O2(g) ⇌ 2NO2(g)\nعند الاتزان كان تركيز NO2 المتكون 0.8 M، وكان تركيزا NO وO2 متساويين، وKc=10. من 2X=0.8 نحصل على X=0.4. لنفرض أن تركيز كل من NO وO2 عند الاتزان هو A. إذن 10=(0.8)^2/A^3، ومنه A^3=0.064 وA=0.4 M. لذلك التركيز الابتدائي لـ O2 هو A+X=0.8 M، والتركيز الابتدائي لـ NO هو A+2X=1.2 M.\nمسألة النسبة المستهلكة: C2H6(g) ⇌ C2H4(g)+H2(g). استُهلك ربع المقدار الابتدائي من C2H6، وكان Kc=1/2. إذا كان الابتدائي a، فالتغير −X,+X,+X، وX=0.25a. عند الاتزان: C2H6=0.75a، وC2H4=H2=0.25a.\n1/2=(0.25a×0.25a)/(0.75a)=a/12، ومنه a=6 M. إذن [C2H6]=4.5 M و[C2H4]=[H2]=1.5 M.\nنشاط استقصاء آمن: استخدم قطعاً ورقية متساوية لتمثيل وحدات الجزيئات في تفاعل افتراضي موزون، وحرّك وحدات المتفاعلات والنواتج وفق معاملات المعادلة في كل خطوة. سجّل كيف تتغير الأعداد مع بقاء النسب الستوكيومترية. لا تمثل هذه المحاكاة قياساً كيميائياً أو تجربة اتزان حقيقية.\nملخص: وازن المعادلة أولاً؛ اكتب التغير وفق المعاملات؛ اربط المعطى بصفه الصحيح؛ استعمل تراكيز الاتزان في Kc أو الضغوط الجزئية في Kp؛ لا تقرّب مبكراً؛ وافحص منطقية القيم.\nأسئلة مراجعة: (1) ما الفرق بين X و3X في تفاعل معامل أحد متفاعلاته 3؟ (2) متى يكون تركيز الناتج الابتدائي صفراً؟ (3) ما البيانات اللازمة لحساب Kp؟ (4) إذا تضاعف حجم وعاء مسألة تركيز، هل يجوز إبقاء التراكيز نفسها دون إعادة حساب؟\nمفتاح الإجابة: (1) X مقدار التقدم الرمزي، أما 3X فهو مقدار تغير المادة ذات المعامل 3. (2) عندما تنص المسألة أو ظروف البدء على عدم وجود الناتج. (3) الضغوط الجزئية للغازات عند الاتزان ودرجة الحرارة نفسها. (4) لا؛ يجب إعادة حساب التراكيز وفق عدد المولات والحجم الجديد، ثم إعادة تحديد حالة الاتزان إن تغيرت."
+          }
+        ],
+        "props": {
+          "sourcePdfPage": 80,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><div class=\"cifc95fcc78e39\"><div class=\"ci1acaf04b2235\"><p class=\"ci8b6c8f0c723c\">@@CHEM_TEXT_0@@</p><p class=\"ci38965f9b18ca\">@@CHEM_TEXT_1@@<span class=\"chem-sub\">@@CHEM_TEXT_2@@</span>@@CHEM_TEXT_3@@<span class=\"chem-sub\">@@CHEM_TEXT_4@@</span>@@CHEM_TEXT_5@@<span class=\"chem-sub\">@@CHEM_TEXT_6@@</span>@@CHEM_TEXT_7@@<span class=\"chem-sub\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@<span class=\"chem-sub\">@@CHEM_TEXT_10@@</span>@@CHEM_TEXT_11@@<span class=\"chem-sub\">@@CHEM_TEXT_12@@</span>@@CHEM_TEXT_13@@<span class=\"chem-sub\">@@CHEM_TEXT_14@@</span>@@CHEM_TEXT_15@@<span class=\"chem-sub\">@@CHEM_TEXT_16@@</span>@@CHEM_TEXT_17@@</p></div><div class=\"ci910f53fb7a81\"><div class=\"cidf6244725a6b\">@@CHEM_TEXT_18@@</div><p>@@CHEM_TEXT_19@@</p><table class=\"ci54c8209302a1\"><tr><td></td><td>@@CHEM_TEXT_20@@<span class=\"chem-sub\">@@CHEM_TEXT_21@@</span>@@CHEM_TEXT_22@@<span class=\"chem-sub\">@@CHEM_TEXT_23@@</span></td><td>@@CHEM_TEXT_24@@</td><td>@@CHEM_TEXT_25@@<span class=\"chem-sub\">@@CHEM_TEXT_26@@</span>@@CHEM_TEXT_27@@<span class=\"chem-sub\">@@CHEM_TEXT_28@@</span></td><td>@@CHEM_TEXT_29@@</td><td>@@CHEM_TEXT_30@@<span class=\"chem-sub\">@@CHEM_TEXT_31@@</span></td></tr><tr><td class=\"ci9b75d3888176\">@@CHEM_TEXT_32@@</td><td>@@CHEM_TEXT_33@@</td><td></td><td>@@CHEM_TEXT_34@@</td><td></td><td>@@CHEM_TEXT_35@@</td></tr><tr><td class=\"ci9b75d3888176\">@@CHEM_TEXT_36@@</td><td>@@CHEM_TEXT_37@@</td><td></td><td>@@CHEM_TEXT_38@@</td><td></td><td>@@CHEM_TEXT_39@@</td></tr><tr><td class=\"ci9b75d3888176\">@@CHEM_TEXT_40@@</td><td>@@CHEM_TEXT_41@@</td><td></td><td>@@CHEM_TEXT_42@@</td><td></td><td>@@CHEM_TEXT_43@@</td></tr><tr><td></td><td><div class=\"ci92cad729eda4\">@@CHEM_TEXT_44@@</div></td><td></td><td><div class=\"ci92cad729eda4\">@@CHEM_TEXT_45@@</div></td><td></td><td><div class=\"ci92cad729eda4\">@@CHEM_TEXT_46@@</div></td></tr></table><div class=\"cieace2572059f\"><p class=\"ci38965f9b18ca\">@@CHEM_TEXT_47@@</p><p dir=\"ltr\" class=\"ci44e8a66c762c\">@@CHEM_TEXT_48@@</p><p dir=\"ltr\" class=\"ci44e8a66c762c\">@@CHEM_TEXT_49@@<span class=\"chem-sub\">@@CHEM_TEXT_50@@</span>@@CHEM_TEXT_51@@<span class=\"chem-sub\">@@CHEM_TEXT_52@@</span>@@CHEM_TEXT_53@@</p><p dir=\"ltr\" class=\"ci44e8a66c762c\">@@CHEM_TEXT_54@@<span class=\"chem-sub\">@@CHEM_TEXT_55@@</span>@@CHEM_TEXT_56@@<span class=\"chem-sub\">@@CHEM_TEXT_57@@</span>@@CHEM_TEXT_58@@<span class=\"chem-sub\">@@CHEM_TEXT_59@@</span>@@CHEM_TEXT_60@@</p></div><p dir=\"ltr\" class=\"cib055b6a476b4\">@@CHEM_TEXT_61@@<span class=\"chem-sub\">@@CHEM_TEXT_62@@</span>@@CHEM_TEXT_63@@<span class=\"chem-sub\">@@CHEM_TEXT_64@@</span>@@CHEM_TEXT_65@@<span class=\"chem-sub\">@@CHEM_TEXT_66@@</span>@@CHEM_TEXT_67@@<span class=\"chem-sub\">@@CHEM_TEXT_68@@</span>@@CHEM_TEXT_69@@<span class=\"chem-sub\">@@CHEM_TEXT_70@@</span>@@CHEM_TEXT_71@@<span class=\"chem-sub\">@@CHEM_TEXT_72@@</span>@@CHEM_TEXT_73@@</p><p dir=\"ltr\" class=\"ci41be5676f4e1\">@@CHEM_TEXT_74@@<span class=\"chem-sub\">@@CHEM_TEXT_75@@</span>@@CHEM_TEXT_76@@</p><p dir=\"ltr\" class=\"ci41be5676f4e1\">@@CHEM_TEXT_77@@</p><p>@@CHEM_TEXT_78@@</p><p dir=\"ltr\" class=\"ci41be5676f4e1\">@@CHEM_TEXT_79@@<span class=\"chem-sub\">@@CHEM_TEXT_80@@</span>@@CHEM_TEXT_81@@<span class=\"chem-sub\">@@CHEM_TEXT_82@@</span>@@CHEM_TEXT_83@@</p><p dir=\"ltr\" class=\"ci41be5676f4e1\">@@CHEM_TEXT_84@@<span class=\"chem-sub\">@@CHEM_TEXT_85@@</span>@@CHEM_TEXT_86@@<span class=\"chem-sub\">@@CHEM_TEXT_87@@</span>@@CHEM_TEXT_88@@<span class=\"chem-sub\">@@CHEM_TEXT_89@@</span>@@CHEM_TEXT_90@@</p></div></div></article>",
+          "chemistryTexts": [
+            {
+              "text": "س (21-2) سؤال",
+              "kind": "text"
+            },
+            {
+              "text": "للتفاعل الآتي الماص للحرارة C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "6(g)",
+              "kind": "text"
+            },
+            {
+              "text": " ⇌ C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "4(g)",
+              "kind": "text"
+            },
+            {
+              "text": " + H",
+              "kind": "text"
+            },
+            {
+              "text": "2(g)",
+              "kind": "text"
+            },
+            {
+              "text": " وضعت مولات من C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "6",
+              "kind": "text"
+            },
+            {
+              "text": " في اناء حجمه لتر وبدرجة حرارة معينة وصل التفاعل الى حالة الاتزان فوجد ان ربع كمية الغاز قد استهلكت فاذا علمت ان ثابت الاتزان K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " للتفاعل = 1/2 جد تراكيز خليط الاتزان",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "text"
+            },
+            {
+              "text": "بما ان حجم الاناء = 1 لتر ← [M] = n",
+              "kind": "text"
+            },
+            {
+              "text": "C",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "H",
+              "kind": "cell"
+            },
+            {
+              "text": "6(g)",
+              "kind": "cell"
+            },
+            {
+              "text": "⇌",
+              "kind": "cell"
+            },
+            {
+              "text": "C",
+              "kind": "cell"
+            },
+            {
+              "text": "2",
+              "kind": "cell"
+            },
+            {
+              "text": "H",
+              "kind": "cell"
+            },
+            {
+              "text": "4(g)",
+              "kind": "cell"
+            },
+            {
+              "text": "+",
+              "kind": "cell"
+            },
+            {
+              "text": "H",
+              "kind": "cell"
+            },
+            {
+              "text": "2(g)",
+              "kind": "cell"
+            },
+            {
+              "text": "التراكيز الابتدائية",
+              "kind": "cell"
+            },
+            {
+              "text": "a",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "0",
+              "kind": "cell"
+            },
+            {
+              "text": "التغير بالتراكيز",
+              "kind": "cell"
+            },
+            {
+              "text": "-X",
+              "kind": "cell"
+            },
+            {
+              "text": "+X",
+              "kind": "cell"
+            },
+            {
+              "text": "+X",
+              "kind": "cell"
+            },
+            {
+              "text": "التراكيز النهائية",
+              "kind": "cell"
+            },
+            {
+              "text": "a-X",
+              "kind": "cell"
+            },
+            {
+              "text": "X",
+              "kind": "cell"
+            },
+            {
+              "text": "X",
+              "kind": "cell"
+            },
+            {
+              "text": "0.75 a",
+              "kind": "cell"
+            },
+            {
+              "text": "0.25 a",
+              "kind": "cell"
+            },
+            {
+              "text": "0.25 a",
+              "kind": "cell"
+            },
+            {
+              "text": "بما ان ربع كمية الغاز قد استهلكت",
+              "kind": "text"
+            },
+            {
+              "text": "X = 1/4 a = 0.25 a",
+              "kind": "text"
+            },
+            {
+              "text": "[C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "6",
+              "kind": "text"
+            },
+            {
+              "text": "] = a - X = a - 0.25a = 0.75a",
+              "kind": "text"
+            },
+            {
+              "text": "[C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "] = [H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] = X = 0.25a",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = ([C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "] * [H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "]) / [C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "6",
+              "kind": "text"
+            },
+            {
+              "text": "]",
+              "kind": "text"
+            },
+            {
+              "text": "K",
+              "kind": "text"
+            },
+            {
+              "text": "c",
+              "kind": "text"
+            },
+            {
+              "text": " = (0.25a)(0.25a) / 0.75a = 1/2",
+              "kind": "text"
+            },
+            {
+              "text": "1/2 = 0.25a / 3 ⇒ 0.5a = 3 ⇒ a = 3 / 0.5 = 6",
+              "kind": "text"
+            },
+            {
+              "text": "نجد تراكيز خليط الاتزان :",
+              "kind": "text"
+            },
+            {
+              "text": "[C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "6",
+              "kind": "text"
+            },
+            {
+              "text": "] = a - X = 6 - 0.25 * 6 = 6 - 1.5 = 4.5 mol/L",
+              "kind": "text"
+            },
+            {
+              "text": "[C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "H",
+              "kind": "text"
+            },
+            {
+              "text": "4",
+              "kind": "text"
+            },
+            {
+              "text": "] = [H",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "] = X = 0.25 a = 1.5 mol/L",
+              "kind": "text"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hook",
+        "type": "custom.callout",
+        "props": {
+          "kind": "info",
+          "text": "سؤال تمهيدي: إذا بدأ تفاعل عكوس بمواد متفاعلة فقط، فهل تبقى تراكيزها كما هي عند الاتزان؟ توقّع السبب، ثم اختبر إجابتك في الأمثلة."
+        }
+      },
+      {
+        "id": "flash",
+        "type": "custom.flashcards",
+        "props": {
+          "title": "مصطلحات جدول الفرضية",
+          "cards": [
+            {
+              "front": "التركيز الابتدائي",
+              "back": "تركيز المادة قبل بدء التفاعل، ويرمز إليه بقيمة الصف الأول."
+            },
+            {
+              "front": "X",
+              "back": "رمز لمقدار التغير الأساسي؛ يُضرب في المعامل الموزون لكل مادة."
+            },
+            {
+              "front": "تركيز الاتزان",
+              "back": "التركيز النهائي بعد استقرار التفاعل عند درجة حرارة ثابتة."
+            },
+            {
+              "front": "Kc",
+              "back": "ثابت الاتزان المكتوب بدلالة التراكيز المولارية عند الاتزان."
+            },
+            {
+              "front": "Kp",
+              "back": "ثابت الاتزان المكتوب بدلالة الضغوط الجزئية للغازات عند الاتزان."
+            }
+          ]
+        }
+      },
+      {
+        "id": "fill",
+        "type": "custom.fillBlanks",
+        "props": {
+          "title": "أكمل قاعدة جدول الفرضية",
+          "text": "صفوف الجدول هي: *الابتدائي*، ثم *التغير*، ثم *الاتزان*. إذا كان معامل المادة 3 فإن مقدار تغيرها يساوي *3X*.",
+          "caseSensitive": false
+        }
+      },
+      {
+        "id": "match",
+        "type": "custom.matching",
+        "props": {
+          "title": "طابق اللفظ بما يدل عليه",
+          "pairs": [
+            {
+              "left": "أُدخل إلى الوعاء",
+              "right": "ابتدائي"
+            },
+            {
+              "left": "استُهلك من المتفاعل",
+              "right": "تغير"
+            },
+            {
+              "left": "المتبقي عند الاتزان",
+              "right": "نهائي"
+            },
+            {
+              "left": "الضغط الكلي",
+              "right": "مجموع الضغوط الجزئية عند الاتزان"
+            }
+          ]
+        }
+      },
+      {
+        "id": "categorize",
+        "type": "custom.categorize",
+        "props": {
+          "title": "صنّف بيانات المسألة",
+          "groups": [
+            {
+              "name": "بيانات ابتدائية",
+              "items": [
+                "خُلِط 0.5 mol من H2",
+                "قبل التفاعل كان التركيز 0.2 M"
+              ]
+            },
+            {
+              "name": "بيانات تغير",
+              "items": [
+                "استهلك 0.3 mol من H2",
+                "تفكك ربع المقدار الابتدائي"
+              ]
+            },
+            {
+              "name": "بيانات اتزان",
+              "items": [
+                "تبقى 0.025 M عند الاتزان",
+                "تكوّن 0.8 M من الناتج"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "sort",
+        "type": "custom.sortOrder",
+        "props": {
+          "title": "رتّب خطوات حل مسألة الاتزان",
+          "instruction": "رتّب من البداية إلى النهاية",
+          "items": [
+            "وازن المعادلة الكيميائية",
+            "اكتب صفوف الابتدائي والتغير والاتزان",
+            "استخدم المعطيات لإيجاد X أو المجهول",
+            "عوّض بتراكيز أو ضغوط الاتزان في قانون K",
+            "تحقق من القيم والوحدات ثم اكتب المطلوب"
+          ]
+        }
+      },
+      {
+        "id": "tf1",
+        "type": "custom.trueFalse",
+        "props": {
+          "question": "إذا كان معامل المتفاعل 2، فإن تغير تركيزه يساوي −2X عند سير التفاعل نحو النواتج.",
+          "answer": true
+        }
+      },
+      {
+        "id": "tf2",
+        "type": "custom.trueFalse",
+        "props": {
+          "question": "يكون تركيز كل ناتج ابتدائياً صفراً في جميع مسائل الاتزان دون استثناء.",
+          "answer": false
+        }
+      },
+      {
+        "id": "quiz1",
+        "type": "custom.quiz",
+        "props": {
+          "question": "في التفاعل N2O4(g) ⇌ 2NO2(g)، إذا كان مقدار تفكك N2O4 هو X، فما تغير تركيز NO2؟",
+          "options": [
+            "+X",
+            "−X",
+            "+2X",
+            "−2X"
+          ],
+          "answerIndex": 2,
+          "explanation": "معامل NO2 يساوي 2، وهو ناتج؛ لذلك يزداد تركيزه بمقدار +2X."
+        }
+      },
+      {
+        "id": "quiz2",
+        "type": "custom.quiz",
+        "props": {
+          "question": "أي كمية تدخل مباشرة في تعبير Kc؟",
+          "options": [
+            "التراكيز الابتدائية",
+            "تراكيز الاتزان",
+            "كتلة الوعاء",
+            "درجة حرارة البداية وحدها"
+          ],
+          "answerIndex": 1,
+          "explanation": "يُكتب ثابت الاتزان باستخدام تراكيز المواد عند الاتزان."
+        }
+      },
+      {
+        "id": "type1",
+        "type": "custom.typeAnswer",
+        "props": {
+          "question": "في تفاعل H2 + I2 ⇌ 2HI، إذا كان X=0.10 mol/L، فما مقدار زيادة [HI]؟ اكتب العدد فقط.",
+          "answers": [
+            "0.2",
+            "0.20"
+          ],
+          "hint": "اضرب X في معامل HI وهو 2.",
+          "caseSensitive": false
+        }
+      },
+      {
+        "id": "write1",
+        "type": "custom.writing",
+        "props": {
+          "prompt": "اشرح بكلماتك لماذا لا يجوز مساواة X مباشرة بكمية المتفاعل المستهلك إذا كان معامله في المعادلة أكبر من 1.",
+          "hint": "استعمل مثال 3H2 + N2 ⇌ 2NH3.",
+          "sample": "لأن التغير يتناسب مع المعاملات الموزونة؛ فإذا استُهلك 3X من H2 فإن X هو مقدار التغير الأساسي وليس الكمية المستهلكة من H2.",
+          "minLength": 25,
+          "maxLength": 400,
+          "rows": 4
+        }
+      }
+    ],
+    "layout": {
+      "html": "<div class=\"chem48-lesson\" dir=\"rtl\">\n<header><p>الكيمياء · الصف السادس العلمي · 40 دقيقة · الصفحات 73–80</p><h1>كيفية عمل الفرضية</h1><p>من جدول التغير إلى حساب ثابت الاتزان</p></header>\n<section><h2>أهداف التعلم</h2><ul><li>إنشاء جدول الابتدائي والتغير والاتزان.</li><li>ربط التغير X بمعاملات المعادلة الموزونة.</li><li>حساب Kc وKp والتحقق من النتائج.</li></ul></section>\n<section class=\"lesson-block\"><div data-block=\"chem-p73\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"chem-p74\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"chem-p75\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"chem-p76\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"chem-p77\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"chem-p78\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"chem-p79\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"chem-p80\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"hook\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"flash\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"fill\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"match\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"categorize\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"sort\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"tf1\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"tf2\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"quiz1\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"quiz2\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"type1\"></div></section>\n<section class=\"lesson-block\"><div data-block=\"write1\"></div></section>\n<footer><h2>أحسنت! أكملت الدرس</h2><p>راجع صفوف الجدول، ثم أعد حل مثال واحد دون النظر إلى الحل.</p></footer>\n</div>",
+      "css": ".lesson-custom-scope .chem48-lesson{direction:rtl;max-width:48rem;margin:0 auto;line-height:1.9;color:var(--ink,#263238);padding:1rem}\n.lesson-custom-scope .chem48-lesson header{padding:1.4rem;border-radius:1rem;background:var(--surface,#f1f6f7);border:1px solid var(--line,#b8c9cc)}\n.lesson-custom-scope .chem48-lesson h1{font-size:1.8rem;margin:.4rem 0}\n.lesson-custom-scope .chem48-lesson h2{font-size:1.25rem;margin:.6rem 0}\n.lesson-custom-scope .chem48-lesson section{margin:1rem 0}\n.lesson-custom-scope .chem48-lesson .lesson-block{padding:.4rem 0}\n.lesson-custom-scope .chem48-lesson footer{border-top:2px solid var(--line,#b8c9cc);margin-top:1.5rem;padding:1rem}\n@media(max-width:600px){.lesson-custom-scope .chem48-lesson{padding:.5rem}.lesson-custom-scope .chem48-lesson h1{font-size:1.45rem}}"
+    }
+  }
+}
