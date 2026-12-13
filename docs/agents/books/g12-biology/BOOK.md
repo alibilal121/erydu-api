@@ -86,14 +86,14 @@ Short form of the rules:
 | ch2-02 | 2 | الأنسجة المرستيمية | | |
 | ch2-03 | 3 | تصنيف الأنسجة النباتية | | |
 | ch2-04 | 4 | النسيج الأساس | | |
-| ch2-05 | 5 | نسيج البشرة | | |
-| ch2-06 | 6 | النسيج الوعائي — الخشب | | |
-| ch2-07 | 7 | النسيج الوعائي — اللحاء | | |
-| ch2-08 | 8 | الأنسجة الحيوانية — مقدمة | | |
-| ch2-09 | 9 | النسيج الظهاري البسيط | | |
-| ch2-10 | 10 | النسيج الظهاري المطبق | | |
-| ch2-11 | 11 | النسيج الضام — الخلايا والآلياف | | |
-| ch2-12 | 12 | النسيج الضام الرخو (المفكك) | | |
+| ch2-05 | 5 | نسيج البشرة | 56; epidermis rows 52, 58 | [epidermis publication](../../lesson-style-kit/biology/epidermis/publication.md) |
+| ch2-06 | 6 | النسيج الوعائي — الخشب | 56–57; tables 52/58 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
+| ch2-07 | 7 | النسيج الوعائي — اللحاء | 57–58 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
+| ch2-08 | 8 | الأنسجة الحيوانية — مقدمة | 59 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
+| ch2-09 | 9 | النسيج الظهاري البسيط | ص 59–62 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
+| ch2-10 | 10 | النسيج الظهاري المطبق | ص 62–65 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
+| ch2-11 | 11 | النسيج الضام — الخلايا والآلياف | ص 65–68 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
+| ch2-12 | 12 | النسيج الضام الرخو (المفكك) | ص 68–70 | [native batch publication](../../lesson-style-kit/biology/native-kit/publication.md) |
 | ch2-13 | 13 | النسيج الضام الكثيف | | |
 | ch2-14 | 14 | الدم | | |
 | ch2-15 | 15 | النسيج العضلي | | |
@@ -175,6 +175,8 @@ The "Book pages" column is empty on purpose: the agent that works on a lesson fi
 |---|---|---|---|---|---|---|---|---|---|
 | _example 2026-10-08_ | _school-lesson-author_ | _ch5-03 … ch5-05_ | _p. 41 → p. 52_ | _3 lessons written_ | _text copied word for word from the owner's PDF pages, placed in the model lesson layout_ | _agent/school-lesson-author/biology-g12-ch5 / #000_ | _audit PASS; school-qa pending_ | _figures on p. 47 not redrawn_ | _paragraphs 14/14, tables 2/2, figures 3/3_ |
 
+| 2026-10-08 | Codex | ch2-05 نسيج البشرة | p56; epidermis rows p52/p58 | Full kit lesson published, 31 blocks / 22 activities / 13 graded / 3 labs / 50s video; native HTML/CSS visuals (photo version superseded) | Owner PDF verbatim teaching text; topic generator and native CSS diagrams | feat/biology-ch2-05-epidermis | gates/audit PASS; 13 graded paths PASS; 487 API tests PASS; live reader verified | teacher/school-qa/physical phone pending | 5/5 non-title source units verified |
+
 Rules for the log:
 - **Book pages** = the printed page numbers the lesson covers (from the page of the section title to the last page of the section). One row per lesson batch.
 - **How** says what you actually did: which source, which tool/script, which blocks you built. "Not run" for anything you did not run.
@@ -190,3 +192,8 @@ Rules for the log:
 | ch3 | 21 | 21 | _check_ | _check_ | 21 |
 | ch4 | 11 | 11 | _check_ | _check_ | 11 |
 | ch5 | 15 | 15 | _check_ | _check_ | 15 |
+
+### Interactive kit handoff — 2026-10-08
+
+ch2-01–04 were completed previously in PR #262 and skipped at the owner's request. ch2-05 now uses native HTML/CSS visuals; ch2-06–12 are also published with the full kit. Existing published placeholders elsewhere are not completed kit lessons. **Next: ch2-13 النسيج الضام الكثيف, printed pages 71–74 before blood.** See [NEXT-LESSON.md](NEXT-LESSON.md) for the exact continuation, source branch, publication evidence and checks.
+
