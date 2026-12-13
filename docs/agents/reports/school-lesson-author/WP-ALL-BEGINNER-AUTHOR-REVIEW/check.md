@@ -53,7 +53,7 @@ Stored URL presence in this older course audit does not prove a static recording
 6. Attach owner-supplied recordings through a guarded field-specific batch; images remain paused.
 
 ## Exact evidence and limits
-- Private server output: /home/eryducom/beginner-review-20261004T120500Z/
+- Private server output: /path/to/local/workspace/beginner-review-20261004T120500Z/
 - Files: summary.json, findings.json, nine curriculum snapshots and nine actual CLI stdout reports. These curriculum-only snapshots are not committed.
 - Database access: one consistent READ ONLY transaction; only courses, units, lessons, exercises, vocabulary and guidebooks. No learner/account/submission tables, DB writes, restart or deployment.
 - Script used: recheck-beginners-20261004.js archived alongside this report.

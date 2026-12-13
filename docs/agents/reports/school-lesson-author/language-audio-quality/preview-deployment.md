@@ -7,7 +7,7 @@ https://realtime.erydu.com/media/language-audio-preview/
 The page contains nine original audition scripts, nine audio players and download links. English and Arabic labels explain that the set is an audition, not nine completed courses. Pronunciation, dialect and transcript fidelity remain unverified.
 
 Published only `index.html` and the nine existing checked MP3 files. The learner site, API runtime, database, course audio URLs and existing assets were not changed.
-Backup/state record: `/home/eryducom/backups/audio-preview-20261003T141250Z`.
+Backup/state record: `/path/to/local/workspace/backups/audio-preview-20261003T141250Z`.
 The preview folder did not previously exist. Its backup record documents that state; rollback is to move this newly created preview folder out of the media directory.
 All ten public files returned HTTP 200 and their SHA-256 hashes matched the staging files exactly.
 Actual browser playback and mobile layout were not verified.

@@ -11,7 +11,7 @@ const db = require('../config/database');
 const auth = require('../middleware/auth');
 const admin = require('../middleware/admin');
 
-const MEDIA_ROOT = '/home/eryducom/realtime.erydu.com/media';
+const MEDIA_ROOT = '/path/to/local/workspace/realtime.erydu.com/media';
 
 // ── Allowed uploads ──────────────────────────
 // mime → permitted extensions (first one is canonical). The stored extension
@@ -66,7 +66,7 @@ const GENERIC_MIMES = new Set(['application/octet-stream', 'application/x-msdown
 // set playerItem"). Rather than chase per-platform codec support, every
 // audio upload is normalized server-side to AAC-in-M4A, a format every
 // platform here (iOS, Android, all browsers) can already play natively.
-const FFMPEG_BIN = '/home/eryducom/bin/ffmpeg';
+const FFMPEG_BIN = '/path/to/local/workspace/bin/ffmpeg';
 
 async function transcodeAudioToM4a(inputPath) {
   const outputPath = inputPath.replace(/\.[^.]+$/, '') + '.m4a';

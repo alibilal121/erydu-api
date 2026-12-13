@@ -32,7 +32,7 @@ You are not the owner of a codebase. Inside each repo you follow that repo's CLA
 3. Do only the task you were given. One task = one branch: `feat/i18n-<short>` or `fix/i18n-<short>`.
 
 ## Rules you never break
-- Work in your own clone. Never edit `/home/eryducom/realtime.erydu.com/*`.
+- Work in your own clone. Never edit `/path/to/local/workspace/realtime.erydu.com/*`.
 - **Order:** API first (merged and deployed by the owner), then Admin, then Web/App. A client PR that needs a new API field waits until the API is live.
 - **Contract:** only ADD fields and endpoints. Never rename, remove, or change a field's type or meaning. A breaking change becomes `/api/v2/...`. Update `docs/api-reference.md` in the same PR as any route change.
 - **Migrations** are files in the PR (`migrations/YYYY-MM-DD-*.sql`). You never run `npm run migrate`, scripts with `--apply`, `ssh`, `rsync`, `pm2`, or any deploy. Write the exact command in the PR; the owner runs it.

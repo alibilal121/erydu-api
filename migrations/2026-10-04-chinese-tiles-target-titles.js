@@ -29,7 +29,7 @@ const titleSchemas={courses:'id,name,name_ar,name_target',units:'id,course_id,ti
   }
   let backup=null;
   if(apply&&(titleUpdates.length||metadataUpdates.length)){
-   backup='/home/eryducom/backups/chinese-tiles-target-titles-'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
+   backup='/path/to/local/workspace/backups/chinese-tiles-target-titles-'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
    fs.mkdirSync(backup,{mode:0o700});
    fs.writeFileSync(path.join(backup,'before.json'),JSON.stringify({scope:'only target-title columns and exercise word_order_tokens',titles:titleUpdates.map(r=>({entry:r.entry,before:r.before})),exercises:metadataUpdates.map(r=>r.before)},null,2),{mode:0o600,flag:'wx'});
    for(const {entry} of titleUpdates){const [result]=await conn.query('UPDATE '+entry.table+' SET '+entry.field+'=? WHERE id=?',[entry.value,entry.id]);if(result.affectedRows!==1)throw Error('TITLE_UPDATE_FAILED');}

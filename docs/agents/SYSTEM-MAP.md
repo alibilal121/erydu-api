@@ -3,14 +3,14 @@
 ## What runs where
 | Thing | Where | How it runs | Owner |
 |---|---|---|---|
-| API (erydu-api) | A2 Hosting, `/home/eryducom/realtime.erydu.com/api` | `node server.js`, port 8080. **Check `pm2 list`: keep exactly one runner** | you |
-| Web app (daybook-web) | `/home/eryducom/realtime.erydu.com/app` (static `dist/`) → `/app` | static files (LiteSpeed) | you deploy |
-| Admin (daybook-admin) | `/home/eryducom/realtime.erydu.com/admin` → `/admin` (HashRouter `/admin/#/…`) | static files | you deploy |
+| API (erydu-api) | A2 Hosting, `/path/to/local/workspace/realtime.erydu.com/api` | `node server.js`, port 8080. **Check `pm2 list`: keep exactly one runner** | you |
+| Web app (daybook-web) | `/path/to/local/workspace/realtime.erydu.com/app` (static `dist/`) → `/app` | static files (LiteSpeed) | you deploy |
+| Admin (daybook-admin) | `/path/to/local/workspace/realtime.erydu.com/admin` → `/admin` (HashRouter `/admin/#/…`) | static files | you deploy |
 | Mobile app (daybook-app) | App Store / Play Store; bundle `com.erydu.daybook` | Flutter release builds | you publish |
 | Database | MariaDB 10.11, DB `eryducom_daily` (173 tables + `clip_*`, `schema_migrations`) | cPanel MySQL | you |
-| Media | `/home/eryducom/realtime.erydu.com/media` → `/media`; admin uploads `api/public/uploads` → `/api/uploads` | web server | you |
+| Media | `/path/to/local/workspace/realtime.erydu.com/media` → `/media`; admin uploads `api/public/uploads` → `/api/uploads` | web server | you |
 | Clip pipeline | server scripts `clip_*.sh` + `scripts/` (**to move into git**) | cron (**record the lines here**) | Pipeline agent / you |
-| ffmpeg | `/home/eryducom/bin/ffmpeg` | called by the API (voice notes) | you |
+| ffmpeg | `/path/to/local/workspace/bin/ffmpeg` | called by the API (voice notes) | you |
 
 ## Domains
 | Domain | Serves |

@@ -74,7 +74,7 @@ Detail files: `phase1-security.md`, `phase1-endpoints.md` (full table of 752 rou
 | P1-27 | paymentRoutes | Stripe Connect webhook reuses the main webhook secret | 🟡 |
 | P1-28 | server.js, chatSocket.js:38-41 | No `unhandledRejection` handler, graceful shutdown or error tracking; `/health` doesn't check the DB; debug file writes | 🟡 |
 | P1-29 | services/pushService.js:17 | API crashes at boot if `FIREBASE_SERVICE_ACCOUNT_PATH` is unset (verified) | 🟡 |
-| P1-30 | mediaRoutes.js:14, staticRoutes.js:9, learning-aliases.js:168 | Production paths hardcoded (`/home/eryducom/...`), created at startup | 🟡 |
+| P1-30 | mediaRoutes.js:14, staticRoutes.js:9, learning-aliases.js:168 | Production paths hardcoded (`/path/to/local/workspace/...`), created at startup | 🟡 |
 | P1-31 | marketplaceService.js:115, :941 | Draft/rejected books visible publicly; a creator may set bundle `status` directly (NOT VERIFIED) | 🟡 |
 | P1-32 | several list routes, clipService.js:218 | Extra query per item on list pages; `/clips/coverage` (hear-it branch) up to 200 LIKE scans | 🟡 |
 | P1-33 | config/database.js:12 | `queueLimit: 0` (waiting requests pile up without limit) | 🟡 |

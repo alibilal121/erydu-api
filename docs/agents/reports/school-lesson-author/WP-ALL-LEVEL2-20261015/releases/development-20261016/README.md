@@ -8,4 +8,4 @@ Verification: 14,840 grading checks, 43 API tests, 17 access checks, 18 React li
 
 Human pronunciation review, independent language/framework review, and signed-in visual walkthrough remain pending. The connected browser was unavailable; the cloud browser reached the Arabic login screen. No store build was needed because Flutter consumes the same API.
 
-Backup: /home/eryducom/backups/level2-development-release-20261016. Reproducible idempotent content migration: migrations/2026-10-16-level2-development-content.sql.
+Backup: /path/to/local/workspace/backups/level2-development-release-20261016. Reproducible idempotent content migration: migrations/2026-10-16-level2-development-content.sql.

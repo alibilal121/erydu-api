@@ -27,6 +27,6 @@ Checks:
 - Earlier content snapshot comparison passed: 10 courses, 107 units, 478 lessons, 6,048 exercises, 2,175 vocabulary entries, 107 guidebooks, 15 stories.
 - Independent human pronunciation/language review and manual device walkthrough are pending. This is the pilot requested for owner review.
 
-Evidence: /home/eryducom/audio-work/english-a2-u01-l01-20261015/
-Backup: /home/eryducom/backups/english-a2-u01-l01-20261015/
+Evidence: /path/to/local/workspace/audio-work/english-a2-u01-l01-20261015/
+Backup: /path/to/local/workspace/backups/english-a2-u01-l01-20261015/
 Mobile tests: test/english_a2_u01_l01_content_parity_test.dart

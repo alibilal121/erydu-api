@@ -12,7 +12,7 @@
 - The final guidebook has bilingual explanations, 12 recorded key phrases and nine pictures. The original story has 20 recorded/translated lines and four comprehension questions.
 - Both existing ElevenLabs Matilda and River packs cover Unit 12; normal and slow recordings are available for exercise/guidebook references. Continue the established en-US recordings; the older en-GB proposal above has not been silently applied.
 - Full-course structural audit: 1,807 exercises, zero failures. All exercise vocabulary links are valid, including 31 repaired legacy fill-blank links. No learner records were modified.
-- Evidence: `/home/eryducom/audio-work/english-u12-20261015/live-verification.json`, `audio-decode-validation.json`, and mobile `test/english_u12_content_parity_test.dart`. This is automated evidence, not independent review sign-off.
+- Evidence: `/path/to/local/workspace/audio-work/english-u12-20261015/live-verification.json`, `audio-decode-validation.json`, and mobile `test/english_u12_content_parity_test.dart`. This is automated evidence, not independent review sign-off.
 
 
 ### A2 review pilot — 2026-10-15
@@ -22,7 +22,7 @@
 - Introductory experience pattern: have/has + regular participle (visited, tried, cooked), ever/never, short answers, before/once. Irregular participles are deferred to later lessons. A1 routines and known verbs are retrieved.
 - The existing en-US Matilda/River voices continue at normal/slow speeds. 200 voice files decode without errors; 203 live media URLs pass. Nine Flutter tests pass. No existing course content or learner records were changed.
 - Scope source: [Cambridge A2 Key handbook](https://www.cambridgeenglish.org/Images/610842-a2-key-handbook-for-teachers.pdf), Language specifications: present perfect simple with ever/never. All content is original. Individual vocabulary EVP lookups are not claimed.
-- Author package and checks: `/home/eryducom/audio-work/english-a2-u01-l01-20261015`. Owner review, independent language/Arabic review and human pronunciation review remain pending. This is not completion of Unit 1 or the A2 level.
+- Author package and checks: `/path/to/local/workspace/audio-work/english-a2-u01-l01-20261015`. Owner review, independent language/Arabic review and human pronunciation review remain pending. This is not completion of Unit 1 or the A2 level.
 
 ## 1. Levels
 

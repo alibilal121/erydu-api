@@ -1,12 +1,12 @@
 /**
- * Serves files from /home/eryducom/realtime.erydu.com/media
+ * Serves files from /path/to/local/workspace/realtime.erydu.com/media
  * at URL path /media/*
  */
 const express = require('express');
 const router = express.Router();
 const path = require('path');
 
-const MEDIA_ROOT = '/home/eryducom/realtime.erydu.com/media';
+const MEDIA_ROOT = '/path/to/local/workspace/realtime.erydu.com/media';
 
 router.get('/*', (req, res, next) => {
   const subPath = req.params[0] || '';

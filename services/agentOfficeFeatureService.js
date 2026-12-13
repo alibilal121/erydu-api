@@ -5,7 +5,7 @@
  */
 const fs=require('fs');
 const path=require('path');
-const HOME=process.env.HOME||'/home/eryducom';
+const HOME=process.env.HOME||'/path/to/local/workspace';
 const file=path.join(HOME,'status','agent-feature-sessions.json');
 const validRole=/^[a-z0-9][a-z0-9-]{0,63}$/;
 const validProfile=/^Profile \d{1,3}$/;

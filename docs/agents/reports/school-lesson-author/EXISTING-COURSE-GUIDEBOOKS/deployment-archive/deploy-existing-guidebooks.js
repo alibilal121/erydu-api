@@ -1,14 +1,14 @@
 'use strict';
 const fs=require('fs'),path=require('path');
-process.chdir('/home/eryducom/apps/erydu-api');
-const db=require('/home/eryducom/apps/erydu-api/config/database');
-const root='/home/eryducom/staging/language-20261004/guidebooks/docs/agents/reports/school-lesson-author';
+process.chdir('/path/to/local/workspace/apps/erydu-api');
+const db=require('/path/to/local/workspace/apps/erydu-api/config/database');
+const root='/path/to/local/workspace/staging/language-20261004/guidebooks/docs/agents/reports/school-lesson-author';
 const packages=['WP-EN-A1-GB','WP-ZH-H1-GB'].map(p=>JSON.parse(fs.readFileSync(path.join(root,p,'guidebooks-draft.json'),'utf8')));
 const guides=packages.flatMap(p=>p.guidebooks);
 const columns=['id','unit_id','title','grammar_notes','key_phrases','tips','title_ar','grammar_notes_ar','key_phrases_ar','tips_ar'];
 async function main(){
  const conn=await db.getConnection();
- const dir='/home/eryducom/backups/guidebooks-'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
+ const dir='/path/to/local/workspace/backups/guidebooks-'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
  fs.mkdirSync(dir,{mode:0o700,recursive:true});
  try{
  await conn.beginTransaction();

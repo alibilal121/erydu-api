@@ -139,7 +139,7 @@ router.get('/speaking/prompts/:id', auth, async (req, res) => {
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
-const SPEAKING_DIR = path.join(process.env.MEDIA_ROOT || '/home/eryducom/realtime.erydu.com/media', 'audio', 'speaking');
+const SPEAKING_DIR = path.join(process.env.MEDIA_ROOT || '/path/to/local/workspace/realtime.erydu.com/media', 'audio', 'speaking');
 fs.mkdirSync(SPEAKING_DIR, { recursive: true });
 
 // Audio only. The stored extension comes from the (whitelisted) MIME type,

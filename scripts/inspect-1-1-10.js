@@ -12,7 +12,7 @@ const path = require('path');
   const row = r[0];
   const p = JSON.parse(row.content_json_published);
 
-  const outDir = '/home/eryducom/chem-1-1-02-dump';
+  const outDir = '/path/to/local/workspace/chem-1-1-02-dump';
   fs.mkdirSync(outDir, { recursive: true });
 
   // Save full payload pretty-printed

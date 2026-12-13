@@ -1,10 +1,10 @@
 'use strict';
 const fs=require('fs'),path=require('path'),{spawnSync}=require('child_process');
-const root='/home/eryducom/apps/erydu-api';
+const root='/path/to/local/workspace/apps/erydu-api';
 const db=require(root+'/config/database');
 const {auditExercise}=require(root+'/scripts/audit-course-draft');
 const {localizeExercise,serializeGuidebook}=require(root+'/helpers/i18nContent');
-const out='/home/eryducom/beginner-review-20261004T120500Z';
+const out='/path/to/local/workspace/beginner-review-20261004T120500Z';
 const parse=v=>typeof v==='string'?(()=>{try{return JSON.parse(v)}catch{return {}}})():v||{};
 const filled=v=>typeof v==='string'&&v.trim()&&v.trim()!=='[]'&&v.trim()!=='{}';
 (async()=>{

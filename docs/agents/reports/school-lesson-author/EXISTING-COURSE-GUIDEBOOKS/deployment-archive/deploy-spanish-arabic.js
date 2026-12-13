@@ -1,8 +1,8 @@
 'use strict';
-const fs=require('fs');const {isDeepStrictEqual:eq}=require('util');const {auditExercise}=require('/home/eryducom/apps/erydu-api/scripts/audit-course-draft');
-process.chdir('/home/eryducom/apps/erydu-api');
-const db=require('/home/eryducom/apps/erydu-api/config/database');
-const x=JSON.parse(fs.readFileSync('/home/eryducom/staging/language-20261004/spanish-arabic-source.json','utf8'));
+const fs=require('fs');const {isDeepStrictEqual:eq}=require('util');const {auditExercise}=require('/path/to/local/workspace/apps/erydu-api/scripts/audit-course-draft');
+process.chdir('/path/to/local/workspace/apps/erydu-api');
+const db=require('/path/to/local/workspace/apps/erydu-api/config/database');
+const x=JSON.parse(fs.readFileSync('/path/to/local/workspace/staging/language-20261004/spanish-arabic-source.json','utf8'));
 const items=x.units.flatMap(u=>u.lessons.flatMap(l=>l.exercises));
 function obj(v){return typeof v==='string'?JSON.parse(v):v;}
 (async()=>{const c=await db.getConnection();let backup;
@@ -19,9 +19,9 @@ try{
  e.audio_url=old.audio_url;e.image_url=old.image_url;
  const problems=auditExercise(e).filter(i=>i[0]==='FAIL');if(problems.length)throw Error('Projected audit fails '+e.id+' '+JSON.stringify(problems));
  }
- fs.writeFileSync('/home/eryducom/staging/language-20261004/spanish-projected.json',JSON.stringify(x));
+ fs.writeFileSync('/path/to/local/workspace/staging/language-20261004/spanish-projected.json',JSON.stringify(x));
  if(process.argv.includes('--check')){await c.rollback();console.log(JSON.stringify({status:'PREFLIGHT_OK',count:504,answerChanges:items.filter(e=>e.correct_answer!==mapped.get(e.id).correct_answer).length,preserve:'IDs/types/word-order tiles/recordings/images/progress'}));return;}
- backup='/home/eryducom/backups/spanish-repair-arabic-'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
+ backup='/path/to/local/workspace/backups/spanish-repair-arabic-'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
  fs.mkdirSync(backup,{recursive:true,mode:0o700});
  fs.writeFileSync(backup+'/exercises-before.json',JSON.stringify(live,null,2),{mode:0o600});
  fs.writeFileSync(backup+'/manifest.json',JSON.stringify({commit:'c040b4d4b1b99261fc18972a9b243ca16d0d18b1',dependencies:[172,173,174],preserved:'IDs/types/word-order tiles/recordings/images/progress',nativeReview:'pending'},null,2),{mode:0o600});

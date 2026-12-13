@@ -29,7 +29,7 @@ Tick each item when done. Anything I could not verify from here is listed here w
 
 ## Phase 1 (backend)
 - [ ] **Production schema dump (needed for fix P1-5, the baseline migration).** On the server: `mysqldump --no-data --routines --triggers -u eryducom_daily -p eryducom_daily > schema.sql` (prompts for the password). Check it contains no data rows (`grep -c "INSERT INTO" schema.sql` should print 0), then send me the file or commit it to a branch. 111 tables exist only in production today.
-- [ ] **Check whether the web server runs files uploaded to /media.** On the server: `echo '<?php echo 1+1;' > /home/eryducom/realtime.erydu.com/media/t.php`, then open `https://realtime.erydu.com/media/t.php`. If it shows `2`, PHP runs there (critical). Delete the file afterwards. Then list suspicious uploads: `find /home/eryducom/realtime.erydu.com/media /home/eryducom/realtime.erydu.com/api/public/uploads -type f \( -name '*.php*' -o -name '*.html' -o -name '*.htm' -o -name '*.svg' -o -name '*.js' \) | head -50` and send me the output.
+- [ ] **Check whether the web server runs files uploaded to /media.** On the server: `echo '<?php echo 1+1;' > /path/to/local/workspace/realtime.erydu.com/media/t.php`, then open `https://realtime.erydu.com/media/t.php`. If it shows `2`, PHP runs there (critical). Delete the file afterwards. Then list suspicious uploads: `find /path/to/local/workspace/realtime.erydu.com/media /path/to/local/workspace/realtime.erydu.com/api/public/uploads -type f \( -name '*.php*' -o -name '*.html' -o -name '*.htm' -o -name '*.svg' -o -name '*.js' \) | head -50` and send me the output.
 - [ ] **Check who has teacher/developer/admin roles now**, since teachers currently have full admin power: `mysql -u eryducom_daily -p eryducom_daily -e "SELECT id,username,email,role,created_at FROM users WHERE role IN ('admin','developer','teacher') ORDER BY role"`. Confirm every account is expected. Also check impersonation history: `SELECT * FROM activity_logs WHERE action LIKE '%imperson%' ORDER BY created_at DESC LIMIT 50;`
 - [ ] **Server timezone:** run `date` and `mysql -e "SELECT @@global.time_zone, @@system_time_zone, NOW(), UTC_TIMESTAMP()"` on the server and send me the output (for P1-18).
 
@@ -37,7 +37,7 @@ Tick each item when done. Anything I could not verify from here is listed here w
 - [ ] **Before deploying the API PR "Close 2FA bypasses" (erydu-api fix/auth-2fa-bypass):** run `migrations/2026-09-26-users-tokens-valid-after.sql` on the production DB (it adds one column with a default). Deploy the web, admin and app PRs of the same name together with it: old clients' "turn off 2FA" buttons don't send the now-required code.
 - [ ] **Google/Apple sign-in with 2FA** (ENV LIMIT, can't test here): on the web and on a phone, sign in with Google on an account that has 2FA on. You should get the code prompt, and after entering the code you're signed in. Repeat on an account without 2FA: it should sign in directly.
 - [ ] **Teacher accounts after the "Teachers no longer have admin power" PR:** log into the admin panel as a teacher. Learning, Curriculum, AI content and Translations should work. Users, Payments, Chat, Integrations, Push notifications and Schools should show errors (by design). Tell me if a teacher needs one of those back.
-- [ ] **Stop /media from running uploaded files.** Create `/home/eryducom/realtime.erydu.com/media/.htaccess` containing:
+- [ ] **Stop /media from running uploaded files.** Create `/path/to/local/workspace/realtime.erydu.com/media/.htaccess` containing:
   ```
   Options -ExecCGI -Indexes
   RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .phps .cgi .pl .py .sh
@@ -64,7 +64,7 @@ Tick each item when done. Anything I could not verify from here is listed here w
 - [ ] **Dark mode and the lesson flow on the real site:** open a lesson on a phone in dark mode; check contrast and that nothing is cut off. I couldn't run lessons here without the production content tables.
 
 ## Phase 5: migrations (after merging erydu-api PR "Database baseline")
-- [ ] **Once, on the production server:** `cd /home/eryducom/realtime.erydu.com/api && npm run migrate -- --baseline` (creates `schema_migrations` and marks the baseline as applied; changes nothing else). Then run `npm run migrate` on every deploy. The first one applies the token-revocation column from the 2FA PR.
+- [ ] **Once, on the production server:** `cd /path/to/local/workspace/realtime.erydu.com/api && npm run migrate -- --baseline` (creates `schema_migrations` and marks the baseline as applied; changes nothing else). Then run `npm run migrate` on every deploy. The first one applies the token-revocation column from the 2FA PR.
 - [ ] Before any migration on production: take a dump (`mysqldump -u eryducom_daily -p eryducom_daily > backup-$(date +%F).sql`).
 
 ## Phase 7 (ops recommendations from the docs)

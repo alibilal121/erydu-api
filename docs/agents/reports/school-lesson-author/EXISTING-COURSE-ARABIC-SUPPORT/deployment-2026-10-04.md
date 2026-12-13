@@ -11,13 +11,13 @@ The exact branch was checked in a detached server worktree. No production checko
 - Question/answer/options, source IDs, recordings, speech locales and learner progress retained. Existing populated Arabic fields (including a composite option array) retained.
 
 ## Backup and verification
-Backup: /home/eryducom/backups/english-chinese-arabic-20261004T110649Z/arabic-fields-before.json, restricted directory/file permissions.
+Backup: /path/to/local/workspace/backups/english-chinese-arabic-20261004T110649Z/arabic-fields-before.json, restricted directory/file permissions.
 Local and exact server branch:22suites/183API tests passed. Python11adversarial checks and syntax checks passed.
 Read-only preflight1711/604 +713/150; --apply transaction committed with complete readback; second --check zero exercise/vocabulary updates.
 Actual deployed localizeExercise helper checked all2424live rows: Arabic question/hint selection, English base retained, canonical answers/options unchanged.
 Fresh live vocabulary counts: EN604Arabic meanings/604Arabic examples; ZH150Arabic meanings/0examples.
 No learner data read/changed, credentials printed/copied, course resizing, audio/images/billing, admin/domain changes, other-agent school edits or merge.
-No open freeze issues before apply. Server staging/test log: /home/eryducom/staging/language-20261004/arabic-support-tests.log.
+No open freeze issues before apply. Server staging/test log: /path/to/local/workspace/staging/language-20261004/arabic-support-tests.log.
 
 ## Limits
 No self-review, G4 approval, DONE or full-plan completion. Native language/level/Arabic reviews and authenticated web/Flutter/RTL still pending.

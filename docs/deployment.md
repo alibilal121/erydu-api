@@ -2,14 +2,14 @@
 
 | Part | Server path | URL |
 |---|---|---|
-| API | `/home/eryducom/realtime.erydu.com/api` (`node server.js`, port 8080) | `https://realtime.erydu.com/api` |
-| Web | `/home/eryducom/realtime.erydu.com/app` | `/app` |
-| Admin | `/home/eryducom/realtime.erydu.com/admin` | `/admin` |
-| Media | `/home/eryducom/realtime.erydu.com/media` | `/media` (served by the web server) |
+| API | `/path/to/local/workspace/realtime.erydu.com/api` (`node server.js`, port 8080) | `https://realtime.erydu.com/api` |
+| Web | `/path/to/local/workspace/realtime.erydu.com/app` | `/app` |
+| Admin | `/path/to/local/workspace/realtime.erydu.com/admin` | `/admin` |
+| Media | `/path/to/local/workspace/realtime.erydu.com/media` | `/media` (served by the web server) |
 
 ## Deploy the API
 ```bash
-cd /home/eryducom/realtime.erydu.com/api
+cd /path/to/local/workspace/realtime.erydu.com/api
 mysqldump -u eryducom_daily -p eryducom_daily > ~/backups/pre-deploy-$(date +%F-%H%M).sql   # always first
 git fetch && git checkout <release-tag-or-main> && git pull
 npm ci --omit=dev          # Node >= 18 required (bcrypt 6)
@@ -22,10 +22,10 @@ There is **no process manager** today, so the API won't come back after a reboot
 
 ## Deploy the web / admin
 ```bash
-cd /home/eryducom/daybook-web && git pull && npm ci && npm run build && \
-  rm -rf /home/eryducom/realtime.erydu.com/app/assets/* && cp -r dist/* /home/eryducom/realtime.erydu.com/app/
-cd /home/eryducom/daybook-admin && git pull && npm ci && npm run build && \
-  rm -rf /home/eryducom/realtime.erydu.com/admin/assets/* && cp -r dist/* /home/eryducom/realtime.erydu.com/admin/
+cd /path/to/local/workspace/daybook-web && git pull && npm ci && npm run build && \
+  rm -rf /path/to/local/workspace/realtime.erydu.com/app/assets/* && cp -r dist/* /path/to/local/workspace/realtime.erydu.com/app/
+cd /path/to/local/workspace/daybook-admin && git pull && npm ci && npm run build && \
+  rm -rf /path/to/local/workspace/realtime.erydu.com/admin/assets/* && cp -r dist/* /path/to/local/workspace/realtime.erydu.com/admin/
 ```
 
 ## Deploy the app

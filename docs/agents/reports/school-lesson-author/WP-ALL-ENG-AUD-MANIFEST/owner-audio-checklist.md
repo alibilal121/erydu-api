@@ -14,12 +14,12 @@ The tool is installed outside the running API checkout. It uses the existing API
 Database reads run in one consistent READ ONLY transaction. It reads only curriculum tables; never learner submissions, progress or accounts.
 The output folder must be new; earlier reports are never overwritten. No --apply or database-write mode exists.
 
-Latest verified output: /home/eryducom/audio-check-20261004T114500Z/
+Latest verified output: /path/to/local/workspace/audio-check-20261004T114500Z/
 
 ## 2. Download the lists to your Mac
 Run in a local Mac terminal, not inside the server SSH session:
 ```sh
-scp -P 7822 -r eryducom@nl1-cl8-ats1.a2hosting.com:/home/eryducom/audio-check-20261004T114500Z ~/Downloads/
+scp -P 7822 -r eryducom@nl1-cl8-ats1.a2hosting.com:/path/to/local/workspace/audio-check-20261004T114500Z ~/Downloads/
 ```
 Open CSV files as UTF-8 to retain Arabic, accents and Asian scripts.
 - record-once.csv: one row per distinct target text + speech locale needing at least one recording slot. Start here.
@@ -49,7 +49,7 @@ No Plus subscription, free generation quota, licence or existing voice quality i
 Create a local folder named course-recordings. Inside it, use the locale folders and suggested MP3 filenames from the CSV.
 Then, from your Mac terminal:
 ```sh
-scp -P 7822 -r ./course-recordings eryducom@nl1-cl8-ats1.a2hosting.com:/home/eryducom/apps/erydu-api/public/uploads/audio/
+scp -P 7822 -r ./course-recordings eryducom@nl1-cl8-ats1.a2hosting.com:/path/to/local/workspace/apps/erydu-api/public/uploads/audio/
 ```
 The verified upload route stores audio under that public/uploads/audio folder and serves it through /api/uploads/audio.
 The URL for the example filename would be:

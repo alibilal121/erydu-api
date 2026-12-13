@@ -53,7 +53,7 @@ audit and replay result in #193. Run server source tests before application.
 
 Server branch suite: 23 suites, 192 tests passed. Applied code commit
 16cb8f9574ae4030f5608b107ede2c7bc8bff3a3. Exact backup directory:
-`/home/eryducom/backups/spanish-mobile-20261003T235116Z`.
+`/path/to/local/workspace/backups/spanish-mobile-20261003T235116Z`.
 Before exercise audit: 504 rows, 0 failures / 48 R8 unsupported-type warnings.
 Applied exactly 48 rows. After: 0 failures / 0 warnings; replay zero.
 Hash comparison preserved IDs, lesson links, questions, answers, hints, metadata,

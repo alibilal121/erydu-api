@@ -9,7 +9,7 @@ const admin = require('../middleware/admin');
 const router = express.Router();
 router.use(auth, admin);
 
-const HOME = '/home/eryducom';
+const HOME = '/path/to/local/workspace';
 const PATHS = new Map([
   ['youtube:candidates', `${HOME}/clip_candidates.txt`],
   ['youtube:verified', `${HOME}/clip_verified.txt`],

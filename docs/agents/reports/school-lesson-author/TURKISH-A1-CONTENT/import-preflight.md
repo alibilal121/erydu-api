@@ -23,7 +23,7 @@ node scripts/prepare-turkish-a1-rows.js docs/agents/reports/school-lesson-author
 ```
 Read-only database preflight requires the existing application's database module and its normal runtime configuration. Run from the application directory without printing or copying configuration:
 ```sh
-node /home/eryducom/turkish-a1-content-20261003/scripts/check-turkish-a1-import.js /home/eryducom/turkish-a1-content-20261003/docs/agents/reports/school-lesson-author/TURKISH-A1-CONTENT/turkish-a1-content.json /home/eryducom/apps/erydu-api/config/database.js
+node /path/to/local/workspace/turkish-a1-content-20261003/scripts/check-turkish-a1-import.js /path/to/local/workspace/turkish-a1-content-20261003/docs/agents/reports/school-lesson-author/TURKISH-A1-CONTENT/turkish-a1-content.json /path/to/local/workspace/apps/erydu-api/config/database.js
 ```
 Exit 2 means structural checks block importing; no writes occur. The prepared JSON is an intermediate artifact, not an executable importer.
 
@@ -43,4 +43,4 @@ Only the owner merges.
 
 The original preflight blocker above was resolved by applying the idempotent Arabic-example schema addition twice successfully. The transactional importer then loaded all 12 units, 48 lessons, 504 exercises, 187 vocabulary entries and 12 guidebooks. Read-back counts match. Every vocabulary item has an Arabic example translation; every guidebook has Arabic grammar and phrases. Exercise/vocabulary recording counts are both zero. The course is unpublished (is_published=0), available for Admin review. No existing course IDs or learner progress were modified.
 
-Backup: /home/eryducom/backups/turkish-draft-20261003T194623Z. The folder contains the original course/schema, an insert-ID manifest and matching metadata before correction. Independent review and full learner/app verification remain unverified. The API Arabic-example endpoint changes are pushed separately in PR #194 and have not been deployed because its live checkout has unrelated edits. Web missing-audio/Arabic-matching handling is deployed from commit 47a638e, with backup /home/eryducom/backups/web-empty-audio-20261003T195136Z.
+Backup: /path/to/local/workspace/backups/turkish-draft-20261003T194623Z. The folder contains the original course/schema, an insert-ID manifest and matching metadata before correction. Independent review and full learner/app verification remain unverified. The API Arabic-example endpoint changes are pushed separately in PR #194 and have not been deployed because its live checkout has unrelated edits. Web missing-audio/Arabic-matching handling is deployed from commit 47a638e, with backup /path/to/local/workspace/backups/web-empty-audio-20261003T195136Z.

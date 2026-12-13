@@ -11,6 +11,6 @@
 | Google reCAPTCHA | Bot protection on login/register | Admin → Integrations → reCAPTCHA | Currently fails open (lets requests through); audit note P1-24 |
 | YouTube (iframe) | "Hear it" clips (feature branch) | none | Clips don't play; the rest works |
 | Google Fonts | Nunito / Rubik | index.html | System font fallback |
-| ffmpeg (server binary) | Converts voice messages to .m4a | `/home/eryducom/bin/ffmpeg` | Voice uploads fail |
+| ffmpeg (server binary) | Converts voice messages to .m4a | `/path/to/local/workspace/bin/ffmpeg` | Voice uploads fail |
 
 Outbound calls to these services have no timeouts set (audit finding P1-26). A hanging provider can hold a request open.

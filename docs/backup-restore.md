@@ -4,7 +4,7 @@
 | What | Where | How often |
 |---|---|---|
 | Database | MariaDB `eryducom_daily` | Daily, plus before every deploy |
-| Uploaded media | `/home/eryducom/realtime.erydu.com/media` and `api/public/uploads` | Daily (rsync) |
+| Uploaded media | `/path/to/local/workspace/realtime.erydu.com/media` and `api/public/uploads` | Daily (rsync) |
 | Secrets | API `.env`, Firebase service-account JSON, Android upload keystore + `key.properties`, Apple keys | On change, offline (password manager) |
 
 ## Database backup

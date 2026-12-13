@@ -152,7 +152,7 @@ const workerLimiter = rateLimit({windowMs:60*1000,max:120,standardHeaders:true,l
 function workerAuth(req,res,next){
   let expected=process.env.OFFICE_WORKER_TOKEN;
   if(!expected){
-    try{expected=require('fs').readFileSync(require('path').join(process.env.HOME||'/home/eryducom','secure','erydu-worker-bridge-token'),'utf8').trim();}
+    try{expected=require('fs').readFileSync(require('path').join(process.env.HOME||'/path/to/local/workspace','secure','erydu-worker-bridge-token'),'utf8').trim();}
     catch(_){expected=null;}
   }
   if(!expected || expected.length<32)return res.status(503).json({error:'Worker bridge is not paired'});

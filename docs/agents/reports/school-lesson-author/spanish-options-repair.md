@@ -9,7 +9,7 @@ The existing live Spanish A1 course had 44 choice items whose authored answer wa
 - Repair only the two guarded email tiles to ana@example.com., matching the unchanged authored sentence.
 - Deterministically vary the repaired choices. No new question, answer, learner progress, course ID or exercise ID is written.
 
-Applied transactionally to 56 Spanish exercise rows. Backup: `/home/eryducom/backups/spanish-options-20261003T211226Z/spanish-options-before.json`.
+Applied transactionally to 56 Spanish exercise rows. Backup: `/path/to/local/workspace/backups/spanish-options-20261003T211226Z/spanish-options-before.json`.
 
 A second read-only repair check returned zero changes. The course remains published; this operation does not change publication status, recordings or guidebooks.
 

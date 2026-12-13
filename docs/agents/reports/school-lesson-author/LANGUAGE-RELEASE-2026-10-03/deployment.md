@@ -9,7 +9,7 @@ Nullable title-target/Arabic-support migrations and Spanish12-unit/48-lesson tit
 No exercise/vocabulary/guidebook content writes, new course inserts or course publication. No user/progress changes. No merges. Admin/Flutter not deployed.
 
 ## Backup / rollback
-Backup /home/eryducom/backups/language-release-20261003T130948: nonempty full database and six language-table dumps; tracked API source archive; previous API/web commits and branch names; previous web top-level files. No .env or keys copied; database dumps stayed on server and were not printed or committed.
+Backup /path/to/local/workspace/backups/language-release-20261003T130948: nonempty full database and six language-table dumps; tracked API source archive; previous API/web commits and branch names; previous web top-level files. No .env or keys copied; database dumps stayed on server and were not printed or committed.
 Rollback SQL accompanies migrations; added nullable columns remain. Runtime rollback uses previous API commit/dependencies/restart and previous web files/build. Full DB restore must not overwrite newer user data. Old assets retained; backup/live .htaccess compared equal. No DNS/domains changed.
 
 ## Actually checked

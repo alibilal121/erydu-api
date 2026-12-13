@@ -1,7 +1,7 @@
 # Language course audio quality — 2026-10-03
 
 ## Actual result
-Nine original audition recordings were generated through the connected Higgsfield ElevenLabs adapter: Arabic, Mandarin Chinese, British English, Spain Spanish, Turkish, French, German, Japanese and Korean. All nine completed and were downloaded to server staging at `/home/eryducom/language-audio-auditions-20261003/`. The set consumed 3.45 existing credits; remaining balance was 6.55. No subscription or trial was started.
+Nine original audition recordings were generated through the connected Higgsfield ElevenLabs adapter: Arabic, Mandarin Chinese, British English, Spain Spanish, Turkish, French, German, Japanese and Korean. All nine completed and were downloaded to server staging at `/path/to/local/workspace/language-audio-auditions-20261003/`. The set consumed 3.45 existing credits; remaining balance was 6.55. No subscription or trial was started.
 
 These are auditions, not completed course audio. No live course audio URLs, database rows, learner progress or existing media were changed. No merge was performed.
 

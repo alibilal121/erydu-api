@@ -23,7 +23,7 @@ All 12 Spanish guidebooks have English grammar text, none have Arabic grammar te
 - API integration of ENG-01 and ENG-02: target-title fields, Arabic exercise support, vocabulary/guidebook Arabic storage and reading, English fallback. API PR #194; 192 tests/23 suites passed on server Node22.
 - Web integration of ENG-01/02/12 based on the exact existing live commit: localized course title/lesson labels, target subtitles, guidebook reader, language-switch reload and RTL counters. daybook-web#22; reduced-thread direct Vite build passed. Existing live audio/lesson fixes preserved.
 - Nullable schema migrations and Spanish English-base/target-title conversion applied twice. Public API confirms 12 unit and 48 lesson Arabic/target titles. Old assets retained and .htaccess unchanged.
-- Backup: /home/eryducom/backups/language-release-20261003T130948. No merge performed.
+- Backup: /path/to/local/workspace/backups/language-release-20261003T130948. No merge performed.
 
 ## Remaining plan work
 | Work | Actual state |

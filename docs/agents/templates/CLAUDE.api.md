@@ -12,7 +12,7 @@ You own **erydu-api** (Node/Express + MariaDB). The web, admin and app clients d
 4. Accept old input names alongside new ones.
 
 ## Hard limits (you cannot, and must not try)
-- No `ssh`, `rsync`, `pm2`, deploys or restarts. Never touch `/home/eryducom/...`.
+- No `ssh`, `rsync`, `pm2`, deploys or restarts. Never touch `/path/to/local/workspace/...`.
 - No running migrations or `--apply` scripts. **Write** migrations as `migrations/YYYY-MM-DD-name.sql` in the PR; the owner runs them.
 - No DDL against any shared DB. Your DB user can't do it anyway.
 - Never commit `.env`, keys, cookies, dumps or real emails/passwords.

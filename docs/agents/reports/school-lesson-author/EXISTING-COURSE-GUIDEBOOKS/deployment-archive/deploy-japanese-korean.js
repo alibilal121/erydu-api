@@ -2,11 +2,11 @@
 const fs=require('fs');
 const {isDeepStrictEqual}=require('util');
 function equal(actual,expected){if(actual!==null&&typeof actual==='object'&&typeof expected==='string'){try{return isDeepStrictEqual(actual,JSON.parse(expected));}catch{return false;}}return String(actual)===String(expected);}
-process.chdir('/home/eryducom/apps/erydu-api');
-const db=require('/home/eryducom/apps/erydu-api/config/database');
+process.chdir('/path/to/local/workspace/apps/erydu-api');
+const db=require('/path/to/local/workspace/apps/erydu-api/config/database');
 const files=[
-'/home/eryducom/staging/language-20261004/japanese/docs/agents/reports/school-lesson-author/JAPANESE-N5-CONTENT/complete-beginner-draft.json',
-'/home/eryducom/staging/language-20261004/korean/docs/agents/reports/school-lesson-author/KOREAN-TOPIK1-CONTENT/complete-beginner-draft.json'];
+'/path/to/local/workspace/staging/language-20261004/japanese/docs/agents/reports/school-lesson-author/JAPANESE-N5-CONTENT/complete-beginner-draft.json',
+'/path/to/local/workspace/staging/language-20261004/korean/docs/agents/reports/school-lesson-author/KOREAN-TOPIK1-CONTENT/complete-beginner-draft.json'];
 const allowed={
 courses:['id','language','name','description','icon','level','is_published','name_ar','description_ar','language_ar','level_ar','name_target'],
 units:['id','course_id','title','description','order_number','vocab_count','title_ar','description_ar','title_target'],
@@ -41,7 +41,7 @@ const expected={courses:2,units:24,lessons:96,exercises:1008,vocabulary:514,guid
 for(const k of Object.keys(expected))if(rows[k].length!==expected[k])throw Error('Count mismatch '+k);
 async function main(){
  const conn=await db.getConnection();
- const backup='/home/eryducom/backups/japanese-korean-'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
+ const backup='/path/to/local/workspace/backups/japanese-korean-'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
  try{
  await conn.beginTransaction();
  for(const [table,items] of Object.entries(rows)){

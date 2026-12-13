@@ -15,7 +15,7 @@ Never commit `.env`. Rotate a value if it has ever been in git.
 | `FIREBASE_SERVICE_ACCOUNT_PATH`, `FIREBASE_PROJECT_ID` | yes (API won't start without the file) | Push notifications |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REDIRECT_URI` | for Google sign-in | Can also be set in admin → Integrations |
 | `APPLE_TEAM_ID`, `APPLE_SERVICE_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY`, `APPLE_REDIRECT_URI` | for Apple sign-in | Can also be set in admin → Integrations |
-| `MEDIA_ROOT` | no | Speaking uploads folder root (default `/home/eryducom/realtime.erydu.com/media`) |
+| `MEDIA_ROOT` | no | Speaking uploads folder root (default `/path/to/local/workspace/realtime.erydu.com/media`) |
 | `CLI_API_TOKEN` | no | Token for internal CLI scripts |
 | `JWT_SECRET_KEY`, `JWT_KEY` | legacy | Old fallbacks; not needed |
 

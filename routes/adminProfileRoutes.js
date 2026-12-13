@@ -63,7 +63,7 @@ router.post('/avatar', (req, res) => {
     }
     if (!ext) return res.status(400).json({ error: 'Use a PNG, JPEG, GIF or WebP image' });
     try {
-      const dir = '/home/eryducom/realtime.erydu.com/media/avatars';
+      const dir = '/path/to/local/workspace/realtime.erydu.com/media/avatars';
       await fs.mkdir(dir, { recursive: true });
       const name = req.user.userId + '-' + crypto.randomUUID() + ext;
       await fs.writeFile(path.join(dir, name), b, { flag: 'wx', mode: 0o644 });

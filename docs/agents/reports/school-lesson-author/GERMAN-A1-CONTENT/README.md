@@ -27,4 +27,4 @@ Row preparation and preflight are offline/read-only; the transactional importer 
 Audio handoff #199 must be expanded for German after review; the existing 918-recording queue does not include this draft.
 
 ## Import verification
-Imported as `german-a1` with publication off. Read-back verified 12 units, 48 lessons, 504 exercises, 187 vocabulary entries and 12 guidebooks. All 187 vocabulary entries have Arabic example translations and all 12 guides have Arabic grammar/phrases. Exercise and vocabulary recording counts are zero. Backup: /home/eryducom/backups/german-draft-20261003T203000Z/german-draft-before.json. No existing course IDs or learner progress were changed.
+Imported as `german-a1` with publication off. Read-back verified 12 units, 48 lessons, 504 exercises, 187 vocabulary entries and 12 guidebooks. All 187 vocabulary entries have Arabic example translations and all 12 guides have Arabic grammar/phrases. Exercise and vocabulary recording counts are zero. Backup: /path/to/local/workspace/backups/german-draft-20261003T203000Z/german-draft-before.json. No existing course IDs or learner progress were changed.

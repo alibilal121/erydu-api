@@ -21,7 +21,7 @@ An instruction in CLAUDE.md is context, not an enforced setting. Anything danger
 | An agent drops or alters tables | Agents get a MySQL user with **SELECT/INSERT/UPDATE/DELETE only** (no DROP/ALTER/CREATE). `GRANT SELECT, INSERT, UPDATE, DELETE ON eryducom_daily.* TO 'agent'@'…'` | You |
 | An agent runs a migration | Migrations are **files in a PR** (`migrations/YYYY-MM-DD-*.sql`). **You** review them and run `npm run migrate` | You |
 | Data loss | `mysqldump … > ~/backups/pre-<task>-$(date +%F-%H%M).sql` **before every migration**, bulk script or deploy | You |
-| An agent edits the live app folder | Agents only work in **their own clone** (local or cloud), never in `/home/eryducom/realtime.erydu.com/*`. A deploy is `git pull` + restart, done by you | You |
+| An agent edits the live app folder | Agents only work in **their own clone** (local or cloud), never in `/path/to/local/workspace/realtime.erydu.com/*`. A deploy is `git pull` + restart, done by you | You |
 | Deploy, restart, rsync, bulk run | **Nothing ships without your OK.** In Claude Code, add a **PreToolUse hook** that blocks `ssh`, `rsync`, `pm2`, `mysql` (write), `npm run migrate` and `scripts/*--apply` unless you approve | You |
 | Secrets leak into git | `.env`, the DB password, the YouTube cookies file, Firebase JSON, keystores: **gitignored**, plus a pre-commit secret scan (`gitleaks` or the scan script from the audit) | You |
 
