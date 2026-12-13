@@ -29,13 +29,19 @@ Identity, courses, school learning, practice, progress, community, rewards, paym
 
 [Educational content and public distribution policy](docs/public-release/EDUCATIONAL-CONTENT-POLICY.md). Preserve the original curriculum and learning materials while excluding personal and production data.
 
+## Project handoff
+
+The original maintainer has decided to discontinue active official development and share the eligible original code for community reuse. The live demonstration may be discontinued. Public release preparation is not complete; the original history remains private.
+
+[Installation and AI-assisted setup](docs/public-release/INSTALLATION.md) · [Instructions for AI coding agents](AGENTS.md)
+
 ## Local development
 
 Install Node.js and MySQL; run `npm ci`, copy `.env.example` to `.env`, configure test-only secrets and a local database. Review migrations before `npm run migrate`; run `npm run dev` and `npm test`.
 
 Never use production credentials or learner data. These are preliminary instructions; a clean end-to-end installation has not yet been verified.
 
-## What's next?
+## Community opportunities (not an official development commitment)
 
 Improve games, language and school coverage, scientific simulations, accessibility and testing. See the [roadmap](docs/public-release/FEATURES-AND-ROADMAP.md) and [publication checklist](docs/public-release/PUBLICATION-CHECKLIST.md).
 
