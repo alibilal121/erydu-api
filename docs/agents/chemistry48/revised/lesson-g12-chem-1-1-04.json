@@ -1,0 +1,692 @@
+{
+  "id": "lesson-g12-chem-1-1-04",
+  "unit_id": "unit-g12-chem-1-1",
+  "code": "ch1-04",
+  "title_ar": "الحرارة",
+  "estimated_minutes": 25,
+  "rank_order": 4,
+  "content": {
+    "version": 1,
+    "blocks": [
+      {
+        "id": "chem-p8",
+        "type": "paragraph",
+        "props": {
+          "sourcePdfPage": 8,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><section class=\"native-block qa-native ci5a9727c191a7\"><div class=\"qa-top\"><b>@@CHEM_TEXT_0@@</b><small></small></div><h2 class=\"question-band\">@@CHEM_TEXT_1@@</h2><div class=\"qa-answer\"><ol class=\"numbered\"><li>@@CHEM_TEXT_2@@</li><li>@@CHEM_TEXT_3@@</li><li>@@CHEM_TEXT_4@@</li></ol></div></section><header class=\"topic-title cidf5444db2e48\"><img src=\"https://erydu.com/books/chemistry-g12-part1-2027/assets/einstein-heading.png\" alt=\"\"><h1>@@CHEM_TEXT_5@@</h1><span dir=\"ltr\">@@CHEM_TEXT_6@@</span></header><section class=\"native-block  ci5724747da578\"><p>@@CHEM_TEXT_7@@<span class=\"green-ink\">@@CHEM_TEXT_8@@</span>@@CHEM_TEXT_9@@</p></section><section class=\"definition ci6c7a5b228d18\"><h2>@@CHEM_TEXT_10@@</h2><p>@@CHEM_TEXT_11@@</p></section><div class=\"portrait ci446ef22c8c1d\"><img src=\"https://erydu.com/books/chemistry-g12-part1-2027/assets/einstein.png\" alt=\"رسم أينشتاين الأصلي\"></div><section class=\"native-block  ci6571918e33a3\"><div class=\"heat-relations\"><div><p>@@CHEM_TEXT_12@@</p><p>@@CHEM_TEXT_13@@</p><p>@@CHEM_TEXT_14@@</p><p>@@CHEM_TEXT_15@@</p><p>@@CHEM_TEXT_16@@</p></div><div class=\"equations\" dir=\"ltr\"><p>@@CHEM_TEXT_17@@<span class=\"chem-sub\">@@CHEM_TEXT_18@@</span>@@CHEM_TEXT_19@@<span class=\"chem-sub\">@@CHEM_TEXT_20@@</span><small>@@CHEM_TEXT_21@@<span class=\"chem-sub\">@@CHEM_TEXT_22@@</span>@@CHEM_TEXT_23@@<br>@@CHEM_TEXT_24@@<span class=\"chem-sub\">@@CHEM_TEXT_25@@</span>@@CHEM_TEXT_26@@</small></p><p><b>@@CHEM_TEXT_27@@</b>@@CHEM_TEXT_28@@<br><b>@@CHEM_TEXT_29@@</b>@@CHEM_TEXT_30@@<br><b>@@CHEM_TEXT_31@@</b>@@CHEM_TEXT_32@@<br><b>@@CHEM_TEXT_33@@</b>@@CHEM_TEXT_34@@<span class=\"chem-sub\">@@CHEM_TEXT_35@@</span>@@CHEM_TEXT_36@@<span class=\"chem-sub\">@@CHEM_TEXT_37@@</span>@@CHEM_TEXT_38@@<span class=\"chem-sub\">@@CHEM_TEXT_39@@</span>@@CHEM_TEXT_40@@<span class=\"chem-sub\">@@CHEM_TEXT_41@@</span></p></div></div></section></article>",
+          "chemistryTexts": [
+            {
+              "text": "س/",
+              "kind": "text"
+            },
+            {
+              "text": "عدد انواع النظام مع ذكر مثال لكل نوع؟",
+              "kind": "heading"
+            },
+            {
+              "text": "النظام المفتوح مثل اناء معدني مفتوح يحوي ماء مغلي.",
+              "kind": "text"
+            },
+            {
+              "text": "النظام المغلق مثل اناء معدني مغلق يحوي ماء مغلي.",
+              "kind": "text"
+            },
+            {
+              "text": "النظام المعزول مثل الثرموس.",
+              "kind": "text"
+            },
+            {
+              "text": "الحرارة",
+              "kind": "heading"
+            },
+            {
+              "text": "(1 - 4)",
+              "kind": "text"
+            },
+            {
+              "text": "هي شكل من أشكال الطاقة ويرمز لها بالرمز ",
+              "kind": "text"
+            },
+            {
+              "text": "(q)",
+              "kind": "text"
+            },
+            {
+              "text": " وتقاس بالجول وهي تمثل انتقال الطاقة الحرارية من جسم الى آخر.",
+              "kind": "text"
+            },
+            {
+              "text": "درجة الحرارة:",
+              "kind": "heading"
+            },
+            {
+              "text": "هي مقياس الطاقة الحرارية يرمز لها بالرمز T وتقاس بـ °C",
+              "kind": "text"
+            },
+            {
+              "text": "بما ان التناسب بين الحرارة (q) والتغير في درجة الحرارة ΔT طردي",
+              "kind": "text"
+            },
+            {
+              "text": "يحول التناسب الى مساواة بضرب ΔT × ثابت التناسب.",
+              "kind": "text"
+            },
+            {
+              "text": "ثابت التناسب يدعى السعة الحرارية C",
+              "kind": "text"
+            },
+            {
+              "text": "ترتبط السعة الحرارية بالحرارة النوعية ς بالعلاقة",
+              "kind": "text"
+            },
+            {
+              "text": "نعوض معادلة 3 في معادلة 2 ونحصل على",
+              "kind": "text"
+            },
+            {
+              "text": "ΔT = T",
+              "kind": "text"
+            },
+            {
+              "text": "f",
+              "kind": "text"
+            },
+            {
+              "text": " − T",
+              "kind": "text"
+            },
+            {
+              "text": "i",
+              "kind": "text"
+            },
+            {
+              "text": "T",
+              "kind": "text"
+            },
+            {
+              "text": "f",
+              "kind": "text"
+            },
+            {
+              "text": " = الحرارة النهائية",
+              "kind": "text"
+            },
+            {
+              "text": "T",
+              "kind": "text"
+            },
+            {
+              "text": "i",
+              "kind": "text"
+            },
+            {
+              "text": " = الحرارة الابتدائية",
+              "kind": "text"
+            },
+            {
+              "text": "1)",
+              "kind": "text"
+            },
+            {
+              "text": " q ∝ ΔT",
+              "kind": "text"
+            },
+            {
+              "text": "2)",
+              "kind": "text"
+            },
+            {
+              "text": " q = C × ΔT",
+              "kind": "text"
+            },
+            {
+              "text": "3)",
+              "kind": "text"
+            },
+            {
+              "text": " C = ς × m",
+              "kind": "text"
+            },
+            {
+              "text": "4)",
+              "kind": "text"
+            },
+            {
+              "text": " q",
+              "kind": "text"
+            },
+            {
+              "text": "(J)",
+              "kind": "text"
+            },
+            {
+              "text": " = ς",
+              "kind": "text"
+            },
+            {
+              "text": "(J/g.°C)",
+              "kind": "text"
+            },
+            {
+              "text": " × m",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " × ΔT",
+              "kind": "text"
+            },
+            {
+              "text": "(°C)",
+              "kind": "text"
+            }
+          ]
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "الحرارة\nسؤال تمهيدي: لماذا ترتفع درجة حرارة ملعقة معدنية إذا تُرك طرفها في سائل ساخن؟ وما الذي ينتقل من السائل إلى الملعقة؟\n\nأهداف التعلم\nبعد دراسة هذا الدرس، يتوقع منك أن تكون قادراً على:\n1. التمييز بين الحرارة ودرجة الحرارة.\n2. تصنيف النظام إلى مفتوح أو مغلق أو معزول.\n3. تعريف السعة الحرارية والحرارة النوعية وكتابة العلاقة بينهما.\n4. حساب كمية الحرارة أو الكتلة أو الحرارة النوعية أو درجة الحرارة النهائية باستخدام العلاقات المناسبة.\n5. تفسير إشارة كمية الحرارة وتحويل الجول إلى كيلوجول.\n\nأولاً: النظام ومحيطه\nالنظام هو الجزء الذي نختاره للدراسة، أما المحيط فهو كل ما يحيط بالنظام ويمكن أن يتبادل معه الطاقة أو المادة.\n• النظام المفتوح: يتبادل المادة والطاقة مع المحيط؛ مثال: قدر ماء مكشوف يتبخر منه الماء ويمكن أن تنتقل إليه الحرارة.\n• النظام المغلق: يتبادل الطاقة ولا يتبادل المادة عبر حدوده؛ مثال تقريبي: قارورة محكمة الإغلاق يمكن أن تسخن أو تبرد من الخارج.\n• النظام المعزول: لا يتبادل المادة ولا الطاقة مع المحيط. الثرموس الجيد يقارب هذا النموذج، لكنه ليس عزلاً مثالياً في الواقع.\n\nتحقق سريع: صنّف قارورة ماء محكمة الإغلاق موضوعة في غرفة. الإجابة: نظام مغلق؛ لأن المادة لا تعبر حدودها، بينما يمكن أن تنتقل الطاقة الحرارية عبر جدارها.\n\nثانياً: الحرارة ودرجة الحرارة\nالحرارة ويرمز لها بـ q هي طاقة تنتقل بين جسمين أو نظام ومحيطه بسبب اختلاف درجة الحرارة. تنتقل تلقائياً من الأعلى درجة حرارة إلى الأقل، وتقاس في النظام الدولي بالجول (J). لا نقول إن الجسم «يخزن حرارة»؛ بل يمتلك طاقة داخلية، وتسمى الطاقة المنتقلة بسبب فرق درجة الحرارة حرارة.\nدرجة الحرارة ويرمز لها بـ T هي مقياس يصف الحالة الحرارية للجسم ويرتبط بمتوسط الطاقة الحركية لجسيماته. تقاس في هذا الدرس بالدرجة السيليزية (°C). الحرارة ودرجة الحرارة كميتان مختلفتان: قد تنتقل كمية حرارة كبيرة إلى جسم ذي كتلة كبيرة مع تغير صغير في درجة حرارته.\n\nالتغير في درجة الحرارة:\nΔT = T_f − T_i\nحيث T_f درجة الحرارة النهائية وT_i درجة الحرارة الابتدائية. عند حساب فرق درجتي حرارة، يكون مقدار الفرق العددي نفسه سواء عبّرنا عنه بالدرجة السيليزية أو بالكلفن.\n\nثالثاً: السعة الحرارية والحرارة النوعية\nالسعة الحرارية (C): كمية الحرارة اللازمة لرفع درجة حرارة الجسم كله درجة سيليزية واحدة. وحدتها J/°C.\nالحرارة النوعية (يرمز لها في المصدر بـ ς): كمية الحرارة اللازمة لرفع درجة حرارة غرام واحد من المادة درجة سيليزية واحدة. وحدتها J/(g·°C). وهي خاصية للمادة عند شروط محددة، بينما تعتمد السعة الحرارية للجسم على مادته وكتلته.\n\nالعلاقة بينهما:\nC = ς × m\nحيث m كتلة الجسم بالغرام (g).\n\nعندما تكون السعة الحرارية معطاة:\nq = C × ΔT\nوعندما تكون الحرارة النوعية والكتلة معطاتين:\nq = ς × m × ΔT\n\nمن العلاقة الثانية نلاحظ أن كمية الحرارة تتناسب طردياً مع كتلة الجسم والحرارة النوعية ومقدار التغير في درجة الحرارة، ما دامت بقية العوامل ثابتة."
+          }
+        ]
+      },
+      {
+        "id": "chem-p9",
+        "type": "paragraph",
+        "props": {
+          "sourcePdfPage": 9,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><section class=\"definition ci7d9bae7514b5\"><small class=\"exam-ref\">@@CHEM_TEXT_0@@</small><h2>@@CHEM_TEXT_1@@</h2><p>@@CHEM_TEXT_2@@<span class=\"red\">@@CHEM_TEXT_3@@</span>@@CHEM_TEXT_4@@<span class=\"red\">@@CHEM_TEXT_5@@</span>@@CHEM_TEXT_6@@<span class=\"red\">@@CHEM_TEXT_7@@</span>@@CHEM_TEXT_8@@<span class=\"red chem-bdi\">@@CHEM_TEXT_9@@</span></p></section><div class=\"portrait cia06f998bca30\"><img src=\"https://erydu.com/books/chemistry-g12-part1-2027/assets/einstein.png\" alt=\"رسم أينشتاين الأصلي\"></div><section class=\"definition ci456e00e45681\"><small class=\"exam-ref\">@@CHEM_TEXT_10@@</small><h2>@@CHEM_TEXT_11@@</h2><p>@@CHEM_TEXT_12@@<span class=\"red\">@@CHEM_TEXT_13@@</span>@@CHEM_TEXT_14@@<span class=\"red chem-bdi\">@@CHEM_TEXT_15@@</span></p></section><div class=\"portrait ci01905e1bd663\"><img src=\"https://erydu.com/books/chemistry-g12-part1-2027/assets/einstein.png\" alt=\"رسم أينشتاين الأصلي\"></div><section class=\"native-block  cid85f0604cd32\"><aside class=\"notes\"><h2>@@CHEM_TEXT_16@@</h2><header>@@CHEM_TEXT_17@@</header><div><b class=\"circle-num\">@@CHEM_TEXT_18@@</b> <span class=\"chem-bdi\">@@CHEM_TEXT_19@@</span>@@CHEM_TEXT_20@@</div><div><b class=\"circle-num\">@@CHEM_TEXT_21@@</b> <span class=\"chem-bdi\">@@CHEM_TEXT_22@@</span>@@CHEM_TEXT_23@@</div><div><b class=\"circle-num\">@@CHEM_TEXT_24@@</b> <span class=\"chem-bdi\">@@CHEM_TEXT_25@@</span>@@CHEM_TEXT_26@@</div></aside></section><section class=\"native-block  ci70287491b1cf\"><div class=\"two-columns\"><section><h2 class=\"question-band\">@@CHEM_TEXT_27@@<small>@@CHEM_TEXT_28@@</small></h2><div class=\"pink-box\">@@CHEM_TEXT_29@@</div><h3 class=\"answer-label\">@@CHEM_TEXT_30@@</h3><p class=\"purple\">@@CHEM_TEXT_31@@</p><div class=\"math\" dir=\"ltr\">@@CHEM_TEXT_32@@<span class=\"chem-sub\">@@CHEM_TEXT_33@@</span>@@CHEM_TEXT_34@@<span class=\"chem-sub\">@@CHEM_TEXT_35@@</span>@@CHEM_TEXT_36@@<br>@@CHEM_TEXT_37@@<span class=\"chem-sub\">@@CHEM_TEXT_38@@</span>@@CHEM_TEXT_39@@<span class=\"chem-sub\">@@CHEM_TEXT_40@@</span>@@CHEM_TEXT_41@@<span class=\"chem-sub\">@@CHEM_TEXT_42@@</span>@@CHEM_TEXT_43@@<span class=\"chem-sub\">@@CHEM_TEXT_44@@</span><br>@@CHEM_TEXT_45@@<span class=\"chem-sub\">@@CHEM_TEXT_46@@</span>@@CHEM_TEXT_47@@<br>@@CHEM_TEXT_48@@<span class=\"chem-sub\">@@CHEM_TEXT_49@@</span>@@CHEM_TEXT_50@@</div><p class=\"purple\">@@CHEM_TEXT_51@@</p></section><section><h2 class=\"question-band\">@@CHEM_TEXT_52@@</h2><div class=\"pink-box\">@@CHEM_TEXT_53@@</div><h3 class=\"answer-label\">@@CHEM_TEXT_54@@</h3><p class=\"purple\">@@CHEM_TEXT_55@@</p><div class=\"math\" dir=\"ltr\">@@CHEM_TEXT_56@@<span class=\"chem-sub\">@@CHEM_TEXT_57@@</span>@@CHEM_TEXT_58@@<span class=\"chem-sub\">@@CHEM_TEXT_59@@</span>@@CHEM_TEXT_60@@<br>@@CHEM_TEXT_61@@<br>@@CHEM_TEXT_62@@<br>@@CHEM_TEXT_63@@<br>@@CHEM_TEXT_64@@</div></section></div></section></article>",
+          "chemistryTexts": [
+            {
+              "text": "2015 ت • 2018 ت",
+              "kind": "text"
+            },
+            {
+              "text": "السعة الحرارية",
+              "kind": "heading"
+            },
+            {
+              "text": "هي كمية الحرارة اللازمة لرفع درجة حرارة كتلة ",
+              "kind": "text"
+            },
+            {
+              "text": "(m)",
+              "kind": "text"
+            },
+            {
+              "text": " مقدرة بالغرام ",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " من اي مادة درجة سيليزية واحدة ويرمز لها بالرمز ",
+              "kind": "text"
+            },
+            {
+              "text": "(C)",
+              "kind": "text"
+            },
+            {
+              "text": " ووحداتها ",
+              "kind": "text"
+            },
+            {
+              "text": "J/°C",
+              "kind": "text"
+            },
+            {
+              "text": "2014/د1 • 2018/ت",
+              "kind": "text"
+            },
+            {
+              "text": "الحرارة النوعية",
+              "kind": "heading"
+            },
+            {
+              "text": "هي كمية الحرارة اللازمة لرفع درجة حرارة غرام واحد من اي مادة درجة سيليزية واحدة ويرمز لها بالرمز ",
+              "kind": "text"
+            },
+            {
+              "text": "(ς)",
+              "kind": "text"
+            },
+            {
+              "text": " ووحداتها ",
+              "kind": "text"
+            },
+            {
+              "text": "J/g.°C",
+              "kind": "text"
+            },
+            {
+              "text": "ملاحظات",
+              "kind": "heading"
+            },
+            {
+              "text": "خاصة لمسائل (q) الحرارة المنبعثة او الناتجة او المتحررة نستخدم القوانين",
+              "kind": "text"
+            },
+            {
+              "text": "1",
+              "kind": "text"
+            },
+            {
+              "text": "q = C × ΔT",
+              "kind": "text"
+            },
+            {
+              "text": " اذا اعطى او طلب السعة الحرارية = C",
+              "kind": "text"
+            },
+            {
+              "text": "2",
+              "kind": "text"
+            },
+            {
+              "text": "q = ς × m × ΔT",
+              "kind": "text"
+            },
+            {
+              "text": " اذا اعطى او طلب حرارة نوعية = ς",
+              "kind": "text"
+            },
+            {
+              "text": "3",
+              "kind": "text"
+            },
+            {
+              "text": "C = ς × m",
+              "kind": "text"
+            },
+            {
+              "text": " اذا اعطى حرارة نوعية وطلب سعة حرارية او بالعكس",
+              "kind": "text"
+            },
+            {
+              "text": "مثـ (1-1) حال ",
+              "kind": "heading"
+            },
+            {
+              "text": "ت 2018",
+              "kind": "heading"
+            },
+            {
+              "text": "ما مقدار الحرارة الناتجة من تسخين قطعة من الحديد كتلتها 870 g من 5°C الى 95°C؟ علماً ان الحرارة النوعية للحديد 0.45 J/g.°C.",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "heading"
+            },
+            {
+              "text": "بما انه اعطى حرارة نوعية نستخدم القانون:",
+              "kind": "text"
+            },
+            {
+              "text": "ΔT = T",
+              "kind": "text"
+            },
+            {
+              "text": "f",
+              "kind": "text"
+            },
+            {
+              "text": " − T",
+              "kind": "text"
+            },
+            {
+              "text": "i",
+              "kind": "text"
+            },
+            {
+              "text": " = 95 − 5 = 90°C",
+              "kind": "text"
+            },
+            {
+              "text": "q",
+              "kind": "text"
+            },
+            {
+              "text": "(J)",
+              "kind": "text"
+            },
+            {
+              "text": " = ς",
+              "kind": "text"
+            },
+            {
+              "text": "(J/g.°C)",
+              "kind": "text"
+            },
+            {
+              "text": " × m",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " × ΔT",
+              "kind": "text"
+            },
+            {
+              "text": "(°C)",
+              "kind": "text"
+            },
+            {
+              "text": "q",
+              "kind": "text"
+            },
+            {
+              "text": "(J)",
+              "kind": "text"
+            },
+            {
+              "text": " = 0.45 × 870 × 90",
+              "kind": "text"
+            },
+            {
+              "text": "q",
+              "kind": "text"
+            },
+            {
+              "text": "(J)",
+              "kind": "text"
+            },
+            {
+              "text": " = 35235(J)",
+              "kind": "text"
+            },
+            {
+              "text": "إذا طلب الحرارة بالكيلو جول KJ نقسم على 1000",
+              "kind": "text"
+            },
+            {
+              "text": "تمـ (1-1) حال",
+              "kind": "heading"
+            },
+            {
+              "text": "تغيرت درجة حرارة قطعة من المغنيسيوم كتلتها 10(g) من 25°C الى 45°C مع اكتساب حرارة 205J احسب الحرارة النوعية لقطعة المغنيسيوم؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "heading"
+            },
+            {
+              "text": "بما انه طلب حرارة نوعية نستخدم القانون:",
+              "kind": "text"
+            },
+            {
+              "text": "ΔT = T",
+              "kind": "text"
+            },
+            {
+              "text": "f",
+              "kind": "text"
+            },
+            {
+              "text": " − T",
+              "kind": "text"
+            },
+            {
+              "text": "i",
+              "kind": "text"
+            },
+            {
+              "text": " = 45 − 25 = 20°C",
+              "kind": "text"
+            },
+            {
+              "text": "q = ς × m × ΔT",
+              "kind": "text"
+            },
+            {
+              "text": "205 = ς × 10 × 20",
+              "kind": "text"
+            },
+            {
+              "text": "ς = 205 / (10 × 20)",
+              "kind": "text"
+            },
+            {
+              "text": "ς = 1.025 J/g.°C",
+              "kind": "text"
+            }
+          ]
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "رابعاً: إشارة الحرارة وتحويل الوحدات\nوفق اصطلاح الإشارة المستخدم في هذا الدرس:\n• إذا امتص النظام حرارة، تكون q موجبة وΔT موجبة عادةً عند التسخين دون تغير طور.\n• إذا فقد النظام حرارة، تكون q سالبة وΔT سالبة عادةً عند التبريد دون تغير طور.\n• الإشارة السالبة لا تعني أن مقدار الطاقة سالب؛ بل تحدد اتجاه انتقالها بالنسبة إلى النظام المختار.\nللتحويل من الجول إلى الكيلوجول نقسم على 1000:\n1 kJ = 1000 J.\n\nخطوات حل المسائل\n1. اكتب المعطيات والمطلوب مع الوحدات.\n2. احسب ΔT = T_f − T_i مع مراعاة ترتيب النهائي ناقص الابتدائي.\n3. اختر العلاقة التي تتضمن المقدار المطلوب والمعطيات المتاحة.\n4. عوّض بالقيم مع وحداتها، ثم احسب.\n5. افحص الإشارة ومعقولية النتيجة، وحوّل إلى kJ إذا طُلب ذلك.\n\nمثال محلول 1: تسخين الحديد\nقطعة حديد كتلتها 870 g سُخنت من 5°C إلى 95°C، وكانت حرارتها النوعية 0.45 J/(g·°C). احسب الحرارة الممتصة.\nالمعطيات: m = 870 g، وT_i = 5°C، وT_f = 95°C، وς = 0.45 J/(g·°C).\nالمطلوب: q.\nأولاً: ΔT = 95 − 5 = 90°C.\nالقانون: q = ς × m × ΔT.\nالتعويض: q = 0.45 × 870 × 90 = 35235 J.\nإذن الحرارة الممتصة = 35235 J = 35.235 kJ. الإشارة موجبة لأن الحديد اكتسب حرارة.\n\nمثال محلول 2: إيجاد الحرارة النوعية للمغنيسيوم\nكتلة قطعة مغنيسيوم 10 g، ارتفعت درجة حرارتها من 25°C إلى 45°C بعد امتصاص 205 J. احسب حرارتها النوعية.\nالمعطيات: q = 205 J، وm = 10 g، وT_i = 25°C، وT_f = 45°C.\nΔT = 45 − 25 = 20°C.\nمن q = ς × m × ΔT:\nς = q ÷ (m × ΔT) = 205 ÷ (10 × 20) = 1.025 J/(g·°C).\nالتحقق: 1.025 × 10 × 20 = 205 J، فتتفق النتيجة مع الحرارة المعطاة.\n\nمثال محلول 3: إيجاد الحرارة النوعية للفضة\nقطعة فضة كتلتها 360 g وسعتها الحرارية 86 J/°C. احسب حرارتها النوعية.\nمن C = ς × m:\nς = C ÷ m = 86 ÷ 360 = 0.2389 J/(g·°C) ≈ 0.24 J/(g·°C).\nقُرّبت النتيجة إلى رقمين معنويين بما يتفق مع دقة المعطيات."
+          }
+        ]
+      },
+      {
+        "id": "chem-p10",
+        "type": "paragraph",
+        "props": {
+          "sourcePdfPage": 10,
+          "chemistryRole": "sourcePage",
+          "chemistryTemplate": "<article class=\"paper continued-page\"><section class=\"native-block  ci6d03be9f17e0\"><div class=\"two-columns\"><section><h2 class=\"question-band\">@@CHEM_TEXT_0@@</h2><div class=\"pink-box\">@@CHEM_TEXT_1@@</div><h3 class=\"answer-label\">@@CHEM_TEXT_2@@</h3><p class=\"purple\">@@CHEM_TEXT_3@@</p><div class=\"math\" dir=\"ltr\">@@CHEM_TEXT_4@@<span class=\"chem-sub\">@@CHEM_TEXT_5@@</span>@@CHEM_TEXT_6@@<span class=\"chem-sub\">@@CHEM_TEXT_7@@</span>@@CHEM_TEXT_8@@<span class=\"chem-sub\">@@CHEM_TEXT_9@@</span><br>@@CHEM_TEXT_10@@<br>@@CHEM_TEXT_11@@</div></section><section><h2 class=\"question-band\">@@CHEM_TEXT_12@@</h2><div class=\"pink-box\">@@CHEM_TEXT_13@@</div><h3 class=\"answer-label\">@@CHEM_TEXT_14@@</h3><div class=\"math\" dir=\"ltr\">@@CHEM_TEXT_15@@<span class=\"chem-sub\">@@CHEM_TEXT_16@@</span>@@CHEM_TEXT_17@@<span class=\"chem-sub\">@@CHEM_TEXT_18@@</span><br>@@CHEM_TEXT_19@@<br>@@CHEM_TEXT_20@@<br>@@CHEM_TEXT_21@@<br>@@CHEM_TEXT_22@@<br>@@CHEM_TEXT_23@@<span class=\"chem-sub\">@@CHEM_TEXT_24@@</span>@@CHEM_TEXT_25@@</div></section></div></section><section class=\"native-block qa-native ci554b3d6e2f4b\"><div class=\"qa-top\"><b>@@CHEM_TEXT_26@@</b><small>@@CHEM_TEXT_27@@</small></div><h2 class=\"question-band\">@@CHEM_TEXT_28@@</h2><div class=\"qa-answer\"><em>@@CHEM_TEXT_29@@</em>@@CHEM_TEXT_30@@</div></section><section class=\"native-block  cid7dc35f2b9b1\"><h2 class=\"question-band\">@@CHEM_TEXT_31@@</h2></section><section class=\"native-block  cic534a36f7d13\"><h2 class=\"question-band\">@@CHEM_TEXT_32@@</h2><small class=\"chem-exam\">@@CHEM_TEXT_49@@</small><div class=\"math\" dir=\"ltr\">@@CHEM_TEXT_33@@<span class=\"chem-sub\">@@CHEM_TEXT_34@@</span>@@CHEM_TEXT_35@@<span class=\"chem-sub\">@@CHEM_TEXT_36@@</span>@@CHEM_TEXT_37@@<span class=\"chem-sub\">@@CHEM_TEXT_38@@</span>@@CHEM_TEXT_39@@<span class=\"chem-sub\">@@CHEM_TEXT_40@@</span><br>@@CHEM_TEXT_41@@<br>@@CHEM_TEXT_42@@<br>@@CHEM_TEXT_48@@<br>@@CHEM_TEXT_43@@<span class=\"chem-sub\">@@CHEM_TEXT_44@@</span>@@CHEM_TEXT_45@@<span class=\"chem-sub\">@@CHEM_TEXT_46@@</span>@@CHEM_TEXT_47@@</div></section></article>",
+          "chemistryTexts": [
+            {
+              "text": "سؤال (1-9)",
+              "kind": "heading"
+            },
+            {
+              "text": "قطعة من الفضة كتلتها 360 g وسعتها الحرارية 86 J/°C احسب حرارتها النوعية؟",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "heading"
+            },
+            {
+              "text": "العلاقة بين السعة الحرارية والحرارة النوعية هي",
+              "kind": "text"
+            },
+            {
+              "text": "C",
+              "kind": "text"
+            },
+            {
+              "text": "(J/°C)",
+              "kind": "text"
+            },
+            {
+              "text": " = ς",
+              "kind": "text"
+            },
+            {
+              "text": "(J/g.°C)",
+              "kind": "text"
+            },
+            {
+              "text": " × m",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": "86 = ς × 360",
+              "kind": "text"
+            },
+            {
+              "text": "ς = 86 / 360 = 0.24 (J/g.°C)",
+              "kind": "text"
+            },
+            {
+              "text": "سؤال (1-3)",
+              "kind": "heading"
+            },
+            {
+              "text": "احسب كمية الحرارة المنبعثة بوحدة KJ من 350 g من الزئبق عند تبريدها من 77°C الى 12°C علماً ان الحرارة النوعية للزئبق 0.14 J/g.°C",
+              "kind": "text"
+            },
+            {
+              "text": "الجواب",
+              "kind": "heading"
+            },
+            {
+              "text": "ΔT = T",
+              "kind": "text"
+            },
+            {
+              "text": "f",
+              "kind": "text"
+            },
+            {
+              "text": " − T",
+              "kind": "text"
+            },
+            {
+              "text": "i",
+              "kind": "text"
+            },
+            {
+              "text": "ΔT = 12 − 77 = −65°C",
+              "kind": "text"
+            },
+            {
+              "text": "q = ς × m × ΔT",
+              "kind": "text"
+            },
+            {
+              "text": "q = 0.14 × 350 × (−65)",
+              "kind": "text"
+            },
+            {
+              "text": "q = −3185 J",
+              "kind": "text"
+            },
+            {
+              "text": "q",
+              "kind": "text"
+            },
+            {
+              "text": "(KJ)",
+              "kind": "text"
+            },
+            {
+              "text": " = −3185 / 1000 = −3.185 KJ",
+              "kind": "text"
+            },
+            {
+              "text": "س/",
+              "kind": "text"
+            },
+            {
+              "text": "واجب",
+              "kind": "text"
+            },
+            {
+              "text": "قطعة من النحاس كتلتها (6 g) سخنت من 21°C الى 124°C احسب كمية الحرارة بوحدة الكيلو جول KJ اذا علمت ان الحرارة النوعية للنحاس 0.39 (J/g.°C)",
+              "kind": "heading"
+            },
+            {
+              "text": "ج/",
+              "kind": "text"
+            },
+            {
+              "text": " 0.24 KJ",
+              "kind": "text"
+            },
+            {
+              "text": "س/ (1-11) اذا تم رفع درجة حرارة 34 g من الايثانول من 25°C الى 79°C احسب الحرارة الممتصة بواسطة الايثانول علماً ان الحرارة النوعية للايثانول 2.44 (J/g.°C).",
+              "kind": "heading"
+            },
+            {
+              "text": "س/ (1-12) (4.5 g) من حبيبات الذهب امتصت 276 J عند تسخينها فإذا علمت ان الحرارة الابتدائية 25°C احسب الحرارة النهائية التي سخنت اليها علماً ان الحرارة النوعية للذهب 0.13 J/g.°C؟",
+              "kind": "heading"
+            },
+            {
+              "text": "q",
+              "kind": "text"
+            },
+            {
+              "text": "(J)",
+              "kind": "text"
+            },
+            {
+              "text": " = ς",
+              "kind": "text"
+            },
+            {
+              "text": "(J/g.°C)",
+              "kind": "text"
+            },
+            {
+              "text": " × m",
+              "kind": "text"
+            },
+            {
+              "text": "(g)",
+              "kind": "text"
+            },
+            {
+              "text": " × ΔT",
+              "kind": "text"
+            },
+            {
+              "text": "(°C)",
+              "kind": "text"
+            },
+            {
+              "text": "276 = 0.13 × 4.5 × ΔT",
+              "kind": "text"
+            },
+            {
+              "text": "ΔT = 276 / (0.13 × 4.5) = 471.8°C",
+              "kind": "text"
+            },
+            {
+              "text": "471.8°C = T",
+              "kind": "text"
+            },
+            {
+              "text": "f",
+              "kind": "text"
+            },
+            {
+              "text": " − 25°C ⇒ T",
+              "kind": "text"
+            },
+            {
+              "text": "f",
+              "kind": "text"
+            },
+            {
+              "text": " = 471.8 + 25 = 496.8°C",
+              "kind": "text"
+            },
+            {
+              "text": "ΔT = T_f − T_i",
+              "kind": "text"
+            },
+            {
+              "text": "2017/د2 · 2016 تمهيدي",
+              "kind": "text"
+            }
+          ]
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "مثال محلول 4: حرارة منبعثة من الزئبق\nبردت كتلة من الزئبق مقدارها 350 g من 77°C إلى 12°C، وكانت حرارتها النوعية 0.14 J/(g·°C). احسب q بالكيلوجول.\nΔT = 12 − 77 = −65°C.\nq = ς × m × ΔT = 0.14 × 350 × (−65) = −3185 J = −3.185 kJ.\nإذن q = −3.185 kJ؛ أي إن النظام فقد حرارة مقدارها 3.185 kJ. السالب يعبّر عن فقدان الحرارة، لا عن مقدار مطلق سالب.\n\nمثال محلول 5: إيجاد درجة الحرارة النهائية للذهب\nامتصت عينة ذهب كتلتها 4.5 g مقداراً من الحرارة يساوي 276 J، وكانت حرارتها النوعية 0.13 J/(g·°C)، ودرجة حرارتها الابتدائية 25°C. احسب درجة حرارتها النهائية.\nمن q = ς × m × ΔT:\nΔT = q ÷ (ς × m) = 276 ÷ (0.13 × 4.5) = 471.8°C تقريباً.\nوبما أن ΔT = T_f − T_i:\nT_f = ΔT + T_i = 471.8 + 25 = 496.8°C تقريباً.\nالتحقق: 0.13 × 4.5 × (496.8 − 25) ≈ 276 J.\n\nتطبيقات ومسائل للتدرب\n1. سُخنت قطعة نحاس كتلتها 6 g من 21°C إلى 124°C. إذا كانت حرارتها النوعية 0.39 J/(g·°C)، فاحسب الحرارة بالكيلوجول.\n2. ارتفعت درجة حرارة 34 g من الإيثانول من 25°C إلى 79°C. إذا كانت حرارته النوعية 2.44 J/(g·°C)، فاحسب الحرارة الممتصة بالجول.\n3. اشرح لماذا لا تكفي معرفة درجة حرارة جسم وحدها لتحديد كمية الحرارة التي اكتسبها.\n4. قارورة محكمة الإغلاق تُركت في مكان دافئ: هل هي نظام مفتوح أم مغلق أم معزول؟ علل إجابتك.\n\nنشاط استقصاء آمن: استكشف أثر الكتلة في مقدار الحرارة\nالسؤال: إذا سخّنا عينتين من المادة نفسها، ورفعنا درجة حرارة كل منهما بالمقدار نفسه، فهل تحتاج العينة الأكبر كتلة إلى حرارة أكثر؟\nالفرضية: تتناسب كمية الحرارة طردياً مع الكتلة إذا بقيت المادة والتغير في درجة الحرارة ثابتين.\nالطريقة: استخدم القيم الافتراضية الآتية في محاكاة حسابية، ولا تستخدم لهباً أو ماءً مغلياً أو أدوات ساخنة:\nالعينة (أ): m = 10 g، وς = 0.50 J/(g·°C)، وΔT = 20°C.\nالعينة (ب): m = 20 g، وς = 0.50 J/(g·°C)، وΔT = 20°C.\nاحسب q لكل عينة بالعلاقة q = ς × m × ΔT، ثم قارن القيمتين.\nالنتيجة الحسابية المتوقعة: العينة (أ) تحتاج 100 J، والعينة (ب) تحتاج 200 J. هذه قيم افتراضية محسوبة وليست قياسات تجريبية.\nالتفسير: تضاعفت الكتلة مع ثبات الحرارة النوعية والتغير في درجة الحرارة، فتضاعفت كمية الحرارة.\nمصدر خطأ محتمل في تطبيق واقعي: فقدان جزء من الطاقة إلى المحيط أو اختلاف درجة الحرارة الفعلية بين أجزاء العينة.\n\nملخص الدرس\n• النظام المفتوح يتبادل المادة والطاقة، والمغلق يتبادل الطاقة دون المادة، والمعزول لا يتبادل أياً منهما في النموذج المثالي.\n• الحرارة q طاقة تنتقل بسبب فرق درجة الحرارة، وتقاس بالجول؛ أما T فتصف الحالة الحرارية وتقاس هنا بالدرجة السيليزية.\n• ΔT = T_f − T_i، والسعة الحرارية C وحدتها J/°C، والحرارة النوعية ς وحدتها J/(g·°C).\n• C = ς × m، وq = C × ΔT، وq = ς × m × ΔT.\n• q موجبة عند امتصاص النظام للحرارة وسالبة عند فقده لها وفق اصطلاح الإشارة المعتمد.\n\nأسئلة استرجاع ونقل\nأ. ما الفرق بين الحرارة ودرجة الحرارة؟\nب. ما الفرق بين السعة الحرارية والحرارة النوعية؟\nج. لماذا تكون قيمة q سالبة عند تبريد الزئبق في المثال؟\nد. إذا تضاعفت كتلة عينة من المادة نفسها وبقي ΔT ثابتاً، فكيف تتغير q؟\n\nمفتاح الإجابة ومعايير التصحيح\n1. النحاس: ΔT = 124 − 21 = 103°C؛ q = 0.39 × 6 × 103 = 241.02 J = 0.24102 kJ ≈ 0.24 kJ.\n2. الإيثانول: ΔT = 79 − 25 = 54°C؛ q = 2.44 × 34 × 54 = 4479.84 J ≈ 4.48 kJ. المطلوب بالجول، لذا تكون الإجابة 4479.84 J.\n3. لأن كمية الحرارة تعتمد أيضاً على الكتلة ونوع المادة والتغير في درجة الحرارة، لا على درجة الحرارة وحدها.\n4. نظام مغلق؛ لا تعبر المادة حدود القارورة المحكمة، لكن الطاقة يمكن أن تنتقل عبر جدارها.\nأسئلة الاسترجاع: أ. الحرارة انتقال طاقة بسبب فرق درجة الحرارة، أما درجة الحرارة فمقياس للحالة الحرارية. ب. السعة الحرارية تخص الجسم كله، والحرارة النوعية تخص وحدة الكتلة من المادة. ج. لأن درجة حرارة الزئبق انخفضت وفقد النظام حرارة. د. تتضاعف q إذا بقيت الحرارة النوعية والتغير في درجة الحرارة ثابتين.\nمعيار التصحيح: نقطة لتحديد القانون المناسب، ونقطة للتعويض الصحيح بالوحدات، ونقطة للحساب والإشارة والتحويل عند الحاجة."
+          }
+        ]
+      }
+    ]
+  }
+}
