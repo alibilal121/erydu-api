@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "blocks": [
+    {
+      "id": "hook",
+      "type": "custom.callout",
+      "props": {
+        "kind": "info",
+        "text": "تخيّل فرشاة دقيقة تتحرك على سطح خلية. إذا تتبعت أحد أهدابها إلى أسفله، فأي تركيب ستجد عند القاعدة؟ اكتشف الجسيم الحركي ثم عد لتفسّر أهمية هذا الموقع."
+      }
+    },
+    {
+      "id": "discover",
+      "type": "custom.mysteryBoxes",
+      "props": {
+        "title": "ثلاث مفاتيح قبل الاكتشاف",
+        "boxes": [
+          {
+            "id": "where",
+            "label": "المكان",
+            "reveal": "عند قاعدة الهدب أو السوط."
+          },
+          {
+            "id": "shape",
+            "label": "التركيب",
+            "reveal": "يشابه المريكزات في تركيبه."
+          },
+          {
+            "id": "name",
+            "label": "الاسم الآخر",
+            "reveal": "الجسيم القاعدي؛ الاسم يساعدك على تذكّر الموقع."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fill-location",
+      "type": "custom.fillBlanks",
+      "props": {
+        "title": "أكمل بطاقة الموقع",
+        "text": "يوجد الجسيم الحركي عند *قاعدة* الهدب أو *السوط*، ويسمّى أيضًا الجسيم *القاعدي*.",
+        "caseSensitive": false
+      }
+    },
+    {
+      "id": "q-location",
+      "type": "custom.quiz",
+      "props": {
+        "question": "وجدت تركيبًا عند قاعدة هدب. أي اسم يوافق موقعه في هذا الدرس؟",
+        "options": [
+          "الجسيم الحركي",
+          "الجسيم الحالّ",
+          "النواة",
+          "البلاستيدة"
+        ],
+        "answerIndex": 0,
+        "explanation": "الجسيم الحركي هو الموجود عند قاعدة الهدب أو السوط. الجسيم الحالّ يرتبط بالهضم، والنواة والبلاستيدة ليستا اسم القاعدة المذكورة في ص 21."
+      }
+    },
+    {
+      "id": "tf-tip",
+      "type": "custom.trueFalse",
+      "props": {
+        "question": "يوجد الجسيم الحركي عند الطرف الحر للهدب بعيدًا عن قاعدته.",
+        "answer": false,
+        "explanation": "الموقع الصحيح هو القاعدة. العبارة تخلط بين الطرف الحر وقاعدة اتصال الهدب بالخلية."
+      }
+    },
+    {
+      "id": "match-concepts",
+      "type": "custom.matching",
+      "props": {
+        "title": "صل المصطلح بمفتاحه",
+        "pairs": [
+          {
+            "left": "الجسيم الحركي",
+            "right": "يوجد عند قاعدة الهدب أو السوط"
+          },
+          {
+            "left": "الجسيم القاعدي",
+            "right": "اسم آخر للجسيم الحركي"
+          },
+          {
+            "left": "المريكز",
+            "right": "يشابهه الجسيم الحركي في التركيب"
+          },
+          {
+            "left": "الجسيم المركزي",
+            "right": "يحتوي عادةً زوجًا من المريكزات"
+          }
+        ]
+      }
+    },
+    {
+      "id": "drag-structure",
+      "type": "custom.dragWords",
+      "props": {
+        "title": "ابنِ المقارنة",
+        "text": "الجسيم الحركي يشابه *المريكزات* في التركيب، لكنه يقع عند *قاعدة* الهدب أو السوط.",
+        "extraWords": [
+          "الجسيمات الحالّة",
+          "قمة"
+        ]
+      }
+    },
+    {
+      "id": "q-confusion",
+      "type": "custom.quiz",
+      "props": {
+        "question": "لماذا لا نسمّي الجسيم الحركي «جسيمًا حالًّا»؟",
+        "options": [
+          "لأن وظيفته وموقعه هنا مرتبطان بالأهداب والأسواط، لا بالهضم",
+          "لأنه يوجد داخل النواة",
+          "لأن الجسيم الحالّ هو نفسه المريكز",
+          "لأنه يحتوي عصيرًا خلويًا"
+        ],
+        "answerIndex": 0,
+        "explanation": "تشابه بداية الاسمين لا يعني تطابقهما. الجسيم الحركي قاعدة مرتبطة بحركة الأهداب والأسواط، والحالّ يرتبط بالهضم. الخيارات الأخرى تنسب مواقع أو محتويات لا يذكرها هذا الدرس."
+      }
+    },
+    {
+      "id": "categorize",
+      "type": "custom.categorize",
+      "props": {
+        "title": "فرّق الحركي عن الحالّ",
+        "groups": [
+          {
+            "name": "الجسيم الحركي",
+            "items": [
+              "قاعدة الهدب أو السوط",
+              "يشابه المريكز في التركيب",
+              "يسمّى الجسيم القاعدي",
+              "دور في حركة الأهداب والأسواط"
+            ]
+          },
+          {
+            "name": "الجسيم الحالّ: تذكّر الدرس السابق",
+            "items": [
+              "إنزيمات محلّلة",
+              "هضم داخل الخلية"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf-synonym",
+      "type": "custom.trueFalse",
+      "props": {
+        "question": "الجسيم القاعدي اسم آخر للجسيم الحركي.",
+        "answer": true,
+        "explanation": "نعم؛ ص 21 تعطي هذا الاسم الآخر. لا تتعامل مع الاسمين بوصفهما تركيبين مختلفين."
+      }
+    },
+    {
+      "id": "q-function",
+      "type": "custom.quiz",
+      "props": {
+        "question": "أي وظيفة ترتبط بالجسيم الحركي في ص 21؟",
+        "options": [
+          "المشاركة في حركة الأهداب والأسواط",
+          "البناء الضوئي",
+          "هضم الدقائق الغذائية",
+          "تخزين العصير الخلوي"
+        ],
+        "answerIndex": 0,
+        "explanation": "الوظيفة المذكورة هي دوره في حركة الأهداب والأسواط. البناء الضوئي يرتبط بالبلاستيدات، والهضم بالجسيمات الحالّة، والتخزين ليس وظيفة الجسيم الحركي في هذه الصفحة."
+      }
+    },
+    {
+      "id": "name-it",
+      "type": "custom.typeAnswer",
+      "props": {
+        "question": "ما الاسم الآخر للجسيم الحركي؟",
+        "answers": [
+          "الجسيم القاعدي",
+          "جسيم قاعدي",
+          "القاعدي"
+        ],
+        "hint": "اشتق الاسم من موضعه عند قاعدة الهدب أو السوط.",
+        "caseSensitive": false
+      }
+    },
+    {
+      "id": "memory",
+      "type": "custom.memory",
+      "props": {
+        "title": "طابق مفاتيح القاعدة",
+        "pairs": [
+          {
+            "a": "الموقع",
+            "b": "قاعدة الهدب أو السوط"
+          },
+          {
+            "a": "التركيب",
+            "b": "مشابه للمريكز"
+          },
+          {
+            "a": "الدور",
+            "b": "حركة الأهداب والأسواط"
+          },
+          {
+            "a": "الاسم الآخر",
+            "b": "الجسيم القاعدي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "flashcards",
+      "type": "custom.flashcards",
+      "props": {
+        "title": "بطاقات المقارنة",
+        "cards": [
+          {
+            "front": "هل الجسيم القاعدي عضية أخرى؟",
+            "back": "لا؛ هو اسم آخر للجسيم الحركي."
+          },
+          {
+            "front": "ما وجه الشبه مع المريكز؟",
+            "back": "التركيب، كما يوضح الشكل 1-14."
+          },
+          {
+            "front": "كيف أميّز الحركي عن الحالّ؟",
+            "back": "الحركي عند قاعدة الهدب أو السوط ومرتبط بحركتهما؛ الحالّ مرتبط بالهضم داخل الخلية."
+          }
+        ]
+      }
+    },
+    {
+      "id": "speed",
+      "type": "custom.speedQuiz",
+      "props": {
+        "title": "اختبار المفاتيح الأربعة",
+        "seconds": 50,
+        "lives": 3,
+        "questions": [
+          {
+            "q": "الجسيم الحركي عند:",
+            "options": [
+              "قاعدة الهدب",
+              "قمة الهدب",
+              "داخل النواة"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "يشابه في التركيب:",
+            "options": [
+              "البلاستيدة",
+              "المريكز",
+              "الجسيم الحالّ"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "q": "اسمه الآخر:",
+            "options": [
+              "الجسيم القاعدي",
+              "الجسيم المركزي",
+              "الجدار الخلوي"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "يرتبط دوره بحركة:",
+            "options": [
+              "الأهداب والأسواط",
+              "العصير الخلوي",
+              "الإنزيمات المحلّلة"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "reflection",
+      "type": "custom.writing",
+      "props": {
+        "prompt": "عد إلى الهدب المتحرك: أين تجد الجسيم الحركي، وما وجه الشبه بينه وبين المريكز، وما دوره المذكور في الكتاب؟",
+        "hint": "اكتب جملتين أو ثلاثًا تربط الموقع والتركيب والوظيفة.",
+        "sample": "يوجد الجسيم الحركي عند قاعدة الهدب أو السوط، ويسمّى الجسيم القاعدي. يشابه المريكزات في التركيب، وله دور مهم في حركة الأهداب والأسواط.",
+        "minLength": 30,
+        "maxLength": 650,
+        "rows": 5
+      }
+    }
+  ],
+  "layout": {
+    "html": "<div class=\"bio-lesson\" dir=\"rtl\" lang=\"ar\"><header class=\"hero\"><span class=\"badge\">الفصل الأول · الخلية · الدرس 12</span><h1>الجسيم الحركي</h1><p class=\"hero-sub\">قاعدة صغيرة يرتبط بها الهدب أو السوط</p><div class=\"hero-kino\" aria-hidden=\"true\"><div class=\"membrane\"></div><div class=\"cilium\"></div><div class=\"base-body\"></div></div><div class=\"hero-meta\"><span>25 دقيقة</span><span>ص <b dir=\"ltr\">21</b></span><span>15 نشاطًا</span></div></header><div class=\"slot\"><div data-block=\"hook\"></div></div><section class=\"objectives\"><h2>بنهاية هذا الدرس ستكون قادرًا على أن</h2><ul><li>تحدّد موقع الجسيم الحركي عند قاعدة الهدب أو السوط</li><li>تقارن الجسيم الحركي بالمريكز دون الخلط بينهما</li><li>تربط اسم الجسيم القاعدي بدوره في حركة الأهداب والأسواط</li></ul></section><div class=\"slot\"><div data-block=\"discover\"></div></div><section><div class=\"section-top\"><span class=\"section-num\">01</span><h2>الموقع يفسّر الاسم</h2><span class=\"page-note\">ص 21</span></div><div class=\"teach\"><p>الجسيم الحركي تركيب يوجد عند قاعدة الهدب أو السوط في الخلايا التي تحمل أهدابًا أو أسواطًا. ويسمّى أيضًا الجسيم القاعدي. كلمة «قاعدي» هنا مفتاح للموقع، وليست اسمًا لعضية مختلفة.</p></div><div class=\"lab\"><h3>مختبر ١ · اتبع الهدب إلى قاعدته</h3><p class=\"hint\">شغّل إضاءة القواعد البرتقالية ثم أوقف الحركة لتتأمل الموقع.</p><details class=\"base-toggle\"><summary>افتح لإضاءة الجسيمات القاعدية</summary><p>لاحظ الأجزاء البرتقالية عند قواعد الأهداب.</p></details><details class=\"pause-toggle\"><summary>افتح لإيقاف الحركة وتأمل الموقع</summary><p>أغلق هذه البطاقة لتعود الحركة التوضيحية.</p></details><div class=\"cilia-stage\" role=\"img\" aria-label=\"ثلاثة أهداب رمزية، عند قاعدة كل منها جسيم حركي برتقالي\"><div class=\"membrane\"></div><div class=\"cilium c1\"></div><div class=\"cilium c2\"></div><div class=\"cilium c3\"></div><div class=\"base-body b1\"></div><div class=\"base-body b2\"></div><div class=\"base-body b3\"></div><span class=\"under-label\">الجسيم الحركي عند القاعدة · الخط الأزرق يمثّل الغشاء البلازمي</span></div><p class=\"caption\">حركة تمثيلية للتوضيح؛ ليست محاكاة لآلية الضرب أو سرعته.</p></div></section><div class=\"slot\"><div data-block=\"fill-location\"></div></div><div class=\"slot\"><div data-block=\"q-location\"></div></div><div class=\"slot\"><div data-block=\"tf-tip\"></div></div><section><div class=\"section-top\"><span class=\"section-num\">02</span><h2>يشابه المريكز في التركيب</h2><span class=\"page-note\">ص 21</span></div><div class=\"teach\"><p>يشابه الجسيم الحركي المريكزات في تركيبه، كما يوضح الشكل 1-14. والمريكز الذي درستَه يتكوّن من مجموعات ثلاثية من النبيبات الدقيقة. تذكّر التشابه في التركيب، مع التمييز بين موضع الجسيم الحركي عند القاعدة وموضع المريكز في الجسيم المركزي.</p></div><div class=\"lab\"><h3>مختبر ٢ · تركيب متشابه، موقع مختلف</h3><details><summary>قارن الجسيم الحركي بالمريكز</summary><div class=\"location-grid\"><div class=\"location-card\"><div class=\"mini-ring\" role=\"img\" aria-label=\"تسع مجموعات ثلاثية في مريكز\"></div><h4>مريكز</h4><p>داخل الجسيم المركزي عادةً، كما درست في الدرس السابق.</p></div><div class=\"location-card\"><div class=\"mini-ring\" role=\"img\" aria-label=\"تسع مجموعات ثلاثية في جسيم قاعدي\"></div><h4>جسيم حركي</h4><p>عند قاعدة الهدب أو السوط.</p></div></div><p>المقطعان رسمان توضيحيان أصليان لفكرة التشابه في الشكل 1-14. التسع مجموعات الثلاثية هنا تخص المريكز والجسيم القاعدي؛ لا تُستعمل لوصف طول الهدب نفسه.</p></details></div></section><div class=\"slot\"><div data-block=\"match-concepts\"></div></div><div class=\"slot\"><div data-block=\"drag-structure\"></div></div><div class=\"slot\"><div data-block=\"q-confusion\"></div></div><section><div class=\"section-top\"><span class=\"section-num\">03</span><h2>قاعدة ترتبط بالحركة</h2><span class=\"page-note\">ص 21</span></div><div class=\"teach\"><p>للجسيم الحركي دور مهم في حركة الأهداب والأسواط. عند تلخيصه، اجمع ثلاثة مفاتيح: قاعدة، وتشابه مع المريكز، وحركة. لا يكفي ذكر الاسم وحده دون تحديد الموقع والوظيفة.</p></div><div class=\"lab prediction\"><h3>توقّع ثم اكشف السبب</h3><p class=\"hint\">أي ربط بين التركيب والوظيفة تدعمه الصفحة؟ افتح اختيارك.</p><details><summary>القاعدة مرتبطة بحركة الأهداب والأسواط</summary><p>صحيح. يذكر الكتاب أن للجسيم الحركي دورًا مهمًا في حركتها، وموقعه عند القاعدة يساعدك على تذكّر هذا الربط.</p></details><details><summary>القاعدة هي مركز الهضم داخل الخلية</summary><p>هذه وظيفة تربطها بالجسيمات الحالّة من الدرس السابق، لا بالجسيم الحركي.</p></details></div></section><div class=\"slot\"><div data-block=\"categorize\"></div></div><div class=\"slot\"><div data-block=\"tf-synonym\"></div></div><div class=\"slot\"><div data-block=\"q-function\"></div></div><div class=\"slot\"><div data-block=\"name-it\"></div></div><table class=\"compare\"><thead><tr><th>المفتاح</th><th>الجسيم الحركي</th></tr></thead><tbody><tr><td>الموقع</td><td>عند قاعدة الهدب أو السوط.</td></tr><tr><td>التركيب</td><td>يشابه المريكزات.</td></tr><tr><td>الدور</td><td>مهم في حركة الأهداب والأسواط.</td></tr><tr><td>الاسم الآخر</td><td>الجسيم القاعدي.</td></tr></tbody></table><div class=\"slot\"><div data-block=\"memory\"></div></div><div class=\"slot\"><div data-block=\"flashcards\"></div></div><div class=\"slot\"><div data-block=\"speed\"></div></div><section class=\"summary\"><h2>احفظها في أربع كلمات</h2><p>قاعدة · مريكز · حركة · قاعدي</p></section><h2 class=\"closing-question\">إذا تتبعت الهدب إلى قاعدته، فما الذي تجده ولماذا يرتبط بالحركة؟</h2><div class=\"slot\"><div data-block=\"reflection\"></div></div><footer class=\"closing\"><strong>أحسنت! أنهيت درس الجسيم الحركي</strong><p>الدرس التالي: الفجوات</p></footer></div>",
+    "css": "\n.lesson-custom-scope .bio-lesson{--ink:#133d3b;--muted:#58736d;--paper:#f1f8f5;--teal:#0f766e;--mint:#5eead4;--amber:#fbbf24;--violet:#a78bfa;--line:#d0e5dd;max-width:48rem;margin:0 auto;padding:1rem 1.1rem 3rem;color:var(--ink);background:var(--paper);font-family:\"IBM Plex Sans Arabic\",\"Noto Sans Arabic\",Tahoma,Arial,sans-serif;font-size:1.03rem;line-height:1.85;direction:rtl;text-align:right}\n.lesson-custom-scope .bio-lesson *{box-sizing:border-box}\n.lesson-custom-scope .hero{position:relative;padding:2rem 1.4rem 1.5rem;border-radius:1.8rem;background:radial-gradient(circle at 15% 20%,#155e75,#064e46 60%,#032f32);color:#fff;overflow:hidden;text-align:center;box-shadow:0 16px 36px #064e4620}\n.lesson-custom-scope .badge{display:inline-block;padding:.3rem 1rem;border:1px solid #ffffff45;background:#ffffff13;border-radius:2rem;font-size:.83rem}\n.lesson-custom-scope .hero h1{font-size:2.65rem;line-height:1.5;margin:.6rem 0 .2rem;font-weight:800}\n.lesson-custom-scope .hero-sub{max-width:30rem;margin:0 auto;color:#d0faf0;font-size:1.03rem}\n.lesson-custom-scope .hero-meta{display:flex;justify-content:center;gap:.5rem;flex-wrap:wrap;margin:1rem 0 0;font-size:.82rem}\n.lesson-custom-scope .hero-meta span{padding:.25rem .7rem;background:#ffffff12;border-radius:.7rem}\n.lesson-custom-scope .hero-meta b{direction:ltr;unicode-bidi:isolate;display:inline-block;font-weight:inherit}\n.lesson-custom-scope .hero-art{position:relative;width:min(100%,26rem);height:13rem;margin:.9rem auto .3rem;background-image:var(--hero-image);background-position:center;background-repeat:no-repeat;background-size:contain}\n.lesson-custom-scope .hero-art::after{content:\"\";position:absolute;left:16%;top:29%;width:.7rem;height:.7rem;background:var(--amber);border-radius:50%;box-shadow:0 0 1.2rem var(--amber);animation:bio-travel 6s ease-in-out infinite}\n.lesson-custom-scope .hero-kino{height:12rem;position:relative;max-width:26rem;margin:1rem auto .3rem;direction:ltr}\n.lesson-custom-scope .hero-kino .cilium{height:9rem;bottom:1.8rem;left:calc(50% - .8rem);width:1.6rem}\n.lesson-custom-scope .hero-kino .base-body{bottom:.2rem;left:calc(50% - 1.2rem);width:2.4rem;height:2.7rem}\n.lesson-custom-scope .hero-kino .membrane{bottom:2.4rem}\n.lesson-custom-scope .slot{margin:1.25rem 0}\n.lesson-custom-scope .objectives{margin:1.5rem 0;padding:1.15rem 1.3rem;background:#fff;border:1px solid var(--line);border-radius:1.2rem}\n.lesson-custom-scope .objectives h2{font-size:.95rem;margin:0 0 .6rem;color:var(--teal)}\n.lesson-custom-scope .objectives ul{margin:0;padding-inline-start:1.4rem}\n.lesson-custom-scope .objectives li{margin:.25rem 0}\n.lesson-custom-scope .section-top{display:flex;align-items:center;gap:.7rem;margin:2rem 0 .8rem}\n.lesson-custom-scope .section-num{display:grid;place-items:center;width:2.5rem;height:2.5rem;flex:none;border-radius:.85rem;background:#0f766e;color:white;font-weight:800;font-size:.9rem}\n.lesson-custom-scope .section-top h2{font-size:1.35rem;margin:0;line-height:1.6}\n.lesson-custom-scope .page-note{margin-inline-start:auto;font-size:.72rem;color:var(--muted);white-space:nowrap}\n.lesson-custom-scope .teach{background:#fff;border-inline-start:4px solid #2dd4bf;padding:.9rem 1.2rem;border-radius:.7rem;margin:.8rem 0}\n.lesson-custom-scope .teach p{margin:0;line-height:1.95}\n.lesson-custom-scope .lab{padding:1.1rem;border-radius:1.3rem;background:#072f35;color:#e8fff8;margin:1.2rem 0;border:1px solid #21555a}\n.lesson-custom-scope .lab h3{margin:0 0 .4rem;font-size:1.02rem;color:#fff}\n.lesson-custom-scope .lab .hint{font-size:.86rem;color:#b3d8d1;margin:.5rem 0}\n.lesson-custom-scope .lab .caption{font-size:.8rem;color:#b3d8d1;margin:.65rem 0 0;text-align:center}\n.lesson-custom-scope .lab summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.7rem .8rem;border:1px solid #ffffff35;border-radius:.7rem;color:white;font-weight:700;background:#ffffff0d}\n.lesson-custom-scope .lab summary::after{content:\"+\";font-size:1.2rem;color:#5eead4}\n.lesson-custom-scope .lab details[open] summary::after{content:\"-\"}\n.lesson-custom-scope .lab details{margin:.7rem 0}\n.lesson-custom-scope .lab details p{margin:.7rem .5rem;font-size:.95rem}\n.lesson-custom-scope .lab label{display:inline-block;cursor:pointer;padding:.35rem .55rem;border-radius:.5rem;font-size:.87rem;line-height:1.6;margin:.2rem .25rem .2rem .1rem}\n.lesson-custom-scope .lab input{accent-color:#2dd4bf;width:1rem;height:1rem;vertical-align:middle;margin:.2rem .15rem .2rem .35rem}\n.lesson-custom-scope .lab input:focus-visible{outline:3px solid #fbbf24;outline-offset:3px}\n.lesson-custom-scope .lab input:checked+label{background:#5eead4;color:#052f32;font-weight:800}\n.lesson-custom-scope .cell-stage{position:relative;width:100%;height:19rem;direction:ltr;border-radius:1rem;margin-top:.5rem;overflow:hidden;background:#061f27}\n.lesson-custom-scope .cell-picture{position:absolute;inset:0;background-repeat:no-repeat;background-position:center;background-size:contain;opacity:0;transition:opacity .5s}\n.lesson-custom-scope .cell-stage .picture-static{opacity:1}\n.lesson-custom-scope .cell-stage .cargo{position:absolute;left:39%;top:35%;width:.8rem;height:.8rem;border-radius:50%;background:#fb923c;box-shadow:0 0 1.5rem #fb923c;animation:bio-travel 6s ease-in-out infinite}\n.lesson-custom-scope .legend{display:flex;justify-content:center;gap:.9rem;flex-wrap:wrap;font-size:.83rem;color:#d7f8ed;margin:.6rem 0}\n.lesson-custom-scope .legend .gold{color:#fbbf24}\n.lesson-custom-scope .legend .cyan{color:#67e8f9}\n.lesson-custom-scope .legend .purple{color:#c4b5fd}\n.lesson-custom-scope .muscle-stage{position:relative;direction:ltr;height:9rem;border:1px solid #ffffff25;border-radius:1rem;margin-top:.6rem;overflow:hidden;background:linear-gradient(90deg,#0c494a,#082f35)}\n.lesson-custom-scope .actin{position:absolute;top:2.2rem;left:10%;width:35%;height:.55rem;border-radius:1rem;background:repeating-linear-gradient(90deg,#fbbf24 0 .4rem,#f59e0b .4rem .6rem);transition:transform 1s}\n.lesson-custom-scope .actin.right{top:5.3rem;left:auto;right:10%}\n.lesson-custom-scope .myosin{position:absolute;top:3.8rem;left:27%;width:46%;height:.9rem;border-radius:1rem;background:#a78bfa;box-shadow:0 -.6rem 0 -.3rem #c4b5fd,0 .6rem 0 -.3rem #c4b5fd}\n.lesson-custom-scope .muscle-stage .m-label{position:absolute;top:6.9rem;font-size:.75rem;color:#e7f7ef;left:0;right:0;text-align:center;direction:rtl}\n.lesson-custom-scope .muscle-toggle[open]~.muscle-stage .actin.left{transform:translateX(20%)}\n.lesson-custom-scope .muscle-toggle[open]~.muscle-stage .actin.right{transform:translateX(-20%)}\n.lesson-custom-scope .division-stage{height:15rem;position:relative;direction:ltr;border-radius:1rem;background:#06262d;overflow:hidden;margin:.6rem 0}\n.lesson-custom-scope .division-stage .pole{position:absolute;top:42%;left:calc(50% - 1rem);width:2rem;height:1rem;border-radius:.3rem;background:repeating-linear-gradient(90deg,#fb923c 0 .2rem,#fed7aa .2rem .28rem);transition:left 1.2s,transform 1.2s}\n.lesson-custom-scope .division-stage .pole.second{transform:rotate(90deg)}\n.lesson-custom-scope .spindle{position:absolute;inset:12% 12%;opacity:0;background-image:var(--spindle-image);background-repeat:no-repeat;background-position:center;background-size:contain;transition:opacity 1s}\n.lesson-custom-scope .division-toggle[open]~.division-stage .pole.first{left:9%}\n.lesson-custom-scope .division-toggle[open]~.division-stage .pole.second{left:85%;transform:rotate(0deg)}\n.lesson-custom-scope .division-toggle[open]~.division-stage .spindle{opacity:1}\n.lesson-custom-scope .triplet-wrap{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:1rem;margin-top:.8rem}\n.lesson-custom-scope .triplet-image{width:100%;aspect-ratio:1;background-image:var(--triplet-image);background-position:center;background-size:contain;background-repeat:no-repeat}\n.lesson-custom-scope .triplet-copy p{margin:.4rem 0;font-size:.92rem}\n.lesson-custom-scope .number-big{direction:ltr;unicode-bidi:isolate;display:inline-block;font-size:2.6rem;line-height:1.3;font-weight:800;color:#5eead4}\n.lesson-custom-scope .formula{direction:ltr;text-align:center;font-size:1.3rem;color:#0f766e;font-weight:800;background:#e3f5ed;border:1px dashed #76b9a6;border-radius:.8rem;padding:.75rem;margin:.9rem 0}\n.lesson-custom-scope .compare{width:100%;border-collapse:collapse;background:white;font-size:.92rem;margin:1rem 0}\n.lesson-custom-scope .compare th{background:#0f766e;color:#fff;padding:.65rem;text-align:right}\n.lesson-custom-scope .compare td{border-bottom:1px solid var(--line);padding:.7rem;vertical-align:top;line-height:1.8}\n.lesson-custom-scope .compare tr:nth-child(even) td{background:#eaf5ef}\n.lesson-custom-scope .compare th:first-child{width:28%}\n.lesson-custom-scope .summary{padding:1.2rem 1.4rem;border-radius:1.2rem;background:#e0f2e8;border:1px solid #a9d7c1;margin:1.5rem 0}\n.lesson-custom-scope .summary h2{font-size:1.15rem;margin:0 0 .4rem}\n.lesson-custom-scope .summary ul{padding-inline-start:1.3rem;margin:0}\n.lesson-custom-scope .closing-question{font-size:1.25rem;line-height:1.8;text-align:center;font-weight:800;margin:2rem 0 .8rem;color:#0b5a54}\n.lesson-custom-scope .closing{background:linear-gradient(120deg,#0f766e,#082f49);padding:1.5rem;border-radius:1.3rem;text-align:center;color:#fff;margin-top:2rem}\n.lesson-custom-scope .closing strong{font-size:1.15rem;display:block}\n.lesson-custom-scope .closing p{font-size:.9rem;margin:.4rem 0 0;color:#d0faf0}\n.lesson-custom-scope .cilia-stage{position:relative;direction:ltr;height:18rem;border:1px solid #ffffff25;border-radius:1rem;background:#06262d;margin:.6rem 0;overflow:hidden}\n.lesson-custom-scope .membrane{position:absolute;bottom:4rem;left:5%;right:5%;height:.65rem;background:repeating-linear-gradient(90deg,#22d3ee 0 .35rem,#67e8f9 .35rem .6rem);border-radius:1rem}\n.lesson-custom-scope .cilium{position:absolute;bottom:4.1rem;width:1.2rem;height:10rem;border:2px solid #99f6e4;background:repeating-linear-gradient(90deg,#0e7490 0 .18rem,#38bdf8 .18rem .3rem);border-radius:1rem 1rem .3rem .3rem;transform-origin:50% 100%;animation:bio-wave 2.8s ease-in-out infinite}\n.lesson-custom-scope .cilium.c1{left:23%}\n.lesson-custom-scope .cilium.c2{left:48%;animation-delay:-.7s}\n.lesson-custom-scope .cilium.c3{left:73%;animation-delay:-1.4s}\n.lesson-custom-scope .base-body{position:absolute;bottom:2.8rem;width:2rem;height:3rem;border-radius:.55rem;background:repeating-linear-gradient(90deg,#fb923c 0 .25rem,#fdba74 .25rem .4rem);border:2px solid #fed7aa;transition:filter .4s,box-shadow .4s}\n.lesson-custom-scope .base-body.b1{left:calc(23% - .4rem)}\n.lesson-custom-scope .base-body.b2{left:calc(48% - .4rem)}\n.lesson-custom-scope .base-body.b3{left:calc(73% - .4rem)}\n.lesson-custom-scope .cilia-stage .under-label{position:absolute;bottom:.8rem;left:0;right:0;text-align:center;font-size:.8rem;direction:rtl;color:#fed7aa}\n.lesson-custom-scope .base-toggle[open]~.cilia-stage .base-body{box-shadow:0 0 1.5rem #fbbf24;filter:brightness(1.3)}\n.lesson-custom-scope .pause-toggle[open]~.cilia-stage .cilium{animation-play-state:paused}\n.lesson-custom-scope .location-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.8rem 0}\n.lesson-custom-scope .location-card{background:#ffffff0d;border:1px solid #ffffff2b;border-radius:1rem;padding:1rem;text-align:center}\n.lesson-custom-scope .location-card .mini-ring{height:7rem;max-width:7rem;margin:0 auto;background-image:var(--triplet-image);background-size:contain;background-position:center;background-repeat:no-repeat}\n.lesson-custom-scope .location-card h4{font-size:.95rem;margin:.6rem 0 .4rem;color:#5eead4}\n.lesson-custom-scope .location-card p{font-size:.86rem;margin:.3rem 0}\n.lesson-custom-scope .prediction details p{border-inline-start:3px solid #fbbf24;padding-inline-start:.7rem}\n.lesson-custom-scope .pause-note{font-size:.77rem;text-align:center;color:#a7cfc6}\n@keyframes bio-travel{0%,100%{transform:translate(0,0)}50%{transform:translate(7rem,-2.7rem)}}\n@keyframes bio-wave{0%,100%{transform:rotate(-13deg)}50%{transform:rotate(19deg)}}\n@media(max-width:640px){\n.lesson-custom-scope .bio-lesson{padding:.7rem .75rem 2rem;font-size:1rem}\n.lesson-custom-scope .hero{padding:1.4rem .9rem 1rem;border-radius:1.3rem}\n.lesson-custom-scope .hero h1{font-size:2rem}\n.lesson-custom-scope .hero-art{height:11rem}\n.lesson-custom-scope .section-top{gap:.5rem}\n.lesson-custom-scope .section-top h2{font-size:1.13rem}\n.lesson-custom-scope .page-note{font-size:.65rem}\n.lesson-custom-scope .lab{padding:.8rem}\n.lesson-custom-scope .cell-stage{height:13rem}\n.lesson-custom-scope .triplet-wrap{gap:.6rem}\n.lesson-custom-scope .triplet-copy p{font-size:.82rem}\n.lesson-custom-scope .number-big{direction:ltr;unicode-bidi:isolate;display:inline-block;font-size:2rem}\n.lesson-custom-scope .compare{font-size:.82rem}\n.lesson-custom-scope .compare td{padding:.55rem .4rem}\n.lesson-custom-scope .compare th{padding:.55rem .4rem}\n.lesson-custom-scope .location-grid{gap:.5rem}\n.lesson-custom-scope .location-card{padding:.65rem}\n.lesson-custom-scope .cilia-stage{height:16rem}\n.lesson-custom-scope .lab label{font-size:.8rem;padding:.3rem .4rem}\n}\n@media(prefers-reduced-motion:reduce){\n.lesson-custom-scope .hero-art::after{animation:none}\n.lesson-custom-scope .cell-stage .picture-static{opacity:1}\n.lesson-custom-scope .cell-stage .cargo{animation:none}\n.lesson-custom-scope .cilium{animation:none}\n.lesson-custom-scope .actin{transition:none}\n.lesson-custom-scope .pole{transition:none}\n.lesson-custom-scope .spindle{transition:none}\n.lesson-custom-scope .cell-picture{transition:none}\n}\n\n.lesson-custom-scope .bio-lesson{--hero-image:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%20360%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22c%22%3E%3Cstop%20stop-color%3D%22%23164e63%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23052d32%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M95%2035C200%200%20475%2010%20545%20105C617%20215%20487%20341%20310%20333C143%20343%2013%20255%2040%20143C48%2097%2063%2064%2095%2035Z%22%20fill%3D%22url%28%23c%29%22%20stroke%3D%22%235eead4%22%20stroke-width%3D%225%22%2F%3E%3Cellipse%20cx%3D%22315%22%20cy%3D%22186%22%20rx%3D%2273%22%20ry%3D%2261%22%20fill%3D%22%2343386f%22%20stroke%3D%22%23c4b5fd%22%20stroke-width%3D%224%22%2F%3E%3Cellipse%20cx%3D%22326%22%20cy%3D%22191%22%20rx%3D%2224%22%20ry%3D%2220%22%20fill%3D%22%23a78bfa%22%2F%3E%3Cpath%20d%3D%22M70%2065%20Q170%20320%20505%2095%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M94%2070%20Q202%20303%20494%20121%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M118%2075%20Q234%20286%20483%20147%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M142%2080%20Q266%20269%20472%20173%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M166%2085%20Q298%20252%20461%20199%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M190%2090%20Q330%20235%20450%20225%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M214%2095%20Q362%20218%20439%20251%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M245%20130L110%2065%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L110%2065%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L510%2065%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L510%2065%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L530%20215%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L530%20215%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L490%20290%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L490%20290%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L85%20270%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L85%20270%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L68%20155%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L68%20155%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cg%20fill%3D%22%23fb923c%22%20stroke%3D%22%23ffedd5%22%20stroke-width%3D%222%22%3E%3Crect%20x%3D%22222%22%20y%3D%22110%22%20width%3D%2246%22%20height%3D%2213%22%20rx%3D%225%22%2F%3E%3Crect%20x%3D%22237%22%20y%3D%22126%22%20width%3D%2213%22%20height%3D%2238%22%20rx%3D%225%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\");--triplet-image:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20300%22%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22150%22%20r%3D%22132%22%20fill%3D%22%23082f35%22%20stroke%3D%22%23315c61%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%22133.00%22%20cy%3D%2261.00%22%20r%3D%2210%22%20fill%3D%22%235eead4%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22150.00%22%20cy%3D%2261.00%22%20r%3D%2210%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22167.00%22%20cy%3D%2261.00%22%20r%3D%2210%22%20fill%3D%22%23fb923c%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22194.19%22%20cy%3D%2270.89%22%20r%3D%2210%22%20fill%3D%22%235eead4%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22207.21%22%20cy%3D%2281.82%22%20r%3D%2210%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22220.23%22%20cy%3D%2292.75%22%20r%3D%2210%22%20fill%3D%22%23fb923c%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22234.70%22%20cy%3D%22117.80%22%20r%3D%2210%22%20fill%3D%22%235eead4%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22237.65%22%20cy%3D%22134.55%22%20r%3D%2210%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22240.60%22%20cy%3D%22151.29%22%20r%3D%2210%22%20fill%3D%22%23fb923c%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22235.58%22%20cy%3D%22179.78%22%20r%3D%2210%22%20fill%3D%22%235eead4%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22227.08%22%20cy%3D%22194.50%22%20r%3D%2210%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22218.58%22%20cy%3D%22209.22%22%20r%3D%2210%22%20fill%3D%22%23fb923c%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22196.41%22%20cy%3D%22227.82%22%20r%3D%2210%22%20fill%3D%22%235eead4%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22180.44%22%20cy%3D%22233.63%22%20r%3D%2210%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22164.47%22%20cy%3D%22239.45%22%20r%3D%2210%22%20fill%3D%22%23fb923c%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22135.53%22%20cy%3D%22239.45%22%20r%3D%2210%22%20fill%3D%22%235eead4%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22119.56%22%20cy%3D%22233.63%22%20r%3D%2210%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22103.59%22%20cy%3D%22227.82%22%20r%3D%2210%22%20fill%3D%22%23fb923c%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2281.42%22%20cy%3D%22209.22%22%20r%3D%2210%22%20fill%3D%22%235eead4%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2272.92%22%20cy%3D%22194.50%22%20r%3D%2210%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2264.42%22%20cy%3D%22179.78%22%20r%3D%2210%22%20fill%3D%22%23fb923c%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2259.40%22%20cy%3D%22151.29%22%20r%3D%2210%22%20fill%3D%22%235eead4%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2262.35%22%20cy%3D%22134.55%22%20r%3D%2210%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2265.30%22%20cy%3D%22117.80%22%20r%3D%2210%22%20fill%3D%22%23fb923c%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2279.77%22%20cy%3D%2292.75%22%20r%3D%2210%22%20fill%3D%22%235eead4%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2292.79%22%20cy%3D%2281.82%22%20r%3D%2210%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22105.81%22%20cy%3D%2270.89%22%20r%3D%2210%22%20fill%3D%22%23fb923c%22%20stroke%3D%22%23082f35%22%20stroke-width%3D%223%22%2F%3E%3C%2Fsvg%3E\");--spindle-image:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%20320%22%3E%3Cellipse%20cx%3D%22300%22%20cy%3D%22160%22%20rx%3D%22265%22%20ry%3D%22135%22%20fill%3D%22none%22%20stroke%3D%22%233a7970%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M35%20160Q170%2040%20300%2090Q430%2040%20565%20160%22%20fill%3D%22none%22%20stroke%3D%22%235eead4%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M285%2078l22%2024m0-24l-22%2024%22%20stroke%3D%22%23c4b5fd%22%20stroke-width%3D%227%22%2F%3E%3Cpath%20d%3D%22M35%20160Q170%2075%20300%20125Q430%2075%20565%20160%22%20fill%3D%22none%22%20stroke%3D%22%235eead4%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M285%20113l22%2024m0-24l-22%2024%22%20stroke%3D%22%23c4b5fd%22%20stroke-width%3D%227%22%2F%3E%3Cpath%20d%3D%22M35%20160Q170%20110%20300%20160Q430%20110%20565%20160%22%20fill%3D%22none%22%20stroke%3D%22%235eead4%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M285%20148l22%2024m0-24l-22%2024%22%20stroke%3D%22%23c4b5fd%22%20stroke-width%3D%227%22%2F%3E%3Cpath%20d%3D%22M35%20160Q170%20145%20300%20195Q430%20145%20565%20160%22%20fill%3D%22none%22%20stroke%3D%22%235eead4%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M285%20183l22%2024m0-24l-22%2024%22%20stroke%3D%22%23c4b5fd%22%20stroke-width%3D%227%22%2F%3E%3Cpath%20d%3D%22M35%20160Q170%20180%20300%20230Q430%20180%20565%20160%22%20fill%3D%22none%22%20stroke%3D%22%235eead4%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M285%20218l22%2024m0-24l-22%2024%22%20stroke%3D%22%23c4b5fd%22%20stroke-width%3D%227%22%2F%3E%3C%2Fsvg%3E\")}\n.lesson-custom-scope .picture-all{background-image:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%20360%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22c%22%3E%3Cstop%20stop-color%3D%22%23164e63%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23052d32%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M95%2035C200%200%20475%2010%20545%20105C617%20215%20487%20341%20310%20333C143%20343%2013%20255%2040%20143C48%2097%2063%2064%2095%2035Z%22%20fill%3D%22url%28%23c%29%22%20stroke%3D%22%235eead4%22%20stroke-width%3D%225%22%2F%3E%3Cellipse%20cx%3D%22315%22%20cy%3D%22186%22%20rx%3D%2273%22%20ry%3D%2261%22%20fill%3D%22%2343386f%22%20stroke%3D%22%23c4b5fd%22%20stroke-width%3D%224%22%2F%3E%3Cellipse%20cx%3D%22326%22%20cy%3D%22191%22%20rx%3D%2224%22%20ry%3D%2220%22%20fill%3D%22%23a78bfa%22%2F%3E%3Cpath%20d%3D%22M70%2065%20Q170%20320%20505%2095%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M94%2070%20Q202%20303%20494%20121%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M118%2075%20Q234%20286%20483%20147%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M142%2080%20Q266%20269%20472%20173%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M166%2085%20Q298%20252%20461%20199%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M190%2090%20Q330%20235%20450%20225%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M214%2095%20Q362%20218%20439%20251%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M245%20130L110%2065%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L110%2065%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L510%2065%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L510%2065%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L530%20215%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L530%20215%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L490%20290%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L490%20290%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L85%20270%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L85%20270%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L68%20155%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L68%20155%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cg%20fill%3D%22%23fb923c%22%20stroke%3D%22%23ffedd5%22%20stroke-width%3D%222%22%3E%3Crect%20x%3D%22222%22%20y%3D%22110%22%20width%3D%2246%22%20height%3D%2213%22%20rx%3D%225%22%2F%3E%3Crect%20x%3D%22237%22%20y%3D%22126%22%20width%3D%2213%22%20height%3D%2238%22%20rx%3D%225%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\")}\n.lesson-custom-scope .picture-filaments{background-image:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%20360%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22c%22%3E%3Cstop%20stop-color%3D%22%23164e63%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23052d32%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M95%2035C200%200%20475%2010%20545%20105C617%20215%20487%20341%20310%20333C143%20343%2013%20255%2040%20143C48%2097%2063%2064%2095%2035Z%22%20fill%3D%22url%28%23c%29%22%20stroke%3D%22%235eead4%22%20stroke-width%3D%225%22%2F%3E%3Cellipse%20cx%3D%22315%22%20cy%3D%22186%22%20rx%3D%2273%22%20ry%3D%2261%22%20fill%3D%22%2343386f%22%20stroke%3D%22%23c4b5fd%22%20stroke-width%3D%224%22%2F%3E%3Cellipse%20cx%3D%22326%22%20cy%3D%22191%22%20rx%3D%2224%22%20ry%3D%2220%22%20fill%3D%22%23a78bfa%22%2F%3E%3Cpath%20d%3D%22M70%2065%20Q170%20320%20505%2095%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M94%2070%20Q202%20303%20494%20121%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M118%2075%20Q234%20286%20483%20147%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M142%2080%20Q266%20269%20472%20173%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M166%2085%20Q298%20252%20461%20199%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M190%2090%20Q330%20235%20450%20225%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3Cpath%20d%3D%22M214%2095%20Q362%20218%20439%20251%22%20fill%3D%22none%22%20stroke%3D%22%23fbbf24%22%20stroke-width%3D%223%22%20opacity%3D%22.78%22%2F%3E%3C%2Fsvg%3E\")}\n.lesson-custom-scope .picture-tubes{background-image:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%20360%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22c%22%3E%3Cstop%20stop-color%3D%22%23164e63%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23052d32%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M95%2035C200%200%20475%2010%20545%20105C617%20215%20487%20341%20310%20333C143%20343%2013%20255%2040%20143C48%2097%2063%2064%2095%2035Z%22%20fill%3D%22url%28%23c%29%22%20stroke%3D%22%235eead4%22%20stroke-width%3D%225%22%2F%3E%3Cellipse%20cx%3D%22315%22%20cy%3D%22186%22%20rx%3D%2273%22%20ry%3D%2261%22%20fill%3D%22%2343386f%22%20stroke%3D%22%23c4b5fd%22%20stroke-width%3D%224%22%2F%3E%3Cellipse%20cx%3D%22326%22%20cy%3D%22191%22%20rx%3D%2224%22%20ry%3D%2220%22%20fill%3D%22%23a78bfa%22%2F%3E%3Cpath%20d%3D%22M245%20130L110%2065%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L110%2065%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L510%2065%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L510%2065%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L530%20215%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L530%20215%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L490%20290%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L490%20290%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L85%20270%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L85%20270%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M245%20130L68%20155%22%20stroke%3D%22%2322d3ee%22%20stroke-width%3D%229%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M245%20130L68%20155%22%20stroke%3D%22%23a5f3fc%22%20stroke-width%3D%222%22%2F%3E%3Cg%20fill%3D%22%23fb923c%22%20stroke%3D%22%23ffedd5%22%20stroke-width%3D%222%22%3E%3Crect%20x%3D%22222%22%20y%3D%22110%22%20width%3D%2246%22%20height%3D%2213%22%20rx%3D%225%22%2F%3E%3Crect%20x%3D%22237%22%20y%3D%22126%22%20width%3D%2213%22%20height%3D%2238%22%20rx%3D%225%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\")}\n"
+  }
+}
