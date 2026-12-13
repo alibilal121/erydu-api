@@ -13,6 +13,6 @@ Maintainer decision (13 December 2026): retain original educational content, inc
 
 ## Current status
 
-A separate private review of tracked educational source files (school seeds, language stories, selected curriculum migrations and sixth-grade biology) is being prepared. This is not a production database export. No production data has been deleted or modified. Full educational database export and verification remain incomplete.
+A separate private review copy of 23 tracked educational files (20,653,685 bytes) was prepared and verified byte-for-byte against Git using SHA-256. Gitleaks reported zero findings and the email-pattern check reported no matches. It contains school seeds, language stories, level-two language content, English A2 content and sixth-grade biology materials. Some migrations also define learner-progress or review tables; these must be separated from distributable educational data before release. No migration was executed. This is not a production database export. No production data has been deleted or modified. Full educational database export and verification remain incomplete.
 
 Public release requires a new clean-history distribution, explicit review of educational content and privacy, and a successful clean build. A zero-finding secret scan alone cannot establish that personal data or third-party material is absent.
