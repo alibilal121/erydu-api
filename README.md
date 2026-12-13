@@ -25,6 +25,10 @@ Identity, courses, school learning, practice, progress, community, rewards, paym
 
 ![Conceptual architecture](docs/public-release/architecture.svg)
 
+## Educational content
+
+[Educational content and public distribution policy](docs/public-release/EDUCATIONAL-CONTENT-POLICY.md). Preserve the original curriculum and learning materials while excluding personal and production data.
+
 ## Local development
 
 Install Node.js and MySQL; run `npm ci`, copy `.env.example` to `.env`, configure test-only secrets and a local database. Review migrations before `npm run migrate`; run `npm run dev` and `npm test`.
